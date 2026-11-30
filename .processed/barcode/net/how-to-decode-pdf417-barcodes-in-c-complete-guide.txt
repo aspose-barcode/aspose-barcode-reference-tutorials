@@ -1,0 +1,7 @@
+Title: How to decode PDF417 barcodes in C# – complete guide
+Slug: how-to-decode-pdf417-barcodes-in-c-complete-guide
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-11-30T16:15:52.230311
+SourceRepo: AI Search API
+Keywords: how to decode pdf417, how to read barcode, read multiple barcodes
+PRNumber: 185
