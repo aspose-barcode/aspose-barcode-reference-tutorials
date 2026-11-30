@@ -198,9 +198,9 @@ Opening `ExtPDF417Meta.png` shows a clear Macro PDF417 barcode ready for scannin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create barcode image with Aspose.Barcode in C#]({{< relref "barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c" >}})
-- [How to create PDF417 barcode image in C# with Macro PDF417 options]({{< relref "barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op" >}})
-- [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide]({{< relref "barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide" >}})
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
