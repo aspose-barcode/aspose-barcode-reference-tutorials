@@ -1,0 +1,7 @@
+Title: How to generate QR code image in C# with Aspose.BarCode
+Slug: how-to-generate-qr-code-image-in-c-with-aspose-barcode
+Category: general
+ProcessedDate: 2026-11-30T17:01:44.559161
+SourceRepo: AI Search API
+Keywords: generate qr code image, how to generate qr, how to export qr, configure qr barcode
+PRNumber: 186
