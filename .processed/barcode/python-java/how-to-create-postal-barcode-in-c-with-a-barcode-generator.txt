@@ -1,0 +1,7 @@
+Title: How to create postal barcode in C# with a barcode generator
+Slug: how-to-create-postal-barcode-in-c-with-a-barcode-generator
+Category: general
+ProcessedDate: 2026-11-30T17:01:42.373014
+SourceRepo: AI Search API
+Keywords: create postal barcode, set bar height, how to generate barcode, how to save barcode, c# barcode generator
+PRNumber: 186
