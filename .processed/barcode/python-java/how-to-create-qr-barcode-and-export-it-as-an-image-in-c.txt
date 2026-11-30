@@ -1,0 +1,7 @@
+Title: How to create QR barcode and export it as an image in C#
+Slug: how-to-create-qr-barcode-and-export-it-as-an-image-in-c
+Category: general
+ProcessedDate: 2026-11-30T17:01:51.035736
+SourceRepo: AI Search API
+Keywords: create qr barcode, generate qr code image, how to generate qr, how to export qr, how to enable eci
+PRNumber: 186
