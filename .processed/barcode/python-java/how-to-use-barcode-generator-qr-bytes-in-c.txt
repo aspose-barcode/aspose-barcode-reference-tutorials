@@ -1,0 +1,7 @@
+Title: How to use barcode generator QR bytes in C#
+Slug: how-to-use-barcode-generator-qr-bytes-in-c
+Category: general
+ProcessedDate: 2026-11-30T17:01:48.927244
+SourceRepo: AI Search API
+Keywords: barcode generator qr bytes, customize qr code size
+PRNumber: 186
