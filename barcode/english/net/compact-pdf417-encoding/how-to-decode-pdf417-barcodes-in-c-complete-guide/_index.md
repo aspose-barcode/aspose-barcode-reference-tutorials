@@ -16,19 +16,19 @@ og_description: How to decode PDF417 barcodes in C# using Aspose.BarCode. Follow
   guide to learn how to read barcode images and read multiple barcodes in a single
   step.
 og_image_alt: Screenshot showing how to decode PDF417 barcodes in C#
-og_title: How to decode PDF417 barcodes in C# – quick, complete guide
+og_title: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 schemas:
 - author: Aspose
   dateModified: '2026-11-30'
   description: Learn how to decode PDF417 barcodes in C# with Aspose.BarCode. This
     step‑by‑step guide also shows how to read barcode images and read multiple barcodes
     efficiently.
-  headline: How to decode PDF417 barcodes in C# – complete guide
+  headline: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
   type: TechArticle
 - description: Learn how to decode PDF417 barcodes in C# with Aspose.BarCode. This
     step‑by‑step guide also shows how to read barcode images and read multiple barcodes
     efficiently.
-  name: How to decode PDF417 barcodes in C# – complete guide
+  name: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
   steps:
   - name: Create a `BarCodeReader` for a Macro PDF417 image
     text: '```csharp using Aspose.BarCode; using Aspose.BarCode.ReadEngine;'
@@ -69,7 +69,7 @@ tags:
 - barcode decoding
 - PDF417
 - C#
-title: How to decode PDF417 barcodes in C# – complete guide
+title: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 url: /net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
 
@@ -77,7 +77,7 @@ url: /net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-gu
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to decode PDF417 barcodes in C# – complete guide
+# Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 
 If you need to know **how to decode PDF417** barcodes in a .NET application, this tutorial gives you a ready‑to‑run solution. You’ll see exactly how to read barcode images, extract the extended Macro PDF417 metadata, and **read multiple barcodes** from the same picture.
 
