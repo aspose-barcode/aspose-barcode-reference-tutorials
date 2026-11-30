@@ -358,3 +358,9 @@ Erfahren Sie, wie Sie ...
 ### [PDF417‑Barcode mit Aspose BarCode generieren – C#‑Leitfaden](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 
 Erfahren Sie, wie Sie mit dem Aspose Barcode Generator in C# PDF417‑Barcodes erzeugen.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
