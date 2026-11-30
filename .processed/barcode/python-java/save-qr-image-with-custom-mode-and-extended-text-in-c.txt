@@ -1,0 +1,7 @@
+Title: Save QR image with custom mode and extended text in C#
+Slug: save-qr-image-with-custom-mode-and-extended-text-in-c
+Category: general
+ProcessedDate: 2026-11-30T17:01:53.014740
+SourceRepo: AI Search API
+Keywords: save qr image, how set qr mode, how customize qr, create extended qr code, how to add utf8
+PRNumber: 186
