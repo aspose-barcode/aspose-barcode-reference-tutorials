@@ -192,44 +192,59 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ### [How to decode PDF417 barcodes in C# with BarCodeReader](./how-to-decode-pdf417-barcodes-in-c-with-barcodereader/)
 
-- [Как использовать BarCodeReader в C# для чтения штрих‑кодов с изображений](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
+### [Как декодировать штрих‑коды PDF417 в C# – полное руководство](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
-- [C# учебник по считыванию штрих‑кодов – чтение Macro PDF417 штрих‑кодов шаг за шагом](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+### [Как использовать BarCodeReader в C# для чтения штрих‑кодов с изображений](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
 
+- [Как создать штрих‑код macro PDF417 с Aspose.BarCode в C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Полные учебные материалы и примеры Aspose.BarCode для .NET](/barcode/net/)
-- [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [Декодировать штрих‑код с изображения с примером считывателя штрих‑кодов на C#](./decode-barcode-from-image-with-a-c-barcode-reader-example/)
-- [Как создать штрих‑код PDF417 с Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Генерация PDF417 штрих‑кода в C# – руководство по генератору штрих‑кодов](/barcode/net/)
-- [Как сохранять изображения штрих‑кодов в C# – полное руководство](/barcode/net/)
-- [Создание метаданных штрих‑кода PDF417 в C# – Полное пошаговое руководство](/barcode/net/)
-- [Генерация штрих‑кода PDF417 в C# – Полное руководство](/barcode/net/)
-- [Генерация штрих‑кода PDF417 в C# – Полное руководство](/barcode/net/)
-- [Генерация штрих‑кода PDF417 с компактными настройками в C#](/barcode/net/)
-- [Как читать PDF417 в C# – Полное пошаговое руководство](/barcode/net/)
-- [Как считывать штрих‑коды PDF417 в C# – полное пошаговое руководство](/barcode/net/)
-- [Создать штрих‑код PDF417 с Aspose – Полное руководство](/barcode/net/)
-- [Как читать PDF417 в C# – Полный пример считывателя штрих‑кодов](/barcode/net/)
-- [Как создать штрих‑код PDF417 с Aspose – Полное пошаговое руководство](/barcode/net/)
-- [Как декодировать штрих‑коды PDF417 в C# – пошаговое руководство](/barcode/net/)
-- [Генерировать штрих‑код PDF417 в C# – полное руководство с компактным макетом](/barcode/net/)
-- [Генерация штрих‑кода C# с Macro PDF417 – полный пример](/barcode/net/)
-- [Как создать микро‑pdf417 штрих‑код и сгенерировать PNG в C#](./how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
 
+- [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
+
+- [Декодировать штрих‑код с изображения с примером считывателя штрих‑кодов на C#](./decode-barcode-from-image-with-a-c-barcode-reader-example/)
+
+- [Как создать штрих‑код PDF417 с Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+
+- [Генерация PDF417 штрих‑кода в C# – руководство по генератору штрих‑кодов](/barcode/net/)
+
+- [Как сохранять изображения штрих‑кодов в C# – полное руководство](/barcode/net/)
+
+- [Создание метаданных штрих‑кода PDF417 в C# – Полное пошаговое руководство](/barcode/net/)
+
+- [Генерация штрих‑кода PDF417 в C# – Полное руководство](/barcode/net/)
+
+- [Генерация штрих‑кода PDF417 в C# – Полное руководство](/barcode/net/)
+
+- [Генерация штрих‑кода PDF417 с компактными настройками в C#](/barcode/net/)
+
+- [Как читать PDF417 в C# – Полное пошаговое руководство](/barcode/net/)
+
+- [Как считывать штрих‑коды PDF417 в C# – полное пошаговое руководство](/barcode/net/)
+
+- [Создать штрих‑код PDF417 с Aspose – Полное руководство](/barcode/net/)
+
+- [Как читать PDF417 в C# – Полный пример считывателя штрих‑кодов](/barcode/net/)
+
+- [Как создать штрих‑код PDF417 с Aspose – Полное пошаговое руководство](/barcode/net/)
+
+- [Как декодировать штрих‑коды PDF417 в C# – пошаговое руководство](/barcode/net/)
+
+- [Генерировать штрих‑код PDF417 в C# – полное руководство с компактным макетом](/barcode/net/)
+
+- [Генерация штрих‑кода C# с Macro PDF417 – полный пример](/barcode/net/)
+
+- [Как создать микро‑PDF417 штрих‑код в C# и сгенерировать изображение штрих‑кода](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 - [Как создать микро PDF417 штрих‑код в C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
 
 - [Как использовать генератор штрих‑кода C# для Macro PDF417](./how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 
-### [Как использовать генератор штрих‑кода C# для Macro PDF417](./how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-
-
 - [Как создать macro PDF417 штрих‑код с Aspose.BarCode в C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
-- [Как сгенерировать изображение штрих‑кода с MacroPdf417 в C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
+- [Как сгенерировать штрих‑код PDF417 в C# – полное руководство](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

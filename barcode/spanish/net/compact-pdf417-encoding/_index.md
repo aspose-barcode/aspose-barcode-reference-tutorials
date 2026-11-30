@@ -129,7 +129,7 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 
 ### [Cómo generar código de barras PDF417 y renderizarlo como PNG](./how-to-generate-pdf417-barcode-and-render-it-as-png/)
 
-### [Tutorial de lector de códigos de barras C# – leer códigos de barras Macro PDF417 paso a paso](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+### [Tutorial de lector de códigos de barras C# – leer códigos de barras Macro PDF417 paso a paso](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step/)
 
 ### [Cómo generar código de barras PDF417 en C# con BarcodeGenerator](./how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 
@@ -150,6 +150,14 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 ### [Cómo crear código de barras PDF417 en C# con Aspose.BarCode](./how-to-create-pdf417-barcode-in-c-with-aspose-barcode/)
 
 ### [Cómo leer código de barras PDF417 en C# – guía completa de programación](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
+
+### [Cómo crear una imagen de código de barras con Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+### [Cómo generar código de barras PDF417 en C# – guía completa](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+### [Cómo crear un código de barras micro PDF417 en C# y generar una imagen de código de barras](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+### [Cómo decodificar códigos de barras PDF417 en C# – guía completa](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 Aprende a crear un PNG de código de barras PDF417 en C# con una guía completa paso a paso.
 

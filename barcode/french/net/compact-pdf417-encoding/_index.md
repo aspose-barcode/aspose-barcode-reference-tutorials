@@ -73,7 +73,7 @@ Si vous recherchez un guide clair, étape par étape sur **comment générer un 
 
 ## Qu'est-ce que l'encodage Compact PDF417 ?
 
-L'encodage Compact PDF417 est un code‑barres 2‑D à haute capacité qui stocke de grandes quantités de données dans une zone compacte. Il organise les informations en lignes et colonnes de codewords, en appliquant la correction d’erreurs Reed‑Solomon pour que les données restent lisibles même si une partie du symbole est endommagée. Comme il supprime le remplissage inutile, le symbole résultant est plus petit qu'un PDF417 standard tout en conservant la même robustesse.
+L'encodage Compact PDF417 est un code‑bars 2‑D à haute capacité qui stocke de grandes quantités de données dans une zone compacte. Il organise les informations en lignes et colonnes de codewords, en appliquant la correction d’erreurs Reed‑Solomon pour que les données restent lisibles même si une partie du symbole est endommagée. Comme il supprime le remplissage inutile, le symbole résultant est plus petit qu'un PDF417 standard tout en conservant la même robustesse.
 
 Le format peut encoder jusqu'à **~2 KB de texte ou de données binaires** selon le niveau de correction d’erreurs choisi, ce qui le rend idéal pour les scénarios où l'espace est limité.
 
@@ -142,6 +142,9 @@ La haute densité de données et la correction d’erreurs robuste du Compact PD
 
 ## Tutoriels d’encodage Compact PDF417
 
+### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+
 ### [c# barcode reader tutorial – read Macro PDF417 barcodes step by step](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 
 ### [Comment utiliser BarCodeReader en C# pour lire les codes‑bars à partir d’images](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
@@ -153,7 +156,6 @@ La haute densité de données et la correction d’erreurs robuste du Compact PD
 
 
 ### [Generate PDF417 barcode and create barcode image C#](./generate-pdf417-barcode-and-create-barcode-image-c/)
-
 
 ### [How to save barcode and generate PDF417 with Aspose in C#](./how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 
@@ -394,7 +396,7 @@ Apprenez à générer un code‑bars Macro PDF417 en C# avec Aspose.BarCode.
 
 - [Comment générer un code‑bars PDF417 et le rendre au format PNG](./how-to-generate-pdf417-barcode-and-render-it-as-png/)
 
-- [Comment créer un code‑bars macro PDF417 avec Aspose.BarCode en C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
+- [Comment créer un code‑bars macro PDF417 avec Aspose.BarCode en C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-c/)
 
 - [Comment générer un code‑bars avec Aspose.Barcode en C#](./how-to-generate-barcode-using-aspose-barcode-in-c/)
 
@@ -405,3 +407,9 @@ Apprenez à générer un code‑bars Macro PDF417 en C# avec Aspose.BarCode.
 - [Comment générer un code‑bars PDF417 en C# avec Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
 - [Comment lire le PDF417 en C# – guide complet de programmation](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
+
+### [Comment générer un code‑bars PDF417 en C# – guide complet](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+### [Comment créer un code‑bars micro PDF417 en C# et générer une image de code‑bars](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+- [Comment décoder les codes‑bars PDF417 en C# – guide complet](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)

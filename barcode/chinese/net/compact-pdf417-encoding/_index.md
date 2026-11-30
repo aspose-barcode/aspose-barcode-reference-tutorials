@@ -82,6 +82,12 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 - **版本控制：** 在开发、预发布和生产环境中保持 Aspose.BarCode 库版本一致。
 
 ## 紧凑 PDF417 编码教程
+### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+
+### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
 
@@ -92,6 +98,8 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 
 ### [How to create micro PDF417 barcode in C#](./how-to-create-micro-pdf417-barcode-in-c/)
+
+### [如何在 C# 中创建微型 PDF417 条码并生成条码图像](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
@@ -149,7 +157,7 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 ### [在 C# 中使用紧凑设置生成 PDF417 条形码](./generate-pdf417-barcode-with-compact-settings-in-c/)
 
-### [如何在 C# 中生成微型 PDF417 条形码 – 步骤指南](./how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+### [如何在 C# 中生成微型 PDF417 条码 – 步骤指南](./how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
 ### [如何在 C# 中使用 BarCodeReader 解码 PDF417 条形码](./how-to-decode-pdf417-barcodes-in-c-with-barcodereader/)
 
@@ -209,7 +217,7 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 ### [如何在 C# 中生成 PDF417 条码并设置条形码大小](./how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 
-### [如何在 C# 中创建微型 PDF417 条形码 – 步骤指南](./how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+### [如何在 C# 中创建微型 PDF417 条码 – 步骤指南](./how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
 ### [如何在 C# 中读取 PDF417 条码 – 完整指南](./how-to-read-pdf417-barcode-in-c-complete-guide/)
 
@@ -227,7 +235,7 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 提供从零开始在 C# 中生成 PDF417 条码的完整步骤和代码示例。
 
-### [如何在 C# 中解码 PDF417 条形码 – 完整指南](./how-to-decode-pdf417-barcode-in-c-complete-guide/)
+### [如何在 C# 中解码 PDF417 条形码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-full-guide/)
 
 完整指南，演示如何使用 Aspose.BarCode for .NET 在 C# 中解码 PDF417 条形码。
 
@@ -249,7 +257,7 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 ### [如何在 C# 中创建 PDF417 条码并保存为 PNG](./how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 
-### [如何在 C# 中解码 PDF417 条形码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-full-guide/)
+### [如何在 C# 中解码 PDF417 条形码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [如何在 C# 中使用自定义布局创建 PDF417 条码](./how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 
@@ -323,7 +331,7 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 - [如何使用 C# 条码生成器生成宏 PDF417](./how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [如何在 C# 中读取 PDF417 条码 – 完整指南](./how-to-read-pdf417-barcodes-in-c-complete-guide/)
 - [如何在 C# 中创建 PDF417 条码并保存为 PNG](./how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
-### [如何在 C# 中解码 PDF417 条形码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-full-guide/)
+### [如何在 C# 中解码 PDF417 条码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

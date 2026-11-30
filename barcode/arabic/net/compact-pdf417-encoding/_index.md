@@ -84,6 +84,9 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 - **إدارة الإصدارات:** حافظ على توافق نسخة مكتبة Aspose.BarCode عبر بيئات التطوير، الاختبار، والإنتاج.
 
 ## دروس ترميز PDF417 المدمج
+### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
 ### [كيفية إنشاء صورة باركود مع MacroPdf417 في C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
@@ -120,7 +123,6 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 دليل شامل لإنشاء باركود PDF417 في C# خطوة بخطوة باستخدام Aspose.BarCode.
 ### [إنشاء باركود PDF417 في C# – دليل كامل (إنشاء)](./create-pdf417-barcode-in-c-complete-guide/)
 دليل شامل لإنشاء باركود PDF417 في C# باستخدام Aspose.BarCode خطوة بخطوة.
-
 ### [إنشاء باركود PDF417 في C# – دليل كامل خطوة بخطوة](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 دليل شامل يشرح خطوة بخطوة كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode للـ .NET.
 
@@ -154,7 +156,8 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 ### [إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](./create-pdf417-barcode-with-aspose-complete-guide/)
 دليل شامل لإنشاء باركود PDF417 باستخدام مكتبة Aspose.BarCode للـ .NET مع أمثلة عملية وتخصيص كامل.
 ### [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](./how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-تعلم كيفية قراءة باركود PDF417 باستخدام C# مع مثال كامل للباركود.
+
+### [كيفية فك ترميز باركود PDF417 في C# – دليل كامل](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [كيفية قراءة باركود PDF417 في C# – دليل برمجة كامل](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
@@ -168,36 +171,23 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 
 ### [How to create micro PDF417 barcode in C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
-### [كيفية حفظ الباركود كملف PNG وتمكين الوضع المدمج في C#](./how-to-save-barcode-as-png-and-enable-compact-mode-in-c/)
+### [كيفية إنشاء باركود Micro PDF417 في C# وتوليد صورة باركود](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
-### [كيفية إنشاء باركود PDF417 في C# باستخدام مولد الباركود](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [كيفية إنشاء باركود باستخدام Aspose.Barcode في C#](./how-to-generate-barcode-using-aspose-barcode-in-c/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-- [كيفية إنشاء باركود Micro PDF417 في C# باستخدام Aspose.BarCode](./how-to-create-micro-pdf417-barcode-in-c/)
-- [إنشاء باركود Micro PDF417 في C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
-- [إنشاء باركود Micro PDF417 في C# – دليل خطوة بخطوة](./create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [إنشاء صورة micro PDF417 في C# – دليل خطوة بخطوة](./create-micro-pdf417-image-in-c-step-by-step-guide/)
-- [كيفية إنشاء باركود PDF417 في C# – دليل كامل (إنشاء)](./create-pdf417-barcode-in-c-complete-guide/)
-- [إنشاء باركود PDF417 في C# – دليل شامل خطوة بخطوة مع التخطيط المدمج](./generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](./how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [كيفية إنشاء باركود PDF417 – دليل برمجة كامل](./how-to-generate-pdf417-barcode-complete-programming-guide/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](./create-pdf417-barcode-with-aspose-complete-guide/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [كيفية إنشاء باركود PDF417 وتصديره كملف PNG](./how-to-generate-pdf417-barcode-and-render-it-as-png/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
-### [دليل قارئ الباركود C# – قراءة باركودات Macro PDF417 خطوة بخطوة](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-
-- [كيفية قراءة باركود macro PDF417 في C# باستخدام Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-
-### [إنشاء باركود PDF417 باستخدام مولد Aspose Barcode – دليل C#](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
-
-### [كيفية استخدام BarCodeReader في C# لقراءة الباركود من الصور](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
-
-### [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

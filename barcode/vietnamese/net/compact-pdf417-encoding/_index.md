@@ -153,7 +153,7 @@ Mật độ dữ liệu cao và khả năng sửa lỗi mạnh mẽ của Compac
 
 ### [Cách đọc mã vạch PDF417 trong C# – hướng dẫn đầy đủ về trình đọc mã vạch](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 
-### [Cách đọc mã vạch PDF417 trong C# với Aspose – hướng dẫn từng bước](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
+### [Cách đọc PDF417 trong C# với Aspose – hướng dẫn từng bước](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
@@ -192,6 +192,14 @@ Mật độ dữ liệu cao và khả năng sửa lỗi mạnh mẽ của Compac
 ### [Tạo mã vạch PDF417 với Aspose Barcode Generator – Hướng dẫn C#](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 
 - [Cách tạo mã vạch PDF417 trong C# với Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
+
+### [Cách tạo ảnh mã vạch với Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+### [Cách tạo mã vạch PDF417 trong C# – hướng dẫn đầy đủ](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+### [Cách tạo mã vạch micro PDF417 trong C# và tạo ảnh mã vạch](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+### [Cách giải mã mã vạch PDF417 trong C# – hướng dẫn đầy đủ](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
