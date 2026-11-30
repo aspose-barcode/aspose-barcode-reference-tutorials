@@ -1,0 +1,7 @@
+Title: How to create QR barcode and export it as a PNG image
+Slug: how-to-create-qr-barcode-and-export-it-as-a-png-image
+Category: general
+ProcessedDate: 2026-11-30T17:01:46.595829
+SourceRepo: AI Search API
+Keywords: create qr barcode, how to generate qr, generate micro qr, create qr image
+PRNumber: 186
