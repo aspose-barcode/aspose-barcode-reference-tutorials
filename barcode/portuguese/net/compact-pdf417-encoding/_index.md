@@ -162,6 +162,18 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 ### [How to generate PDF417 barcode in C# – complete guide](./how-to-generate-pdf417-barcode-in-c-complete-guide/)
 
 
+### [Como gerar código de barras PDF417 em C# – guia completo](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+
+### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+
+
+### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+
+
+### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+
+
 ### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 
 
@@ -246,12 +258,19 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 ### [Como gerar código de barras PDF417 em C# com Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
 
+### [Como criar imagem de código de barras com Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+### [Como criar código de barras micro PDF417 em C# e gerar uma imagem de código de barras](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+
 ---
 
 
 ### [Como ler código de barras PDF417 em C# com Aspose – guia passo a passo](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
 ### [Como ler código de barras PDF417 em C# – guia completo de programação](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
+
+### [Como decodificar códigos de barras PDF417 em C# – guia completo](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [Como ler código de barras macro PDF417 em C# com Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 

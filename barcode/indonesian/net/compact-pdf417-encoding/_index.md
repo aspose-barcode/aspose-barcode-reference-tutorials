@@ -83,8 +83,11 @@ Aspose.BarCode memungkinkan Anda mengatur properti `Pdf417ErrorCorrectionLevel` 
 
 ### [Cara membuat barcode micro PDF417 di C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
+### [Cara membuat barcode micro PDF417 di C# dan menghasilkan gambar barcode](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
 
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+
 
 ### [Cara membaca barcode PDF417 di C# – panduan pemrograman lengkap](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
@@ -184,18 +187,6 @@ Panduan langkah‑demi‑langkah lengkap untuk membuat barcode PDF417 menggunaka
 
 ### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
 
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
-### [Cara mendekode barcode PDF417 di C# – panduan langkah‑per‑langkah](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
-
 ### [How to generate PDF417 barcode in C# – complete programming guide](./how-to-generate-pdf417-barcode-in-c-complete-programming-guide/)
 
 ### [Cara menghasilkan barcode PDF417 di C# dengan BarcodeGenerator](./how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
@@ -203,6 +194,10 @@ Panduan langkah‑demi‑langkah lengkap untuk membuat barcode PDF417 menggunaka
 ### [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
 ### [Cara menggunakan BarCodeReader di C# untuk membaca barcode dari gambar](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
+
+### [Cara membuat gambar barcode dengan Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+
+### [Cara mendekode barcode PDF417 di C# – panduan lengkap](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ## Pertanyaan yang Sering Diajukan
 
@@ -238,4 +233,8 @@ A: Tidak diperlukan font eksternal; pustaka menangani semua rendering secara int
 
 ### [Cara membuat barcode PDF417 dengan Aspose.BarCode di C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 
-### [Tutorial pembaca barcode C# – Membaca barcode Macro PDF417 langkah demi langkah](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step/ )
+### [Tutorial pembaca barcode C# – Membaca barcode Macro PDF417 langkah demi langkah](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step/)
+
+### [Cara menghasilkan barcode PDF417 di C# – panduan lengkap](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+### [Cara menghasilkan barcode PDF417 di C# – panduan lengkap](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)

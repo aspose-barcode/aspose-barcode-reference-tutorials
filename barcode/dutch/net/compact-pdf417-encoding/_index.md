@@ -139,6 +139,9 @@ De hoge gegevensdichtheid en robuuste foutcorrectie van Compact PDF417 maken het
 - **Unreadable Scans:** Zorg voor voldoende contrast tussen voor‑ en achtergrondkleur; vermijd verlopen.  
 - **License Exceptions:** In een proefomgeving kan de gegenereerde barcode een watermerk bevatten. Pas een geldige licentie toe om het te verwijderen.
 
+### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+
 ### [How to generate PDF417 barcode in C# with Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
 
@@ -250,3 +253,7 @@ Leer hoe je een barcode als PNG-afbeelding genereert in C# met Aspose.BarCode, i
 - [Hoe een barcode‑afbeelding te genereren met MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 - [Genereer PDF417 barcode met Aspose Barcode Generator – C# gids](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 - [Hoe BarCodeReader te gebruiken in C# om barcodes van afbeeldingen te lezen](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
+- [Hoe een barcode‑afbeelding maken met Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
+- [Hoe PDF417-barcode te genereren – een complete gids](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+- [Hoe PDF417-barcodes te decoderen in C# – complete gids](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+- [Hoe PDF417-barcodes te decoderen in C# – complete gids](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)

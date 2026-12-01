@@ -83,6 +83,9 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 - **Kontrola wersji:** Utrzymuj spójną wersję biblioteki Aspose.BarCode we wszystkich środowiskach: deweloperskim, testowym i produkcyjnym.  
 
 ## Samouczki kodowania Compact PDF417
+### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+
 ### [How to generate barcode using Aspose.Barcode in C#](./how-to-generate-barcode-using-aspose-barcode-in-c/)
 
 
@@ -100,15 +103,25 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 ### [Jak odczytać kod kreskowy PDF417 w C# przy użyciu Aspose – przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
 
-### [Generate PDF417 barcode and create barcode image C#](./generate-pdf417-barcode-and-create-barcode-image-c/)
+### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-read-pdf417-barcode-in-c-complete-guide/)
 
-### [How to create micro PDF417 barcode and convert it to PNG in C#](./how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 
-### [Jak utworzyć mikro kod PDF417 i wygenerować PNG w C#](./how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-complete-step-by-step-guide/)
 
-### [How to generate PDF417 barcode in C# – complete programming guide](./how-to-generate-pdf417-barcode-in-c-complete-programming-gui/)
+
+### [Jak odczytać kod kreskowy PDF417 w C# – przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-step-by-step-guide/)
+
+
+### [Jak odczytać kod kreskowy PDF417 w C# – przykład czytnika kodów](./how-to-read-pdf417-barcode-in-c-example/)
+
+
+### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-read-pdf417-barcode-in-c-complete-guide/)
+
+### [Jak dekodować kody kreskowe PDF417 w C# – kompletny przewodnik](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+
 
 ### [Read barcode from image C# – complete guide with Macro PDF417](./read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+
 
 ### [How to create PDF417 barcode and save it as PNG in C#](./how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 
@@ -150,13 +163,13 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 
 ### [Generowanie kodu kreskowego PDF417 w C# – kompletny przewodnik z Aspose.BarCode](./generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)
 
-### [Generowanie kodu kreskowego PDF417 w C# – Kompletny przewodnik](./generate-pdf417-barcode-in-c-complete-guide/)
+### [Generowanie kodu kreskowego PDF417 w C# – kompletny przewodnik](./generate-pdf417-barcode-in-c-complete-guide/)
 
 ### [Generowanie kodu kreskowego PDF417 w C# – kompletny przewodnik z układem kompaktowym](./generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 
 ### [Generowanie kodu kreskowego PDF417 w C# – Kompletny przewodnik programistyczny](./generate-pdf417-barcode-in-c-complete-programming-guide/)
 
-### [Generowanie kodu kreskowego PDF417 w C# – Kompletny przewodnik krok po kroku](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+### [Generowanie kodu kreskowego PDF417 w C# – kompletny przewodnik krok po kroku](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 
 ### [Generowanie kodu kreskowego PDF417 w C# – przewodnik krok po kroku](./generate-pdf417-barcode-in-c-step-by-step-guide/)
 
@@ -261,6 +274,8 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 ### [Jak używać BarCodeReader w C# do odczytywania kodów kreskowych z obrazów](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
 
 ### [Jak wygenerować kod kreskowy PDF417 w C# przy użyciu Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
+
+### [Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

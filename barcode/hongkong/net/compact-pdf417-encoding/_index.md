@@ -141,185 +141,133 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 ## 緊凑式 PDF417 編碼教學
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 
+### [如何使用 Aspose 條碼 PDF417 建立條碼影像](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [How to create barcode from text in C# using Aspose.Barcode](./how-to-create-barcode-from-text-in-c-using-aspose-barcode/)
-
 
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 
 ### [如何在 C# 中讀取 PDF417 條碼 – 完整程式設計指南](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
-
 ### [如何在 C# 中使用 Aspose 讀取 PDF417 條碼 – 步驟說明指南](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
 
 ### [Create barcode PNG with PDF417 in C# – complete guide](./create-barcode-png-with-pdf417-in-c-complete-guide/)
 
-
 ### [How to build an Aspose barcode example with MacroPdf417 in C#](./how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/)
-
 
 ### [如何在 C# 中使用 Macro‑PDF417 設定產生 PDF417 條碼](./how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
 
-
 ### [How to create micro pdf417 barcode in C# and save it as PNG](./how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-
-### [如何在 C# 中建立微型 PDF417 條碼](./how-to-create-micro-pdf417-barcode-in-c/)
-
-
-### [How to create pdf417 barcode in C# – step‑by‑step guide](./how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-### [如何在 C# 中使用條碼產生器建立 PDF417 條碼](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-
-### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
-
-
-### [How to create pdf417 barcode in C# – step‑by‑step guide](./how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
-
-
-### [Generate PDF417 barcode in C# using Aspose – step‑by‑step guide](./generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/)
-
-
-### [How to read PDF417 barcodes in C# – complete step‑by‑step guide](./how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/)
-
-
-### [使用 C# 建立 PDF417 條碼中繼資料 – 完整步驟指南](./create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-
-### [在 C# 中產生 PDF417 條碼 – 完整指南](./generate-pdf417-barcode-in-c-complete-guide/)
-
-
-### [在 C# 中建立 PDF417 條碼 – 完整指南](./create-pdf417-barcode-in-c-complete-guide/)
-
-
-### [在 C# 中產生 PDF417 條碼 – 完整步驟指南](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-
-
-### [在 C# 中讀取 PDF417 – 完整步驟指南](./how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-
-### [如何在 C# 中產生條碼影像 – MicroPdf417 指南](./how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
 
 ### [在 C# 中產生 Micro PDF417 條碼 – 完整指南](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
+### [在 C# 中產生 Micro PDF417 條碼 – 完整步驟指南](./how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+### [如何在 C# 中建立微型 PDF417 條碼並產生條碼影像](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
+
+### [How to create pdf417 barcode in C# – step‑by‑step guide](./how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+
+### [如何在 C# 中使用條碼產生器建立 PDF417 條碼](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+
+### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
+
+### [How to create pdf417 barcode in C# – step‑by‑step guide](./how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+
+### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
+
+### [Generate PDF417 barcode in C# using Aspose – step‑by‑step guide](./generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/)
+
+### [How to read PDF417 barcodes in C# – complete step‑by‑step guide](./how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/)
+
+### [使用 C# 建立 PDF417 條碼中繼資料 – 完整步驟指南](./create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+
+### [在 C# 中產生 PDF417 條碼 – 完整指南](./generate-pdf417-barcode-in-c-complete-guide/)
+
+### [在 C# 中建立 PDF417 條碼 – 完整指南](./create-pdf417-barcode-in-c-complete-guide/)
+
+### [在 C# 中產生 PDF417 條碼 – 完整步驟指南](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+
+### [在 C# 中讀取 PDF417 – 完整步驟指南](./how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+
+### [如何在 C# 中產生條碼影像 – MicroPdf417 指南](./how-to-generate-barcode-image-in-c-micropdf417-guide/)
+
+### [在 C# 中產生 Micro PDF417 條碼 – 完整指南](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
 ### [在 C# 中產生 Micro PDF417 條碼 – 完整步驟指南](./how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [使用 Aspose 建立 PDF417 條碼 – 完整指南](./create-pdf417-barcode-with-aspose-complete-guide/)
-
 
 ### [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](./how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 
-
 ### [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](./how-to-create-pdf417-barcode-with-aspose-complete-step-st/)
-
 
 ### [在 C# 中產生 PDF417 條碼 – 建立 PDF417 條碼 (C#)](./generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 
-
 ### [調整條碼大小 – C# 產生 PDF417 條碼指南](./adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
 
 ### [含特殊字元的條碼 – 使用 Aspose 產生 PDF417 完整指南](./barcode-with-special-characters-complete-guide-to-generating/)
 
-
 ### [在 .NET 中建立 PDF417 條碼 – 完整程式設計指南](./create-pdf417-barcode-in-net-complete-programming-guide/)
-
 
 ### [使用 C# 建立條碼 – 步驟說明指南](./create-barcode-with-data-in-c-step-by-step-guide/)
 
-
 ### [如何在 C# 中讀取 PDF417 – 完整條碼範例](./how-to-read-pdf417-in-c-complete-barcode-example/)
-
 
 ### [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](./how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 
-
 ### [在 C# 中產生多條碼 – 完整指南（含 PDF417）](./read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
 
 ### [在 C# 中產生 PDF417 條碼 – 條碼產生器指南](./generate-pdf417-barcode-in-c-barcode-generator-guide/)
 
-
 ### [在 C# 中儲存條碼影像 – 完整指南](./how-to-save-barcode-images-in-c-complete-guide/)
-
 
 ### [Aspose 條碼範例：在 C# 中產生 Macro PDF417](./aspose-barcode-example-generate-macro-pdf417-in-c/)
 
 ### [C# 條碼閱讀器教學 – 逐步讀取 Macro PDF417 條碼](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 
-
 ### [在 C# 中建立 Macro PDF417 條碼 – 完整指南](./create-macro-pdf417-barcode-with-aspose-barcode-c/)
-
 
 ### [在 C# 中產生 PDF417 條碼 – 步驟指南](./generate-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [在 C# 中產生 PDF417 條碼 – 完整指南（緊凑版）](./generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-
 
 ### [在 C# 中產生 PDF417 條碼 – 步驟說明指南](./how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [使用 C# 條碼讀取器範例從影像解碼條碼](./decode-barcode-from-image-with-a-c-barcode-reader-example/)
 
-
 ### [如何在 C# 中使用 Macro PDF417 選項建立條碼影像](./how-to-create-pdf417-barcode-image-in-c-macro-pdf417-op/)
-
 
 ### [如何在 C# 中建立 PDF417 條碼並設定其大小](./how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 
-
 ### [在 C# 中使用 PDF417 產生器建立條碼 PNG](./create-barcode-png-in-c-using-a-pdf417-generator/)
-
 
 ### [在 C# 中產生自訂欄列的 PDF417 條碼](./generate-pdf417-barcode-in-c-with-custom-columns-and-rows/)
 
-
 ### [在 C# 中產生 PDF417 條碼為 PNG – 步驟說明指南](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-
 
 ### [如何在 C# 中使用自訂版面建立 PDF417 條碼](./how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 
-
 ### [如何使用 Aspose.BarCode 在 C# 中建立 PDF417 條碼](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
-
 
 ### [如何在 C# 中使用 Aspose.BarCode 產生條碼](./how-to-generate-barcode-in-c-with-aspose-barcode/)
 
-
 ### [在 C# 中產生 PDF417 條碼 – 完整指南（緊凑版）](./generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-
 
 ### [在 C# 中產生 PDF417 條碼 – 步驟說明指南](./how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [使用 C# 條碼讀取器範例從影像解碼條碼](./decode-barcode-from-image-with-a-c-barcode-reader-example/)
 
-
 ### [如何在 C# 中使用 Macro PDF417 選項建立條碼影像](./how-to-create-pdf417-barcode-image-in-c-macro-pdf417-op/)
-
 
 ### [如何在 C# 中建立 PDF417 條碼並設定其大小](./how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 
 ### [如何在 C# 中使用 PDF417 建立條碼影像 – 逐步指南](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
-
-### [常見問題與解答](## 常見問題與解答)
-
-### [如何在 C# 中使用 Aspose.BarCode 建立宏 PDF417 條碼](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
-
+### [如何在 C# 中產生 PDF417 條碼 – 完整指南](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 ### [如何在 C# 中使用 Aspose.BarCode 建立宏 PDF417 條碼](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
+### [如何在 C# 中使用 Aspose.BarCode 建立宏 PDF417 條碼](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
 ### [建立緊凑型 PDF417 條碼](./compact-pdf417-basic-configuration/)
 
@@ -329,8 +277,9 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ### [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](./how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 
-### [如何在 C# 中使用 Aspose.BarCode 產生條碼](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
+### [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](./how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 
+### [如何在 C# 中解碼 PDF417 條碼 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
