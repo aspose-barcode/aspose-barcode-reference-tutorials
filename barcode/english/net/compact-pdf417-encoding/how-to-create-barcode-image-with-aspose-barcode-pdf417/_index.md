@@ -16,17 +16,17 @@ og_description: Create barcode image using Aspose.BarCode PDF417 in C#. This bar
   generator tutorial shows you step‑by‑step.
 og_image_alt: Screenshot showing a generated barcode image created with Aspose Barcode
   PDF417
-og_title: How to generate a barcode image in .NET
+og_title: How to generate a PDF417 barcode image with Aspose.BarCode in .NET
 schemas:
 - author: Aspose
   dateModified: '2026-11-30'
   description: Create barcode image using Aspose.BarCode PDF417 in C#. Follow this
     barcode generator tutorial for quick results.
-  headline: How to generate a barcode image in .NET
+  headline: How to generate a PDF417 barcode image with Aspose.BarCode in .NET
   type: TechArticle
 - description: Create barcode image using Aspose.BarCode PDF417 in C#. Follow this
     barcode generator tutorial for quick results.
-  name: How to generate a barcode image in .NET
+  name: How to generate a PDF417 barcode image with Aspose.BarCode in .NET
   steps:
   - name: Initialise the barcode generator
     text: Create a `BarcodeGenerator` instance for the `MacroPdf417` symbology and
@@ -48,7 +48,7 @@ tags:
 - barcode
 - Aspose
 - PDF417
-title: How to generate a barcode image in .NET
+title: How to generate a PDF417 barcode image with Aspose.BarCode in .NET
 url: /net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
@@ -56,7 +56,7 @@ url: /net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcod
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to generate a barcode image in .NET
+# How to generate a PDF417 barcode image with Aspose.BarCode in .NET
 
 If you need to **create barcode image** in a .NET application, Aspose.BarCode makes the job straightforward. This guide walks you through a complete **barcode generator tutorial** that produces a Macro PDF417 barcode, saves it as a PNG, and lets you tweak all relevant metadata.
 
@@ -124,8 +124,8 @@ Macro PDF417 lets you embed information such as file ID, segment number, total
 
 ```csharp
     // Macro PDF417 metadata
-    generator.Parameters.Barcode.Pdf417.MacroPdf417FileID = 12345678;
-    generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentID = 12;
+    generator.Parameters.Barcode.Pdf417.MacroPdf417FileId = 12345678;
+    generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentId = 12;
     generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
     generator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
     generator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234; // CCITT‑16 example
@@ -198,8 +198,8 @@ namespace BarcodeDemo
                 generator.Parameters.Barcode.Pdf417.Columns = 5;
 
                 // Macro PDF417 metadata
-                generator.Parameters.Barcode.Pdf417.MacroPdf417FileID = 12345678;
-                generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentID = 12;
+                generator.Parameters.Barcode.Pdf417.MacroPdf417FileId = 12345678;
+                generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentId = 12;
                 generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
                 generator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
                 generator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234;

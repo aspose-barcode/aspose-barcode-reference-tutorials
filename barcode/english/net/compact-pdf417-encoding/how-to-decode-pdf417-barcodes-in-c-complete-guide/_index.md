@@ -16,19 +16,19 @@ og_description: How to decode PDF417 barcodes in C# using Aspose.BarCode. Follow
   guide to learn how to read barcode images and read multiple barcodes in a single
   step.
 og_image_alt: Screenshot showing how to decode PDF417 barcodes in C#
-og_title: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
+og_title: Learn to Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 schemas:
 - author: Aspose
   dateModified: '2026-11-30'
   description: Learn how to decode PDF417 barcodes in C# with Aspose.BarCode. This
     step‑by‑step guide also shows how to read barcode images and read multiple barcodes
     efficiently.
-  headline: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
+  headline: Learn to Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
   type: TechArticle
 - description: Learn how to decode PDF417 barcodes in C# with Aspose.BarCode. This
     step‑by‑step guide also shows how to read barcode images and read multiple barcodes
     efficiently.
-  name: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
+  name: Learn to Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
   steps:
   - name: Create a `BarCodeReader` for a Macro PDF417 image
     text: '```csharp using Aspose.BarCode; using Aspose.BarCode.ReadEngine;'
@@ -69,7 +69,7 @@ tags:
 - barcode decoding
 - PDF417
 - C#
-title: Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
+title: Learn to Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 url: /net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
 
@@ -77,7 +77,7 @@ url: /net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-gu
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
+# Learn to Decode PDF417 barcodes in C# with Aspose.BarCode – complete guide
 
 If you need to know **how to decode PDF417** barcodes in a .NET application, this tutorial gives you a ready‑to‑run solution. You’ll see exactly how to read barcode images, extract the extended Macro PDF417 metadata, and **read multiple barcodes** from the same picture.
 
@@ -141,8 +141,8 @@ foreach (BarCodeResult barcodeResult in barcodeReader.ReadBarCodes())
     Console.WriteLine($"CodeText: {barcodeResult.CodeText}");
 
     // Macro PDF417 specific fields
-    Console.WriteLine($"MacroPdf417FileID: {barcodeResult.Extended.Pdf417.MacroPdf417FileID}");
-    Console.WriteLine($"MacroPdf417SegmentID: {barcodeResult.Extended.Pdf417.MacroPdf417SegmentID}");
+    Console.WriteLine($"MacroPdf417FileId: {barcodeResult.Extended.Pdf417.MacroPdf417FileId}");
+    Console.WriteLine($"MacroPdf417SegmentId: {barcodeResult.Extended.Pdf417.MacroPdf417SegmentId}");
     Console.WriteLine($"MacroPdf417SegmentsCount: {barcodeResult.Extended.Pdf417.MacroPdf417SegmentsCount}");
     Console.WriteLine($"MacroPdf417FileName: {barcodeResult.Extended.Pdf417.MacroPdf417FileName}");
     Console.WriteLine($"MacroPdf417Checksum: {barcodeResult.Extended.Pdf417.MacroPdf417Checksum}");
@@ -161,8 +161,8 @@ foreach (BarCodeResult barcodeResult in barcodeReader.ReadBarCodes())
 ```
 CodeType: MacroPdf417
 CodeText: https://example.com/document.pdf
-MacroPdf417FileID: 12345
-MacroPdf417SegmentID: 1
+MacroPdf417FileId: 12345
+MacroPdf417SegmentId: 1
 MacroPdf417SegmentsCount: 3
 MacroPdf417FileName: document.pdf
 MacroPdf417Checksum: 0x1A2B
@@ -173,7 +173,7 @@ MacroPdf417Sender: Acme Corp
 MacroPdf417Terminator: True
 ```
 
-If the image contains three segments, the loop will print three similar blocks, each with a different `MacroPdf417SegmentID`.
+If the image contains three segments, the loop will print three similar blocks, each with a different `MacroPdf417SegmentId`.
 
 ### Step 4: Handle edge cases and common pitfalls
 
@@ -223,8 +223,8 @@ class Program
                 var pdf417 = result.Extended?.Pdf417;
                 if (pdf417 != null)
                 {
-                    Console.WriteLine($"MacroPdf417FileID: {pdf417.MacroPdf417FileID ?? "N/A"}");
-                    Console.WriteLine($"MacroPdf417SegmentID: {pdf417.MacroPdf417SegmentID ?? "N/A"}");
+                    Console.WriteLine($"MacroPdf417FileId: {pdf417.MacroPdf417FileId ?? "N/A"}");
+                    Console.WriteLine($"MacroPdf417SegmentId: {pdf417.MacroPdf417SegmentId ?? "N/A"}");
                     Console.WriteLine($"MacroPdf417SegmentsCount: {pdf417.MacroPdf417SegmentsCount ?? "N/A"}");
                     Console.WriteLine($"MacroPdf417FileName: {pdf417.MacroPdf417FileName ?? "N/A"}");
                     Console.WriteLine($"MacroPdf417Checksum: {pdf417.MacroPdf417Checksum ?? "N/A"}");

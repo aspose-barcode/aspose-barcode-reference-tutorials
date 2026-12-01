@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-11-30
-description: Learn how to create micro PDF417 barcode in C# and create barcode image
-  C# with a complete, runnable example.
+description: Learn how to create micro PDF417 barcode in C# and create barcode image C# with a complete, runnable example.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,22 +13,20 @@ keywords:
 - barcode X‑dimension pixels
 language: en
 lastmod: 2026-11-30
-og_description: Create micro PDF417 barcode in C# and create barcode image C# with
-  this complete tutorial that includes full source code and best‑practice tips.
+og_description: Create micro PDF417 barcode in C# and create barcode image C# with this complete tutorial that includes full source code and best‑practice tips.
 og_image_alt: Screenshot of a generated micro PDF417 barcode saved as a PNG file
 og_title: Generate a micro PDF417 barcode in C# with Aspose.BarCode – step‑by‑step guide
 schemas:
 - author: GroupDocs
   dateModified: '2026-11-30'
-  description: Learn how to create micro PDF417 barcode in C# and create barcode image
-    C# with a complete, runnable example.
+  description: Learn how to create micro PDF417 barcode in C# and create barcode image C# with a complete, runnable example.
   headline: Generate a micro PDF417 barcode in C# with Aspose.BarCode and create a barcode image
   type: TechArticle
 tags:
 - barcode
 - C#
 - PDF417
-title: Generate a micro PDF417 barcode in C# with Aspose.BarCode and create a barcode image
+title: Create a micro PDF417 barcode in C# and generate a barcode image
 url: /net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
