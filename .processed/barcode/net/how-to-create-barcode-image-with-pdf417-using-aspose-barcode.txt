@@ -1,0 +1,7 @@
+Title: How to create barcode image with PDF417 using Aspose.BarCode in C#
+Slug: how-to-create-barcode-image-with-pdf417-using-aspose-barcode
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-03T22:27:19.038458
+SourceRepo: AI Search API
+Keywords: create barcode image, how to generate barcode, how to set columns, generate pdf417 barcode, how to enable truncation
+PRNumber: 187
