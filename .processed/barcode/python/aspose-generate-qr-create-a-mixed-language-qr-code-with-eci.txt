@@ -1,0 +1,7 @@
+Title: Aspose generate QR: create a mixed‑language QR code with ECI in Python
+Slug: aspose-generate-qr-create-a-mixed-language-qr-code-with-eci
+Category: general
+ProcessedDate: 2026-12-03T22:40:16.468300
+SourceRepo: AI Search API
+Keywords: aspose generate qr, how to add eci, qr barcode from string, qr code with eci, mixed language qr
+PRNumber: 188
