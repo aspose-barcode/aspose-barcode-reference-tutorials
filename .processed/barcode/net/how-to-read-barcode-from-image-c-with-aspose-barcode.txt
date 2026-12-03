@@ -1,0 +1,7 @@
+Title: How to read barcode from image C# with Aspose.BarCode
+Slug: how-to-read-barcode-from-image-c-with-aspose-barcode
+Category: one-dimensional-barcode-types
+ProcessedDate: 2026-12-03T22:27:21.369660
+SourceRepo: AI Search API
+Keywords: read barcode from image c#
+PRNumber: 187
