@@ -98,8 +98,10 @@ url: /ru/net/one-dimensional-barcode-types/
 Узнайте, как с помощью Aspose.BarCode считывать штрих‑коды из изображений в C# с использованием BarCodeReader.
 ### [Как считать штрих‑код с изображения в C# с использованием Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
 Узнайте, как считывать штрих‑коды из изображений в C# с помощью Aspose.BarCode.
+### [Как считать штрих‑код с изображения в C# с Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Узнайте, как считывать штрих‑коды с изображения в C# с помощью Aspose.BarCode.
 ### [Как читать изображения штрих‑кода в C# – полное руководство с примером](./how-to-read-barcode-images-in-c-full-example-guide/)
-Полное руководство по чтению изображений штрих‑кода в C# с примером кода.
+Узнайте, как с помощью Aspose.BarCode считывать штрих‑коды из изображений в C# с использованием BarCodeReader.
 ### [Как сгенерировать штрих‑код со специальными символами в C#](./how-to-generate-a-barcode-with-special-characters-in-c/)
 Узнайте, как генерировать штрих‑коды с особыми символами в C# с помощью Aspose.BarCode.
 ### [Как сохранить штрих‑код как изображение с помощью Aspose.BarCode для .NET](./how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/)

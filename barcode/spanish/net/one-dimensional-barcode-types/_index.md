@@ -118,6 +118,8 @@ Aprenda a guardar códigos de barras generados como imágenes en .NET con Aspose
 
 ### [Cómo leer códigos de barras desde una imagen usando C# – guía paso a paso](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Aprenda a leer códigos de barras desde imágenes en C# con Aspose.BarCode mediante una guía paso a paso.
+### [Cómo leer código de barras desde una imagen C# con Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Aprenda a leer códigos de barras desde una imagen en C# usando Aspose.BarCode. Guía paso a paso.
 
 ### [Crear imagen de código de barras y guardar en formato PNG en C#](./create-barcode-image-and-save-png-format-in-c/)
 Aprenda a crear una imagen de código de barras y guardarla en formato PNG usando C# y Aspose.BarCode.

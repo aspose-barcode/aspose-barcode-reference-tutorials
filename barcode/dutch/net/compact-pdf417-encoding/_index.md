@@ -257,3 +257,5 @@ Leer hoe je een barcode als PNG-afbeelding genereert in C# met Aspose.BarCode, i
 - [Hoe PDF417-barcode te genereren – een complete gids](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 - [Hoe PDF417-barcodes te decoderen in C# – complete gids](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 - [Hoe PDF417-barcodes te decoderen in C# – complete gids](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+- [Hoe een barcode‑afbeelding maken met PDF417 met Aspose.BarCode in C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+- [Hoe een barcode‑afbeelding maken met PDF417 met Aspose.BarCode in C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)

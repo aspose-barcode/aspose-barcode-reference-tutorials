@@ -90,7 +90,9 @@ Dowiedz się, jak generować kody kreskowe z tekstu w .NET przy użyciu Aspose.B
 Dowiedz się, jak w pełni wygenerować kody kreskowe w C# przy użyciu Aspose.BarCode, krok po kroku od konfiguracji po renderowanie.
 ### [Odczyt kodu kreskowego z obrazu w C# – samouczek BarCodeReader](./read-barcode-from-image-in-c-barcodereader-tutorial/)
 Dowiedz się, jak odczytać kod kreskowy z obrazu w C# przy użyciu klasy BarCodeReader w Aspose.BarCode.
-### [Jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
+### [Jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode](./read-barcode-from-image-in-c-using-aspose-barcode/)
+Dowiedz się, jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode.
+### [Jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
 Dowiedz się, jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode.
 ### [Jak odczytać kody kreskowe z obrazu w C# – przewodnik krok po kroku](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Dowiedz się, jak odczytać kody kreskowe z obrazu w C# przy użyciu Aspose.BarCode – szczegółowy przewodnik krok po kroku.

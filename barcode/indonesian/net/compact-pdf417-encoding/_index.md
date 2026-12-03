@@ -197,6 +197,8 @@ Panduan langkah‑demi‑langkah lengkap untuk membuat barcode PDF417 menggunaka
 
 ### [Cara membuat gambar barcode dengan Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+### [Cara membuat gambar barcode dengan PDF417 menggunakan Aspose.BarCode di C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 ### [Cara mendekode barcode PDF417 di C# – panduan lengkap](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ## Pertanyaan yang Sering Diajukan

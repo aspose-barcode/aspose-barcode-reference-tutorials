@@ -101,7 +101,8 @@ Aspose.BarCode for .NET kullanarak özel metinle barkod oluşturmayı öğrenin.
 Aspose.BarCode kullanarak C# içinde barkod oluşturun ve PNG olarak kaydedin. Adım adım rehber.
 ### [C#'ta Aspose ile Barkod PNG Oluşturma – Adım Adım Rehber](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 Aspose.BarCode kullanarak C# içinde barkod PNG dosyası oluşturmayı adım adım öğrenin.
-
+### [C# ile Aspose.BarCode kullanarak görüntüden barkod okuma](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Aspose.BarCode kullanarak C# ile bir görüntüden barkod okuma adımlarını öğrenin.
 ## Çözüm
 
 Bu eğitim serisinde, konfigürasyon ve özelleştirmelerine odaklanarak tek boyutlu barkod türlerinin dünyasına daldık. Aspose.BarCode for .NET ile süreç basitleştirilerek ihtiyaçlarınıza uygun barkodlar oluşturabilmenizi sağlar. Dolayısıyla, ister deneyimli bir geliştirici olun ister yeni başlıyor olun, bu eğitimler .NET projelerinizde tek boyutlu barkodların gücünden yararlanmanıza yardımcı olacaktır. Şimdi başlayın ve barkod teknolojisinin potansiyelini ortaya çıkarın!

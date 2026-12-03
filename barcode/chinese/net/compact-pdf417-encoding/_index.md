@@ -87,6 +87,8 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 
 ### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+### [如何在 C# 中使用 Aspose.BarCode 创建 PDF417 条码图像](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 

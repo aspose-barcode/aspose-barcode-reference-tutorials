@@ -203,14 +203,12 @@ Impara a creare un'immagine di codice a barre PDF417 in C# usando Aspose.BarCode
 ### [Come generare un codice a barre PDF417 in C# – esempio compatto](./how-to-generate-pdf417-barcode-in-c-compact-example/)
 Esempio compatto per generare un codice a barre PDF417 in C# con Aspose.BarCode.
 ### [Come generare un codice a barre PDF417 in C# – Guida completa passo‑per‑step](./how-to-generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-Scopri come generare un codice a barre PDF417 in C# con Aspose.BarCode, seguendo una guida dettagliata passo‑per‑step.
+Scopri come generare un codice a barra PDF417 in C# con Aspose.BarCode, seguendo una guida dettagliata passo‑per‑step.
 ### [Come generare il codice a barre PDF417 in C# con Barcode Generator](./how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
 Guida passo‑per‑step per generare un codice a barre PDF417 in C# usando la classe BarcodeGenerator di Aspose.BarCode.
+### [Come generare un codice a barre PDF417 in C# con dimensioni personalizzate](./how-to-generate-pdf417-barcode-with-custom-dimensions/)
 
-### [Come generare un codice a barre PDF417 in C# con dimensioni personalizzate](./how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-### [Come generare un codice a barra PDF417 in C# con supporto macro](./how-to-generate-pdf417-barcode-in-c-with-macro-support/)
+### [Come generare un codice a barra PDF417 in C# con supporto macro](./how-to-generate-pdf417-barcode-with-macro-support/)
 
 ### [Come generare un codice a barre PDF417 con Aspose.BarCode in C#](./how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 
@@ -225,6 +223,12 @@ Guida passo‑per‑step per generare un codice a barre PDF417 in C# usando la c
 Guida passo‑per‑step per generare un codice a barre PDF417 in C# usando la classe BarcodeGenerator di Aspose.BarCode.
 
 ### [Come generare un codice a barre PDF417 in C# – guida completa](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+Guida passo‑per‑step per generare un codice a barre PDF417 in C# usando la classe BarcodeGenerator di Aspose.BarCode.
+
+### [Come creare un'immagine di codice a barre con PDF417 usando Aspose.BarCode in C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
+Guida passo‑per‑step per creare un'immagine di codice a barre PDF417 in C# con Aspose.BarCode.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

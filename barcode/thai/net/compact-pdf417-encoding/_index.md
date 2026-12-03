@@ -100,6 +100,8 @@ Aspose.BarCode ให้คุณตั้งค่าคุณสมบัต�
 
 ### [วิธีสร้างภาพบาร์โค้ดด้วย Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+### [วิธีสร้างภาพบาร์โค้ดด้วย PDF417 โดยใช้ Aspose.BarCode ใน C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)

@@ -145,7 +145,7 @@ Learn how to generate Compact PDF417 barcodes using Aspose.BarCode for .NET. Com
 ### [Generovat PDF417 čárový kód pomocí Aspose Barcode Generator – C# průvodce](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 Naučte se, jak pomocí Aspose Barcode Generator v C# vygenerovat PDF417 čárový kód krok za krokem.
 
-### [Jak vytvořit obrázek čárového kódu s PDF417 v C# – krok‑za‑krokem průvodce](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+### [Jak vytvořit obrázek čárového kódu s PDF417 pomocí Aspose.BarCode v C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 Naučte se, jak v C# pomocí Aspose.BarCode vygenerovat obrázek PDF417 čárového kódu krok za krokem.
 
 ### [Jak vytvořit obrázek čárového kódu s Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
@@ -164,9 +164,6 @@ Naučte se, jak v C# pomocí Aspose.BarCode vygenerovat PDF417 čárový kód a 
 
 ### [Jak vygenerovat čárový kód v C# pomocí Aspose.BarCode a přidat metadata](./how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
 Naučte se, jak v C# pomocí Aspose.BarCode vygenerovat čárový kód a přidat k němu metadata.
-
-### [Jak vygenerovat PDF417 čárový kód v C# – kompaktní příklad](./how-to-generate-pdf417-barcode-in-c-compact-example/)
-Naučte se, jak pomocí Aspose.BarCode v C# vytvořit kompaktní PDF417 čárový kód s praktickým příkladem.
 
 ### [Jak vygenerovat PDF417 čárový kód v C# – kompaktní příklad](./how-to-generate-pdf417-barcode-in-c-compact-example/)
 Naučte se, jak pomocí Aspose.BarCode v C# vytvořit kompaktní PDF417 čárový kód s praktickým příkladem.

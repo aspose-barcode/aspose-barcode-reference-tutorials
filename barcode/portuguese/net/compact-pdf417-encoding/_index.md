@@ -189,9 +189,6 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 ### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 
 
-### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-
 ### [How to generate PDF417 barcode in C# – compact settings](./generate-pdf417-barcode-with-compact-settings-in-c/)
 
 
@@ -262,6 +259,7 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 
 ### [Como criar código de barras micro PDF417 em C# e gerar uma imagem de código de barras](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
+### [Como criar imagem de código de barras com PDF417 usando Aspose.BarCode em C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 ---
 

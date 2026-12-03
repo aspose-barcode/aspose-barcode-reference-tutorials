@@ -88,6 +88,10 @@ Lär dig hur du läser streckkoder från en bild i C# med Aspose.BarCode.
 Lär dig hur du läser streckkodsbilder i C# med ett komplett exempel och Aspose.BarCode.
 ### [Hur man läser streckkod från bild i C# med Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
 Lär dig hur du läser streckkoder från en bild i C# med Aspose.BarCode.
+### [Hur man läser streckkod från bild i C# med Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Lär dig hur du läser streckkoder från en bild i C# med Aspose.BarCode.
+### [Hur man läser streckkod från bild i C# – steg‑för‑steg‑guide](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+Lär dig hur du läser streckkoder från en bild i C# med Aspose.BarCode i en steg‑för‑steg‑guide.
 ### [Generera streckkod från text med Aspose.BarCode – C#-guide](./generate-barcode-from-text-using-aspose-barcode-c-guide/)
 Lär dig hur du skapar streckkoder från text i C# med Aspose.BarCode.
 ### [Hur man genererar streckkod i C# – Komplett programmeringsguide](./how-to-generate-barcode-in-c-complete-programming-guide/)

@@ -72,7 +72,7 @@ Leer hoe u de ééndimensionale DataBar-beeldverhoudingen in .NET kunt aanpassen
 Leer hoe u de hoogte van de ééndimensionale databarbarcode kunt aanpassen met Aspose.BarCode voor .NET. Maak in een paar eenvoudige stappen aangepaste streepjescodes. Ontdek de kracht van het aanpassen van streepjescodes.
 ### [Eendimensionale databar GS1-codering](./one-dimensional-databar-gs1-encoding/)
 Leer hoe u Databar GS1-gecodeerde barcodes kunt maken in .NET met behulp van Aspose.BarCode. Genereer eenvoudig streepjescodes. Volg onze stapsgewijze handleiding.
-### [Eendimensionale gegevensbalkrij- en kolomconfiguratie](./one-dimensional-databar-row-column-configuration/)
+### [Eindimensionale gegevensbalkrij- en kolomconfiguratie](./one-dimensional-databar-row-column-configuration/)
 Genereer dynamische eendimensionale DataBar-barcodes met rij- en kolomconfiguratie in .NET met behulp van Aspose.BarCode voor .NET. Aanpassing gemakkelijk gemaakt!
 ### [Configuratie met ééndimensionale gevulde staven](./one-dimensional-filled-bars-configuration/)
 leer hoe u streepjescodes kunt genereren in .NET met Aspose.BarCode voor .NET. Deze uitgebreide tutorial behandelt alles, van het importeren van naamruimten tot het maken van eendimensionale streepjescodes. 
@@ -88,6 +88,8 @@ Leer hoe u met Aspose.BarCode in C# barcodes uit een afbeelding leest, stap voor
 Leer hoe u barcodes uit afbeeldingen kunt lezen in C# met de BarCodeReader van Aspose.BarCode.
 ### [Hoe barcodes uit afbeelding lezen met C# – stap‑voor‑stap gids](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Leer hoe u barcodes uit een afbeelding leest in C# met een stapsgewijze handleiding.
+### [Hoe een barcode uit afbeelding lezen in C# met Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Leer hoe u met Aspose.BarCode in C# een barcode uit een afbeelding leest, stap voor stap.
 ### [Hoe barcode-parameters in C# instellen met Aspose.BarCode](./how-to-set-barcode-parameters-in-c-using-aspose-barcode/)
 Leer hoe u barcode-parameters configureert in C# met Aspose.BarCode voor optimale resultaten.
 ### [Hoe een barcode genereren met Aspose in C#](./how-to-generate-barcode-with-aspose-in-c/)

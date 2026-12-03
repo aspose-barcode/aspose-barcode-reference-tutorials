@@ -88,9 +88,10 @@ Az alapok mellett itt van néhány gyakorlati tipp a munkafolyamat egyszerűsít
 
 ### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+### [Hogyan hozzunk létre vonalkód képet PDF417 használatával az Aspose.BarCode segítségével C#‑ban](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
-
 
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 

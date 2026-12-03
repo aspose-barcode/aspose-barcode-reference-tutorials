@@ -341,12 +341,47 @@ Apprenez à décoder les codes‑bars PDF417 en C# avec un exemple complet, incl
 ### [Comment générer une image de code‑bars PDF417 en C# avec Aspose.BarCode](./how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 Apprenez à créer une image de code‑bars PDF417 en C# avec Aspose.BarCode.
 
-### [Comment créer un code‑bars macro PDF417 avec Aspose.BarCode en C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-c/)
-Apprenez à générer un code‑bars Macro PDF417 en C# avec Aspose.BarCode.
+### [Lire plusieurs codes‑bars C# – Guide complet avec PDF417](./read-multiple-barcodes-c-complete-guide-with-pdf417/)
+Apprenez à lire plusieurs codes‑bars PDF417 en C# avec Aspose.BarCode, incluant la détection et le décodage en lot.
 
-### [Comment créer une image de code‑bars avec PDF417 en C# – guide étape par étape](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+### [Comment créer un code‑barcode PDF417 en C# – guide étape par étape](./create-pdf417-barcode-in-c-step-by-step-guide/)
+Apprenez à créer un code‑barcode PDF417 en C# avec Aspose.BarCode, en suivant un guide détaillé pas à pas.
 
-### [Comment lire le code‑bars macro PDF417 en C# avec Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+### [Générer un code‑bars PDF417 C# – guide complet avec Aspose.BarCode](./generate-pdf417-barcode-c-complete-guide-with-aspose/)
+Apprenez à créer un code‑bars PDF417 en C# avec Aspose.BarCode grâce à un guide complet pas à pas.
+
+### [Générer un code‑bars PDF417 C# – guide complet avec Aspose.BarCode](./generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)
+Apprenez à créer un code‑bars PDF417 en C# avec Aspose.BarCode grâce à un guide complet pas à pas.
+
+### [Comment enregistrer un code‑bars en tant qu'image – guide complet C#](./how-to-save-barcode-as-an-image-complete-c-guide/)
+Apprenez à sauvegarder le code‑bars généré en image avec Aspose.BarCode en C#, étape par étape.
+
+### [Lire le code‑bars à partir d'une image C# – guide complet avec Macro PDF417](./read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+Apprenez à lire les codes‑bars PDF417 à partir d'une image C# avec un exemple complet et des options Macro.
+
+### [Comment décoder les codes‑bars PDF417 en C# – guide complet](./how-to-decode-pdf417-barcodes-in-c-full-guide/)
+Apprenez à décoder les codes‑bars PDF417 en C# avec Aspose.BarCode, incluant un guide détaillé et des exemples de code.
+
+### [Comment créer un code‑bars macro PDF417 en C# avec Aspose.BarCode](./how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+Exemple de génération d'un code‑bars Macro PDF417 en C# avec Aspose.BarCode.
+
+### [Générer un code‑bars PDF417 en C# – guide étape par étape](./generate-pdf417-barcode-in-c-step-by-step-guide/)
+Guide complet pour créer un code‑bars PDF417 en C# avec Aspose.BarCode, incluant le code source et les meilleures pratiques.
+
+### [Générer un code‑bars à partir de texte en C# avec Aspose.BarCode](./how-to-create-barcode-from-text-in-c-using-aspose-barcode/)
+
+- [Comment créer un code‑bars PDF417 avec Aspose.BarCode – guide complet étape par étape](./create-pdf417-barcode-with-aspose-complete-guide/)
+
+- [Comment créer un code‑bars PDF417 en C# – guide complet de programmation GUI](./how-to-generate-pdf417-barcode-in-c-complete-programming-gui/)
+- [Guide du générateur de code‑bars C# : créer MicroPdf417](./barcode-generator-c-guide-create-micropdf417/)
+- [Comment créer un tutoriel de générateur de code‑bars en C# qui crée des codes‑bars PDF417 compacts](./how-to-build-a-barcode-generator-tutorial-in-c-that-creates/)
+- [Comment décoder les codes‑bars PDF417 en C# – guide étape par étape](./how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/)
+
+### [Comment créer un code‑bars PDF417 – Encodage Compact PDF417](./how-to-generate-pdf417-barcode-in-c-complete-guide/)
+
+### [Comment créer une image de code‑bars avec PDF417 en utilisant Aspose.BarCode en C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
+### [Créer des codes‑bars Compact PDF417](./compact-pdf417-basic-configuration/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
