@@ -187,6 +187,8 @@ Mật độ dữ liệu cao và khả năng sửa lỗi mạnh mẽ của Compac
 
 ### [Cách tạo ảnh mã vạch PDF417 trong C# – hướng dẫn từng bước](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
+### [Cách tạo ảnh mã vạch PDF417 bằng Aspose.BarCode trong C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 ### [Cách tạo ảnh mã vạch với MacroPdf417 trong C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 
 ### [Tạo mã vạch PDF417 với Aspose Barcode Generator – Hướng dẫn C#](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)

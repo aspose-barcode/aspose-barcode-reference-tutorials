@@ -143,6 +143,8 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ### [如何使用 Aspose 條碼 PDF417 建立條碼影像](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+### [如何使用 Aspose.BarCode 在 C# 中產生 PDF417 條碼影像](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 ### [How to create barcode from text in C# using Aspose.Barcode](./how-to-create-barcode-from-text-in-c-using-aspose-barcode/)
 
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)

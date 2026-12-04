@@ -108,6 +108,8 @@ url: /th/net/one-dimensional-barcode-types/
 เรียนรู้วิธีสร้างบาร์โค้ด PNG ใน C# ด้วย Aspose.BarCode อย่างละเอียดตามขั้นตอน
 ### [วิธีอ่านบาร์โค้ดจากภาพโดยใช้ C# – คู่มือขั้นตอนต่อขั้นตอน](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 เรียนรู้วิธีอ่านบาร์โค้ดจากภาพใน C# อย่างละเอียด
+### [วิธีอ่านบาร์โค้ดจากภาพ C# ด้วย Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+เรียนรู้วิธีอ่านบาร์โค้ดจากภาพใน C# ด้วย Aspose.BarCode อย่างง่ายและรวดเร็ว
 
 ## บทสรุป
 

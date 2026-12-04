@@ -340,6 +340,10 @@ Erfahren Sie, wie Sie PDF417‑Barcodes in C# vollständig generieren – ein ko
 
 Erfahren Sie, wie Sie mit Aspose.BarCode in C# einen Micro PDF417 Barcode erzeugen und als Bild speichern.
 
+### [Wie man ein Barcode‑Bild mit PDF417 unter Verwendung von Aspose.BarCode in C# erstellt](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
+Erfahren Sie, wie Sie mit Aspose.BarCode ein PDF417‑Barcode‑Bild in C# erzeugen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

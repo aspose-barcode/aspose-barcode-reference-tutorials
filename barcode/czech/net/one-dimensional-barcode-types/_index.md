@@ -90,6 +90,10 @@ Kompletní průvodce generováním čárových kódů v C# pomocí Aspose.BarCod
 Naučte se, jak pomocí Aspose.BarCode v .NET načíst čárový kód z obrázku pomocí třídy BarCodeReader.
 ### [Jak načíst čárový kód z obrázku v C# pomocí Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
 Naučte se načíst čárový kód z obrázku v C# pomocí Aspose.BarCode.
+
+### [Jak načíst čárový kód z obrázku v C# pomocí Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Naučte se načíst čárový kód z obrázku v C# pomocí Aspose.BarCode.
+
 ### [Jak nastavit parametry čárového kódu v C# pomocí Aspose.BarCode](./how-to-set-barcode-parameters-in-c-using-aspose-barcode/)
 Naučte se nastavit parametry čárových kódů v C# s Aspose.BarCode.
 ### [Jak generovat čárový kód pomocí Aspose v C#](./how-to-generate-barcode-with-aspose-in-c/)

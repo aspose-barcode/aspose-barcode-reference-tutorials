@@ -104,6 +104,8 @@ Apprenez à créer des codes-barres en C# avec Aspose.BarCode grâce à ce guide
 Apprenez à créer des codes-barres contenant des caractères spéciaux en C# avec Aspose.BarCode.
 ### [Lire un code-barres à partir d'une image en C# avec Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
 Apprenez à lire des codes-barres à partir d'images en C# avec Aspose.BarCode. Guide complet étape par étape.
+### [Lire un code-barres à partir d'une image C# avec Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Apprenez à lire des codes-barres à partir d'images en C# avec Aspose.BarCode. Guide étape par étape.
 ### [Comment enregistrer un code-barres en tant qu'image avec Aspose.BarCode pour .NET](./how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/)
 Apprenez à enregistrer un code-barres généré sous forme d'image avec Aspose.BarCode pour .NET. Guide étape par étape.
 ### [Générer un code-barres PNG en C# avec Aspose – guide étape par étape](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)

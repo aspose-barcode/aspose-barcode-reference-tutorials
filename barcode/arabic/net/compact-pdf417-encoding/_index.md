@@ -189,9 +189,13 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 
 ### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
+### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}
+
+### [كيفية إنشاء صورة باركود PDF417 باستخدام Aspose.BarCode في C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)

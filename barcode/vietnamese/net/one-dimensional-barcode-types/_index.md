@@ -88,6 +88,8 @@ Hướng dẫn cách đọc mã vạch từ hình ảnh trong .NET bằng Aspose
 Hướng dẫn chi tiết cách đọc mã vạch từ hình ảnh trong C# bằng Aspose.BarCode, kèm ví dụ đầy đủ.
 ### [Cách đọc mã vạch từ hình ảnh trong C# bằng Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
 Hướng dẫn chi tiết cách đọc mã vạch từ ảnh trong C# bằng Aspose.BarCode, kèm ví dụ thực tế.
+### [Cách đọc mã vạch từ hình ảnh C# với Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Hướng dẫn chi tiết cách đọc mã vạch từ ảnh trong C# bằng Aspose.BarCode, kèm ví dụ thực tế.
 ### [Đọc mã vạch từ hình ảnh trong C# – Hướng dẫn BarCodeReader](./read-barcode-from-image-in-c-barcodereader-tutorial/)
 Hướng dẫn cách đọc mã vạch từ ảnh trong C# bằng BarCodeReader của Aspose.BarCode.
 ### [Cách đọc mã vạch từ hình ảnh bằng C# – hướng dẫn từng bước](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

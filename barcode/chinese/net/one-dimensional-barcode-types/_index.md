@@ -93,6 +93,8 @@ url: /zh/net/one-dimensional-barcode-types/
 
 ### [在 C# 中从图像读取条形码 – BarCodeReader 教程](./read-barcode-from-image-in-c-barcodereader-tutorial/)
 了解如何使用 Aspose.BarCode 在 C# 中从图像读取条形码。分步指南帮助您快速实现读取功能。
+### [在 C# 中使用 Aspose.BarCode 从图像读取条形码](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+了解如何在 C# 中使用 Aspose.BarCode 从图像读取条形码。
 ### [如何在 C# 中使用 Aspose.BarCode 设置条码参数](./how-to-set-barcode-parameters-in-c-using-aspose-barcode/)
 ### [在 C# 中生成包含特殊字符的条码](./how-to-generate-a-barcode-with-special-characters-in-c/)
 了解如何在 C# 中使用 Aspose.BarCode 生成包含特殊字符的条码。

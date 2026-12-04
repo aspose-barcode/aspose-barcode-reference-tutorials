@@ -99,7 +99,9 @@ Scopri come generare codici a barre con caratteri speciali in C# usando Aspose.B
 ### [Come leggere le immagini di codici a barre in C# – guida completa con esempio](./how-to-read-barcode-images-in-c-full-example-guide/)
 Scopri come leggere codici a barre da immagini in C# con Aspose.BarCode, passo passo con un esempio completo.
 ### [Come leggere il codice a barre da immagine in C# usando Aspose.BarCode](./how-to-read-barcode-from-image-in-c-using-aspose-barcode/)
-Scopri come leggere codici a barre da un'immagine in C# con Aspose.BarCode, passo passo con esempi pratici.
+Scopri come leggere i codici a barre da un'immagine in C# con Aspose.BarCode, passo passo con esempi pratici.
+### [Come leggere il codice a barre da immagine C# con Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Scopri come leggere i codici a barre da un'immagine in C# usando Aspose.BarCode, con esempi passo passo.
 ### [Come leggere i codici a barre da immagine usando C# – guida passo‑passo](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Scopri come leggere i codici a barre da un'immagine in C# con Aspose.BarCode, passo dopo passo con esempi pratici.
 ### [Come salvare il codice a barre come immagine usando Aspose.BarCode per .NET](./how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/)

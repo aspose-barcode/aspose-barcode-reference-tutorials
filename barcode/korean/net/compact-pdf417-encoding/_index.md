@@ -164,7 +164,9 @@ Compact PDF417는 높은 데이터 밀도와 견고한 오류 정정 덕분에 �
 
 ### [How to generate micro pdf417 barcode in C# – step‑by‑step guide](./how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
-### [C#에서 마이크로 PDF417 바코드를 생성하고 PNG로 저장하는 방법](./how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+### [C#에서 마이크로 PDF417 바코드 만들기](./how-to-create-micro-pdf417-barcode-in-c/)
+
+### [C#에서 마이크로 PDF417 바코드를 만들고 PNG로 저장하는 방법](./how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 
 
 ### [Generate PDF417 barcode with compact settings in C#](./generate-pdf417-barcode-with-compact-settings-in-c/)
@@ -473,6 +475,8 @@ Aspose.BarCode for .NET를 사용해 C#에서 매크로 PDF417 바코드를 생�
 ### [Aspose Barcode PDF417로 바코드 이미지 만들기](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [C#에서 PDF417 바코드 생성 – 전체 가이드](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+### [C#에서 Aspose.BarCode를 사용해 PDF417 바코드 이미지 만들기](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -104,6 +104,9 @@ Aspose.BarCode を使用して C# で画像からバーコードを読み取る�
 ### [C# を使用して画像からバーコードを読み取る方法 – ステップバイステップ ガイド](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Aspose.BarCode を使用して C# で画像からバーコードを読み取る方法をステップバイステップで学びます。
 
+### [C# で Aspose.BarCode を使用して画像からバーコードを読み取る方法](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
+Aspose.BarCode を使用して C# で画像からバーコードを読み取る手順をステップバイステップで解説します。
+
 ### [Aspose.BarCode for .NET を使用してバーコードを画像として保存する方法](./how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/)
 Aspose.BarCode を使用して .NET でバーコードを画像ファイルとして保存する手順を学びます。
 

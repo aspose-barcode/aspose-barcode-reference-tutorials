@@ -159,6 +159,8 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 
 ### [Cómo decodificar códigos de barras PDF417 en C# – guía completa](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
+### [Cómo crear una imagen de código de barras con PDF417 usando Aspose.BarCode en C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
 Aprende a crear un PNG de código de barras PDF417 en C# con una guía completa paso a paso.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
