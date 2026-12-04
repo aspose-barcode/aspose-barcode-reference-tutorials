@@ -86,8 +86,7 @@ Replace the content of `Program.cs` with the following complete example. Each re
 
 ```csharp
 using System;
-using Aspose.BarCode.BarCodeImage;
-using Aspose.BarCode.ReadRecognition;
+using Aspose.BarCode.BarCodeRecognition;
 
 namespace BarcodeDemo
 {
@@ -124,8 +123,8 @@ namespace BarcodeDemo
                     // The Extended property holds format‑specific data.
                     // For Macro PDF417 we can read the File ID, Segment ID,
                     // and other optional fields.
-                    Console.WriteLine($"Macro File ID: {result.Extended.Pdf417.MacroPdf417FileID}");
-                    Console.WriteLine($"Macro Segment ID: {result.Extended.Pdf417.MacroPdf417SegmentID}");
+                    Console.WriteLine($"Macro File ID: {result.Extended.Pdf417.MacroPdf417FileId}");
+                    Console.WriteLine($"Macro Segment ID: {result.Extended.Pdf417.MacroPdf417SegmentId}");
                     Console.WriteLine($"Macro Segment Count: {result.Extended.Pdf417.MacroPdf417SegmentCount}");
 
                     // Add a separator for readability when multiple barcodes exist.
@@ -209,7 +208,7 @@ You now know how to **read barcode from image C#** using Aspose.BarCode, configu
 Next, explore related topics like **C# barcode decoding** for QR codes, DataMatrix, or Code128 by changing the `DecodeType` enumeration. You can also integrate this logic into ASP.NET Core APIs to provide on‑the‑fly barcode scanning services for mobile apps or web portals. Happy coding!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
