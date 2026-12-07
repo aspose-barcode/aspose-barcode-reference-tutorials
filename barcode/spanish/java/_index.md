@@ -1,28 +1,27 @@
 ---
-date: 2026-09-18
-description: Aprenda a generar aplicaciones barcode java con Aspose.BarCode, cubriendo
-  manipulación de imágenes de barcode, estilo de texto de barcode, reconocimiento
-  de barcode en documentos y configuración de simbología de barcode.
+date: 2026-12-07
+description: Aprenda cómo crear una imagen de barcode en Java usando Aspose.BarCode,
+  cubriendo la generación de barcode, la creación de QR code, la manipulación de imágenes,
+  la configuración de licencias y la renderización de PDF.
 keywords:
+- create barcode image
 - generate barcode java
-- how to read barcode
+- generate qr code java
 - aspose barcode license
-- document barcode recognition
-- render barcode pdf
-lastmod: 2026-09-18
-linktitle: Generar Barcode Java – Tutoriales de Aspose.BarCode
-og_description: Genere barcode java con Aspose.BarCode. Aprenda a crear, estilizar
-  y leer barcodes, configurar simbología y generar PDFs en Java. Comience a construir
-  soluciones robustas de barcode hoy.
+- dynamic barcode generation
+lastmod: 2026-12-07
+linktitle: Crear imagen de barcode – Tutoriales de Aspose.BarCode
+og_description: Crear imagen de barcode en Java con Aspose.BarCode. Aprenda a generar
+  QR codes, configurar licencias, renderizar PDFs y personalizar el texto del barcode
+  en unos pocos pasos.
 og_image_alt: Screenshot of Java code generating a QR code using Aspose.BarCode
-og_title: Generar barcode java – guía completa con Aspose.BarCode
+og_title: Crear imagen de barcode en Java – guía completa con Aspose.BarCode
 schemas:
 - author: Aspose
-  dateModified: '2026-09-18'
-  description: Learn how to generate barcode java applications with Aspose.BarCode,
-    covering barcode image manipulation, barcode text styling, document barcode recognition,
-    and configure barcode symbology.
-  headline: How to generate barcode java – comprehensive tutorials and examples
+  dateModified: '2026-12-07'
+  description: Learn how to create barcode image in Java using Aspose.BarCode, covering
+    generation, styling, recognition, and symbology configuration.
+  headline: How to create barcode image in Java – comprehensive tutorials and examples
   type: TechArticle
 - questions:
   - answer: Aspose.BarCode for Java.
@@ -38,12 +37,12 @@ schemas:
     question: Is PDF output supported?
   type: FAQPage
 tags:
-- generate barcode
+- create barcode image
 - Aspose.BarCode
 - Java barcode generation
-- barcode image manipulation
 - barcode symbology
-title: Cómo generar barcode java – tutoriales y ejemplos completos
+- dynamic barcode generation
+title: Cómo crear una imagen de barcode en Java – guía completa
 url: /es/java/
 weight: 10
 ---
@@ -52,56 +51,62 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Generar códigos de barras en Java – tutoriales completos y ejemplos de Aspose.BarCode para Java
+# Cómo crear una imagen de código de barras en Java – guía completa
 
-## Introducción
-
-Si necesitas **generar códigos de barras en Java** rápidamente y de forma fiable, has llegado al lugar correcto. Este centro reúne todos los tutoriales de Aspose.BarCode para Java que puedas necesitar, desde conceptos básicos hasta técnicas avanzadas de renderizado. Ya sea que busques **manipular imágenes de códigos de barras**, **leer códigos de barras PDF Java**, o **configurar la simbología de códigos de barras**, hemos empaquetado el conocimiento en guías prácticas y concisas que puedes seguir paso a paso.
+Si necesitas **crear una imagen de código de barras** en Java de forma rápida y fiable, has llegado al lugar correcto. Este centro reúne todos los tutoriales de Aspose.BarCode for Java que puedas necesitar, desde conceptos básicos hasta técnicas avanzadas de renderizado. Ya sea que busques **manipular imágenes de códigos de barras**, **leer códigos de barras de PDF en Java**, o **configurar la simbología de códigos de barras**, hemos empaquetado el conocimiento en guías prácticas y concisas que puedes seguir paso a paso.
 
 ## Respuestas rápidas
-- **¿Cuál es la biblioteca principal?** Aspose.BarCode for Java.
-- **¿Puedo generar códigos de barras sobre la marcha?** Sí – la generación dinámica de códigos de barras es totalmente compatible.
-- **¿Necesito una licencia para desarrollo?** Una licencia temporal gratuita funciona para pruebas; se requiere una licencia completa para producción.
-- **¿Qué formatos de imagen están disponibles?** PNG, JPEG, BMP, GIF, TIFF y más.
-- **¿Se admite la salida PDF?** Absolutamente – puedes renderizar códigos de barras directamente en documentos PDF.
+- **¿Cuál es la biblioteca principal?** Aspose.BarCode for Java.  
+- **¿Puedo generar códigos de barras al vuelo?** Sí – la generación dinámica de códigos de barras es totalmente compatible.  
+- **¿Necesito una licencia para desarrollo?** Una licencia temporal gratuita funciona para pruebas; se requiere una licencia completa para producción.  
+- **¿Qué formatos de imagen están disponibles?** PNG, JPEG, BMP, GIF, TIFF y más.  
+- **¿Se admite la salida PDF?** Absolutamente – puedes renderizar códigos de barras directamente en documentos PDF.  
+- **¿Puedo generar códigos QR con colores personalizados?** Sí, la API te permite establecer colores de primer plano y fondo por código de barras.  
+- **¿Hay un límite al número de códigos de barras por solicitud?** No hay límite estricto; el rendimiento escala linealmente con los núcleos de CPU.
 
-## ¿Qué es generar códigos de barras en Java?
-Generar códigos de barras en Java se refiere al proceso de crear imágenes de códigos de barras programáticamente usando código Java y la biblioteca Aspose.BarCode. Con unas pocas llamadas a la API puedes producir códigos QR, Code128, PDF417 y más de 60 simbologías diferentes, listas para imprimir o incrustar en PDFs.
+## Qué es crear una imagen de código de barras?
+`create barcode image` se refiere a la generación programática de un código de barras visual (como QR, Code128, PDF417, etc.) usando código Java y la biblioteca Aspose.BarCode. La imagen resultante puede guardarse como PNG, JPEG, SVG, PDF u otros formatos compatibles y embeberse en informes, facturas o aplicaciones móviles.
 
-## ¿Por qué generar códigos de barras en Java con Aspose.BarCode?
-Aspose.BarCode para Java admite **más de 60 simbologías de códigos de barras** y puede renderizar **hasta 10 000 códigos de barras por segundo** en hardware de servidor estándar. La biblioteca funciona sin dependencias nativas, se ejecuta en cualquier entorno Java 8+ y ofrece funciones integradas de procesamiento de imágenes que mantienen la salida nítida a cualquier resolución.
+## Cómo crear una imagen de código de barras en Java?
+`BarcodeGenerator` es la clase que crea imágenes de códigos de barras a partir de datos usando una simbología especificada. Carga el `BarcodeGenerator` con el `EncodeType` deseado, configura cualquier opción visual y llama a `save` con el formato de destino – eso es todo lo que necesitas para producir una imagen de código de barras. La biblioteca maneja el renderizado vectorial, el escalado de resolución y la gestión de colores automáticamente, por lo que obtienes una imagen nítida y lista para imprimir en una única llamada de método.
 
-## ¿Cómo leer códigos de barras en Java?
-El clase `BarCodeReader` es el componente de Aspose.BarCode para extraer códigos de barras de imágenes y documentos. Carga la imagen o PDF de origen con `BarCodeReader`, llama a `readBarCodes()` e itera los resultados. La API detecta automáticamente el tipo de código de barras, decodifica los datos y devuelve la cadena cruda, eliminando la necesidad de escáneres de terceros o OCR. También puedes especificar opciones de decodificación como la verificación de checksum y el manejo de rotación.
+## Qué es generar códigos de barras en Java?
+Generar códigos de barras en Java se refiere al proceso de crear imágenes de códigos de barras programáticamente usando código Java y la biblioteca Aspose.BarCode. Con unas pocas llamadas a la API puedes producir códigos QR, Code128, PDF417 y más de 60 demás simbologías, listas para imprimir o incrustar en PDFs.
 
-## ¿Cómo configurar la licencia de Aspose.BarCode?
-`License` es la clase de Aspose.BarCode que carga y aplica un archivo de licencia para desbloquear la funcionalidad completa. Obtén un archivo de licencia temporal del portal de Aspose, colócalo en los recursos de tu proyecto y llama a `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");`. Esto desbloquea todas las funciones, elimina las marcas de agua de evaluación y garantiza una operación segura en hilos en entornos de producción. La licencia también permite el procesamiento por lotes de alto rendimiento y elimina los límites de uso.
+## Por qué generar códigos de barras en Java con Aspose.BarCode?
+Aspose.BarCode for Java soporta **más de 60 simbologías de códigos de barras** y puede renderizar **hasta 10 000 códigos de barras por segundo** en un servidor estándar de 2.5 GHz. La biblioteca funciona en cualquier entorno Java 8+, no requiere dependencias nativas e incluye funciones integradas de procesamiento de imágenes que mantienen la salida nítida a cualquier resolución.
 
-## ¿Cómo renderizar códigos de barras en PDF con Java?
-`BarcodeGenerator` es la clase principal utilizada para crear imágenes de códigos de barras y exportarlas a varios formatos, incluido PDF. Crea un `BarcodeGenerator`, establece el `EncodeType` deseado y llama a `save("output.pdf", SaveFormat.Pdf)`. La biblioteca escribe una página PDF basada en vectores que se escala sin pérdida, lo que la hace ideal para impresión de alta resolución o distribución digital. También puedes ajustar el tamaño de página, los márgenes y incrustar varios códigos de barras en una sola página.
+## Cómo leer códigos de barras en Java?
+`BarCodeReader` es la clase que extrae códigos de barras de imágenes y documentos. Carga la imagen o PDF fuente con `BarCodeReader`, llama a `readBarCodes()` e itera los resultados. La API detecta automáticamente el tipo de código de barras, decodifica los datos y devuelve la cadena cruda, eliminando la necesidad de escáneres de terceros o OCR. También puedes especificar opciones de decodificación como verificación de suma de verificación y manejo de rotación.
 
-## ¿Cómo estilizar el texto del código de barras en Java?
-`BarCodeText` representa la representación textual mostrada junto a un código de barras, permitiendo la personalización de la fuente, tamaño, color y alineación. Usa el objeto `BarCodeText` para establecer `fontFamily`, `fontSize`, `color` y `alignment`. También puedes añadir una leyenda debajo de un código QR habilitando `setShowCodeText(true)` y personalizando las propiedades de `BarCodeText`. Opciones adicionales te permiten controlar la ubicación del texto, el relleno y el sombreado de fondo para una mejor integración visual.
+## Cómo configurar la licencia de Aspose.BarCode?
+`License` es la clase de Aspose.BarCode que carga y aplica un archivo de licencia para desbloquear la funcionalidad completa. Obtén un archivo de licencia temporal del portal de Aspose, colócalo en los recursos de tu proyecto y llama a `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");`. Esto desbloquea todas las funciones, elimina las marcas de agua de evaluación y garantiza un funcionamiento seguro en entornos de producción. La licencia también habilita el procesamiento por lotes de alto rendimiento y elimina los límites de uso.
+
+## Cómo renderizar un PDF con código de barras en Java?
+`BarcodeGenerator` es la clase principal utilizada para crear imágenes de códigos de barras y exportarlas a varios formatos, incluido PDF. Crea un `BarcodeGenerator`, establece el `EncodeType` deseado y llama a `save("output.pdf", SaveFormat.Pdf)`. La biblioteca escribe una página PDF basada en vectores que se escala sin pérdida, lo que la hace ideal para impresión de alta resolución o distribución digital. También puedes ajustar el tamaño de página, los márgenes e incrustar varios códigos de barras en una sola página.
+
+## Cómo estilizar el texto del código de barras en Java?
+`BarCodeText` representa la representación textual mostrada junto a un código de barras, permitiendo la personalización de fuente, tamaño, color y alineación. Usa el objeto `BarCodeText` para establecer `fontFamily`, `fontSize`, `color` y `alignment`. También puedes añadir una leyenda debajo de un código QR habilitando `setShowCodeText(true)` y personalizando las propiedades de `BarCodeText`. Opciones adicionales te permiten controlar la ubicación del texto, el relleno y el sombreado de fondo para una mejor integración visual.
+
+## Cómo manipular imágenes de códigos de barras en Java?
+`BarCodeImage` es la clase que brinda capacidades de manipulación de imágenes a bajo nivel, como escalado, rotación y ajustes de color. Puedes cambiar las propiedades `BarColor` y `BackColor` a cualquier valor `java.awt.Color`, aplicar anti‑aliasing o convertir la imagen a un formato de píxel diferente sin volver a codificar los datos del código de barras. Estas operaciones mantienen el código de barras legible mientras coinciden con el diseño de tu UI.
 
 ## Requisitos previos
-- Java 8 o superior instalado en tu máquina de desarrollo.
-- Maven o Gradle para la gestión de dependencias.
-- Una licencia de Aspose.BarCode para Java (temporal para pruebas, completa para producción).
+- Java 8 o superior instalado en tu máquina de desarrollo.  
+- Maven o Gradle para la gestión de dependencias.  
+- Una licencia de Aspose.BarCode for Java (temporal para pruebas, completa para producción).
 
-## Cómo generar códigos de barras en Java con Aspose.BarCode
-En esta sección recorreremos el flujo de trabajo general para crear códigos de barras en Java, cubriendo todo lo que necesitas saber antes de sumergirte en los tutoriales individuales. Aprenderás por qué Aspose.BarCode es una opción principal para escenarios de **creación de códigos de barras dinámicos**, cómo **renderizar gráficos de códigos de barras listos para imprimir**, y qué configuraciones te brindan el mejor equilibrio entre velocidad y calidad.
+## Mejores prácticas de reconocimiento de códigos de barras en documentos
+Entender **el reconocimiento de códigos de barras en documentos** es esencial cuando tu aplicación necesita leer códigos de barras de PDFs, archivos Word o imágenes escaneadas. Aspose.BarCode proporciona una API unificada que extrae códigos de barras de forma fiable, sin importar el formato de origen.
 
-### Mejores prácticas de reconocimiento de códigos de barras en documentos
-Comprender **el reconocimiento de códigos de barras en documentos** es esencial cuando tu aplicación necesita leer códigos de barras de PDFs, archivos Word o imágenes escaneadas. Aspose.BarCode ofrece una API unificada que extrae códigos de barras de manera fiable, sin importar el formato de origen.
+## Técnicas de manipulación de imágenes de códigos de barras
+Las capacidades de **manipulación de imágenes de códigos de barras** te permiten ajustar tamaño, color, resolución y fondo para que coincidan con los requisitos de UI o impresión. También puedes aplicar rotación, escalado y ajustes de margen sin perder legibilidad.
 
-### Técnicas de manipulación de imágenes de códigos de barras
-Las capacidades de **manipulación de imágenes de códigos de barras** te permiten ajustar el tamaño, color, resolución y fondo para que coincidan con los requisitos de UI o impresión. También puedes aplicar rotación, escalado y ajustes de márgenes sin perder legibilidad.
+## Consejos para estilizar el texto del código de barras
+Con **estilizado de texto de códigos de barras**, puedes añadir leyendas, cambiar familias de fuentes y establecer la alineación del texto para mejorar la experiencia del usuario final. Las opciones de estilo son especialmente útiles para códigos QR que necesitan etiquetas legibles por humanos.
 
-### Consejos para el estilo del texto del código de barras
-Con **el estilo del texto del código de barras**, puedes añadir leyendas, cambiar familias de fuentes y establecer la alineación del texto para mejorar la experiencia del usuario final. Las opciones de estilo son especialmente útiles para códigos QR que necesitan etiquetas legibles por humanos.
-
-### Configura la simbología de códigos de barras de manera eficiente
-Elegir la **simbología de códigos de barras adecuada** (p. ej., QR, Code128, PDF417) garantiza una densidad de datos óptima y compatibilidad con escáneres. Aspose.BarCode te permite cambiar simbologías sobre la marcha según la carga de datos.
+## Configura la simbología de códigos de barras de manera eficiente
+Elegir la **simbología de códigos de barras adecuada** (p. ej., QR, Code128, PDF417) garantiza una densidad de datos óptima y compatibilidad con escáneres. Aspose.BarCode te permite cambiar simbologías al vuelo según la carga útil de datos.
 
 A continuación encontrarás una visión rápida de cada categoría de tutorial. Haz clic en cualquier enlace para profundizar.
 
@@ -115,19 +120,19 @@ Lleva tus aplicaciones Java al siguiente nivel con [Document Barcode Recognition
 
 ## Soporte multilingüe
 
-Sumérgete en el ámbito del soporte multilingüe con nuestro tutorial [Multilingual Support](./multilingual-support/). Desbloquea el poder de reconocer códigos de barras PDF417 en diferentes idiomas. Este tutorial es tu guía para dominar el soporte multilingüe de códigos de barras en Java usando Aspose.BarCode.
+Sumérgete en el ámbito del soporte multilingüe con nuestro tutorial [Multilingual Support](./multilingual-support/). Desbloquea el poder de reconocer códigos PDF417 en diferentes idiomas. Este tutorial es tu guía para dominar el soporte multilingüe de códigos de barras en Java usando Aspose.BarCode.
 
 ## Suma de verificación y validación
 
-Mejora la integridad de los datos en Java con [Checksum and Validation](./checksum-and-validation/). Genera códigos de barras sin esfuerzo, muestra siempre las sumas de verificación y domina la validación de CodaBar y de sumas de verificación generales. Este tutorial proporciona las herramientas que necesitas para garantizar la precisión y fiabilidad de tus datos.
+Mejora la integridad de los datos en Java con [Checksum and Validation](./checksum-and-validation/). Genera códigos de barras sin esfuerzo, muestra siempre sumas de verificación y domina la validación de CodaBar y de sumas de verificación generales. Este tutorial proporciona las herramientas necesarias para asegurar la precisión y fiabilidad de tus datos.
 
 ## Configuración de códigos de barras
 
-Genera códigos de barras personalizados en Java sin esfuerzo con [Barcode Configuration](./barcode-configuration/). Aumenta la eficiencia y la facilidad para los desarrolladores con nuestros tutoriales versátiles. Esta sección está diseñada para ayudarte a adaptar los códigos de barras a tus requisitos específicos, facilitando la codificación.
+Genera fácilmente códigos de barras personalizados en Java con [Barcode Configuration](./barcode-configuration/). Mejora la eficiencia y la facilidad para desarrolladores con nuestros tutoriales versátiles. Esta sección está diseñada para ayudarte a adaptar los códigos de barras a tus requisitos específicos, facilitando la codificación.
 
 ## Texto y estilo
 
-Mejora los visuales de los códigos de barras en Java sin esfuerzo con [Text and Styling](./text-and-styling/). Aprende a añadir leyendas para mejorar la experiencia del usuario y personalizar el texto del código en códigos de barras dinámicos. Este tutorial es tu recurso principal para hacer que tus códigos de barras sean visualmente atractivos y fáciles de usar.
+Mejora los visuales de los códigos de barras en Java sin esfuerzo con [Text and Styling](./text-and-styling/). Aprende a añadir leyendas para mejorar la experiencia del usuario y personalizar el texto del código en códigos de barras dinámicos. Este tutorial es tu recurso principal para hacer tus códigos de barras visualmente atractivos y fáciles de usar.
 
 ## Simbología y formato
 
@@ -145,29 +150,29 @@ Crea e integra códigos de barras en Java sin esfuerzo con [Barcode Rendering Te
 
 Desbloquea el potencial de la generación de códigos de barras en Java con [Advanced Settings and Optimization](./advanced-settings-and-optimization/). Configura tamaños personalizados, optimiza la resolución de imágenes y domina la configuración de códigos de barras para una integración sin problemas. Eleva tus aplicaciones Java sin esfuerzo con estos tutoriales avanzados.
 
-Tanto si eres principiante como desarrollador Java experimentado, estos tutoriales ofrecen una guía completa para aprovechar el poder de Aspose.BarCode para Java. Eleva tus habilidades de programación, desbloquea nuevas posibilidades e integra códigos de barras en tus aplicaciones sin problemas hoy mismo.
+Ya seas principiante o desarrollador Java experimentado, estos tutoriales proporcionan una guía completa para aprovechar el poder de Aspose.BarCode for Java. Eleva tus habilidades de programación, desbloquea nuevas posibilidades e integra códigos de barras en tus aplicaciones sin problemas hoy.
 
 ## Tutoriales de Aspose.BarCode para Java
 ### [Conceptos básicos de códigos de barras](./barcode-basics/)
 ¡Desbloquea el poder de los códigos de barras en tus aplicaciones Java! Sumérgete en los tutoriales de Aspose.BarCode para una integración sin problemas, personalización y reconocimiento. Eleva tus habilidades de programación hoy.
 ### [Reconocimiento de códigos de barras en documentos](./document-barcode-recognition/)
-¡Desbloquea el poder del reconocimiento de códigos de barras en Java con Aspose.BarCode! Aprende a integrar, leer y ordenar códigos de barras de PDFs, documentos Word y conjuntos Unicode sin problemas.
+Desbloquea el poder del reconocimiento de códigos de barras en Java con Aspose.BarCode! Aprende a integrar, leer y ordenar códigos de barras de PDFs, documentos Word y conjuntos Unicode.
 ### [Soporte multilingüe](./multilingual-support/)
-¡Desbloquea el poder del soporte multilingüe con nuestros tutoriales sobre el reconocimiento de códigos de barras PDF417! Sumérgete en la codificación Java con Aspose.BarCode para una integración sin problemas.
+Desbloquea el poder del soporte multilingüe con nuestros tutoriales sobre el reconocimiento de códigos PDF417. Sumérgete en la codificación Java con Aspose.BarCode para una integración sin problemas.
 ### [Suma de verificación y validación](./checksum-and-validation/)
-Mejora la integridad de los datos en Java con Aspose.BarCode. Genera códigos de barras sin esfuerzo, muestra siempre las sumas de verificación y domina la validación de CodaBar y de sumas de verificación generales.
+Mejora la integridad de los datos en Java con Aspose.BarCode. Genera códigos de barras sin esfuerzo, muestra siempre sumas de verificación y domina la validación de CodaBar y sumas de verificación generales.
 ### [Configuración de códigos de barras](./barcode-configuration/)
-Genera códigos de barras personalizados en Java sin esfuerzo con Aspose.BarCode. Aumenta la eficiencia y la facilidad para los desarrolladores con nuestros tutoriales versátiles.
+Genera fácilmente códigos de barras personalizados en Java con Aspose.BarCode. Mejora la eficiencia y la facilidad para desarrolladores con nuestros tutoriales versátiles.
 ### [Texto y estilo](./text-and-styling/)
-Mejora los visuales de los códigos de barras en Java sin esfuerzo con Aspose.BarCode. Aprende a añadir leyendas para mejorar la experiencia del usuario. Personaliza el texto del código en códigos de barras dinámicos.
+Mejora los visuales de los códigos de barras en Java sin esfuerzo con Aspose.BarCode. Aprende a añadir leyendas para mejorar la experiencia del usuario y personalizar el texto del código en códigos de barras dinámicos.
 ### [Simbología y formato](./symbology-and-format/)
-¡Mejora tus aplicaciones Java con los tutoriales de Aspose.BarCode! Domina la especificación de simbología, la obtención y reconocimiento de códigos de barras, y genera y guarda códigos de barras dinámicos sin esfuerzo.
+Domina la especificación de simbología, la obtención y reconocimiento de códigos de barras, y genera y guarda códigos de barras dinámicos sin esfuerzo con Aspose.BarCode.
 ### [Manipulación de imágenes](./image-manipulation/)
 Explora la manipulación de imágenes de códigos de barras en Java con los tutoriales de Aspose.BarCode. Mejora, personaliza y crea códigos de barras visualmente atractivos sin esfuerzo.
 ### [Técnicas de renderizado de códigos de barras](./barcode-rendering-techniques/)
 Crea e integra códigos de barras en Java sin esfuerzo con Aspose.BarCode. Explora tutoriales paso a paso para renderizar códigos de barras a gráficos, imágenes, impresoras y servlets.
 ### [Configuraciones avanzadas y optimización](./advanced-settings-and-optimization/)
-Desbloquea el potencial de la generación de códigos de barras en Java con Aspose.BarCode. Configura tamaños personalizados, optimiza la resolución de imágenes y domina la configuración de códigos de barras para una integración sin problemas. Eleva tus aplicaciones Java sin esfuerzo.
+Desbloquea el potencial de la generación de códigos de barras en Java con Aspose.BarCode. Configura tamaños personalizados, optimiza la resolución de imágenes y domina la configuración de códigos de barras para una integración sin problemas.
 
 ## Preguntas frecuentes
 
@@ -178,24 +183,24 @@ Desbloquea el potencial de la generación de códigos de barras en Java con Aspo
 **A:** PNG, JPEG, BMP, GIF, TIFF y varios formatos vectoriales como SVG y PDF son compatibles.
 
 **Q:** *¿Cómo leo códigos de barras de documentos PDF escaneados?*  
-**A:** Usa la API de **reconocimiento de códigos de barras en documentos** para cargar el PDF, luego llama al `BarCodeReader` para extraer los códigos de barras de cada página.
+**A:** Usa la API de **reconocimiento de códigos de barras en documentos** para cargar el PDF, luego llama a `BarCodeReader` para extraer los códigos de barras de cada página.
 
-**Q:** *¿Es posible cambiar el color de las barras del código de barras y del fondo?*  
+**Q:** *¿Es posible cambiar el color de las barras del código de barras y el fondo?*  
 **A:** Absolutamente. La clase `BarCodeImage` te permite establecer `BarColor` y `BackColor` a cualquier valor `java.awt.Color`.
 
 **Q:** *¿Puedo personalizar el texto de la leyenda que se muestra bajo un código QR?*  
-**A:** Sí, las opciones de **estilo del texto del código de barras** te permiten añadir una leyenda, elegir la fuente, el tamaño y la alineación.
+**A:** Sí, las opciones de **estilizado de texto de códigos de barras** te permiten añadir una leyenda, elegir la fuente, el tamaño y la alineación.
 
-**Última actualización:** 2026-09-18  
-**Probado con:** Aspose.BarCode for Java última versión  
+---
+
+**Última actualización:** 2026-12-07  
+**Probado con:** Aspose.BarCode for Java latest release  
 **Autor:** Aspose
 
 ## Tutoriales relacionados
-
-- [Cómo generar imagen de código de barras en Java con Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
+- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Tamaño de código de barras personalizado Java - Configurar dimensiones exactas con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Cómo generar código de barras Java: Guardar en streams con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
