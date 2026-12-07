@@ -1,23 +1,26 @@
 ---
-date: 2026-08-17
-description: Pelajari cara membaca barcode java dengan cepat menggunakan high performance
-  mode dengan Aspose.BarCode for Java. Fast barcode recognition, tips troubleshooting,
-  dan performance tuning.
+date: 2026-12-07
+description: Pelajari cara membaca barcode Java dengan cepat menggunakan mode kinerja
+  tinggi dengan Aspose.BarCode for Java. Pengakuan barcode cepat, tips pemecahan masalah,
+  dan penyetelan kinerja.
+images:
+- /java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/og-image.png
 keywords:
-- read barcode java
-- fast barcode recognition
-- barcode recognition aspose
-- troubleshoot barcode detection
-lastmod: 2026-08-17
-linktitle: Pemrosesan Gambar Lebih Cepat untuk Barcode Recognition
-og_description: Baca barcode java dengan cepat menggunakan high performance mode Aspose.BarCode.
-  Temukan fast barcode recognition, langkah-langkah setup detail, dan tips troubleshooting
-  untuk pengembang Java.
+- enable high performance mode
+- high performance barcode reader
+- barcode recognition troubleshooting
+- fast barcode recognition java
+- Aspose.BarCode Java
+lastmod: 2026-12-07
+linktitle: Pemrosesan Gambar Lebih Cepat untuk Pengakuan Barcode
+og_description: Aktifkan mode kinerja tinggi untuk membaca barcode dengan cepat di
+  Java menggunakan Aspose.BarCode. Panduan ini menunjukkan cara menyiapkan, penyetelan
+  kinerja, dan tips pemecahan masalah bagi pengembang. (155 karakter)
 og_image_alt: Screenshot of Aspose.BarCode Java high performance reader in an IDE
-og_title: Baca barcode java – high performance barcode reader
+og_title: Aktifkan mode kinerja tinggi untuk membaca barcode di Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-17'
+  dateModified: '2026-12-07'
   description: Learn how to read barcode java quickly using high performance mode
     with Aspose.BarCode for Java. Fast barcode recognition, troubleshooting tips,
     and performance tuning.
@@ -75,8 +78,8 @@ tags:
 - aspose barcode
 - high performance scanning
 - java image processing
-title: 'Baca barcode java: High performance barcode reader untuk pemrosesan gambar
-  lebih cepat'
+- barcode recognition
+title: Aktifkan mode kinerja tinggi untuk membaca barcode dengan cepat di Java
 url: /id/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/
 weight: 18
 ---
@@ -85,29 +88,32 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Baca barcode java: Pembaca barcode berperforma tinggi untuk pemrosesan gambar lebih cepat
+# Aktifkan mode kinerja tinggi untuk membaca kode batang dengan cepat di Java
 
-Dalam aplikasi Java modern, **read barcode java** dengan cepat dan dapat diandalkan adalah kemampuan yang wajib dimiliki, terutama ketika Anda menangani stasiun pemindaian berkapasitas tinggi atau pemrosesan batch koleksi gambar besar. Aspose.BarCode untuk Java menawarkan **high performance barcode reader** yang memungkinkan Anda mengaktifkan mode high‑performance, menyesuaikan pengaturan kualitas, dan menjaga akurasi pengenalan pada puncaknya. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk mengonfigurasi pembaca, menjelaskan mengapa peningkatan kinerja penting, dan menunjukkan cara mengatasi masalah deteksi umum.
+Dalam aplikasi Java modern, **aktifkan mode kinerja tinggi** ketika Anda perlu membaca kode batang dengan cepat dan andal, terutama pada stasiun pemindaian berkapasitas tinggi atau saat memproses batch gambar besar. Aspose.BarCode untuk Java menyediakan **pembaca kode batang kinerja tinggi** yang memungkinkan Anda beralih ke konfigurasi yang dioptimalkan, menyesuaikan pengaturan kualitas, dan menjaga akurasi pengenalan pada puncaknya. Panduan ini akan membawa Anda melalui langkah‑langkah tepat, menjelaskan mengapa peningkatan kecepatan penting, dan menunjukkan cara mengatasi masalah deteksi umum.
 
 ## Jawaban Cepat
-- **Apa arti “high performance barcode reader”?** Itu adalah konfigurasi yang memaksimalkan kecepatan pemindaian dengan mengoptimalkan algoritma pemrosesan gambar.  
-- **Simbol barcode mana yang digunakan dalam contoh?** DataMatrix (sejenis barcode 2‑D).  
-- **Bagaimana cara mengaktifkan mode high‑performance?** Panggil `reader.setQualitySettings(QualitySettings.getHighPerformance())`.  
+- **Apa arti “high performance barcode reader”?** Ini adalah konfigurasi yang memaksimalkan kecepatan pemindaian dengan mengoptimalkan algoritma pemrosesan gambar.  
+- **Simbol kode batang mana yang digunakan dalam contoh?** DataMatrix (sejenis kode batang 2‑D).  
+- **Bagaimana cara mengaktifkan mode kinerja tinggi?** Panggil `reader.setQualitySettings(QualitySettings.getHighPerformance())`.  
 - **Apakah saya memerlukan lisensi untuk produksi?** Ya, lisensi komersial diperlukan untuk penggunaan non‑trial.  
-- **Versi Java apa yang didukung?** Java 8 atau yang lebih tinggi didukung sepenuhnya.
+- **Versi Java apa yang didukung?** Java 8 atau lebih tinggi didukung sepenuhnya.
 
-## Apa itu pembaca barcode berperforma tinggi?
-Pembaca barcode berperforma tinggi adalah instance mesin Aspose.BarCode yang disetel khusus yang mengurangi beban pemrosesan, menerapkan pra‑pemrosesan gambar yang agresif, dan mempercepat loop dekode. Ini ideal untuk skenario seperti stasiun pemindaian berkapasitas tinggi, aplikasi seluler, atau pemrosesan batch kumpulan gambar besar.
+## Apa itu pembaca kode batang kinerja tinggi?
+Pembaca kode batang kinerja tinggi adalah instance yang disetel khusus dari mesin Aspose.BarCode yang mengurangi beban pemrosesan, menerapkan pra‑pemrosesan gambar agresif, dan mempercepat loop dekode. Ini ideal untuk skenario seperti stasiun pemindaian berkapasitas tinggi, aplikasi seluler, atau pemrosesan batch set gambar besar.
 
-## Mengapa menggunakan mode high‑performance Aspose.BarCode?
-Muat gambar barcode Anda dengan `BarCodeReader` dan aktifkan preset high‑performance, dan Anda akan melihat **2‑3× decoding lebih cepat** sambil mempertahankan akurasi deteksi. Mesin ini dapat menangani **ribuan gambar per menit** pada perangkat keras yang sederhana, dan secara otomatis menerapkan median smoothing serta optimasi lainnya untuk menjaga tingkat kesalahan tetap rendah. Anda tetap memiliki kontrol penuh untuk menyesuaikan pengaturan kualitas individual bagi gambar kasus khusus.
+## Mengapa menggunakan mode kinerja tinggi Aspose.BarCode?
+Saat Anda memuat gambar dengan `BarCodeReader` dan mengaktifkan preset kinerja tinggi, biasanya Anda mencapai **2‑3× lebih cepat dalam dekode** sambil mempertahankan akurasi deteksi. Mesin dapat menangani **ribuan gambar per menit** pada perangkat keras sederhana, dan secara otomatis menerapkan median smoothing serta optimasi lain untuk menjaga tingkat kesalahan tetap rendah. Anda tetap memiliki kontrol penuh untuk menyesuaikan pengaturan kualitas individual bagi gambar dengan kasus khusus.
 
 ## Prasyarat
-- **Java development environment:** JDK 8 atau yang lebih baru, IDE pilihan Anda (IntelliJ, Eclipse, dll.).  
-- **Aspose.BarCode for Java:** Unduh JAR terbaru dari [Aspose.BarCode download page](https://releases.aspose.com/barcode/java/).  
+- **Lingkungan pengembangan Java:** JDK 8 atau lebih baru, IDE pilihan Anda (IntelliJ, Eclipse, dll.).  
+- **Aspose.BarCode untuk Java:** Unduh JAR terbaru dari [Aspose.BarCode download page](https://releases.aspose.com/barcode/java/).  
 
 ## Impor namespace
-Kelas‑kelas berikut diperlukan untuk contoh. `BarCodeReader`, `QualitySettings`, dan `DecodeType` berada di paket `com.aspose.barcode`.
+Kelas‑kelas berikut diperlukan untuk contoh.  
+`BarCodeReader`, `QualitySettings`, dan `DecodeType` berada dalam paket `com.aspose.barcode`.  
+BarCodeReader adalah kelas inti yang membaca dan mendekode kode batang dari gambar.  
+QualitySettings menyediakan preset kinerja yang telah ditentukan sebelumnya untuk mesin kode batang.  
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -115,17 +121,17 @@ import com.aspose.barcode.barcoderecognition.BarCodeResult;
 import com.aspose.barcode.barcoderecognition.QualitySettings;
 ```
 
-## Panduan langkah‑demi‑langkah untuk read barcode java dengan high performance
+## Panduan langkah‑demi‑langkah untuk membaca kode batang java dengan kinerja tinggi
 
 ### Langkah 1: Atur direktori sumber daya
-Tentukan folder yang berisi gambar contoh Anda. Menggunakan jalur absolut menghindari kebingungan ketika aplikasi dijalankan dari direktori kerja yang berbeda.
+Tentukan folder yang berisi gambar contoh Anda. Menggunakan path absolut menghindari kebingungan ketika aplikasi dijalankan dari direktori kerja yang berbeda.
 
 ```java
 // The path to the resource directory.
 String dataDir = Utils.getDataDir(FasterImageProcessingForBarcodeRecognition.class) + "BarcodeReader/advanced_features/";
 ```
 
-### Langkah 2: Pilih gambar yang berisi barcode
+### Langkah 2: Pilih gambar yang berisi kode batang
 Arahkan pembaca ke gambar yang ingin Anda dekode. Dalam contoh ini kami menggunakan gambar DataMatrix karena menunjukkan kemampuan dekode 2‑D.
 
 ```java
@@ -134,15 +140,15 @@ String imageFilePath = dataDir + "datamatrix.bmp";
 ```
 
 ### Langkah 3: Buat instance BarCodeReader
-`BarCodeReader` adalah kelas inti Aspose.BarCode yang mewakili pemindai barcode. Ia memuat gambar, memilih simbol, dan menyiapkan pipeline dekode.
+`BarCodeReader` adalah kelas inti Aspose.BarCode yang mewakili pemindai kode batang. Ia memuat gambar, memilih simbol, dan menyiapkan pipeline dekode.
 
 ```java
 // Create an instance of BarCodeReader and set image and symbology type to recognize
 BarCodeReader reader = new BarCodeReader(imageFilePath, DecodeType.DATA_MATRIX);
 ```
 
-### Langkah 4: Aktifkan mode high performance
-Memanggil `reader.setQualitySettings(QualitySettings.getHighPerformance())` mengalihkan mesin ke konfigurasi teroptimasi yang mengurangi siklus CPU dan penggunaan memori.
+### Langkah 4: Aktifkan mode kinerja tinggi
+Memanggil `reader.setQualitySettings(QualitySettings.getHighPerformance())` beralih ke konfigurasi yang dioptimalkan yang mengurangi siklus CPU dan penggunaan memori.
 
 ```java
 // Set high performance mode
@@ -158,8 +164,8 @@ reader.getQualitySettings().setAllowMedianSmoothing(true);
 reader.getQualitySettings().setMedianSmoothingWindowSize(4);
 ```
 
-### Langkah 6: Kenali barcode dari gambar
-Jalankan pembaca dan keluarkan informasi yang telah didekode. Ini menyelesaikan proses **read barcode java** dan mengembalikan teks barcode, tipe, serta skor kepercayaan.
+### Langkah 6: Kenali kode batang dari gambar
+Jalankan pembaca dan keluarkan informasi yang telah didekode. Ini menyelesaikan proses **read barcode java** dan mengembalikan teks kode batang, tipe, serta skor kepercayaan.
 
 ```java
 // Try to recognize the barcode from the image
@@ -169,49 +175,48 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-Dengan mengikuti langkah‑langkah ini, Anda kini memiliki **high performance barcode reader** yang dapat memproses gambar dengan cepat dan dapat diandalkan.
+Dengan mengikuti langkah‑langkah ini Anda kini memiliki **pembaca kode batang kinerja tinggi** yang dapat memproses gambar dengan cepat dan andal.
 
 ## Kasus penggunaan umum
 - **Sistem checkout ritel** di mana ribuan item dipindai per jam.  
 - **Aplikasi inventaris gudang** yang berjalan di perangkat Android dan memerlukan umpan balik instan.  
-- **Pipeline pemrosesan batch** yang mendekode barcode dari dokumen atau PDF yang dipindai.  
-- **Otomasi industri** di mana kamera konveyor menangkap barcode dengan kecepatan tinggi.
+- **Pipeline pemrosesan batch** yang mendekode kode batang dari dokumen atau PDF yang dipindai.  
+- **Otomasi industri** di mana kamera konveyor menangkap kode batang dengan kecepatan tinggi.
 
 ## Masalah umum dan solusi
-- **Tidak ada barcode terdeteksi:** Verifikasi bahwa jalur gambar benar dan barcode tidak diputar lebih dari 45°. Pertimbangkan meningkatkan `MedianSmoothingWindowSize`.  
-- **Kinerja lambat meskipun mode high‑performance diaktifkan:** Pastikan Anda menggunakan JAR Aspose.BarCode terbaru; versi lama mungkin tidak memiliki peningkatan kinerja.  
-- **Simbol tidak didukung:** Periksa bahwa `DecodeType` yang Anda berikan cocok dengan barcode dalam gambar. Aspose.BarCode mendukung **lebih dari 50 simbol**, termasuk Code128, QR Code, DataMatrix, dan banyak lagi.  
-- **Kesalahan terkait lisensi:** Jika Anda melihat pengecualian lisensi, pastikan lisensi komersial yang valid diterapkan—ini merupakan bagian dari praktik terbaik **lisensi pembaca barcode**.
+- **Tidak ada kode batang terdeteksi:** Verifikasi bahwa path gambar benar dan kode batang tidak diputar lebih dari 45°. Pertimbangkan meningkatkan `MedianSmoothingWindowSize`.  
+- **Performa lambat meskipun mode kinerja tinggi diaktifkan:** Pastikan Anda menggunakan JAR Aspose.BarCode terbaru; versi lama mungkin tidak memiliki perbaikan kinerja.  
+- **Simbol tidak didukung:** Periksa bahwa `DecodeType` yang Anda berikan cocok dengan kode batang dalam gambar. Aspose.BarCode mendukung **50+ symbologies**, termasuk Code128, QR Code, DataMatrix, dan banyak lagi.  
+- **Kesalahan terkait lisensi:** Jika Anda melihat pengecualian lisensi, pastikan lisensi komersial yang valid diterapkan—ini merupakan bagian dari praktik terbaik **barcode reader licensing**.
 
 ## Pertanyaan yang sering diajukan
 
-**Q: Apakah Aspose.BarCode kompatibel dengan berbagai simbol barcode?**  
+**Q: Apakah Aspose.BarCode kompatibel dengan berbagai simbol kode batang?**  
 A: Ya, ia mendukung berbagai simbol 1‑D dan 2‑D, termasuk Code128, QR Code, DataMatrix, dan banyak lagi.
 
-**Q: Bisakah saya menggunakan Aspose.BarCode untuk pembuatan dan pengenalan barcode?**  
-A: Tentu saja. Perpustakaan ini menyediakan API lengkap untuk membuat dan membaca barcode dalam aplikasi Java.
+**Q: Bisakah saya menggunakan Aspose.BarCode untuk pembuatan dan pengenalan kode batang?**  
+A: Tentu saja. Perpustakaan ini menyediakan API lengkap untuk membuat dan membaca kode batang dalam aplikasi Java.
 
 **Q: Apakah ada opsi lisensi yang tersedia untuk Aspose.BarCode?**  
 A: Ya, Anda dapat menjelajahi berbagai rencana lisensi di [Aspose.BarCode purchase page](https://purchase.aspose.com/buy).
 
 **Q: Apakah ada versi percobaan gratis Aspose.BarCode untuk Java?**  
-A: Ya, versi percobaan yang berfungsi penuh dapat diunduh dari [Aspose releases page](https://releases.aspose.com/).
+A: Ya, versi percobaan penuh dapat diunduh dari [Aspose releases page](https://releases.aspose.com/).
 
 **Q: Bagaimana saya dapat mendapatkan dukungan atau bergabung dengan komunitas?**  
-A: Kunjungi forum resmi [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) untuk bantuan, contoh, dan diskusi komunitas.
+A: Kunjungi [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) resmi untuk bantuan, contoh, dan diskusi komunitas.
 
 ---
 
-**Terakhir Diperbarui:** 2026-08-17  
+**Terakhir Diperbarui:** 2026-12-07  
 **Diuji Dengan:** Aspose.BarCode 24.12 untuk Java  
 **Penulis:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
-- [Baca Barcode dari Gambar – Menguasai Ekstraksi Wilayah Barcode di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-- [Aspose.Barcode Java – Mendapatkan Kualitas Pengakuan Barcode dalam Persen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-- [Buat Barcode Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
+- [Baca Kode Batang dari Gambar – Menguasai Ekstraksi Wilayah Kode Batang di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.Barcode Java – Mendapatkan Kualitas Pengenalan Kode Batang dalam Persen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
+- [Buat Kode Batang Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

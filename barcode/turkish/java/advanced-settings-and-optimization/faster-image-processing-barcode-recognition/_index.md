@@ -1,23 +1,26 @@
 ---
-date: 2026-08-17
-description: Aspose.BarCode for Java ile high performance mode kullanarak read barcode
-  java'ı hızlı bir şekilde nasıl okuyacağınızı öğrenin. Hızlı barkod tanıma, sorun
-  giderme ipuçları ve performans ayarı.
+date: 2026-12-07
+description: Java için Aspose.BarCode ile high performance mode kullanarak barcode'ı
+  hızlı bir şekilde okumayı öğrenin. Fast barcode recognition, troubleshooting tips
+  ve performance tuning.
+images:
+- /java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/og-image.png
 keywords:
-- read barcode java
-- fast barcode recognition
-- barcode recognition aspose
-- troubleshoot barcode detection
-lastmod: 2026-08-17
-linktitle: Barcode Tanıma için Daha Hızlı Görüntü İşleme
-og_description: Aspose.BarCode'in high performance mode'u ile read barcode java'ı
-  hızlı bir şekilde okuyun. Hızlı barkod tanıma, ayrıntılı kurulum adımları ve Java
-  geliştiricileri için sorun giderme ipuçlarını keşfedin.
+- enable high performance mode
+- high performance barcode reader
+- barcode recognition troubleshooting
+- fast barcode recognition java
+- Aspose.BarCode Java
+lastmod: 2026-12-07
+linktitle: Barcode Recognition için Daha Hızlı Görüntü İşleme
+og_description: Aspose.BarCode ile Java'da barcode'ları hızlı bir şekilde okumak için
+  high performance mode'u etkinleştirin. Bu kılavuz, kurulum, performance tuning ve
+  troubleshooting tips'i geliştiriciler için gösterir. (155 characters)
 og_image_alt: Screenshot of Aspose.BarCode Java high performance reader in an IDE
-og_title: Read barcode java – yüksek performanslı barkod okuyucu
+og_title: Java'da barcode okuma için high performance mode'u etkinleştirin
 schemas:
 - author: Aspose
-  dateModified: '2026-08-17'
+  dateModified: '2026-12-07'
   description: Learn how to read barcode java quickly using high performance mode
     with Aspose.BarCode for Java. Fast barcode recognition, troubleshooting tips,
     and performance tuning.
@@ -75,8 +78,9 @@ tags:
 - aspose barcode
 - high performance scanning
 - java image processing
-title: 'Read barcode java: Daha hızlı görüntü işleme için yüksek performanslı barkod
-  okuyucu'
+- barcode recognition
+title: Java'da barcode'ları hızlı bir şekilde okumak için high performance mode'u
+  etkinleştirin
 url: /tr/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/
 weight: 18
 ---
@@ -85,30 +89,32 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Barkod Java Okuma: Daha Hızlı Görüntü İşleme İçin Yüksek Performanslı Barkod Okuyucu
+# Java'da barkodları hızlıca okumak için yüksek performans modunu etkinleştirin
 
-Modern Java uygulamalarında, **read barcode java** hızlı ve güvenilir bir şekilde gerçekleştirmek zorunlu bir yetenektir, özellikle yüksek verimli tarama istasyonlarıyla veya büyük görüntü koleksiyonlarını toplu işleyerek çalışıyorsanız. Aspose.BarCode for Java, **yüksek performanslı barkod okuyucu** sunar; bu sayede yüksek performans modunu etkinleştirebilir, kalite ayarlarını ince ayar yapabilir ve tanıma doğruluğunu en üst seviyede tutabilirsiniz. Bu kılavuzda okuyucuyu yapılandırmak için tam adımları gösterecek, performans artışının neden önemli olduğunu açıklayacak ve yaygın algılama sorunlarını nasıl gidereceğinizi göstereceğiz.
+Modern Java uygulamalarında, özellikle yüksek verimli tarama istasyonlarında veya büyük görüntü topluluklarını işlerken barkodları hızlı ve güvenilir bir şekilde okumak gerektiğinde **yüksek performans modunu etkinleştirin**. Aspose.BarCode for Java, **yüksek performanslı barkod okuyucu** sağlayarak optimize edilmiş bir yapılandırmaya geçmenizi, kalite ayarlarını ince ayar yapmanızı ve tanıma doğruluğunu en üst seviyede tutmanızı sağlar. Bu kılavuz, tam adımları gösterir, hız artışının neden önemli olduğunu açıklar ve yaygın algılama sorunlarını nasıl giderileceğini gösterir.
 
-## Hızlı Yanıtlar
-- **“yüksek performanslı barkod okuyucu” ne anlama geliyor?** Tarama hızını en üst düzeye çıkarmak için görüntü işleme algoritmalarını optimize eden bir yapılandırmadır.  
+## Hızlı yanıtlar
+- **“yüksek performanslı barkod okuyucu” ne anlama geliyor?** Bu, görüntü‑işleme algoritmalarını optimize ederek tarama hızını maksimize eden bir yapılandırmadır.  
 - **Örnekte hangi barkod sembolü kullanılıyor?** DataMatrix (2‑D barkod türü).  
-- **Yüksek performans modunu nasıl etkinleştiririm?** `reader.setQualitySettings(QualitySettings.getHighPerformance())` metodunu çağırın.  
+- **Yüksek‑performans modunu nasıl etkinleştiririm?** `reader.setQualitySettings(QualitySettings.getHighPerformance())` çağrısını yapın.  
 - **Üretim için lisansa ihtiyacım var mı?** Evet, deneme dışı kullanım için ticari bir lisans gereklidir.  
 - **Hangi Java sürümü destekleniyor?** Java 8 ve üzeri tam olarak desteklenir.
 
-## Yüksek Performanslı Barkod Okuyucu Nedir?
-Yüksek performanslı bir barkod okuyucu, Aspose.BarCode motorunun özel olarak ayarlanmış bir örneğidir; işlem yükünü azaltır, agresif görüntü ön‑işleme uygular ve çözümleme döngüsünü hızlandırır. Bu, yüksek verimli tarama istasyonları, mobil uygulamalar veya büyük görüntü setlerinin toplu işlenmesi gibi senaryolar için idealdir.
+## Yüksek performanslı barkod okuyucu nedir?
+Yüksek performanslı barkod okuyucu, Aspose.BarCode motorunun işlem yükünü azaltan, agresif görüntü‑ön‑işleme uygulayan ve kod çözme döngüsünü hızlandıran özel olarak ayarlanmış bir örneğidir. Bu, yüksek verimli tarama istasyonları, mobil uygulamalar veya büyük görüntü setlerinin toplu işlenmesi gibi senaryolar için idealdir.
 
-## Neden Aspose.BarCode’ın yüksek performans modunu kullanmalısınız?
-`BarCodeReader` ile barkod görüntülerinizi yükleyin ve yüksek performans ön ayarını etkinleştirin; böylece **2‑3 kat daha hızlı kod çözme** elde ederken algılama doğruluğunu korursunuz. Motor, mütevazı donanımda **dakikada binlerce görüntü** işleyebilir ve hata oranlarını düşük tutmak için otomatik olarak medyan yumuşatma ve diğer iyileştirmeleri uygular. Kenar durumundaki görüntüler için bireysel kalite ayarlarını ince ayar yapma konusunda tam kontrol sizde kalır.
+## Aspose.BarCode’in yüksek‑performans modunu neden kullanmalıyım?
+`BarCodeReader` ile görüntüleri yükleyip yüksek‑performans ön ayarını etkinleştirdiğinizde, genellikle **2‑3 kat daha hızlı kod çözme** elde ederken algılama doğruluğunu korursunuz. Motor, mütevazı donanımda **dakikada binlerce görüntü** işleyebilir ve hata oranını düşük tutmak için otomatik olarak medyan yumuşatma ve diğer iyileştirmeleri uygular. Kenar‑durum görüntüleri için bireysel kalite ayarlarını ince ayar yapma kontrolünü de tamamen elinizde tutarsınız.
 
 ## Önkoşullar
-- **Java geliştirme ortamı:** JDK 8 veya daha yeni, tercih ettiğiniz IDE (IntelliJ, Eclipse, vb.).  
-- **Aspose.BarCode for Java:** En son JAR'ı [Aspose.BarCode indirme sayfasından](https://releases.aspose.com/barcode/java/) indirin.  
+- **Java geliştirme ortamı:** JDK 8 ve üzeri, tercih ettiğiniz IDE (IntelliJ, Eclipse vb.).  
+- **Aspose.BarCode for Java:** En son JAR dosyasını [Aspose.BarCode indirme sayfasından](https://releases.aspose.com/barcode/java/) indirin.  
 
-## Ad alanlarını içe aktar
+## İsim alanlarını içe aktarın
 Örnek için aşağıdaki sınıflar gereklidir.  
-`BarCodeReader`, `QualitySettings` ve `DecodeType` `com.aspose.barcode` paketinde bulunur.
+`BarCodeReader`, `QualitySettings` ve `DecodeType` sınıfları `com.aspose.barcode` paketinde bulunur.  
+BarCodeReader, görüntülerden barkodları okuyan ve çözen temel sınıftır.  
+QualitySettings, barkod motoru için ön tanımlı performans ön ayarlarını sağlar.  
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -116,18 +122,18 @@ import com.aspose.barcode.barcoderecognition.BarCodeResult;
 import com.aspose.barcode.barcoderecognition.QualitySettings;
 ```
 
-## Yüksek Performanslı Barkod Java Okuma İçin Adım Adım Kılavuz
+## Yüksek performanslı Java barkod okuma adım‑adım kılavuzu
 
 ### Adım 1: Kaynak dizinini ayarla
-Örnek görüntülerinizi içeren klasörü tanımlayın. Mutlak bir yol kullanmak, uygulama farklı çalışma dizinlerinden başlatıldığında karışıklığı önler.
+Örnek görüntülerin bulunduğu klasörü tanımlayın. Mutlak bir yol kullanmak, uygulama farklı çalışma dizinlerinden başlatıldığında karışıklığı önler.
 
 ```java
 // The path to the resource directory.
 String dataDir = Utils.getDataDir(FasterImageProcessingForBarcodeRecognition.class) + "BarcodeReader/advanced_features/";
 ```
 
-### Adım 2: Barkodu içeren resmi seç
-Okuyucuyu çözmek istediğiniz görüntüye yönlendirin. Bu örnekte 2‑D çözümleme yeteneklerini gösterdiği için bir DataMatrix görüntüsü kullanıyoruz.
+### Adım 2: Barkodu içeren görüntüyü seç
+Okuyucuyu çözmek istediğiniz görüntüye yönlendirin. Bu örnekte, 2‑D çözüm yeteneklerini gösterdiği için bir DataMatrix görüntüsü kullanıyoruz.
 
 ```java
 // Read code39 barcode from image
@@ -135,7 +141,7 @@ String imageFilePath = dataDir + "datamatrix.bmp";
 ```
 
 ### Adım 3: BarCodeReader örneği oluştur
-`BarCodeReader`, Aspose.BarCode’ın barkod tarayıcısını temsil eden temel sınıftır. Görüntüyü yükler, sembolojiyi seçer ve kod çözme hattını hazırlar.
+`BarCodeReader`, Aspose.BarCode’in barkod tarayıcısını temsil eden çekirdek sınıftır. Görüntüyü yükler, sembol tipini seçer ve kod çözme hattını hazırlar.
 
 ```java
 // Create an instance of BarCodeReader and set image and symbology type to recognize
@@ -143,15 +149,15 @@ BarCodeReader reader = new BarCodeReader(imageFilePath, DecodeType.DATA_MATRIX);
 ```
 
 ### Adım 4: Yüksek performans modunu etkinleştir
-`reader.setQualitySettings(QualitySettings.getHighPerformance())` çağrısı, motoru CPU döngülerini ve bellek kullanımını azaltan optimize edilmiş yapılandırmaya geçirir.
+`reader.setQualitySettings(QualitySettings.getHighPerformance())` çağrısı, CPU döngülerini ve bellek kullanımını azaltan optimize edilmiş yapılandırmaya geçiş yapar.
 
 ```java
 // Set high performance mode
 reader.setQualitySettings(QualitySettings.getHighPerformance());
 ```
 
-### Adım 5: Ayrı seçenekleri ince ayar yap (isteğe bağlı)
-Görüntü özelliklerinize uygun olarak hâlâ bireysel kalite ayarlarını ayarlayabilirsiniz. Medyan yumuşatmayı etkinleştirmek genellikle gürültülü görüntülerde sonuçları iyileştirir ve `MedianSmoothingWindowSize` değerini artırmak, ağır bozulmuş taramalarda yardımcı olabilir.
+### Adım 5: Ayrı ayrı seçenekleri ince ayar yap (isteğe bağlı)
+Görüntü özelliklerinize göre bireysel kalite ayarlarını hâlâ ayarlayabilirsiniz. Medyan yumuşatma, gürültülü görüntülerde sonuçları sık sık iyileştirir; `MedianSmoothingWindowSize` değerini artırmak, ciddi bozulmuş taramalarda yardımcı olabilir.
 
 ```java
 // Set separate options
@@ -159,8 +165,8 @@ reader.getQualitySettings().setAllowMedianSmoothing(true);
 reader.getQualitySettings().setMedianSmoothingWindowSize(4);
 ```
 
-### Adım 6: Barkodu görüntüden tanı
-Okuyucuyu çalıştırın ve çözülen bilgileri çıktıya verin. Bu, **read barcode java** sürecini tamamlar ve barkod metnini, tipini ve güven skorunu döndürür.
+### Adım 6: Görüntüden barkodu tanı
+Okuyucuyu çalıştırın ve çözülen bilgileri çıktıya verin. Bu, **Java barkod okuma** sürecini tamamlar ve barkod metnini, tipini ve güven skorunu döndürür.
 
 ```java
 // Try to recognize the barcode from the image
@@ -170,49 +176,48 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-Bu adımları izleyerek artık görüntüleri hızlı ve güvenilir bir şekilde işleyebilen bir **yüksek performanslı barkod okuyucu** elde ettiniz.
+Bu adımları izleyerek artık **yüksek performanslı barkod okuyucu**ya sahipsiniz; görüntüleri hızlı ve güvenilir bir şekilde işleyebilir.
 
-## Yaygın Kullanım Durumları
-- **Perakende ödeme sistemleri**, saat başı binlerce ürün taranır.  
-- **Depo envanter uygulamaları**, Android cihazlarda anlık geri bildirim gerektiren.  
-- **Toplu işleme hatları**, taranmış belgeler veya PDF'lerden barkodları çözer.  
-- **Endüstriyel otomasyon**, konveyör bant kameraları yüksek hızda barkod yakalar.  
+## Yaygın kullanım senaryoları
+- **Perakende ödeme sistemleri** – saat başı binlerce ürün taranır.  
+- **Depo envanter uygulamaları** – Android cihazlarda anlık geri bildirim gerekir.  
+- **Toplu işleme hatları** – Taranan belgelerden veya PDF’lerden barkodları çözer.  
+- **Endüstriyel otomasyon** – Konveyör bant kamerası yüksek hızda barkod yakalar.
 
-## Yaygın Sorunlar ve Çözümler
-- **Barkod algılanmadı:** Görüntü yolunun doğru olduğundan ve barkodun 45°'den fazla döndürülmediğinden emin olun. `MedianSmoothingWindowSize` değerini artırmayı düşünün.  
-- **Yüksek performans moduna rağmen yavaş performans:** En son Aspose.BarCode JAR'ını kullandığınızdan emin olun; eski sürümler performans iyileştirmelerine sahip olmayabilir.  
-- **Desteklenmeyen semboloji:** `DecodeType`'ın görüntüdeki barkodla eşleştiğini kontrol edin. Aspose.BarCode **50+ semboloji** destekler, örneğin Code128, QR Code, DataMatrix ve daha fazlası.  
-- **Lisansla ilgili hatalar:** Lisans istisnası görürseniz, geçerli bir ticari lisansın uygulandığından emin olun—bu, **barkod okuyucu lisanslama** en iyi uygulamalarının bir parçasıdır.  
+## Yaygın sorunlar ve çözümler
+- **Barkod algılanmadı:** Görüntü yolunun doğru olduğundan ve barkodun 45°’ten fazla döndürülmediğinden emin olun. `MedianSmoothingWindowSize` değerini artırmayı düşünün.  
+- **Yüksek‑performans moduna rağmen yavaş performans:** En son Aspose.BarCode JAR dosyasını kullandığınızdan emin olun; eski sürümler performans iyileştirmelerinden yoksun olabilir.  
+- **Desteklenmeyen sembol:** `DecodeType` parametresinin görüntüdeki barkodla eşleştiğini kontrol edin. Aspose.BarCode **50+ sembol** destekler; Code128, QR Code, DataMatrix vb. dahildir.  
+- **Lisansla ilgili hatalar:** Lisans istisnası alıyorsanız, geçerli bir ticari lisansın uygulandığından emin olun – bu, **barkod okuyucu lisanslama** en iyi uygulamalarının bir parçasıdır.
 
-## Sık Sorulan Sorular
+## Sıkça sorulan sorular
 
 **S: Aspose.BarCode farklı barkod sembollerine uyumlu mu?**  
-C: Evet, Code128, QR Code, DataMatrix ve daha fazlasını içeren geniş bir 1‑D ve 2‑D semboloji yelpazesini destekler.
+C: Evet, Code128, QR Code, DataMatrix ve daha fazlası dahil olmak üzere geniş bir 1‑D ve 2‑D sembol yelpazesini destekler.
 
-**S: Aspose.BarCode'u hem barkod üretimi hem de tanıma için kullanabilir miyim?**  
-C: Kesinlikle. Kütüphane, Java uygulamalarında barkod oluşturmak ve okumak için tam özellikli API'ler sunar.
+**S: Aspose.BarCode’i hem barkod üretimi hem de tanıma için kullanabilir miyim?**  
+C: Kesinlikle. Kütüphane, Java uygulamalarında barkod oluşturma ve okuma için tam özellikli API’ler sunar.
 
 **S: Aspose.BarCode için lisans seçenekleri mevcut mu?**  
 C: Evet, çeşitli lisans planlarını [Aspose.BarCode satın alma sayfasında](https://purchase.aspose.com/buy) inceleyebilirsiniz.
 
 **S: Aspose.BarCode for Java için ücretsiz deneme sürümü var mı?**  
-C: Evet, tam işlevsel bir deneme sürümü [Aspose releases sayfasından](https://releases.aspose.com/) indirilebilir.
+C: Evet, tam işlevsel bir deneme sürümünü [Aspose sürüm indirme sayfasından](https://releases.aspose.com/) indirebilirsiniz.
 
-**S: Destek nasıl alabilirim veya topluluğa nasıl katılabilirim?**  
+**S: Destek alabilir veya topluluğa katılabilir miyim?**  
 C: Yardım, örnekler ve topluluk tartışmaları için resmi [Aspose.BarCode forumunu](https://forum.aspose.com/c/barcode/13) ziyaret edin.
 
 ---
 
-**Son Güncelleme:** 2026-08-17  
-**Test Edilen:** Aspose.BarCode 24.12 for Java  
+**Son Güncelleme:** 2026-12-07  
+**Test Edilen Versiyon:** Aspose.BarCode 24.12 for Java  
 **Yazar:** Aspose
 
-## İlgili Eğitimler
+## İlgili öğreticiler
 
-- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Ustalığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Görüntüden Barkod Oku – Java’da Aspose.BarCode ile Barkod Bölgesi Çıkarma Sanatı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Alma](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-- [Barkod Oluşturma Java – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
+- [Barkod Oluştur Java – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
