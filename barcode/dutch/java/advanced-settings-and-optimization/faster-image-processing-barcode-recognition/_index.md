@@ -1,23 +1,26 @@
 ---
-date: 2026-08-17
-description: Leer hoe u barcode java snel kunt lezen met high performance mode van
-  Aspose.BarCode for Java. Snelle barcodeherkenning, tips voor probleemoplossing en
-  performance tuning.
+date: 2026-12-07
+description: Leer hoe u barcode in Java snel kunt lezen met behulp van high performance
+  mode en Aspose.BarCode for Java. Snelle barcodeherkenning, tips voor probleemoplossing
+  en prestatie-afstemming.
+images:
+- /java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/og-image.png
 keywords:
-- read barcode java
-- fast barcode recognition
-- barcode recognition aspose
-- troubleshoot barcode detection
-lastmod: 2026-08-17
-linktitle: Snellere beeldverwerking voor barcodeherkenning
-og_description: Lees barcode java snel met de high performance mode van Aspose.BarCode.
-  Ontdek snelle barcodeherkenning, gedetailleerde installatie‑stappen en tips voor
-  probleemoplossing voor Java‑ontwikkelaars.
+- enable high performance mode
+- high performance barcode reader
+- barcode recognition troubleshooting
+- fast barcode recognition java
+- Aspose.BarCode Java
+lastmod: 2026-12-07
+linktitle: Snellere beeldverwerking voor Barcode Recognition
+og_description: Schakel high performance mode in om barcodes snel te lezen in Java
+  met Aspose.BarCode. Deze gids toont installatie, prestatie-afstemming en tips voor
+  probleemoplossing voor ontwikkelaars. (155 tekens)
 og_image_alt: Screenshot of Aspose.BarCode Java high performance reader in an IDE
-og_title: Barcode lezen in Java – hoogpresterende barcodelezer
+og_title: Schakel high performance mode in voor barcode lezen in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-17'
+  dateModified: '2026-12-07'
   description: Learn how to read barcode java quickly using high performance mode
     with Aspose.BarCode for Java. Fast barcode recognition, troubleshooting tips,
     and performance tuning.
@@ -75,7 +78,8 @@ tags:
 - aspose barcode
 - high performance scanning
 - java image processing
-title: 'Barcode lezen in Java: Hoogpresterende barcodelezer voor snellere beeldverwerking'
+- barcode recognition
+title: Schakel high performance mode in om barcodes snel te lezen in Java
 url: /nl/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/
 weight: 18
 ---
@@ -84,30 +88,32 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Lees barcode java: High performance barcode reader voor snellere beeldverwerking
+# Schakel de high performance-modus in om barcodes snel te lezen in Java
 
-In moderne Java‑toepassingen is **read barcode java** snel en betrouwbaar een onmisbare mogelijkheid, vooral wanneer u high‑throughput scansystemen of batch‑verwerking van grote beeldcollecties beheert. Aspose.BarCode for Java biedt een **high performance barcode reader** waarmee u high‑performance‑modus kunt inschakelen, kwaliteitsinstellingen fijn kunt afstemmen en de herkenningsnauwkeurigheid op het hoogste niveau houdt. In deze gids lopen we de exacte stappen door om de lezer te configureren, leggen we uit waarom de prestatieverbetering belangrijk is, en laten we zien hoe u veelvoorkomende detectieproblemen kunt oplossen.
+In moderne Java‑toepassingen **schakel high performance-modus in** wanneer je barcodes snel en betrouwbaar moet lezen, vooral op high‑throughput‑scanstations of bij het verwerken van grote batches afbeeldingen. Aspose.BarCode for Java levert een **high performance barcode-lezer** die je in staat stelt over te schakelen naar een geoptimaliseerde configuratie, kwaliteitsinstellingen fijn af te stellen en de herkenningsnauwkeurigheid op het hoogste niveau te houden. Deze gids leidt je stap voor stap door de exacte procedures, legt uit waarom de snelheidsboost belangrijk is, en toont hoe je veelvoorkomende detectieproblemen kunt oplossen.
 
 ## Snelle antwoorden
 - **Wat betekent “high performance barcode reader”?** Het is een configuratie die de scansnelheid maximaliseert door beeldverwerkingsalgoritmen te optimaliseren.  
 - **Welke barcode‑symbologie wordt in het voorbeeld gebruikt?** DataMatrix (een type 2‑D barcode).  
-- **Hoe schakel ik de high‑performance‑modus in?** Roep `reader.setQualitySettings(QualitySettings.getHighPerformance())` aan.  
+- **Hoe schakel ik de high‑performance-modus in?** Roep `reader.setQualitySettings(QualitySettings.getHighPerformance())` aan.  
 - **Heb ik een licentie nodig voor productie?** Ja, een commerciële licentie is vereist voor niet‑trial gebruik.  
 - **Welke Java‑versie wordt ondersteund?** Java 8 of hoger wordt volledig ondersteund.
 
-## Wat is een high performance barcode reader?
-Een high performance barcode reader is een speciaal afgestemde instantie van de Aspose.BarCode‑engine die de verwerkingsbelasting vermindert, agressieve beeld‑pre‑processing toepast en de decode‑lus versnelt. Dit is ideaal voor scenario's zoals high‑throughput scansystemen, mobiele apps of batch‑verwerking van grote beeldsets.
+## Wat is een high performance barcode-lezer?
+Een high performance barcode-lezer is een speciaal afgestemde instantie van de Aspose.BarCode‑engine die de verwerkingsoverhead vermindert, agressieve beeld‑pre‑processing toepast en de decode‑lus versnelt. Dit is ideaal voor scenario’s zoals high‑throughput‑scanstations, mobiele apps of batch‑verwerking van grote afbeeldingssets.
 
-## Waarom de high‑performance‑modus van Aspose.BarCode gebruiken?
-Laad uw barcode‑afbeeldingen met `BarCodeReader` en schakel de high‑performance‑preset in, en u zult **2‑3× snellere decodering** zien terwijl de detectienauwkeurigheid behouden blijft. De engine kan **duizenden afbeeldingen per minuut** verwerken op bescheiden hardware, en past automatisch median‑smoothing en andere optimalisaties toe om foutpercentages laag te houden. U behoudt nog steeds volledige controle om individuele kwaliteitsinstellingen aan te passen voor randgevallen.
+## Waarom de high‑performance-modus van Aspose.BarCode gebruiken?
+Wanneer je afbeeldingen laadt met `BarCodeReader` en het high‑performance‑preset inschakelt, behaal je doorgaans **2‑3× snellere decodering** terwijl je de detectienauwkeurigheid behoudt. De engine kan **duizenden afbeeldingen per minuut** verwerken op bescheiden hardware, en past automatisch median‑smoothing en andere optimalisaties toe om foutpercentages laag te houden. Je behoudt volledige controle om individuele kwaliteitsinstellingen voor randgevallenafbeeldingen aan te passen.
 
 ## Vereisten
 - **Java‑ontwikkelomgeving:** JDK 8 of nieuwer, IDE naar keuze (IntelliJ, Eclipse, enz.).  
-- **Aspose.BarCode for Java:** Download de nieuwste JAR van de [Aspose.BarCode downloadpagina](https://releases.aspose.com/barcode/java/).  
+- **Aspose.BarCode voor Java:** Download de nieuwste JAR van de [Aspose.BarCode downloadpagina](https://releases.aspose.com/barcode/java/).  
 
 ## Import namespaces
 De volgende klassen zijn vereist voor het voorbeeld.  
-`BarCodeReader`, `QualitySettings` en `DecodeType` bevinden zich in het `com.aspose.barcode`‑pakket.
+`BarCodeReader`, `QualitySettings` en `DecodeType` bevinden zich in het `com.aspose.barcode`‑pakket.  
+BarCodeReader is de kernklasse die barcodes uit afbeeldingen leest en decodeert.  
+QualitySettings biedt vooraf gedefinieerde prestatie‑presets voor de barcode‑engine.
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -115,10 +121,10 @@ import com.aspose.barcode.barcoderecognition.BarCodeResult;
 import com.aspose.barcode.barcoderecognition.QualitySettings;
 ```
 
-## Stapsgewijze gids om read barcode java met high performance te lezen
+## Stapsgewijze gids om barcode in Java te lezen met high performance
 
 ### Stap 1: Stel de resource‑directory in
-Definieer de map die uw voorbeeldafbeeldingen bevat. Het gebruik van een absoluut pad voorkomt verwarring wanneer de applicatie vanuit verschillende werkmappen wordt gestart.
+Definieer de map die je voorbeeldafbeeldingen bevat. Het gebruik van een absoluut pad voorkomt verwarring wanneer de applicatie vanuit verschillende werk‑directories wordt gestart.
 
 ```java
 // The path to the resource directory.
@@ -126,7 +132,7 @@ String dataDir = Utils.getDataDir(FasterImageProcessingForBarcodeRecognition.cla
 ```
 
 ### Stap 2: Kies de afbeelding die de barcode bevat
-Wijs de lezer naar de afbeelding die u wilt decoderen. In dit voorbeeld gebruiken we een DataMatrix‑afbeelding omdat deze 2‑D‑decodering demonstreert.
+Wijs de lezer naar de afbeelding die je wilt decoderen. In dit voorbeeld gebruiken we een DataMatrix‑afbeelding omdat deze de 2‑D‑decodeermogelijkheden demonstreert.
 
 ```java
 // Read code39 barcode from image
@@ -141,7 +147,7 @@ String imageFilePath = dataDir + "datamatrix.bmp";
 BarCodeReader reader = new BarCodeReader(imageFilePath, DecodeType.DATA_MATRIX);
 ```
 
-### Stap 4: Schakel high performance‑modus in
+### Stap 4: Schakel high performance-modus in
 Het aanroepen van `reader.setQualitySettings(QualitySettings.getHighPerformance())` schakelt de engine over naar de geoptimaliseerde configuratie die CPU‑cycli en geheugenverbruik vermindert.
 
 ```java
@@ -149,8 +155,8 @@ Het aanroepen van `reader.setQualitySettings(QualitySettings.getHighPerformance(
 reader.setQualitySettings(QualitySettings.getHighPerformance());
 ```
 
-### Stap 5: Fijn afstemmen van afzonderlijke opties (optioneel)
-U kunt nog steeds individuele kwaliteitsinstellingen aanpassen aan de kenmerken van uw afbeelding. Het inschakelen van median‑smoothing verbetert vaak de resultaten bij ruisende afbeeldingen, en het vergroten van de `MedianSmoothingWindowSize` kan helpen bij sterk verslechterde scans.
+### Stap 5: Fijn‑afstellen van afzonderlijke opties (optioneel)
+Je kunt nog steeds individuele kwaliteitsinstellingen aanpassen aan de kenmerken van je afbeelding. Het inschakelen van median‑smoothing verbetert vaak de resultaten bij ruisende afbeeldingen, en het verhogen van `MedianSmoothingWindowSize` kan helpen bij sterk gedegradeerde scans.
 
 ```java
 // Set separate options
@@ -169,39 +175,41 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-Door deze stappen te volgen heeft u nu een **high performance barcode reader** die afbeeldingen snel en betrouwbaar kan verwerken.
+Door deze stappen te volgen beschik je nu over een **high performance barcode-lezer** die afbeeldingen snel en betrouwbaar kan verwerken.
 
 ## Veelvoorkomende gebruikssituaties
-- **Retail‑afrekensystemen** waarbij duizenden items per uur worden gescand.  
-- **Voorraadinventaris‑apps** die op Android‑apparaten draaien en directe feedback nodig hebben.  
-- **Batch‑verwerkingspijplijnen** die barcodes decoderen uit gescande documenten of PDF's.  
-- **Industriële automatisering** waarbij transportbandcamera's barcodes vastleggen met hoge snelheid.
+- **Retail‑afrekensystemen** waarbij duizenden artikelen per uur worden gescand.  
+- **Warehouse‑inventarisatie‑apps** die op Android‑apparaten draaien en directe feedback nodig hebben.  
+- **Batch‑verwerkings‑pipelines** die barcodes decoderen van gescande documenten of PDF‑bestanden.  
+- **Industriële automatisering** waarbij transportbandcamera's barcodes vastleggen op hoge snelheid.
 
 ## Veelvoorkomende problemen en oplossingen
-- **Geen barcode gedetecteerd:** Controleer of het afbeeldingspad correct is en of de barcode niet meer dan 45° is gedraaid. Overweeg de `MedianSmoothingWindowSize` te verhogen.  
-- **Trage prestaties ondanks high‑performance‑modus:** Zorg ervoor dat u de nieuwste Aspose.BarCode‑JAR gebruikt; oudere versies kunnen prestatieverbeteringen missen.  
-- **Niet‑ondersteunde symbologie:** Controleer of de `DecodeType` die u doorgeeft overeenkomt met de barcode in de afbeelding. Aspose.BarCode ondersteunt **meer dan 50 symbologieën**, waaronder Code128, QR Code, DataMatrix en vele anderen.  
-- **Licentie‑gerelateerde fouten:** Als u een licentie‑exception ziet, zorg dan dat een geldige commerciële licentie is toegepast — dit maakt deel uit van de best practices voor **barcode reader licensing**.
+- **Geen barcode gedetecteerd:** Controleer of het afbeeldingspad correct is en dat de barcode niet meer dan 45° gedraaid is. Overweeg het verhogen van de `MedianSmoothingWindowSize`.  
+- **Trage prestaties ondanks high‑performance-modus:** Zorg ervoor dat je de nieuwste Aspose.BarCode JAR gebruikt; oudere versies kunnen prestatie‑verbeteringen missen.  
+- **Niet‑ondersteunde symbologie:** Controleer of de `DecodeType` die je opgeeft overeenkomt met de barcode in de afbeelding. Aspose.BarCode ondersteunt **meer dan 50 symbologieën**, waaronder Code128, QR Code, DataMatrix en nog veel meer.  
+- **Licentie‑gerelateerde fouten:** Als je een licentie‑exceptie ziet, zorg dan dat een geldige commerciële licentie is toegepast—dit maakt deel uit van de best practices voor **barcode‑lezer licenties**.
 
 ## Veelgestelde vragen
 
-**Q: Is Aspose.BarCode compatibel met verschillende barcode‑symbologieën?**  
-A: Ja, het ondersteunt een breed scala aan 1‑D en 2‑D symbologieën, waaronder Code128, QR Code, DataMatrix en vele anderen.
+**V: Is Aspose.BarCode compatibel met verschillende barcode‑symbologieën?**  
+A: Ja, het ondersteunt een breed scala aan 1‑D en 2‑D symbologieën, waaronder Code128, QR Code, DataMatrix en nog veel meer.
 
-**Q: Kan ik Aspose.BarCode gebruiken voor zowel barcode‑generatie als herkenning?**  
-A: Absoluut. De bibliotheek biedt volledige API's voor het maken en lezen van barcodes in Java‑applicaties.
+**V: Kan ik Aspose.BarCode zowel voor barcode‑generatie als herkenning gebruiken?**  
+A: Absoluut. De bibliotheek biedt volledig uitgeruste API’s voor het maken en lezen van barcodes in Java‑toepassingen.
 
-**Q: Zijn er licentie‑opties beschikbaar voor Aspose.BarCode?**  
-A: Ja, u kunt verschillende licentie‑plannen verkennen op de [Aspose.BarCode aankooppagina](https://purchase.aspose.com/buy).
+**V: Zijn er licentie‑opties beschikbaar voor Aspose.BarCode?**  
+A: Ja, je kunt verschillende licentie‑plannen verkennen op de [Aspose.BarCode purchase page](https://purchase.aspose.com/buy).
 
-**Q: Is er een gratis proefversie van Aspose.BarCode voor Java?**  
-A: Ja, een volledig functionele proefversie kan worden gedownload van de [Aspose releases‑pagina](https://releases.aspose.com/).
+**V: Is er een gratis proefversie van Aspose.BarCode voor Java?**  
+A: Ja, een volledig functionele proefversie kan worden gedownload van de [Aspose releases page](https://releases.aspose.com/).
 
-**Q: Hoe kan ik ondersteuning krijgen of me bij de community aansluiten?**  
-A: Bezoek het officiële [Aspose.BarCode‑forum](https://forum.aspose.com/c/barcode/13) voor hulp, voorbeelden en discussies.
+**V: Hoe kan ik ondersteuning krijgen of deelnemen aan de community?**  
+A: Bezoek het officiële [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) voor hulp, voorbeelden en community‑discussies.
 
-**Laatst bijgewerkt:** 2026-08-17  
-**Getest met:** Aspose.BarCode 24.12 for Java  
+---
+
+**Laatst bijgewerkt:** 2026-12-07  
+**Getest met:** Aspose.BarCode 24.12 voor Java  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials
@@ -209,7 +217,6 @@ A: Bezoek het officiële [Aspose.BarCode‑forum](https://forum.aspose.com/c/bar
 - [Barcode lezen van afbeelding – Barcode‑regio‑extractie beheersen in Java met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Barcode‑herkenningskwaliteit in procent verkrijgen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Barcode genereren Java – Afbeeldingsresolutie instellen met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

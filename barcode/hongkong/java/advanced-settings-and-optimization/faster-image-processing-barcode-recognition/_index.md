@@ -1,19 +1,24 @@
 ---
-date: 2026-08-17
-description: 了解如何使用 Aspose.BarCode for Java 的高效能模式快速讀取條碼 Java。快速條碼辨識、故障排除技巧與效能調校。
+date: 2026-12-07
+description: 了解如何使用 Aspose.BarCode for Java 的 high performance mode 快速讀取 barcode。快速的
+  barcode 識別、故障排除技巧以及效能調校。
+images:
+- /java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/og-image.png
 keywords:
-- read barcode java
-- fast barcode recognition
-- barcode recognition aspose
-- troubleshoot barcode detection
-lastmod: 2026-08-17
-linktitle: 加速條碼辨識的影像處理
-og_description: 使用 Aspose.BarCode 的高效能模式快速讀取條碼 Java。探索快速條碼辨識、詳細設定步驟與 Java 開發者的故障排除技巧。
+- enable high performance mode
+- high performance barcode reader
+- barcode recognition troubleshooting
+- fast barcode recognition java
+- Aspose.BarCode Java
+lastmod: 2026-12-07
+linktitle: 更快的影像處理以進行 barcode 識別
+og_description: 使用 Aspose.BarCode 在 Java 中啟用 high performance mode 快速讀取 barcode。本指南為開發人員展示設定、效能調校與故障排除技巧。（155
+  個字元）
 og_image_alt: Screenshot of Aspose.BarCode Java high performance reader in an IDE
-og_title: 讀取條碼 Java – 高效能條碼讀取器
+og_title: 在 Java 中啟用 high performance mode 讀取 barcode
 schemas:
 - author: Aspose
-  dateModified: '2026-08-17'
+  dateModified: '2026-12-07'
   description: Learn how to read barcode java quickly using high performance mode
     with Aspose.BarCode for Java. Fast barcode recognition, troubleshooting tips,
     and performance tuning.
@@ -71,7 +76,8 @@ tags:
 - aspose barcode
 - high performance scanning
 - java image processing
-title: 讀取條碼 Java：高效能條碼讀取器，提升影像處理速度
+- barcode recognition
+title: 在 Java 中啟用 high performance mode 快速讀取 barcode
 url: /zh-hant/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/
 weight: 18
 ---
@@ -80,30 +86,32 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 讀取條碼 Java：高效能條碼閱讀器，提升影像處理速度
+# 在 Java 中啟用高效能模式快速讀取條碼
 
-在現代的 Java 應用程式中，**read barcode java** 能快速且可靠地執行是必備功能，尤其在處理高吞吐量掃描站或批次處理大量影像集合時更是如此。Aspose.BarCode for Java 提供一個**高效能條碼閱讀器**，讓您能啟用高效能模式、微調品質設定，並保持辨識精度於最佳狀態。本指南將逐步說明如何設定閱讀器、解釋效能提升的原因，以及示範如何排除常見的偵測問題。
+在現代 Java 應用程式中，當需要快速且可靠地讀取條碼，特別是在高吞吐量掃描站或處理大量影像批次時，請 **啟用高效能模式**。Aspose.BarCode for Java 提供 **高效能條碼讀取器**，讓您切換至最佳化設定、微調品質參數，並保持辨識精度於最高水平。本指南將逐步說明操作步驟，解釋速度提升的原因，並示範如何排除常見的偵測問題。
 
-## 快速答案
-- **什麼是「高效能條碼閱讀器」？** 它是一種透過最佳化影像處理演算法來最大化掃描速度的設定。  
+## 快速解答
+- **「高效能條碼讀取器」是什麼意思？** 這是一種透過最佳化影像處理演算法來最大化掃描速度的設定。  
 - **範例中使用哪種條碼符號？** DataMatrix（2‑D 條碼的一種）。  
 - **如何啟用高效能模式？** 呼叫 `reader.setQualitySettings(QualitySettings.getHighPerformance())`。  
-- **生產環境是否需要授權？** 是的，非試用使用必須取得商業授權。  
-- **支援哪個 Java 版本？** 完整支援 Java 8 或更高版本。  
+- **正式環境是否需要授權？** 是的，非試用使用必須購買商業授權。  
+- **支援哪個版本的 Java？** 完全支援 Java 8 及以上版本。
 
-## 什麼是高效能條碼閱讀器？
-高效能條碼閱讀器是 Aspose.BarCode 引擎的特別調校實例，能減少處理開銷、套用積極的影像前處理，並加速解碼迴圈。這非常適合高吞吐量掃描站、行動應用程式或大量影像批次處理等情境。
+## 什麼是高效能條碼讀取器？
+高效能條碼讀取器是 Aspose.BarCode 引擎的特別調校版本，可減少處理開銷、套用積極的影像前處理，並加速解碼迴圈。此方案特別適用於高吞吐量掃描站、行動應用程式或大量影像批次處理等情境。
 
-## 為何使用 Aspose.BarCode 的高效能模式？
-使用 `BarCodeReader` 載入條碼影像並啟用高效能預設，即可看到 **2‑3 倍更快的解碼**，同時保持偵測精度。此引擎在一般硬體上每分鐘可處理 **數千張影像**，且會自動套用中值平滑及其他最佳化，以降低錯誤率。您仍可完整掌控，針對特殊影像微調各項品質設定。
+## 為什麼要使用 Aspose.BarCode 的高效能模式？
+當您使用 `BarCodeReader` 載入影像並啟用高效能預設時，通常可達到 **2‑3 倍更快的解碼速度**，同時保持偵測精度。此引擎在一般硬體上每分鐘可處理 **數千張影像**，且會自動套用中值平滑等最佳化措施，以降低錯誤率。您仍可完整掌控個別品質設定，以因應特殊影像情況。
 
 ## 前置條件
 - **Java 開發環境：** JDK 8 或更新版本，您選擇的 IDE（IntelliJ、Eclipse 等）。  
-- **Aspose.BarCode for Java：** 從 [Aspose.BarCode 下載頁面](https://releases.aspose.com/barcode/java/) 下載最新的 JAR。  
+- **Aspose.BarCode for Java：** 從 [Aspose.BarCode 下載頁面](https://releases.aspose.com/barcode/java/) 下載最新的 JAR。
 
 ## 匯入命名空間
 範例需要以下類別。  
-`BarCodeReader`、`QualitySettings` 與 `DecodeType` 位於 `com.aspose.barcode` 套件中。
+`BarCodeReader`、`QualitySettings` 與 `DecodeType` 位於 `com.aspose.barcode` 套件中。  
+BarCodeReader 為核心類別，用於從影像中讀取與解碼條碼。  
+QualitySettings 提供條碼引擎的預定義效能設定。
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -111,10 +119,10 @@ import com.aspose.barcode.barcoderecognition.BarCodeResult;
 import com.aspose.barcode.barcoderecognition.QualitySettings;
 ```
 
-## 高效能讀取條碼 Java 的逐步指南
+## 高效能 Java 條碼讀取逐步指南
 
 ### 步驟 1：設定資源目錄
-定義存放範例影像的資料夾。使用絕對路徑可避免應用程式在不同工作目錄啟動時產生混淆。
+定義放置範例影像的資料夾。使用絕對路徑可避免程式在不同工作目錄啟動時產生混淆。
 
 ```java
 // The path to the resource directory.
@@ -122,7 +130,7 @@ String dataDir = Utils.getDataDir(FasterImageProcessingForBarcodeRecognition.cla
 ```
 
 ### 步驟 2：選取包含條碼的影像
-將閱讀器指向您想要解碼的影像。此範例使用 DataMatrix 影像，因為它展示了 2‑D 解碼能力。
+將讀取器指向欲解碼的影像。本範例使用 DataMatrix 影像，以示範 2‑D 解碼功能。
 
 ```java
 // Read code39 barcode from image
@@ -130,7 +138,7 @@ String imageFilePath = dataDir + "datamatrix.bmp";
 ```
 
 ### 步驟 3：建立 BarCodeReader 實例
-`BarCodeReader` 是 Aspose.BarCode 的核心類別，代表條碼掃描器。它會載入影像、選擇符號類型，並準備解碼流程。
+`BarCodeReader` 為 Aspose.BarCode 的核心類別，代表條碼掃描器。它會載入影像、選擇符號類型，並準備解碼流程。
 
 ```java
 // Create an instance of BarCodeReader and set image and symbology type to recognize
@@ -138,14 +146,14 @@ BarCodeReader reader = new BarCodeReader(imageFilePath, DecodeType.DATA_MATRIX);
 ```
 
 ### 步驟 4：啟用高效能模式
-呼叫 `reader.setQualitySettings(QualitySettings.getHighPerformance())` 可將引擎切換至最佳化設定，減少 CPU 週期與記憶體使用量。
+呼叫 `reader.setQualitySettings(QualitySettings.getHighPerformance())` 可將引擎切換至最佳化設定，降低 CPU 週期與記憶體使用量。
 
 ```java
 // Set high performance mode
 reader.setQualitySettings(QualitySettings.getHighPerformance());
 ```
 
-### 步驟 5：微調個別選項（可選）
+### 步驟 5：微調其他選項（可選）
 您仍可調整個別品質設定，以符合影像特性。啟用中值平滑通常能改善噪點影像的結果，且增大 `MedianSmoothingWindowSize` 可協助處理嚴重退化的掃描。
 
 ```java
@@ -155,7 +163,7 @@ reader.getQualitySettings().setMedianSmoothingWindowSize(4);
 ```
 
 ### 步驟 6：從影像辨識條碼
-執行閱讀器並輸出解碼資訊。這樣即可完成 **read barcode java** 流程，並回傳條碼文字、類型與信心分數。
+執行讀取器並輸出解碼資訊。此步驟完成 **read barcode java** 流程，並回傳條碼文字、類型與信心分數。
 
 ```java
 // Try to recognize the barcode from the image
@@ -165,49 +173,48 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-依照上述步驟，您現在擁有一個 **高效能條碼閱讀器**，能快速且可靠地處理影像。
+依照上述步驟，您現在擁有一個 **高效能條碼讀取器**，能快速且可靠地處理影像。
 
 ## 常見使用情境
-- **零售結帳系統**：每小時掃描數千件商品。  
-- **倉庫庫存應用程式**：在 Android 裝置上運行，需要即時回饋。  
+- **零售結帳系統**：每小時掃描上千件商品。  
+- **倉儲庫存應用程式**：在 Android 裝置上即時回饋。  
 - **批次處理管線**：從掃描文件或 PDF 解碼條碼。  
-- **工業自動化**：傳送帶相機高速捕捉條碼。  
+- **工業自動化**：傳送帶相機高速捕捉條碼。
 
 ## 常見問題與解決方案
 - **未偵測到條碼：** 確認影像路徑正確且條碼未旋轉超過 45°。可考慮增大 `MedianSmoothingWindowSize`。  
-- **即使啟用高效能模式仍然緩慢：** 確認使用最新的 Aspose.BarCode JAR；舊版可能缺乏效能提升。  
+- **即使啟用高效能模式仍然緩慢：** 請確認使用最新的 Aspose.BarCode JAR；舊版可能缺乏效能提升。  
 - **不支援的符號類型：** 確認傳入的 `DecodeType` 與影像中的條碼相符。Aspose.BarCode 支援 **超過 50 種符號**，包括 Code128、QR Code、DataMatrix 等。  
-- **授權相關錯誤：** 若出現授權例外，請確保已套用有效的商業授權——這是 **條碼閱讀器授權** 的最佳實踐之一。  
+- **授權相關錯誤：** 若出現授權例外，請確保已套用有效的商業授權——這是 **條碼讀取器授權** 的最佳實踐之一。
 
 ## 常見問答
 
 **Q: Aspose.BarCode 是否相容於不同的條碼符號？**  
 A: 是的，它支援廣泛的 1‑D 與 2‑D 符號，包括 Code128、QR Code、DataMatrix 等等。
 
-**Q: 我可以同時使用 Aspose.BarCode 產生與辨識條碼嗎？**  
-A: 當然可以。此函式庫提供完整的 API，讓您在 Java 應用程式中建立與讀取條碼。
+**Q: 我可以同時使用 Aspose.BarCode 進行條碼產生與辨識嗎？**  
+A: 當然可以。此函式庫提供完整的 API，讓 Java 應用程式能產生與讀取條碼。
 
-**Q: Aspose.BarCode 有哪些授權方案可供選擇？**  
-A: 有的，您可以在 [Aspose.BarCode 購買頁面](https://purchase.aspose.com/buy) 探索各種授權方案。
+**Q: Aspose.BarCode 有哪些授權方案？**  
+A: 有的，您可在 [Aspose.BarCode 購買頁面](https://purchase.aspose.com/buy) 了解各種授權方案。
 
-**Q: Aspose.BarCode for Java 有免費試用版嗎？**  
-A: 有，完整功能的試用版可從 [Aspose 下載頁面](https://releases.aspose.com/) 下載。
+**Q: 有提供 Aspose.BarCode 的 Java 免費試用版嗎？**  
+A: 有，完整功能的試用版可從 [Aspose 下載頁面](https://releases.aspose.com/) 取得。
 
-**Q: 我該如何取得支援或加入社群？**  
-A: 請前往官方的 [Aspose.BarCode 論壇](https://forum.aspose.com/c/barcode/13) 獲取協助、範例與社群討論。
+**Q: 我要如何取得支援或加入社群？**  
+A: 請前往官方的 [Aspose.BarCode 論壇](https://forum.aspose.com/c/barcode/13) 獲取協助、範例與討論。
 
 ---
 
-**最後更新：** 2026-08-17  
-**測試環境：** Aspose.BarCode 24.12 for Java  
+**最後更新：** 2026-12-07  
+**測試版本：** Aspose.BarCode 24.12 for Java  
 **作者：** Aspose
 
 ## 相關教學
 
-- [從影像讀取條碼 – 精通 Java 中的條碼區域提取 (Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [從影像讀取條碼 – 使用 Aspose.BarCode 精通 Java 條碼區域提取](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 取得條碼辨識品質百分比](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

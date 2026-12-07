@@ -1,20 +1,22 @@
 ---
-date: 2026-08-17
-description: Aspose.BarCode for Java を使用した high performance モードで barcode java を高速に読み取る方法を学びましょう。高速なバーコード認識、トラブルシューティングのヒント、パフォーマンスチューニングも紹介します。
+date: 2026-12-07
+description: Aspose.BarCode for Java を使用したハイパフォーマンスモードで Java のバーコードを高速に読み取る方法を学びます。高速なバーコード認識、トラブルシューティングのヒント、パフォーマンスチューニングをご紹介します。
+images:
+- /java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/og-image.png
 keywords:
-- read barcode java
-- fast barcode recognition
-- barcode recognition aspose
-- troubleshoot barcode detection
-lastmod: 2026-08-17
-linktitle: バーコード認識向け Faster Image Processing
-og_description: Aspose.BarCode の high performance モードで barcode java を高速に読み取ります。高速なバーコード認識、詳細なセットアップ手順、Java
-  開発者向けのトラブルシューティングのヒントをご紹介します。
+- enable high performance mode
+- high performance barcode reader
+- barcode recognition troubleshooting
+- fast barcode recognition java
+- Aspose.BarCode Java
+lastmod: 2026-12-07
+linktitle: バーコード認識のための高速画像処理
+og_description: Aspose.BarCode を使用して Java でバーコードを高速に読み取るためにハイパフォーマンスモードを有効にします。このガイドでは、セットアップ方法、パフォーマンスチューニング、開発者向けのトラブルシューティングのヒントを紹介します。
 og_image_alt: Screenshot of Aspose.BarCode Java high performance reader in an IDE
-og_title: Read barcode java – high performance バーコードリーダー
+og_title: Javaでのバーコード読み取りのためにハイパフォーマンスモードを有効にする
 schemas:
 - author: Aspose
-  dateModified: '2026-08-17'
+  dateModified: '2026-12-07'
   description: Learn how to read barcode java quickly using high performance mode
     with Aspose.BarCode for Java. Fast barcode recognition, troubleshooting tips,
     and performance tuning.
@@ -72,7 +74,8 @@ tags:
 - aspose barcode
 - high performance scanning
 - java image processing
-title: 'Read barcode java: 高速画像処理向け high performance バーコードリーダー'
+- barcode recognition
+title: Javaでバーコードを高速に読み取るためのハイパフォーマンスモードを有効にする
 url: /ja/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/
 weight: 18
 ---
@@ -81,31 +84,32 @@ weight: 18
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Javaでバーコードを読み取る: 高速画像処理のための高性能バーコードリーダー
+# Javaでバーコードを高速に読み取るためのハイパフォーマンスモードを有効にする
 
-最新の Java アプリケーションでは、**read barcode java** を迅速かつ確実に実行できることが必須です。特に高スループットのスキャンステーションや大量の画像コレクションのバッチ処理を扱う場合は重要です。Aspose.BarCode for Java は、**high performance barcode reader** を提供し、高性能モードの有効化、品質設定の微調整、認識精度の最大化が可能です。本ガイドでは、リーダーの設定手順を詳しく解説し、パフォーマンス向上の重要性を説明し、一般的な検出問題のトラブルシューティング方法を示します。
+モダンなJavaアプリケーションでは、バーコードを高速かつ確実に読み取る必要がある場合、特に高スループットのスキャンステーションや大量の画像バッチを処理する際に **ハイパフォーマンスモードを有効にします**。Aspose.BarCode for Java は、**ハイパフォーマンスバーコードリーダー**を提供し、最適化された構成に切り替え、品質設定を微調整し、認識精度を最高に保ちます。このガイドでは、正確な手順を説明し、速度向上の重要性を解説し、一般的な検出問題のトラブルシューティング方法を示します。
 
 ## クイック回答
-- **“high performance barcode reader” とは何ですか？** 画像処理アルゴリズムを最適化してスキャン速度を最大化する構成です。  
-- **例で使用されているバーコードシンボロジーはどれですか？** DataMatrix（2 次元バーコードの一種）。  
-- **高性能モードはどうやって有効にしますか？** `reader.setQualitySettings(QualitySettings.getHighPerformance())` を呼び出します。  
+- **「ハイパフォーマンスバーコードリーダー」とは何ですか？** 画像処理アルゴリズムを最適化することでスキャン速度を最大化する構成です。  
+- **例で使用されているバーコードシンボロジーはどれですか？** DataMatrix（2次元バーコードの一種）です。  
+- **ハイパフォーマンスモードはどのように有効にしますか？** `reader.setQualitySettings(QualitySettings.getHighPerformance())` を呼び出します。  
 - **本番環境でライセンスは必要ですか？** はい、トライアル以外の使用には商用ライセンスが必要です。  
-- **サポートされている Java バージョンは何ですか？** Java 8 以上が完全にサポートされています。
+- **サポートされているJavaバージョンは何ですか？** Java 8以降が完全にサポートされています。
 
-## 高性能バーコードリーダーとは？
+## ハイパフォーマンスバーコードリーダーとは何ですか？
+ハイパフォーマンスバーコードリーダーは、Aspose.BarCodeエンジンの特別に調整されたインスタンスで、処理オーバーヘッドを削減し、積極的な画像前処理を適用し、デコードループを高速化します。これは、高スループットのスキャンステーション、モバイルアプリ、または大量の画像セットのバッチ処理などのシナリオに最適です。
 
-高性能バーコードリーダーは、Aspose.BarCode エンジンを特別にチューニングしたインスタンスで、処理オーバーヘッドを削減し、積極的な画像前処理を適用し、デコードループを高速化します。これは、高スループットのスキャンステーション、モバイルアプリ、または大量画像セットのバッチ処理などのシナリオに最適です。
-
-## なぜ Aspose.BarCode の高性能モードを使用するのか？
-
-`BarCodeReader` でバーコード画像を読み込み、高性能プリセットを有効にすると、検出精度を維持しながら **2‑3× のデコード速度向上** が得られます。エンジンは、控えめなハードウェアでも **1 分間に数千枚の画像** を処理でき、中央値平滑化やその他の最適化を自動的に適用してエラー率を低く保ちます。個別の品質設定を調整して、エッジケースの画像に対応することも可能です。
+## なぜAspose.BarCodeのハイパフォーマンスモードを使用するのか？
+`BarCodeReader`で画像を読み込み、ハイパフォーマンスプリセットを有効にすると、検出精度を維持しながら **2〜3倍の高速デコード** が実現できます。エンジンは、一般的なハードウェア上で **1分間に数千枚の画像** を処理でき、中央値平滑化やその他の最適化を自動的に適用してエラー率を低く保ちます。エッジケースの画像に対して個別の品質設定を微調整する完全なコントロールも保持できます。
 
 ## 前提条件
-- **Java 開発環境:** JDK 8 以上、好みの IDE（IntelliJ、Eclipse など）。  
-- **Aspose.BarCode for Java:** 最新の JAR は [Aspose.BarCode ダウンロードページ](https://releases.aspose.com/barcode/java/) から取得してください。  
+- **Java開発環境:** JDK 8以降、好みのIDE（IntelliJ、Eclipseなど）。  
+- **Aspose.BarCode for Java:** 最新のJARは[ Aspose.BarCode ダウンロードページ](https://releases.aspose.com/barcode/java/)からダウンロードしてください。  
 
 ## 名前空間のインポート
-例で必要なクラスは以下の通りです。`BarCodeReader`、`QualitySettings`、`DecodeType` は `com.aspose.barcode` パッケージに属します。
+以下のクラスがサンプルで必要です。  
+`BarCodeReader`、`QualitySettings`、`DecodeType` は `com.aspose.barcode` パッケージに属します。  
+BarCodeReader は画像からバーコードを読み取りデコードするコアクラスです。  
+QualitySettings はバーコードエンジン用の事前定義されたパフォーマンスプリセットを提供します。  
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -113,10 +117,10 @@ import com.aspose.barcode.barcoderecognition.BarCodeResult;
 import com.aspose.barcode.barcoderecognition.QualitySettings;
 ```
 
-## 高性能で read barcode java を実行するステップバイステップガイド
+## ハイパフォーマンスでJavaのバーコードを読み取るステップバイステップガイド
 
 ### 手順 1: リソースディレクトリの設定
-サンプル画像が格納されているフォルダーを定義します。絶対パスを使用すると、アプリケーションが異なる作業ディレクトリから起動された場合でも混乱を防げます。
+サンプル画像が格納されているフォルダを定義します。絶対パスを使用することで、アプリケーションが異なる作業ディレクトリから起動された場合でも混乱を防げます。
 
 ```java
 // The path to the resource directory.
@@ -124,7 +128,7 @@ String dataDir = Utils.getDataDir(FasterImageProcessingForBarcodeRecognition.cla
 ```
 
 ### 手順 2: バーコードが含まれる画像を選択
-デコードしたい画像をリーダーに指定します。この例では、2‑D デコード機能を示すために DataMatrix 画像を使用します。
+デコードしたい画像をリーダーに指定します。この例では、2次元デコード機能を示すために DataMatrix 画像を使用します。
 
 ```java
 // Read code39 barcode from image
@@ -132,23 +136,23 @@ String imageFilePath = dataDir + "datamatrix.bmp";
 ```
 
 ### 手順 3: BarCodeReader インスタンスの作成
-`BarCodeReader` は Aspose.BarCode のコアクラスで、バーコードスキャナーを表します。画像を読み込み、シンボロジーを選択し、デコードパイプラインを準備します。
+`BarCodeReader` は Aspose.BarCode のコアクラスで、画像を読み込み、シンボロジーを選択し、デコードパイプラインを準備します。
 
 ```java
 // Create an instance of BarCodeReader and set image and symbology type to recognize
 BarCodeReader reader = new BarCodeReader(imageFilePath, DecodeType.DATA_MATRIX);
 ```
 
-### 手順 4: 高性能モードの有効化
-`reader.setQualitySettings(QualitySettings.getHighPerformance())` を呼び出すと、CPU サイクルとメモリ使用量を削減する最適化構成にエンジンが切り替わります。
+### 手順 4: ハイパフォーマンスモードの有効化
+`reader.setQualitySettings(QualitySettings.getHighPerformance())` を呼び出すことで、CPUサイクルとメモリ使用量を削減する最適化構成にエンジンが切り替わります。
 
 ```java
 // Set high performance mode
 reader.setQualitySettings(QualitySettings.getHighPerformance());
 ```
 
-### 手順 5: 個別オプションの微調整（任意）
-画像の特性に合わせて個別の品質設定を調整できます。中央値平滑化を有効にするとノイズの多い画像で結果が改善され、`MedianSmoothingWindowSize` を増やすと大幅に劣化したスキャンにも対応できます。
+### 手順 5: 個別オプションの微調整（オプション）
+画像の特性に合わせて個別の品質設定を調整できます。中央値平滑化を有効にするとノイズの多い画像で結果が改善されることが多く、`MedianSmoothingWindowSize` を増やすと劣化したスキャンでも効果があります。
 
 ```java
 // Set separate options
@@ -167,38 +171,40 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-これらの手順に従うことで、画像を高速かつ確実に処理できる **high performance barcode reader** を手に入れました。
+これらの手順に従うことで、画像を高速かつ確実に処理できる **ハイパフォーマンスバーコードリーダー** が手に入ります。
 
 ## 一般的なユースケース
-- **小売レジシステム**：1 時間に数千点のアイテムがスキャンされる環境。  
-- **倉庫在庫アプリ**：Android デバイス上で即時フィードバックが必要なもの。  
-- **バッチ処理パイプライン**：スキャンした文書や PDF からバーコードをデコードする。  
-- **産業オートメーション**：コンベアベルト上のカメラが高速でバーコードを取得する。  
+- **小売レジシステム**：1時間に数千点がスキャンされます。  
+- **倉庫在庫アプリ**：Androidデバイス上で即時フィードバックが必要です。  
+- **バッチ処理パイプライン**：スキャンした文書やPDFからバーコードをデコードします。  
+- **産業オートメーション**：コンベアベルトのカメラが高速でバーコードを取得します。
 
-## よくある問題と解決策
-- **バーコードが検出されない:** 画像パスが正しいか、バーコードが 45° 以上回転していないか確認してください。`MedianSmoothingWindowSize` の増加を検討してください。  
-- **高性能モードでも速度が遅い:** 最新の Aspose.BarCode JAR を使用しているか確認してください。古いバージョンにはパフォーマンス改善が含まれていない場合があります。  
-- **未対応のシンボロジー:** 指定した `DecodeType` が画像内のバーコードと一致しているか確認してください。Aspose.BarCode は **50 種類以上のシンボロジー** をサポートしており、Code128、QR Code、DataMatrix などが含まれます。  
-- **ライセンス関連エラー:** ライセンス例外が発生した場合は、有効な商用ライセンスが適用されていることを確認してください。これは **barcode reader licensing** のベストプラクティスの一部です。  
+## 一般的な問題と解決策
+- **バーコードが検出されません**：画像パスが正しいか、バーコードが45度以上回転していないか確認してください。`MedianSmoothingWindowSize` の増加を検討してください。  
+- **ハイパフォーマンスモードでも遅い**：最新の Aspose.BarCode JAR を使用していることを確認してください。古いバージョンではパフォーマンス向上が含まれていない場合があります。  
+- **サポートされていないシンボロジー**：`DecodeType` が画像内のバーコードと一致しているか確認してください。Aspose.BarCode は **50以上のシンボロジー** をサポートしており、Code128、QR Code、DataMatrix などが含まれます。  
+- **ライセンス関連エラー**：ライセンス例外が表示された場合は、有効な商用ライセンスが適用されていることを確認してください。これは **バーコードリーダーのライセンス** ベストプラクティスの一部です。
 
 ## よくある質問
 
-**Q: Aspose.BarCode はさまざまなバーコードシンボロジーに対応していますか？**  
-A: はい、Code128、QR Code、DataMatrix などを含む幅広い 1‑D および 2‑D シンボロジーをサポートしています。
+**Q: Aspose.BarCodeはさまざまなバーコードシンボロジーに対応していますか？**  
+A: はい、Code128、QR Code、DataMatrix などを含む幅広い1次元および2次元シンボロジーに対応しています。
 
-**Q: Aspose.BarCode をバーコード生成と認識の両方に使用できますか？**  
-A: もちろんです。このライブラリは、Java アプリケーションでバーコードを作成および読み取るためのフル機能 API を提供します。
+**Q: Aspose.BarCodeをバーコード生成と認識の両方に使用できますか？**  
+A: もちろんです。このライブラリは、Javaアプリケーションでバーコードを作成および読み取るためのフル機能APIを提供します。
 
-**Q: Aspose.BarCode のライセンスオプションはありますか？**  
-A: はい、さまざまなライセンスプランは [Aspose.BarCode 購入ページ](https://purchase.aspose.com/buy) で確認できます。
+**Q: Aspose.BarCodeのライセンスオプションはありますか？**  
+A: はい、さまざまなライセンスプランは[Aspose.BarCode 購入ページ](https://purchase.aspose.com/buy)で確認できます。
 
 **Q: Aspose.BarCode for Java の無料トライアル版はありますか？**  
-A: はい、完全に機能するトライアルは [Aspose リリースページ](https://releases.aspose.com/) からダウンロードできます。
+A: はい、完全に機能するトライアルは[Aspose リリースページ](https://releases.aspose.com/)からダウンロードできます。
 
 **Q: サポートを受けるかコミュニティに参加するにはどうすればよいですか？**  
-A: 公式の [Aspose.BarCode フォーラム](https://forum.aspose.com/c/barcode/13) でヘルプ、サンプル、コミュニティディスカッションをご覧ください。
+A: 公式の[Aspose.BarCode フォーラム](https://forum.aspose.com/c/barcode/13)をご覧ください。ヘルプ、サンプル、コミュニティディスカッションが提供されています。
 
-**最終更新日:** 2026-08-17  
+---
+
+**最終更新日:** 2026-12-07  
 **テスト環境:** Aspose.BarCode 24.12 for Java  
 **作者:** Aspose
 
@@ -207,7 +213,6 @@ A: 公式の [Aspose.BarCode フォーラム](https://forum.aspose.com/c/barcode
 - [画像からバーコードを読み取る – Aspose.BarCode を使用した Java のバーコード領域抽出のマスター](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – バーコード認識品質をパーセンテージで取得](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [バーコード生成 Java – Aspose.BarCode で画像解像度を設定](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
