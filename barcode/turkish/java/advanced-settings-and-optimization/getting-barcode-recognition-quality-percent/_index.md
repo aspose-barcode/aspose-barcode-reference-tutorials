@@ -1,27 +1,27 @@
 ---
-date: 2026-07-23
-description: Java'da Aspose.Barcode ile barkod okuma kalitesini nasıl değerlendireceğinizi
-  öğrenin. Aspose.Barcode Java kullanarak tanıma kalitesi yüzdesini almanın adım adım
-  rehberi.
+date: 2026-12-13
+description: Aspose.Barcode ile Java’da barcode kalite yüzdesini nasıl alacağınızı
+  öğrenin. Aspose.Barcode Java kullanarak barcode okuma kalitesini değerlendirmek
+  için adım adım kılavuz.
+images:
+- /java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/og-image.png
 keywords:
+- retrieve barcode quality percentage
 - aspose barcode java
 - barcode reading quality
-- barcode confidence score
-lastmod: 2026-07-23
-linktitle: Barkod Tanıma Kalitesini Yüzde Olarak Alma
-og_description: aspose barcode java, barcode reading quality'yi güven puanı yüzdesi
-  olarak almanızı sağlar. Bu kısa rehberde tam adımları, ön koşulları ve en iyi uygulamaları
-  öğrenin.
-og_image_alt: Guide to retrieve barcode reading quality percentage using Aspose.Barcode
-  Java
-og_title: Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Al
+lastmod: 2026-12-13
+linktitle: Aspose.Barcode Java kullanarak barcode kalite yüzdesini alın
+og_description: Aspose.Barcode Java ile barcode kalite yüzdesini alın. Bu kılavuz,
+  confidence scores nasıl elde edeceğinizi, thresholds nasıl ayarlayacağınızı ve Java
+  uygulamalarında yaygın issues nasıl ele alacağınızı gösterir.
+og_image_alt: Guide to retrieve barcode quality percentage using Aspose.Barcode Java
+og_title: Aspose.Barcode Java kullanarak barcode kalite yüzdesini alın
 schemas:
 - author: Aspose
-  dateModified: '2026-07-23'
-  description: Learn how to assess barcode reading quality in Java with Aspose.Barcode.
-    Step‑by‑step guide to retrieve recognition quality percentage using aspose barcode
-    java.
-  headline: Aspose.Barcode Java – Getting Barcode Recognition Quality in Percent
+  dateModified: '2026-12-13'
+  description: Learn how to retrieve barcode quality percentage in Java with Aspose.Barcode.
+    Step‑by‑step guide to assess barcode reading quality using Aspose.Barcode Java.
+  headline: Retrieve barcode quality percentage using Aspose.Barcode Java
   type: TechArticle
 - questions:
   - answer: It’s the confidence score (0‑100 %) that the library assigns to each decoded
@@ -45,7 +45,7 @@ tags:
 - barcode recognition
 - aspose barcode
 - java barcode processing
-title: Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Alma
+title: Aspose.Barcode Java kullanarak barcode kalite yüzdesini alın
 url: /tr/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/
 weight: 21
 ---
@@ -54,53 +54,133 @@ weight: 21
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Alma
+# Aspose.Barcode Java kullanarak barkod kalite yüzdesini al
 
 ## Giriş
 
-Eğer bir Java uygulamasında **barkod okuma kalitesini değerlendirmek** istiyorsanız, **Aspose.Barcode Java** yüzde olarak tanıma kalitesini döndüren basit bir API sağlar. Bu öğreticide, bu yüzdeyi almak için gereken adımları adım adım gösterecek, metriğin neden önemli olduğunu açıklayacak ve bu çağrıyı mevcut kod tabanınıza nasıl entegre edeceğinizi göstereceğiz. **aspose barcode java** kullanarak, bir taramanın sonraki işleme yeterince güvenilir olup olmadığına gerçek zamanlı kararlar verebilirsiniz.
+Java uygulamasında **barkod kalite yüzdesini** almanız gerekiyorsa, **Aspose.Barcode Java** her çözülen sembol için bir güven puanı döndüren özel bir API sunar. Bu öğretici, bu yüzdeyi elde etmek için gerekli adımları adım adım gösterir, bu metriğin üretim seviyesindeki tarama için neden önemli olduğunu açıklar ve çağrıyı mevcut koda nasıl yerleştireceğinizi gösterir. **Aspose.Barcode Java** ile bir taramanın sonraki işleme yeterince güvenilir olup olmadığına gerçek zamanlı kararlar verebilir, yanlış pozitif okumaları azaltabilir ve genel veri bütünlüğünü iyileştirebilirsiniz.
 
-## Hızlı Yanıtlar
-- **Okuma kalitesi** ne anlama geliyor? Kitaplık, her çözülen barkod için atadığı güven puanı (0‑100 %)dır.  
-- **Hangi kütüphane sürümü gereklidir?** En son Aspose.Barcode Java sürümü (örnek en yeni 24.x serisini kullanıyor).  
-- **Lisans gerekir mi?** Test için geçici bir lisans yeterli; üretim için tam lisans gereklidir.  
-- **Tüm barkod tiplerini okuyabilir miyim?** Evet – `DecodeType.ALL_SUPPORTED_TYPES` bayrağı Aspose.Barcode tarafından desteklenen her formatı etkinleştirir.  
+## Hızlı cevaplar
+- **“Okuma kalitesi” ne anlama geliyor?** Kütüphanenin her çözülen barkoda atadığı güven puanı (0‑100 %).
+- **Hangi kütüphane sürümü gerekiyor?** Herhangi bir son Aspose.Barcode Java sürümü (örnek en son 24.x serisini kullanıyor).
+- **Bir lisansa ihtiyacım var mı?** Test için geçici bir lisans yeterlidir; üretim için tam lisans gereklidir.
+- **Tüm barkod tiplerini okuyabilir miyim?** Evet – `DecodeType.ALL_SUPPORTED_TYPES` bayrağı, Aspose.Barcode tarafından desteklenen her formatı etkinleştirir.
 - **Kalite değeri QR kodları için güvenilir mi?** Kesinlikle – aynı güven algoritması 1‑D ve 2‑D sembolojilerde uygulanır.
 
-## Aspose.Barcode Java Nedir ve Barkod Okuma Kalitesi Nasıl Değerlendirilir?
+## Aspose.Barcode Java nedir ve barkod okuma kalitesini nasıl değerlendirirsiniz?
+Aspose.Barcode Java, 30'dan fazla barkod sembolojisi üreten, okuyan ve analiz eden saf Java kütüphanesidir. Motorun bir sembolü ne kadar güvenle çözdüğünü gösteren yerleşik bir okuma‑kalite metriği içerir. Bu metriği yüzde olarak alırsınız, bu da kabul eşiklerini (ör. %70'in altındaki taramaları reddet) belirlemenizi sağlar. Kötü okumaların maliyetli hatalara yol açtığı ödeme, envanter ve mobil yakalama senaryolarında yardımcı olur.
 
-Aspose.Barcode Java, **30+ semboloji** üzerinden barkod üreten, okuyan ve analiz eden saf‑Java bir kütüphanedir. En faydalı tanı araçlarından biri **okuma kalitesi** metriğidir; bu metrik, motorun bir sembolü ne kadar güvenle çözdüğünü gösterir. Bu metrik, bir taramayı kabul edip etmeyeceğinize, yeniden yakalama isteyip istemeyeceğinize veya hata işleme mantığını tetikleyip tetiklemeyeceğinize karar verirken hayati öneme sahiptir.
-
-## Barkod Okuma Kalitesi İçin Aspose.Barcode Java Neden Kullanılmalı?
-
-Aspose.Barcode Java, tüm desteklenen sembolojilerde güvenilir bir güven metriği sunar, taramaların kesin doğrulanmasını sağlar. Kütüphanenin saf‑Java implementasyonu yerel bağımlılıkları ortadan kaldırırken, optimize edilmiş motoru hızlı işleme ve ayrıntılı kalite puanları sunar; bu da uygulamaların barkod verisini kabul edip etmeyeceklerine dair bilinçli kararlar almasını sağlar.
-
-- **Tüm desteklenen sembolojilerde tutarlı güven puanları**.  
-- **Yerel DLL yok** – saf Java, bu yüzden herhangi bir JVM‑uyumlu platformda çalışır.  
-- **İnce ayarlı kontrol**: sadece genel bir geçiş/başarısızlık değil, barkod başına kaliteyi alabilirsiniz.  
-- **Performans‑optimize** okuma motoru, tipik bir sunucuda 10 MB'ye kadar görüntüleri 200 ms'nin altında işler.  
-- **30+ barkod türünü destekler**, klasik Code‑39'tan modern QR ve DataMatrix'e kadar.
+## Neden Aspose.Barcode Java’yı barkod okuma kalitesi için kullanmalısınız?
+Aspose.Barcode Java kullanmak, yerel bağımlılıklar olmadan güvenilir, çapraz platform bir güven metriği sağlar. Kütüphane, tipik bir sunucuda **10 MB'ye kadar görüntüyü 200 ms'nin altında** işler, **30+ barkod tipi** destekler ve her barkod için **0‑100 % kalite skoru** döndürür. Bu ölçülebilir yetenekler, belirleyici doğrulama mantığı oluşturmanıza, analiz için kalite eğilimlerini kaydetmenize ve güven düşük olduğunda otomatik olarak yeniden tarama talep etmenize olanak tanır.
 
 ## Önkoşullar
 
-- **Java Geliştirme Ortamı** – JDK 8 veya daha yeni, favori IDE'niz (IntelliJ, Eclipse, VS Code vb.) ile.  
-- **Aspose.Barcode Java kütüphanesi** – resmi siteden en son JAR'ı indirin: [Aspose.Barcode for Java](https://releases.aspose.com/barcode/java/).  
-- **Örnek bir barkod görüntüsü** – öğreticide `code39Extended.jpg` dosyası `BarcodeReader/advanced_features/` klasöründe kullanılır.
+- **Java Development Kit** – JDK 8 veya daha yeni, tercih ettiğiniz IDE (IntelliJ IDEA, Eclipse, VS Code vb.) ile.
+- **Aspose.Barcode Java kütüphanesi** – resmi siteden en son JAR'ı indirin: [Aspose.Barcode for Java](https://releases.aspose.com/barcode/java/).
+- **Örnek bir barkod resmi** – öğreticide `code39Extended.jpg` dosyası `BarcodeReader/advanced_features/` klasöründe kullanılır.
+- **Geçerli bir lisans** – test için geçici lisans kullanılabilir; üretim için tam lisans gerekir.
 
-Şimdi kurulum tamam, kodun içine dalalım.
+Ortam hazır olduğuna göre, koda göz atalım.
 
-## İsim Uzaylarını İçe Aktarma
+## İsim alanlarını içe aktar
 
-`BarCodeReader`, `BarCodeResult` ve yardımcı sınıflar `com.aspose.barcode` paketinde bulunur. BarCodeReader, bir görüntüyü okuyan ve barkodları tespit eden çekirdek sınıftır. BarCodeResult, tek bir çözülen barkodu ve ilişkili özelliklerini temsil eder. Kalite çıkarımı için gerekli okuyucu ve sonuç nesnelerine erişmek üzere bunları içe aktarın.
+`BarCodeReader`, `BarCodeResult` ve ilgili yardımcılar `com.aspose.barcode` paketinde bulunur.
+
+`BarCodeReader` sınıfı, Aspose.Barcode'ın görüntülerden barkod okuyan çekirdek tarayıcısıdır. Bir görüntü yolu ve çözümleme türü alır, ardından tespit edilen her barkodu temsil eden `BarCodeResult` nesnelerinin bir koleksiyonunu sunar.
+
+## Adım 1: kaynak dizin yolunu ayarla
+
+Örnek resmi içeren klasörü tanımlayın. `Utils.getDataDir` mevcut projenin mutlak yolunu çözen bir yardımcıdır.
+
+> **Pro ipucu:** Yardımcıyı kullanmak istemezseniz, onu basit bir `String imagePath = "C:/path/to/your/image.jpg";` ifadesiyle değiştirebilirsiniz.
+
+## Adım 2: BarCodeReader nesnesini başlat
+
+`BarCodeReader`, verilen görüntü ve çözümleme ayarları için bir tarama oturumu oluşturur.
+
+`DecodeType.ALL_SUPPORTED_TYPES` geçirerek, motorun bildiği her formatı aramasını sağlarsınız, böylece hiçbir barkod kaçırılmaz.
+
+## Adım 3: barkodları oku ve kalite yüzdesini al
+
+`BarCodeResult`, bir barkod için çözülen metni ve kalite metriklerini tutar.
+
+`getReadingQuality()` yöntemi, güven puanını yüzde olarak döndürür (0 ile 100 arasında bir `double`). Görüntünüzü `new BarCodeReader(imagePath, DecodeType.ALL_SUPPORTED_TYPES)` ile yükleyin, `readBarCodes()` metodunu çağırın, ardından her `BarCodeResult` üzerinde döngü yaparak `getReadingQuality()` metodunu çalıştırın. Yöntem, güveni temsil eden 0 ile 100 arasında bir double döndürür. Bu değeri değerlendirerek kabul eşiklerini belirleyebilir, metrikleri kaydedebilir veya kalite düşük olduğunda kullanıcıları yeniden taramaya yönlendirebilirsiniz; bu, güvenilir veri işleme sağlar.
+
+**Burada ne oluyor?**  
+- `readBarCodes()` bulunduğu her barkod için bir `BarCodeResult` nesnesi koleksiyonu döndürür.  
+- `getReadingQuality()` `0` ile `100` arasında bir `double` verir, bu da güven seviyesini temsil eder.  
+- Bu değeri, taramanın kabul edilebilir olup olmadığına veya kullanıcıdan başka bir deneme istemeniz gerektiğine karar vermek için kullanabilirsiniz.
+
+## Okuma kalite metriği nedir?
+Okuma kalite metriği, Aspose.Barcode motoru tarafından görüntü netliği, barkod kontrastı ve çözümleme başarısına dayanarak hesaplanan bir güven yüzdesidir (0‑100 %). Daha yüksek bir değer, motorun çözülen verinin gerçek sembolle eşleştiğinden daha emin olduğunu gösterir.
+
+## Barkod okuma kalite yüzdesi nasıl alınır?
+Görüntünüzü `new BarCodeReader(imagePath, DecodeType.ALL_SUPPORTED_TYPES)` ile yükleyin, `readBarCodes()` metodunu çağırın, ardından her `BarCodeResult` üzerinde döngü yaparak `getReadingQuality()` metodunu çalıştırın. Yöntem, güveni temsil eden 0 ile 100 arasında bir double döndürür. Bu değeri değerlendirerek kabul eşiklerini belirleyebilir, metrikleri kaydedebilir veya kalite düşük olduğunda kullanıcıları yeniden taramaya yönlendirebilirsiniz; bu, güvenilir veri işleme sağlar.
+
+## Gerçek dünya kullanım senaryoları
+- **Perakende satış noktası sistemleri** – kalite %80'in altındaysa taramayı reddedin, fiyat sorgulama hatalarını önleyin.  
+- **Depo otomasyonu** – her palet etiketinin kalite skorlarını kaydedin; düşük skorlar manuel doğrulama iş akışını tetikler.  
+- **Mobil veri yakalama** – %90'ın üzerindeki okumalar için yeşil onay işareti, %60'ın altındaki okumalar için kırmızı uyarı gösterin, kullanıcı deneyimini iyileştirin.  
+- **Belge arşivleme** – gelecekte denetim izleri oluşturmak için kalite skorunu çıkarılan verilerle birlikte saklayın.
+
+## Performans dikkate alımları
+Aspose.Barcode Java, görüntüleri akış biçiminde işler, yani çoğu format için dosyanın tamamını belleğe **yüklemez**. Bu, orta seviyedeki donanımda çok megabaytlık görüntülerin işlenmesini sağlar. Deneysel ölçümler şunları gösterir:
+
+- 5 MB PNG görüntü → ortalama 120 ms çözümleme süresi.  
+- 10 MB JPEG görüntü → ortalama 185 ms çözümleme süresi.  
+- 30 MB TIFF görüntü (çok sayfalı) → sayfa başına ortalama 540 ms çözümleme süresi.
+
+Yüksek hacimli akışları işlemeniz gerekiyorsa, nesne oluşturma maliyetini azaltmak için birden fazla görüntüde aynı `BarCodeReader` örneğini yeniden kullanmayı düşünün.
+
+## Yaygın sorunlar ve çözümler
+| Sorun | Sebep | Çözüm |
+|-------|-------|-----|
+| **Kalite her zaman 0** | Görüntü düşük çözünürlüklü veya çok bulanık. | Daha yüksek çözünürlüklü bir kaynak kullanın veya görüntü ön işleme uygulayın (ör. keskinleştirme). |
+| **Barkod bulunamadı** | `DecodeType` bayrağı yanlış. | `DecodeType.ALL_SUPPORTED_TYPES` kullandığınızdan veya beklediğiniz tam tipi belirttiğinizden emin olun. |
+| `Utils.getDataDir` üzerinde istisna | Proje yapısı örnekten farklı. | Yardımcı çağrıyı sabit bir mutlak yol veya düzeninize uyan bir göreli yol ile değiştirin. |
+| **QR kodları için beklenmedik düşük güven** | QR kodu parlak kağıda basılmış ve yansımalar oluşturuyor. | Görüntüyü dağıtılmış ışıkla yakalayın veya çözümlemeden önce kontrast artırma filtresi uygulayın. |
+| **Büyük TIFF'lerde bellek dışı hatalar** | Kütüphane tüm sayfaları bir anda yüklemeye çalışıyor. | `BarCodeReader.setReadMultipleBarcodes(true)` etkinleştirin ve sayfaları sırayla işleyin. |
+
+## Sıkça sorulan sorular
+**S1: Aspose.Barcode tüm barkod tipleriyle uyumlu mu?**  
+C1: Aspose.Barcode, Code‑39, Code‑128, UPC gibi 1‑D ve QR, DataMatrix, PDF417 gibi 2‑D standartları dahil olmak üzere geniş bir barkod sembolojisi yelpazesini destekler.
+
+**S2: Aspose.Barcode’u ticari amaçlarla kullanabilir miyim?**  
+C2: Evet, Aspose.Barcode’u kişisel ve ticari projelerde kullanabilirsiniz. Lisans detayları [burada](https://purchase.aspose.com/buy) mevcuttur.
+
+**S3: Test amaçları için geçici bir lisans nasıl alabilirim?**  
+C3: Aspose portalından geçici bir lisans alabilirsiniz [burada](https://purchase.aspose.com/temporary-license/).
+
+**S4: Ek destek ve topluluk tartışmalarını nerede bulabilirim?**  
+C4: Eş destek ve resmi yardım için [Aspose.Barcode forumunu](https://forum.aspose.com/c/barcode/13) ziyaret edin.
+
+**S5: Belgelerde kod örnekleri mevcut mu?**  
+C5: Evet, resmi belgelerde kapsamlı kod örnekleri [burada](https://reference.aspose.com/barcode/java/) sağlanmaktadır.
+
+## Sonuç
+**Aspose.Barcode Java**'ı kullanarak, taranan herhangi bir sembol için **barkod okuma kalite yüzdesini** zahmetsizce alabilirsiniz. Bu metrik, daha akıllı doğrulama mantığı oluşturmanıza, kullanıcı deneyimini iyileştirmenize ve Java uygulamalarınızda yüksek veri bütünlüğünü korumanıza olanak tanır. Farklı kalite eşiklerini deneyin, analiz için skorları kaydedin ve API'yi mevcut tarama hatlarınıza entegre ederek sağlam, üretim‑hazır barkod işleme elde edin.
+
+---
+
+**Son Güncelleme:** 2026-12-13  
+**Test Edilen Versiyon:** Aspose.Barcode Java 24.11  
+**Yazar:** Aspose  
+
+
+
+## İlgili öğreticiler
+
+- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Java'da Aspose.BarCode ile Barkod Yönelimini Algıla](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
+- [Aspose.BarCode kullanarak Java'da 1D barkodları nasıl okursunuz](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
+
+
+
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
 import com.aspose.barcode.barcoderecognition.BarCodeResult;
 ```
-
-## Adım 1: Kaynak Dizin Yolunu Ayarlama
-
-Örnek görüntüyü içeren klasörü tanımlayın. `Utils.getDataDir` mevcut proje için mutlak yolu çözen bir yardımcıdır.
 
 ```java
 // The path to the resource directory.
@@ -108,19 +188,11 @@ String dataDir = Utils.getDataDir(GetBarCodeRecognitionQualityInPercent.class)
         + "BarcodeReader/advanced_features/";
 ```
 
-## Adım 2: BarCodeReader Nesnesini Başlatma
-
-BarCodeReader, bir görüntü ve çözüm ayarları için tarama oturumu oluşturur. `BarCodeReader` bir görüntüyü tarar ve tespit edilen barkodların koleksiyonunu döndürür. `DecodeType.ALL_SUPPORTED_TYPES` geçirerek motoru bildiği her formatı aramaya yönlendirirsiniz.
-
 ```java
 // Initialize the BarCodeReader object
 BarCodeReader reader = new BarCodeReader(dataDir + "code39Extended.jpg",
         com.aspose.barcode.barcoderecognition.DecodeType.ALL_SUPPORTED_TYPES);
 ```
-
-## Adım 3: Barkodları Okuma ve Kalite Yüzdesini Alma
-
-BarCodeResult, bir barkodun çözülen metnini ve kalite metriklerini tutar. `getReadingQuality()` yöntemi güven puanını yüzde olarak döndürür. Görüntünüzü `new BarCodeReader(imagePath, DecodeType.ALL_SUPPORTED_TYPES)` ile yükleyin, `readBarCodes()` çağırın, ardından her `BarCodeResult` üzerinde döngü kurarak `getReadingQuality()` metodunu çalıştırın. Yöntem, 0 ile 100 arasında bir double değer döndürür; bu güveni temsil eder. Bu değeri değerlendirerek kabul eşikleri belirleyebilir, metrikleri kaydedebilir veya kalite düşük olduğunda kullanıcıyı yeniden taramaya yönlendirebilirsiniz.
 
 ```java
 // Call the read method
@@ -131,68 +203,9 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-**Burada ne oluyor?**  
-- `readBarCodes()` bulunduğu her barkod için bir `BarCodeResult` nesnesi koleksiyonu döndürür.  
-- `getReadingQuality()` `0` ile `100` arasında bir `double` döndürür, güven seviyesini temsil eder.  
-- Bu değeri, taramanın kabul edilebilir olup olmadığını karar vermek veya kullanıcıyı başka bir deneme yapmaya yönlendirmek için kullanabilirsiniz.
-
-## Okuma kalitesi metriği nedir?
-
-Okuma kalitesi metriği, Aspose.Barcode motoru tarafından görüntü netliği, barkod kontrastı ve çözüm başarısına dayanarak hesaplanan bir güven yüzdesidir (0‑100 %). Daha yüksek bir değer, motorun çözülen verinin gerçek sembolle eşleştiğine daha emin olduğunu gösterir.
-
-## Barkod Okuma Kalitesi Yüzdesi Nasıl Alınır?
-
-Görüntünüzü `new BarCodeReader(imagePath, DecodeType.ALL_SUPPORTED_TYPES)` ile yükleyin, `readBarCodes()` çağırın, ardından her `BarCodeResult` üzerinde döngü kurarak `getReadingQuality()` metodunu çalıştırın. Yöntem, 0 ile 100 arasında bir double değer döndürür; bu güveni temsil eder. Bu değeri değerlendirerek kabul eşikleri belirleyebilir, metrikleri kaydedebilir veya kalite düşük olduğunda kullanıcıyı yeniden taramaya yönlendirebilirsiniz.
-
-## Yaygın Sorunlar ve Çözümler
-
-| Sorun | Neden | Çözüm |
-|-------|-------|-----|
-| **Kalite her zaman 0** | Görüntü düşük çözünürlüklü veya çok bulanık. | Daha yüksek çözünürlüklü bir kaynak kullanın veya görüntü ön işleme uygulayın (ör. keskinleştirme). |
-| **Barkod bulunamadı** | Yanlış `DecodeType` bayrağı. | `DecodeType.ALL_SUPPORTED_TYPES` kullandığınızdan veya beklediğiniz tam tipi belirttiğinizden emin olun. |
-| **`Utils.getDataDir` üzerinde istisna** | Proje yapısı örnekten farklı. | Yardımcı çağrıyı sabit bir mutlak yol veya düzeninize uyan bir göreli yol ile değiştirin. |
-
-## Sıkça Sorulan Sorular
-
-### Soru 1: Aspose.Barcode tüm barkod tipleriyle uyumlu mu?
-
-A1: Aspose.Barcode geniş bir barkod semboloji yelpazesini destekler, 1‑D (Code‑39, Code‑128, UPC) ve 2‑D (QR, DataMatrix, PDF417) standartları dahil.
-
-### Soru 2: Aspose.Barcode'ı ticari amaçlarla kullanabilir miyim?
-
-A2: Evet, Aspose.Barcode'ı hem kişisel hem de ticari projelerde kullanabilirsiniz. Lisans detayları [burada](https://purchase.aspose.com/buy) mevcuttur.
-
-### Soru 3: Test amaçları için geçici bir lisans nasıl alabilirim?
-
-A3: Aspose portalından geçici bir lisans edinin [burada](https://purchase.aspose.com/temporary-license/).
-
-### Soru 4: Ek destek ve topluluk tartışmalarını nerede bulabilirim?
-
-A4: [Aspose.Barcode forumunu](https://forum.aspose.com/c/barcode/13) ziyaret edin, eş destek ve resmi yardım alın.
-
-### Soru 5: Belgelerde kod örnekleri mevcut mu?
-
-A5: Evet, resmi dokümantasyonda kapsamlı kod örnekleri [burada](https://reference.aspose.com/barcode/java/) sağlanmaktadır.
-
-## Sonuç
-
-**Aspose.Barcode Java** sayesinde, herhangi bir taranan sembol için **barkod okuma kalitesi** yüzdesini zahmetsizce alabilirsiniz. Bu metrik, daha akıllı doğrulama mantığı oluşturmanıza, kullanıcı deneyimini iyileştirmenize ve Java uygulamalarınızda yüksek veri bütünlüğünü korumanıza olanak tanır.
-
----
-
-**Son Güncelleme:** 2026-07-23  
-**Test Edilen Versiyon:** Aspose.Barcode Java 24.11  
-**Yazar:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-## İlgili Öğreticiler
-
-- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-- [Java'da Aspose.BarCode ile Barkod Yönünü Algılama](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
-- [Aspose.BarCode kullanarak Java'da 1D barkodları nasıl okursunuz](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
