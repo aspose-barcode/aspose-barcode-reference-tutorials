@@ -1,0 +1,7 @@
+Title: How to create barcode in C# – step‑by‑step guide
+Slug: how-to-create-barcode-in-c-step-by-step-guide
+Category: general
+ProcessedDate: 2026-12-19T11:50:17.000728
+SourceRepo: AI Search API
+Keywords: how to create barcode, generate barcode c#, barcode generator tutorial, custom barcode height, change barcode height
+PRNumber: 193
