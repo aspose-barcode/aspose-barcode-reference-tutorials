@@ -1,0 +1,7 @@
+Title: How to save barcode images and set aspect ratio in C#
+Slug: how-to-save-barcode-images-and-set-aspect-ratio-in-c
+Category: general
+ProcessedDate: 2026-12-19T11:50:18.920769
+SourceRepo: AI Search API
+Keywords: how to save barcode, how to set aspect ratio
+PRNumber: 193
