@@ -1,33 +1,35 @@
 ---
-date: 2026-08-12
-description: Leer hoe je kleine barcode‑labels kunt maken in Java met Aspose.BarCode.
-  Deze gids laat zien hoe je een compact barcode‑label van minimale grootte genereert
-  voor ruimte‑efficiënte ontwerpen.
+date: 2026-12-19
+description: Leer hoe je kleine barcode‑labels kunt genereren in Java met Aspose.BarCode.
+  Deze stapsgewijze gids laat zien hoe je een barcode kunt verkleinen tot de minimale
+  leesbare grootte voor krappe lay‑outs en labelprinter‑beperkingen.
+images:
+- /java/advanced-settings-and-optimization/getting-minimum-barcode-size/og-image.png
 keywords:
+- generate small barcode
 - create tiny barcode
-- compact barcode label
-- how to create small barcode
 - small barcode for label printer
-lastmod: 2026-08-12
-linktitle: kleine barcode‑labels maken
-og_description: Leer hoe je kleine barcode‑labels maakt in Java met Aspose.BarCode.
-  Deze tutorial toont stap‑voor‑stap hoe je een compact barcode‑label van minimale
-  grootte genereert voor krappe lay‑outs.
+- how to create barcode label
+lastmod: 2026-12-19
+linktitle: kleine barcode‑labels genereren
+og_description: Leer hoe je kleine barcode‑labels kunt genereren in Java met Aspose.BarCode.
+  Volg deze tutorial om compacte, high‑density barcodes te maken die leesbaar blijven
+  op krappe printers.
 og_image_alt: Screenshot of a tiny barcode label generated with Aspose.BarCode in
   Java
-og_title: Maak kleine barcode‑labels in Java – compacte barcode‑gids
+og_title: Kleine barcode‑labels genereren in Java – compacte barcode‑gids
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: Learn how to create tiny barcode labels in Java with Aspose.BarCode.
-    This guide shows how to generate a compact barcode label at minimum size for space‑efficient
+  dateModified: '2026-12-19'
+  description: Learn how to generate small barcode labels in Java with Aspose.BarCode.
+    This guide shows how to shrink a barcode to its minimum readable size for space‑efficient
     designs.
-  headline: How to create tiny barcode labels in Java with Aspose.BarCode
+  headline: How to generate small barcode labels in Java with Aspose.BarCode
   type: TechArticle
-- description: Learn how to create tiny barcode labels in Java with Aspose.BarCode.
-    This guide shows how to generate a compact barcode label at minimum size for space‑efficient
+- description: Learn how to generate small barcode labels in Java with Aspose.BarCode.
+    This guide shows how to shrink a barcode to its minimum readable size for space‑efficient
     designs.
-  name: How to create tiny barcode labels in Java with Aspose.BarCode
+  name: How to generate small barcode labels in Java with Aspose.BarCode
   steps:
   - name: Set up the barcode generator
     text: '`BarcodeGenerator` is the primary class that creates a barcode image from
@@ -39,7 +41,7 @@ schemas:
       fit the barcode. Turn off this behavior so you can define your own dimensions.'
   - name: Define the minimum image width and height
     text: Specify the smallest width and height that still allow the barcode to be
-      read. Here we use 1 mm for both dimensions, but you can adjust as needed. >
+      read. Here we use 1 mm for both dimensions, but you can adjust as needed. >
       **Pro tip:** Use the `getImageWidth()` and `getImageHeight()` properties to
       experiment with different sizes until the scanner reliably reads the code.
   - name: Save the barcode image
@@ -67,11 +69,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.BarCode Java API
 tags:
+- generate small barcode
 - barcode generation
 - Aspose.BarCode
 - Java barcode
 - label printing
-title: Hoe kleine barcode‑labels te maken in Java met Aspose.BarCode
+title: Hoe kleine barcode‑labels te genereren in Java met Aspose.BarCode
 url: /nl/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
@@ -80,60 +83,61 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hoe kleine barcode‑labels te maken in Java met Aspose.BarCode
+# Hoe kleine barcode‑labels te genereren in Java met Aspose.BarCode
 
 ## Introductie
 
-Als je **tiny barcode** labels moet maken voor krappe UI‑lay-outs, print‑klare tags, of elke situatie waarin elke millimeter telt, ben je hier op de juiste plek. In deze **barcode generator tutorial Java** lopen we de exacte stappen door die nodig zijn om een barcode te verkleinen tot de kleinst mogelijke grootte terwijl deze scanbaar blijft, met behulp van Aspose.BarCode voor Java. Je krijgt volledige controle over breedte, hoogte en stille zones zodat het label zelfs in de meest beperkte printer past.
+Als je **kleine barcode**‑labels moet **genereren** voor krappe UI‑lay-outs, print‑klare tags, of elke situatie waarin elke millimeter telt, ben je hier op het juiste adres. In deze **barcode generator tutorial Java** lopen we stap voor stap door de exacte handelingen die nodig zijn om een barcode tot de kleinste mogelijke grootte te verkleinen terwijl hij scanbaar blijft, met behulp van Aspose.BarCode voor Java. Je krijgt volledige controle over breedte, hoogte en stille zones zodat het label zelfs in de meest beperkte printer past.
 
 ## Snelle antwoorden
-- **Wat betekent “minimum barcode”?** Het zijn de kleinste afbeeldingsafmetingen die nog voldoen aan de leesbaarheidsvereisten van de symbologie.  
-- **Welke klasse genereert de barcode?** `BarcodeGenerator` uit de Aspose.BarCode bibliotheek.  
-- **Heb ik een licentie nodig voor dit voorbeeld?** Een gratis proefversie werkt voor ontwikkeling; een commerciële licentie is vereist voor productie.  
-- **Kan ik de grootte wijzigen nadat AutoSize is uitgeschakeld?** Ja – je stelt expliciete breedte-/hoogtewaarden in millimeters in.  
+- **Wat betekent “minimum barcode”?** Het zijn de kleinste afbeeldingsafmetingen die nog steeds voldoen aan de leesbaarheidsvereisten van de symbologie.  
+- **Welke klasse genereert de barcode?** `BarcodeGenerator` uit de Aspose.BarCode‑bibliotheek.  
+- **Heb ik een licentie nodig voor dit voorbeeld?** Een gratis trial werkt voor ontwikkeling; een commerciële licentie is vereist voor productie.  
+- **Kan ik de grootte wijzigen nadat AutoSize is uitgeschakeld?** Ja – je stelt expliciete breedte/hoogte‑waarden in millimeters in.  
 - **Is deze aanpak geldig voor alle barcode‑typen?** De meeste 1‑D‑symbologieën (bijv. CODE_128, CODE_39) ondersteunen handmatige afmetingen; controleer de documentatie voor 2‑D‑codes.
 
-## Wat betekent “create minimum barcode”?
+## Wat is “minimum barcode maken”?
 
-Een minimum barcode maken betekent dat je de generator zo configureert dat deze **niet** automatisch de afbeelding vergroot. In plaats daarvan geef je de exacte afmetingen op die je nodig hebt, zodat je de barcode in krappe ruimtes kunt passen zonder verspilde witruimte. Door zelf breedte en hoogte vast te leggen, elimineer je de standaardvulling die veel generators toevoegen, waardoor je een echt compact barcode‑label krijgt dat geschikt is voor labelprinterkoppen die slechts enkele millimeters printbaar gebied aankunnen.
+Een minimum barcode maken betekent dat je de generator zo configureert dat hij **niet** automatisch de afbeelding vergroot. In plaats daarvan geef je de exacte afmetingen op die je nodig hebt, zodat je de barcode in krappe ruimtes kunt passen zonder verspilde witruimte. Door zelf breedte en hoogte vast te leggen, elimineer je de standaard padding die veel generators toevoegen, waardoor je een echt compacte barcode‑label krijgt die geschikt is voor label‑printerkoppen die slechts enkele millimeters printbaar gebied hebben.
 
-## Waarom een barcode generator tutorial Java zoals deze gebruiken?
+## Waarom deze barcode‑generator‑tutorial Java gebruiken?
 
-Je krijgt **ruimte‑efficiënte ontwerpen** – perfect voor mobiele schermen, kassabonnen of compacte labelprinters. Aspose.BarCode ondersteunt **30+ barcode‑symbologieën** en kan afbeeldingen renderen tot **10.000 × 10.000 px** zonder het volledige bestand in het geheugen te laden, waardoor je zowel variëteit als prestaties krijgt. Dezelfde code draait ongewijzigd op Windows, Linux en macOS JVM’s, wat consistente resultaten op alle platforms garandeert.
+Je krijgt **ruimte‑efficiënte ontwerpen** – perfect voor mobiele schermen, kassabonnen of compacte labelprinters. Aspose.BarCode ondersteunt **meer dan 30 barcode‑symbologieën** en kan afbeeldingen renderen tot **10.000 × 10.000 px** zonder het volledige bestand in het geheugen te laden, waardoor je zowel variëteit als prestaties krijgt. Dezelfde code werkt ongewijzigd op Windows, Linux en macOS JVM’s, wat consistente resultaten over platformen heen garandeert.
 
 ## Vereisten
 
-Voordat we in de code duiken, zorg ervoor dat je het volgende hebt:
+Voordat we in de code duiken, zorg dat je het volgende hebt:
 
 1. **Java Development Kit (JDK)** – elke recente versie (8+ aanbevolen).  
-2. **Aspose.BarCode for Java** – download de nieuwste bibliotheek van de Aspose.BarCode voor Java releases‑pagina [download the latest library](https://releases.aspose.com/barcode/java/).  
+2. **Aspose.BarCode for Java** – download de nieuwste bibliotheek vanaf de Aspose.BarCode for Java releases‑pagina [download de nieuwste bibliotheek](https://releases.aspose.com/barcode/java/).  
 
 Laten we nu gaan coderen.
 
-## Import namespaces
+## Importeer namespaces
 
-In je Java‑bronbestand importeer je de benodigde Aspose‑klassen:
-
+Importeer de benodigde Aspose.BarCode‑klassen in je Java‑bestand, zoals `com.aspose.barcode.BarcodeGenerator` en `com.aspose.barcode.GenerationMode`.  
 ```java
 import com.aspose.barcode.generation.AutoSizeMode;
 import com.aspose.barcode.generation.BarcodeGenerator;
 ```
 
-## Stapsgewijze gids om een minimum barcode te maken
+## Stapsgewijze handleiding om een minimum barcode te maken
 
-### Stap 1: De barcode‑generator instellen
+### Stap 1: Stel de barcode‑generator in
 
-`BarcodeGenerator` is de primaire klasse die een barcode‑afbeelding maakt van ruwe data. Het omvat de geselecteerde symbologie, coderingsopties en renderinstellingen.  
+De `BarcodeGenerator`‑klasse is het primaire object van Aspose.BarCode dat een barcode‑afbeelding maakt van ruwe data. Hij omvat de gekozen symbologie, coderingsopties en renderinstellingen.  
+
+`BarcodeGenerator` is de primaire klasse die een barcode‑afbeelding maakt van ruwe data. Hij omvat de geselecteerde symbologie, coderingsopties en renderinstellingen.  
 
 ```java
 BarcodeGenerator bb = new BarcodeGenerator(EncodeTypes.CODE_128, "1234567");
 ```
 
-### Stap 2: AutoSizeMode uitschakelen
+### Stap 2: Schakel AutoSizeMode uit
 
-`AutoSizeMode` bepaalt of de generator automatisch de afbeeldingsgrootte aanpast aan de barcode.  
+`AutoSizeMode` is een enumeratie die de generator vertelt of hij de afbeelding automatisch moet aanpassen aan de barcode‑inhoud.  
 
-Standaard vergroot Aspose.BarCode de afbeelding om de barcode te passen. Schakel dit gedrag uit zodat je je eigen afmetingen kunt definiëren.
+`AutoSizeMode` bepaalt of de generator automatisch de afbeeldingsgrootte aanpast aan de barcode. Standaard vergroot Aspose.BarCode de afbeelding om de barcode te passen. Schakel dit gedrag uit zodat je je eigen afmetingen kunt definiëren.
 
 ```java
 bb.getParameters().setAutoSizeMode(AutoSizeMode.NONE);
@@ -141,16 +145,20 @@ bb.getParameters().setAutoSizeMode(AutoSizeMode.NONE);
 
 ### Stap 3: Definieer de minimale afbeeldingsbreedte en -hoogte
 
-Geef de kleinste breedte en hoogte op die nog steeds mogelijk maken dat de barcode gelezen wordt. Hier gebruiken we 1 mm voor beide afmetingen, maar je kunt dit naar behoefte aanpassen.
+`getImageWidth()` en `getImageHeight()` zijn alleen‑lezen eigenschappen die de huidige bitmap‑afmetingen in millimeters teruggeven.  
+
+Geef de kleinste breedte en hoogte op die nog steeds leesbaar zijn voor de barcode. Hier gebruiken we 1 mm voor beide dimensies, maar je kunt dit aanpassen naar behoefte.
 
 ```java
 bb.getParameters().getImageWidth().setMillimeters(1);
 bb.getParameters().getImageHeight().setMillimeters(1);
 ```
 
-> **Pro tip:** Gebruik de `getImageWidth()` en `getImageHeight()` eigenschappen om te experimenteren met verschillende groottes totdat de scanner de code betrouwbaar leest.
+> **Pro tip:** Gebruik de `getImageWidth()`‑ en `getImageHeight()`‑eigenschappen om te experimenteren met verschillende groottes totdat de scanner de code betrouwbaar leest.
 
 ### Stap 4: Sla de barcode‑afbeelding op
+
+`License` is de klasse die wordt gebruikt om een Aspose.BarCode‑licentiebestand te laden en toe te passen, zodat volledige functionaliteit in productie beschikbaar is.  
 
 Genereer de bitmap en schrijf deze naar een PNG‑bestand. Vervang `dataDir` door het pad waar je de afbeelding wilt opslaan.
 
@@ -158,50 +166,48 @@ Genereer de bitmap en schrijf deze naar een PNG‑bestand. Vervang `dataDir` doo
 javax.imageio.ImageIO.write(bb.generateBarCodeImage(), "PNG", new java.io.File(dataDir + "minimumresult.png"));
 ```
 
-Herhaal de bovenstaande stappen voor elke barcode die je op de minimale grootte moet genereren.
+Herhaal de bovenstaande stappen voor elke barcode die je op de minimumgrootte moet genereren.
 
 ## Waarom kleine barcode‑labels belangrijk zijn
 
-Kleine barcode‑labels besparen materiaal, verkorten de afdruktijd en maken het mogelijk meer informatie in een beperkt gebied te plaatsen. Bijvoorbeeld, een label van 10 mm × 5 mm kan een CODE_128‑barcode bevatten die een standaard label van 30 mm ook zou kunnen, waardoor het gebruik van labelmateriaal met **66 %** wordt verminderd. Compacte labels verbeteren ook de esthetiek van productverpakkingen en stellen ontwerpers in staat extra graphics of tekst naast de barcode te plaatsen zonder overbevolking.
+Kleine barcode‑labels besparen materiaal, verkorten de printtijd en maken het mogelijk meer informatie in een beperkt gebied te plaatsen. Een label van 10 mm × 5 mm kan bijvoorbeeld een CODE_128‑barcode bevatten die ook op een standaard 30 mm‑label past, waardoor het gebruik van label‑stock met **66 %** wordt verminderd. Compacte labels verbeteren ook de esthetiek van productverpakkingen en stellen ontwerpers in staat extra grafische elementen of tekst naast de barcode te plaatsen zonder overbevolking.
 
 ## Veelvoorkomende problemen & oplossingen
-
-`License` is de klasse die wordt gebruikt om een Aspose.BarCode‑licentiebestand te laden en toe te passen.
 
 | Probleem | Oorzaak | Oplossing |
 |----------|---------|-----------|
 | Barcode wordt onleesbaar | Breedte/hoogte te klein voor de gekozen symbologie | Verhoog de millimeterwaarden geleidelijk (bijv. 1,2 mm) en test met een scanner. |
 | `NullPointerException` op `dataDir` | `dataDir` niet geïnitialiseerd | Definieer `String dataDir = "C:/Barcodes/";` voordat je het gebruikt. |
-| Licentie‑exception | De proefversie gebruiken zonder een geldige licentie in productie | Pas het licentiebestand toe via `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");` |
+| Licentie‑exceptie | Gebruik van de trial zonder een geldige licentie in productie | Pas het licentiebestand toe via `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");` |
 
 ## Veelgestelde vragen
 
 **Q: Kan ik de grootte van andere barcode‑typen aanpassen met Aspose.BarCode voor Java?**  
-A: Absoluut! De bibliotheek ondersteunt veel 1‑D en 2‑D symbologieën, en je kunt hun afmetingen op dezelfde manier regelen als hier getoond.
+A: Absoluut! De bibliotheek ondersteunt veel 1‑D‑ en 2‑D‑symbologieën, en je kunt hun afmetingen op dezelfde manier regelen als hier getoond.
 
-**Q: Is Aspose.BarCode geschikt voor enterprise‑level toepassingen?**  
-A: Ja, het wordt breed toegepast in grootschalige systemen vanwege de betrouwbaarheid, uitgebreide formatondersteuning en hoge‑prestaties bij generatie.
+**Q: Is Aspose.BarCode geschikt voor enterprise‑niveau toepassingen?**  
+A: Ja, het wordt breed ingezet in grootschalige systemen vanwege de betrouwbaarheid, uitgebreide formatondersteuning en hoge‑prestaties bij generatie.
 
 **Q: Zijn er licentie‑overwegingen voor commerciële projecten?**  
-A: Een commerciële licentie is vereist voor productiegebruik. Details zijn beschikbaar op de Aspose.BarCode aankooppagina [purchase a license](https://purchase.aspose.com/buy).
+A: Een commerciële licentie is vereist voor productiegebruik. Details zijn beschikbaar op de Aspose.BarCode‑aankooppagina [een licentie kopen](https://purchase.aspose.com/buy).
 
-**Q: Hoe kan ik hulp krijgen als ik problemen ondervind?**  
-A: Bezoek het Aspose.BarCode [forum](https://forum.aspose.com/c/barcode/13) voor community‑ondersteuning of neem direct contact op met de Aspose‑ondersteuning.
+**Q: Hoe krijg ik hulp als ik tegen problemen aanloop?**  
+A: Bezoek het Aspose.BarCode‑[forum](https://forum.aspose.com/c/barcode/13) voor community‑ondersteuning of neem direct contact op met de Aspose‑support.
 
-**Q: Is er een gratis proefversie beschikbaar?**  
-A: Ja, je kunt een volledig functionele proefversie downloaden van de Aspose.BarCode releases‑pagina [download trial](https://releases.aspose.com/).
+**Q: Is een gratis trial beschikbaar?**  
+A: Ja, je kunt een volledig functionele trial downloaden vanaf de Aspose.BarCode‑releases‑pagina [download proefversie](https://releases.aspose.com/).
 
 ## Conclusie
 
-In deze **barcode generator tutorial Java** heb je geleerd hoe je **tiny barcode** labels maakt door auto‑sizing uit te schakelen en handmatig de afbeeldingsafmetingen in te stellen. Of je nu een mobiele app, een point‑of‑sale‑systeem of een andere oplossing bouwt die compacte barcodes vereist, deze stappen geven je precieze controle over de uiteindelijke output terwijl de scanbetrouwbaarheid behouden blijft.
+In deze **barcode generator tutorial Java** heb je geleerd hoe je **kleine barcode**‑labels kunt **genereren** door auto‑sizing uit te schakelen en handmatig de afbeeldingsafmetingen in te stellen. Of je nu een mobiele app, een kassasysteem of een andere oplossing bouwt die compacte barcodes vereist, deze stappen geven je precieze controle over de uiteindelijke output terwijl de scanbetrouwbaarheid behouden blijft.
 
 ---
 
-**Last Updated:** 2026-08-12  
+**Last Updated:** 2026-12-19  
 **Tested With:** Aspose.BarCode 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## Gerelateerde tutorials
 
@@ -209,7 +215,9 @@ In deze **barcode generator tutorial Java** heb je geleerd hoe je **tiny barcode
 - [aspose barcode java: CODE_128 barcode maken met grootte‑eenheid](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Barcode genereren Java – Afbeeldingsresolutie instellen met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
