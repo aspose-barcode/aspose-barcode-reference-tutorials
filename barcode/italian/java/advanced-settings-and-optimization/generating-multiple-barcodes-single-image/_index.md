@@ -1,25 +1,28 @@
 ---
-date: 2026-10-19
+date: 2026-12-19
 description: Scopri come creare QR code java e generare più codici a barre in un'unica
   immagine usando Aspose.BarCode for Java. Include configurazione, codice e risoluzione
   dei problemi.
+images:
+- /java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/og-image.png
 keywords:
 - create qr code java
-- how to create qr
 - java barcode library
 - generate multiple barcodes
 - aspose trial license
-lastmod: 2026-10-19
+- how to create qr
+lastmod: 2026-12-19
 linktitle: Generazione di più codici a barre in un'unica immagine
 og_description: Crea QR code java e combina diversi tipi di codici a barre in un'unica
-  immagine con Aspose.BarCode for Java. Segui la guida passo‑passo, visualizza gli
-  snippet di codice e scopri i consigli per la risoluzione dei problemi.
+  immagine usando Aspose.BarCode for Java. Questa guida passo‑passo mostra frammenti
+  di codice, consigli di configurazione e suggerimenti per la risoluzione dei problemi
+  per una generazione affidabile dei codici a barre.
 og_image_alt: Screenshot of a Java application generating a QR code and other barcodes
   on one combined image
-og_title: Crea QR code java – genera più codici a barre in un'unica immagine
+og_title: Crea QR code java – genera più codici a barre in un'immagine
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-19'
   description: Learn how to create QR code java and generate multiple barcodes on
     a single image using Aspose.BarCode for Java. Includes setup, code, and troubleshooting.
   headline: Create QR code java – generate multiple barcodes on one image
@@ -63,7 +66,7 @@ weight: 19
 
 ## Introduzione
 
-In questo tutorial imparerai **come creare QR code java** e unire diversi tipi di codici a barre su una singola tela usando **Aspose.BarCode for Java**. Che tu abbia bisogno di un'etichetta QR compatta, di un codice a barre di prodotto o di un mix di simbologie 2‑D e lineari, questa guida ti accompagna passo dopo passo — dalla configurazione del progetto al salvataggio dell'immagine combinata finale — così potrai iniziare subito a integrare la generazione di codici a barre nelle tue applicazioni Java.
+In questo tutorial imparerai **come creare QR code java** e unire diversi tipi di codici a barre su una singola tela usando **Aspose.BarCode for Java**. Che tu abbia bisogno di un'etichetta QR compatta, di un codice a barre di prodotto o di un mix di simbologie 2‑D e lineari, questa guida ti accompagna passo passo — dall'impostazione del progetto al salvataggio dell'immagine combinata finale — così potrai iniziare subito a integrare la generazione di codici a barre nelle tue applicazioni Java. L'approccio funziona su Java 8 e versioni successive, e lo stesso codice può essere riutilizzato in ambienti desktop, server o Android.
 
 ## Risposte rapide
 - **Quale libreria dovrei usare?** Aspose.BarCode for Java fornisce il set più completo di simbologie.  
@@ -74,25 +77,29 @@ In questo tutorial imparerai **come creare QR code java** e unire diversi tipi d
 
 ## Cos'è create QR code java?
 
-`create QR code java` si riferisce al processo di trasformare una stringa di testo in una matrice bidimensionale che può essere scansionata da smartphone o lettori di codici a barre. Aspose.BarCode per Java esegue la codifica e il rendering, così puoi concentrarti sulla logica di business invece di gestire le immagini a livello di pixel.
+`create QR code java` è il processo di conversione di una stringa di testo in una matrice bidimensionale che smartphone o scanner di codici a barre possono leggere. In Java, questa matrice viene resa come file immagine che può essere visualizzato, stampato o incorporato in altri documenti. Aspose.BarCode for Java gestisce la codifica, il livello di correzione degli errori e il rendering dei pixel, così non devi occuparti della manipolazione di immagini a basso livello.
 
-## Perché usare Aspose.BarCode Java per generare codici a barre java?
+## Perché usare Aspose.BarCode Java per generare barcode java?
 
-Aspose.BarCode supporta **oltre 50 simbologie di codici a barre**—incluse QR, Data Matrix, Code 128, AZTEC e codici lineari tradizionali—rendendola la libreria Java di codici a barre più versatile. Renderizza **immagini anti‑alias a fino a 1200 dpi**, garantendo scansioni nitide su schermo e stampa. L'API richiede solo la JVM e fornisce un modello di configurazione fluido per personalizzare dimensione, colore, margini e correzione degli errori in poche righe di codice.
+Aspose.BarCode supporta oltre 50 simbologie — inclusi QR, Data Matrix, Code 128, AZTEC e codici lineari tradizionali — rendendola una libreria Java di codici a barre versatile. Renderizza immagini anti‑alias fino a 1200 dpi e può generare file raster fino a 2000 × 2000 pixel. L'API pure‑Java funziona su qualsiasi JVM, dai server on‑premise ai container cloud.
+
+I vantaggi aggiuntivi includono output ad alta risoluzione, ampie opzioni di personalizzazione e un'API semplice che funziona su tutte le principali piattaforme.
 
 ## Prerequisiti
 
-- Una solida conoscenza dei fondamenti di Java.  
-- JDK 8 o versioni successive installati e configurati nel tuo PATH.  
-- Il JAR di Aspose.BarCode per Java (scaricabile dalla pagina ufficiale di download di Aspose.BarCode per Java).  
+- Una solida comprensione dei fondamenti di Java.  
+- JDK 8 o superiore installato e configurato nel tuo `PATH`.  
+- Il JAR di Aspose.BarCode for Java (scaricabile dalla pagina ufficiale di download di Aspose.BarCode for Java).  
 - Un IDE come IntelliJ IDEA o Eclipse per modificare ed eseguire il campione.  
+- (Opzionale) Un file di licenza di prova se desideri valutare l'intero set di funzionalità senza restrizioni.
 
 ## Importa namespace
 
-Le istruzioni di importazione introducono le classi di Aspose.BarCode come `BarcodeGenerator`, `EncodeTypes` e `BarCodeImageFormat` nello scope, permettendoti di riferirti a esse senza nomi completamente qualificati.  
-`BarcodeGenerator` è la classe principale usata per configurare e generare immagini di codici a barre.  
-`EncodeTypes` è un enum in Aspose.BarCode che specifica la simbologia del codice a barre da generare.  
-`BarCodeImageFormat` definisce il formato immagine di output per il codice a barre generato.
+Le istruzioni di importazione portano le classi di Aspose.BarCode nello scope, permettendoti di riferirti a esse senza nomi completamente qualificati.  
+
+- `BarcodeGenerator` è la classe principale che crea immagini di codici a barre da stringhe di dati.  
+- `EncodeTypes` è un enum che specifica quale simbologia di codice a barre generare.  
+- `BarCodeImageFormat` definisce il formato immagine di output per il codice a barre generato.
 
 ## Passo 1: impostare la directory delle risorse
 
@@ -117,7 +124,7 @@ import com.aspose.barcode.generation.BarcodeGenerator;
 
 ## Passo 2: creare una collezione di codici a barre
 
-Una `HashMap<String, EncodeTypes>` memorizza la stringa di dati di ciascun codice a barre insieme alla simbologia che desideri utilizzare. `HashMap` è una collezione Java che associa chiavi a valori. Questa collezione alimenta il ciclo di generazione che segue. `EncodeTypes` è un enum che specifica quale tipo di codice a barre generare.
+Un `HashMap<String, EncodeTypes>` memorizza la stringa di dati di ciascun codice a barre insieme alla simbologia che desideri utilizzare. `HashMap` è una collezione Java che mappa chiavi a valori. Questa collezione guida il ciclo di generazione che segue.
 
 ```java
 // The path to the resource directory.
@@ -127,7 +134,11 @@ String dataDir = Utils.getDataDir(GenerateMultipleBarcodesOnASingleImage.class)
 
 ## Passo 3: generare immagini di codici a barre
 
-Il ciclo di generazione itera sulla `HashMap`, crea un `BarcodeGenerator` per ogni voce e chiama `generateBarCodeImage()` per ottenere un `BufferedImage`. `generateBarCodeImage()` crea un `BufferedImage` contenente il codice a barre renderizzato. `BufferedImage` è una classe Java che rappresenta un'immagine in memoria. Tutte le immagini vengono aggiunte a un `ArrayList<BufferedImage>` per il compositing successivo. `ArrayList` è un'implementazione di lista ridimensionabile in Java.
+Il ciclo di generazione itera sul `HashMap`, crea un `BarcodeGenerator` per ogni voce e chiama `generateBarCodeImage()` per ottenere un `BufferedImage`.  
+
+`BarcodeGenerator` è la classe principale in Aspose.BarCode for Java che crea immagini di codici a barre da stringhe di dati.  
+
+`BufferedImage` è una classe Java che rappresenta un'immagine in memoria, che puoi successivamente disegnare su un'altra tela. Tutte le immagini vengono aggiunte a un `ArrayList<BufferedImage>` per il compositing successivo. `ArrayList` è un'implementazione di lista ridimensionabile in Java.
 
 ```java
 HashMap<String, EncodeTypes> collection = new HashMap<>();
@@ -141,7 +152,9 @@ collection.put("Aztec BarCode", EncodeTypes.AZTEC);
 
 ## Passo 4: creare un'immagine combinata
 
-Innanzitutto, l'algoritmo calcola la **larghezza massima** tra tutte le immagini dei codici a barre e l'**altezza totale** necessaria per impilarle verticalmente con spaziatura opzionale. Poi crea un `BufferedImage` di quella dimensione e disegna ogni codice a barre sulla tela usando un oggetto `Graphics2D`. `Graphics2D` è una classe Java che fornisce capacità di rendering 2D per disegnare forme e immagini.
+Prima, l'algoritmo calcola la **larghezza massima** tra tutte le immagini di codici a barre e l'**altezza totale** necessaria per impilarle verticalmente con spaziatura opzionale. Poi crea un `BufferedImage` di quelle dimensioni e disegna ogni codice a barre sulla tela usando un oggetto `Graphics2D`.  
+
+`Graphics2D` è una classe Java che fornisce capacità di rendering 2D per disegnare forme e immagini. Riutilizzando una singola istanza di `Graphics2D` minimizzi il sovraccarico di allocazione degli oggetti e migliori le prestazioni quando elabori decine di codici a barre.
 
 ```java
 ArrayList<BufferedImage> images = new ArrayList<>();
@@ -154,7 +167,7 @@ for (Object key : collection.keySet()) {
 
 ## Passo 5: salvare il risultato
 
-Infine, l'immagine composita viene scritta su disco con `ImageIO.write`, usando il formato specificato (PNG, JPEG, BMP o TIFF). `ImageIO.write` scrive un `BufferedImage` in un file nel formato indicato. Il percorso del file è relativo alla directory delle risorse definita in precedenza.
+Infine, l'immagine composita viene scritta su disco con `ImageIO.write`, usando il formato specificato (PNG, JPEG, BMP o TIFF). `ImageIO.write` scrive un `BufferedImage` su un file nel formato scelto. Il percorso del file è relativo alla directory delle risorse definita in precedenza, facilitando il reperimento dell'output dal tuo ambiente di sviluppo.
 
 ```java
 int maxWidth = 0;
@@ -180,17 +193,19 @@ for (int i = 0; i < images.size(); ++i) {
 }
 ```
 
-## Casi d'uso comuni per la generazione di più codici a barre
+## Casi d'uso comuni per generare più codici a barre
 
-- **Etichette di confezionamento** – combina codici prodotto, lotto e spedizione su un'unica etichetta per ridurre i costi di stampa.  
-- **Biglietti per eventi** – incorpora identificatori QR, Data Matrix e Code 128 per diverse postazioni di scansione in una sede.  
-- **Gestione dell'inventario** – visualizza SKU, dati di tag RFID e numeri di serie insieme per una rapida verifica e tracciabilità.
+- **Etichette di imballaggio** – combina codici prodotto, lotto e spedizione su un'unica etichetta per ridurre i costi di stampa.  
+- **Biglietti per eventi** – incorpora identificatori QR, Data Matrix e Code 128 per diverse stazioni di scansione in una sede.  
+- **Gestione dell'inventario** – visualizza SKU, dati tag RFID e numeri di serie insieme per una rapida verifica e tracciabilità.  
+- **Etichette di prezzo al dettaglio** – mostra un codice a barre UPC accanto a un QR code che collega ai dettagli del prodotto online, tutto su un unico foglio stampabile.
 
 ## Risoluzione dei problemi e consigli
 
-- **Problemi di dimensione dell'immagine** – regola la variabile `offset` per aumentare o diminuire la spaziatura tra i codici a barre.  
+- **Problemi di dimensione dell'immagine** – regola la variabile `offset` per aumentare o diminuire lo spazio tra i codici a barre.  
 - **Simbologia non supportata** – verifica che la tua versione di Aspose.BarCode supporti il tipo di codice a barre desiderato; le versioni più recenti aggiungono codici 2‑D aggiuntivi.  
 - **Prestazioni** – riutilizza un unico oggetto `Graphics2D` quando generi molte immagini in un ciclo per ridurre il sovraccarico di allocazione degli oggetti.  
+- **Consumo di memoria** – per batch molto grandi, considera di scrivere ogni codice a barre in un file temporaneo e comporre usando API di streaming per evitare di mantenere tutti gli oggetti `BufferedImage` in memoria contemporaneamente.
 
 ## Domande frequenti
 
@@ -198,47 +213,37 @@ for (int i = 0; i < images.size(); ++i) {
 A: Sì. Usa le proprietà di `BarcodeGenerator` come `setBarColor`, `setBackgroundColor` e `setXDimension` per stilizzare ogni codice a barre in modo indipendente prima di aggiungerlo alla tela.
 
 **Q: Aspose.BarCode è compatibile con diverse simbologie di codici a barre?**  
-A: Assolutamente. La libreria supporta oltre 50 simbologie, incluse CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 e AZTEC, come dimostrato in questo tutorial.
+A: Assolutamente. La libreria supporta oltre 50 simbologie, inclusi CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 e AZTEC, come mostrato in questo tutorial.
 
-**Q: Come integrazione Aspose.BarCode nel mio progetto Java?**  
-A: Scarica il JAR dalla pagina di download della libreria Aspose.BarCode per Java, aggiungilo al classpath del tuo progetto e importa i namespace richiesti come mostrato nella sezione “Importa namespace”.
+**Q: Come integro Aspose.BarCode nel mio progetto Java?**  
+A: Scarica il JAR dalla pagina di download della libreria Aspose.BarCode for Java, aggiungilo al classpath del tuo progetto e importa gli spazi dei nomi richiesti come mostrato nella sezione “Importa namespace”.
 
 **Q: Posso usare Aspose.BarCode per applicazioni commerciali?**  
-A: Sì. Acquista una licenza dalla pagina di acquisto della licenza Aspose.BarCode per rimuovere le limitazioni della versione di prova e ottenere supporto completo per la produzione.
+A: Sì. Acquista una licenza dalla pagina di acquisto della licenza Aspose.BarCode per rimuovere le limitazioni della versione di prova e ottenere il supporto completo per la produzione.
 
 **Q: Sono disponibili opzioni di prova per Aspose.BarCode?**  
-A: Certamente. Una licenza di prova gratuita è disponibile dalla pagina di download della prova gratuita di Aspose.BarCode, fornendoti pieno accesso all'API per la valutazione.
+A: Certamente. Una licenza di prova gratuita è disponibile dalla pagina di download della prova gratuita di Aspose.BarCode, offrendoti pieno accesso all'API per la valutazione.
 
 **Q: Come genero un QR code ad alta risoluzione per la stampa?**  
-A: Imposta la proprietà `setResolutionDpi` su `BarcodeGenerator` prima di chiamare `generateBarCodeImage()`, quindi salva il risultato in un formato lossless come PNG.
+A: Imposta la proprietà `setResolutionDpi` sul `BarcodeGenerator` prima di chiamare `generateBarCodeImage()`, quindi salva il risultato in un formato lossless come PNG.
 
 **Q: Cosa devo fare se l'immagine combinata appare troncata?**  
 A: Verifica che i calcoli di `offset` e delle dimensioni della tela tengano correttamente conto di tutte le altezze dei codici a barre; aumentare l'altezza della tela o ridurre le dimensioni dei singoli codici a barre risolve la maggior parte dei problemi di troncamento.
 
----
+## Articoli correlati
 
-**Ultimo aggiornamento:** 2026-10-19  
-**Testato con:** Aspose.BarCode for Java 24.11  
-**Autore:** Aspose  
+- [Come creare immagine di codice a barre Java – Aggiungi bordo con Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
+- [Come generare codice a barre Java: salvare su stream con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
+- [Come generare codice a barre Java e stampare il codice a barre con Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 
-
-
-
-
-
-
+**Last Updated:** 2026-12-19  
+**Tested With:** Aspose.BarCode for Java 24.11  
+**Author:** Aspose
 
 ```java
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-## Tutorial correlati
-
-- [Come creare immagine di codice a barre Java – Aggiungi bordo con Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-- [Come generare codice a barre Java: Salva su stream con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-- [Come generare codice a barre Java e stampare il codice a barre con Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

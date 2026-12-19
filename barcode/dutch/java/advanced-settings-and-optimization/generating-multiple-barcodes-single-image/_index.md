@@ -1,24 +1,26 @@
 ---
-date: 2026-10-19
-description: Leer hoe u QR code java maakt en meerdere barcodes op één afbeelding
-  genereert met Aspose.BarCode for Java. Inclusief installatie, code en probleemoplossing.
+date: 2026-12-19
+description: Leer hoe u QR code java kunt maken en meerdere barcodes op één afbeelding
+  kunt genereren met Aspose.BarCode for Java. Inclusief installatie, code en probleemoplossing.
+images:
+- /java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/og-image.png
 keywords:
 - create qr code java
-- how to create qr
 - java barcode library
 - generate multiple barcodes
 - aspose trial license
-lastmod: 2026-10-19
-linktitle: Meerdere barcodes genereren op één afbeelding
-og_description: Maak QR code java en combineer verschillende barcode‑typen tot één
-  afbeelding met Aspose.BarCode for Java. Volg de stapsgewijze handleiding, bekijk
-  code‑fragmenten en leer tips voor probleemoplossing.
+- how to create qr
+lastmod: 2026-12-19
+linktitle: Meerdere barcodes op één afbeelding genereren
+og_description: Maak QR code java en combineer verschillende barcode‑typen in één
+  afbeelding met Aspose.BarCode for Java. Deze stapsgewijze gids toont code‑fragmenten,
+  configuratietips en advies voor probleemoplossing voor betrouwbare barcode‑generatie.
 og_image_alt: Screenshot of a Java application generating a QR code and other barcodes
   on one combined image
-og_title: QR code java maken – genereer meerdere barcodes op één afbeelding
+og_title: QR code java maken – meerdere barcodes op afbeelding genereren
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-19'
   description: Learn how to create QR code java and generate multiple barcodes on
     a single image using Aspose.BarCode for Java. Includes setup, code, and troubleshooting.
   headline: Create QR code java – generate multiple barcodes on one image
@@ -58,11 +60,11 @@ weight: 19
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# QR-code java maken – meerdere barcodes op één afbeelding genereren
+# Maak QR-code java – genereer meerdere barcodes op één afbeelding
 
 ## Inleiding
 
-In deze tutorial leer je **how to create QR code java** en combineer je verschillende barcode‑typen op één canvas met behulp van **Aspose.BarCode for Java**. Of je nu een compact QR‑label, een productbarcode of een mix van 2‑D‑ en lineaire symbologieën nodig hebt, deze gids leidt je stap voor stap—van projectconfiguratie tot het opslaan van de uiteindelijke gecombineerde afbeelding—zodat je direct barcode‑generatie in je Java‑applicaties kunt integreren.
+In deze tutorial leer je **hoe je QR-code java maakt** en verschillende barcode‑typen samenvoegt op één canvas met behulp van **Aspose.BarCode for Java**. Of je nu een compact QR‑label, een productbarcode of een mix van 2‑D‑ en lineaire symbologieën nodig hebt, deze gids leidt je stap voor stap—van projectconfiguratie tot het opslaan van de uiteindelijke gecombineerde afbeelding—zodat je direct barcode‑generatie in je Java‑applicaties kunt integreren. De aanpak werkt op Java 8 en hoger, en dezelfde code kan hergebruikt worden in desktop‑, server‑ of Android‑omgevingen.
 
 ## Snelle antwoorden
 - **Welke bibliotheek moet ik gebruiken?** Aspose.BarCode for Java provides the most complete set of symbologies.  
@@ -73,29 +75,35 @@ In deze tutorial leer je **how to create QR code java** en combineer je verschil
 
 ## Wat is create QR code java?
 
-`create QR code java` verwijst naar het proces waarbij een tekststring wordt omgezet in een tweedimensionale matrix die kan worden gescand door smartphones of barcode‑lezers. Aspose.BarCode for Java voert de codering en weergave uit, zodat je je kunt concentreren op de businesslogica in plaats van op pixel‑niveau beeldverwerking.
+`create QR code java` is the process of converting a text string into a two‑dimensional matrix that smartphones or barcode scanners can read. In Java, this matrix is rendered as an image file that can be displayed, printed, or embedded in other documents. Aspose.BarCode for Java handles the encoding, error‑correction level, and pixel rendering, so you do not need to manage low‑level image manipulation yourself.
 
 ## Waarom Aspose.BarCode Java gebruiken voor generate barcodes java?
 
-Aspose.BarCode ondersteunt **meer dan 50 barcode‑symbologieën**—inclusief QR, Data Matrix, Code 128, AZTEC en traditionele lineaire codes—waardoor het de meest veelzijdige Java‑barcode‑bibliotheek is. Het rendert **anti‑aliased afbeeldingen tot 1200 dpi**, wat zorgt voor scherpe scans op scherm en print. De API vereist alleen de JVM en biedt een vloeiend configuratiemodel om grootte, kleur, marges en foutcorrectie aan te passen in slechts een paar regels code.
+Aspose.BarCode supports over 50 symbologies—including QR, Data Matrix, Code 128, AZTEC, and traditional linear codes—making it a versatile Java barcode library. It renders anti‑aliased images up to 1200 dpi and can generate raster files up to 2000 × 2000 pixels. The pure‑Java API runs on any JVM, from on‑premise servers to cloud containers.
 
-## Vereisten
+Additional benefits include high‑resolution output, extensive customization options, and a straightforward API that works across all major platforms.
 
-- Een solide begrip van de Java‑basisprincipes.  
-- JDK 8 of nieuwer geïnstalleerd en geconfigureerd in je PATH.  
-- De Aspose.BarCode for Java JAR (download van de officiële Aspose.BarCode for Java downloadpagina).  
-- Een IDE zoals IntelliJ IDEA of Eclipse voor het bewerken en uitvoeren van het voorbeeld.  
+## Prerequisites
 
-## Importeren van namespaces
+Before you begin, make sure you have:
 
-Import‑statements brengen Aspose.BarCode‑klassen zoals `BarcodeGenerator`, `EncodeTypes` en `BarCodeImageFormat` in scope, zodat je ze kunt refereren zonder volledig gekwalificeerde namen.  
-`BarcodeGenerator` is de hoofdklasse die wordt gebruikt om barcode‑afbeeldingen te configureren en te genereren.  
-`EncodeTypes` is een enum in Aspose.BarCode die de te genereren barcode‑symbologie specificeert.  
-`BarCodeImageFormat` definieert het uitvoer‑afbeeldingsformaat voor de gegenereerde barcode.
+- A solid grasp of Java fundamentals.  
+- JDK 8 or newer installed and configured in your `PATH`.  
+- The Aspose.BarCode for Java JAR (download from the official Aspose.BarCode for Java download page).  
+- An IDE such as IntelliJ IDEA or Eclipse for editing and running the sample.  
+- (Optional) A trial license file if you want to evaluate the full feature set without restrictions.
 
-## Stap 1: stel de resource‑directory in
+## Import namespaces
 
-De **resource‑directory** is de map op je bestandssysteem waarin alle gegenereerde barcode‑afbeeldingen worden weggeschreven. Het één keer definiëren houdt je project georganiseerd en maakt het eenvoudig om oude bestanden op te ruimen.
+Import statements bring Aspose.BarCode classes into scope, allowing you to reference them without fully‑qualified names.  
+
+- `BarcodeGenerator` is the core class that creates barcode images from data strings.  
+- `EncodeTypes` is an enum that specifies which barcode symbology to generate.  
+- `BarCodeImageFormat` defines the output image format for the generated barcode.
+
+## Step 1: set the resource directory
+
+The **resource directory** is the folder on your file system where all generated barcode images will be written. Defining it once keeps your project organized and makes it easy to clean up old files.
 
 ```java
 import java.awt.Color;
@@ -114,9 +122,9 @@ import com.aspose.barcode.EncodeTypes;
 import com.aspose.barcode.generation.BarcodeGenerator;
 ```
 
-## Stap 2: maak een collectie van barcodes
+## Step 2: create a collection of barcodes
 
-Een `HashMap<String, EncodeTypes>` slaat de gegevensstring van elke barcode op samen met de symbologie die je wilt gebruiken. `HashMap` is een Java‑collectie die sleutels aan waarden koppelt. Deze collectie stuurt de daaropvolgende generatie‑lus aan. `EncodeTypes` is een enum die aangeeft welk barcode‑type moet worden gegenereerd.
+A `HashMap<String, EncodeTypes>` stores each barcode’s data string together with the symbology you want to use. `HashMap` is a Java collection that maps keys to values. This collection drives the generation loop that follows.
 
 ```java
 // The path to the resource directory.
@@ -124,9 +132,13 @@ String dataDir = Utils.getDataDir(GenerateMultipleBarcodesOnASingleImage.class)
         + "BarcodeReader/advanced_features/";
 ```
 
-## Stap 3: genereer barcode‑afbeeldingen
+## Step 3: generate barcode images
 
-De generatie‑lus iterereert over de `HashMap`, maakt voor elke invoer een `BarcodeGenerator` aan en roept `generateBarCodeImage()` aan om een `BufferedImage` te verkrijgen. `generateBarCodeImage()` creëert een `BufferedImage` met de gerenderde barcode. `BufferedImage` is een Java‑klasse die een afbeelding in het geheugen vertegenwoordigt. Alle afbeeldingen worden toegevoegd aan een `ArrayList<BufferedImage>` voor later samenvoegen. `ArrayList` is een dynamische lijstimplementatie in Java.
+The generation loop iterates over the `HashMap`, creates a `BarcodeGenerator` for each entry, and calls `generateBarCodeImage()` to obtain a `BufferedImage`.  
+
+`BarcodeGenerator` is the core class in Aspose.BarCode for Java that creates barcode images from data strings.  
+
+`BufferedImage` is a Java class representing an image in memory, which you can later draw onto another canvas. All images are added to an `ArrayList<BufferedImage>` for later compositing. `ArrayList` is a resizable list implementation in Java.
 
 ```java
 HashMap<String, EncodeTypes> collection = new HashMap<>();
@@ -138,9 +150,11 @@ collection.put("979026000043", EncodeTypes.EAN_13);
 collection.put("Aztec BarCode", EncodeTypes.AZTEC);
 ```
 
-## Stap 4: maak een gecombineerde afbeelding
+## Step 4: create a combined image
 
-Eerst berekent het algoritme de **maximale breedte** van alle barcode‑afbeeldingen en de **totale hoogte** die nodig is om ze verticaal te stapelen met optionele tussenruimte. Vervolgens maakt het een `BufferedImage` van die grootte en tekent elke barcode op het canvas met behulp van een `Graphics2D`‑object. `Graphics2D` is een Java‑klasse die 2D‑renderingsmogelijkheden biedt voor het tekenen van vormen en afbeeldingen.
+First, the algorithm calculates the **maximum width** among all barcode images and the **total height** required to stack them vertically with optional spacing. Then it creates a `BufferedImage` of that size and draws each barcode onto the canvas using a `Graphics2D` object.  
+
+`Graphics2D` is a Java class that provides 2D rendering capabilities for drawing shapes and images. By reusing a single `Graphics2D` instance you minimise object allocation overhead and improve performance when processing dozens of barcodes.
 
 ```java
 ArrayList<BufferedImage> images = new ArrayList<>();
@@ -151,9 +165,9 @@ for (Object key : collection.keySet()) {
 }
 ```
 
-## Stap 5: sla het resultaat op
+## Step 5: save the result
 
-Tenslotte wordt de samengestelde afbeelding naar schijf geschreven met `ImageIO.write`, met het door jou opgegeven formaat (PNG, JPEG, BMP of TIFF). `ImageIO.write` schrijft een `BufferedImage` naar een bestand in het gespecificeerde formaat. Het bestandspad is relatief ten opzichte van de eerder gedefinieerde resource‑directory.
+Finally, the composite image is written to disk with `ImageIO.write`, using the format you specified (PNG, JPEG, BMP, or TIFF). `ImageIO.write` writes a `BufferedImage` to a file in the chosen format. The file path is relative to the resource directory defined earlier, making it easy to locate the output from your development environment.
 
 ```java
 int maxWidth = 0;
@@ -179,57 +193,57 @@ for (int i = 0; i < images.size(); ++i) {
 }
 ```
 
-## Veelvoorkomende gebruikssituaties voor het genereren van meerdere barcodes
+## Common use cases for generating multiple barcodes
 
-- **Verpakkingslabels** – combineer product-, batch- en verzendcodes op één label om de printkosten te verlagen.  
-- **Evenementtickets** – voeg QR, Data Matrix en Code 128‑identifiers toe voor verschillende scanstations op een locatie.  
-- **Voorraadbeheer** – toon SKU, RFID‑taggegevens en serienummers samen voor snelle audit en traceerbaarheid.
+- **Packaging labels** – combine product, batch, and shipping codes on a single label to reduce printing costs.  
+- **Event tickets** – embed QR, Data Matrix, and Code 128 identifiers for different scanning stations at a venue.  
+- **Inventory management** – display SKU, RFID tag data, and serial numbers together for quick audit and traceability.  
+- **Retail price tags** – show a UPC barcode alongside a QR code that links to online product details, all on one printable sheet.
 
-## Probleemoplossing & tips
+## Troubleshooting & tips
 
-- **Problemen met afbeeldingsgrootte** – pas de `offset`‑variabele aan om de tussenruimte tussen barcodes te vergroten of te verkleinen.  
-- **Niet‑ondersteunde symbologie** – controleer of jouw Aspose.BarCode‑versie het gewenste barcode‑type ondersteunt; nieuwere releases voegen extra 2‑D‑codes toe.  
-- **Prestaties** – hergebruik één `Graphics2D`‑object bij het genereren van veel afbeeldingen in een lus om de overhead van objectallocatie te minimaliseren.
+- **Image size issues** – adjust the `offset` variable to increase or decrease spacing between barcodes.  
+- **Unsupported symbology** – verify that your Aspose.BarCode version supports the desired barcode type; newer releases add additional 2‑D codes.  
+- **Performance** – reuse a single `Graphics2D` object when generating many images in a loop to minimise object allocation overhead.  
+- **Memory consumption** – for very large batches, consider writing each barcode to a temporary file and compositing using streaming APIs to avoid keeping all `BufferedImage` objects in memory at once.
 
-## Veelgestelde vragen
+## Frequently asked questions
 
-**Q: Kan ik het uiterlijk van individuele barcodes in de gegenereerde afbeelding aanpassen?**  
-A: Ja. Gebruik de `BarcodeGenerator`‑eigenschappen zoals `setBarColor`, `setBackgroundColor` en `setXDimension` om elke barcode afzonderlijk te stylen voordat je deze aan het canvas toevoegt.
+**Q: Can I customize the appearance of individual barcodes in the generated image?**  
+A: Yes. Use the `BarcodeGenerator` properties such as `setBarColor`, `setBackgroundColor`, and `setXDimension` to style each barcode independently before adding it to the canvas.
 
-**Q: Is Aspose.BarCode compatibel met verschillende barcode‑symbologieën?**  
-A: Absoluut. De bibliotheek ondersteunt meer dan 50 symbologieën, waaronder CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 en AZTEC, zoals in deze tutorial wordt getoond.
+**Q: Is Aspose.BarCode compatible with different barcode symbologies?**  
+A: Absolutely. The library supports 50+ symbologies, including CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13, and AZTEC, as demonstrated in this tutorial.
 
-**Q: Hoe integreer ik Aspose.BarCode in mijn Java‑project?**  
-A: Download de JAR van de Aspose.BarCode for Java bibliotheek‑downloadpagina, voeg deze toe aan de classpath van je project, en importeer de benodigde namespaces zoals weergegeven in de sectie “Import namespaces”.
+**Q: How do I integrate Aspose.BarCode into my Java project?**  
+A: Download the JAR from the Aspose.BarCode for Java library download page, add it to your project’s classpath, and import the required namespaces as shown in the “Import namespaces” section.
 
-**Q: Mag ik Aspose.BarCode gebruiken voor commerciële toepassingen?**  
-A: Ja. Schaf een licentie aan via de Aspose.BarCode licentie‑aankooppagina om proefbeperkingen te verwijderen en volledige productie‑ondersteuning te krijgen.
+**Q: Can I use Aspose.BarCode for commercial applications?**  
+A: Yes. Purchase a license from the Aspose.BarCode license purchase page to remove trial limitations and obtain full production support.
 
-**Q: Zijn er proefopties beschikbaar voor Aspose.BarCode?**  
-A: Zeker. Een gratis proeflicentie is beschikbaar via de Aspose.BarCode gratis‑proef‑downloadpagina, die volledige API‑toegang biedt voor evaluatie.
+**Q: Are there trial options available for Aspose.BarCode?**  
+A: Certainly. A free trial license is available from the Aspose.BarCode free trial download page, giving you full API access for evaluation.
 
-**Q: Hoe genereer ik een hoge‑resolutie QR‑code voor afdrukken?**  
-A: Stel de `setResolutionDpi`‑eigenschap in op de `BarcodeGenerator` voordat je `generateBarCodeImage()` aanroept, en sla vervolgens het resultaat op in een verliesvrij formaat zoals PNG.
+**Q: How do I generate a high‑resolution QR code for printing?**  
+A: Set the `setResolutionDpi` property on the `BarcodeGenerator` before calling `generateBarCodeImage()`, then save the result in a lossless format such as PNG.
 
-**Q: Wat moet ik doen als de gecombineerde afbeelding afgekapt lijkt?**  
-A: Controleer of de `offset`‑ en canvas‑grootte‑berekeningen correct rekening houden met alle barcode‑hoogtes; het verhogen van de canvas‑hoogte of het verkleinen van individuele barcode‑groottes lost de meeste afkappingsproblemen op.
+**Q: What should I do if the combined image appears truncated?**  
+A: Verify that the `offset` and canvas size calculations correctly account for all barcode heights; increasing the canvas height or reducing individual barcode sizes resolves most truncation issues.
 
----
+## Related articles
 
-**Laatst bijgewerkt:** 2026-10-19  
+- [Hoe barcode‑afbeelding maken in Java – Rand toevoegen met Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
+- [Hoe barcode genereren in Java: opslaan naar streams met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
+- [Hoe barcode genereren in Java en barcode afdrukken met Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
+
+**Laatst bijgewerkt:** 2026-12-19  
 **Getest met:** Aspose.BarCode for Java 24.11  
-**Auteur:** Aspose  
+**Auteur:** Aspose
 
 ```java
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-## Gerelateerde tutorials
-
-- [Hoe barcode‑afbeelding maken Java – Rand toevoegen met Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-- [Hoe barcode genereren Java: opslaan naar streams met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-- [Hoe barcode genereren Java en barcode afdrukken met Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

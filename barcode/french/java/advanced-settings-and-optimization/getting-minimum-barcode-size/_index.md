@@ -1,33 +1,37 @@
 ---
-date: 2026-08-12
-description: Apprenez à créer de petites étiquettes de barcode en Java avec Aspose.BarCode.
-  Ce guide montre comment générer une étiquette de barcode compacte à taille minimale
-  pour des conceptions économes en espace.
+date: 2026-12-19
+description: Apprenez à générer de petites étiquettes de code-barres en Java avec
+  Aspose.BarCode. Ce guide étape par étape vous montre comment réduire un code-barres
+  à sa taille minimale lisible pour des mises en page serrées et les contraintes des
+  imprimantes d'étiquettes.
+images:
+- /java/advanced-settings-and-optimization/getting-minimum-barcode-size/og-image.png
 keywords:
+- generate small barcode
 - create tiny barcode
-- compact barcode label
-- how to create small barcode
 - small barcode for label printer
-lastmod: 2026-08-12
-linktitle: créer de petites étiquettes de barcode
-og_description: Apprenez à créer de petites étiquettes de barcode en Java avec Aspose.BarCode.
-  Ce tutoriel montre étape par étape comment générer une étiquette de barcode compacte
-  avec une taille minimale pour des mises en page serrées.
+- how to create barcode label
+lastmod: 2026-12-19
+linktitle: générer de petites étiquettes de code-barres
+og_description: Apprenez à générer de petites étiquettes de code-barres en Java avec
+  Aspose.BarCode. Suivez ce tutoriel pour créer des code-barres compacts et à haute
+  densité qui restent lisibles sur des imprimantes serrées.
 og_image_alt: Screenshot of a tiny barcode label generated with Aspose.BarCode in
   Java
-og_title: Créer de petites étiquettes de barcode en Java – guide de barcode compact
+og_title: Générez de petites étiquettes de code-barres en Java – guide du code-barres
+  compact
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: Learn how to create tiny barcode labels in Java with Aspose.BarCode.
-    This guide shows how to generate a compact barcode label at minimum size for space‑efficient
+  dateModified: '2026-12-19'
+  description: Learn how to generate small barcode labels in Java with Aspose.BarCode.
+    This guide shows how to shrink a barcode to its minimum readable size for space‑efficient
     designs.
-  headline: How to create tiny barcode labels in Java with Aspose.BarCode
+  headline: How to generate small barcode labels in Java with Aspose.BarCode
   type: TechArticle
-- description: Learn how to create tiny barcode labels in Java with Aspose.BarCode.
-    This guide shows how to generate a compact barcode label at minimum size for space‑efficient
+- description: Learn how to generate small barcode labels in Java with Aspose.BarCode.
+    This guide shows how to shrink a barcode to its minimum readable size for space‑efficient
     designs.
-  name: How to create tiny barcode labels in Java with Aspose.BarCode
+  name: How to generate small barcode labels in Java with Aspose.BarCode
   steps:
   - name: Set up the barcode generator
     text: '`BarcodeGenerator` is the primary class that creates a barcode image from
@@ -39,7 +43,7 @@ schemas:
       fit the barcode. Turn off this behavior so you can define your own dimensions.'
   - name: Define the minimum image width and height
     text: Specify the smallest width and height that still allow the barcode to be
-      read. Here we use 1 mm for both dimensions, but you can adjust as needed. >
+      read. Here we use 1 mm for both dimensions, but you can adjust as needed. >
       **Pro tip:** Use the `getImageWidth()` and `getImageHeight()` properties to
       experiment with different sizes until the scanner reliably reads the code.
   - name: Save the barcode image
@@ -67,11 +71,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.BarCode Java API
 tags:
+- generate small barcode
 - barcode generation
 - Aspose.BarCode
 - Java barcode
 - label printing
-title: Comment créer de petites étiquettes de barcode en Java avec Aspose.BarCode
+title: Comment générer de petites étiquettes de code-barres en Java avec Aspose.BarCode
 url: /fr/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
@@ -80,26 +85,26 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Comment créer des étiquettes de code‑barres minuscules en Java avec Aspose.BarCode
+# Comment générer des petites étiquettes de code-barres en Java avec Aspose.BarCode
 
 ## Introduction
 
-Si vous devez **créer des étiquettes de code‑barres minuscules** pour des interfaces très compactes, des étiquettes prêtes à imprimer, ou tout scénario où chaque millimètre compte, vous êtes au bon endroit. Dans ce **tutoriel de génération de code‑barres Java**, nous passerons en revue les étapes exactes nécessaires pour réduire un code‑barres à la plus petite taille possible tout en restant lisible, en utilisant Aspose.BarCode pour Java. Vous disposerez d’un contrôle total sur la largeur, la hauteur et les zones calmes afin que l’étiquette s’adapte même aux imprimantes les plus contraintes.
+Si vous devez **générer de petites étiquettes de code-barres** pour des interfaces serrées, des étiquettes prêtes à imprimer, ou tout scénario où chaque millimètre compte, vous êtes au bon endroit. Dans ce **tutoriel de génération de code-barres Java**, nous passerons en revue les étapes exactes nécessaires pour réduire un code-barres à la plus petite taille possible tout en restant lisible, en utilisant Aspose.BarCode pour Java. Vous aurez un contrôle total sur la largeur, la hauteur et les zones calmes afin que l’étiquette s’adapte même aux imprimantes les plus contraintes.
 
 ## Réponses rapides
-- **Que signifie « code‑barres minimum » ?** Ce sont les plus petites dimensions d’image qui respectent toujours les exigences de lisibilité de la symbologie.  
-- **Quelle classe génère le code‑barres ?** `BarcodeGenerator` de la bibliothèque Aspose.BarCode.  
+- **Que signifie « code-barres minimum » ?** Ce sont les plus petites dimensions d’image qui respectent toujours les exigences de lisibilité de la symbologie.  
+- **Quelle classe génère le code-barres ?** `BarcodeGenerator` de la bibliothèque Aspose.BarCode.  
 - **Ai‑je besoin d’une licence pour cet exemple ?** Une version d’essai gratuite suffit pour le développement ; une licence commerciale est requise pour la production.  
 - **Puis‑je modifier la taille après avoir désactivé AutoSize ?** Oui – vous définissez des valeurs explicites de largeur/hauteur en millimètres.  
 - **Cette approche est‑elle valable pour tous les types de code‑barres ?** La plupart des symbologies 1‑D (par ex., CODE_128, CODE_39) supportent le dimensionnement manuel ; consultez la documentation pour les codes 2‑D.
 
 ## Qu’est‑ce que « créer un code‑barres minimum » ?
 
-Créer un code‑barres minimum signifie configurer le générateur de façon à ce qu’il **ne** redimensionne **pas** automatiquement l’image. Au lieu de cela, vous spécifiez les dimensions exactes dont vous avez besoin, vous permettant d’insérer le code‑barres dans des espaces restreints sans gaspiller d’espace blanc. En fixant vous‑même la largeur et la hauteur, vous éliminez le remplissage par défaut que de nombreux générateurs ajoutent, obtenant ainsi une véritable étiquette de code‑barres compacte adaptée aux têtes d’imprimantes d’étiquettes qui ne traitent que quelques millimètres de zone imprimable.
+Créer un code‑barres minimum signifie configurer le générateur de façon à ce qu’il **ne** redimensionne **pas** automatiquement l’image. Au lieu de cela, vous spécifiez les dimensions exactes dont vous avez besoin, vous permettant d’insérer le code‑barres dans des espaces restreints sans espace blanc gaspillé. En fixant vous‑même la largeur et la hauteur, vous éliminez le remplissage par défaut que de nombreux générateurs ajoutent, obtenant ainsi une véritable étiquette de code‑barres compacte adaptée aux têtes d’imprimantes d’étiquettes qui ne gèrent que quelques millimètres de surface imprimable.
 
 ## Pourquoi utiliser un tutoriel de génération de code‑barres Java comme celui‑ci ?
 
-Vous obtenez des **conceptions économes en espace** – parfaites pour les écrans mobiles, les tickets ou les imprimantes d’étiquettes compactes. Aspose.BarCode prend en charge **plus de 30 symbologies** et peut rendre des images jusqu’à **10 000 × 10 000 px** sans charger le fichier complet en mémoire, vous offrant à la fois variété et performance. Le même code fonctionne sans modification sous Windows, Linux et macOS JVM, garantissant des résultats cohérents sur toutes les plateformes.
+Vous obtenez des **conceptions économes en espace** – parfaites pour les écrans mobiles, les reçus ou les imprimantes d’étiquettes compactes. Aspose.BarCode prend en charge **plus de 30 symbologies de code‑barres** et peut rendre des images jusqu’à **10 000 × 10 000 px** sans charger le fichier complet en mémoire, vous offrant à la fois variété et performance. Le même code fonctionne sans modification sous Windows, Linux et macOS JVM, garantissant des résultats cohérents sur toutes les plateformes.
 
 ## Prérequis
 
@@ -112,8 +117,7 @@ Passons maintenant au codage.
 
 ## Importer les espaces de noms
 
-Dans votre fichier source Java, importez les classes Aspose requises :
-
+Importez les classes Aspose.BarCode requises dans votre fichier Java, telles que `com.aspose.barcode.BarcodeGenerator` et `com.aspose.barcode.GenerationMode`.  
 ```java
 import com.aspose.barcode.generation.AutoSizeMode;
 import com.aspose.barcode.generation.BarcodeGenerator;
@@ -121,7 +125,9 @@ import com.aspose.barcode.generation.BarcodeGenerator;
 
 ## Guide étape par étape pour créer un code‑barres minimum
 
-### Étape 1 : Configurer le générateur de code‑barres
+### Étape 1 : Configurer le générateur de code‑barres
+
+La classe `BarcodeGenerator` est l’objet principal d’Aspose.BarCode qui crée une image de code‑barres à partir de données brutes. Elle encapsule la symbologie choisie, les options d’encodage et les paramètres de rendu.  
 
 `BarcodeGenerator` est la classe principale qui crée une image de code‑barres à partir de données brutes. Elle encapsule la symbologie sélectionnée, les options d’encodage et les paramètres de rendu.  
 
@@ -129,19 +135,21 @@ import com.aspose.barcode.generation.BarcodeGenerator;
 BarcodeGenerator bb = new BarcodeGenerator(EncodeTypes.CODE_128, "1234567");
 ```
 
-### Étape 2 : Désactiver AutoSizeMode
+### Étape 2 : Désactiver AutoSizeMode
 
-`AutoSizeMode` détermine si le générateur ajuste automatiquement la taille de l’image pour contenir le code‑barres.  
+`AutoSizeMode` est une énumération qui indique au générateur s’il doit redimensionner automatiquement l’image pour s’adapter au contenu du code‑barres.  
 
-Par défaut, Aspose.BarCode agrandit l’image pour accueillir le code‑barres. Désactivez ce comportement afin de pouvoir définir vos propres dimensions.
+`AutoSizeMode` détermine si le générateur ajuste automatiquement la taille de l’image pour contenir le code‑barres. Par défaut, Aspose.BarCode agrandit l’image pour accueillir le code‑barres. Désactivez ce comportement afin de définir vos propres dimensions.
 
 ```java
 bb.getParameters().setAutoSizeMode(AutoSizeMode.NONE);
 ```
 
-### Étape 3 : Définir la largeur et la hauteur d’image minimales
+### Étape 3 : Définir la largeur et la hauteur d’image minimales
 
-Spécifiez la plus petite largeur et hauteur qui permettent toujours la lecture du code‑barres. Ici nous utilisons 1 mm pour les deux dimensions, mais vous pouvez ajuster selon vos besoins.
+`getImageWidth()` et `getImageHeight()` sont des propriétés en lecture seule qui renvoient les dimensions actuelles du bitmap en millimètres.  
+
+Spécifiez la largeur et la hauteur les plus petites qui permettent toujours la lecture du code‑barres. Ici nous utilisons 1 mm pour les deux dimensions, mais vous pouvez ajuster selon vos besoins.
 
 ```java
 bb.getParameters().getImageWidth().setMillimeters(1);
@@ -150,7 +158,9 @@ bb.getParameters().getImageHeight().setMillimeters(1);
 
 > **Astuce :** Utilisez les propriétés `getImageWidth()` et `getImageHeight()` pour expérimenter différentes tailles jusqu’à ce que le scanner lise de façon fiable le code.
 
-### Étape 4 : Enregistrer l’image du code‑barres
+### Étape 4 : Enregistrer l’image du code‑barres
+
+`License` est la classe utilisée pour charger et appliquer un fichier de licence Aspose.BarCode, garantissant le fonctionnement complet en production.  
 
 Générez le bitmap et écrivez‑le dans un fichier PNG. Remplacez `dataDir` par le chemin où vous souhaitez enregistrer l’image.
 
@@ -162,23 +172,23 @@ Répétez les étapes ci‑dessus pour chaque code‑barres que vous devez gén�
 
 ## Pourquoi les petites étiquettes de code‑barres sont importantes
 
-Les petites étiquettes de code‑barres économisent du matériel, réduisent le temps d’impression et permettent d’empaqueter davantage d’informations dans une zone limitée. Par exemple, une étiquette de 10 mm × 5 mm peut contenir un code‑barres CODE_128 qu’une étiquette standard de 30 mm pourrait également accueillir, réduisant ainsi la consommation de stock d’étiquettes de **66 %**. Les étiquettes compactes améliorent également l’esthétique des emballages produits et permettent aux concepteurs d’ajouter des graphiques ou du texte supplémentaire à côté du code‑barres sans encombrement.
+Les petites étiquettes de code‑barres économisent du matériau, réduisent le temps d’impression et permettent d’empaqueter davantage d’informations dans une zone limitée. Par exemple, une étiquette de 10 mm × 5 mm peut contenir un code‑barres CODE_128 qu’une étiquette standard de 30 mm pourrait également accueillir, réduisant ainsi la consommation de stock d’étiquettes de **66 %**. Les étiquettes compactes améliorent également l’esthétique des emballages produits et permettent aux concepteurs d’ajouter des graphiques ou du texte supplémentaires à côté du code‑barres sans surcharger l’espace.
 
-## Problèmes courants et solutions
+## Problèmes courants & solutions
 `License` est la classe utilisée pour charger et appliquer un fichier de licence Aspose.BarCode.
 
 | Problème | Cause | Solution |
 |----------|-------|----------|
-| Le code‑barres devient illisible | Largeur/hauteur trop petites pour la symbologie choisie | Augmentez progressivement les valeurs en millimètres (par ex., 1,2 mm) et testez avec un scanner. |
+| Le code‑barres devient illisible | Largeur/hauteur trop petites pour la symbologie choisie | Augmentez les valeurs en millimètres progressivement (par ex., 1,2 mm) et testez avec un scanner. |
 | `NullPointerException` sur `dataDir` | `dataDir` non initialisé | Définissez `String dataDir = "C:/Barcodes/";` avant de l’utiliser. |
-| Exception de licence | Utilisation de la version d’essai sans licence valide en production | Appliquez le fichier de licence via `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");` |
+| Exception de licence | Utilisation de l’essai sans licence valide en production | Appliquez le fichier de licence via `License license = new License(); license.setLicense("Aspose.BarCode.Java.lic");` |
 
-## Questions fréquentes
+## Questions fréquemment posées
 
-**Q : Puis‑je personnaliser la taille d’autres types de code‑barres avec Aspose.BarCode for Java ?**  
+**Q : Puis‑je personnaliser la taille d’autres types de code‑barres avec Aspose.BarCode pour Java ?**  
 R : Absolument ! La bibliothèque prend en charge de nombreuses symbologies 1‑D et 2‑D, et vous pouvez contrôler leurs dimensions de la même manière que présentée ici.
 
-**Q : Aspose.BarCode convient‑il aux applications de niveau entreprise ?**  
+**Q : Aspose.BarCode convient‑il aux applications d’entreprise ?**  
 R : Oui, il est largement adopté dans des systèmes à grande échelle pour sa fiabilité, son large support de formats et sa génération haute performance.
 
 **Q : Quelles sont les considérations de licence pour les projets commerciaux ?**  
@@ -192,23 +202,25 @@ R : Oui, vous pouvez télécharger une version d’essai pleinement fonctionne
 
 ## Conclusion
 
-Dans ce **tutoriel de génération de code‑barres Java**, vous avez appris à **créer des étiquettes de code‑barres minuscules** en désactivant le redimensionnement automatique et en définissant manuellement les dimensions de l’image. Que vous développiez une application mobile, un système de point de vente ou toute solution nécessitant des codes‑barres compacts, ces étapes vous offrent un contrôle précis du résultat final tout en maintenant la fiabilité de la lecture.
+Dans ce **tutoriel de génération de code‑barres Java**, vous avez appris à **générer de petites étiquettes de code‑barres** en désactivant le redimensionnement automatique et en définissant manuellement les dimensions de l’image. Que vous développiez une application mobile, un système de point de vente ou toute solution nécessitant des codes‑barres compacts, ces étapes vous offrent un contrôle précis du résultat final tout en maintenant la fiabilité de la lecture.
 
 ---
 
-**Dernière mise à jour :** 2026-08-12  
-**Testé avec :** Aspose.BarCode 24.12 for Java  
+**Dernière mise à jour :** 2026-12-19  
+**Testé avec :** Aspose.BarCode 24.12 pour Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## Tutoriels associés
 
-- [Custom Barcode Size Java - Configure Exact Dimensions with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
+- [Taille personnalisée du code‑barres Java - Configurer les dimensions exactes avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [aspose barcode java : Créer un code‑barres CODE_128 avec unité de taille](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Générer un code‑barres Java – Définir la résolution d’image avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

@@ -1,24 +1,26 @@
 ---
-date: 2026-10-19
-description: Lär dig hur du skapar QR‑kod java och genererar flera streckkoder på
-  en enda bild med Aspose.BarCode for Java. Inkluderar installation, kod och felsökning.
+date: 2026-12-19
+description: Lär dig hur du skapar QR code java och genererar flera barcodes på en
+  enda bild med Aspose.BarCode for Java. Inkluderar installation, kod och felsökning.
+images:
+- /java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/og-image.png
 keywords:
 - create qr code java
-- how to create qr
 - java barcode library
 - generate multiple barcodes
 - aspose trial license
-lastmod: 2026-10-19
-linktitle: Generera flera streckkoder på en enda bild
-og_description: Skapa QR‑kod java och kombinera flera streckkodstyper till en enda
-  bild med Aspose.BarCode for Java. Följ en steg‑för‑steg‑guide, se kodexempel och
-  lär dig felsökningstips.
+- how to create qr
+lastmod: 2026-12-19
+linktitle: Generera flera barcodes på en enda bild
+og_description: Skapa QR code java och kombinera flera barcode-typer till en enda
+  bild med Aspose.BarCode for Java. Denna steg-för-steg-guide visar kodexempel, konfigurationstips
+  och felsökningstips för pålitlig barcode-generering.
 og_image_alt: Screenshot of a Java application generating a QR code and other barcodes
   on one combined image
-og_title: Skapa QR‑kod java – generera flera streckkoder på en bild
+og_title: Skapa QR code java – generera flera barcodes på bild
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-19'
   description: Learn how to create QR code java and generate multiple barcodes on
     a single image using Aspose.BarCode for Java. Includes setup, code, and troubleshooting.
   headline: Create QR code java – generate multiple barcodes on one image
@@ -49,7 +51,7 @@ tags:
 - aspose barcode
 - java barcode generation
 - multiple barcodes image
-title: Skapa QR‑kod java – generera flera streckkoder på en bild
+title: Skapa QR code java – generera flera barcodes på en bild
 url: /sv/java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/
 weight: 19
 ---
@@ -62,40 +64,44 @@ weight: 19
 
 ## Introduktion
 
-I den här handledningen kommer du att lära dig **hur man skapar QR code java** och slå samman flera olika streckkodstyper på en enda duk med hjälp av **Aspose.BarCode for Java**. Oavsett om du behöver en kompakt QR-etikett, en produktstreckkod eller en blandning av 2‑D- och linjära symboler, guidar den här guiden dig genom varje steg—från projektuppsättning till att spara den slutliga kombinerade bilden—så att du snabbt kan börja integrera streckkodsgenerering i dina Java‑applikationer.
+I den här handledningen kommer du att lära dig **how to create QR code java** och slå samman flera olika streckkodstyper på en enda canvas med hjälp av **Aspose.BarCode for Java**. Oavsett om du behöver en kompakt QR‑etikett, en produktstreckkod eller en blandning av 2‑D‑ och linjära symboler, guidar den här guiden dig genom varje steg – från projektuppsättning till att spara den slutliga kombinerade bilden – så att du kan börja integrera streckkodsgenerering i dina Java‑applikationer omedelbart. Metoden fungerar på Java 8 och nyare, och samma kod kan återanvändas i desktop-, server- eller Android‑miljöer.
 
 ## Snabba svar
-- **Vilket bibliotek ska jag använda?** Aspose.BarCode for Java tillhandahåller den mest kompletta uppsättningen av symboler.  
-- **Kan jag generera olika streckkodstyper tillsammans?** Ja, du kan blanda CODE_39, QR, AZTEC och fler på en enda duk.  
-- **Behöver jag en licens för utveckling?** En gratis provversion fungerar för testning; en kommersiell licens krävs för produktion.  
-- **Vilken Java-version stöds?** Java 8 och nyare är fullt kompatibla.  
-- **Kan utdataformatet konfigureras?** Du kan exportera den kombinerade bilden som PNG, JPEG, BMP eller TIFF.
+- **Vilket bibliotek ska jag använda?** Aspose.BarCode for Java provides the most complete set of symbologies.  
+- **Kan jag generera olika streckkodstyper tillsammans?** Yes, you can mix CODE_39, QR, AZTEC, and more on a single canvas.  
+- **Behöver jag en licens för utveckling?** A free trial works for testing; a commercial license is required for production.  
+- **Vilken Java‑version stöds?** Java 8 and newer are fully compatible.  
+- **Är output‑formatet konfigurerbart?** You can export the combined image as PNG, JPEG, BMP, or TIFF.
 
 ## Vad är create QR code java?
 
-`create QR code java` avser processen att omvandla en textsträng till en tvådimensionell matris som kan skannas av smartphones eller streckkodsläsare. Aspose.BarCode for Java utför kodningen och rendering, så att du kan fokusera på affärslogik istället för bildhantering på pixelnivå.
+`create QR code java` är processen att konvertera en textsträng till en tvådimensionell matris som smartphones eller streckkodsläsare kan läsa. I Java renderas denna matris som en bildfil som kan visas, skrivas ut eller bäddas in i andra dokument. Aspose.BarCode for Java hanterar kodning, felkorrigeringsnivå och pixelrendering, så du behöver inte hantera låg‑nivå bildmanipulation själv.
 
-## Varför använda Aspose.BarCode Java för att generera streckkoder java?
+## Varför använda Aspose.BarCode Java för att generera streckkoder i Java?
 
-Aspose.BarCode stöder **över 50 streckkodssymboler**—inklusive QR, Data Matrix, Code 128, AZTEC och traditionella linjära koder—vilket gör det till det mest mångsidiga Java‑streckkodsbiblioteket. Det renderar **anti‑aliasade bilder med upp till 1200 dpi**, vilket garanterar skarpa skanningar på skärm och i utskrift. API:et kräver endast JVM och erbjuder en flytande konfigurationsmodell för att anpassa storlek, färg, marginaler och felkorrigering på bara några kodrader.
+Aspose.BarCode stöder över 50 symboler – inklusive QR, Data Matrix, Code 128, AZTEC och traditionella linjära koder – vilket gör det till ett mångsidigt Java‑streckkodsbibliotek. Det renderar anti‑aliasade bilder upp till 1200 dpi och kan generera rasterfiler upp till 2000 × 2000 pixlar. Det rena Java‑API:et körs på vilken JVM som helst, från lokala servrar till molncontainrar.
+
+Ytterligare fördelar inkluderar högupplöst output, omfattande anpassningsalternativ och ett enkelt API som fungerar på alla större plattformar.
 
 ## Förutsättningar
 
-- En solid förståelse för Java-grunderna.  
-- JDK 8 eller nyare installerad och konfigurerad i din PATH.  
-- Aspose.BarCode for Java JAR-filen (ladda ner från den officiella Aspose.BarCode for Java nedladdningssidan).  
+- En solid förståelse för Java‑grunderna.  
+- JDK 8 eller nyare installerat och konfigurerat i din `PATH`.  
+- Aspose.BarCode for Java JAR (ladda ner från den officiella Aspose.BarCode for Java nedladdningssidan).  
 - En IDE såsom IntelliJ IDEA eller Eclipse för att redigera och köra exemplet.  
+- (Valfritt) En provlicensfil om du vill utvärdera hela funktionsuppsättningen utan begränsningar.
 
 ## Importera namnrymder
 
-Import‑satser tar in Aspose.BarCode‑klasser som `BarcodeGenerator`, `EncodeTypes` och `BarCodeImageFormat` i scopet, så att du kan referera till dem utan fullständigt kvalificerade namn.  
-`BarcodeGenerator` är huvudklassen som används för att konfigurera och generera streckkodbilder.  
-`EncodeTypes` är en enum i Aspose.BarCode som specificerar vilken streckkodssymbol som ska genereras.  
-`BarCodeImageFormat` definierar utdataformatet för den genererade streckkoden.
+Import‑satser tar in Aspose.BarCode‑klasser i scopet, vilket låter dig referera till dem utan fullt kvalificerade namn.
+
+- `BarcodeGenerator` är huvudklassen som skapar streckkods‑bilder från datasträngar.  
+- `EncodeTypes` är en enum som specificerar vilken streckkodssymbol som ska genereras.  
+- `BarCodeImageFormat` definierar output‑bildformatet för den genererade streckkoden.
 
 ## Steg 1: ange resurskatalogen
 
-**Resurskatalogen** är mappen på ditt filsystem där alla genererade streckkodbilder kommer att skrivas. Att definiera den en gång håller ditt projekt organiserat och gör det enkelt att rensa bort gamla filer.
+**Resurskatalogen** är mappen på ditt filsystem där alla genererade streckkods‑bilder kommer att skrivas. Att definiera den en gång håller ditt projekt organiserat och gör det enkelt att rensa bort gamla filer.
 
 ```java
 import java.awt.Color;
@@ -116,7 +122,7 @@ import com.aspose.barcode.generation.BarcodeGenerator;
 
 ## Steg 2: skapa en samling av streckkoder
 
-En `HashMap<String, EncodeTypes>` lagrar varje streckkods datasträng tillsammans med den symbol du vill använda. `HashMap` är en Java‑samling som mappar nycklar till värden. Denna samling driver genereringsloopen som följer. `EncodeTypes` är en enum som specificerar vilken streckkodstyp som ska genereras.
+En `HashMap<String, EncodeTypes>` lagrar varje streckkods datasträng tillsammans med den symbol du vill använda. `HashMap` är en Java‑samling som mappar nycklar till värden. Denna samling driver genereringsloopen som följer.
 
 ```java
 // The path to the resource directory.
@@ -124,9 +130,13 @@ String dataDir = Utils.getDataDir(GenerateMultipleBarcodesOnASingleImage.class)
         + "BarcodeReader/advanced_features/";
 ```
 
-## Steg 3: generera streckkodbilder
+## Steg 3: generera streckkods‑bilder
 
-Genereringsloopen itererar över `HashMap`, skapar en `BarcodeGenerator` för varje post och anropar `generateBarCodeImage()` för att få en `BufferedImage`. `generateBarCodeImage()` skapar en `BufferedImage` som innehåller den renderade streckkoden. `BufferedImage` är en Java‑klass som representerar en bild i minnet. Alla bilder läggs till i en `ArrayList<BufferedImage>` för senare sammanslagning. `ArrayList` är en dynamisk listimplementation i Java.
+Genereringsloopen itererar över `HashMap`, skapar en `BarcodeGenerator` för varje post och anropar `generateBarCodeImage()` för att få en `BufferedImage`.
+
+`BarcodeGenerator` är huvudklassen i Aspose.BarCode for Java som skapar streckkods‑bilder från datasträngar.
+
+`BufferedImage` är en Java‑klass som representerar en bild i minnet, som du senare kan rita på en annan canvas. Alla bilder läggs till i en `ArrayList<BufferedImage>` för senare sammanslagning. `ArrayList` är en dynamisk listimplementation i Java.
 
 ```java
 HashMap<String, EncodeTypes> collection = new HashMap<>();
@@ -140,7 +150,9 @@ collection.put("Aztec BarCode", EncodeTypes.AZTEC);
 
 ## Steg 4: skapa en kombinerad bild
 
-Först beräknar algoritmen **maximal bredd** bland alla streckkodbilder och **total höjd** som krävs för att stapla dem vertikalt med valfritt avstånd. Därefter skapas en `BufferedImage` av den storleken och varje streckkod ritas på duken med ett `Graphics2D`‑objekt. `Graphics2D` är en Java‑klass som tillhandahåller 2D‑renderingsmöjligheter för att rita former och bilder.
+Först beräknar algoritmen **maximal bredd** bland alla streckkods‑bilder och **total höjd** som krävs för att stapla dem vertikalt med valfritt avstånd. Därefter skapas en `BufferedImage` av den storleken och varje streckkod ritas på canvasen med ett `Graphics2D`‑objekt.
+
+`Graphics2D` är en Java‑klass som erbjuder 2D‑renderingsmöjligheter för att rita former och bilder. Genom att återanvända ett enda `Graphics2D`‑objekt minskar du objektallokeringskostnaden och förbättrar prestandan när du bearbetar dussintals streckkoder.
 
 ```java
 ArrayList<BufferedImage> images = new ArrayList<>();
@@ -153,7 +165,7 @@ for (Object key : collection.keySet()) {
 
 ## Steg 5: spara resultatet
 
-Slutligen skrivs den sammansatta bilden till disk med `ImageIO.write`, med det format du angav (PNG, JPEG, BMP eller TIFF). `ImageIO.write` skriver en `BufferedImage` till en fil i det angivna formatet. Filvägen är relativ till den resurskatalog som definierades tidigare.
+Slutligen skrivs den sammansatta bilden till disk med `ImageIO.write`, med det format du angav (PNG, JPEG, BMP eller TIFF). `ImageIO.write` skriver en `BufferedImage` till en fil i det valda formatet. Filvägen är relativ till resurskatalogen som definierades tidigare, vilket gör det enkelt att hitta output från din utvecklingsmiljö.
 
 ```java
 int maxWidth = 0;
@@ -179,65 +191,57 @@ for (int i = 0; i < images.size(); ++i) {
 }
 ```
 
-## Vanliga användningsområden för att generera flera streckkoder
+## Vanliga användningsfall för att generera flera streckkoder
 
-- **Packaging labels** – kombinera produkt-, batch- och fraktkoder på en enda etikett för att minska utskriftskostnaderna.  
-- **Event tickets** – bädda in QR-, Data Matrix- och Code 128‑identifierare för olika skanningsstationer på en plats.  
-- **Inventory management** – visa SKU, RFID‑taggdata och serienummer tillsammans för snabb revision och spårbarhet.
+- **Förpackningsetiketter** – kombinera produkt-, batch- och fraktkoder på en enda etikett för att minska tryckkostnaderna.  
+- **Evenemangsbiljetter** – bädda in QR, Data Matrix och Code 128‑identifierare för olika skanningsstationer på en plats.  
+- **Lagerhantering** – visa SKU, RFID‑taggdata och serienummer tillsammans för snabb revision och spårbarhet.  
+- **Detaljhandelsprisetiketter** – visa en UPC‑streckkod tillsammans med en QR‑kod som länkar till produktinformation online, allt på ett utskrivbart blad.
 
 ## Felsökning & tips
 
-- **Image size issues** – justera `offset`‑variabeln för att öka eller minska avståndet mellan streckkoder.  
-- **Unsupported symbology** – verifiera att din Aspose.BarCode‑version stöder den önskade streckkodstypen; nyare versioner lägger till ytterligare 2‑D‑koder.  
-- **Performance** – återanvänd ett enda `Graphics2D`‑objekt när du genererar många bilder i en loop för att minimera minnesallokeringskostnaden.  
+- **Problem med bildstorlek** – justera variabeln `offset` för att öka eller minska avståndet mellan streckkoder.  
+- **Ej stödd symbol** – verifiera att din Aspose.BarCode‑version stödjer den önskade streckkodstypen; nyare versioner lägger till ytterligare 2‑D‑koder.  
+- **Prestanda** – återanvänd ett enda `Graphics2D`‑objekt när du genererar många bilder i en loop för att minimera objektallokeringskostnaden.  
+- **Minnesanvändning** – för mycket stora batcher, överväg att skriva varje streckkod till en temporär fil och sammanslå med streaming‑API:er för att undvika att hålla alla `BufferedImage`‑objekt i minnet samtidigt.
 
 ## Vanliga frågor
 
 **Q: Kan jag anpassa utseendet på enskilda streckkoder i den genererade bilden?**  
-A: Ja. Använd `BarcodeGenerator`‑egenskaper som `setBarColor`, `setBackgroundColor` och `setXDimension` för att stilera varje streckkod oberoende innan du lägger till den på duken.
+A: Ja. Använd `BarcodeGenerator`‑egenskaper som `setBarColor`, `setBackgroundColor` och `setXDimension` för att stilisera varje streckkod oberoende innan du lägger till den på canvasen.
 
 **Q: Är Aspose.BarCode kompatibel med olika streckkodssymboler?**  
-A: Absolut. Biblioteket stöder 50+ symboler, inklusive CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 och AZTEC, som demonstreras i den här handledningen.
+A: Absolut. Biblioteket stödjer över 50 symboler, inklusive CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 och AZTEC, som demonstreras i den här handledningen.
 
 **Q: Hur integrerar jag Aspose.BarCode i mitt Java‑projekt?**  
 A: Ladda ner JAR‑filen från Aspose.BarCode for Java‑bibliotekets nedladdningssida, lägg till den i ditt projekts classpath och importera de nödvändiga namnrymderna som visas i avsnittet “Importera namnrymder”.
 
-**Q: Kan jag använda Aspose.BarCode för kommersiella tillämpningar?**  
+**Q: Kan jag använda Aspose.BarCode för kommersiella applikationer?**  
 A: Ja. Köp en licens från Aspose.BarCode‑licensköpsidan för att ta bort provbegränsningar och få full produktionssupport.
 
-**Q: Finns det provalternativ för Aspose.BarCode?**  
+**Q: Finns det provalternativ tillgängliga för Aspose.BarCode?**  
 A: Självklart. En gratis provlicens finns tillgänglig från Aspose.BarCode‑gratisprov‑nedladdningssidan, vilket ger dig full API‑åtkomst för utvärdering.
 
 **Q: Hur genererar jag en högupplöst QR‑kod för utskrift?**  
-A: Ställ in `setResolutionDpi`‑egenskapen på `BarcodeGenerator` innan du anropar `generateBarCodeImage()`, och spara sedan resultatet i ett förlustfritt format som PNG.
+A: Ställ in egenskapen `setResolutionDpi` på `BarcodeGenerator` innan du anropar `generateBarCodeImage()`, spara sedan resultatet i ett förlustfritt format som PNG.
 
 **Q: Vad ska jag göra om den kombinerade bilden blir avklippt?**  
-A: Verifiera att `offset`‑ och dukstorleksberäkningarna korrekt tar hänsyn till alla streckkodshöjder; att öka dukens höjd eller minska enskilda streckkodsstorlekar löser de flesta avklippningsproblem.
+A: Verifiera att `offset`‑ och canvas‑storleksberäkningarna korrekt tar hänsyn till alla streckkodshöjder; att öka canvas‑höjden eller minska enskilda streckkodsstorlekar löser de flesta avklippningsproblem.
 
----
+## Relaterade artiklar
 
-**Senast uppdaterad:** 2026-10-19  
-**Testad med:** Aspose.BarCode for Java 24.11  
-**Författare:** Aspose  
+- [Hur man skapar streckkodsbild Java – Lägg till ram med Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
+- [Hur man genererar streckkod Java: Spara till strömmar med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
+- [Hur man genererar streckkod Java och skriver ut streckkod med Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 
-
-
-
-
-
-
+**Senast uppdaterad:** 2026-12-19  
+**Testat med:** Aspose.BarCode for Java 24.11  
+**Författare:** Aspose
 
 ```java
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-## Relaterade handledningar
-
-- [Hur man skapar streckkod bild Java – Lägg till ram med Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-- [Hur man genererar streckkod Java: Spara till strömmar med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-- [Hur man genererar streckkod Java och skriver ut streckkod med Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
