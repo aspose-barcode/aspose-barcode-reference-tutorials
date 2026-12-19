@@ -1,25 +1,26 @@
 ---
-date: 2026-10-19
-description: Naučte se, jak vytvořit QR kód v Javě a generovat více čárových kódů
-  na jediném obrázku pomocí Aspose.BarCode for Java. Obsahuje nastavení, kód a řešení
-  problémů.
+date: 2026-12-19
+description: Naučte se, jak vytvořit QR code java a generovat více barcode na jediném
+  obrázku pomocí Aspose.BarCode for Java. Obsahuje nastavení, kód a řešení problémů.
+images:
+- /java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/og-image.png
 keywords:
 - create qr code java
-- how to create qr
 - java barcode library
 - generate multiple barcodes
 - aspose trial license
-lastmod: 2026-10-19
-linktitle: Generování více čárových kódů na jednom obrázku
-og_description: Vytvořte QR kód v Javě a spojte několik typů čárových kódů do jednoho
-  obrázku pomocí Aspose.BarCode for Java. Postupujte podle podrobného návodu, prohlédněte
-  si ukázky kódu a naučte se tipy na řešení problémů.
+- how to create qr
+lastmod: 2026-12-19
+linktitle: Generování více barcode na jediném obrázku
+og_description: Vytvořte QR code java a spojte několik typů barcode do jednoho obrázku
+  pomocí Aspose.BarCode for Java. Tento krok‑za‑krokem průvodce ukazuje úryvky kódu,
+  tipy na konfiguraci a rady pro řešení problémů pro spolehlivé generování barcode.
 og_image_alt: Screenshot of a Java application generating a QR code and other barcodes
   on one combined image
-og_title: Vytvořit QR kód v Javě – generovat více čárových kódů na jednom obrázku
+og_title: Vytvoření QR code java – generování více barcode na obrázku
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-19'
   description: Learn how to create QR code java and generate multiple barcodes on
     a single image using Aspose.BarCode for Java. Includes setup, code, and troubleshooting.
   headline: Create QR code java – generate multiple barcodes on one image
@@ -50,7 +51,7 @@ tags:
 - aspose barcode
 - java barcode generation
 - multiple barcodes image
-title: Vytvořit QR kód v Javě – generovat více čárových kódů na jednom obrázku
+title: Vytvoření QR code java – generování více barcode na jednom obrázku
 url: /cs/java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/
 weight: 19
 ---
@@ -63,40 +64,46 @@ weight: 19
 
 ## Úvod
 
-V tomto tutoriálu se naučíte **jak vytvořit QR kód v Javě** a sloučit několik různých typů čárových kódů na jediné plátno pomocí **Aspose.BarCode for Java**. Ať už potřebujete kompaktní QR štítek, produktový čárový kód nebo kombinaci 2‑D a lineárních symbolik, tento průvodce vás provede každým krokem – od nastavení projektu až po uložení finálního kombinovaného obrázku – takže můžete okamžitě začlenit generování čárových kódů do svých Java aplikací.
+In this tutorial you’ll learn **jak vytvořit QR kód v Javě** and merge several different barcode types onto a single canvas using **Aspose.BarCode for Java**. Whether you need a compact QR label, a product barcode, or a mix of 2‑D and linear symbologies, this guide walks you through every step—from project setup to saving the final combined image—so you can start integrating barcode generation into your Java applications right away. The approach works on Java 8 and newer, and the same code can be reused in desktop, server, or Android environments.
 
 ## Rychlé odpovědi
-- **Jakou knihovnu bych měl použít?** Aspose.BarCode for Java poskytuje nejúplnější sadu symbolik.  
-- **Mohu generovat různé typy čárových kódů dohromady?** Ano, můžete kombinovat CODE_39, QR, AZTEC a další na jednom plátně.  
-- **Potřebuji licenci pro vývoj?** Bezplatná zkušební verze funguje pro testování; pro produkci je vyžadována komerční licence.  
-- **Která verze Javy je podporována?** Java 8 a novější jsou plně kompatibilní.  
-- **Je výstupní formát konfigurovatelný?** Můžete exportovat kombinovaný obrázek jako PNG, JPEG, BMP nebo TIFF.
+- **What library should I use?** Aspose.BarCode for Java provides the most complete set of symbologies.  
+- **Can I generate different barcode types together?** Yes, you can mix CODE_39, QR, AZTEC, and more on a single canvas.  
+- **Do I need a license for development?** A free trial works for testing; a commercial license is required for production.  
+- **Which Java version is supported?** Java 8 and newer are fully compatible.  
+- **Is the output format configurable?** You can export the combined image as PNG, JPEG, BMP, or TIFF.
 
-## Co je create QR code java?
+## Co je vytvoření QR kódu v Javě?
 
-`create QR code java` odkazuje na proces převodu textového řetězce do dvourozměrné matice, kterou lze skenovat pomocí chytrých telefonů nebo čteček čárových kódů. Aspose.BarCode for Java provádí kódování a vykreslování, takže se můžete soustředit na obchodní logiku místo manipulace s obrázkem na úrovni pixelů.
+`create QR code java` is the process of converting a text string into a two‑dimensional matrix that smartphones or barcode scanners can read. In Java, this matrix is rendered as an image file that can be displayed, printed, or embedded in other documents. Aspose.BarCode for Java handles the encoding, error‑correction level, and pixel rendering, so you do not need to manage low‑level image manipulation yourself.
 
 ## Proč použít Aspose.BarCode Java pro generování čárových kódů v Javě?
 
-Aspose.BarCode podporuje **více než 50 symbologií čárových kódů** – včetně QR, Data Matrix, Code 128, AZTEC a tradičních lineárních kódů – což z něj činí nejužitečnější Java knihovnu pro čárové kódy. Vykresluje **antialiasované obrázky až do 1200 dpi**, což zaručuje ostré skeny na obrazovce i v tisku. API vyžaduje pouze JVM a poskytuje plynulý konfigurační model pro přizpůsobení velikosti, barvy, okrajů a opravy chyb během několika řádků kódu.
+Aspose.BarCode supports over 50 symbologies—including QR, Data Matrix, Code 128, AZTEC, and traditional linear codes—making it a versatile Java barcode library. It renders anti‑aliased images up to 1200 dpi and can generate raster files up to 2000 × 2000 pixels. The pure‑Java API runs on any JVM, from on‑premise servers to cloud containers.
 
-## Předpoklady
+Additional benefits include high‑resolution output, extensive customization options, and a straightforward API that works across all major platforms.
 
-- Pevné základy v Javě.  
-- Nainstalovaný a v PATH nakonfigurovaný JDK 8 nebo novější.  
-- JAR soubor Aspose.BarCode for Java (ke stažení na oficiální stránce stahování Aspose.BarCode for Java).  
-- IDE jako IntelliJ IDEA nebo Eclipse pro úpravu a spuštění ukázky.  
+## Požadavky
+
+Before you begin, make sure you have:
+
+- Dobré znalosti základů Javy.  
+- JDK 8 nebo novější nainstalovaný a nakonfigurovaný ve vašem `PATH`.  
+- The Aspose.BarCode for Java JAR (download from the official Aspose.BarCode for Java download page).  
+- An IDE such as IntelliJ IDEA or Eclipse for editing and running the sample.  
+- (Optional) A trial license file if you want to evaluate the full feature set without restrictions.
 
 ## Importování jmenných prostorů
 
-Importovací příkazy přinášejí třídy Aspose.BarCode jako `BarcodeGenerator`, `EncodeTypes` a `BarCodeImageFormat` do rozsahu, což vám umožní odkazovat na ně bez plně kvalifikovaných názvů.  
-`BarcodeGenerator` je hlavní třída používaná k nastavení a generování obrázků čárových kódů.  
-`EncodeTypes` je výčtová hodnota v Aspose.BarCode, která určuje symbologii čárového kódu k vygenerování.  
-`BarCodeImageFormat` definuje výstupní formát obrázku pro vygenerovaný čárový kód.
+Import statements bring Aspose.BarCode classes into scope, allowing you to reference them without fully‑qualified names.  
+
+- `BarcodeGenerator` is the core class that creates barcode images from data strings.  
+- `EncodeTypes` is an enum that specifies which barcode symbology to generate.  
+- `BarCodeImageFormat` defines the output image format for the generated barcode.
 
 ## Krok 1: nastavení adresáře zdrojů
 
-**Adresář zdrojů** je složka ve vašem souborovém systému, kam budou zapisovány všechny vygenerované obrázky čárových kódů. Jednorázové nastavení udržuje projekt uspořádaný a usnadňuje odstraňování starých souborů.
+The **resource directory** is the folder on your file system where all generated barcode images will be written. Defining it once keeps your project organized and makes it easy to clean up old files.
 
 ```java
 import java.awt.Color;
@@ -117,7 +124,7 @@ import com.aspose.barcode.generation.BarcodeGenerator;
 
 ## Krok 2: vytvoření kolekce čárových kódů
 
-`HashMap<String, EncodeTypes>` ukládá řetězec dat každého čárového kódu spolu se symbologií, kterou chcete použít. `HashMap` je kolekce v Javě, která mapuje klíče na hodnoty. Tato kolekce řídí následnou smyčku generování. `EncodeTypes` je výčtová hodnota, která určuje, který typ čárového kódu generovat.
+A `HashMap<String, EncodeTypes>` stores each barcode’s data string together with the symbology you want to use. `HashMap` is a Java collection that maps keys to values. This collection drives the generation loop that follows.
 
 ```java
 // The path to the resource directory.
@@ -127,7 +134,11 @@ String dataDir = Utils.getDataDir(GenerateMultipleBarcodesOnASingleImage.class)
 
 ## Krok 3: generování obrázků čárových kódů
 
-Generační smyčka prochází `HashMap`, pro každý záznam vytvoří `BarcodeGenerator` a zavolá `generateBarCodeImage()`, aby získala `BufferedImage`. `generateBarCodeImage()` vytvoří `BufferedImage` obsahující vykreslený čárový kód. `BufferedImage` je třída v Javě představující obrázek v paměti. Všechny obrázky jsou přidány do `ArrayList<BufferedImage>` pro pozdější skládání. `ArrayList` je v Javě implementace dynamického seznamu.
+The generation loop iterates over the `HashMap`, creates a `BarcodeGenerator` for each entry, and calls `generateBarCodeImage()` to obtain a `BufferedImage`.  
+
+`BarcodeGenerator` is the core class in Aspose.BarCode for Java that creates barcode images from data strings.  
+
+`BufferedImage` is a Java class representing an image in memory, which you can later draw onto another canvas. All images are added to an `ArrayList<BufferedImage>` for later compositing. `ArrayList` is a resizable list implementation in Java.
 
 ```java
 HashMap<String, EncodeTypes> collection = new HashMap<>();
@@ -141,7 +152,9 @@ collection.put("Aztec BarCode", EncodeTypes.AZTEC);
 
 ## Krok 4: vytvoření kombinovaného obrázku
 
-Nejprve algoritmus spočítá **maximální šířku** mezi všemi obrázky čárových kódů a **celkovou výšku** potřebnou k jejich vertikálnímu uspořádání s volitelným odstupem. Poté vytvoří `BufferedImage` této velikosti a vykreslí každý čárový kód na plátno pomocí objektu `Graphics2D`. `Graphics2D` je třída v Javě, která poskytuje 2D vykreslovací schopnosti pro kreslení tvarů a obrázků.
+First, the algorithm calculates the **maximum width** among all barcode images and the **total height** required to stack them vertically with optional spacing. Then it creates a `BufferedImage` of that size and draws each barcode onto the canvas using a `Graphics2D` object.  
+
+`Graphics2D` is a Java class that provides 2D rendering capabilities for drawing shapes and images. By reusing a single `Graphics2D` instance you minimise object allocation overhead and improve performance when processing dozens of barcodes.
 
 ```java
 ArrayList<BufferedImage> images = new ArrayList<>();
@@ -154,7 +167,7 @@ for (Object key : collection.keySet()) {
 
 ## Krok 5: uložení výsledku
 
-Nakonec je kombinovaný obrázek zapsán na disk pomocí `ImageIO.write`, s použitím formátu, který jste určili (PNG, JPEG, BMP nebo TIFF). `ImageIO.write` zapíše `BufferedImage` do souboru ve zvoleném formátu. Cesta k souboru je relativní k dříve definovanému adresáři zdrojů.
+Finally, the composite image is written to disk with `ImageIO.write`, using the format you specified (PNG, JPEG, BMP, or TIFF). `ImageIO.write` writes a `BufferedImage` to a file in the chosen format. The file path is relative to the resource directory defined earlier, making it easy to locate the output from your development environment.
 
 ```java
 int maxWidth = 0;
@@ -182,63 +195,55 @@ for (int i = 0; i < images.size(); ++i) {
 
 ## Běžné případy použití pro generování více čárových kódů
 
-- **Štítky balení** – kombinujte produktové, šaržové a přepravní kódy na jednom štítku pro snížení nákladů na tisk.  
-- **Vstupenky na akce** – vložte QR, Data Matrix a identifikátory Code 128 pro různé skenovací stanice na místě.  
-- **Správa zásob** – zobrazte SKU, data RFID tagu a sériová čísla společně pro rychlý audit a sledovatelnost.
+- **Packaging labels** – combine product, batch, and shipping codes on a single label to reduce printing costs. → **Balení štítků** – kombinovat produktové, šaržové a přepravní kódy na jednom štítku pro snížení nákladů na tisk.  
+- **Event tickets** – embed QR, Data Matrix, and Code 128 identifiers for different scanning stations at a venue. → **Vstupenky na akce** – vložit QR, Data Matrix a identifikátory Code 128 pro různé skenovací stanice na místě.  
+- **Inventory management** – display SKU, RFID tag data, and serial numbers together for quick audit and traceability. → **Správa zásob** – zobrazit SKU, data RFID tagu a sériová čísla společně pro rychlý audit a sledovatelnost.  
+- **Retail price tags** – show a UPC barcode alongside a QR code that links to online product details, all on one printable sheet. → **Maloobchodní cenovky** – zobrazit UPC čárový kód vedle QR kódu, který odkazuje na online podrobnosti o produktu, vše na jednom tisknutelném listu.
 
 ## Řešení problémů a tipy
 
-- **Problémy s velikostí obrázku** – upravte proměnnou `offset` pro zvýšení nebo snížení mezery mezi čárovými kódy.  
-- **Nesprávná symbologie** – ověřte, že vaše verze Aspose.BarCode podporuje požadovaný typ čárového kódu; novější verze přidávají další 2‑D kódy.  
-- **Výkon** – při generování mnoha obrázků ve smyčce znovu použijte jediný objekt `Graphics2D`, aby se minimalizovalo zatížení alokací objektů.  
+- **Image size issues** – adjust the `offset` variable to increase or decrease spacing between barcodes. → **Problémy s velikostí obrázku** – upravte proměnnou `offset` pro zvýšení nebo snížení mezery mezi čárovými kódy.  
+- **Unsupported symbology** – verify that your Aspose.BarCode version supports the desired barcode type; newer releases add additional 2‑D codes. → **Není podporována symbologie** – ověřte, že vaše verze Aspose.BarCode podporuje požadovaný typ čárového kódu; novější verze přidávají další 2‑D kódy.  
+- **Performance** – reuse a single `Graphics2D` object when generating many images in a loop to minimise object allocation overhead. → **Výkon** – znovu použijte jediný objekt `Graphics2D` při generování mnoha obrázků ve smyčce, abyste minimalizovali režii alokace objektů.  
+- **Memory consumption** – for very large batches, consider writing each barcode to a temporary file and compositing using streaming APIs to avoid keeping all `BufferedImage` objects in memory at once. → **Spotřeba paměti** – pro velmi velké dávky zvažte zápis každého čárového kódu do dočasného souboru a skládání pomocí streamovacích API, aby se předešlo udržování všech objektů `BufferedImage` v paměti najednou.
 
 ## Často kladené otázky
 
-**Q: Mohu přizpůsobit vzhled jednotlivých čárových kódů v generovaném obrázku?**  
-A: Ano. Použijte vlastnosti `BarcodeGenerator`, jako jsou `setBarColor`, `setBackgroundColor` a `setXDimension`, k individuálnímu stylování každého čárového kódu před jeho přidáním na plátno.
+**Q: Can I customize the appearance of individual barcodes in the generated image?**  
+A: Yes. Use the `BarcodeGenerator` properties such such as `setBarColor`, `setBackgroundColor`, and `setXDimension` to style each barcode independently before adding it to the canvas.
 
-**Q: Je Aspose.BarCode kompatibilní s různými symbologiemi čárových kódů?**  
-A: Rozhodně. Knihovna podporuje více než 50 symbologií, včetně CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13 a AZTEC, jak je ukázáno v tomto tutoriálu.
+**Q: Is Aspose.BarCode compatible with different barcode symbologies?**  
+A: Absolutely. The library supports 50+ symbologies, including CODE_39, DATA_MATRIX, QR, CODE_128, EAN_13, and AZTEC, as demonstrated in this tutorial.
 
-**Q: Jak integrovat Aspose.BarCode do mého Java projektu?**  
-A: Stáhněte JAR ze stránky stahování knihovny Aspose.BarCode for Java, přidejte jej do classpath vašeho projektu a importujte požadované jmenné prostory, jak je ukázáno v sekci „Importování jmenných prostorů“.
+**Q: How do I integrate Aspose.BarCode into my Java project?**  
+A: Download the JAR from the Aspose.BarCode for Java library download page, add it to your project’s classpath, and import the required namespaces as shown in the “Import namespaces” section.
 
-**Q: Mohu používat Aspose.BarCode pro komerční aplikace?**  
-A: Ano. Zakupte licenci na stránce nákupu licence Aspose.BarCode, abyste odstranili omezení zkušební verze a získali plnou podporu pro produkci.
+**Q: Can I use Aspose.BarCode for commercial applications?**  
+A: Yes. Purchase a license from the Aspose.BarCode license purchase page to remove trial limitations and obtain full production support.
 
-**Q: Existují zkušební možnosti pro Aspose.BarCode?**  
-A: Samozřejmě. Bezplatná zkušební licence je k dispozici na stránce stahování bezplatné zkušební verze Aspose.BarCode, která vám poskytne plný přístup k API pro vyhodnocení.
+**Q: Are there trial options available for Aspose.BarCode?**  
+A: Certainly. A free trial license is available from the Aspose.BarCode free trial download page, giving you full API access for evaluation.
 
-**Q: Jak vygenerovat vysoce rozlišený QR kód pro tisk?**  
-A: Nastavte vlastnost `setResolutionDpi` na `BarcodeGenerator` před voláním `generateBarCodeImage()`, poté uložte výsledek v bezztrátovém formátu, například PNG.
+**Q: How do I generate a high‑resolution QR code for printing?**  
+A: Set the `setResolutionDpi` property on the `BarcodeGenerator` before calling `generateBarCodeImage()`, then save the result in a lossless format such as PNG.
 
-**Q: Co mám dělat, pokud se kombinovaný obrázek zdá být oříznutý?**  
-A: Ověřte, že výpočty `offset` a velikosti plátna správně zohledňují výšky všech čárových kódů; zvýšení výšky plátna nebo zmenšení velikosti jednotlivých čárových kódů řeší většinu problémů s oříznutím.
+**Q: What should I do if the combined image appears truncated?**  
+A: Verify that the `offset` and canvas size calculations correctly account for all barcode heights; increasing the canvas height or reducing individual barcode sizes resolves most truncation issues.
 
----
+## Související články
 
-**Poslední aktualizace:** 2026-10-19  
+- [Jak vytvořit obrázek čárového kódu v Javě – přidat okraj s Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
+- [Jak generovat čárový kód v Javě: uložit do streamů s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
+- [Jak generovat čárový kód v Javě a tisknout čárový kód s Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
+
+**Poslední aktualizace:** 2026-12-19  
 **Testováno s:** Aspose.BarCode for Java 24.11  
-**Autor:** Aspose  
-
-
-
-
-
-
-
+**Autor:** Aspose
 
 ```java
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-## Související tutoriály
-
-- [Jak vytvořit obrázek čárového kódu v Javě – Přidat rámeček pomocí Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-- [Jak generovat čárový kód v Javě: Uložit do streamů s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-- [Jak generovat čárový kód v Javě a tisknout čárový kód s Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
