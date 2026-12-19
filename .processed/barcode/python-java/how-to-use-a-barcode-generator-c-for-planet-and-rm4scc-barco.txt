@@ -1,0 +1,7 @@
+Title: How to use a barcode generator C# for Planet and RM4SCC barcodes
+Slug: how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco
+Category: general
+ProcessedDate: 2026-12-19T11:50:13.039376
+SourceRepo: AI Search API
+Keywords: barcode generator c#, generate planet barcode, how to set barcode height
+PRNumber: 193
