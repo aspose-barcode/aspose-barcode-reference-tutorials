@@ -1,0 +1,7 @@
+Title: How to create postal barcode in C# with Aspose.Barcode
+Slug: how-to-create-postal-barcode-in-c-with-aspose-barcode
+Category: general
+ProcessedDate: 2026-12-19T11:50:15.052770
+SourceRepo: AI Search API
+Keywords: create postal barcode, how to save barcode, barcode generator tutorial, generate planet barcode, how to generate barcode c#
+PRNumber: 193
