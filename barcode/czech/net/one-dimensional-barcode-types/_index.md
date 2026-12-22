@@ -54,6 +54,9 @@ I ti nejzkušenější vývojáři čelí výzvám. Naučte se, jak efektivně z
 
 Prozkoumáme konfiguraci širokého a úzkého poměru pro jednorozměrné čárové kódy. Přizpůsobte si své čárové kódy snadno a efektivně pomocí pokynů Aspose.BarCode.
 ## Návody na typy jednorozměrných čárových kódů
+### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+
+
 ### [Konfigurace jednorozměrného kódu 128](./one-dimensional-code-128-configuration/)
 Naučte se generovat jednorozměrné čárové kódy Code 128 v .NET pomocí Aspose.BarCode. Postupujte podle našeho podrobného průvodce pro bezproblémovou integraci čárových kódů.
 ### [Jednorozměrný kód 39 Konfigurace](./one-dimensional-code-39-configuration/)

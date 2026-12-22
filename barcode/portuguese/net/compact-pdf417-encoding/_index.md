@@ -141,6 +141,12 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 - **Exceções de Licença:** Em ambiente de teste, o código de barras gerado pode incluir uma marca d'água. Aplique uma licença válida para removê‑la.
 
 ## Tutoriais de Codificação Compacta PDF417
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
 ### [Create barcode PNG with PDF417 in C# – complete guide](./create-barcode-png-with-pdf417-in-c-complete-guide/)
 
 
@@ -163,6 +169,9 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 
 
 ### [Como gerar código de barras PDF417 em C# – guia completo](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
+
+
+### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 
 
 ### [How to set error level in PDF417 barcode – complete guide](./how-to-set-error-level-in-pdf417-barcode-complete-guide/)
@@ -257,9 +266,13 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 
 ### [Como criar imagem de código de barras com Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
+
 ### [Como criar código de barras micro PDF417 em C# e gerar uma imagem de código de barras](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
+
 ### [Como criar imagem de código de barras com PDF417 usando Aspose.BarCode em C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
+### [Como gerar imagem de código de barras com Aspose.BarCode em C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 ---
 

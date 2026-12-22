@@ -80,6 +80,15 @@ Temellerin ötesinde, iş akışınızı hızlandıracak bazı pratik ipuçları
 - **Sürüm Kontrolü:** Aspose.BarCode sürümünüzü geliştirme, test ve üretim ortamları arasında kalmayı sürdürün.
 
 ## Kompakt PDF417 Kodlama Eğitimleri
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
+### [How to generate barcode image with Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+
+
 ### [Generate PDF417 barcode with Aspose Barcode Generator – C# guide](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 
 

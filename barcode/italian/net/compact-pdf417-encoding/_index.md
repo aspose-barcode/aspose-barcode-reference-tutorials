@@ -83,6 +83,15 @@ Oltre alle basi, ecco alcuni consigli pratici per ottimizzare il tuo flusso di l
 - **Controllo di versione:** Mantieni coerente la versione della libreria Aspose.BarCode tra sviluppo, staging e produzione.
 
 ## Tutorial di codifica Compact PDF417
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
+### [How to generate barcode image with Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+
+
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
 

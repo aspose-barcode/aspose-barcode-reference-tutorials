@@ -54,6 +54,9 @@ Még a legtapasztaltabb fejlesztők is kihívásokkal néznek szembe. Tanulja me
 
 Megvizsgáljuk az egydimenziós vonalkódok széles-keskeny arányú konfigurációját. Szabja testre vonalkódjait egyszerűen és hatékonyan az Aspose.BarCode útmutatásaival.
 ## Egydimenziós vonalkódtípusok oktatóanyagok
+### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+
+
 ### [Egydimenziós kód 128 konfiguráció](./one-dimensional-code-128-configuration/)
 Ismerje meg, hogyan hozhat létre egydimenziós Code 128 vonalkódokat .NET-ben az Aspose.BarCode használatával. Kövesse lépésenkénti útmutatónkat a vonalkód zökkenőmentes integrációjához.
 ### [Egydimenziós kód 39 konfiguráció](./one-dimensional-code-39-configuration/)

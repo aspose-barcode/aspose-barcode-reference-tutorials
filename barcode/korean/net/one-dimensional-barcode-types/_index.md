@@ -54,6 +54,9 @@ Databar GS1 인코딩 바코드를 생성하려고 하시나요? Aspose.BarCode�
 
 1차원 바코드의 넓고 좁은 비율 구성을 살펴보겠습니다. Aspose.BarCode의 안내에 따라 바코드를 쉽고 효율적으로 사용자 정의하세요.
 ## 1차원 바코드 유형 튜토리얼
+### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+
+
 ### [1차원 코드 128 구성](./one-dimensional-code-128-configuration/)
 Aspose.BarCode를 사용하여 .NET에서 1차원 Code 128 바코드를 생성하는 방법을 알아보세요. 원활한 바코드 통합을 위한 단계별 가이드를 따르십시오.
 ### [1차원 코드 39 구성](./one-dimensional-code-39-configuration/)

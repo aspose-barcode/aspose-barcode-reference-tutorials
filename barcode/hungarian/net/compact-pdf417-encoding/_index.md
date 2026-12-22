@@ -83,6 +83,12 @@ Az alapok mellett itt van néhány gyakorlati tipp a munkafolyamat egyszerűsít
 - **Verziókezelés:** Tartsa az Aspose.BarCode könyvtár verzióját konzisztensen a fejlesztés, teszt és éles környezetekben.
 
 ## Compact PDF417 kódolási útmutatók
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 
@@ -355,6 +361,7 @@ A: Nem szükséges külső betűtípus; a könyvtár minden megjelenítést bels
 
 ### [PDF417 generátorral PNG vonalkód létrehozása C#‑ban](./create-barcode-png-in-c-using-a-pdf417-generator/)
 ### [PDF417 vonalkód generálása Aspose Barcode Generatorrel – C# útmutató](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
+### [Hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#‑ban](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -136,6 +136,9 @@ Die hohe Datendichte und robuste Fehlerkorrektur von Compact PDF417 machen ihn f
 - **Lizenzausnahmen:** In einer Testumgebung kann der erzeugte Barcode ein Wasserzeichen enthalten. Eine gültige Lizenz entfernt dieses.
 
 ## Compact PDF417 Codierungs‑Tutorials
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
 Erfahren Sie, wie Sie PDF417‑Barcodes in C# vollständig auslesen und verarbeiten.
@@ -228,9 +231,15 @@ Erfahren Sie, wie Sie mit Aspose.BarCode für .NET PDF417‑Barcodes erzeugen un
 
 ### [Wie man Barcode‑Bild in C# erzeugt – MicroPdf417‑Leitfaden](./how-to-generate-barcode-image-in-c-micropdf417-guide/)
 
+Erfahren Sie, ...
+
 ### [Micro PDF417 Barcode in C# generieren – Vollständige Anleitung](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
 Erfahren Sie, wie Sie mit Aspose.BarCode für .NET einen Micro PDF417‑Barcode in C# vollständig erstellen, inklusive Code‑Beispiele und Einstellungen.
+
+### [Micro PDF417‑Barcode in C# generieren – Schritt‑für‑Schritt‑Anleitung](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+Erfahren Sie, wie Sie einen Micro PDF417‑Barcode in C# Schritt für Schritt erzeugen.
 
 ### [Wie man PDF417‑Barcode in C# decodieren – Schritt‑für‑Schritt‑Anleitung](./how-to-decode-pdf417-in-c-step-by-step-guide/)
 
@@ -343,6 +352,10 @@ Erfahren Sie, wie Sie mit Aspose.BarCode in C# einen Micro PDF417 Barcode erzeug
 ### [Wie man ein Barcode‑Bild mit PDF417 unter Verwendung von Aspose.BarCode in C# erstellt](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 Erfahren Sie, wie Sie mit Aspose.BarCode ein PDF417‑Barcode‑Bild in C# erzeugen.
+
+### [Wie man ein Barcode‑Bild mit Aspose.BarCode in C# erzeugt](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+
+Erfahren Sie, wie Sie mit Aspose.BarCode in C# Barcode‑Bilder generieren.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

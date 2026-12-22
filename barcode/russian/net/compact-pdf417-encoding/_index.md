@@ -137,6 +137,9 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ## Учебные материалы по кодированию Compact PDF417
 
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
 
@@ -196,9 +199,15 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ### [How to decode PDF417 barcodes in C# with BarCodeReader](./how-to-decode-pdf417-barcodes-in-c-with-barcodereader/)
 
+
 ### [Как декодировать штрих‑коды PDF417 в C# – полное руководство](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
+
 ### [Как использовать BarCodeReader в C# для чтения штрих‑кодов с изображений](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
+
+
+### [Как сгенерировать изображение штрих‑кода с Aspose.BarCode в C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+
 
 - [Как создать штрих‑код macro PDF417 с Aspose.BarCode в C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
@@ -241,6 +250,8 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 - [Как создать микро‑PDF417 штрих‑код в C# и сгенерировать изображение штрих‑кода](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 - [Как создать микро PDF417 штрих‑код в C#](./how-to-create-micro-pdf417-barcode-in-c/)
+
+### [Создать микро‑PDF417 штрих‑код в C# – пошаговое руководство](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
 
 - [Как использовать генератор штрих‑кода C# для Macro PDF417](./how-to-use-a-barcode-generator-c-for-macro-pdf417/)

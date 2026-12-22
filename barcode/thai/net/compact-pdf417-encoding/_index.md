@@ -92,6 +92,8 @@ Aspose.BarCode ให้คุณตั้งค่าคุณสมบัต�
 
 ### [วิธีสร้างบาร์โค้ด micro PDF417 ใน C# และสร้างภาพบาร์โค้ด](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
+### [สร้างบาร์โค้ด micro PDF417 ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
 ### [วิธีอ่านบาร์โค้ด Macro PDF417 ใน C# ด้วย Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
@@ -117,6 +119,10 @@ Aspose.BarCode ให้คุณตั้งค่าคุณสมบัต�
 ### [วิธีสร้างบาร์โค้ด PDF417 ใน C# – คู่มือฉบับสมบูรณ์](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 ### [วิธีถอดรหัสบาร์โค้ด PDF417 ใน C# – คู่มือฉบับสมบูรณ์](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+
+### [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+
+### [สร้างบาร์โค้ด PDF417 และสร้าง PNG ของบาร์โค้ดใน C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

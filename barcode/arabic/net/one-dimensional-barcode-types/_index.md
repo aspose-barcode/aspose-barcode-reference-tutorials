@@ -103,6 +103,8 @@ url: /ar/net/one-dimensional-barcode-types/
 تعلم كيفية إنشاء صورة باركود وحفظها بصيغة PNG باستخدام Aspose.BarCode في C# خطوة بخطوة.
 ### [إنشاء باركود PNG في C# – دليل خطوة بخطوة](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 تعلم كيفية إنشاء باركود بصيفة PNG في C# باستخدام Aspose خطوة بخطوة.
+### [كيفية قراءة الباركود من صورة باستخدام مثال قارئ باركود C#](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+تعلم كيفية قراءة الباركود من صورة باستخدام قارئ باركود C# خطوة بخطوة.
 
 ## خاتمة
 

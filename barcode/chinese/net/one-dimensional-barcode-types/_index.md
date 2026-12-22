@@ -54,6 +54,9 @@ url: /zh/net/one-dimensional-barcode-types/
 
 我们将探索一维条形码的宽窄比配置。在 Aspose.BarCode 的指导下轻松高效地定制您的条形码。
 ## 一维条码类型教程
+### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+
+
 ### [一维码128配置](./one-dimensional-code-128-configuration/)
 了解如何使用 Aspose.BarCode 在 .NET 中生成一维 Code 128 条形码。请遵循我们的无缝条形码集成分步指南。
 ### [一维 Code 39 配置](./one-dimensional-code-39-configuration/)

@@ -53,7 +53,10 @@ Selbst die erfahrensten Entwickler stehen vor Herausforderungen. Erfahren Sie, w
 ## Konfiguration mit breitem/schmalem Verhältnis
 
 Wir werden die Konfiguration des Breit-Schmal-Verhältnisses für eindimensionale Barcodes untersuchen. Passen Sie Ihre Barcodes einfach und effizient mit der Anleitung von Aspose.BarCode an.
-## Tutorials zu eindimensionalen Barcode-Typen
+## Tutorials
+### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+
+ zu eindimensionalen Barcode-Typen
 ### [Konfiguration des eindimensionalen Codes 128](./one-dimensional-code-128-configuration/)
 Erfahren Sie, wie Sie mit Aspose.BarCode eindimensionale Code 128-Barcodes in .NET generieren. Befolgen Sie unsere Schritt‑für‑Schritt‑Anleitung für eine nahtlose Barcode-Integration.
 ### [Eindimensionale Code 39-Konfiguration](./one-dimensional-code-39-configuration/)

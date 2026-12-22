@@ -83,6 +83,9 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 - **Control de versiones:** Mantén la versión de la biblioteca Aspose.BarCode consistente en los entornos de desarrollo, pruebas y producción.
 
 ## Tutoriales de codificación Compact PDF417
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
 ### [Generate pdf417 barcode in C# with custom columns and rows](./generate-pdf417-barcode-in-c-with-custom-columns-and-rows/)
 
 ### [Cómo crear código de barras PDF417 con diseño personalizado en C#](./how-to-create-pdf417-barcode-with-custom-layout-in-c/)
@@ -118,6 +121,8 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 ### [Cómo crear código de barras micro PDF417 y generar PNG en C#](./how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
 
 ### [Generar código de barras PDF417 como PNG en C# – guía paso a paso](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
+
+### [Generar código de barras PDF417 y crear PNG de código de barras en C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 ### [Cómo crear código de barras micro PDF417 en C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
@@ -160,6 +165,8 @@ Más allá de lo básico, aquí tienes algunos consejos prácticos para optimiza
 ### [Cómo decodificar códigos de barras PDF417 en C# – guía completa](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [Cómo crear una imagen de código de barras con PDF417 usando Aspose.BarCode en C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
+
+### [Cómo generar una imagen de código de barras con Aspose.BarCode en C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 Aprende a crear un PNG de código de barras PDF417 en C# con una guía completa paso a paso.
 

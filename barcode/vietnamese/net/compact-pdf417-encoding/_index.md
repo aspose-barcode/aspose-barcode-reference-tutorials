@@ -139,6 +139,12 @@ Mật độ dữ liệu cao và khả năng sửa lỗi mạnh mẽ của Compac
 - **Quét không đọc được:** Đảm bảo độ tương phản đủ giữa màu nền và màu chữ; tránh sử dụng gradient.  
 - **Ngoại lệ giấy phép:** Trong môi trường dùng thử, mã vạch tạo ra có thể chứa watermark. Áp dụng giấy phép hợp lệ để loại bỏ.
 
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
 ### [How to decode PDF417 barcodes in C# with BarCodeReader](./how-to-decode-pdf417-barcodes-in-c-with-barcodereader/)
 
 ### [Cách sử dụng BarCodeReader trong C# để đọc mã vạch từ hình ảnh](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
@@ -202,6 +208,8 @@ Mật độ dữ liệu cao và khả năng sửa lỗi mạnh mẽ của Compac
 ### [Cách tạo mã vạch micro PDF417 trong C# và tạo ảnh mã vạch](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 ### [Cách giải mã mã vạch PDF417 trong C# – hướng dẫn đầy đủ](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+
+### [Cách tạo ảnh mã vạch với Aspose.BarCode trong C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

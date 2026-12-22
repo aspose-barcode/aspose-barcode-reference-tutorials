@@ -94,6 +94,8 @@ Aspose.BarCode kullanarak C# ile bir görüntüden barkod okuma örneğini adım
 Aspose.BarCode ile C# kullanarak bir görüntüden barkod okuma adımlarını öğrenin.
 ### [C# ile Görüntüden Barkod Okuma – Adım Adım Rehber](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Aspose.BarCode kullanarak C# ile bir görüntüden barkod okuma adımlarını öğrenin.
+### [Görüntüden Barkod Okuma – C# Barkod Okuyucu Örneği](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+Aspose.BarCode kullanarak C# ile bir görüntüden barkod okuma örneğini adım adım öğrenin.
 ### [Aspose.BarCode for .NET ile özel metinle barkod oluşturma](./how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 Aspose.BarCode for .NET kullanarak özel metinle barkod oluşturmayı öğrenin.
 ### [Aspose.BarCode for .NET ile barkodu resim olarak kaydetme](./how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/)

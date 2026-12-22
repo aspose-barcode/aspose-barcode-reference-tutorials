@@ -139,7 +139,12 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 - **授權例外：** 在試用環境中，產生的條碼可能會帶有浮水印。套用有效授權即可移除。
 
 ## 緊凑式 PDF417 編碼教學
+### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+
+
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
+
+### [如何在 C# 中使用 Aspose.BarCode 產生條碼影像](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 ### [如何使用 Aspose 條碼 PDF417 建立條碼影像](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
@@ -282,6 +287,8 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 ### [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](./how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 
 ### [如何在 C# 中解碼 PDF417 條碼 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
+
+### [在 C# 中產生 PDF417 條碼並建立條碼 PNG](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

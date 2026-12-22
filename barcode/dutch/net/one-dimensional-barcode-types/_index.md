@@ -104,6 +104,8 @@ Leer hoe u een barcode als afbeelding opslaat met Aspose.BarCode voor .NET.
 Leer hoe u een barcode-afbeelding maakt en opslaat als PNG in C# met Aspose.BarCode.
 ### [Barcode PNG genereren in C# met Aspose – stapsgewijze gids](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 Leer hoe u met Aspose.BarCode in C# een barcode als PNG genereert, stap voor stap.
+### [Hoe barcodes lezen van afbeelding met een C# barcode‑lezer voorbeeld](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
+Leer hoe u barcodes uit een afbeelding leest in C# met een barcode‑lezer voorbeeld.
 
 ## Conclusie
 

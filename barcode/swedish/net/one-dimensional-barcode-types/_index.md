@@ -112,6 +112,7 @@ Lär dig hur du läser streckkoder från en bild i C# med Aspose.BarCode i en st
 Lär dig hur du skapar en streckkodsbild och sparar den som PNG i C# med Aspose.BarCode.
 ### [Generera streckkod PNG i C# med Aspose – steg‑för‑steg‑guide](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 Lär dig hur du skapar en streckkod som PNG i C# med Aspose i en steg‑för‑steg‑guide.
+### [Hur man läser streckkoder från bild med ett C#-streckkodsläsareexempel](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
 
 ## Slutsats
 
