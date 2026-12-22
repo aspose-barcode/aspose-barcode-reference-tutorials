@@ -1,0 +1,7 @@
+Title: Generate PDF417 barcode and create barcode PNG in C#
+Slug: generate-pdf417-barcode-and-create-barcode-png-in-c
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-22T15:55:30.521533
+SourceRepo: AI Search API
+Keywords: generate pdf417 barcode, how to create pdf417, create barcode png
+PRNumber: 194
