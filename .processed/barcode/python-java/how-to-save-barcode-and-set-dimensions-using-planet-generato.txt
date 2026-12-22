@@ -1,0 +1,7 @@
+Title: How to save barcode and set dimensions using Planet generator
+Slug: how-to-save-barcode-and-set-dimensions-using-planet-generato
+Category: general
+ProcessedDate: 2026-12-22T16:34:07.909940
+SourceRepo: AI Search API
+Keywords: how to save barcode, how to set dimensions, create planet barcode, barcode generator usage
+PRNumber: 196
