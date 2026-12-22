@@ -1,0 +1,7 @@
+Title: How to generate barcode image with Aspose.BarCode in C#
+Slug: how-to-generate-barcode-image-with-aspose-barcode-in-c
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-22T15:55:25.899230
+SourceRepo: AI Search API
+Keywords: how to generate barcode image, how to create pdf417 barcode
+PRNumber: 194
