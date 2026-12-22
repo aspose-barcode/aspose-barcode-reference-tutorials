@@ -1,0 +1,7 @@
+Title: How to generate barcode with Python, set columns and rows
+Slug: how-to-generate-barcode-with-python-set-columns-and-rows
+Category: general
+ProcessedDate: 2026-12-22T16:34:12.326771
+SourceRepo: AI Search API
+Keywords: how to generate barcode, how to set columns, how to set rows, barcode generator python
+PRNumber: 196
