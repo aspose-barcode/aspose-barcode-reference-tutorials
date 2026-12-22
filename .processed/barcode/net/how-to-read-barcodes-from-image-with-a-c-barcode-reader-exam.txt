@@ -1,0 +1,7 @@
+Title: How to read barcodes from image with a C# barcode reader example
+Slug: how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam
+Category: one-dimensional-barcode-types
+ProcessedDate: 2026-12-22T15:55:32.658033
+SourceRepo: AI Search API
+Keywords: read barcodes from image, c# barcode reader example
+PRNumber: 194
