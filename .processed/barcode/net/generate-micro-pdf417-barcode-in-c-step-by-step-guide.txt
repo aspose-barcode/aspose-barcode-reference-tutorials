@@ -1,0 +1,7 @@
+Title: Generate micro PDF417 barcode in C# – step‑by‑step guide
+Slug: generate-micro-pdf417-barcode-in-c-step-by-step-guide
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-22T15:55:28.278685
+SourceRepo: AI Search API
+Keywords: generate micro pdf417 barcode
+PRNumber: 194
