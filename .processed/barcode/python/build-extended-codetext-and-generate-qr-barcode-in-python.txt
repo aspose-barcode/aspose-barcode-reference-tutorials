@@ -1,0 +1,7 @@
+Title: Build extended codetext and generate QR barcode in Python
+Slug: build-extended-codetext-and-generate-qr-barcode-in-python
+Category: general
+ProcessedDate: 2026-12-22T16:08:55.054752
+SourceRepo: AI Search API
+Keywords: build extended codetext, how to add eci, generate qr barcode python
+PRNumber: 195
