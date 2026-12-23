@@ -92,7 +92,6 @@ Panduan lengkap untuk membaca barcode dari gambar menggunakan C# dan Aspose.BarC
 ### [Baca barcode dari gambar – contoh pembaca barcode C#](./read-barcode-from-image-c-barcode-reader-example/)
 ### [Cara membaca barcode dari gambar menggunakan C# – panduan langkah demi langkah](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Panduan langkah demi langkah untuk membaca barcode dari gambar menggunakan C# dengan Aspose.BarCode.
-### [Cara membaca barcode dari gambar dengan contoh pembaca barcode C#](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
 ### [Menghasilkan barcode dari teks menggunakan Aspose.BarCode – Panduan C#](./generate-barcode-from-text-using-aspose-barcode-c-guide/)
 Pelajari cara menghasilkan barcode dari teks di .NET menggunakan Aspose.BarCode dengan contoh kode C#. Ikuti panduan langkah demi langkah kami.
 ### [Cara Membuat Barcode di C# – Panduan Pemrograman Lengkap](./how-to-generate-barcode-in-c-complete-programming-guide/)

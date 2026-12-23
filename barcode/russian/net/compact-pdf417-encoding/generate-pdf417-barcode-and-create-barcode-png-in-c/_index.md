@@ -234,9 +234,9 @@ generator.Parameters.Barcode.ShowCodeText = true;
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать PDF417 штрих‑код с помощью Aspose – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Создать PDF417 штрих‑код с пользовательским макетом в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [Как создать PDF417 штрих‑код в C# – компактный пример](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Как создать PDF417 штрих‑код с помощью Aspose – Полное руководство](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Создать PDF417 штрих‑код с пользовательским макетом в C# с использованием Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [Как создать PDF417 штрих‑код в C# – компактный пример](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

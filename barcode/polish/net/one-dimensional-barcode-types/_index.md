@@ -54,9 +54,6 @@ Nawet najbardziej doświadczeni programiści stają przed wyzwaniami. Dowiedz si
 
 Przyjrzymy się konfiguracji proporcji szeroki-wąski dla jednowymiarowych kodów kreskowych. Dostosuj swoje kody kreskowe łatwo i skutecznie, korzystając ze wskazówek Aspose.BarCode.
 ## Poradniki dotyczące jednowymiarowych typów kodów kreskowych
-### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-
-
 ### [Konfiguracja jednowymiarowego kodu 128](./one-dimensional-code-128-configuration/)
 Dowiedz się, jak generować jednowymiarowe kody kreskowe Code 128 w .NET przy użyciu Aspose.BarCode. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać bezproblemową integrację kodów kreskowych.
 ### [Konfiguracja jednowymiarowego kodu 39](./one-dimensional-code-39-configuration/)

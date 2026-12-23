@@ -109,8 +109,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/
 ### [在 C# 中使用 Aspose 產生條碼 PNG – 步驟指南](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 了解如何在 C# 中使用 Aspose.BarCode 產生 PNG 格式的條碼，完整的逐步教學。
 ### [如何在 C# 中從圖像讀取條碼 – Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
-### [如何在 C# 中使用條碼閱讀器從圖像讀取條碼示例](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-了解如何在 C# 中使用條碼閱讀器從圖像讀取條碼的完整示例步驟。
 
 ## 結論
 

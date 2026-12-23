@@ -230,9 +230,9 @@ generator.Parameters.Barcode.ShowCodeText = true;
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Aspose.BarCode を使用した C# カスタムレイアウト PDF417 バーコード作成](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [C# で PDF417 バーコードを生成 – コンパクト例](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Aspose.BarCode を使用した C# カスタムレイアウト PDF417 バーコード作成](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [C# で PDF417 バーコードを生成 – コンパクト例](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

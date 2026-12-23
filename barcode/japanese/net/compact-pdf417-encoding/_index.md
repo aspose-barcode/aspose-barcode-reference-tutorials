@@ -84,12 +84,6 @@ Aspose.BarCode では `Pdf417ErrorCorrectionLevel` プロパティ（0‑8）を
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 
-### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-### [How to generate barcode image with Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
 ### [Aspose Barcode PDF417でバーコード画像を作成する方法](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)

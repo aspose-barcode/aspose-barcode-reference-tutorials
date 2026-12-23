@@ -231,9 +231,9 @@ generator.Parameters.Barcode.ShowCodeText = true;
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [สร้างบาร์โค้ด PDF417 ด้วยการจัดวางแบบกำหนดเองใน C# โดยใช้ Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# – ตัวอย่างสั้น](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [สร้างบาร์โค้ด PDF417 ด้วยการจัดวางแบบกำหนดเองใน C# โดยใช้ Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# – ตัวอย่างสั้น](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

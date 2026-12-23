@@ -142,9 +142,6 @@ De hoge gegevensdichtheid en robuuste foutcorrectie van Compact PDF417 maken het
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 
-### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-
 ### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 
@@ -265,4 +262,3 @@ Leer hoe je een barcode als PNG-afbeelding genereert in C# met Aspose.BarCode, i
 - [Hoe PDF417-barcodes te decoderen in C# – complete gids](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 - [Hoe een barcode‑afbeelding maken met PDF417 met Aspose.BarCode in C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 - [Hoe een barcode‑afbeelding maken met PDF417 met Aspose.BarCode in C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-- [Hoe barcode‑afbeelding genereren met Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)

@@ -145,12 +145,6 @@ Compact PDF417 की उच्च डेटा घनत्व और मजब
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 
-### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-### [How to generate barcode image with Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-
 ### [How to decode PDF417 barcodes in C# and read barcode image C#](./how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 
 ### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)

@@ -141,7 +141,7 @@ Compact PDF417:s höga datadensitet och robusta felkorrigering gör den lämplig
 
 ## Compact PDF417‑kodningshandledningar
 
-### [How to generate barcode image with Aspose.BarCode in C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+### [Generera PDF417‑streckkod och skapa streckkods‑PNG i C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 
 ### [How to use BarCodeReader in C# to read barcodes from images](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
@@ -163,9 +163,6 @@ Compact PDF417:s höga datadensitet och robusta felkorrigering gör den lämplig
 
 
 ### [Hur du skapar micro PDF417‑streckkod i C# och genererar en streckkodsbild](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
-
-
-### [Generera micro PDF417‑streckkod i C# – steg‑för‑steg‑guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 
 
 ### [How to decode PDF417 in C# – barcode reader example](./how-to-decode-pdf417-in-c-barcode-reader-example/)
@@ -251,8 +248,6 @@ Compact PDF417:s höga datadensitet och robusta felkorrigering gör den lämplig
 ### [Hur du avkodar PDF417‑streckkoder i C# – komplett guide](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [Hur du skapar streckkodsbild med PDF417 med Aspose.BarCode i C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-
-### [Generera PDF417‑streckkod och skapa streckkods‑PNG i C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

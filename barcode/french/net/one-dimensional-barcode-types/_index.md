@@ -54,9 +54,6 @@ Même les développeurs les plus expérimentés sont confrontés à des défis. 
 
 Nous explorerons la configuration du rapport large-étroit pour les codes-barres unidimensionnels. Personnalisez vos codes-barres facilement et efficacement avec les conseils d'Aspose.BarCode.
 ## Didacticiels sur les types de codes-barres unidimensionnels
-### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-
-
 ### [Configuration du code unidimensionnel 128](./one-dimensional-code-128-configuration/)
 Découvrez comment générer des codes-barres Code 128 unidimensionnels dans .NET à l’aide d’Aspose.BarCode. Suivez notre guide étape par étape pour une intégration transparente des codes-barres.
 ### [Configuration du code unidimensionnel 39](./one-dimensional-code-39-configuration/)

@@ -230,9 +230,9 @@ generator.Parameters.Barcode.ShowCodeText = true;
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步运用这些技术。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [在 C# 中使用 Aspose.BarCode 创建自定义布局的 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [如何在 C# 中生成 PDF417 条形码 – 精简示例](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [在 C# 中使用 Aspose.BarCode 创建自定义布局的 PDF417 条形码](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [如何在 C# 中生成 PDF417 条形码 – 精简示例](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

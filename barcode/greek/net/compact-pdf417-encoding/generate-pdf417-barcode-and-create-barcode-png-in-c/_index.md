@@ -234,9 +234,9 @@ generator.Parameters.Barcode.ShowCodeText = true;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Δημιουργία PDF417 barcode με προσαρμοσμένη διάταξη σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [Πώς να δημιουργήσετε PDF417 barcode σε C# – συμπαγές παράδειγμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Πώς να Δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης Οδηγός](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Δημιουργία PDF417 barcode με προσαρμοσμένη διάταξη σε C# χρησιμοποιώντας Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [Πώς να δημιουργήσετε PDF417 barcode σε C# – συμπαγές παράδειγμα](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

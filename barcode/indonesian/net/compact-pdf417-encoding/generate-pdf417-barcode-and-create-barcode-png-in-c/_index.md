@@ -234,9 +234,9 @@ Anda sekarang tahu cara **menghasilkan kode batang PDF417** di C# dan **membuat 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Buat kode batang PDF417 dengan tata letak khusus di C# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [Cara menghasilkan kode batang PDF417 di C# – contoh ringkas](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Buat kode batang PDF417 dengan tata letak khusus di C# menggunakan Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [Cara menghasilkan kode batang PDF417 di C# – contoh ringkas](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -234,9 +234,9 @@ Ora sai come **generare codice a barre PDF417** in C# e **creare file PNG di cod
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare codice a barre PDF417 con Aspose – Guida completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Creare un codice a barre PDF417 con layout personalizzato in C# usando Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [Come generare codice a barre PDF417 in C# – esempio compatto](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Come generare codice a barre PDF417 con Aspose – Guida completa](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Creare un codice a barre PDF417 con layout personalizzato in C# usando Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [Come generare codice a barre PDF417 in C# – esempio compatto](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

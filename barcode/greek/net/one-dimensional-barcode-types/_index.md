@@ -54,9 +54,6 @@ url: /el/net/one-dimensional-barcode-types/
 
 Θα εξερευνήσουμε τη διαμόρφωση ευρείας στενής αναλογίας για μονοδιάστατους γραμμωτούς κώδικες. Προσαρμόστε τους γραμμωτούς κώδικες σας εύκολα και αποτελεσματικά με την καθοδήγηση του Aspose.BarCode.
 ## Εκμάθηση τύπων μονοδιάστατων γραμμωτού κώδικα
-### [How to read barcodes from image with a C# barcode reader example](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-
-
 ### [Μονοδιάστατος Κωδικός 128 Διαμόρφωση](./one-dimensional-code-128-configuration/)
 Μάθετε πώς να δημιουργείτε μονοδιάστατους γραμμωτούς κώδικες Code 128 στο .NET χρησιμοποιώντας το Aspose.BarCode. Ακολουθήστε τον βήμα προς βήμα οδηγό μας για απρόσκοπτη ενσωμάτωση γραμμωτού κώδικα.
 ### [Μονοδιάστατος Κωδικός 39 Διαμόρφωση](./one-dimensional-code-39-configuration/)

@@ -110,8 +110,6 @@ url: /th/net/one-dimensional-barcode-types/
 เรียนรู้วิธีอ่านบาร์โค้ดจากภาพใน C# อย่างละเอียด
 ### [วิธีอ่านบาร์โค้ดจากภาพ C# ด้วย Aspose.BarCode](./how-to-read-barcode-from-image-c-with-aspose-barcode/)
 เรียนรู้วิธีอ่านบาร์โค้ดจากภาพใน C# ด้วย Aspose.BarCode อย่างง่ายและรวดเร็ว
-### [วิธีอ่านบาร์โค้ดจากภาพด้วยตัวอย่างตัวอ่านบาร์โค้ด C#](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-เรียนรู้วิธีอ่านบาร์โค้ดจากภาพใน C# ด้วยตัวอย่างการใช้งาน
 
 ## บทสรุป
 

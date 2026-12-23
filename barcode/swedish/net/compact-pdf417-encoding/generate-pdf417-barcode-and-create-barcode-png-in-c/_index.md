@@ -233,9 +233,9 @@ Du vet nu hur du **genererar PDF417-streckkod** i C# och **skapar streckkod PNG*
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417-streckkod med Aspose – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Skapa en PDF417-streckkod med anpassad layout i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/)
-- [Hur man genererar PDF417-streckkod i C# – kompakt exempel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [Hur man genererar PDF417-streckkod med Aspose – Komplett guide](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Skapa en PDF417-streckkod med anpassad layout i C# med Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
+- [Hur man genererar PDF417-streckkod i C# – kompakt exempel](../how-to-generate-pdf417-barcode-in-c-compact-example/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

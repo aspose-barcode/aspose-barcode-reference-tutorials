@@ -78,9 +78,6 @@ Aspose.BarCode memungkinkan Anda mengatur properti `Pdf417ErrorCorrectionLevel` 
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
 
-### [Generate micro PDF417 barcode in C# – step‑by‑step guide](./generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 
 
@@ -206,8 +203,6 @@ Panduan langkah‑demi‑langkah lengkap untuk membuat barcode PDF417 menggunaka
 ### [Cara membuat gambar barcode dengan PDF417 menggunakan Aspose.BarCode di C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 ### [Cara mendekode barcode PDF417 di C# – panduan lengkap](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
-
-### [Cara menghasilkan gambar barcode dengan Aspose.BarCode di C#](./how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 
 ## Pertanyaan yang Sering Diajukan
 

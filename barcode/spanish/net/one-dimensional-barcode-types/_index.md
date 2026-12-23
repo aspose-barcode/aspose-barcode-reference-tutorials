@@ -127,9 +127,6 @@ Aprenda a crear una imagen de código de barras y guardarla en formato PNG usand
 ### [Generar código de barras PNG en C# con Aspose – guía paso a paso](./generate-barcode-png-in-c-with-aspose-step-by-step-guide/)
 Aprenda a crear una imagen PNG de un código de barras en C# usando Aspose.BarCode, siguiendo una guía paso a paso.
 
-### [Cómo leer códigos de barras desde una imagen con un ejemplo de lector de códigos de barras en C#](./how-to-read-barcodes-from-image-with-a-c-barcode-reader-exam/)
-Ejemplo paso a paso para leer códigos de barras desde una imagen usando C# y Aspose.BarCode.
-
 ## Conclusión
 
 En esta serie de tutoriales, hemos profundizado en el mundo de los tipos de códigos de barras unidimensionales, centrándonos en su configuración y personalización. Con Aspose.BarCode para .NET, el proceso se simplifica, lo que garantiza que pueda crear códigos de barras adaptados a sus necesidades. Entonces, ya sea que sea un desarrollador experimentado o recién esté comenzando, estos tutoriales le permitirán aprovechar el poder de los códigos de barras unidimensionales en sus proyectos .NET. ¡Empiece ahora y libere el potencial de la tecnología de códigos de barras!
