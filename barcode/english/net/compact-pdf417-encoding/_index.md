@@ -44,13 +44,13 @@ Before we dive into code, let’s cover the fundamentals:
 - **Compact Mode:** Removes unnecessary padding, resulting in a smaller barcode without sacrificing readability.
 
 ### PDF417 error correction options
-Aspose.BarCode lets you set the `Pdf417ErrorCorrectionLevel` property (0‑8). Higher levels increase redundancy, which is useful for harsh environments like industrial scanning. Choose a level based on your risk tolerance and space constraints.
+Aspose.BarCode lets you set the `ErrorLevel` property (0‑8). Higher levels increase redundancy, which is useful for harsh environments like industrial scanning. Choose a level based on your risk tolerance and space constraints.
 
 ## Creating Compact PDF417 Barcodes with Aspose.BarCode for .NET
 
 Now that the theory is clear, let’s generate a barcode. The following steps outline the process; the code itself remains unchanged from the original library examples.
 
-1. **Instantiate the Barcode Generator** – specify `EncodeTypes.Pdf417Compact`.  
+1. **Instantiate the Barcode Generator** – specify `EncodeTypes.Pdf417`.  
 2. **Set the Data** – pass the string you want to encode.  
 3. **Configure Error Correction** – optionally adjust the error‑correction level.  
 4. **Customize Appearance** – change colors, margins, or add a caption if needed.  
@@ -62,8 +62,9 @@ Now that the theory is clear, let’s generate a barcode. The following steps ou
 using Aspose.BarCode;
 using Aspose.BarCode.Generation;
 
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "1234567890");
-generator.Parameters.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level3;
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "1234567890");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level3;
 generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 ```
 

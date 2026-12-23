@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Trước khi chúng ta đi vào mã, hãy nắm bắt các nguyên tắc cơ b�
 - **Chế độ Compact:** Loại bỏ các phần đệm không cần thiết, tạo ra mã vạch nhỏ hơn mà không làm giảm khả năng đọc.
 
 ### Các tùy chọn sửa lỗi PDF417
-Aspose.BarCode cho phép bạn đặt thuộc tính `Pdf417ErrorCorrectionLevel` (0‑8). Mức cao hơn tăng độ dư thừa, hữu ích trong môi trường khắc nghiệt như quét công nghiệp. Chọn mức dựa trên mức chấp nhận rủi ro và hạn chế không gian của bạn.
+Aspose.BarCode cho phép bạn đặt thuộc tính `ErrorLevel` (0‑8). Mức cao hơn tăng độ dư thừa, hữu ích trong môi trường khắc nghiệt như quét công nghiệp. Chọn mức dựa trên mức chấp nhận rủi ro và hạn chế không gian của bạn.
 
 ## Cách Tạo Mã Vạch PDF417 Bước từng Bước
 
@@ -99,13 +99,14 @@ Tải dữ liệu, cấu hình bộ tạo, và lưu hình ảnh — ba bước c
 ### Bước 1: Khởi tạo Barcode Generator
 `BarcodeGenerator` là lớp chính của Aspose.BarCode dùng để tạo bất kỳ loại mã vạch nào.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Bước 2: Cấu hình sửa lỗi (Tùy chọn)
-Thuộc tính `Pdf417ErrorCorrectionLevel` xác định mức sửa lỗi Reed‑Solomon cho mã vạch PDF417.  
+Thuộc tính `ErrorLevel` xác định mức sửa lỗi Reed‑Solomon cho mã vạch PDF417.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Bước 3: Tùy chỉnh giao diện (Tùy chọn)

@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -92,7 +92,7 @@ Compact PDF417 एन्कोडिंग एक उच्च‑क्षमत
 - **कॉम्पैक्ट मोड:** अनावश्यक पैडिंग को हटाता है, जिससे छोटा बारकोड बनता है बिना पठनीयता खोए।
 
 ### PDF417 त्रुटि सुधार विकल्प
-Aspose.BarCode आपको `Pdf417ErrorCorrectionLevel` प्रॉपर्टी (0‑8) सेट करने की अनुमति देता है। उच्च स्तर अधिक रिडंडेंसी जोड़ते हैं, जो औद्योगिक स्कैनिंग जैसे कठोर वातावरण में उपयोगी होते हैं। अपने जोखिम सहनशीलता और स्थान प्रतिबंधों के आधार पर स्तर चुनें।
+Aspose.BarCode आपको `ErrorLevel` प्रॉपर्टी (0‑8) सेट करने की अनुमति देता है। उच्च स्तर अधिक रिडंडेंसी जोड़ते हैं, जो औद्योगिक स्कैनिंग जैसे कठोर वातावरण में उपयोगी होते हैं। अपने जोखिम सहनशीलता और स्थान प्रतिबंधों के आधार पर स्तर चुनें।
 
 ## PDF417 बारकोड चरण-दर-चरण कैसे जनरेट करें
 
@@ -101,13 +101,14 @@ Aspose.BarCode आपको `Pdf417ErrorCorrectionLevel` प्रॉपर्�
 ### चरण 1: Barcode Generator का इंस्टैंस बनाएं
 `BarcodeGenerator` वह मुख्य Aspose.BarCode क्लास है जिसका उपयोग किसी भी बारकोड प्रकार को बनाने के लिए किया जाता है।  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### चरण 2: त्रुटि‑सुधार कॉन्फ़िगर करें (वैकल्पिक)
-`Pdf417ErrorCorrectionLevel` प्रॉपर्टी PDF417 बारकोड के लिए Reed‑Solomon त्रुटि‑सुधार स्तर को परिभाषित करती है।  
+`ErrorLevel` प्रॉपर्टी PDF417 बारकोड के लिए Reed‑Solomon त्रुटि‑सुधार स्तर को परिभाषित करती है।  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### चरण 3: रूप को अनुकूलित करें (वैकल्पिक)

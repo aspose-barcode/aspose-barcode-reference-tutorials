@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Než se ponoříme do kódu, pojďme si projít základy:
 - **Kompaktní režim:** Odstraňuje zbytečné vycpávání, což vede k menšímu čárovému kódu bez ztráty čitelnosti.
 
 ### Možnosti korekce chyb PDF417
-Aspose.BarCode vám umožňuje nastavit vlastnost `Pdf417ErrorCorrectionLevel` (0‑8). Vyšší úrovně zvyšují redundanci, což je užitečné v náročných prostředích, jako je průmyslové skenování. Zvolte úroveň podle své tolerance rizika a prostorových omezení.
+Aspose.BarCode vám umožňuje nastavit vlastnost `ErrorLevel` (0‑8). Vyšší úrovně zvyšují redundanci, což je užitečné v náročných prostředích, jako je průmyslové skenování. Zvolte úroveň podle své tolerance rizika a prostorových omezení.
 
 ## Jak generovat PDF417 čárový kód krok za krokem
 
@@ -99,13 +99,14 @@ Načtěte svá data, nakonfigurujte generátor a uložte obrázek – to jsou t�
 ### Krok 1: Vytvořte instanci Barcode Generatoru
 `BarcodeGenerator` je hlavní třída Aspose.BarCode používaná k vytvoření libovolného typu čárového kódu.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Krok 2: Nakonfigurujte korekci chyb (volitelné)
-Vlastnost `Pdf417ErrorCorrectionLevel` určuje úroveň Reed‑Solomon korekce chyb pro PDF417 čárové kódy.  
+Vlastnost `ErrorLevel` určuje úroveň Reed‑Solomon korekce chyb pro PDF417 čárové kódy.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Krok 3: Přizpůsobte vzhled (volitelné)

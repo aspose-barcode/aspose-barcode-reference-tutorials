@@ -46,13 +46,13 @@ Antes de sumergirnos en el código, cubramos los fundamentos:
 - **Modo compacto:** Elimina el relleno innecesario, resultando en un código de barras más pequeño sin sacrificar la legibilidad.
 
 ### Opciones de corrección de errores PDF417
-Aspose.BarCode te permite establecer la propiedad `Pdf417ErrorCorrectionLevel` (0‑8). Los niveles más altos aumentan la redundancia, lo que es útil en entornos duros como el escaneo industrial. Elige un nivel según tu tolerancia al riesgo y las limitaciones de espacio.
+Aspose.BarCode te permite establecer la propiedad `ErrorLevel` (0‑8). Los niveles más altos aumentan la redundancia, lo que es útil en entornos duros como el escaneo industrial. Elige un nivel según tu tolerancia al riesgo y las limitaciones de espacio.
 
 ## Creación de códigos de barras Compact PDF417 con Aspose.BarCode para .NET
 
 Ahora que la teoría está clara, generemos un código de barras. Los pasos siguientes describen el proceso; el código en sí permanece sin cambios respecto a los ejemplos originales de la biblioteca.
 
-1. **Instanciar el generador de códigos de barras** – especificar `EncodeTypes.Pdf417Compact`.  
+1. **Instanciar el generador de códigos de barras** – especificar `EncodeTypes.Pdf417`.  
 2. **Establecer los datos** – pasar la cadena que deseas codificar.  
 3. **Configurar la corrección de errores** – opcionalmente ajustar el nivel de corrección de errores.  
 4. **Personalizar la apariencia** – cambiar colores, márgenes o añadir una leyenda si es necesario.  

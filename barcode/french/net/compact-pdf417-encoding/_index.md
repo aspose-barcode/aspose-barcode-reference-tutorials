@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Avant de plonger dans le code, couvrons les fondamentaux :
 - **Mode compact :** Supprime le remplissage inutile, produisant un code‑bars plus petit sans sacrifier la lisibilité.
 
 ### Options de correction d’erreurs PDF417
-Aspose.BarCode vous permet de définir la propriété `Pdf417ErrorCorrectionLevel` (0‑8). Les niveaux supérieurs augmentent la redondance, ce qui est utile dans des environnements difficiles comme le scan industriel. Choisissez un niveau en fonction de votre tolérance au risque et de vos contraintes d’espace.
+Aspose.BarCode vous permet de définir la propriété `ErrorLevel` (0‑8). Les niveaux supérieurs augmentent la redondance, ce qui est utile dans des environnements difficiles comme le scan industriel. Choisissez un niveau en fonction de votre tolérance au risque et de vos contraintes d’espace.
 
 ## Comment générer un code‑bars PDF417 étape par étape
 
@@ -99,14 +99,15 @@ Chargez vos données, configurez le générateur et enregistrez l’image — ce
 ### Étape 1 : Instancier le générateur de code‑bars
 `BarcodeGenerator` est la classe principale d’Aspose.BarCode utilisée pour créer tout type de code‑bars.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Étape 2 : Configurer la correction d’erreurs (facultatif)
-`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction level for PDF417 barcodes.  
-La propriété `Pdf417ErrorCorrectionLevel` définit le niveau de correction d’erreurs Reed‑Solomon pour les codes‑bars PDF417.  
+`ErrorLevel` property defines the Reed‑Solomon error‑correction level for PDF417 barcodes.  
+La propriété `ErrorLevel` définit le niveau de correction d’erreurs Reed‑Solomon pour les codes‑bars PDF417.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Étape 3 : Personnaliser l’apparence (facultatif)
