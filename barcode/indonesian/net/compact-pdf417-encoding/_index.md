@@ -44,11 +44,11 @@ Compact PDF417 adalah simbologi dua dimensi berkapasitas tinggi yang memadatkan 
 - **Mode Kompak:** Menghilangkan padding yang tidak diperlukan, menghasilkan barcode yang lebih kecil tanpa mengorbankan keterbacaan.
 
 ### PDF417 Error Correction Options
-Aspose.BarCode memungkinkan Anda mengatur properti `Pdf417ErrorCorrectionLevel` (0‑8). Level yang lebih tinggi meningkatkan redundansi, yang berguna untuk lingkungan keras seperti pemindaian industri. Pilih level berdasarkan toleransi risiko dan batasan ruang Anda.
+Aspose.BarCode memungkinkan Anda mengatur properti `ErrorLevel` (0‑8). Level yang lebih tinggi meningkatkan redundansi, yang berguna untuk lingkungan keras seperti pemindaian industri. Pilih level berdasarkan toleransi risiko dan batasan ruang Anda.
 
 ## Creating Compact PDF417 Barcodes with Aspose.BarCode for .NET
 
-1. **Instansiasi Barcode Generator** – tentukan `EncodeTypes.Pdf417Compact`.  
+1. **Instansiasi Barcode Generator** – tentukan `EncodeTypes.Pdf417`.  
 2. **Atur Data** – berikan string yang ingin Anda enkode.  
 3. **Konfigurasi Koreksi Kesalahan** – secara opsional sesuaikan level koreksi kesalahan.  
 4. **Sesuaikan Penampilan** – ubah warna, margin, atau tambahkan keterangan jika diperlukan.  
@@ -75,6 +75,9 @@ Aspose.BarCode memungkinkan Anda mengatur properti `Pdf417ErrorCorrectionLevel` 
 - **Kontrol Versi:** Jaga agar versi pustaka Aspose.BarCode Anda konsisten di seluruh lingkungan pengembangan, staging, dan produksi.
 
 ## Compact PDF417 Encoding Tutorials
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 
 

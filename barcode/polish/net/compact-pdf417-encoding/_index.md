@@ -46,13 +46,13 @@ Zanim przejdziemy do kodu, omówmy podstawy:
 
 ### Opcje korekcji błędów PDF417
 
-Aspose.BarCode pozwala ustawić właściwość `Pdf417ErrorCorrectionLevel` (0‑8). Wyższe poziomy zwiększają nadmiarowość, co jest przydatne w trudnych warunkach, takich jak skanowanie przemysłowe. Wybierz poziom w zależności od tolerancji ryzyka i ograniczeń przestrzennych.
+Aspose.BarCode pozwala ustawić właściwość `ErrorLevel` (0‑8). Wyższe poziomy zwiększają nadmiarowość, co jest przydatne w trudnych warunkach, takich jak skanowanie przemysłowe. Wybierz poziom w zależności od tolerancji ryzyka i ograniczeń przestrzennych.
 
 ## Tworzenie kodów Compact PDF417 przy użyciu Aspose.BarCode dla .NET
 
 Teraz, gdy teoria jest jasna, wygenerujmy kod kreskowy. Poniższe kroki opisują proces; sam kod pozostaje niezmieniony w stosunku do oryginalnych przykładów biblioteki.
 
-1. **Utwórz generator kodów kreskowych** – określ `EncodeTypes.Pdf417Compact`.  
+1. **Utwórz generator kodów kreskowych** – określ `EncodeTypes.Pdf417`.  
 2. **Ustaw dane** – przekaż ciąg znaków, który chcesz zakodować.  
 3. **Skonfiguruj korekcję błędów** – opcjonalnie dostosuj poziom korekcji.  
 4. **Dostosuj wygląd** – zmień kolory, marginesy lub dodaj podpis, jeśli potrzebny.  
@@ -83,6 +83,9 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 - **Kontrola wersji:** Utrzymuj spójną wersję biblioteki Aspose.BarCode we wszystkich środowiskach: deweloperskim, testowym i produkcyjnym.  
 
 ## Samouczki kodowania Compact PDF417
+### [How to generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 

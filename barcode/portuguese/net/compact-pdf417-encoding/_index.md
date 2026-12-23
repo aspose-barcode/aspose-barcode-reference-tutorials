@@ -23,7 +23,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins or add a caption.
@@ -91,7 +91,7 @@ Antes de mergulharmos no código, vamos cobrir os fundamentos:
 - **Modo Compacto:** Remove preenchimentos desnecessários, resultando em um código de barras menor sem sacrificar a legibilidade.
 
 ### Opções de Correção de Erro PDF417
-Aspose.BarCode permite definir a propriedade `Pdf417ErrorCorrectionLevel` (0‑8). Níveis mais altos aumentam a redundância, o que é útil em ambientes adversos, como a leitura industrial. Escolha um nível com base na sua tolerância ao risco e nas restrições de espaço.
+Aspose.BarCode permite definir a propriedade `ErrorLevel` (0‑8). Níveis mais altos aumentam a redundância, o que é útil em ambientes adversos, como a leitura industrial. Escolha um nível com base na sua tolerância ao risco e nas restrições de espaço.
 
 ## Como Gerar Código de Barras PDF417 Passo a Passo
 
@@ -100,13 +100,14 @@ Carregue seus dados, configure o gerador e salve a imagem — esses são os trê
 ### Etapa 1: Instanciar o Gerador de Código de Barras
 `BarcodeGenerator` é a classe principal do Aspose.BarCode usada para criar qualquer tipo de código de barras.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Etapa 2: Configurar a Correção de Erro (Opcional)
-A propriedade `Pdf417ErrorCorrectionLevel` define o nível de correção de erro Reed‑Solomon para códigos de barras PDF417.  
+A propriedade `ErrorLevel` define o nível de correção de erro Reed‑Solomon para códigos de barras PDF417.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Etapa 3: Personalizar a Aparência (Opcional)
@@ -141,6 +142,9 @@ A alta densidade de dados e a robusta correção de erro do Compact PDF417 o tor
 - **Exceções de Licença:** Em ambiente de teste, o código de barras gerado pode incluir uma marca d'água. Aplique uma licença válida para removê‑la.
 
 ## Tutoriais de Codificação Compacta PDF417
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [Create barcode PNG with PDF417 in C# – complete guide](./create-barcode-png-with-pdf417-in-c-complete-guide/)
 
 

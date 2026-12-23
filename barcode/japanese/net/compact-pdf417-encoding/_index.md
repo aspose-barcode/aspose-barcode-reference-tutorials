@@ -44,13 +44,13 @@ Compact PDF417 は、高容量の二次元シンボルで、従来の一次元�
 - **コンパクトモード:** 不要なパディングを除去し、可読性を損なうことなく小さなバーコードを実現します。
 
 ### PDF417 エラー訂正オプション
-Aspose.BarCode では `Pdf417ErrorCorrectionLevel` プロパティ（0‑8）を設定できます。レベルが高いほど冗長性が増し、産業用スキャンのような過酷な環境で有用です。リスク許容度とスペースの制約に基づいてレベルを選択してください。
+Aspose.BarCode では `ErrorLevel` プロパティ（0‑8）を設定できます。レベルが高いほど冗長性が増し、産業用スキャンのような過酷な環境で有用です。リスク許容度とスペースの制約に基づいてレベルを選択してください。
 
 ## Aspose.BarCode for .NET で Compact PDF417 バーコードを作成する
 
 理論が明確になったので、バーコードを生成しましょう。以下の手順でプロセスを示します。コード自体は元のライブラリ例と同じです。
 
-1. **BarcodeGenerator のインスタンス化** – `EncodeTypes.Pdf417Compact` を指定します。  
+1. **BarcodeGenerator のインスタンス化** – `EncodeTypes.Pdf417` を指定します。  
 2. **データの設定** – エンコードしたい文字列を渡します。  
 3. **エラー訂正の設定** – 必要に応じてエラー訂正レベルを調整します。  
 4. **外観のカスタマイズ** – 色や余白を変更したり、必要に応じてキャプションを追加します。  
@@ -81,6 +81,9 @@ Aspose.BarCode では `Pdf417ErrorCorrectionLevel` プロパティ（0‑8）を
 - **バージョン管理:** 開発、ステージング、本番環境で Aspose.BarCode ライブラリのバージョンを統一してください。
 
 ## Compact PDF417 エンコーディングチュートリアル
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
 ### [Aspose Barcode PDF417でバーコード画像を作成する方法](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)

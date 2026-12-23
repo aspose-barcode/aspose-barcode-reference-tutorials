@@ -46,13 +46,13 @@ Compact PDF417 egy nagy kapacitású, két‑dimenziós szimbólum, amely több 
 - **Kompakt mód:** Eltávolítja a felesleges kitöltést, kisebb vonalkódot eredményezve anélkül, hogy a olvashatóságot csökkentené.
 
 ### PDF417 hibajavítási beállítások
-Az Aspose.BarCode lehetővé teszi a `Pdf417ErrorCorrectionLevel` tulajdonság beállítását (0‑8). A magasabb szintek növelik a redundanciát, ami hasznos a kemény környezetekben, például ipari szkennelésnél. Válasszon szintet a kockázattűrő képessége és a helykorlátok alapján.
+Az Aspose.BarCode lehetővé teszi a `ErrorLevel` tulajdonság beállítását (0‑8). A magasabb szintek növelik a redundanciát, ami hasznos a kemény környezetekben, például ipari szkennelésnél. Válasszon szintet a kockázattűrő képessége és a helykorlátok alapján.
 
 ## Compact PDF417 vonalkódok létrehozása az Aspose.BarCode for .NET-tel
 
 Most, hogy az elmélet tiszta, generáljunk egy vonalkódot. Az alábbi lépések vázolják a folyamatot; a kód maga változatlan marad az eredeti könyvtári példákból.
 
-1. **A Barcode Generator példányosítása** – adja meg a `EncodeTypes.Pdf417Compact` értéket.  
+1. **A Barcode Generator példányosítása** – adja meg a `EncodeTypes.Pdf417` értéket.  
 2. **Az adat beállítása** – adja át a kódolni kívánt karakterláncot.  
 3. **Hibajavítás beállítása** – opcionálisan állítsa be a hibajavítási szintet.  
 4. **Megjelenés testreszabása** – módosítsa a színeket, margókat, vagy adjon hozzá feliratot, ha szükséges.  
@@ -83,6 +83,9 @@ Az alapok mellett itt van néhány gyakorlati tipp a munkafolyamat egyszerűsít
 - **Verziókezelés:** Tartsa az Aspose.BarCode könyvtár verzióját konzisztensen a fejlesztés, teszt és éles környezetekben.
 
 ## Compact PDF417 kódolási útmutatók
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 

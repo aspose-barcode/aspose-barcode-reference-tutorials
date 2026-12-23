@@ -43,13 +43,13 @@ Kompakt PDF417, dikey doğrusal barkodlara göre daha küçük bir alana, daha f
 - **Kompakt Mod:** Gereksiz doldurmayı kaldırır, okunabilirliği kaybolmadan daha küçük bir barkod elde edilir.
 
 ### PDF417 Hata Başvuru Seçenekleri
-Aspose.BarCode, `Pdf417ErrorCorrectionLevel` özelliğini (0‑8) ayarlamanıza izin verir. Daha yüksek seviyelerin yedeklenebilirliği artırılır ve endüstriyel tarama gibi zorlu ortamlar için faydalıdır. Risk toleransınıza ve alan kısıtlamalarınıza göre bir seviye seçin.
+Aspose.BarCode, `ErrorLevel` özelliğini (0‑8) ayarlamanıza izin verir. Daha yüksek seviyelerin yedeklenebilirliği artırılır ve endüstriyel tarama gibi zorlu ortamlar için faydalıdır. Risk toleransınıza ve alan kısıtlamalarınıza göre bir seviye seçin.
 
 ## Aspose.BarCode for .NET ile Kompakt PDF417 Barkodları Oluşturma
 
 Kuramın netleştiğine göre bir barkod oluşturalım. Aşağıdaki adımlar süreç özetler; kodun kendisi orijinal kütüphane örneklerinden kalıcıdır.
 
-1. **Barcode Generator'ı örnekleyin** – `EncodeTypes.Pdf417Compact` belirtildi.
+1. **Barcode Generator'ı örnekleyin** – `EncodeTypes.Pdf417` belirtildi.
 2. **Veriyi ayarlayın** – büyütmek istediğiniz dizeyi geçirin.
 3. **Hata iznini yapılandırmanın** – genel olarak bağlı olarak hata düzeltme düzeyini ayarlar.
 4. **Görünümü özelleştirin** – belki renkler, kenarların rengi değişmiş veya bir başlık ekleyin.
@@ -80,6 +80,9 @@ Temellerin ötesinde, iş akışınızı hızlandıracak bazı pratik ipuçları
 - **Sürüm Kontrolü:** Aspose.BarCode sürümünüzü geliştirme, test ve üretim ortamları arasında kalmayı sürdürün.
 
 ## Kompakt PDF417 Kodlama Eğitimleri
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [Generate PDF417 barcode with Aspose Barcode Generator – C# guide](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 
 

@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -86,7 +86,7 @@ Compact PDF417 Encoding — это высокоёмкостный 2‑D штри
 - **Компактный режим:** Убирает лишние отступы, получая меньший штрих‑код без потери читаемости.
 
 ### Опции коррекции ошибок PDF417
-Aspose.BarCode позволяет установить свойство `Pdf417ErrorCorrectionLevel` (0‑8). Более высокие уровни повышают избыточность, что полезно в суровых условиях, таких как промышленное сканирование. Выбирайте уровень, исходя из вашей готовности к риску и ограничений по пространству.
+Aspose.BarCode позволяет установить свойство `ErrorLevel` (0‑8). Более высокие уровни повышают избыточность, что полезно в суровых условиях, таких как промышленное сканирование. Выбирайте уровень, исходя из вашей готовности к риску и ограничений по пространству.
 
 ## Как создать штрих‑код PDF417 шаг за шагом
 
@@ -95,13 +95,14 @@ Aspose.BarCode позволяет установить свойство `Pdf417E
 ### Шаг 1: Создать экземпляр Barcode Generator
 `BarcodeGenerator` — основной класс Aspose.BarCode, используемый для создания любого типа штрих‑кода.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Шаг 2: Настроить коррекцию ошибок (необязательно)
-Свойство `Pdf417ErrorCorrectionLevel` определяет уровень коррекции ошибок Рида‑Соломона для штрих‑кодов PDF417.  
+Свойство `ErrorLevel` определяет уровень коррекции ошибок Рида‑Соломона для штрих‑кодов PDF417.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Шаг 3: Настроить внешний вид (необязательно)
@@ -136,6 +137,9 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 - **Лицензионные исключения:** В пробной версии сгенерированный штрих‑код может содержать водяной знак. Примените действующую лицензию, чтобы убрать его.
 
 ## Учебные материалы по кодированию Compact PDF417
+
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
 
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 

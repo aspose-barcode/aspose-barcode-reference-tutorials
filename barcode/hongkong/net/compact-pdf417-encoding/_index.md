@@ -21,7 +21,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -89,7 +89,7 @@ weight: 29
 - **緊凑模式：** 移除不必要的填充，使條碼更小且不影響可讀性。
 
 ### PDF417 錯誤更正選項
-Aspose.BarCode 允許您設定 `Pdf417ErrorCorrectionLevel` 屬性 (0‑8)。較高的等級會增加冗餘，適用於工業掃描等惡劣環境。請根據風險容忍度與空間限制選擇等級。
+Aspose.BarCode 允許您設定 `ErrorLevel` 屬性 (0‑8)。較高的等級會增加冗餘，適用於工業掃描等惡劣環境。請根據風險容忍度與空間限制選擇等級。
 
 ## 逐步產生 PDF417 條碼
 
@@ -98,13 +98,14 @@ Aspose.BarCode 允許您設定 `Pdf417ErrorCorrectionLevel` 屬性 (0‑8)。較
 ### 步驟 1：實例化條碼產生器
 `BarcodeGenerator` 是用於建立任何條碼類型的主要 Aspose.BarCode 類別。  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### 步驟 2：設定錯誤更正（可選）
-`Pdf417ErrorCorrectionLevel` 屬性定義 PDF417 條碼的 Reed‑Solomon 錯誤更正等級。  
+`ErrorLevel` 屬性定義 PDF417 條碼的 Reed‑Solomon 錯誤更正等級。  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### 步驟 3：自訂外觀（可選）
@@ -139,6 +140,9 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 - **授權例外：** 在試用環境中，產生的條碼可能會帶有浮水印。套用有效授權即可移除。
 
 ## 緊凑式 PDF417 編碼教學
+### [在 C# 中產生 PDF417 條碼並建立條碼 PNG](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 
 ### [如何使用 Aspose 條碼 PDF417 建立條碼影像](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)

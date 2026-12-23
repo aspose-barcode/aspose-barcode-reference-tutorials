@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Innan vi dyker ner i koden, låt oss gå igenom grunderna:
 - **Kompakt läge:** Tar bort onödig utfyllnad, vilket resulterar i en mindre streckkod utan att kompromissa läsbarheten.
 
 ### PDF417 felkorrigeringsalternativ
-Aspose.BarCode låter dig sätta egenskapen `Pdf417ErrorCorrectionLevel` (0‑8). Högre nivåer ökar redundansen, vilket är användbart i tuffa miljöer som industriell scanning. Välj en nivå baserat på din risktolerans och utrymmesbegränsningar.
+Aspose.BarCode låter dig sätta egenskapen `ErrorLevel` (0‑8). Högre nivåer ökar redundansen, vilket är användbart i tuffa miljöer som industriell scanning. Välj en nivå baserat på din risktolerans och utrymmesbegränsningar.
 
 ## Så genererar du PDF417‑streckkod steg för steg
 
@@ -99,13 +99,14 @@ Läs in dina data, konfigurera generatorn och spara bilden—det är de tre grun
 ### Steg 1: Instansiera Barcode‑generatorn
 `BarcodeGenerator` är den primära Aspose.BarCode‑klassen som används för att skapa alla streckkodstyper.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### Steg 2: Konfigurera felkorrigering (valfritt)
-`Pdf417ErrorCorrectionLevel`‑egenskapen definierar Reed‑Solomon‑felkorrigeringsnivån för PDF417‑streckkoder.  
+`ErrorLevel`‑egenskapen definierar Reed‑Solomon‑felkorrigeringsnivån för PDF417‑streckkoder.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### Steg 3: Anpassa utseende (valfritt)
@@ -140,6 +141,9 @@ Compact PDF417:s höga datadensitet och robusta felkorrigering gör den lämplig
 - **License Exceptions:** I en provmiljö kan den genererade streckkoden innehålla ett vattenmärke. Använd en giltig licens för att ta bort det.
 
 ## Compact PDF417‑kodningshandledningar
+
+### [Generera PDF417‑streckkod och skapa streckkods‑PNG i C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
 
 ### [How to use BarCodeReader in C# to read barcodes from images](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
 

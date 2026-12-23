@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Bevor wir in den Code eintauchen, behandeln wir die Grundlagen:
 - **Kompaktmodus:** Entfernt unnötige Auffüllungen, wodurch ein kleinerer Barcode entsteht, ohne die Lesbarkeit zu beeinträchtigen.
 
 ### PDF417-Fehlerkorrekturoptionen
-Aspose.BarCode ermöglicht das Setzen der Eigenschaft `Pdf417ErrorCorrectionLevel` (0‑8). Höhere Levels erhöhen die Redundanz, was in rauen Umgebungen wie industriellem Scannen nützlich ist. Wählen Sie ein Level basierend auf Ihrer Risikotoleranz und den Platzbeschränkungen.
+Aspose.BarCode ermöglicht das Setzen der Eigenschaft `ErrorLevel` (0‑8). Höhere Levels erhöhen die Redundanz, was in rauen Umgebungen wie industriellem Scannen nützlich ist. Wählen Sie ein Level basierend auf Ihrer Risikotoleranz und den Platzbeschränkungen.
 
 ## Wie man PDF417-Barcode Schritt für Schritt generiert
 
@@ -99,7 +99,8 @@ Laden Sie Ihre Daten, konfigurieren Sie den Generator und speichern Sie das Bild
 ### Schritt 1: Instanziieren des Barcode-Generators
 `BarcodeGenerator` ist die primäre Aspose.BarCode‑Klasse zum Erstellen jedes Barcode‑Typs.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 > **Pro‑Tip:** Verwenden Sie dieselbe `BarcodeGenerator`‑Instanz, wenn Sie in einer Schleife mehrere Barcodes erzeugen, um die Leistung zu steigern.
@@ -136,6 +137,9 @@ Die hohe Datendichte und robuste Fehlerkorrektur von Compact PDF417 machen ihn f
 - **Lizenzausnahmen:** In einer Testumgebung kann der erzeugte Barcode ein Wasserzeichen enthalten. Eine gültige Lizenz entfernt dieses.
 
 ## Compact PDF417 Codierungs‑Tutorials
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
 Erfahren Sie, wie Sie PDF417‑Barcodes in C# vollständig auslesen und verarbeiten.

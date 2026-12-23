@@ -22,7 +22,7 @@ schemas:
     text: '`BarcodeGenerator` is the primary Aspose.BarCode class used to create any
       barcode type.'
   - name: Configure Error‑Correction (Optional)
-    text: '`Pdf417ErrorCorrectionLevel` property defines the Reed‑Solomon error‑correction
+    text: '`ErrorLevel` property defines the Reed‑Solomon error‑correction
       level for PDF417 barcodes.'
   - name: Customize Appearance (Optional)
     text: You can change foreground/background colors, margins, or add a caption.
@@ -90,7 +90,7 @@ Before we dive into code, let’s cover the fundamentals:
 - **컴팩트 모드:** 불필요한 패딩을 제거해 가독성을 유지하면서 더 작은 바코드를 생성합니다.
 
 ### PDF417 오류 정정 옵션
-Aspose.BarCode를 사용하면 `Pdf417ErrorCorrectionLevel` 속성(0‑8)을 설정할 수 있습니다. 높은 수준은 중복성을 증가시켜 산업 스캔과 같은 가혹한 환경에 유용합니다. 위험 허용도와 공간 제약에 따라 수준을 선택하세요.
+Aspose.BarCode를 사용하면 `ErrorLevel` 속성(0‑8)을 설정할 수 있습니다. 높은 수준은 중복성을 증가시켜 산업 스캔과 같은 가혹한 환경에 유용합니다. 위험 허용도와 공간 제약에 따라 수준을 선택하세요.
 
 ## PDF417 바코드 생성 단계별 가이드
 
@@ -99,13 +99,14 @@ Aspose.BarCode를 사용하면 `Pdf417ErrorCorrectionLevel` 속성(0‑8)을 설
 ### 단계 1: Barcode Generator 인스턴스화
 `BarcodeGenerator`는 모든 바코드 유형을 생성하는 데 사용되는 Aspose.BarCode의 주요 클래스입니다.  
 ```csharp
-var generator = new BarcodeGenerator(EncodeTypes.Pdf417Compact, "Your data here");
+var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Your data here");
+generator.Parameters.Barcode.Pdf417.Truncate = true;
 ```
 
 ### 단계 2: 오류 정정 구성 (선택 사항)
-`Pdf417ErrorCorrectionLevel` 속성은 PDF417 바코드의 Reed‑Solomon 오류‑정정 수준을 정의합니다.  
+`ErrorLevel` 속성은 PDF417 바코드의 Reed‑Solomon 오류‑정정 수준을 정의합니다.  
 ```csharp
-generator.Parameters.Barcode.Pdf417.Pdf417ErrorCorrectionLevel = Pdf417ErrorCorrectionLevel.Level5;
+generator.Parameters.Barcode.Pdf417.ErrorLevel = Pdf417ErrorLevel.Level5;
 ```
 
 ### 단계 3: 외관 맞춤 설정 (선택 사항)
@@ -140,6 +141,9 @@ Compact PDF417는 높은 데이터 밀도와 견고한 오류 정정 덕분에 �
 - **라이선스 예외:** 체험 환경에서는 생성된 바코드에 워터마크가 포함될 수 있습니다. 유효한 라이선스를 적용하면 제거됩니다.
 
 ## Compact PDF417 인코딩 튜토리얼
+
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
 
 ### [How to create PDF417 barcodes with Aspose.BarCode in C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 

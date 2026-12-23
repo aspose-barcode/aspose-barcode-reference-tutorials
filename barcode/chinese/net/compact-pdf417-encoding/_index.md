@@ -45,13 +45,13 @@ weight: 29
 
 ### PDF417 错误纠正选项
 
-Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。更高的级别会增加冗余度，适用于工业扫描等恶劣环境。请根据风险容忍度和空间限制选择合适的级别。
+Aspose.BarCode 允许您设置 `ErrorLevel` 属性（0‑8）。更高的级别会增加冗余度，适用于工业扫描等恶劣环境。请根据风险容忍度和空间限制选择合适的级别。
 
 ## 使用 Aspose.BarCode for .NET 创建紧凑 PDF417 条形码
 
 理论已经清晰，接下来生成条形码。以下步骤概述了整个过程；代码本身保持与原库示例相同。
 
-1. **实例化条形码生成器** – 指定 `EncodeTypes.Pdf417Compact`。  
+1. **实例化条形码生成器** – 指定 `EncodeTypes.Pdf417`。  
 2. **设置数据** – 传入要编码的字符串。  
 3. **配置错误纠正** – 可选地调整错误纠正级别。  
 4. **自定义外观** – 如有需要，可更改颜色、边距或添加标题。  
@@ -82,6 +82,9 @@ Aspose.BarCode 允许您设置 `Pdf417ErrorCorrectionLevel` 属性（0‑8）。
 - **版本控制：** 在开发、预发布和生产环境中保持 Aspose.BarCode 库版本一致。
 
 ## 紧凑 PDF417 编码教程
+### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
+
+
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 
