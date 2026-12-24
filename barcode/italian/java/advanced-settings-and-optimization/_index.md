@@ -1,23 +1,27 @@
 ---
-date: 2026-10-19
-description: Scopri come migliorare la leggibilità dei barcode impostando custom barcode
-  dimensions in Java con Aspose.BarCode. Configura image resolution e size per crisp,
-  scanner‑ready barcodes.
+date: 2026-12-24
+description: Scopri come migliorare la leggibilità dei codici a barre impostando dimensioni
+  personalizzate del codice a barre in Java con Aspose.BarCode. Configura la risoluzione
+  dell'immagine e le dimensioni per codici a barre nitidi e pronti per la scansione.
+images:
+- /java/advanced-settings-and-optimization/og-image.png
 keywords:
 - improve barcode readability
-- barcode generator custom size
-- barcode size printing
-lastmod: 2026-10-19
+- change barcode size
+- generate barcode custom size
+lastmod: 2026-12-24
 linktitle: Impostazioni avanzate e ottimizzazione
-og_description: Scopri come migliorare la leggibilità dei barcode impostando custom
-  barcode dimensions in Java con Aspose.BarCode. Configura image resolution e size
-  per crisp, scanner‑ready barcodes.
+og_description: Scopri come migliorare la leggibilità dei codici a barre impostando
+  dimensioni personalizzate del codice a barre in Java con Aspose.BarCode. Configura
+  la risoluzione dell'immagine e le dimensioni per codici a barre nitidi e pronti
+  per la scansione.
 og_image_alt: Guide showing custom barcode dimensions settings in Java for improved
   readability
-og_title: Migliora la leggibilità dei barcode con custom dimensions in Java
+og_title: Migliora la leggibilità dei codici a barre con dimensioni personalizzate
+  in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-24'
   description: Learn how to improve barcode readability by setting custom barcode
     dimensions in Java with Aspose.BarCode. Configure image resolution and size for
     crisp, scanner‑ready barcodes.
@@ -45,7 +49,8 @@ tags:
 - Aspose.BarCode
 - Java barcode generation
 - custom barcode dimensions
-title: Migliora la leggibilità dei barcode con custom dimensions in Java
+title: Migliora la leggibilità dei codici a barre con dimensioni personalizzate in
+  Java
 url: /it/java/advanced-settings-and-optimization/
 weight: 29
 ---
@@ -58,162 +63,187 @@ weight: 29
 
 ## Introduzione
 
-In molti contesti di retail, logistica e produzione, un codice a barre sfocato o di dimensioni non corrette può causare costosi errori di scansione. **Migliorare la leggibilità del codice a barre** inizia controllando le dimensioni esatte dell'immagine del codice a barre che generi. Questo tutorial ti guida nella definizione di dimensioni personalizzate del codice a barre in Java usando Aspose.BarCode, nella regolazione della risoluzione dell'immagine, nella scelta delle unità di misura e nell'applicazione di opzioni avanzate affinché ogni codice a barre prodotto sia nitido, conforme e perfettamente dimensionato per il tuo flusso di lavoro.
+In molte applicazioni di retail, logistica e produzione, un codice a barre sfocato o di dimensioni non corrette può causare costosi errori di scansione. **Migliorare la leggibilità del codice a barre** inizia controllando le dimensioni esatte dell’immagine del codice a barre che generi. Questo tutorial ti guida nella definizione di dimensioni personalizzate del codice a barre in Java usando Aspose.BarCode, nella regolazione della risoluzione dell’immagine, nella scelta delle unità di misura e nell’applicazione di opzioni avanzate affinché ogni codice a barre prodotto sia nitido, conforme e perfettamente dimensionato per il tuo flusso di lavoro. Imparando a **cambiare la dimensione del codice a barre** e a **generare immagini di codice a barre a dimensione personalizzata**, ottieni la flessibilità necessaria per stampanti di etichette, schermi mobili e display ad alta DPI.
 
 ## Risposte rapide
-- **Qual è il modo principale per impostare una dimensione personalizzata del codice a barre in Java?** Usa i metodi `setXDimension` e `setBarHeight` (o `setImageWidth`/`setImageHeight`) sull'oggetto `BarcodeGenerator`.  
-- **Posso controllare l'unità di misura?** Sì – chiama `setSizeUnit(SizeUnit)` per passare tra pixel, millimetri o pollici.  
-- **Come posso migliorare la chiarezza del codice a barre su schermi ad alta risoluzione?** Regola la risoluzione dell'immagine tramite `setResolution(int dpi)`.  
-- **È possibile generare più codici a barre su un'unica immagine?** Assolutamente – crea istanze separate di `BarcodeGenerator` e disegnale su una singola tela `Graphics2D`.  
-- **Queste impostazioni influenzano la leggibilità del codice a barre?** Quando configurate correttamente, le dimensioni personalizzate mantengono la conformità ISO/GS1 e garantiscono la compatibilità con gli scanner.
+- **Qual è il modo principale per impostare una dimensione personalizzata del codice a barre in Java?** Usa i metodi `setXDimension` e `setBarHeight` (o `setImageWidth`/`setImageHeight`) sull’oggetto `BarcodeGenerator`.  
+- **Posso controllare l'unità di misura?** Sì – chiama `setSizeUnit(SizeUnit)` per passare da pixel, millimetri o pollici.  
+- **Come miglioro la chiarezza del codice a barre su schermi ad alta risoluzione?** Regola la risoluzione dell’immagine tramite `setResolution(int dpi)`.  
+- **È possibile generare più codici a barre in un’unica immagine?** Assolutamente – crea istanze separate di `BarcodeGenerator` e disegnale su una singola tela `Graphics2D`.  
+- **Queste impostazioni influenzano la leggibilità del codice a barre?** Quando configurate correttamente, le dimensioni personalizzate mantengono la conformità ISO/GS1 e garantiscono la compatibilità con gli scanner.  
+- **Perché scegliere Aspose.BarCode per le dimensioni personalizzate?** Supporta oltre 50 simbologie di codice a barre e più di 50 formati di output, elaborando documenti di centinaia di pagine senza caricare l’intero file in memoria.  
+- **Quale intervallo di DPI è sicuro per la maggior parte delle stampanti di etichette?** 300 dpi è una base comune; puoi aumentarlo a 600 dpi per etichette lucide senza una crescita eccessiva della dimensione del file.
 
 ## Cosa sono le dimensioni personalizzate del codice a barre in Java?
 
-Le dimensioni personalizzate del codice a barre ti consentono di definire esplicitamente larghezza, altezza e dimensione del modulo di un'immagine del codice a barre invece di fare affidamento sui valori predefiniti della libreria. Questo controllo preciso permette al codice a barre di adattarsi perfettamente a componenti UI, etichette stampate o documenti PDF senza spazi aggiuntivi.
+Le dimensioni personalizzate del codice a barre ti consentono di definire esplicitamente larghezza, altezza e dimensione del modulo di un’immagine di codice a barre invece di affidarti ai valori predefiniti della libreria. Questo controllo preciso permette al codice a barre di adattarsi perfettamente a componenti UI, etichette stampate o documenti PDF senza spazi aggiuntivi.
 
-## Perché utilizzare dimensioni personalizzate del codice a barre in Java?
+## Perché usare dimensioni personalizzate del codice a barre in Java?
 
-Utilizzare dimensioni personalizzate **migliora la leggibilità del codice a barre** abbinando i requisiti di dimensione fisica degli scanner e delle stampanti di etichette. Riduce anche lo spazio sprecato, allinea i codici a barre alle linee guida del brand e ti consente di bilanciare la dimensione del modulo rispetto allo spazio disponibile sull'etichetta. Aspose.BarCode supporta **oltre 50 formati di input e output**—inclusi PNG, JPEG, SVG, PDF e TIFF—mentre elabora documenti con centinaia di pagine senza caricare l'intero file in memoria, garantendo una generazione rapida e affidabile.
+Quando **migliori la leggibilità del codice a barre** corrispondendo alle dimensioni fisiche richieste da scanner e stampanti di etichette, riduci anche gli spazi inutili ed eviti costose ristampe. Aspose.BarCode supporta **oltre 50 formati di input e output** — inclusi PNG, JPEG, SVG, PDF e TIFF — elaborando documenti di centinaia di pagine senza caricare l’intero file in memoria, garantendo una generazione rapida e affidabile anche in ambienti ad alto volume.
 
 ## Prerequisiti
 
 - Java 8 o superiore.  
 - Aspose.BarCode per Java (ultima versione).  
-- Una licenza Aspose valida per la produzione (disponibile prova gratuita).  
+- Una licenza valida di Aspose per la produzione (disponibile prova gratuita).  
 
-## Configurazione dimensione personalizzata per codice a barre in Java
+## Configurare dimensioni personalizzate per il codice a barre in Java
 
-`BarcodeGenerator` è la classe principale che crea immagini di codici a barre.  
-**Ancora di definizione:** `BarcodeGenerator` è l'oggetto principale di Aspose.BarCode che incapsula simbologia, dati e opzioni di rendering per una singola immagine di codice a barre.  
+`BarcodeGenerator` è la classe principale che crea le immagini di codice a barre.  
+**Ancora di definizione:** `BarcodeGenerator` è l’oggetto principale di Aspose.BarCode che incapsula simbologia, dati e opzioni di rendering per una singola immagine di codice a barre.  
 
-Per impostare una dimensione personalizzata, prima istanzi `BarcodeGenerator`, poi chiami i metodi di dimensionamento prima di generare l'immagine. La risposta diretta è la seguente:
+Per impostare una dimensione personalizzata, prima istanzia `BarcodeGenerator`, poi chiama i metodi di dimensionamento prima di generare l’immagine. La risposta diretta è la seguente:
 
-Carica i tuoi dati, chiama `setXDimension` per definire la larghezza di un singolo modulo e usa `setBarHeight` (o `setImageWidth`/`setImageHeight`) per controllare l'altezza complessiva. Infine, invoca `generateBarCodeImage()` per produrre l'immagine con le dimensioni esatte specificate.
+Carica i tuoi dati, chiama `setXDimension` per definire la larghezza di un singolo modulo e usa `setBarHeight` (o `setImageWidth`/`setImageHeight`) per controllare l’altezza complessiva. Infine, invoca `generateBarCodeImage()` per produrre l’immagine con le dimensioni esatte specificate.
 
-## Impostazione della risoluzione dell'immagine per codice a barre in Java
+## Impostare la risoluzione dell’immagine per il codice a barre in Java
 
-La risoluzione dell'immagine determina quanti pixel rappresentano ogni millimetro del codice a barre, influenzando direttamente la nitidezza su display e stampanti ad alta DPI.  
+La risoluzione dell’immagine determina quanti pixel rappresentano ogni millimetro del codice a barre, influenzando direttamente la nitidezza su display e stampanti ad alta DPI.  
 
-**Risposta diretta:** Chiama `setResolution(300)` (o qualsiasi valore DPI necessario) sul `BarcodeGenerator` prima del rendering; un DPI più alto produce un'immagine più nitida ma aumenta proporzionalmente la dimensione del file.  
+`setResolution(int dpi)` imposta la risoluzione dell’immagine in punti per pollice per il codice a barre generato.  
 
-Una risoluzione più alta è particolarmente utile quando i codici a barre sono stampati su etichette lucide o visualizzati su schermi retina, dove le immagini a bassa risoluzione possono apparire sfocate e ridurre i tassi di successo della scansione.
+**Risposta diretta:** Chiama `setResolution(300)` (o qualsiasi valore DPI necessario) sul `BarcodeGenerator` prima del rendering; una DPI più alta produce un’immagine più chiara ma aumenta proporzionalmente la dimensione del file.  
+
+Una risoluzione più alta è particolarmente utile quando i codici a barre sono stampati su etichette lucide o visualizzati su schermi retina, dove le immagini a bassa risoluzione possono apparire sfocate e ridurre il tasso di scansione riuscita.
 
 ## Ottenere la dimensione minima del codice a barre in Java
 
-Quando lo spazio è limitato, potresti aver bisogno del codice a barre più piccolo possibile che soddisfi comunque i requisiti minimi di modulo della simbologia.  
+Quando lo spazio è limitato, potresti aver bisogno del codice a barre più piccolo possibile che rispetti comunque i requisiti minimi di modulo della simbologia.  
 
-**Risposta diretta:** Usa `setXDimension(0.5f)` (o il valore più piccolo consentito per la simbologia scelta) e lascia che la libreria calcoli automaticamente l'altezza minima. Questo approccio mantiene il codice a barre leggibile occupando la minima area possibile.
+`setXDimension(float value)` definisce la larghezza di un singolo modulo del codice a barre.  
 
-## Salvataggio delle immagini di codice a barre in diversi formati in Java
+**Risposta diretta:** Usa `setXDimension(0.5f)` (o il valore più piccolo consentito per la simbologia scelta) e lascia che la libreria calcoli automaticamente l’altezza minima. Questo approccio mantiene il codice a barre leggibile occupando la minima area possibile.
 
-Aspose.BarCode può esportare in PNG, JPEG, BMP, GIF, TIFF, SVG, PDF e altri formati.  
+## Salvare le immagini del codice a barre in diversi formati in Java
 
-**Risposta diretta:** Dopo aver configurato dimensione e risoluzione, chiama `save("output.png", BarCodeImageFormat.Png)` (sostituisci il formato e il nome file secondo necessità). La libreria gestisce automaticamente la profondità di colore e la compressione, così ottieni una dimensione di file ottimale senza interventi manuali.
+Aspose.BarCode può esportare PNG, JPEG, BMP, GIF, TIFF, SVG, PDF e altro.  
 
-## Salvataggio dell'immagine di codice a barre in stream in Java
+`save(String path, BarCodeImageFormat format)` scrive il codice a barre generato su un file nel formato specificato.  
 
-Lo streaming è utile per servizi web o quando è necessario inviare l'immagine direttamente a un client senza scriverla su disco.  
+**Risposta diretta:** Dopo aver configurato dimensione e risoluzione, chiama `save("output.png", BarCodeImageFormat.Png)` (sostituisci formato e nome file secondo necessità). La libreria gestisce automaticamente profondità di colore e compressione, fornendo una dimensione ottimale del file senza interventi manuali.
 
-**Risposta diretta:** Passa un `OutputStream` al metodo `save`—ad esempio, `generator.save(outputStream, BarCodeImageFormat.Png)`—e l'immagine viene scritta direttamente nello stream, pronta per la risposta HTTP o ulteriori elaborazioni.
+## Salvare l’immagine del codice a barre su stream in Java
 
-## Impostazione dell'unità di misura per l'immagine di codice a barre in Java
+Lo streaming è utile per servizi web o quando è necessario inviare l’immagine direttamente a un client senza scriverla su disco.  
 
-L'enumerazione `SizeUnit` ti consente di scegliere il sistema di misura per larghezza e altezza.  
+`save(OutputStream stream, BarCodeImageFormat format)` scrive l’immagine del codice a barre direttamente sullo stream fornito.  
 
-**Risposta diretta:** Invoca `setSizeUnit(SizeUnit.Millimeters)` (o `Pixels`, `Inches`) prima di impostare le dimensioni; tutti i valori di dimensione successivi saranno interpretati nell'unità scelta, fornendoti un controllo pixel‑perfect sulle etichette stampate.
+**Risposta diretta:** Passa un `OutputStream` al metodo `save` — ad esempio, `generator.save(outputStream, BarCodeImageFormat.Png)` — e l’immagine verrà scritta direttamente sullo stream, pronta per la risposta HTTP o per ulteriori elaborazioni.
 
-## Configurazione dell'orientamento del codice a barre in Java
+## Impostare l’unità di misura per l’immagine del codice a barre in Java
+
+L’enumerazione `SizeUnit` ti consente di scegliere il sistema di misura per larghezza e altezza.  
+
+**Risposta diretta:** Invoca `setSizeUnit(SizeUnit.Millimeters)` (o `Pixels`, `Inches`) prima di impostare le dimensioni; tutti i valori successivi saranno interpretati nell’unità scelta, offrendoti un controllo pixel‑perfect sulle etichette stampate.
+
+## Configurare l’orientamento del codice a barre in Java
 
 A volte è necessario ruotare il codice a barre per adattarlo a un layout specifico.  
 
-**Risposta diretta:** Chiama `setRotateAngle(RotateAngle.Rotate90)` (o `Rotate180`, `Rotate270`) sul `BarcodeGenerator` prima del rendering. La libreria ruota l'immagine preservando l'integrità del modulo, garantendo che gli scanner leggano correttamente il codice.
+`setRotateAngle(RotateAngle angle)` ruota il codice a barre generato dell’angolo specificato.  
 
-## Padronanza dell'estrazione della regione del codice a barre in Java
+**Risposta diretta:** Chiama `setRotateAngle(RotateAngle.Rotate90)` (o `Rotate180`, `Rotate270`) sul `BarcodeGenerator` prima del rendering. La libreria ruota l’immagine preservando l’integrità dei moduli, garantendo che gli scanner leggano correttamente il codice.
 
-I codici a barre spesso compaiono all'interno di immagini più grandi; estrarre la regione esatta può velocizzare il riconoscimento.  
+## Padroneggiare l’estrazione della regione del codice a barre in Java
+
+`BarCodeReader` è il motore di Aspose.BarCode per rilevare e decodificare i codici a barre all’interno delle immagini.  
 
 **Risposta diretta:** Usa `BarCodeReader` con `BarCodeReadType.Region` per ottenere il rettangolo di delimitazione di ogni codice a barre rilevato, quindi ritaglia o elabora solo quella regione per una gestione più veloce a valle.
 
-## Elaborazione più veloce delle immagini per il riconoscimento dei codici a barre in Java
+## Elaborazione più veloce delle immagini per il riconoscimento del codice a barre in Java
 
 Le prestazioni sono importanti quando si elaborano lotti di immagini.  
 
-**Risposta diretta:** Abilita la scansione multithread impostando `setEnableMultiThreading(true)` sul `BarCodeReader` e limita il numero massimo di thread per corrispondere ai core della CPU; questo può ridurre il tempo totale di elaborazione fino al 60 % sull'hardware tipico.
+`setEnableMultiThreading(boolean enable)` attiva la scansione multithread per una velocità maggiore.  
 
-## Generazione di più codici a barre su un'unica immagine in Java
+**Risposta diretta:** Abilita la scansione multithread impostando `setEnableMultiThreading(true)` su `BarCodeReader` e limita il numero massimo di thread in base ai core della CPU; questo può ridurre il tempo totale di elaborazione fino al 60 % su hardware tipico.
 
-Combinare più codici a barre in un'unica tela riduce le operazioni di I/O su file e semplifica la gestione del layout.  
+## Generare più codici a barre in un’unica immagine in Java
 
-**Risposta diretta:** Crea una tela `BufferedImage`, istanzia un `BarcodeGenerator` separato per ciascun codice a barre, renderizza ciascuno sulla tela alle coordinate desiderate usando `Graphics2D.drawImage`, quindi salva l'immagine combinata. Questo approccio produce un unico file contenente tutti i codici a barre, pronto per la stampa in batch.
+Combinare diversi codici a barre in un’unica tela riduce le operazioni di I/O e semplifica la gestione del layout.  
 
-## Ottenere tutti i possibili codici a barre 1D da un'immagine in Java
+`BufferedImage` è una classe Java che rappresenta un’immagine in memoria.  
 
-Un'unica immagine può contenere diverse simbologie 1D.  
+**Risposta diretta:** Crea una tela `BufferedImage`, istanzia un `BarcodeGenerator` separato per ciascun codice a barre, rendi ciascuno sulla tela alle coordinate desiderate usando `Graphics2D.drawImage`, quindi salva l’immagine combinata. Questo approccio produce un unico file contenente tutti i codici a barre, pronto per la stampa batch.
 
-**Risposta diretta:** Configura `BarCodeReader` con `DecodeType.AllSupported1D` e passa l'immagine; il lettore restituisce una collezione di oggetti `BarCodeResult`, ciascuno rappresentante un codice a barre rilevato e la sua simbologia.
+## Ottenere tutti i possibili codici a barre 1D da un’immagine in Java
+
+Un’immagine singola può contenere diverse simbologie 1D.  
+
+**Risposta diretta:** Configura `BarCodeReader` con `DecodeType.AllSupported1D` e passa l’immagine; il lettore restituisce una collezione di oggetti `BarCodeResult`, ciascuno rappresentante un codice a barre rilevato e la sua simbologia.
 
 ## Ottenere la qualità del riconoscimento del codice a barre in percentuale in Java
 
 Le metriche di qualità ti aiutano a valutare quanto affidabilmente un codice a barre può essere scansionato.  
 
-**Risposta diretta:** Dopo il riconoscimento, chiama `result.getQuality()` per ottenere un valore percentuale (0–100 %). Valori superiori all'80 % indicano tipicamente alta fiducia, mentre punteggi più bassi suggeriscono la necessità di aggiustamenti di dimensione o risoluzione.
+`getQuality()` restituisce una percentuale che indica la fiducia nel riconoscimento del codice a barre.  
 
-## Tutorial su impostazioni avanzate e ottimizzazione
+**Risposta diretta:** Dopo il riconoscimento, chiama `result.getQuality()` per ottenere un valore percentuale (0–100 %). Valori sopra l’80 % indicano generalmente alta fiducia, mentre punteggi più bassi suggeriscono la necessità di aggiustare dimensioni o risoluzione.
 
-### [Configurazione dimensione personalizzata per codice a barre in Java](./configuring-custom-size-barcode/)
-Explore the simplicity of configuring custom sized barcodes in Java with Aspose.BarCode. Follow our step‑by‑step tutorial for precise configuration.  
-### [Impostazione della risoluzione dell'immagine per codice a barre in Java](./setting-image-resolution-barcode/)
-Generate barcodes with optimal clarity by adjusting image resolution in Java using Aspose.BarCode.  
+## Impostazioni avanzate e tutorial di ottimizzazione
+### [Configurare dimensioni personalizzate per il codice a barre in Java](./configuring-custom-size-barcode/)
+Scopri la semplicità di configurare codici a barre di dimensioni personalizzate in Java con Aspose.BarCode. Segui il nostro tutorial passo‑passo per una configurazione precisa.  
+### [Impostare la risoluzione dell’immagine per il codice a barre in Java](./setting-image-resolution-barcode/)
+Genera codici a barre con chiarezza ottimale regolando la risoluzione dell’immagine in Java usando Aspose.BarCode.  
 ### [Ottenere la dimensione minima del codice a barre in Java](./getting-minimum-barcode-size/)
-Learn how to create the smallest possible barcodes while maintaining readability with Aspose.BarCode for Java.  
-### [Salvataggio delle immagini di codice a barre in diversi formati in Java](./saving-barcode-images-different-formats/)
-Save barcode images in PNG, JPEG, SVG, PDF, and more with a single line of code.  
-### [Salvataggio dell'immagine di codice a barre in stream in Java](./saving-barcode-image-streams/)
-Generate dynamic barcodes and write them directly to output streams for web services.  
-### [Impostazione dell'unità di misura per l'immagine di codice a barre in Java](./setting-size-unit-barcode-image/)
-Choose pixels, millimeters, or inches for barcode dimensions to match your printing workflow.  
-### [Configurazione dell'orientamento del codice a barre in Java](./configuring-barcode-orientation/)
-Rotate barcodes to fit custom layouts without compromising scan reliability.  
-### [Padronanza dell'estrazione della regione del codice a barre in Java](./extracting-barcode-region-information/)
-Extract precise barcode regions from larger images for faster processing.  
-### [Elaborazione più veloce delle immagini per il riconoscimento dei codici a barre in Java](./faster-image-processing-barcode-recognition/)
-Boost recognition speed with multi‑threading and optimized settings.  
-### [Generazione di più codici a barre su un'unica immagine in Java](./generating-multiple-barcodes-single-image/)
-Combine several barcodes into one image to simplify batch printing.  
-### [Ottenere tutti i possibili codici a barre 1D da un'immagine in Java](./getting-all-possible-1d-barcodes-image/)
-Detect and decode every 1D barcode present in a single image.  
+Impara a creare i codici a barre più piccoli possibili mantenendo la leggibilità con Aspose.BarCode per Java.  
+### [Salvare le immagini del codice a barre in diversi formati in Java](./saving-barcode-images-different-formats/)
+Salva le immagini del codice a barre in PNG, JPEG, SVG, PDF e altro con una sola riga di codice.  
+### [Salvare l’immagine del codice a barre su stream in Java](./saving-barcode-image-streams/)
+Genera codici a barre dinamici e scrivili direttamente su stream di output per servizi web.  
+### [Impostare l’unità di misura per l’immagine del codice a barre in Java](./setting-size-unit-barcode-image/)
+Scegli pixel, millimetri o pollici per le dimensioni del codice a barre in base al tuo flusso di stampa.  
+### [Configurare l’orientamento del codice a barre in Java](./configuring-barcode-orientation/)
+Ruota i codici a barre per adattarli a layout personalizzati senza compromettere l’affidabilità della scansione.  
+### [Padroneggiare l’estrazione della regione del codice a barre in Java](./extracting-barcode-region-information/)
+Estrai regioni precise del codice a barre da immagini più grandi per una elaborazione più veloce.  
+### [Elaborazione più veloce delle immagini per il riconoscimento del codice a barre in Java](./faster-image-processing-barcode-recognition/)
+Aumenta la velocità di riconoscimento con multithreading e impostazioni ottimizzate.  
+### [Generare più codici a barre in un’unica immagine in Java](./generating-multiple-barcodes-single-image/)
+Combina diversi codici a barre in una sola immagine per semplificare la stampa batch.  
+### [Ottenere tutti i possibili codici a barre 1D da un’immagine in Java](./getting-all-possible-1d-barcodes-image/)
+Rileva e decodifica ogni codice a barre 1D presente in un’unica immagine.  
 ### [Ottenere la qualità del riconoscimento del codice a barre in percentuale in Java](./getting-barcode-recognition-quality-percent/)
-Measure barcode readability with a quality percentage metric.
+Misura la leggibilità del codice a barre con una metrica di qualità percentuale.
 
 ## Domande frequenti
 
-**Q:** Posso cambiare la dimensione del codice a barre dopo che l'immagine è stata generata?  
-**A:** No. Le impostazioni di dimensione devono essere applicate prima di chiamare `generateBarCodeImage()`. Genera una nuova immagine se ti serve una dimensione diversa.
+**D: Posso cambiare la dimensione del codice a barre dopo che l’immagine è stata generata?**  
+R: No. Le impostazioni di dimensione devono essere applicate prima di chiamare `generateBarCodeImage()`. Genera una nuova immagine se ti serve una dimensione diversa.
 
-**Q:** Quali unità sono supportate per la dimensione personalizzata del codice a barre in Java?  
-**A:** Pixel, millimetri e pollici tramite l'enumerazione `SizeUnit`.
+**D: Quali unità sono supportate per la dimensione personalizzata del codice a barre in Java?**  
+R: Pixel, millimetri e pollici tramite l’enumerazione `SizeUnit`.
 
-**Q:** L'aumento della risoluzione dell'immagine influisce drasticamente sulla dimensione del file?  
-**A:** Un DPI più alto aumenta il numero di pixel, il che può ingrandire la dimensione del file. Bilancia la risoluzione con i vincoli di archiviazione e trasmissione.
+**D: L’aumento della risoluzione dell’immagine influisce drasticamente sulla dimensione del file?**  
+R: Una DPI più alta aumenta il numero di pixel, il che può ingrandire la dimensione del file. Bilancia la risoluzione con i vincoli di archiviazione e trasmissione.
 
-**Q:** È sicuro usare dimensioni personalizzate con tutte le simbologie di codice a barre?  
-**A:** La maggior parte delle simbologie 1D e 2D rispetta le impostazioni di dimensione, ma alcuni standard (ad es., QR Code) hanno requisiti minimi di modulo. Testa sempre con gli scanner target.
+**D: È sicuro usare dimensioni personalizzate con tutte le simbologie di codice a barre?**  
+R: La maggior parte delle simbologie 1D e 2D rispetta le impostazioni di dimensione, ma alcuni standard (ad es. QR Code) hanno requisiti minimi di modulo. Testa sempre con gli scanner target.
 
-**Q:** Come posso verificare che il mio codice a barre di dimensione personalizzata sia ancora leggibile?  
-**A:** Usa il metodo `recognizeBarCodeImage()` di Aspose.BarCode o uno scanner fisico per confermare la leggibilità dopo le regolazioni di dimensione.
+**D: Come posso verificare che il mio codice a barre a dimensione personalizzata sia ancora leggibile?**  
+R: Usa il metodo `recognizeBarCodeImage()` di Aspose.BarCode o uno scanner fisico per confermare la leggibilità dopo le modifiche di dimensione.
+
+**D: Qual è la DPI consigliata per i codici a barre delle stampanti di etichette?**  
+R: 300 dpi è una base sicura; aumenta a 600 dpi per media lucidi o ad alto contrasto, tenendo d’occhio la dimensione del file.
+
+**D: Posso generare un codice a barre con un rapporto d’aspetto non standard?**  
+R: Sì. Regola `setXDimension` e `setBarHeight` in modo indipendente per ottenere rapporti d’aspetto personalizzati, ma verifica la leggibilità con uno scanner.
+
+**D: Aspose.BarCode supporta l’output PNG trasparente?**  
+R: Assolutamente. Usa `BarCodeImageFormat.Png` e imposta il colore di sfondo su trasparente tramite `setBackgroundColor(Color.getTransparent())`.
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-24  
+**Testato con:** Aspose.BarCode per Java 24.11 (ultima versione)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
-- [Impostazione della risoluzione dell'immagine per codice a barre](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-- [Impostazione dell'unità di misura per l'immagine di codice a barre](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Configurazione dimensione personalizzata per codice a barre](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
+- [Impostare la risoluzione dell’immagine del codice a barre](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Impostare l’unità di misura dell’immagine del codice a barre](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Configurare dimensioni personalizzate del codice a barre](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

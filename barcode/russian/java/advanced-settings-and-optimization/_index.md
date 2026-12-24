@@ -1,23 +1,25 @@
 ---
-date: 2026-10-19
-description: Узнайте, как повысить читаемость штрих‑кода, задав пользовательские размеры
-  штрих‑кода в Java с помощью Aspose.BarCode. Настройте разрешение изображения и размер
-  для чётких, готовых к сканированию штрих‑кодов.
+date: 2026-12-24
+description: Узнайте, как улучшить читаемость barcode, задав пользовательские размеры
+  barcode в Java с Aspose.BarCode. Настройте image resolution и size для crisp, scanner‑ready
+  barcode.
+images:
+- /java/advanced-settings-and-optimization/og-image.png
 keywords:
 - improve barcode readability
-- barcode generator custom size
-- barcode size printing
-lastmod: 2026-10-19
+- change barcode size
+- generate barcode custom size
+lastmod: 2026-12-24
 linktitle: Расширенные настройки и оптимизация
-og_description: Узнайте, как повысить читаемость штрих‑кода, задав пользовательские
-  размеры штрих‑кода в Java с помощью Aspose.BarCode. Настройте разрешение изображения
-  и размер для чётких, готовых к сканированию штрих‑кодов.
+og_description: Узнайте, как улучшить читаемость barcode, задав пользовательские размеры
+  barcode в Java с Aspose.BarCode. Настройте image resolution и size для crisp, scanner‑ready
+  barcode.
 og_image_alt: Guide showing custom barcode dimensions settings in Java for improved
   readability
-og_title: Повышение читаемости штрих‑кода с помощью пользовательских размеров в Java
+og_title: Повышение читаемости barcode с пользовательскими размерами в Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-24'
   description: Learn how to improve barcode readability by setting custom barcode
     dimensions in Java with Aspose.BarCode. Configure image resolution and size for
     crisp, scanner‑ready barcodes.
@@ -45,7 +47,7 @@ tags:
 - Aspose.BarCode
 - Java barcode generation
 - custom barcode dimensions
-title: Повышение читаемости штрих‑кода с помощью пользовательских размеров в Java
+title: Повышение читаемости barcode с пользовательскими размерами в Java
 url: /ru/java/advanced-settings-and-optimization/
 weight: 29
 ---
@@ -54,162 +56,191 @@ weight: 29
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Улучшение читаемости штрихкода с помощью пользовательских размеров в Java
+# Улучшение читаемости штрих‑кода с помощью пользовательских размеров в Java
 
 ## Введение
 
-Во многих розничных, логистических и производственных приложениях размытый или неправильно размерный штрихкод может привести к дорогостоящим ошибкам сканирования. **Повышение читаемости штрихкода** начинается с контроля точных размеров изображения штрихкода, которое вы генерируете. Этот учебник проведёт вас через настройку пользовательских размеров штрихкода в Java с использованием Aspose.BarCode, настройку разрешения изображения, выбор единиц измерения и применение расширенных параметров, чтобы каждый созданный вами штрихкод был чётким, соответствовал требованиям и идеально подходил для вашего рабочего процесса.
+Во многих розничных, логистических и производственных приложениях размытый или неправильно размерный штрих‑код может вызвать дорогостоящие ошибки сканирования. **Улучшение читаемости штрих‑кода** начинается с контроля точных размеров изображения штрих‑кода, которое вы генерируете. Этот учебник проведёт вас через настройку пользовательских размеров штрих‑кода в Java с помощью Aspose.BarCode, настройку разрешения изображения, выбор единиц измерения и применение расширенных опций, чтобы каждый созданный вами штрих‑код был чётким, соответствовал требованиям и идеально подходил для вашего рабочего процесса. Изучив, как **изменить размер штрих‑кода** и **создавать штрих‑коды пользовательского размера**, вы получите гибкость, необходимую для принтеров этикеток, мобильных экранов и дисплеев с высоким DPI.
 
 ## Быстрые ответы
-- **Какой основной способ задать пользовательский размер штрихкода в Java?** Используйте методы `setXDimension` и `setBarHeight` (или `setImageWidth`/`setImageHeight`) объекта `BarcodeGenerator`.  
-- **Можно ли контролировать единицу измерения?** Да — вызовите `setSizeUnit(SizeUnit)`, чтобы переключаться между пикселями, миллиметрами или дюймами.  
-- **Как улучшить чёткость штрихкода на экранах с высоким разрешением?** Отрегулируйте разрешение изображения через `setResolution(int dpi)`.  
-- **Можно ли генерировать несколько штрихкодов на одном изображении?** Конечно — создайте отдельные экземпляры `BarcodeGenerator` и отрисуйте их на едином холсте `Graphics2D`.  
-- **Влияют ли эти настройки на читаемость штрихкода?** При правильной конфигурации пользовательские размеры сохраняют соответствие ISO/GS1 и обеспечивают совместимость со сканерами.
+- **Какой основной способ задать пользовательский размер штрих‑кода в Java?** Use the `setXDimension` and `setBarHeight` (or `setImageWidth`/`setImageHeight`) methods on the `BarcodeGenerator` object.  
+- **Могу ли я управлять единицей измерения?** Да – вызовите `setSizeUnit(SizeUnit)`, чтобы переключаться между пикселями, миллиметрами или дюймами.  
+- **Как улучшить чёткость штрих‑кода на экранах с высоким разрешением?** Отрегулируйте разрешение изображения с помощью `setResolution(int dpi)`.  
+- **Можно ли сгенерировать несколько штрих‑кодов на одном изображении?** Конечно – создайте отдельные экземпляры `BarcodeGenerator` и отрисуйте их на едином холсте `Graphics2D`.  
+- **Влияют ли эти настройки на читаемость штрих‑кода?** При правильной настройке пользовательские размеры сохраняют соответствие ISO/GS1 и обеспечивают совместимость со сканерами.  
+- **Почему стоит выбрать Aspose.BarCode для пользовательского размера?** Он поддерживает более 50 символогий штрих‑кодов и более 50 форматов вывода, обрабатывая многосотстраничные документы без загрузки всего файла в память.  
+- **Какой диапазон DPI безопасен для большинства принтеров этикеток?** 300 dpi является обычным базовым значением; вы можете увеличить его до 600 dpi для глянцевых этикеток без значительного роста размера файла.
 
-## Что такое пользовательские размеры штрихкода в Java?
+## Что такое пользовательские размеры штрих‑кода в Java?
 
-Пользовательские размеры штрихкода позволяют явно задать ширину, высоту и размер модуля изображения штрихкода вместо использования значений по умолчанию библиотеки. Такой точный контроль позволяет штрихкоду идеально вписываться в UI‑компоненты, печатные этикетки или PDF‑документы без лишних отступов.
+Пользовательские размеры штрих‑кода позволяют явно задать ширину, высоту и размер модуля изображения штрих‑кода вместо использования значений по умолчанию библиотеки. Такой точный контроль позволяет штрих‑коду идеально вписываться в UI‑компоненты, печатные этикетки или PDF‑документы без лишних отступов.
 
-## Зачем использовать пользовательские размеры штрихкода в Java?
+## Почему использовать пользовательские размеры штрих‑кода в Java?
 
-Использование пользовательских размеров **повышает читаемость штрихкода**, соответствуя физическим требованиям сканеров и этикеточных принтеров. Это также уменьшает пустое пространство, согласует штрихкоды с брендовыми рекомендациями и позволяет балансировать размер модуля и площадь этикетки. Aspose.BarCode поддерживает **более 50 форматов ввода и вывода** — включая PNG, JPEG, SVG, PDF и TIFF — при обработке многосотстраничных документов без загрузки всего файла в память, гарантируя быструю и надёжную генерацию.
+Когда вы **улучшить читаемость штрих‑кода** путем соответствия физическим требованиям сканеров и принтеров этикеток, вы также уменьшаете пустое пространство и избегаете дорогостоящих пере­печаток. Aspose.BarCode поддерживает **50+ форматов ввода и вывода** — включая PNG, JPEG, SVG, PDF и TIFF — при обработке многосотстраничных документов без загрузки всего файла в память, гарантируя быструю и надёжную генерацию даже в средах с высоким пропускным способностью.
 
-## Требования
+## Предварительные требования
 
 - Java 8 или выше.  
 - Aspose.BarCode for Java (последняя версия).  
 - Действующая лицензия Aspose для продакшн (доступна бесплатная пробная версия).  
 
-## Настройка пользовательского размера штрихкода в Java
+## Настройка пользовательского размера штрих‑кода в Java
 
-`BarcodeGenerator` — основной класс, создающий изображения штрихкодов.  
-**Определение:** `BarcodeGenerator` — главный объект Aspose.BarCode, инкапсулирующий символьность, данные и параметры рендеринга для одного изображения штрихкода.  
+`BarcodeGenerator` is the core class that creates barcode images.  
+**Definition anchor:** `BarcodeGenerator` is Aspose.BarCode's primary object that encapsulates symbology, data, and rendering options for a single barcode image.  
 
-Чтобы задать пользовательский размер, сначала создайте экземпляр `BarcodeGenerator`, затем вызовите методы настройки размеров перед генерацией изображения. Прямой ответ:
+To set a custom size, you first instantiate `BarcodeGenerator`, then call the sizing methods before generating the image. The direct answer follows:
 
-Загрузите данные, вызовите `setXDimension` для определения ширины одного модуля и используйте `setBarHeight` (или `setImageWidth`/`setImageHeight`) для контроля общей высоты. Наконец, вызовите `generateBarCodeImage()`, чтобы получить изображение с точно указанными размерами.
+Load your data, call `setXDimension` to define the width of a single module, and use `setBarHeight` (or `setImageWidth`/`setImageHeight`) to control overall height. Finally, invoke `generateBarCodeImage()` to produce the image with the exact dimensions you specified.
 
-## Установка разрешения изображения для штрихкода в Java
+## Установка разрешения изображения для штрих‑кода в Java
 
-Разрешение изображения определяет, сколько пикселей соответствует каждому миллиметру штрихкода, напрямую влияя на чёткость на дисплеях и принтерах с высоким DPI.  
+Image resolution determines how many pixels represent each millimeter of the barcode, directly influencing sharpness on high‑DPI displays and printers.  
 
-**Прямой ответ:** Вызовите `setResolution(300)` (или любое необходимое значение DPI) у `BarcodeGenerator` перед рендерингом; более высокое DPI даёт более чёткое изображение, но пропорционально увеличивает размер файла.  
+`setResolution(int dpi)` sets the image resolution in dots per inch for the generated barcode.  
 
-Большее разрешение особенно полезно при печати на глянцевых этикетках или отображении на ретина‑экранах, где изображения низкого разрешения могут выглядеть размытыми и снижать успешность сканирования.
+**Direct answer:** Call `setResolution(300)` (or any DPI value you need) on the `BarcodeGenerator` before rendering; a higher DPI yields a clearer image but increases file size proportionally.  
 
-## Получение минимального размера штрихкода в Java
+Higher resolution is especially useful when barcodes are printed on glossy labels or displayed on retina screens, where low‑resolution images can appear fuzzy and reduce scan success rates.
 
-Когда пространство ограничено, может потребоваться самый маленький возможный штрихкод, который всё ещё удовлетворяет минимальным требованиям модуля символьности.  
+## Получение минимального размера штрих‑кода в Java
 
-**Прямой ответ:** Используйте `setXDimension(0.5f)` (или наименьшее допустимое значение для выбранной символьности) и позвольте библиотеке автоматически вычислить минимальную высоту. Такой подход сохраняет читаемость штрихкода, занимая минимальную площадь.
+When space is at a premium, you may need the smallest possible barcode that still meets the symbology’s minimum module requirements.  
 
-## Сохранение изображений штрихкода в разных форматах в Java
+`setXDimension(float value)` defines the width of a single barcode module.  
 
-Aspose.BarCode может выводить PNG, JPEG, BMP, GIF, TIFF, SVG, PDF и другие форматы.  
+**Direct answer:** Use `setXDimension(0.5f)` (or the smallest value allowed for the chosen symbology) and let the library automatically calculate the minimum height. This approach keeps the barcode readable while occupying the least area possible.
 
-**Прямой ответ:** После настройки размера и разрешения вызовите `save("output.png", BarCodeImageFormat.Png)` (замените формат и имя файла по необходимости). Библиотека автоматически обрабатывает глубину цвета и сжатие, обеспечивая оптимальный размер файла без ручных настроек.
+## Сохранение изображений штрих‑кода в разных форматах в Java
 
-## Сохранение изображения штрихкода в потоки в Java
+Aspose.BarCode can output PNG, JPEG, BMP, GIF, TIFF, SVG, PDF, and more.  
 
-Потоковая передача полезна для веб‑служб или когда нужно отправить изображение клиенту напрямую, не записывая его на диск.  
+`save(String path, BarCodeImageFormat format)` writes the generated barcode to a file in the specified format.  
 
-**Прямой ответ:** Передайте `OutputStream` в метод `save` — например, `generator.save(outputStream, BarCodeImageFormat.Png)` — и изображение будет записано непосредственно в поток, готовое для HTTP‑ответа или дальнейшей обработки.
+**Direct answer:** After configuring size and resolution, call `save("output.png", BarCodeImageFormat.Png)` (replace the format and filename as needed). The library handles color depth and compression automatically, so you get optimal file size without manual tweaking.
 
-## Установка единицы измерения размера изображения штрихкода в Java
+## Сохранение изображения штрих‑кода в потоки в Java
 
-Перечисление `SizeUnit` позволяет выбрать систему измерения для ширины и высоты.  
+Streaming is useful for web services or when you need to send the image directly to a client without writing to disk.  
 
-**Прямой ответ:** Вызовите `setSizeUnit(SizeUnit.Millimeters)` (или `Pixels`, `Inches`) перед заданием размеров; все последующие значения размеров будут интерпретироваться в выбранной единице, обеспечивая пиксель‑точный контроль над печатными этикетками.
+`save(OutputStream stream, BarCodeImageFormat format)` writes the barcode image directly to the provided stream.  
 
-## Настройка ориентации штрихкода в Java
+**Direct answer:** Pass an `OutputStream` to the `save` method—e.g., `generator.save(outputStream, BarCodeImageFormat.Png)`—and the image is written directly to the stream, ready for HTTP response or further processing.
 
-Иногда требуется повернуть штрихкод, чтобы он вписался в конкретный макет.  
+## Установка единицы измерения размера изображения штрих‑кода в Java
 
-**Прямой ответ:** Вызовите `setRotateAngle(RotateAngle.Rotate90)` (или `Rotate180`, `Rotate270`) у `BarcodeGenerator` перед рендерингом. Библиотека поворачивает изображение, сохраняя целостность модулей, что гарантирует корректное чтение сканерами.
+The `SizeUnit` enumeration lets you choose the measurement system for width and height.  
 
-## Освоение извлечения области штрихкода в Java
+**Direct answer:** Invoke `setSizeUnit(SizeUnit.Millimeters)` (or `Pixels`, `Inches`) before setting dimensions; all subsequent size values are interpreted in the chosen unit, giving you pixel‑perfect control over printed labels.
 
-Штрихкоды часто находятся внутри больших изображений; извлечение точной области может ускорить распознавание.  
+## Настройка ориентации штрих‑кода в Java
 
-**Прямой ответ:** Используйте `BarCodeReader` с `BarCodeReadType.Region` для получения ограничивающего прямоугольника каждого обнаруженного штрихкода, затем обрежьте или обработайте только эту область для более быстрой последующей обработки.
+Sometimes you need a rotated barcode to fit a specific layout.  
 
-## Более быстрая обработка изображений для распознавания штрихкода в Java
+`setRotateAngle(RotateAngle angle)` rotates the generated barcode by the specified angle.  
 
-Производительность важна при обработке больших пакетов изображений.  
+**Direct answer:** Call `setRotateAngle(RotateAngle.Rotate90)` (or `Rotate180`, `Rotate270`) on the `BarcodeGenerator` before rendering. The library rotates the image while preserving module integrity, ensuring scanners still read the code correctly.
 
-**Прямой ответ:** Включите многопоточное сканирование, установив `setEnableMultiThreading(true)` у `BarCodeReader` и ограничив максимальное количество потоков в соответствии с ядрами процессора; это может сократить общее время обработки до 60 % на типичном оборудовании.
+## Освоение извлечения области штрих‑кода в Java
 
-## Генерация нескольких штрихкодов на одном изображении в Java
+`BarCodeReader` is Aspose.BarCode's engine for detecting and decoding barcodes within images.  
 
-Объединение нескольких штрихкодов в один холст экономит операции ввода‑вывода и упрощает управление макетом.  
+**Direct answer:** Use `BarCodeReader` with `BarCodeReadType.Region` to obtain the bounding rectangle of each detected barcode, then crop or process only that region for faster downstream handling.
 
-**Прямой ответ:** Создайте холст `BufferedImage`, создайте отдельный `BarcodeGenerator` для каждого штрихкода, отрисуйте каждый на холсте в нужных координатах с помощью `Graphics2D.drawImage`, затем сохраните объединённое изображение. Такой подход даёт один файл со всеми штрихкодами, готовый к пакетной печати.
+## Быстрая обработка изображений для распознавания штрих‑кода в Java
 
-## Получение всех возможных 1D штрихкодов из изображения в Java
+Performance matters when processing batches of images.  
 
-Одно изображение может содержать несколько 1D‑символов.  
+`setEnableMultiThreading(boolean enable)` toggles multi‑threaded scanning for faster processing.  
 
-**Прямой ответ:** Настройте `BarCodeReader` с `DecodeType.AllSupported1D` и передайте изображение; читатель вернёт коллекцию объектов `BarCodeResult`, каждый из которых представляет обнаруженный штрихкод и его символьность.
+**Direct answer:** Enable multi‑threaded scanning by setting `setEnableMultiThreading(true)` on the `BarCodeReader` and limit the maximum threads to match your CPU cores; this can reduce total processing time by up to 60 % on typical hardware.
 
-## Получение качества распознавания штрихкода в процентах в Java
+## Генерация нескольких штрих‑кодов на одном изображении в Java
 
-Метрики качества помогают оценить надёжность сканирования штрихкода.  
+Combining several barcodes into one canvas saves file I/O and simplifies layout management.  
 
-**Прямой ответ:** После распознавания вызовите `result.getQuality()`, чтобы получить процентное значение (0–100 %). Значения выше 80 % обычно указывают на высокий уровень уверенности, а более низкие баллы свидетельствуют о необходимости корректировки размера или разрешения.
+`BufferedImage` is a Java class representing an image in memory.  
 
-## Руководства по расширенным настройкам и оптимизации
-### [Настройка пользовательского размера штрихкода в Java](./configuring-custom-size-barcode/)
-Изучите простоту настройки пользовательских размеров штрихкодов в Java с Aspose.BarCode. Следуйте нашему пошаговому руководству для точной конфигурации.  
-### [Установка разрешения изображения для штрихкода в Java](./setting-image-resolution-barcode/)
-Создавайте штрихкоды с оптимальной чёткостью, регулируя разрешение изображения в Java с помощью Aspose.BarCode.  
-### [Получение минимального размера штрихкода в Java](./getting-minimum-barcode-size/)
-Узнайте, как создавать самые маленькие возможные штрихкоды, сохраняя читаемость, с Aspose.BarCode for Java.  
-### [Сохранение изображений штрихкода в разных форматах в Java](./saving-barcode-images-different-formats/)
-Сохраняйте изображения штрихкода в PNG, JPEG, SVG, PDF и других форматах одной строкой кода.  
-### [Сохранение изображения штрихкода в потоки в Java](./saving-barcode-image-streams/)
-Генерируйте динамические штрихкоды и записывайте их напрямую в выходные потоки для веб‑служб.  
-### [Установка единицы измерения размера изображения штрихкода в Java](./setting-size-unit-barcode-image/)
-Выбирайте пиксели, миллиметры или дюймы для размеров штрихкода, соответствующие вашему рабочему процессу печати.  
-### [Настройка ориентации штрихкода в Java](./configuring-barcode-orientation/)
-Поворачивайте штрихкоды для пользовательских макетов без потери надёжности сканирования.  
-### [Освоение извлечения области штрихкода в Java](./extracting-barcode-region-information/)
-Извлекайте точные области штрихкода из больших изображений для ускорения обработки.  
-### [Более быстрая обработка изображений для распознавания штрихкода в Java](./faster-image-processing-barcode-recognition/)
-Увеличьте скорость распознавания с помощью многопоточности и оптимизированных настроек.  
-### [Генерация нескольких штрихкодов на одном изображении в Java](./generating-multiple-barcodes-single-image/)
-Объединяйте несколько штрихкодов в одно изображение для упрощения пакетной печати.  
-### [Получение всех возможных 1D штрихкодов из изображения в Java](./getting-all-possible-1d-barcodes-image/)
-Обнаруживайте и декодируйте каждый 1D‑штрихкод, присутствующий в одном изображении.  
-### [Получение качества распознавания штрихкода в процентах в Java](./getting-barcode-recognition-quality-percent/)
-Измеряйте читаемость штрихкода с помощью метрики качества в процентах.
+**Direct answer:** Create a `BufferedImage` canvas, instantiate a separate `BarcodeGenerator` for each barcode, render each onto the canvas at the desired coordinates using `Graphics2D.drawImage`, then save the combined image. This approach produces a single file containing all barcodes, ready for batch printing.
+
+## Получение всех возможных 1D штрих‑кодов из изображения в Java
+
+A single image may contain several 1D symbologies.  
+
+**Direct answer:** Configure `BarCodeReader` with `DecodeType.AllSupported1D` and pass the image; the reader returns a collection of `BarCodeResult` objects, each representing a detected barcode and its symbology.
+
+## Получение качества распознавания штрих‑кода в процентах в Java
+
+Quality metrics help you gauge how reliably a barcode can be scanned.  
+
+`getQuality()` returns a percentage indicating the confidence of barcode recognition.  
+
+**Direct answer:** After recognition, call `result.getQuality()` to obtain a percentage value (0–100 %). Values above 80 % typically indicate high confidence, while lower scores suggest the need for size or resolution adjustments.
+
+## Расширенные настройки и руководства по оптимизации
+### [Настройка пользовательского размера штрих‑кода в Java](./configuring-custom-size-barcode/)
+Explore the simplicity of configuring custom sized barcodes in Java with Aspose.BarCode. Follow our step‑by‑step tutorial for precise configuration.  
+### [Установка разрешения изображения для штрих‑кода в Java](./setting-image-resolution-barcode/)
+Generate barcodes with optimal clarity by adjusting image resolution in Java using Aspose.BarCode.  
+### [Получение минимального размера штрих‑кода в Java](./getting-minimum-barcode-size/)
+Learn how to create the smallest possible barcodes while maintaining readability with Aspose.BarCode for Java.  
+### [Сохранение изображений штрих‑кода в разных форматах в Java](./saving-barcode-images-different-formats/)
+Save barcode images in PNG, JPEG, SVG, PDF, and more with a single line of code.  
+### [Сохранение изображения штрих‑кода в потоки в Java](./saving-barcode-image-streams/)
+Generate dynamic barcodes and write them directly to output streams for web services.  
+### [Установка единицы измерения размера изображения штрих‑кода в Java](./setting-size-unit-barcode-image/)
+Choose pixels, millimeters, or inches for barcode dimensions to match your printing workflow.  
+### [Настройка ориентации штрих‑кода в Java](./configuring-barcode-orientation/)
+Rotate barcodes to fit custom layouts without compromising scan reliability.  
+### [Освоение извлечения области штрих‑кода в Java](./extracting-barcode-region-information/)
+Extract precise barcode regions from larger images for faster processing.  
+### [Быстрая обработка изображений для распознавания штрих‑кода в Java](./faster-image-processing-barcode-recognition/)
+Boost recognition speed with multi‑threading and optimized settings.  
+### [Генерация нескольких штрих‑кодов на одном изображении в Java](./generating-multiple-barcodes-single-image/)
+Combine several barcodes into one image to simplify batch printing.  
+### [Получение всех возможных 1D штрих‑кодов из изображения в Java](./getting-all-possible-1d-barcodes-image/)
+Detect and decode every 1D barcode present in a single image.  
+### [Получение качества распознавания штрих‑кода в процентах в Java](./getting-barcode-recognition-quality-percent/)
+Measure barcode readability with a quality percentage metric.
 
 ## Часто задаваемые вопросы
 
-**Q: Можно ли изменить размер штрихкода после генерации изображения?**  
-A: Нет. Параметры размера необходимо задавать до вызова `generateBarCodeImage()`. Для другого размера создайте новое изображение.
+**В: Можно ли изменить размер штрих‑кода после генерации изображения?**  
+**A:** Нет. Настройки размера должны быть применены до вызова `generateBarCodeImage()`. Сгенерируйте новое изображение, если нужен другой размер.
 
-**Q: Какие единицы измерения поддерживаются для пользовательского размера штрихкода в Java?**  
-A: Пиксели, миллиметры и дюймы через перечисление `SizeUnit`.
+**В: Какие единицы измерения поддерживаются для пользовательского размера штрих‑кода в Java?**  
+**A:** Пиксели, миллиметры и дюймы через перечисление `SizeUnit`.
 
-**Q: Влияет ли увеличение разрешения изображения на размер файла существенно?**  
-A: Более высокое DPI увеличивает количество пикселей, что может увеличить размер файла. Нужно балансировать разрешение с ограничениями по хранению и передаче.
+**В: Влияет ли увеличение разрешения изображения на размер файла существенно?**  
+**A:** Более высокое DPI увеличивает количество пикселей, что может увеличить размер файла. Балансируйте разрешение с ограничениями по хранению и передаче.
 
-**Q: Безопасно ли использовать пользовательские размеры со всеми символьностями штрихкода?**  
-A: Большинство 1D и 2D символьностей учитывают параметры размера, но некоторые стандарты (например, QR Code) имеют минимальные требования к модулю. Всегда тестируйте с вашими сканерами.
+**В: Безопасно ли использовать пользовательские размеры со всеми символогиями штрих‑кодов?**  
+**A:** Большинство 1D и 2D символогий учитывают настройки размеров, но некоторые стандарты (например, QR Code) имеют минимальные требования к модулям. Всегда тестируйте с вашими целевыми сканерами.
 
-**Q: Как проверить, что мой пользовательский размер штрихкода всё ещё сканируем?**  
-A: Используйте метод `recognizeBarCodeImage()` библиотеки Aspose.BarCode или физический сканер, чтобы подтвердить читаемость после изменения размеров.
+**В: Как проверить, что мой пользовательский размер штрих‑кода всё ещё сканируемый?**  
+**A:** Используйте метод `recognizeBarCodeImage()` Aspose.BarCode или физический сканер, чтобы подтвердить читаемость после изменения размеров.
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**В: Какой DPI рекомендуется для штрих‑кодов, печатаемых на принтерах этикеток?**  
+**A:** 300 dpi — безопасный базовый уровень; увеличьте до 600 dpi для глянцевых или высококонтрастных носителей, следя за размером файла.
+
+**В: Можно ли сгенерировать штрих‑код с нестандартным соотношением сторон?**  
+**A:** Да. Регулируйте `setXDimension` и `setBarHeight` независимо, чтобы получить пользовательское соотношение сторон, но проверяйте читаемость сканером.
+
+**В: Поддерживает ли Aspose.BarCode вывод прозрачных PNG?**  
+**A:** Конечно. Используйте `BarCodeImageFormat.Png` и установите цвет фона прозрачным через `setBackgroundColor(Color.getTransparent())`.
+
+---
+
+**Последнее обновление:** 2026-12-24  
+**Тестировано с:** Aspose.BarCode for Java 24.11 (latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
-- [Установка разрешения изображения штрихкода](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-- [Установка единицы измерения размера изображения штрихкода](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Настройка пользовательского размера штрихкода](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Установка разрешения изображения штрих‑кода](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Установка единицы измерения размера изображения штрих‑кода](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Настройка пользовательского размера штрих‑кода](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,23 +1,25 @@
 ---
-date: 2026-10-19
-description: Aspose.BarCode के साथ Java में कस्टम बारकोड डाइमेंशन्स सेट करके बारकोड
-  पठनीयता में सुधार कैसे करें, जानें। क्रिस्प, स्कैनर‑रेडी बारकोड के लिए इमेज रिज़ॉल्यूशन
-  और साइज कॉन्फ़िगर करें।
+date: 2026-12-24
+description: Aspose.BarCode के साथ जावा में कस्टम बारकोड आयाम सेट करके बारकोड पठनीयता
+  में सुधार कैसे करें, जानें। स्पष्ट, scanner‑ready बारकोड के लिए image resolution
+  और size को कॉन्फ़िगर करें।
+images:
+- /java/advanced-settings-and-optimization/og-image.png
 keywords:
 - improve barcode readability
-- barcode generator custom size
-- barcode size printing
-lastmod: 2026-10-19
-linktitle: उन्नत सेटिंग्स और ऑप्टिमाइज़ेशन
-og_description: Aspose.BarCode के साथ Java में कस्टम बारकोड डाइमेंशन्स सेट करके बारकोड
-  पठनीयता में सुधार कैसे करें, जानें। क्रिस्प, स्कैनर‑रेडी बारकोड के लिए इमेज रिज़ॉल्यूशन
-  और साइज कॉन्फ़िगर करें।
+- change barcode size
+- generate barcode custom size
+lastmod: 2026-12-24
+linktitle: उन्नत सेटिंग्स और अनुकूलन
+og_description: Aspose.BarCode के साथ जावा में कस्टम बारकोड आयाम सेट करके बारकोड पठनीयता
+  में सुधार कैसे करें, जानें। स्पष्ट, scanner‑ready बारकोड के लिए image resolution
+  और size को कॉन्फ़िगर करें।
 og_image_alt: Guide showing custom barcode dimensions settings in Java for improved
   readability
-og_title: Java में कस्टम डाइमेंशन्स के साथ बारकोड पठनीयता में सुधार करें
+og_title: जावा में कस्टम आयाम के साथ बारकोड पठनीयता में सुधार करें
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-24'
   description: Learn how to improve barcode readability by setting custom barcode
     dimensions in Java with Aspose.BarCode. Configure image resolution and size for
     crisp, scanner‑ready barcodes.
@@ -45,7 +47,7 @@ tags:
 - Aspose.BarCode
 - Java barcode generation
 - custom barcode dimensions
-title: Java में कस्टम डाइमेंशन्स के साथ बारकोड पठनीयता में सुधार करें
+title: जावा में कस्टम आयाम के साथ बारकोड पठनीयता में सुधार करें
 url: /hi/java/advanced-settings-and-optimization/
 weight: 29
 ---
@@ -58,160 +60,187 @@ weight: 29
 
 ## परिचय
 
-बहुत सारे रिटेल, लॉजिस्टिक्स और मैन्युफैक्चरिंग अनुप्रयोगों में, धुंधला या अनुचित आकार का बारकोड महंगे स्कैनिंग त्रुटियों का कारण बन सकता है। **Improving barcode readability** शुरू होता है उस बारकोड इमेज के सटीक आयामों को नियंत्रित करने से जिसे आप जनरेट करते हैं। यह ट्यूटोरियल आपको जावा में Aspose.BarCode का उपयोग करके कस्टम बारकोड आयाम सेट करने, इमेज रिज़ॉल्यूशन को समायोजित करने, माप इकाइयों का चयन करने, और उन्नत विकल्प लागू करने के माध्यम से मार्गदर्शन करता है ताकि आप द्वारा निर्मित प्रत्येक बारकोड स्पष्ट, मानक अनुरूप और आपके वर्कफ़्लो के लिए बिल्कुल सही आकार का हो।
+कई रिटेल, लॉजिस्टिक्स और मैन्युफैक्चरिंग अनुप्रयोगों में, धुंधला या अनुचित आकार का बारकोड महंगे स्कैनिंग त्रुटियों का कारण बन सकता है। **बारकोड पठनीयता में सुधार** शुरू होता है बारकोड छवि के सटीक आयामों को नियंत्रित करने से। यह ट्यूटोरियल आपको जावा में Aspose.BarCode का उपयोग करके कस्टम बारकोड आयाम सेट करने, छवि रिज़ॉल्यूशन को समायोजित करने, माप इकाइयों का चयन करने, और उन्नत विकल्प लागू करने के माध्यम से हर बारकोड को स्पष्ट, अनुपालनयुक्त और आपके कार्यप्रवाह के लिए बिल्कुल सही आकार का बनाने में मदद करता है। **बारकोड आकार बदलना** और **बारकोड कस्टम आकार** छवियां उत्पन्न करना सीखकर, आप लेबल प्रिंटर, मोबाइल स्क्रीन, और हाई‑DPI डिस्प्ले के लिए आवश्यक लचीलापन प्राप्त करेंगे।
 
 ## त्वरित उत्तर
-- **जावा में कस्टम बारकोड आकार सेट करने का मुख्य तरीका क्या है?** Use the `setXDimension` and `setBarHeight` (or `setImageWidth`/`setImageHeight`) methods on the `BarcodeGenerator` object.  
-- **क्या मैं माप इकाई को नियंत्रित कर सकता हूँ?** Yes – call `setSizeUnit(SizeUnit)` to switch between pixels, millimeters, or inches.  
-- **उच्च‑रिज़ॉल्यूशन स्क्रीन पर बारकोड स्पष्टता कैसे सुधारूँ?** Adjust the image resolution via `setResolution(int dpi)`.  
-- **क्या एक इमेज पर कई बारकोड जनरेट करना संभव है?** Absolutely – create separate `BarcodeGenerator` instances and draw them onto a single `Graphics2D` canvas.  
-- **क्या ये सेटिंग्स बारकोड पठनीयता को प्रभावित करती हैं?** When configured correctly, custom sizes maintain ISO/GS1 compliance and ensure scanner compatibility.
+
+- **जावा में कस्टम बारकोड आकार सेट करने का मुख्य तरीका क्या है?** `BarcodeGenerator` ऑब्जेक्ट पर `setXDimension` और `setBarHeight` (या `setImageWidth`/`setImageHeight`) मेथड्स का उपयोग करें।  
+- **क्या मैं माप इकाई को नियंत्रित कर सकता हूँ?** हाँ – `setSizeUnit(SizeUnit)` को कॉल करके पिक्सेल, मिलीमीटर या इंच के बीच स्विच करें।  
+- **हाई‑रेज़ोल्यूशन स्क्रीन पर बारकोड स्पष्टता कैसे सुधारें?** `setResolution(int dpi)` के माध्यम से छवि रिज़ॉल्यूशन समायोजित करें।  
+- **क्या एक ही छवि पर कई बारकोड उत्पन्न करना संभव है?** बिल्कुल – अलग-अलग `BarcodeGenerator` इंस्टेंस बनाएं और उन्हें एक `Graphics2D` कैनवास पर ड्रॉ करें।  
+- **क्या ये सेटिंग्स बारकोड पठनीयता को प्रभावित करती हैं?** जब सही तरीके से कॉन्फ़िगर किया जाता है, तो कस्टम आकार ISO/GS1 अनुपालन बनाए रखते हैं और स्कैनर संगतता सुनिश्चित करते हैं।  
+- **कस्टम साइजिंग के लिए Aspose.BarCode क्यों चुनें?** यह 50 से अधिक बारकोड सिम्बोलॉजी और 50+ आउटपुट फॉर्मेट्स को सपोर्ट करता है, जबकि मल्टी‑हंड्रेड‑पेज दस्तावेज़ों को पूरी फ़ाइल को मेमोरी में लोड किए बिना प्रोसेस करता है।  
+- **अधिकांश लेबल प्रिंटरों के लिए कौन-सा DPI रेंज सुरक्षित है?** 300 dpi एक सामान्य बेसलाइन है; आप ग्लॉसी लेबल्स के लिए 600 dpi तक बढ़ा सकते हैं बिना फ़ाइल आकार में अत्यधिक वृद्धि के।
 
 ## जावा में कस्टम बारकोड आयाम क्या हैं?
 
-कस्टम बारकोड आयाम आपको बारकोड इमेज की चौड़ाई, ऊँचाई और मॉड्यूल आकार को स्पष्ट रूप से परिभाषित करने की अनुमति देते हैं, बजाय लाइब्रेरी डिफ़ॉल्ट पर निर्भर रहने के। यह सटीक नियंत्रण बारकोड को UI कॉम्पोनेन्ट, प्रिंटेड लेबल या PDF दस्तावेज़ में अतिरिक्त पैडिंग के बिना बिल्कुल फिट होने देता है।
+कस्टम बारकोड आयाम आपको लाइब्रेरी डिफ़ॉल्ट्स पर निर्भर रहने के बजाय बारकोड छवि की चौड़ाई, ऊँचाई और मॉड्यूल आकार को स्पष्ट रूप से परिभाषित करने की अनुमति देते हैं। यह सटीक नियंत्रण बारकोड को UI घटकों, प्रिंटेड लेबल्स या PDF दस्तावेज़ों में अतिरिक्त पैडिंग के बिना बिल्कुल फिट होने देता है।
 
 ## जावा में कस्टम बारकोड आयाम क्यों उपयोग करें?
 
-कस्टम आयाम **improves barcode readability** को स्कैनर और लेबल प्रिंटर की भौतिक आकार आवश्यकताओं से मिलाकर बढ़ाते हैं। यह बर्बाद स्थान को कम करता है, बारकोड को ब्रांड गाइडलाइन्स के साथ संरेखित करता है, और लेबल की वास्तविक एस्टेट के विरुद्ध मॉड्यूल आकार को संतुलित करने की सुविधा देता है। Aspose.BarCode **50+ input and output formats**—including PNG, JPEG, SVG, PDF, and TIFF—को सपोर्ट करता है, जबकि मल्टी‑हंड्रेड‑पेज दस्तावेज़ों को पूरी फ़ाइल को मेमोरी में लोड किए बिना प्रोसेस करता है, तेज़ और विश्वसनीय जनरेशन की गारंटी देता है।
+जब आप स्कैनर और लेबल प्रिंटर की भौतिक आकार आवश्यकताओं से मेल करके **बारकोड पठनीयता में सुधार** करते हैं, तो आप बर्बाद जगह को कम करते हैं और महंगे री‑प्रिंट से बचते हैं। Aspose.BarCode **50+ इनपुट और आउटपुट फॉर्मेट्स**—जैसे PNG, JPEG, SVG, PDF, और TIFF—को सपोर्ट करता है, जबकि मल्टी‑हंड्रेड‑पेज दस्तावेज़ों को पूरी फ़ाइल को मेमोरी में लोड किए बिना प्रोसेस करता है, जिससे हाई‑थ्रूपुट वातावरण में भी तेज़, विश्वसनीय जेनरेशन सुनिश्चित होता है।
 
 ## पूर्वापेक्षाएँ
 
 - Java 8 या उससे ऊपर।  
 - Aspose.BarCode for Java (नवीनतम संस्करण)।  
-- उत्पादन के लिए वैध Aspose लाइसेंस (नि:शुल्क ट्रायल उपलब्ध)।  
+- उत्पादन के लिए एक वैध Aspose लाइसेंस (नि:शुल्क ट्रायल उपलब्ध)।  
 
 ## जावा में बारकोड के लिए कस्टम आकार कॉन्फ़िगर करना
 
-`BarcodeGenerator` वह कोर क्लास है जो बारकोड इमेज बनाता है।  
-**Definition anchor:** `BarcodeGenerator` Aspose.BarCode का मुख्य ऑब्जेक्ट है जो एकल बारकोड इमेज के लिए सिम्बोलॉजी, डेटा, और रेंडरिंग विकल्पों को समाहित करता है।  
+`BarcodeGenerator` वह कोर क्लास है जो बारकोड छवियां बनाता है।  
+**Definition anchor:** `BarcodeGenerator` Aspose.BarCode का प्राथमिक ऑब्जेक्ट है जो एकल बारकोड छवि के लिए सिम्बोलॉजी, डेटा और रेंडरिंग विकल्पों को समाहित करता है।
 
-कस्टम आकार सेट करने के लिए, आप पहले `BarcodeGenerator` का इंस्टैंसिएशन करते हैं, फिर इमेज जनरेट करने से पहले साइजिंग मेथड्स को कॉल करते हैं। सीधे उत्तर इस प्रकार है:
+कस्टम आकार सेट करने के लिए, आप पहले `BarcodeGenerator` को इंस्टैंशिएट करते हैं, फिर छवि जनरेट करने से पहले साइजिंग मेथड्स को कॉल करते हैं। सीधे उत्तर नीचे दिया गया है:
 
-अपने डेटा को लोड करें, `setXDimension` को कॉल करके एक मॉड्यूल की चौड़ाई निर्धारित करें, और `setBarHeight` (या `setImageWidth`/`setImageHeight`) का उपयोग करके कुल ऊँचाई नियंत्रित करें। अंत में, `generateBarCodeImage()` को इनवोक करें ताकि आप द्वारा निर्दिष्ट सटीक आयामों के साथ इमेज उत्पन्न हो सके।
+अपना डेटा लोड करें, एकल मॉड्यूल की चौड़ाई निर्धारित करने के लिए `setXDimension` को कॉल करें, और कुल ऊँचाई नियंत्रित करने के लिए `setBarHeight` (या `setImageWidth`/`setImageHeight`) का उपयोग करें। अंत में, `generateBarCodeImage()` को इनवोक करके निर्दिष्ट सटीक आयामों वाली छवि उत्पन्न करें।
 
-## जावा में बारकोड के लिए इमेज रिज़ॉल्यूशन सेट करना
+## जावा में बारकोड के लिए छवि रिज़ॉल्यूशन सेट करना
 
-इमेज रिज़ॉल्यूशन निर्धारित करता है कि बारकोड के प्रत्येक मिलीमीटर को कितने पिक्सेल प्रतिनिधित्व करते हैं, जो सीधे हाई‑DPI डिस्प्ले और प्रिंटर पर शार्पनेस को प्रभावित करता है।  
+छवि रिज़ॉल्यूशन निर्धारित करता है कि बारकोड के प्रत्येक मिलीमीटर में कितने पिक्सेल होते हैं, जो सीधे हाई‑DPI डिस्प्ले और प्रिंटरों पर शार्पनेस को प्रभावित करता है।  
 
-**Direct answer:** Call `setResolution(300)` (or any DPI value you need) on the `BarcodeGenerator` before rendering; a higher DPI yields a clearer image but increases file size proportionally.  
+`setResolution(int dpi)` जनरेटेड बारकोड के लिए इंच प्रति डॉट में छवि रिज़ॉल्यूशन सेट करता है।  
 
-उच्च रिज़ॉल्यूशन विशेष रूप से तब उपयोगी होता है जब बारकोड ग्लॉसी लेबल पर प्रिंट किए जाते हैं या रेटिना स्क्रीन पर दिखाए जाते हैं, जहाँ लो‑रेज़ॉल्यूशन इमेज धुंधली दिख सकती है और स्कैन सफलता दर को घटा सकती है।
+**Direct answer:** रेंडरिंग से पहले `BarcodeGenerator` पर `setResolution(300)` (या आवश्यक कोई भी DPI मान) कॉल करें; उच्च DPI स्पष्ट छवि देता है लेकिन फ़ाइल आकार को अनुपातिक रूप से बढ़ाता है।  
+
+उच्च रिज़ॉल्यूशन विशेष रूप से तब उपयोगी होता है जब बारकोड ग्लॉसी लेबल्स पर प्रिंट किए जाते हैं या रेटिना स्क्रीन पर दिखाए जाते हैं, जहाँ लो‑रेज़ॉल्यूशन छवियां धुंधली दिख सकती हैं और स्कैन सफलता दर घटा सकती हैं।
 
 ## जावा में न्यूनतम बारकोड आकार प्राप्त करना
 
 जब जगह सीमित हो, तो आपको सबसे छोटा संभव बारकोड चाहिए जो अभी भी सिम्बोलॉजी की न्यूनतम मॉड्यूल आवश्यकताओं को पूरा करता हो।  
 
-**Direct answer:** Use `setXDimension(0.5f)` (or the smallest value allowed for the chosen symbology) and let the library automatically calculate the minimum height. This approach keeps the barcode readable while occupying the least area possible.
+`setXDimension(float value)` एकल बारकोड मॉड्यूल की चौड़ाई निर्धारित करता है।  
 
-## जावा में विभिन्न फ़ॉर्मैट में बारकोड इमेज सहेजना
+**Direct answer:** `setXDimension(0.5f)` (या चुनी गई सिम्बोलॉजी के लिए अनुमत सबसे छोटा मान) का उपयोग करें और लाइब्रेरी को न्यूनतम ऊँचाई स्वचालित रूप से गणना करने दें। यह तरीका बारकोड को पठनीय रखता है जबकि न्यूनतम क्षेत्र घेरता है।
 
-Aspose.BarCode PNG, JPEG, BMP, GIF, TIFF, SVG, PDF, और अधिक आउटपुट कर सकता है।  
+## जावा में विभिन्न फॉर्मेट्स में बारकोड छवियों को सहेजना
 
-**Direct answer:** After configuring size and resolution, call `save("output.png", BarCodeImageFormat.Png)` (replace the format and filename as needed). The library handles color depth and compression automatically, so you get optimal file size without manual tweaking.
+Aspose.BarCode PNG, JPEG, BMP, GIF, TIFF, SVG, PDF, आदि आउटपुट कर सकता है।  
 
-## जावा में बारकोड इमेज को स्ट्रीम में सहेजना
+`save(String path, BarCodeImageFormat format)` जनरेटेड बारकोड को निर्दिष्ट फॉर्मेट में फ़ाइल में लिखता है।  
 
-स्ट्रीमिंग वेब सर्विसेज के लिए उपयोगी है या जब आपको इमेज को सीधे क्लाइंट को डिस्क पर लिखे बिना भेजना हो।  
+**Direct answer:** आकार और रिज़ॉल्यूशन कॉन्फ़िगर करने के बाद, `save("output.png", BarCodeImageFormat.Png)` को कॉल करें (आवश्यकतानुसार फॉर्मेट और फ़ाइलनाम बदलें)। लाइब्रेरी स्वचालित रूप से कलर डेप्थ और कंप्रेशन संभालती है, जिससे आपको मैन्युअल ट्यूनिंग के बिना इष्टतम फ़ाइल आकार मिलता है।
 
-**Direct answer:** Pass an `OutputStream` to the `save` method—e.g., `generator.save(outputStream, BarCodeImageFormat.Png)`—and the image is written directly to the stream, ready for HTTP response or further processing.
+## जावा में बारकोड छवि को स्ट्रीम में सहेजना
 
-## जावा में बारकोड इमेज के लिए आकार इकाई सेट करना
+स्ट्रीमिंग वेब सर्विसेज़ या जब आपको छवि को सीधे क्लाइंट को डिस्क पर लिखे बिना भेजना हो, के लिए उपयोगी है।  
+
+`save(OutputStream stream, BarCodeImageFormat format)` बारकोड छवि को सीधे प्रदान किए गए स्ट्रीम में लिखता है।  
+
+**Direct answer:** `save` मेथड को एक `OutputStream` पास करें—उदाहरण के लिए, `generator.save(outputStream, BarCodeImageFormat.Png)`—और छवि सीधे स्ट्रीम में लिखी जाएगी, जो HTTP रिस्पॉन्स या आगे की प्रोसेसिंग के लिए तैयार होगी।
+
+## जावा में बारकोड छवि के लिए आकार इकाई सेट करना
 
 `SizeUnit` एनेमरेशन आपको चौड़ाई और ऊँचाई के लिए माप प्रणाली चुनने की अनुमति देता है।  
 
-**Direct answer:** Invoke `setSizeUnit(SizeUnit.Millimeters)` (or `Pixels`, `Inches`) before setting dimensions; all subsequent size values are interpreted in the chosen unit, giving you pixel‑perfect control over printed labels.
+**Direct answer:** आयाम सेट करने से पहले `setSizeUnit(SizeUnit.Millimeters)` (या `Pixels`, `Inches`) को इनवोक करें; सभी बाद के आकार मान चुनी गई इकाई में व्याख्यायित होते हैं, जिससे आपको प्रिंटेड लेबल्स पर पिक्सेल‑परफेक्ट नियंत्रण मिलता है।
 
 ## जावा में बारकोड अभिविन्यास कॉन्फ़िगर करना
 
-कभी‑कभी आपको एक रोटेटेड बारकोड की आवश्यकता होती है ताकि वह विशिष्ट लेआउट में फिट हो सके।  
+कभी‑कभी आपको विशिष्ट लेआउट में फिट होने के लिए बारकोड को घुमाने की आवश्यकता होती है।  
 
-**Direct answer:** Call `setRotateAngle(RotateAngle.Rotate90)` (or `Rotate180`, `Rotate270`) on the `BarcodeGenerator` before rendering. The library rotates the image while preserving module integrity, ensuring scanners still read the code correctly.
+`setRotateAngle(RotateAngle angle)` जनरेटेड बारकोड को निर्दिष्ट कोण से घुमाता है।  
+
+**Direct answer:** रेंडरिंग से पहले `BarcodeGenerator` पर `setRotateAngle(RotateAngle.Rotate90)` (या `Rotate180`, `Rotate270`) को कॉल करें। लाइब्रेरी छवि को घुमाती है जबकि मॉड्यूल इंटेग्रिटी को बनाए रखती है, जिससे स्कैनर कोड को सही ढंग से पढ़ते हैं।
 
 ## जावा में बारकोड क्षेत्र निष्कर्षण में महारत हासिल करना
 
-बारकोड अक्सर बड़े इमेज में दिखाई देते हैं; सटीक क्षेत्र निकालने से पहचान की गति बढ़ सकती है।  
+`BarCodeReader` Aspose.BarCode का इंजन है जो छवियों में बारकोड का पता लगाने और डिकोड करने के लिए उपयोग होता है।  
 
-**Direct answer:** Use `BarCodeReader` with `BarCodeReadType.Region` to obtain the bounding rectangle of each detected barcode, then crop or process only that region for faster downstream handling.
+**Direct answer:** `BarCodeReader` को `BarCodeReadType.Region` के साथ उपयोग करें ताकि प्रत्येक पहचाने गए बारकोड का बाउंडिंग रेक्टैंगल प्राप्त हो सके, फिर तेज़ डाउनस्ट्रीम हैंडलिंग के लिए केवल उस क्षेत्र को क्रॉप या प्रोसेस करें।
 
-## जावा में बारकोड पहचान के लिए तेज़ इमेज प्रोसेसिंग
+## जावा में बारकोड पहचान के लिए तेज़ छवि प्रोसेसिंग
 
-बड़े पैमाने पर इमेज बैच प्रोसेस करते समय प्रदर्शन महत्वपूर्ण होता है।  
+जब छवियों के बैच को प्रोसेस किया जाता है तो प्रदर्शन महत्वपूर्ण होता है।  
 
-**Direct answer:** Enable multi‑threaded scanning by setting `setEnableMultiThreading(true)` on the `BarCodeReader` and limit the maximum threads to match your CPU cores; this can reduce total processing time by up to 60 % on typical hardware.
+`setEnableMultiThreading(boolean enable)` तेज़ प्रोसेसिंग के लिए मल्टी‑थ्रेडेड स्कैनिंग को टॉगल करता है।  
 
-## जावा में एक ही इमेज पर कई बारकोड जनरेट करना
+**Direct answer:** `BarCodeReader` पर `setEnableMultiThreading(true)` सेट करके मल्टी‑थ्रेडेड स्कैनिंग सक्षम करें और अधिकतम थ्रेड्स को अपने CPU कोर के अनुसार सीमित करें; यह सामान्य हार्डवेयर पर कुल प्रोसेसिंग समय को 60 % तक कम कर सकता है।
 
-कई बारकोड को एक कैनवास में संयोजित करने से फ़ाइल I/O बचता है और लेआउट प्रबंधन सरल होता है।  
+## जावा में एक ही छवि पर कई बारकोड उत्पन्न करना
 
-**Direct answer:** Create a `BufferedImage` canvas, instantiate a separate `BarcodeGenerator` for each barcode, render each onto the canvas at the desired coordinates using `Graphics2D.drawImage`, then save the combined image. This approach produces a single file containing all barcodes, ready for batch printing.
+कई बारकोड को एक कैनवास में मिलाने से फ़ाइल I/O बचती है और लेआउट प्रबंधन सरल होता है।  
 
-## जावा में इमेज से सभी संभावित 1D बारकोड प्राप्त करना
+`BufferedImage` जावा क्लास है जो मेमोरी में छवि का प्रतिनिधित्व करता है।  
 
-एक ही इमेज में कई 1D सिम्बोलॉजी हो सकते हैं।  
+**Direct answer:** एक `BufferedImage` कैनवास बनाएं, प्रत्येक बारकोड के लिए अलग `BarcodeGenerator` इंस्टैंसिएट करें, `Graphics2D.drawImage` का उपयोग करके इच्छित निर्देशांक पर प्रत्येक को कैनवास पर रेंडर करें, फिर संयुक्त छवि को सहेजें। यह तरीका सभी बारकोड्स वाली एक फ़ाइल बनाता है, जो बैच प्रिंटिंग के लिए तैयार है।
 
-**Direct answer:** Configure `BarCodeReader` with `DecodeType.AllSupported1D` and pass the image; the reader returns a collection of `BarCodeResult` objects, each representing a detected barcode and its symbology.
+## जावा में एक छवि से सभी संभावित 1D बारकोड प्राप्त करना
 
-## जावा में बारकोड पहचान गुणवत्ता प्रतिशत में प्राप्त करना
+एक ही छवि में कई 1D सिम्बोलॉजीज़ हो सकते हैं।  
 
-क्वालिटी मेट्रिक्स आपको यह आंकने में मदद करते हैं कि बारकोड कितनी भरोसेमंद तरीके से स्कैन किया जा सकता है।  
+**Direct answer:** `BarCodeReader` को `DecodeType.AllSupported1D` के साथ कॉन्फ़िगर करें और छवि पास करें; रीडर `BarCodeResult` ऑब्जेक्ट्स का संग्रह लौटाता है, प्रत्येक एक पहचाने गए बारकोड और उसकी सिम्बोलॉजी को दर्शाता है।
 
-**Direct answer:** After recognition, call `result.getQuality()` to obtain a percentage value (0–100 %). Values above 80 % typically indicate high confidence, while lower scores suggest the need for size or resolution adjustments.
+## जावा में प्रतिशत में बारकोड पहचान गुणवत्ता प्राप्त करना
+
+क्वालिटी मेट्रिक्स आपको यह समझने में मदद करते हैं कि बारकोड कितनी भरोसेमंद तरीके से स्कैन किया जा सकता है।  
+
+`getQuality()` एक प्रतिशत लौटाता है जो बारकोड पहचान की विश्वसनीयता दर्शाता है।  
+
+**Direct answer:** पहचान के बाद, `result.getQuality()` को कॉल करके प्रतिशत मान (0–100 %) प्राप्त करें। 80 % से ऊपर के मान आमतौर पर उच्च विश्वसनीयता दर्शाते हैं, जबकि कम स्कोर आकार या रिज़ॉल्यूशन समायोजन की आवश्यकता सुझाते हैं।
 
 ## उन्नत सेटिंग्स और अनुकूलन ट्यूटोरियल
+
 ### [जावा में बारकोड के लिए कस्टम आकार कॉन्फ़िगर करना](./configuring-custom-size-barcode/)
-Aspose.BarCode के साथ जावा में कस्टम आकार के बारकोड कॉन्फ़िगर करने की सरलता का अन्वेषण करें। सटीक कॉन्फ़िगरेशन के लिए हमारे चरण‑दर‑चरण ट्यूटोरियल का पालन करें।  
-### [जावा में बारकोड के लिए इमेज रिज़ॉल्यूशन सेट करना](./setting-image-resolution-barcode/)
-Aspose.BarCode का उपयोग करके जावा में इमेज रिज़ॉल्यूशन समायोजित करके बारकोड को इष्टतम स्पष्टता के साथ जनरेट करें।  
+Explore the simplicity of configuring custom sized barcodes in Java with Aspose.BarCode. Follow our step‑by‑step tutorial for precise configuration.  
+### [जावा में बारकोड के लिए छवि रिज़ॉल्यूशन सेट करना](./setting-image-resolution-barcode/)
+Generate barcodes with optimal clarity by adjusting image resolution in Java using Aspose.BarCode.  
 ### [जावा में न्यूनतम बारकोड आकार प्राप्त करना](./getting-minimum-barcode-size/)
-Aspose.BarCode for Java के साथ पढ़ने योग्यता बनाए रखते हुए सबसे छोटे संभव बारकोड कैसे बनाएं, सीखें।  
-### [जावा में विभिन्न फ़ॉर्मैट में बारकोड इमेज सहेजना](./saving-barcode-images-different-formats/)
-एक ही कोड लाइन से PNG, JPEG, SVG, PDF, आदि में बारकोड इमेज सहेजें।  
-### [जावा में बारकोड इमेज को स्ट्रीम में सहेजना](./saving-barcode-image-streams/)
-डायनामिक बारकोड जनरेट करें और वेब सर्विसेज के लिए सीधे आउटपुट स्ट्रीम में लिखें।  
-### [जावा में बारकोड इमेज के लिए आकार इकाई सेट करना](./setting-size-unit-barcode-image/)
-प्रिंटिंग वर्कफ़्लो से मेल खाने के लिए पिक्सेल, मिलीमीटर या इंच में से चुनें।  
+Learn how to create the smallest possible barcodes while maintaining readability with Aspose.BarCode for Java.  
+### [जावा में विभिन्न फॉर्मेट्स में बारकोड छवियों को सहेजना](./saving-barcode-images-different-formats/)
+Save barcode images in PNG, JPEG, SVG, PDF, and more with a single line of code.  
+### [जावा में बारकोड छवि को स्ट्रीम में सहेजना](./saving-barcode-image-streams/)
+Generate dynamic barcodes and write them directly to output streams for web services.  
+### [जावा में बारकोड छवि के लिए आकार इकाई सेट करना](./setting-size-unit-barcode-image/)
+Choose pixels, millimeters, or inches for barcode dimensions to match your printing workflow.  
 ### [जावा में बारकोड अभिविन्यास कॉन्फ़िगर करना](./configuring-barcode-orientation/)
-स्कैन विश्वसनीयता से समझौता किए बिना कस्टम लेआउट में फिट होने के लिए बारकोड को घुमाएँ।  
+Rotate barcodes to fit custom layouts without compromising scan reliability.  
 ### [जावा में बारकोड क्षेत्र निष्कर्षण में महारत हासिल करना](./extracting-barcode-region-information/)
-तेज़ प्रोसेसिंग के लिए बड़े इमेज से सटीक बारकोड क्षेत्रों को निकालें।  
-### [जावा में बारकोड पहचान के लिए तेज़ इमेज प्रोसेसिंग](./faster-image-processing-barcode-recognition/)
-मल्टी‑थ्रेडिंग और अनुकूलित सेटिंग्स के साथ पहचान गति बढ़ाएँ।  
-### [जावा में एक ही इमेज पर कई बारकोड जनरेट करना](./generating-multiple-barcodes-single-image/)
-बैच प्रिंटिंग को सरल बनाने के लिए कई बारकोड को एक इमेज में संयोजित करें।  
-### [जावा में इमेज से सभी संभावित 1D बारकोड प्राप्त करना](./getting-all-possible-1d-barcodes-image/)
-एक इमेज में मौजूद सभी 1D बारकोड को डिटेक्ट और डिकोड करें।  
-### [जावा में बारकोड पहचान गुणवत्ता प्रतिशत में प्राप्त करना](./getting-barcode-recognition-quality-percent/)
-क्वालिटी प्रतिशत मेट्रिक के साथ बारकोड पढ़ने योग्यता को मापें।
+Extract precise barcode regions from larger images for faster processing.  
+### [जावा में बारकोड पहचान के लिए तेज़ छवि प्रोसेसिंग](./faster-image-processing-barcode-recognition/)
+Boost recognition speed with multi‑threading and optimized settings.  
+### [जावा में एक ही छवि पर कई बारकोड उत्पन्न करना](./generating-multiple-barcodes-single-image/)
+Combine several barcodes into one image to simplify batch printing.  
+### [जावा में एक छवि से सभी संभावित 1D बारकोड प्राप्त करना](./getting-all-possible-1d-barcodes-image/)
+Detect and decode every 1D barcode present in a single image.  
+### [जावा में प्रतिशत में बारकोड पहचान गुणवत्ता प्राप्त करना](./getting-barcode-recognition-quality-percent/)
+Measure barcode readability with a quality percentage metric.
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-**Q: क्या मैं इमेज जनरेट होने के बाद बारकोड आकार बदल सकता हूँ?**  
-A: नहीं। आकार सेटिंग्स को `generateBarCodeImage()` को कॉल करने से पहले लागू करना आवश्यक है। यदि आपको अलग आकार चाहिए तो नई इमेज जनरेट करें।
+**Q: क्या मैं छवि जनरेट होने के बाद बारकोड आकार बदल सकता हूँ?**  
+A: नहीं। आकार सेटिंग्स को `generateBarCodeImage()` कॉल करने से पहले लागू करना आवश्यक है। यदि आपको अलग आकार चाहिए तो नई छवि जनरेट करें।
 
-**Q: जावा में कस्टम बारकोड आकार के लिए कौन सी इकाइयाँ समर्थित हैं?**  
-A: पिक्सेल, मिलीमीटर और इंच `SizeUnit` एनेमरेशन के माध्यम से।
+**Q: जावा में कस्टम बारकोड आकार के लिए कौन-सी इकाइयाँ समर्थित हैं?**  
+A: `SizeUnit` एनेमरेशन के माध्यम से पिक्सेल, मिलीमीटर और इंच।
 
-**Q: क्या इमेज रिज़ॉल्यूशन बढ़ाने से फ़ाइल आकार में नाटकीय रूप से वृद्धि होती है?**  
-A: उच्च DPI पिक्सेल काउंट बढ़ाता है, जिससे फ़ाइल आकार बढ़ सकता है। रिज़ॉल्यूशन को अपने स्टोरेज और ट्रांसमिशन प्रतिबंधों के साथ संतुलित रखें।
+**Q: क्या छवि रिज़ॉल्यूशन बढ़ाने से फ़ाइल आकार पर बहुत बड़ा प्रभाव पड़ता है?**  
+A: उच्च DPI पिक्सेल संख्या बढ़ाता है, जिससे फ़ाइल आकार बढ़ सकता है। रिज़ॉल्यूशन को अपने स्टोरेज और ट्रांसमिशन सीमाओं के साथ संतुलित रखें।
 
 **Q: क्या सभी बारकोड सिम्बोलॉजीज़ के साथ कस्टम आकार का उपयोग सुरक्षित है?**  
-A: अधिकांश 1D और 2D सिम्बोलॉजीज़ आकार सेटिंग्स का सम्मान करती हैं, लेकिन कुछ मानकों (जैसे QR Code) में न्यूनतम मॉड्यूल आवश्यकताएँ होती हैं। हमेशा अपने लक्षित स्कैनरों के साथ परीक्षण करें।
+A: अधिकांश 1D और 2D सिम्बोलॉजीज़ आकार सेटिंग्स का सम्मान करती हैं, लेकिन कुछ मानक (जैसे QR Code) में न्यूनतम मॉड्यूल आवश्यकताएँ होती हैं। हमेशा अपने लक्ष्य स्कैनरों के साथ परीक्षण करें।
 
-**Q: मैं कैसे सत्यापित कर सकता हूँ कि मेरा कस्टम‑आकार वाला बारकोड अभी भी स्कैन करने योग्य है?**  
-A: Aspose.BarCode की `recognizeBarCodeImage()` मेथड या एक भौतिक स्कैनर का उपयोग करके आकार समायोजन के बाद पढ़ने योग्यता की पुष्टि करें।
+**Q: मैं कैसे सुनिश्चित करूँ कि मेरा कस्टम‑साइज़ बारकोड अभी भी स्कैन करने योग्य है?**  
+A: Aspose.BarCode की `recognizeBarCodeImage()` मेथड या एक फिजिकल स्कैनर का उपयोग करके आकार समायोजन के बाद पठनीयता की पुष्टि करें।
 
----
+**Q: लेबल‑प्रिंटर बारकोड के लिए अनुशंसित DPI क्या है?**  
+A: 300 dpi एक सुरक्षित बेसलाइन है; ग्लॉसी या हाई‑कॉन्ट्रास्ट मीडिया के लिए 600 dpi तक बढ़ाएँ, फ़ाइल आकार पर नजर रखें।
 
-**अंतिम अपडेट:** 2026-10-19  
-**परीक्षण किया गया:** Aspose.BarCode for Java 24.11 (नवीनतम)  
+**Q: क्या मैं गैर‑मानक आस्पेक्ट रेशियो के साथ बारकोड जनरेट कर सकता हूँ?**  
+A: हाँ। `setXDimension` और `setBarHeight` को स्वतंत्र रूप से समायोजित करके कस्टम आस्पेक्ट रेशियो प्राप्त करें, लेकिन स्कैनर से पठनीयता की पुष्टि करें।
+
+**Q: क्या Aspose.BarCode पारदर्शी PNG आउटपुट को सपोर्ट करता है?**  
+A: बिल्कुल। `BarCodeImageFormat.Png` का उपयोग करें और `setBackgroundColor(Color.getTransparent())` के माध्यम से बैकग्राउंड रंग को पारदर्शी सेट करें।
+
+**Last Updated:** 2026-12-24  
+**परीक्षण किया गया:** Aspose.BarCode for Java 24.11 (latest)  
 **लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
-- [बारकोड के लिए इमेज रिज़ॉल्यूशन सेट करना](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-- [बारकोड इमेज के लिए आकार इकाई सेट करना](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [कस्टम आकार बारकोड कॉन्फ़िगर करना](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [बारकोड के लिए छवि रिज़ॉल्यूशन सेट करना](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [बारकोड छवि के लिए आकार इकाई सेट करना](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [बारकोड के लिए कस्टम आकार कॉन्फ़िगर करना](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
