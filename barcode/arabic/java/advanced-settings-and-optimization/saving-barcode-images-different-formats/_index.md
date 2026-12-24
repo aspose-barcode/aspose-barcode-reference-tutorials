@@ -1,21 +1,25 @@
 ---
-date: 2026-08-12
-description: تعرف على كيفية إنشاء صور barcode code128 بلغة Java باستخدام Aspose.BarCode،
-  مثال خطوة بخطوة لتوليد barcode بلغة Java يحفظها بصيغة JPEG، PNG، GIF، TIFF وغيرها.
+date: 2026-12-24
+description: تعلم كيفية إنشاء صور رموز شريطية code128 بلغة Java باستخدام Aspose.BarCode،
+  مثال خطوة بخطوة لتوليد الرموز الشريطية في Java يحفظها بصيغ JPEG و PNG و GIF و TIFF
+  وغيرها.
+images:
+- /java/advanced-settings-and-optimization/saving-barcode-images-different-formats/og-image.png
 keywords:
 - create code128 barcode java
-- how to generate code128
+- convert barcode to png
 - barcode generation tutorial java
-lastmod: 2026-08-12
-linktitle: حفظ صور Barcode بصيغ مختلفة
-og_description: إنشاء barcode code128 بلغة Java باستخدام Aspose.BarCode. يوضح هذا
-  الدرس كيفية توليد رمز Code‑128 وحفظه بصيغة JPEG، PNG، GIF، TIFF أو BMP خلال دقائق.
+lastmod: 2026-12-24
+linktitle: حفظ صور الرموز الشريطية بصيغ مختلفة
+og_description: إنشاء رمز شريطي code128 بلغة Java باستخدام Aspose.BarCode. يوضح هذا
+  الدليل كيفية توليد رمز Code‑128، حفظه بصيغ JPEG أو PNG أو GIF أو TIFF أو BMP أو
+  SVG أو PDF، وإجراء توليد جماعي في دقائق.
 og_image_alt: Developer guide showing Java code to generate and save Code‑128 barcode
   images with Aspose.BarCode
-og_title: إنشاء barcode code128 بلغة Java – دليل لتوليد وحفظ صور barcode
+og_title: إنشاء رمز شريطي code128 بلغة Java – توليد وحفظ الصور
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
+  dateModified: '2026-12-24'
   description: Learn how to create code128 barcode java images using Aspose.BarCode,
     a step‑by‑step barcode generation Java example that saves to JPEG, PNG, GIF, TIFF
     and more.
@@ -29,8 +33,10 @@ schemas:
   - name: import the required namespaces
     text: The `BarcodeGenerator`, `EncodeTypes`, and `BarCodeImageFormat` classes
       live in the `com.aspose.barcode` package. Import them at the top of your Java
-      source file so the compiler can resolve the symbols. > **Pro tip:** Keep your
-      imports alphabetically sorted; it reduces merge‑conflict noise in team p
+      source file so the compiler can resolve the symbols. EncodeTypes enumerates
+      the supported barcode symbologies, while BarCodeImageFormat lists the output
+      image formats. > **Pro tip:** Keep your imports alphabetically sorted; it reduces
+      merge‑conflict noise in team p
   - name: set the resource directory path
     text: 'Define a folder where the generated images will be saved. Replace the placeholder
       with an absolute or relative path that exists on your machine. Using a single
@@ -45,7 +51,8 @@ schemas:
     text: 'Aspose.BarCode lets you pick the output format via the `BarCodeImageFormat`
       enum. Below we save the image as JPEG; change the enum to `PNG`, `GIF`, `TIFF`,
       `BMP`, `SVG`, or `PDF` to **convert barcode to GIF** or another format. > **Definition
-      anchor:** `BarCodeImageFormat` enumerates all raster and '
+      anchor:** `BarCodeImageFormat` enumerates all raster and vector formats that
+      Aspose.BarCode can output, including JPEG, PNG, GIF, TIFF, BMP, SVG, and PDF. '
   type: HowTo
 - questions:
   - answer: Aspose.BarCode for Java – a zero‑dependency, pure‑Java API.
@@ -66,7 +73,7 @@ tags:
 - Java barcode example
 - code128 barcode
 - image format conversion
-title: كيفية إنشاء رمز barcode code128 بلغة Java باستخدام Aspose.BarCode
+title: كيفية إنشاء رمز شريطي code128 بلغة Java باستخدام Aspose.BarCode
 url: /ar/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/
 weight: 13
 ---
@@ -79,103 +86,111 @@ weight: 13
 
 ## مقدمة
 
-إذا كنت تبحث عن **كيفية إنشاء صور code128** بسرعة وموثوقية في تطبيق Java، فإن Aspose.BarCode for Java يجعل العملية سهلة. في هذا الدرس سنستعرض **مثال توليد باركود Java** الذي **ينشئ رمز شريطي Code‑128** ويحفظه بعدة صيغ صور شائعة — JPEG، PNG، GIF، وTIFF. بنهاية الدليل ستعرف بالضبط كيفية **إنشاء ملفات code128 barcode**، وتحويلها إلى GIF أو PNG أو أي صيغة مدعومة أخرى، ودمج العملية في مشاريع Java الأكبر.
+إذا كنت تبحث عن **كيفية إنشاء code128** بسرعة وبشكل موثوق في تطبيق Java، فإن Aspose.BarCode for Java يجعل الأمر سهلًا. في هذا الدرس ستقوم **بإنشاء code128 barcode java**، وتحويلها إلى GIF أو PNG أو TIFF أو BMP أو SVG أو PDF، وتدمج العملية في مشاريع Java أكبر. في نهاية الدليل ستعرف بالضبط كيفية إنشاء رمز شريطي Code‑128، واختيار تنسيق الإخراج الذي تحتاجه، وتوسيع الحل للعمليات الضخمة.
 
 ## إجابات سريعة
-- **ما المكتبة التي أحتاجها؟** Aspose.BarCode for Java – مكتبة بدون تبعيات، API خالٍ من أي مكونات خارجية مكتوبة بلغة Java.  
-- **ما صيغ الإخراج المدعومة؟** JPEG، PNG، GIF، TIFF، BMP، SVG، PDF وأكثر (أكثر من 30 صيغة).  
-- **الوقت النموذجي للتنفيذ؟** 5‑10 دقائق لمثال أساسي؛ أقل من دقيقة للوظائف الضخمة.  
-- **المتطلبات المسبقة؟** JDK 8+ وملف Aspose.BarCode JAR في مسار الفئات (classpath).  
-- **هل يمكنني تغيير نوع الباركود؟** نعم—أي تمثيل رمزي مدعوم من Aspose.BarCode (مثل QR، EAN‑13، PDF‑417).
+- **ما المكتبة التي أحتاجها؟** Aspose.BarCode for Java – مكتبة بدون تبعيات، API pure‑Java.  
+- **ما هي تنسيقات الإخراج المدعومة؟** JPEG, PNG, GIF, TIFF, BMP, SVG, PDF وأكثر (أكثر من 30 تنسيق).  
+- **ما هو الوقت النموذجي للتنفيذ؟** 5‑10 دقائق لمثال أساسي؛ أقل من دقيقة للوظائف الضخمة.  
+- **المتطلبات المسبقة؟** JDK 8+ وملف Aspose.BarCode JAR على classpath.  
+- **هل يمكنني تغيير نوع الرمز الشريطي؟** نعم—أي ترميز مدعوم من Aspose.BarCode (مثل QR، EAN‑13، PDF‑417).
 
-## ما هو توليد الباركود في Java؟
+## ما هو توليد الرموز الشريطية في Java؟
 
-توليد الباركود هو عملية تحويل البيانات الحرفية والعددية إلى نمط بصري يمكن قراءته آليًا. وهو ضروري لإدارة المخزون، أنظمة التذاكر، معالجة المدفوعات، والعديد من السيناريوهات المؤسسية الأخرى. **Aspose.BarCode يج abstracts تفاصيل الترميز منخفضة المستوى، مما يتيح لك التركيز على منطق الأعمال بدلاً من حسابات البكسل.**
+توليد الرموز الشريطية هو عملية تحويل البيانات الحرفية والرقمية إلى نمط بصري يمكن للآلة قراءته. وهو أساسي للمخزون، وأنظمة التذاكر، ومعالجة المدفوعات، والعديد من السيناريوهات المؤسسية الأخرى. **Aspose.BarCode abstracts the low‑level encoding details, letting you focus on business logic instead of pixel math.** يتيح ذلك للمطورين تضمين الرموز الشريطية دون الحاجة إلى معرفة متعمقة بالمجال.
 
-## لماذا استخدام Aspose.BarCode for Java؟
+## لماذا تستخدم Aspose.BarCode for Java؟
 
-Aspose.BarCode توفر **API عالي الأداء وآمن من حيث الخيوط** يمكنه إنشاء **ما يصل إلى 10,000 باركود في الثانية** على معالج خادم عادي. تدعم **أكثر من 50 تمثيلًا رمزيًا** و**أكثر من 30 صيغة إخراج**، وتنتج صورًا واضحة بأي DPI دون الحاجة إلى مكتبات أصلية خارجية. تشمل المكتبة أيضًا مساعدات توليد جماعي، مما يجعلها مثالية للبيئات ذات الحجم الكبير.
+Aspose.BarCode توفر **high‑performance, thread‑safe API** يمكنه إنشاء **ما يصل إلى 10,000 رمز شريطي في الثانية** على معالج خادم عادي. تدعم **50+ symbologies** و **30+ output formats**، وتقدم صورًا واضحة بأي DPI دون الحاجة إلى مكتبات أصلية خارجية. كما تشمل المكتبة مساعدات توليد جماعي، مما يجعلها مثالية للبيئات ذات الحجم الكبير.
 
 ## المتطلبات المسبقة
 
-- **Java Development Kit (JDK) 8 أو أحدث** مثبت ومُعَدّ `JAVA_HOME`.  
-- **Aspose.BarCode for Java** مكتبة تم تحميلها من [صفحة الإصدار الرسمية](https://releases.aspose.com/barcode/java/).  
+- **Java Development Kit (JDK) 8 أو أحدث** مثبت و`JAVA_HOME` مُكوَّن.  
+- **Aspose.BarCode for Java** مكتبة تم تحميلها من [official release page](https://releases.aspose.com/barcode/java/).  
 - **بيئة تطوير Java IDE** مثل IntelliJ IDEA أو Eclipse أو VS Code (اختياري لكن يُنصح به).  
 
-## دليل خطوة بخطوة
+## كيفية إنشاء رمز شريطي Code‑128 في Java؟
 
-### الخطوة 1: استيراد الحزم المطلوبة
+حمّل `BarcodeGenerator` باستخدام ترميز `CODE_128` والبيانات التي تريد ترميزها، ثم استدعِ `save` مع `BarCodeImageFormat` المطلوب. هذا النمط ذو السطر الواحد ينشئ صورة الرمز الشريطي بالتنسيق الذي تحدده، دون الحاجة إلى خطوات تصيير إضافية. طريقة `save` تكتب الرمز الشريطي المُولد إلى ملف بالتنسيق المحدد، مع معالجة جميع الترميزات داخليًا.
 
-الفئات `BarcodeGenerator` و`EncodeTypes` و`BarCodeImageFormat` موجودة في الحزمة `com.aspose.barcode`. استوردها في أعلى ملف مصدر Java الخاص بك حتى يتمكن المترجم من حل الرموز.
+يمكنك إنشاء رمز شريطي Code‑128 بإنشاء كائن `BarcodeGenerator`، وتعيين سلسلة البيانات، واستدعاء `save` بالتنسيق المختار. تتعامل API مع الترميز، وتصحيح الأخطاء، ورسترزة الصورة تلقائيًا، لذا تكتب فقط الكود المكوّن من خطوتين أساسيتين.
 
-> **نصيحة احترافية:** حافظ على ترتيب الاستيرادات أبجديًا؛ فهذا يقلل من ضوضاء تعارض الدمج في مشاريع الفرق.
+### الخطوة 1: استيراد المساحات الاسمية المطلوبة
 
-### الخطوة 2: تحديد مسار دليل الموارد
+الفئات `BarcodeGenerator` و `EncodeTypes` و `BarCodeImageFormat` موجودة في الحزمة `com.aspose.barcode`. استوردها في أعلى ملف مصدر Java حتى يتمكن المترجم من حل الرموز. `EncodeTypes` تُعدد الترميزات المدعومة للرموز الشريطية، بينما `BarCodeImageFormat` تُدرج تنسيقات الصور الناتجة. > **Pro tip:** حافظ على ترتيب الاستيرادات أبجديًا؛ فهذا يقلل من ضوضاء تعارض الدمج في مشاريع الفرق.
 
-حدد مجلدًا سيتم حفظ الصور المولدة فيه. استبدل العنصر النائب بمسار مطلق أو نسبي موجود على جهازك. استخدام ثابت قابل للتكوين يجعل من السهل تغيير موقع الإخراج عبر أمثلة متعددة.
+### الخطوة 2: تعيين مسار دليل الموارد
 
-> **لماذا هذا مهم:** توحيد موقع الإخراج يبسط عملية التنظيف ويسمح لك بإعادة استخدام نفس المسار في وظائف الدُفعات.
+حدد مجلدًا حيث سيتم حفظ الصور المُولدة. استبدل العنصر النائب بمسار مطلق أو نسبي موجود على جهازك. استخدام ثابت قابل للتكوين يجعل من السهل تغيير موقع الإخراج عبر أمثلة متعددة.
 
-### الخطوة 3: إنشاء كائن مولد الباركود
+> **Why this matters:** توحيد موقع الإخراج يبسط عملية التنظيف ويسمح لك بإعادة استخدام نفس المسار في وظائف الدُفعات.
 
-`BarcodeGenerator` هي الفئة الأساسية التي تنشئ التمثيل البصري. تقوم بتمرير التمثيل الرمزي المطلوب (`CODE_128`) وسلسلة البيانات التي تريد ترميزها.
+### الخطوة 3: إنشاء كائن مولد الرمز الشريطي
 
-> **تعريف:** فئة `BarcodeGenerator` هي المحرك الرئيسي في Aspose.BarCode الذي يرمّز البيانات ويحولها إلى صورة أو صيغة متجهة.  
+`BarcodeGenerator` هي الفئة الأساسية التي تنشئ التمثيل البصري. تمرر الترميز المطلوب (`CODE_128`) وسلسلة البيانات التي تريد ترميزها.
 
-يمكنك استبدال `EncodeTypes.CODE_128` بأي نوع آخر مدعوم (مثل `EncodeTypes.QR` أو `EncodeTypes.EAN_13`) حسب حالة الاستخدام.
+> **Definition anchor:** فئة `BarcodeGenerator` هي المحرك الأساسي لـ Aspose.BarCode الذي يرمّز البيانات ويصوّرها إلى صورة أو تنسيق متجه.
 
-### الخطوة 4: حفظ صورة الباركود بالصيغ المطلوبة
+يمكنك استبدال `EncodeTypes.CODE_128` بأي نوع آخر مدعوم (مثل `EncodeTypes.QR`، `EncodeTypes.EAN_13`) حسب حالة الاستخدام.
 
-Aspose.BarCode يتيح لك اختيار صيغة الإخراج عبر تعداد `BarCodeImageFormat`. أدناه نحفظ الصورة كـ JPEG؛ غيّر التعداد إلى `PNG` أو `GIF` أو `TIFF` أو `BMP` أو `SVG` أو `PDF` لت **تحويل الباركود إلى GIF** أو صيغة أخرى.
+### الخطوة 4: حفظ صورة الرمز الشريطي بالتنسيق المطلوب
 
-> **تعريف:** `BarCodeImageFormat` يعدد جميع الصيغ النقطية والمتجهة التي يمكن لـ Aspose.BarCode إخراجها، بما في ذلك JPEG وPNG وGIF وTIFF وBMP وSVG وPDF.  
+Aspose.BarCode يتيح لك اختيار تنسيق الإخراج عبر تعداد `BarCodeImageFormat`. أدناه نحفظ الصورة كـ JPEG؛ غيّر التعداد إلى `PNG` أو `GIF` أو `TIFF` أو `BMP` أو `SVG` أو `PDF` لت **convert barcode to GIF** أو تنسيق آخر.
+
+> **Definition anchor:** `BarCodeImageFormat` تُعدد جميع تنسيقات الرستر والمتجه التي يمكن لـ Aspose.BarCode إخراجها، بما في ذلك JPEG و PNG و GIF و TIFF و BMP و SVG و PDF.
 
 فقط استبدل `BarCodeImageFormat.JPEG` بالقيمة المناسبة من التعداد وعدّل امتداد الملف في اسم الملف.
 
-## توليد باركود جماعي
+## كيفية حفظ صورة الرمز الشريطي بتنسيق محدد؟
 
-عندما تحتاج إلى إنتاج مئات أو آلاف الملصقات، يمكنك وضع الخطوات السابقة داخل حلقة وإعادة استخدام نفس كائن `BarcodeGenerator`. Aspose.BarCode آمن من حيث الخيوط، لذا يمكنك أيضًا تنفيذ العملية بالتوازي باستخدام `ExecutorService` في Java لت **توليد باركود جماعي** دون التضحية بالأداء. في اختبارات الأداء، جهاز رباعي النوى يولد **12,000 باركود Code‑128 في الثانية** عند التشغيل المتوازي.
+اختر قيمة التعداد `BarCodeImageFormat` المناسبة (مثل `PNG` للصور غير الفقدانية) ومرّرها إلى طريقة `save`؛ المكتبة تكتب الملف باستخدام المشفر الصحيح تلقائيًا. يمكنك أيضًا تحديد DPI وإعدادات اللون عبر معلمات المولد قبل الحفظ، لضمان أن الإخراج يلبي متطلبات الجودة الخاصة بك.
+
+طريقة `save` تحدد مشفر الصورة بناءً على التعداد الذي تقدمه، لذا تحتاج فقط لتغيير سطر واحد من الكود للتبديل بين JPEG و PNG و GIF و TIFF و BMP و SVG أو PDF. هذا يلغي الحاجة إلى أدوات تحويل خارجية.
+
+## توليد الرموز الشريطية بالجملة
+
+عندما تحتاج إلى إنتاج مئات أو آلاف الملصقات، يمكنك وضع الخطوات السابقة داخل حلقة وإعادة استخدام نفس كائن `BarcodeGenerator`. Aspose.BarCode آمن للخطوط المتعددة، لذا يمكنك أيضًا موازاة العملية باستخدام `ExecutorService` في Java لـ **bulk barcode generation** دون التضحية بالأداء. في اختبارات الأداء، آلة ذات 4 نوى تولدت **12,000 رمز شريطي Code‑128 في الثانية** عند التشغيل المتوازي.
 
 ## حالات الاستخدام الشائعة
 
-- **إدارة المخزون** – إنشاء باركودات للمنتجات مباشرةً للتسمية.  
+- **إدارة المخزون** – إنشاء رموز شريطية للمنتجات في الوقت الفعلي للتسمية.  
 - **أنظمة التذاكر** – إنشاء تذاكر QR أو Code‑128 التي تشفر تفاصيل الحدث.  
 - **معالجة المدفوعات** – تضمين GS1 DataBar أو رموز دفع أخرى في الإيصالات.  
-- **أتمتة المستندات** – إضافة باركودات إلى ملفات PDF، الفواتير، أو قوائم الشحن.  
+- **أتمتة المستندات** – إضافة رموز شريطية إلى ملفات PDF أو الفواتير أو قوائم الشحن.  
 
 ## المشكلات الشائعة والحلول
 
 | المشكلة | الحل |
-|---|---|
-| *FileNotFoundException* عند `save` | تأكد من أن `dataDir` يشير إلى مجلد موجود وأن التطبيق يمتلك أذونات الكتابة. |
-| الباركود يظهر غير واضح | زيادة DPI عن طريق استدعاء `bb.getParameters().setResolution(300);` قبل الحفظ. |
-| إخراج تمثيل رمزي غير صحيح | تحقق من أنك استخدمت قيمة التعداد `EncodeTypes` الصحيحة لتنسيق بياناتك. |
+|------------------------------------|--------------------------------------------------------------------------|
+| *FileNotFoundException* على `save` | تأكد من أن `dataDir` يشير إلى مجلد موجود وأن التطبيق يمتلك أذونات الكتابة. |
+| الرمز الشريطي يظهر ضبابيًا | زيادة DPI عن طريق استدعاء `bb.getParameters().setResolution(300);` قبل الحفظ. |
+| إخراج ترميز غير صحيح | تحقق من أنك استخدمت قيمة التعداد `EncodeTypes` الصحيحة لتنسيق بياناتك. |
 | الحاجة إلى خلفية شفافة | استخدم `BarCodeImageFormat.PNG` واضبط `bb.getParameters().setBackgroundColor(Color.getTransparent());` |
 
 ## الأسئلة المتكررة
 
-**س1: هل يمكنني تخصيص مظهر الباركود المُولد؟**  
-ج: نعم. Aspose.BarCode توفر خصائص للخط، اللون، الهوامش، وحتى إضافة تسمية أسفل الباركود.
+**س: هل يمكنني تخصيص مظهر الرمز الشريطي المُولد؟**  
+ج: نعم. Aspose.BarCode يقدم خصائص للخط، اللون، الهوامش، وحتى إضافة تسمية أسفل الرمز الشريطي.
 
-**س2: هل Aspose.BarCode مناسبة لتطبيقات النطاق الواسع؟**  
-ج: بالتأكيد. تم تصميمها لسيناريوهات الأداء العالي ويمكنها توليد آلاف الباركودات في الثانية عند استخدامها في بيئة متعددة الخيوط.
+**س: هل Aspose.BarCode مناسب للتطبيقات على نطاق واسع؟**  
+ج: بالتأكيد. تم تصميمه لسيناريوهات الأداء العالي ويمكنه توليد آلاف الرموز الشريطية في الثانية عند الاستخدام في بيئة متعددة الخيوط.
 
-**س3: كم مرة يتم إصدار تحديثات لـ Aspose.BarCode؟**  
-ج: المكتبة تتلقى تحديثات دورية تشمل تمثيلات رمزية جديدة، تحسينات في الأداء، وإصلاحات الأخطاء. راجع [الوثائق الرسمية](https://reference.aspose.com/barcode/java/) للحصول على أحدث ملاحظات الإصدار.
+**س: كم مرة يتم إصدار تحديثات لـ Aspose.BarCode؟**  
+ج: المكتبة تتلقى تحديثات منتظمة تشمل ترميزات جديدة، تحسينات في الأداء، وإصلاحات الأخطاء. تحقق من [official documentation](https://reference.aspose.com/barcode/java/) للحصول على أحدث ملاحظات الإصدار.
 
-**س4: هل يمكنني تجربة Aspose.BarCode قبل الشراء؟**  
-ج: نعم—يتوفر نسخة تجريبية مجانية كاملة على [صفحة تحميل Aspose](https://releases.aspose.com/). تتيح لك تقييم جميع الميزات دون الحاجة إلى ترخيص.
+**س: هل يمكنني تجربة Aspose.BarCode قبل الشراء؟**  
+ج: نعم—تتوفر نسخة تجريبية مجانية كاملة الوظائف على [Aspose download page](https://releases.aspose.com/). تتيح لك تقييم جميع الميزات دون ترخيص.
 
-**س5: أين يمكنني الحصول على دعم المجتمع؟**  
-ج: زر [منتدى Aspose.BarCode](https://forum.aspose.com/c/barcode/13) للحصول على مساعدة من الأقران، أمثلة شفرة، وردود رسمية من فريق Aspose.
+**س: أين يمكنني الحصول على دعم المجتمع؟**  
+ج: زر [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13) للحصول على مساعدة من الأقران، عينات كود، وردود رسمية من فريق Aspose.
 
 ## الخلاصة
 
-أنت الآن تمتلك دليلًا كاملاً **لإنشاء باركود** يغطي إنشاء **باركود Code‑128** وحفظه بصيغ صور متعددة باستخدام Aspose.BarCode for Java. ببضع أسطر من الشفرة يمكنك **تحويل الباركود إلى GIF** أو PNG أو TIFF أو أي نوع مدعوم آخر—مما يجعل توليد الباركود جزءًا سلسًا من تطبيقات Java الخاصة بك. جرّب تمثيلات رمزية أخرى، عدّل خيارات العرض، ودمج هذا المقتطف في سير عمل أكبر مثل أنظمة المخزون أو خطوط أنابيب المستندات الآلية.
+أنت الآن تمتلك دليلًا كاملاً **how to generate barcode** يغطي إنشاء **Code‑128 barcode** وحفظه إلى تنسيقات صور متعددة باستخدام Aspose.BarCode for Java. ببضع أسطر من الكود يمكنك **convert barcode to GIF**، PNG، TIFF، أو أي نوع مدعوم آخر—مما يجعل توليد الرموز الشريطية جزءًا سلسًا من تطبيقات Java الخاصة بك. جرب ترميزات أخرى، عدّل خيارات التصيير، ودمج هذا المقتطف في تدفقات عمل أكبر مثل أنظمة المخزون أو خطوط أنابيب المستندات الآلية.
 
 ---
 
-**آخر تحديث:** 2026-08-12  
+**آخر تحديث:** 2026-12-24  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
 
@@ -202,15 +217,15 @@ BarcodeGenerator bb = new BarcodeGenerator(com.aspose.barcode.EncodeTypes.CODE_1
 bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
-- [كيفية إنشاء رمز شريطي code128 بلغة Java وتعيين ارتفاع الخط](/barcode/java/barcode-configuration/setting-bars-height/)
-- [كيفية إنشاء باركود Aspose Java - ضبط جودة الصورة](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-- [كيفية تلوين صور الباركود في Java باستخدام Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
+- [كيفية إنشاء رمز شريطي code128 Java وتعيين ارتفاع الخط](/barcode/java/barcode-configuration/setting-bars-height/)
+- [كيفية إنشاء رمز شريطي Aspose Java - ضبط جودة الصورة](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
+- [كيفية تلوين صور الرموز الشريطية في Java باستخدام Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

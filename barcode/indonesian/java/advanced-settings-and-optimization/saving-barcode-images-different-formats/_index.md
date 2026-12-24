@@ -1,23 +1,25 @@
 ---
-date: 2026-08-12
-description: Pelajari cara membuat gambar barcode code128 java menggunakan Aspose.BarCode,
-  contoh langkah‑demi‑langkah pembuatan barcode Java yang menyimpan ke JPEG, PNG,
-  GIF, TIFF, dan lainnya.
+date: 2026-12-24
+description: Pelajari cara membuat gambar barcode code128 Java menggunakan Aspose.BarCode,
+  contoh generasi barcode Java langkah‑demi‑langkah yang menyimpan ke JPEG, PNG, GIF,
+  TIFF, dan lainnya.
+images:
+- /java/advanced-settings-and-optimization/saving-barcode-images-different-formats/og-image.png
 keywords:
 - create code128 barcode java
-- how to generate code128
+- convert barcode to png
 - barcode generation tutorial java
-lastmod: 2026-08-12
+lastmod: 2026-12-24
 linktitle: Menyimpan Gambar Barcode ke Berbagai Format
-og_description: Buat barcode code128 java dengan Aspose.BarCode. Tutorial ini menunjukkan
-  cara menghasilkan barcode Code‑128 dan menyimpannya sebagai JPEG, PNG, GIF, TIFF,
-  atau BMP dalam hitungan menit.
+og_description: Buat barcode code128 Java dengan Aspose.BarCode. Panduan ini menunjukkan
+  cara menghasilkan barcode Code‑128, menyimpannya ke JPEG, PNG, GIF, TIFF, BMP, SVG,
+  atau PDF, serta menangani generasi massal dalam hitungan menit.
 og_image_alt: Developer guide showing Java code to generate and save Code‑128 barcode
   images with Aspose.BarCode
-og_title: Buat barcode code128 java – panduan menghasilkan dan menyimpan gambar barcode
+og_title: Buat barcode code128 Java – hasilkan dan simpan gambar
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
+  dateModified: '2026-12-24'
   description: Learn how to create code128 barcode java images using Aspose.BarCode,
     a step‑by‑step barcode generation Java example that saves to JPEG, PNG, GIF, TIFF
     and more.
@@ -31,8 +33,10 @@ schemas:
   - name: import the required namespaces
     text: The `BarcodeGenerator`, `EncodeTypes`, and `BarCodeImageFormat` classes
       live in the `com.aspose.barcode` package. Import them at the top of your Java
-      source file so the compiler can resolve the symbols. > **Pro tip:** Keep your
-      imports alphabetically sorted; it reduces merge‑conflict noise in team p
+      source file so the compiler can resolve the symbols. EncodeTypes enumerates
+      the supported barcode symbologies, while BarCodeImageFormat lists the output
+      image formats. > **Pro tip:** Keep your imports alphabetically sorted; it reduces
+      merge‑conflict noise in team p
   - name: set the resource directory path
     text: 'Define a folder where the generated images will be saved. Replace the placeholder
       with an absolute or relative path that exists on your machine. Using a single
@@ -47,7 +51,8 @@ schemas:
     text: 'Aspose.BarCode lets you pick the output format via the `BarCodeImageFormat`
       enum. Below we save the image as JPEG; change the enum to `PNG`, `GIF`, `TIFF`,
       `BMP`, `SVG`, or `PDF` to **convert barcode to GIF** or another format. > **Definition
-      anchor:** `BarCodeImageFormat` enumerates all raster and '
+      anchor:** `BarCodeImageFormat` enumerates all raster and vector formats that
+      Aspose.BarCode can output, including JPEG, PNG, GIF, TIFF, BMP, SVG, and PDF. '
   type: HowTo
 - questions:
   - answer: Aspose.BarCode for Java – a zero‑dependency, pure‑Java API.
@@ -68,7 +73,7 @@ tags:
 - Java barcode example
 - code128 barcode
 - image format conversion
-title: Cara membuat barcode code128 java dengan Aspose.BarCode
+title: Cara membuat barcode code128 Java dengan Aspose.BarCode
 url: /id/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/
 weight: 13
 ---
@@ -81,50 +86,52 @@ weight: 13
 
 ## Pendahuluan
 
-Jika Anda mencari **cara menghasilkan code128** gambar dengan cepat dan dapat diandalkan dalam aplikasi Java, Aspose.BarCode untuk Java membuatnya mudah. Dalam tutorial ini kami akan membahas **contoh pembuatan barcode Java** yang **membuat barcode Code‑128** dan menyimpannya ke beberapa format gambar populer—JPEG, PNG, GIF, dan TIFF. Pada akhir panduan Anda akan tahu persis cara **membuat file code128 barcode**, mengonversinya ke GIF, PNG, atau format lain yang didukung, serta mengintegrasikan proses tersebut ke dalam proyek Java yang lebih besar.
+Jika Anda mencari **cara menghasilkan code128** gambar dengan cepat dan dapat diandalkan dalam aplikasi Java, Aspose.BarCode untuk Java membuatnya mudah. Dalam tutorial ini Anda akan **membuat file code128 barcode java**, mengonversinya ke GIF, PNG, TIFF, BMP, SVG, atau PDF, dan mengintegrasikan proses tersebut ke dalam proyek Java yang lebih besar. Pada akhir panduan Anda akan tahu persis cara menghasilkan barcode Code‑128, memilih format output yang Anda butuhkan, dan menskalakan solusi untuk operasi massal.
 
-## Jawaban cepat
-- **Perpustakaan apa yang saya perlukan?** Aspose.BarCode untuk Java – API zero‑dependency, pure‑Java.  
-- **Format output yang didukung?** JPEG, PNG, GIF, TIFF, BMP, SVG, PDF dan lainnya (lebih dari 30 format).  
+## Jawaban Cepat
+- **Apa perpustakaan yang saya butuhkan?** Aspose.BarCode untuk Java – API Java murni tanpa ketergantungan.  
+- **Format output yang didukung?** JPEG, PNG, GIF, TIFF, BMP, SVG, PDF, dan lainnya (lebih dari 30 format).  
 - **Waktu implementasi tipikal?** 5‑10 menit untuk contoh dasar; kurang dari satu menit untuk pekerjaan massal.  
-- **Prasyarat?** JDK 8+ dan Aspose.BarCode JAR pada classpath Anda.  
-- **Bisakah saya mengubah tipe barcode?** Ya—setiap simbol yang didukung oleh Aspose.BarCode (misalnya QR, EAN‑13, PDF‑417).
+- **Prasyarat?** JDK 8+ dan JAR Aspose.BarCode di classpath Anda.  
+- **Bisakah saya mengubah tipe barcode?** Ya—setiap symbology yang didukung oleh Aspose.BarCode (misalnya QR, EAN‑13, PDF‑417).
 
 ## Apa itu pembuatan barcode di Java?
 
-Pembuatan barcode adalah proses mengubah data alfanumerik menjadi pola visual yang dapat dibaca mesin. Ini penting untuk inventaris, tiket, pemrosesan pembayaran, dan banyak skenario perusahaan lainnya. **Aspose.BarCode menyederhanakan detail enkoding tingkat rendah, memungkinkan Anda fokus pada logika bisnis alih-alih perhitungan piksel.**
+Pembuatan barcode adalah proses mengubah data alfanumerik menjadi pola visual yang dapat dibaca mesin. Ini penting untuk inventaris, tiket, pemrosesan pembayaran, dan banyak skenario perusahaan lainnya. **Aspose.BarCode menyederhanakan detail enkoding tingkat rendah, memungkinkan Anda fokus pada logika bisnis alih-alih perhitungan piksel.** Hal ini memungkinkan pengembang menyematkan barcode tanpa pengetahuan domain yang mendalam.
 
 ## Mengapa menggunakan Aspose.BarCode untuk Java?
 
-Aspose.BarCode menyediakan **API berperforma tinggi, thread‑safe** yang dapat merender **hingga 10.000 barcode per detik** pada CPU server‑grade tipikal. Ia mendukung **lebih dari 50 simbol** dan **lebih dari 30 format output**, menghasilkan gambar tajam pada DPI berapa pun tanpa perpustakaan native eksternal. Perpustakaan ini juga menyertakan pembantu pembuatan massal, menjadikannya ideal untuk lingkungan volume tinggi.
+Aspose.BarCode menyediakan **API berperforma tinggi dan thread‑safe** yang dapat merender **hingga 10.000 barcode per detik** pada CPU server standar. Ia mendukung **lebih dari 50 symbology** dan **lebih dari 30 format output**, menghasilkan gambar tajam pada DPI berapa pun tanpa perpustakaan native eksternal. Perpustakaan ini juga menyertakan helper generasi massal, menjadikannya ideal untuk lingkungan volume tinggi.
 
 ## Prasyarat
 
 Sebelum Anda memulai, pastikan Anda memiliki:
 
-- **Java Development Kit (JDK) 8 atau lebih baru** terpasang dan `JAVA_HOME` sudah dikonfigurasi.  
+- **Java Development Kit (JDK) 8 atau lebih baru** terpasang dan `JAVA_HOME` dikonfigurasi.  
 - **Aspose.BarCode untuk Java** yang diunduh dari [halaman rilis resmi](https://releases.aspose.com/barcode/java/).  
 - **IDE Java** seperti IntelliJ IDEA, Eclipse, atau VS Code (opsional tetapi disarankan).  
 
-## Panduan langkah‑demi‑langkah
+## Cara menghasilkan barcode Code‑128 di Java?
+
+Muat `BarcodeGenerator` dengan symbology `CODE_128` dan data yang ingin Anda enkode, lalu panggil `save` dengan `BarCodeImageFormat` yang diinginkan. Pola satu baris ini membuat gambar barcode dalam format yang Anda tentukan, tanpa memerlukan langkah rendering tambahan. Metode `save` menulis barcode yang dihasilkan ke file dalam format yang ditentukan, menangani semua enkoding secara internal.
+
+Anda dapat menghasilkan barcode Code‑128 dengan membuat instance `BarcodeGenerator`, mengatur string data, dan memanggil `save` dengan format pilihan. API menangani enkoding, koreksi kesalahan, dan rasterisasi gambar secara otomatis, sehingga Anda hanya menulis kode dua langkah esensial.
 
 ### Langkah 1: impor namespace yang diperlukan
 
-Kelas `BarcodeGenerator`, `EncodeTypes`, dan `BarCodeImageFormat` berada di paket `com.aspose.barcode`. Impor mereka di bagian atas file sumber Java Anda agar kompiler dapat menemukan simbol-simbol tersebut.
-
-> **Tip pro:** Urutkan impor Anda secara alfabetis; ini mengurangi kebisingan konflik merge dalam proyek tim.
+Kelas `BarcodeGenerator`, `EncodeTypes`, dan `BarCodeImageFormat` berada di paket `com.aspose.barcode`. Impor mereka di bagian atas file sumber Java Anda agar kompiler dapat menemukan simbol. `EncodeTypes` mendefinisikan symbology barcode yang didukung, sementara `BarCodeImageFormat` mencantumkan format gambar output. > **Pro tip:** Urutkan impor Anda secara alfabetik; ini mengurangi kebisingan konflik merge dalam proyek tim.
 
 ### Langkah 2: tetapkan jalur direktori sumber daya
 
-Tentukan folder tempat gambar yang dihasilkan akan disimpan. Ganti placeholder dengan jalur absolut atau relatif yang ada di mesin Anda. Menggunakan satu konstanta yang dapat dikonfigurasi memudahkan mengubah lokasi output di banyak contoh.
+Tentukan folder tempat gambar yang dihasilkan akan disimpan. Ganti placeholder dengan jalur absolut atau relatif yang ada di mesin Anda. Menggunakan satu konstanta yang dapat dikonfigurasi memudahkan perubahan lokasi output di banyak contoh.
 
-> **Mengapa ini penting:** Memusatkan lokasi output menyederhanakan pembersihan dan memungkinkan Anda menggunakan kembali jalur yang sama dalam pekerjaan batch.
+> **Mengapa ini penting:** Menyentralisasi lokasi output menyederhanakan pembersihan dan memungkinkan Anda menggunakan kembali jalur yang sama dalam pekerjaan batch.
 
 ### Langkah 3: buat instance barcode generator
 
-`BarcodeGenerator` adalah kelas inti yang membuat representasi visual. Anda memberikan simbol yang diinginkan (`CODE_128`) dan string data yang ingin dienkode.
+`BarcodeGenerator` adalah kelas inti yang membuat representasi visual. Anda memberikan symbology yang diinginkan (`CODE_128`) dan string data yang ingin dienkode.
 
-> **Penjelasan:** Kelas `BarcodeGenerator` adalah mesin utama Aspose.BarCode yang mengenkode data dan merendernya menjadi gambar atau format vektor.  
+> **Definition anchor:** Kelas `BarcodeGenerator` adalah mesin utama Aspose.BarCode yang mengenkode data dan merendernya menjadi gambar atau format vektor.  
 
 Anda dapat mengganti `EncodeTypes.CODE_128` dengan tipe lain yang didukung (misalnya `EncodeTypes.QR`, `EncodeTypes.EAN_13`) sesuai kebutuhan Anda.
 
@@ -132,13 +139,19 @@ Anda dapat mengganti `EncodeTypes.CODE_128` dengan tipe lain yang didukung (misa
 
 Aspose.BarCode memungkinkan Anda memilih format output melalui enum `BarCodeImageFormat`. Di bawah ini kami menyimpan gambar sebagai JPEG; ubah enum menjadi `PNG`, `GIF`, `TIFF`, `BMP`, `SVG`, atau `PDF` untuk **mengonversi barcode ke GIF** atau format lain.
 
-> **Penjelasan:** `BarCodeImageFormat` mendefinisikan semua format raster dan vektor yang dapat dikeluarkan oleh Aspose.BarCode, termasuk JPEG, PNG, GIF, TIFF, BMP, SVG, dan PDF.  
+> **Definition anchor:** `BarCodeImageFormat` mencakup semua format raster dan vektor yang dapat dikeluarkan oleh Aspose.BarCode, termasuk JPEG, PNG, GIF, TIFF, BMP, SVG, dan PDF.  
 
 Cukup ganti `BarCodeImageFormat.JPEG` dengan nilai enum yang sesuai dan sesuaikan ekstensi file pada nama file.
 
+## Cara menyimpan gambar barcode dalam format tertentu?
+
+Pilih nilai enum `BarCodeImageFormat` yang tepat (misalnya `PNG` untuk gambar loss‑less) dan berikan ke metode `save`; perpustakaan akan menulis file menggunakan encoder yang benar secara otomatis. Anda juga dapat menentukan DPI dan pengaturan warna melalui parameter generator sebelum menyimpan, memastikan output memenuhi persyaratan kualitas Anda.
+
+Metode `save` menentukan encoder gambar berdasarkan enum yang Anda berikan, sehingga Anda hanya perlu mengubah satu baris kode untuk beralih antara JPEG, PNG, GIF, TIFF, BMP, SVG, atau PDF. Ini menghilangkan kebutuhan akan alat konversi eksternal.
+
 ## Pembuatan barcode massal
 
-Ketika Anda perlu menghasilkan ratusan atau ribuan label, Anda dapat menempatkan langkah‑langkah di atas dalam sebuah loop dan menggunakan kembali instance `BarcodeGenerator` yang sama. Aspose.BarCode bersifat thread‑safe, sehingga Anda juga dapat memparallelkan operasi dengan `ExecutorService` Java untuk **pembuatan barcode massal** tanpa mengorbankan kinerja. Dalam pengujian benchmark, mesin 4‑core menghasilkan **12.000 barcode Code‑128 per detik** saat dijalankan secara paralel.
+Ketika Anda perlu menghasilkan ratusan atau ribuan label, Anda dapat menempatkan langkah‑langkah di atas dalam loop dan menggunakan kembali instance `BarcodeGenerator` yang sama. Aspose.BarCode bersifat thread‑safe, sehingga Anda juga dapat memparallelkan operasi dengan `ExecutorService` Java untuk **pembuatan barcode massal** tanpa mengorbankan kinerja. Dalam pengujian benchmark, mesin 4‑core menghasilkan **12.000 barcode Code‑128 per detik** saat dijalankan secara paralel.
 
 ## Kasus penggunaan umum
 
@@ -150,38 +163,38 @@ Ketika Anda perlu menghasilkan ratusan atau ribuan label, Anda dapat menempatkan
 ## Masalah umum dan solusi
 
 | Masalah                              | Solusi                                                                 |
-|--------------------------------------|------------------------------------------------------------------------|
+|--------------------------------------|-----------------------------------------------------------------------|
 | *FileNotFoundException* pada `save` | Pastikan `dataDir` mengarah ke folder yang ada dan aplikasi memiliki izin menulis. |
-| Barcode terlihat buram              | Tingkatkan DPI dengan memanggil `bb.getParameters().setResolution(300);` sebelum menyimpan. |
-| Output simbol yang salah             | Verifikasi Anda menggunakan nilai enum `EncodeTypes` yang tepat untuk format data Anda. |
-| Membutuhkan latar belakang transparan | Gunakan `BarCodeImageFormat.PNG` dan set `bb.getParameters().setBackgroundColor(Color.getTransparent());` |
+| Barcode muncul buram                 | Tingkatkan DPI dengan memanggil `bb.getParameters().setResolution(300);` sebelum menyimpan. |
+| Output symbologi salah               | Verifikasi Anda menggunakan nilai enum `EncodeTypes` yang benar untuk format data Anda. |
+| Butuh latar belakang transparan      | Gunakan `BarCodeImageFormat.PNG` dan set `bb.getParameters().setBackgroundColor(Color.getTransparent());` |
 
 ## Pertanyaan yang sering diajukan
 
-**T1: Bisakah saya menyesuaikan tampilan barcode yang dihasilkan?**  
+**T: Apakah saya dapat menyesuaikan tampilan barcode yang dihasilkan?**  
 J: Ya. Aspose.BarCode menawarkan properti untuk font, warna, margin, dan bahkan menambahkan caption di bawah barcode.
 
-**T2: Apakah Aspose.BarCode cocok untuk aplikasi skala besar?**  
-J: Tentu. Ia dirancang untuk skenario throughput tinggi dan dapat menghasilkan ribuan barcode per detik ketika digunakan dalam lingkungan multi‑threaded.
+**T: Apakah Aspose.BarCode cocok untuk aplikasi skala besar?**  
+J: Tentu. Dirancang untuk skenario throughput tinggi dan dapat menghasilkan ribuan barcode per detik ketika digunakan dalam lingkungan multi‑thread.
 
-**T3: Seberapa sering pembaruan dirilis untuk Aspose.BarCode?**  
-J: Perpustakaan ini menerima pembaruan reguler dengan simbol baru, peningkatan performa, dan perbaikan bug. Periksa [dokumentasi resmi](https://reference.aspose.com/barcode/java/) untuk catatan rilis terbaru.
+**T: Seberapa sering pembaruan dirilis untuk Aspose.BarCode?**  
+J: Perpustakaan menerima pembaruan reguler dengan symbology baru, peningkatan performa, dan perbaikan bug. Periksa [official documentation](https://reference.aspose.com/barcode/java/) untuk catatan rilis terbaru.
 
-**T4: Bisakah saya mencoba Aspose.BarCode sebelum membeli?**  
-J: Ya—versi percobaan gratis yang berfungsi penuh tersedia di [halaman unduhan Aspose](https://releases.aspose.com/). Anda dapat mengevaluasi semua fitur tanpa lisensi.
+**T: Apakah saya dapat mencoba Aspose.BarCode sebelum membeli?**  
+J: Ya—versi trial gratis tersedia di [Aspose download page](https://releases.aspose.com/). Ini memungkinkan Anda mengevaluasi semua fitur tanpa lisensi.
 
-**T5: Di mana saya dapat mendapatkan dukungan komunitas?**  
-J: Kunjungi [Forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) untuk bantuan sesama pengguna, contoh kode, dan respons resmi dari tim Aspose.
+**T: Di mana saya dapat mendapatkan dukungan komunitas?**  
+J: Kunjungi [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13) untuk bantuan sesama pengguna, contoh kode, dan respons resmi dari tim Aspose.
 
 ## Kesimpulan
 
-Anda kini memiliki panduan lengkap **cara menghasilkan barcode** yang mencakup pembuatan **barcode Code‑128** dan penyimpanan ke berbagai format gambar menggunakan Aspose.BarCode untuk Java. Dengan beberapa baris kode saja Anda dapat **mengonversi barcode ke GIF**, PNG, TIFF, atau tipe lain yang didukung—menjadikan pembuatan barcode bagian mulus dari aplikasi Java Anda. Bereksperimenlah dengan simbol lain, sesuaikan opsi rendering, dan sematkan potongan kode ini ke dalam alur kerja yang lebih besar seperti sistem inventaris atau pipeline dokumen otomatis.
+Anda kini memiliki panduan lengkap **cara menghasilkan barcode** yang mencakup pembuatan **barcode Code‑128** dan menyimpannya ke berbagai format gambar menggunakan Aspose.BarCode untuk Java. Dengan hanya beberapa baris kode Anda dapat **mengonversi barcode ke GIF**, PNG, TIFF, atau tipe lain yang didukung—menjadikan pembuatan barcode bagian mulus dari aplikasi Java Anda. Bereksperimenlah dengan symbology lain, sesuaikan opsi rendering, dan sematkan potongan kode ini ke dalam alur kerja yang lebih besar seperti sistem inventaris atau pipeline dokumen otomatis.
 
 ---
 
-**Terakhir diperbarui:** 2026-08-12  
-**Diuji dengan:** Aspose.BarCode untuk Java 24.11  
-**Penulis:** Aspose  
+**Last Updated:** 2026-12-24  
+**Tested With:** Aspose.BarCode for Java 24.11  
+**Author:** Aspose  
 
 ```java
 import java.io.IOException;
@@ -206,15 +219,17 @@ BarcodeGenerator bb = new BarcodeGenerator(com.aspose.barcode.EncodeTypes.CODE_1
 bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 ```
 
-{{< blocks/products/products-backtop-button >}}
 
-## Tutorial Terkait
+
+## Tutorial terkait
 
 - [Cara membuat code128 barcode Java dan mengatur tinggi bar](/barcode/java/barcode-configuration/setting-bars-height/)
-- [Cara Membuat Barcode Aspose Java - Menyesuaikan Kualitas Gambar](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Cara Membuat Barcode Aspose Java - Sesuaikan Kualitas Gambar](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cara Mewarnai Gambar Barcode di Java dengan Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
