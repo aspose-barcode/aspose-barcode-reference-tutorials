@@ -1,23 +1,25 @@
 ---
-date: 2026-10-19
+date: 2026-12-24
 description: Leer hoe u de leesbaarheid van barcodes kunt verbeteren door aangepaste
   barcode‑afmetingen in te stellen in Java met Aspose.BarCode. Configureer de beeldresolutie
-  en -grootte voor scherpe, scanner‑klare barcodes.
+  en grootte voor scherpe, scanner‑klare barcodes.
+images:
+- /java/advanced-settings-and-optimization/og-image.png
 keywords:
 - improve barcode readability
-- barcode generator custom size
-- barcode size printing
-lastmod: 2026-10-19
+- change barcode size
+- generate barcode custom size
+lastmod: 2026-12-24
 linktitle: Geavanceerde instellingen en optimalisatie
 og_description: Leer hoe u de leesbaarheid van barcodes kunt verbeteren door aangepaste
   barcode‑afmetingen in te stellen in Java met Aspose.BarCode. Configureer de beeldresolutie
-  en -grootte voor scherpe, scanner‑klare barcodes.
+  en grootte voor scherpe, scanner‑klare barcodes.
 og_image_alt: Guide showing custom barcode dimensions settings in Java for improved
   readability
 og_title: Verbeter de leesbaarheid van barcodes met aangepaste afmetingen in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-19'
+  dateModified: '2026-12-24'
   description: Learn how to improve barcode readability by setting custom barcode
     dimensions in Java with Aspose.BarCode. Configure image resolution and size for
     crisp, scanner‑ready barcodes.
@@ -56,161 +58,189 @@ weight: 29
 
 # Verbeter de leesbaarheid van barcodes met aangepaste afmetingen in Java
 
-## Introductie
+## Inleiding
 
-In veel retail-, logistiek- en productie‑toepassingen kan een onscherpe of onjuist formaat barcode kostbare scanfouten veroorzaken. **Improving barcode readability** begint met het beheersen van de exacte afmetingen van de barcode‑afbeelding die u genereert. Deze tutorial leidt u door het instellen van aangepaste barcode‑afmetingen in Java met Aspose.BarCode, het aanpassen van de beeldresolutie, het kiezen van meeteenheden en het toepassen van geavanceerde opties zodat elke barcode die u produceert scherp, conform en perfect passend is voor uw workflow.
+In veel retail-, logistiek- en productie‑toepassingen kan een onscherpe of onjuist formaat barcode kostbare scan‑fouten veroorzaken. **Het verbeteren van de leesbaarheid van barcodes** begint met het nauwkeurig bepalen van de exacte afmetingen van de barcode‑afbeelding die je genereert. Deze tutorial leidt je stap voor stap door het instellen van aangepaste barcode‑afmetingen in Java met Aspose.BarCode, het aanpassen van de beeldresolutie, het kiezen van meeteenheden en het toepassen van geavanceerde opties zodat elke barcode die je maakt scherp, conform en perfect passend is voor jouw workflow. Door te leren hoe je **barcode‑grootte wijzigt** en **barcode‑afbeeldingen met aangepaste grootte** genereert, krijg je de flexibiliteit die nodig is voor labelprinters, mobiele schermen en high‑DPI‑displays.
 
 ## Snelle antwoorden
-- **Wat is de primaire manier om een aangepaste barcode‑grootte in Java in te stellen?** Gebruik de `setXDimension` en `setBarHeight` (of `setImageWidth`/`setImageHeight`) methoden op het `BarcodeGenerator` object.  
+- **Wat is de primaire manier om een aangepaste barcode‑grootte in Java in te stellen?** Gebruik de methoden `setXDimension` en `setBarHeight` (of `setImageWidth`/`setImageHeight`) op het `BarcodeGenerator`‑object.  
 - **Kan ik de meeteenheid regelen?** Ja – roep `setSizeUnit(SizeUnit)` aan om te schakelen tussen pixels, millimeters of inches.  
 - **Hoe verbeter ik de barcode‑helderheid op high‑resolution schermen?** Pas de beeldresolutie aan via `setResolution(int dpi)`.  
-- **Is het mogelijk om meerdere barcodes op één afbeelding te genereren?** Absoluut – maak aparte `BarcodeGenerator` instanties en teken ze op één `Graphics2D` canvas.  
-- **Beïnvloeden deze instellingen de leesbaarheid van de barcode?** Wanneer correct geconfigureerd, behouden aangepaste groottes ISO/GS1‑conformiteit en zorgen ze voor scanner‑compatibiliteit.
+- **Is het mogelijk om meerdere barcodes op één afbeelding te genereren?** Absoluut – maak afzonderlijke `BarcodeGenerator`‑instanties aan en teken ze op één `Graphics2D`‑canvas.  
+- **Beïnvloeden deze instellingen de leesbaarheid van de barcode?** Wanneer correct geconfigureerd, behouden aangepaste groottes ISO/GS1‑conformiteit en zorgen ze voor scanner‑compatibiliteit.  
+- **Waarom Aspose.BarCode kiezen voor aangepaste groottes?** Het ondersteunt meer dan 50 barcode‑symbologieën en 50+ uitvoerformaten terwijl het multi‑hundred‑page‑documenten verwerkt zonder het volledige bestand in het geheugen te laden.  
+- **Welke DPI‑range is veilig voor de meeste labelprinters?** 300 dpi is een veelvoorkomende basis; je kunt het verhogen naar 600 dpi voor glanzende labels zonder buitensporige bestandsgroei.
 
 ## Wat zijn aangepaste barcode‑afmetingen in Java?
 
-Custom barcode dimensions laten u expliciet de breedte, hoogte en module‑grootte van een barcode‑afbeelding definiëren in plaats van te vertrouwen op de standaardinstellingen van de bibliotheek. Deze precieze controle zorgt ervoor dat de barcode perfect past in UI‑componenten, afgedrukte etiketten of PDF‑documenten zonder extra marge.
+Aangepaste barcode‑afmetingen laten je expliciet de breedte, hoogte en module‑grootte van een barcode‑afbeelding definiëren in plaats van te vertrouwen op de standaardinstellingen van de bibliotheek. Deze precieze controle zorgt ervoor dat de barcode perfect past in UI‑componenten, afgedrukte labels of PDF‑documenten zonder extra marge.
 
 ## Waarom aangepaste barcode‑afmetingen in Java gebruiken?
 
-Het gebruik van aangepaste afmetingen **improves barcode readability** door de fysieke grootte‑vereisten van scanners en labelprinters te matchen. Het vermindert ook verspilde ruimte, stemt barcodes af op merkrichtlijnen, en stelt u in staat de module‑grootte af te wegen tegen de beschikbare labelruimte. Aspose.BarCode ondersteunt **50+ input and output formats** — waaronder PNG, JPEG, SVG, PDF en TIFF — terwijl het documenten van honderden pagina's verwerkt zonder het volledige bestand in het geheugen te laden, wat snelle, betrouwbare generatie garandeert.
+Wanneer je **de leesbaarheid van barcodes verbetert** door te voldoen aan de fysieke grootte‑eisen van scanners en labelprinters, verminder je ook verspilde ruimte en vermijd je dure herdrukken. Aspose.BarCode ondersteunt **50+ invoer‑ en uitvoerformaten**—inclusief PNG, JPEG, SVG, PDF en TIFF—terwijl het multi‑hundred‑page‑documenten verwerkt zonder het volledige bestand in het geheugen te laden, wat snelle, betrouwbare generatie garandeert zelfs in omgevingen met hoge doorvoersnelheden.
 
 ## Vereisten
 
 - Java 8 of hoger.  
-- Aspose.BarCode voor Java (nieuwste versie).  
+- Aspose.BarCode for Java (nieuwste versie).  
 - Een geldige Aspose‑licentie voor productie (gratis proefversie beschikbaar).  
 
-## Configureren van aangepaste grootte voor barcode in Java
+## Aangepaste grootte configureren voor barcode in Java
 
 `BarcodeGenerator` is de kernklasse die barcode‑afbeeldingen maakt.  
-**Definition anchor:** `BarcodeGenerator` is Aspose.BarCode's primary object that encapsulates symbology, data, and rendering options for a single barcode image.  
+**Definitie‑anker:** `BarcodeGenerator` is het primaire object van Aspose.BarCode dat symbologie, data en renderopties voor één barcode‑afbeelding omvat.  
 
-Om een aangepaste grootte in te stellen, maakt u eerst een `BarcodeGenerator` instantie, vervolgens roept u de dimensioneringsmethoden aan vóór het genereren van de afbeelding. Het directe antwoord volgt:
+Om een aangepaste grootte in te stellen, maak je eerst een `BarcodeGenerator`‑instantie, roep je vervolgens de sizing‑methoden aan vóór het genereren van de afbeelding. Het directe antwoord volgt:
 
-Laad uw gegevens, roep `setXDimension` aan om de breedte van een enkele module te definiëren, en gebruik `setBarHeight` (of `setImageWidth`/`setImageHeight`) om de totale hoogte te regelen. Roep tenslotte `generateBarCodeImage()` aan om de afbeelding te produceren met de exacte afmetingen die u hebt opgegeven.
+Laad je data, roep `setXDimension` aan om de breedte van één module te definiëren, en gebruik `setBarHeight` (of `setImageWidth`/`setImageHeight`) om de totale hoogte te regelen. Roep tenslotte `generateBarCodeImage()` aan om de afbeelding met de exacte opgegeven afmetingen te produceren.
 
-## Instellen van beeldresolutie voor barcode in Java
+## Beeldresolutie instellen voor barcode in Java
 
-Beeldresolutie bepaalt hoeveel pixels elke millimeter van de barcode vertegenwoordigen, wat direct de scherpte op high‑DPI displays en printers beïnvloedt.  
+Beeldresolutie bepaalt hoeveel pixels elke millimeter van de barcode vertegenwoordigen, wat direct de scherpte op high‑DPI‑displays en printers beïnvloedt.  
 
-**Direct answer:** Roep `setResolution(300)` (of een andere DPI‑waarde die u nodig heeft) aan op de `BarcodeGenerator` vóór het renderen; een hogere DPI levert een helderdere afbeelding op, maar vergroot de bestandsgrootte evenredig.  
+`setResolution(int dpi)` stelt de beeldresolutie in dots per inch in voor de gegenereerde barcode.  
 
-Hogere resolutie is vooral nuttig wanneer barcodes worden afgedrukt op glanzende etiketten of weergegeven op retina‑schermen, waar low‑resolution afbeeldingen onscherp kunnen lijken en de scan‑succesratio verminderen.
+**Direct antwoord:** Roep `setResolution(300)` (of een andere gewenste DPI‑waarde) aan op de `BarcodeGenerator` vóór het renderen; een hogere DPI levert een duidelijkere afbeelding op, maar vergroot de bestandsgrootte evenredig.  
 
-## Verkrijgen van minimale barcode‑grootte in Java
+Een hogere resolutie is vooral nuttig wanneer barcodes op glanzende labels of retina‑schermen worden afgedrukt, waar low‑resolution afbeeldingen wazig kunnen lijken en de scan‑succesratio verlagen.
 
-Wanneer ruimte schaars is, heeft u mogelijk de kleinste mogelijke barcode nodig die nog steeds voldoet aan de minimale module‑vereisten van de symbologie.  
+## Minimum barcode‑grootte verkrijgen in Java
 
-**Direct answer:** Gebruik `setXDimension(0.5f)` (of de kleinste toegestane waarde voor de gekozen symbologie) en laat de bibliotheek automatisch de minimale hoogte berekenen. Deze aanpak houdt de barcode leesbaar terwijl hij zo min mogelijk ruimte inneemt.
+Wanneer ruimte schaars is, heb je mogelijk de kleinste barcode nodig die nog steeds voldoet aan de minimale module‑vereisten van de symbologie.  
 
-## Opslaan van barcode‑afbeeldingen in verschillende formaten in Java
+`setXDimension(float value)` definieert de breedte van één barcode‑module.  
+
+**Direct antwoord:** Gebruik `setXDimension(0.5f)` (of de kleinste toegestane waarde voor de gekozen symbologie) en laat de bibliotheek automatisch de minimale hoogte berekenen. Deze aanpak houdt de barcode leesbaar terwijl hij zo min mogelijk ruimte inneemt.
+
+## Barcode‑afbeeldingen opslaan in verschillende formaten in Java
 
 Aspose.BarCode kan PNG, JPEG, BMP, GIF, TIFF, SVG, PDF en meer outputten.  
 
-**Direct answer:** Na het configureren van grootte en resolutie, roep `save("output.png", BarCodeImageFormat.Png)` aan (vervang het formaat en de bestandsnaam indien nodig). De bibliotheek handelt kleurdiepte en compressie automatisch af, zodat u een optimale bestandsgrootte krijgt zonder handmatige aanpassingen.
+`save(String path, BarCodeImageFormat format)` schrijft de gegenereerde barcode naar een bestand in het opgegeven formaat.  
+
+**Direct antwoord:** Na het configureren van grootte en resolutie, roep `save("output.png", BarCodeImageFormat.Png)` aan (vervang het formaat en de bestandsnaam naar behoefte). De bibliotheek handelt kleur‑diepte en compressie automatisch af, zodat je een optimale bestandsgrootte krijgt zonder handmatig te hoeven afstellen.
 
 ## Barcode‑afbeelding opslaan naar streams in Java
 
-Streaming is nuttig voor webservices of wanneer u de afbeelding direct naar een client moet sturen zonder naar schijf te schrijven.  
+Streaming is handig voor webservices of wanneer je de afbeelding direct naar een client moet sturen zonder naar schijf te schrijven.  
 
-**Direct answer:** Geef een `OutputStream` door aan de `save`‑methode — bijvoorbeeld `generator.save(outputStream, BarCodeImageFormat.Png)` — en de afbeelding wordt direct naar de stream geschreven, klaar voor een HTTP‑respons of verdere verwerking.
+`save(OutputStream stream, BarCodeImageFormat format)` schrijft de barcode‑afbeelding direct naar de opgegeven stream.  
 
-## Instellen van grootte‑eenheid voor barcode‑afbeelding in Java
+**Direct antwoord:** Geef een `OutputStream` door aan de `save`‑methode—bijv. `generator.save(outputStream, BarCodeImageFormat.Png)`—en de afbeelding wordt direct naar de stream geschreven, klaar voor een HTTP‑respons of verdere verwerking.
 
-De `SizeUnit`‑enumeratie laat u het meetsysteem kiezen voor breedte en hoogte.  
+## Grootheidseenheid instellen voor barcode‑afbeelding in Java
 
-**Direct answer:** Roep `setSizeUnit(SizeUnit.Millimeters)` (of `Pixels`, `Inches`) aan vóór het instellen van de afmetingen; alle daaropvolgende grootte‑waarden worden geïnterpreteerd in de gekozen eenheid, waardoor u pixel‑perfecte controle over afgedrukte etiketten krijgt.
+De `SizeUnit`‑enumeratie laat je het meetsysteem kiezen voor breedte en hoogte.  
 
-## Configureren van barcode‑oriëntatie in Java
+**Direct antwoord:** Roep `setSizeUnit(SizeUnit.Millimeters)` (of `Pixels`, `Inches`) aan vóór het instellen van de afmetingen; alle daaropvolgende grootte‑waarden worden geïnterpreteerd in de gekozen eenheid, waardoor je pixel‑perfecte controle over afgedrukte labels krijgt.
 
-Soms heeft u een gedraaide barcode nodig om in een specifieke lay-out te passen.  
+## Barcode‑oriëntatie configureren in Java
 
-**Direct answer:** Roep `setRotateAngle(RotateAngle.Rotate90)` (of `Rotate180`, `Rotate270`) aan op de `BarcodeGenerator` vóór het renderen. De bibliotheek roteert de afbeelding terwijl de module‑integriteit behouden blijft, zodat scanners de code nog steeds correct kunnen lezen.
+Soms heb je een geroteerde barcode nodig om in een specifieke lay‑out te passen.  
 
-## Beheersen van barcode‑regio‑extractie in Java
+`setRotateAngle(RotateAngle angle)` roteert de gegenereerde barcode met de opgegeven hoek.  
 
-Barcodes verschijnen vaak binnen grotere afbeeldingen; het extraheren van de exacte regio kan de herkenning versnellen.  
+**Direct antwoord:** Roep `setRotateAngle(RotateAngle.Rotate90)` (of `Rotate180`, `Rotate270`) aan op de `BarcodeGenerator` vóór het renderen. De bibliotheek roteert de afbeelding terwijl de module‑integriteit behouden blijft, zodat scanners de code nog steeds correct kunnen lezen.
 
-**Direct answer:** Gebruik `BarCodeReader` met `BarCodeReadType.Region` om het begrenzende rechthoek van elke gedetecteerde barcode te verkrijgen, en snijd vervolgens of verwerk alleen die regio voor snellere downstream verwerking.
+## Barcode‑regio‑extractie beheersen in Java
+
+`BarCodeReader` is de engine van Aspose.BarCode voor het detecteren en decoderen van barcodes binnen afbeeldingen.  
+
+**Direct antwoord:** Gebruik `BarCodeReader` met `BarCodeReadType.Region` om het omvattende rechthoek van elke gedetecteerde barcode te verkrijgen, en snijd of verwerk vervolgens alleen dat gebied voor snellere downstream‑verwerking.
 
 ## Snellere beeldverwerking voor barcode‑herkenning in Java
 
 Prestaties zijn belangrijk bij het verwerken van batches afbeeldingen.  
 
-**Direct answer:** Schakel multi‑threaded scanning in door `setEnableMultiThreading(true)` in te stellen op de `BarCodeReader` en beperk het maximale aantal threads tot het aantal CPU‑kernen; dit kan de totale verwerkingstijd met tot 60 % verminderen op typische hardware.
+`setEnableMultiThreading(boolean enable)` schakelt multi‑threaded scanning in voor snellere verwerking.  
 
-## Genereren van meerdere barcodes op één afbeelding in Java
+**Direct antwoord:** Schakel multi‑threaded scanning in door `setEnableMultiThreading(true)` te zetten op de `BarCodeReader` en beperk het maximale aantal threads aan je CPU‑kernen; dit kan de totale verwerkingstijd met tot 60 % verminderen op typische hardware.
 
-Het combineren van meerdere barcodes op één canvas bespaart bestands‑I/O en vereenvoudigt lay‑outbeheer.  
+## Meerdere barcodes genereren op één afbeelding in Java
 
-**Direct answer:** Maak een `BufferedImage` canvas, instantiate een aparte `BarcodeGenerator` voor elke barcode, render elke op het canvas op de gewenste coördinaten met `Graphics2D.drawImage`, en sla vervolgens de gecombineerde afbeelding op. Deze aanpak produceert één bestand met alle barcodes, klaar voor batch‑printen.
+Het combineren van meerdere barcodes in één canvas bespaart I/O en vereenvoudigt lay‑outbeheer.  
+
+`BufferedImage` is een Java‑klasse die een afbeelding in het geheugen vertegenwoordigt.  
+
+**Direct antwoord:** Maak een `BufferedImage`‑canvas, instantiateer een aparte `BarcodeGenerator` voor elke barcode, render elke barcode op het canvas op de gewenste coördinaten met `Graphics2D.drawImage`, en sla vervolgens de gecombineerde afbeelding op. Deze aanpak levert één bestand op dat alle barcodes bevat, klaar voor batch‑printen.
 
 ## Alle mogelijke 1D‑barcodes uit een afbeelding halen in Java
 
 Een enkele afbeelding kan meerdere 1D‑symbologieën bevatten.  
 
-**Direct answer:** Configureer `BarCodeReader` met `DecodeType.AllSupported1D` en geef de afbeelding door; de lezer retourneert een collectie van `BarCodeResult` objecten, elk een gedetecteerde barcode en zijn symbologie weergevend.
+**Direct antwoord:** Configureer `BarCodeReader` met `DecodeType.AllSupported1D` en geef de afbeelding door; de reader retourneert een collectie van `BarCodeResult`‑objecten, elk representerend een gedetecteerde barcode en zijn symbologie.
 
 ## Barcode‑herkenningskwaliteit in procent verkrijgen in Java
 
-Kwaliteitsmetingen helpen u inschatten hoe betrouwbaar een barcode kan worden gescand.  
+Kwaliteitsmetrics helpen je inschatten hoe betrouwbaar een barcode kan worden gescand.  
 
-**Direct answer:** Na herkenning, roep `result.getQuality()` aan om een percentagewaarde (0–100 %) te verkrijgen. Waarden boven 80 % duiden doorgaans op hoge betrouwbaarheid, terwijl lagere scores wijzen op de noodzaak van aanpassingen in grootte of resolutie.
+`getQuality()` retourneert een percentage dat het vertrouwen van barcode‑herkenning aangeeft.  
 
-## Geavanceerde instellingen en optimalisatie‑tutorials
-### [Configureren van aangepaste grootte voor barcode in Java](./configuring-custom-size-barcode/)
-Ontdek de eenvoud van het configureren van barcodes met aangepaste afmetingen in Java met Aspose.BarCode. Volg onze stap‑voor‑stap tutorial voor precieze configuratie.  
-### [Instellen van beeldresolutie voor barcode in Java](./setting-image-resolution-barcode/)
+**Direct antwoord:** Roep na herkenning `result.getQuality()` aan om een percentage (0–100 %) te verkrijgen. Waarden boven 80 % duiden doorgaans op hoog vertrouwen, terwijl lagere scores wijzen op de noodzaak van aanpassingen in grootte of resolutie.
+
+## Geavanceerde instellingen en optimalisatietutorials
+### [Aangepaste grootte configureren voor barcode in Java](./configuring-custom-size-barcode/)
+Ontdek de eenvoud van het configureren van barcodes met aangepaste afmetingen in Java met Aspose.BarCode. Volg onze stap‑voor‑stap‑tutorial voor precieze configuratie.  
+### [Beeldresolutie instellen voor barcode in Java](./setting-image-resolution-barcode/)
 Genereer barcodes met optimale helderheid door de beeldresolutie in Java aan te passen met Aspose.BarCode.  
-### [De kleinste barcode‑grootte verkrijgen in Java](./getting-minimum-barcode-size/)
-Leer hoe u de kleinste mogelijke barcodes kunt maken terwijl u de leesbaarheid behoudt met Aspose.BarCode voor Java.  
+### [Minimum barcode‑grootte verkrijgen in Java](./getting-minimum-barcode-size/)
+Leer hoe je de kleinste mogelijke barcodes maakt terwijl je leesbaarheid behoudt met Aspose.BarCode voor Java.  
 ### [Barcode‑afbeeldingen opslaan in verschillende formaten in Java](./saving-barcode-images-different-formats/)
 Sla barcode‑afbeeldingen op in PNG, JPEG, SVG, PDF en meer met één regel code.  
 ### [Barcode‑afbeelding opslaan naar streams in Java](./saving-barcode-image-streams/)
-Genereer dynamische barcodes en schrijf ze direct naar output streams voor webservices.  
-### [Grootte‑eenheid instellen voor barcode‑afbeelding in Java](./setting-size-unit-barcode-image/)
-Kies pixels, millimeters of inches voor barcode‑afmetingen om aan te sluiten bij uw print‑workflow.  
+Genereer dynamische barcodes en schrijf ze direct naar output‑streams voor webservices.  
+### [Grootheidseenheid instellen voor barcode‑afbeelding in Java](./setting-size-unit-barcode-image/)
+Kies pixels, millimeters of inches voor barcode‑afmetingen die passen bij je print‑workflow.  
 ### [Barcode‑oriëntatie configureren in Java](./configuring-barcode-orientation/)
-Draai barcodes om aangepaste lay‑outs te passen zonder de scan‑betrouwbaarheid te compromitteren.  
+Roteer barcodes om aangepaste lay‑outs te passen zonder de scan‑betrouwbaarheid te schaden.  
 ### [Barcode‑regio‑extractie beheersen in Java](./extracting-barcode-region-information/)
-Extraheer precieze barcode‑regio's uit grotere afbeeldingen voor snellere verwerking.  
+Extraheer precieze barcode‑regio’s uit grotere afbeeldingen voor snellere verwerking.  
 ### [Snellere beeldverwerking voor barcode‑herkenning in Java](./faster-image-processing-barcode-recognition/)
-Verhoog de herkenningssnelheid met multi‑threading en geoptimaliseerde instellingen.  
+Versnel herkenningssnelheid met multi‑threading en geoptimaliseerde instellingen.  
 ### [Meerdere barcodes genereren op één afbeelding in Java](./generating-multiple-barcodes-single-image/)
-Combineer meerdere barcodes in één afbeelding om batch‑printen te vereenvoudigen.  
+Combineer verschillende barcodes in één afbeelding om batch‑printen te vereenvoudigen.  
 ### [Alle mogelijke 1D‑barcodes uit een afbeelding halen in Java](./getting-all-possible-1d-barcodes-image/)
-Detecteer en decodeer elke 1D‑barcode die in een enkele afbeelding aanwezig is.  
+Detecteer en decodeer elke 1D‑barcode die aanwezig is in één afbeelding.  
 ### [Barcode‑herkenningskwaliteit in procent verkrijgen in Java](./getting-barcode-recognition-quality-percent/)
-Meet de leesbaarheid van een barcode met een kwaliteitspercentage‑metriek.
+Meet barcode‑leesbaarheid met een kwaliteitspercentage‑metric.
 
 ## Veelgestelde vragen
 
-**Q: Kan ik de barcode‑grootte wijzigen nadat de afbeelding is gegenereerd?**  
-A: Nee. Grootte‑instellingen moeten worden toegepast vóór het aanroepen van `generateBarCodeImage()`. Genereer een nieuwe afbeelding als u een andere grootte nodig heeft.
+**V: Kan ik de barcode‑grootte wijzigen nadat de afbeelding is gegenereerd?**  
+A: Nee. Grootte‑instellingen moeten worden toegepast vóór het aanroepen van `generateBarCodeImage()`. Genereer een nieuwe afbeelding als je een andere grootte nodig hebt.
 
-**Q: Welke eenheden worden ondersteund voor aangepaste barcode‑grootte in Java?**  
+**V: Welke eenheden worden ondersteund voor aangepaste barcode‑grootte in Java?**  
 A: Pixels, millimeters en inches via de `SizeUnit`‑enumeratie.
 
-**Q: Heeft het verhogen van de beeldresolutie een dramatisch effect op de bestandsgrootte?**  
-A: Een hogere DPI verhoogt het aantal pixels, wat de bestandsgrootte kan vergroten. Balanceer resolutie met uw opslag‑ en transmissiebeperkingen.
+**V: Heeft het verhogen van de beeldresolutie een dramatisch effect op de bestandsgrootte?**  
+A: Een hogere DPI verhoogt het aantal pixels, wat de bestandsgrootte kan vergroten. Balanceer resolutie met je opslag‑ en transmissiebehoeften.
 
-**Q: Is het veilig om aangepaste groottes te gebruiken met alle barcode‑symbologieën?**  
-A: De meeste 1D‑ en 2D‑symbologieën respecteren grootte‑instellingen, maar sommige standaarden (bijv. QR Code) hebben minimale module‑vereisten. Test altijd met uw doel‑scanners.
+**V: Is het veilig om aangepaste groottes te gebruiken met alle barcode‑symbologieën?**  
+A: De meeste 1D‑ en 2D‑symbologieën respecteren grootte‑instellingen, maar sommige standaarden (bijv. QR‑Code) hebben minimale module‑vereisten. Test altijd met je doel‑scanners.
 
-**Q: Hoe kan ik verifiëren dat mijn aangepaste barcode nog steeds scanbaar is?**  
-A: Gebruik Aspose.BarCode’s `recognizeBarCodeImage()`‑methode of een fysieke scanner om de leesbaarheid te bevestigen na aanpassingen in grootte.
+**V: Hoe kan ik verifiëren of mijn aangepast‑grootte barcode nog steeds scanbaar is?**  
+A: Gebruik Aspose.BarCode’s `recognizeBarCodeImage()`‑methode of een fysieke scanner om de leesbaarheid na aanpassingen te bevestigen.
 
-**Laatst bijgewerkt:** 2026-10-19  
+**V: Wat is de aanbevolen DPI voor label‑printer barcodes?**  
+A: 300 dpi is een veilige basis; verhoog naar 600 dpi voor glanzende of hoog‑contrast media, met aandacht voor bestandsgrootte.
+
+**V: Kan ik een barcode genereren met een niet‑standaard beeldverhouding?**  
+A: Ja. Pas `setXDimension` en `setBarHeight` onafhankelijk van elkaar aan om aangepaste beeldverhoudingen te bereiken, maar controleer de leesbaarheid met een scanner.
+
+**V: Ondersteunt Aspose.BarCode transparante PNG‑output?**  
+A: Absoluut. Gebruik `BarCodeImageFormat.Png` en stel de achtergrondkleur in op transparant via `setBackgroundColor(Color.getTransparent())`.
+
+---
+
+**Laatst bijgewerkt:** 2026-12-24  
 **Getest met:** Aspose.BarCode for Java 24.11 (latest)  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
-- [Beeldresolutie instellen voor barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-- [Grootte‑eenheid instellen voor barcode‑afbeelding](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Aangepaste grootte configureren voor barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
+- [Beeldresolutie instellen Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Grootheidseenheid instellen Barcode Image](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Aangepaste grootte configureren Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
