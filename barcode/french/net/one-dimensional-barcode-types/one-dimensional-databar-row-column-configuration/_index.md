@@ -10,16 +10,6 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-.
-
-Make sure to keep code block placeholders unchanged.
-
-Also there is a note: "For French, ensure proper RTL formatting if needed" but French is LTR, ignore.
-
-Proceed.
-
-Let's produce final content.
-
 # Générer un code‑barres Databar .NET – Configuration des lignes et colonnes
 
 Dans les environnements de vente au détail et de logistique d’aujourd’hui, vous avez souvent besoin de **générer des images de code‑barres Databar .NET** qui respectent des contraintes de mise en page spécifiques, comme un nombre défini de lignes ou de colonnes. Que vous construisiez un système de gestion d’inventaire générant des codes‑barres ou une application de point de vente, Aspose.BarCode pour .NET vous fournit un **exemple de générateur de code‑barres C#** simple pour répondre à ces besoins.

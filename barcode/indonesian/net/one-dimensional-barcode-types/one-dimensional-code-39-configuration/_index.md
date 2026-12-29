@@ -10,18 +10,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
-ji dengan:" maybe keep English? Should translate: "**Diuji Dengan:** Aspose.BarCode 24.11 for .NET"
-
-"**Author:** Aspose" => "**Penulis:** Aspose"
-
-Then closing shortcodes.
-
-Finally backtop button shortcode unchanged.
-
-Make sure to keep all markdown formatting.
-
-Now produce final content.
-
 # Konfigurasi Code 39 Satu Dimensi
 
 ## Pendahuluan

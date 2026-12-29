@@ -8,26 +8,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-93-configur
 weight: 12
 ---
 
- Support](https://forum.aspose.com/c/barcode/13) 獲得支援與討論。"
-
---- separator unchanged.
-
-**Last Updated:** 2026-02-25 -> keep.
-
-**Tested With:** Aspose.BarCode 24.11 for .NET -> keep.
-
-**Author:** Aspose -> keep.
-
-Then closing shortcodes.
-
-Also need to translate "Generate barcode image – One-Dimensional Code 93 with Aspose.BarCode" heading.
-
-Make sure to keep dash and hyphen.
-
-Now produce final content with same markdown and shortcodes.
-
-Let's assemble.
-
 # 產生條碼影像 – 一維 Code 93 使用 Aspose.BarCode
 
 ## 簡介

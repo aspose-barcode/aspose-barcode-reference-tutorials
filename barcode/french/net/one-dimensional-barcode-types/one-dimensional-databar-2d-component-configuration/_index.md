@@ -10,12 +10,6 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
- not needed.
-
-Make sure to preserve code block placeholders exactly.
-
-Let's construct final output.
-
 # Configuration du composant Databar 2D unidimensionnel
 
 ## Réponses rapides

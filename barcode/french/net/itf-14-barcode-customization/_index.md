@@ -10,22 +10,6 @@ url: /fr/net/itf-14-barcode-customization/
 weight: 24
 ---
 
- est requise pour ces fonctionnalités ?" Answer.
-
-Then "---" line.
-
-**Last Updated:** 2026-02-20 -> keep date.
-
-**Tested With:** Aspose.BarCode for .NET 24.11 -> keep.
-
-**Author:** Aspose -> keep.
-
-Then closing shortcodes.
-
-Make sure to keep markdown formatting.
-
-Let's produce final content.
-
 # Personnalisation du code-barres ITF-14
 
 Si vous recherchez un guide complet sur **how to set border** pour les codes-barres ITF-14 et affiner d’autres aspects visuels, vous êtes au bon endroit. Dans cet article, nous parcourrons la personnalisation de l’épaisseur de la bordure, le choix de différents types de bordure et la configuration de la zone silencieuse à l’aide d’Aspose.BarCode for .NET. Que vous soyez novice en génération de codes-barres ou professionnel chevronné, ces tutoriels étape par étape simplifieront le processus et aideront votre emballage à se démarquer.

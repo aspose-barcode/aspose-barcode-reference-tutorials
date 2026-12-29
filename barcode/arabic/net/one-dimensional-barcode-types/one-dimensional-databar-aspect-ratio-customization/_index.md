@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-.
-
-Now produce final content.
-
 # تخصيص نسبة العرض إلى الارتفاع لباركود databar stacked omnidirectional في .NET
 
 في عالم الباركود، الدقة والتخصيص هما المفتاح لتحقيق النتائج المطلوبة. في هذا الدرس ستتعلم كيفية **تخصيص نسبة العرض إلى الارتفاع لباركود databar stacked omnidirectional** باستخدام Aspose.BarCode for .NET. سنقسم العملية إلى خطوات صغيرة، نشرح لماذا كل إعداد مهم، ونظهر لك بالضبط كيفية إنشاء الصور النهائية. هيا نبدأ!

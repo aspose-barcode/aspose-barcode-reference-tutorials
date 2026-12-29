@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- preserve all.
-
-Now produce final content.
-
 # 일차원 Code 39 구성
 
 ## 소개

@@ -10,14 +10,6 @@ url: /es/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- "Tested With", "Author" translate.
-
-Make sure to keep URLs unchanged.
-
-Also keep shortcodes at end.
-
-Let's craft.
-
 # Configuración unidimensional de Code 39
 
 ## Introducción

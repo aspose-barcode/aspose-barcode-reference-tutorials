@@ -10,10 +10,6 @@ url: /it/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- formatting.
-
-Now produce final content.
-
 # Configurazione Code 39 Unidimensionale
 
 ## Introduzione

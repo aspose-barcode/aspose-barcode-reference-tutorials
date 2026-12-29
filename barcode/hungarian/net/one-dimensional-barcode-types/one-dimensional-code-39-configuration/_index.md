@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- lines.
-
-Now produce final content.
-
 # Egydimenziós Code 39 konfiguráció
 
 ## Bevezetés

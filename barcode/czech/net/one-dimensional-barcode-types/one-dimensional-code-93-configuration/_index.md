@@ -9,10 +9,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
- sure to preserve markdown formatting.
-
-Let's craft final output.
-
 # Vytvoření obrázku čárového kódu – jednorozměrný Code 93 s Aspose.BarCode
 
 ## Úvod

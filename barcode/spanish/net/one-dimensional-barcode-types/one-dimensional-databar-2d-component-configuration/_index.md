@@ -10,16 +10,6 @@ url: /es/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-uración del Componente 2D Databar Unidimensional". Keep same heading level.
-
-Proceed.
-
-I'll translate each paragraph.
-
-Make sure to keep bullet points, code block placeholders.
-
-Let's craft.
-
 # Configuración del Componente 2D Databar Unidimensional
 
 En este tutorial **creará un generador de códigos de barras Aspose** para un componente 2D Databar Unidimensional usando la biblioteca Aspose.BarCode .NET. Ya sea que esté creando etiquetas de venta al por menor, etiquetas de inventario o cualquier aplicación que necesite datos compactos y de alta densidad, esta guía lo acompañará paso a paso, desde la configuración del proyecto hasta el guardado de las imágenes PNG finales.

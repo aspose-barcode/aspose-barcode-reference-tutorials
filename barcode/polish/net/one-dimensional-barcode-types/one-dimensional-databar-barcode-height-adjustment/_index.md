@@ -11,8 +11,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-Now produce final content.
-
 # Jak dostosować wysokość kodu kreskowego dla jednowymiarowego Databar
 
 W świecie automatycznego etykietowania **jak dostosować wysokość kodu kreskowego** może decydować o sukcesie lub niepowodzeniu skanowania. Dzięki Aspose.BarCode for .NET uzyskasz kontrolę piksel‑po‑pikselu nad każdym elementem, w tym nad wysokością pasków. Ten samouczek przeprowadzi Cię krok po kroku przez zmianę wysokości kodu kreskowego (w pikselach) dla jednowymiarowego Databar, abyś mógł dopasować wynik do wymagań opakowania, druku lub interfejsu użytkownika. Zaczynajmy!

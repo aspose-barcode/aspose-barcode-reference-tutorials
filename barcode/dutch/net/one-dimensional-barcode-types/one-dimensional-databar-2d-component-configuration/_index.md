@@ -9,10 +9,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
- formatting.
-
-Let's craft translation.
-
 # One‑Dimensionale Databar 2D Componentconfiguratie
 
 In deze tutorial maak je **barcode generator Aspose** voor een One‑Dimensionale Databar 2D‑component met behulp van de Aspose.BarCode .NET‑bibliotheek. Of je nu retail‑labels, voorraad‑tags of een andere toepassing maakt die compacte, hoge‑dichtheid data vereist, deze gids leidt je stap voor stap – van project‑opzet tot het opslaan van de uiteindelijke PNG‑afbeeldingen.

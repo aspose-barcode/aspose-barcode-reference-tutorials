@@ -9,14 +9,6 @@ url: /de/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-We need to translate bullet points, sentences.
-
-Let's produce final content.
-
-Check for any "RTL formatting" note; not needed.
-
-Proceed.
-
 # Barcode‑Bild generieren – Eindimensionaler Code 93 mit Aspose.BarCode
 
 ## Einführung

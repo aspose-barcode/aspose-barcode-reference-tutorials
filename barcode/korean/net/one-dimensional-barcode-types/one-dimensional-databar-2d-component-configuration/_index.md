@@ -9,16 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
- we keep all shortcodes unchanged.
-
-Now produce final content.
-
-Check for any missed items: code block placeholders remain.
-
-Make sure to keep markdown formatting.
-
-Now produce final answer.
-
 # 일차원 Databar 2D 구성 요소 설정
 
 이 튜토리얼에서는 Aspose.BarCode .NET 라이브러리를 사용하여 일차원 Databar 2D 구성 요소용 **barcode generator Aspose** 를 생성합니다. 소매 라벨, 재고 태그 또는 고밀도 데이터를 필요로 하는 모든 애플리케이션을 구축하든, 이 가이드는 프로젝트 설정부터 최종 PNG 이미지 저장까지 모든 단계를 안내합니다.

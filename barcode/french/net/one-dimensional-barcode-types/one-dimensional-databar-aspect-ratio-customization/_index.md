@@ -10,12 +10,6 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
- >}}
-
-Make sure to keep spacing.
-
-Now produce final content.
-
 # Personnaliser le ratio d'aspect du databar empilé omnidirectionnel dans .NET
 
 Dans le monde du codage-barres, la précision et la personnalisation sont essentielles pour obtenir les résultats souhaités. Dans ce tutoriel, vous apprendrez comment **personnaliser le ratio d'aspect du databar empilé omnidirectionnel** en utilisant Aspose.BarCode pour .NET. Nous décomposerons le processus en étapes simples, expliquerons pourquoi chaque paramètre est important et vous montrerons exactement comment générer les images finales. Alors, plongeons‑y !

@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
- okay.
-
-Now produce final content.
-
 # Egy-dimenziós Code 128 konfiguráció – ellenőrzőösszeggel ellátott vonalkód
 
 ## Gyors válaszok

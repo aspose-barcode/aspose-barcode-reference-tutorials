@@ -11,16 +11,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
- However we translated heading to Polish but kept phrase "kod kreskowy z sumą kontrolną". That's okay.
-
-In bold terms like **barcode with checksum** inside paragraph we might keep English? The original bold term is "barcode with checksum". Might be considered technical term; but we can keep English to be safe. In translation we used Polish phrase inside bold? We wrote "**barcode with checksum**" unchanged? In paragraph we wrote "generowania **barcode with checksum**". That keeps term. Good.
-
-In other places like **barcode generation .NET Core** keep as is. We left unchanged.
-
-In table we kept code names.
-
-Now produce final output.
-
 # Jednowymiarowa konfiguracja Code 128 – kod kreskowy z sumą kontrolną
 
 Jeśli jesteś programistą .NET poszukującym potężnego narzędzia do generowania **barcode with checksum**, Aspose.BarCode for .NET jest Twoim rozwiązaniem. Ten przewodnik przeprowadzi Cię przez tworzenie jednowymiarowych kodów kreskowych Code 128, wyjaśni, dlaczego suma kontrolna ma znaczenie, i pokaże, jak to samo podejście pasuje do projektów **barcode generation .NET Core** oraz scenariuszy **inventory barcode .NET**. Niezależnie od tego, czy budujesz system zarządzania magazynem, czy prostą drukarkę etykiet, zobaczysz, jak łatwo dodać niezawodne, zgodne ze standardami kody kreskowe do swojej aplikacji.

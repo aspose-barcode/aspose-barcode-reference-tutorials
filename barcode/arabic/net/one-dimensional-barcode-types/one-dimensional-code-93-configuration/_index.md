@@ -9,16 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
- maybe "توثيق Aspose.BarCode لـ .NET". We'll translate.
-
-Proceed.
-
-Also translate "Last Updated", "Tested With", "Author".
-
-Ok.
-
-Let's craft final output.
-
 # إنشاء صورة الباركود – رمز أحادي البعد Code 93 باستخدام Aspose.BarCode
 
 ## المقدمة

@@ -10,10 +10,6 @@ url: /el/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
- button shortcode.
-
-Now produce final content.
-
 # Διαμόρφωση Μονοδιάστατου Code 128 – barcode με checksum
 
 Αν είστε προγραμματιστής .NET που αναζητά ένα ισχυρό εργαλείο για τη δημιουργία **barcode with checksum**, το Aspose.BarCode for .NET είναι η λύση που πρέπει να χρησιμοποιήσετε. Αυτός ο οδηγός σας καθοδηγεί στη δημιουργία μονοδιάστατων barcode Code 128, εξηγεί γιατί το checksum είναι σημαντικό και δείχνει πώς η ίδια προσέγγιση εντάσσεται σε έργα **barcode generation .NET Core** και σε σενάρια **inventory barcode .NET**. Είτε δημιουργείτε σύστημα διαχείρισης αποθήκης είτε έναν απλό εκτυπωτή ετικετών, θα δείτε πόσο εύκολο είναι να προσθέσετε αξιόπιστα, συμβατά με τα πρότυπα barcode στην εφαρμογή σας.
