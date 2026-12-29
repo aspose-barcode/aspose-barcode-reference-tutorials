@@ -129,8 +129,6 @@ Oba obrázky mají stejnou šířku (určenou X‑dimenzí) a kódují identick�
 
 ![Dva PNG soubory čárových kódů s různou výškou vygenerované pomocí C# kódu](barcode-example.png "Příklad generátoru čárových kódů ukazující variace výšky")
 
-*Výše uvedený alternativní text obrázku obsahuje hlavní klíčové slovo pro přístupnost a SEO.*
-
 ## Jak v C# vygenerovat obrázek čárového kódu
 
 Metoda `Save` provádí konverzi dat čárového kódu do souboru s obrázkem. Můžete zvolit jiné formáty (JPEG, BMP, SVG) předáním jiné hodnoty výčtu `BarCodeImageFormat`. Příklad používá PNG, protože zachovává bezztrátovou kvalitu a je široce podporován.

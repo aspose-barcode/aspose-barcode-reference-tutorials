@@ -160,8 +160,6 @@ dotnet run
 
 ![how to generate barcode example output PNG image showing a Macro PDF417 barcode](ExtPDF417Meta.png)
 
-*The image’s alt text (“how to generate barcode example output PNG image”) reinforces the primary keyword for accessibility and SEO.*
-
 ## Common variations and edge cases
 
 ### Using a different barcode type

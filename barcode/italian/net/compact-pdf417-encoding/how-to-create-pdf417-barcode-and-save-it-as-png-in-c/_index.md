@@ -133,8 +133,6 @@ Eseguendo il programma viene creato `CompactPdf417.png` nella directory specific
 
 ![Codice a barre PDF417 compatto creato con C#](compact-pdf417.png "Esempio di un codice a barre PDF417 compatto creato con C#")
 
-*Il testo alternativo sopra contiene la parola chiave principale, soddisfacendo sia i requisiti SEO che di accessibilità.*
-
 ## Esempio completo e eseguibile
 
 Mettendo insieme tutti i pezzi, ecco un programma autonomo che puoi copiare, incollare ed eseguire:

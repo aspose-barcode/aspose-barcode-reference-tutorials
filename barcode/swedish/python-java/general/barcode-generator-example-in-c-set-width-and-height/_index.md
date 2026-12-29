@@ -126,8 +126,6 @@ Båda bilderna har samma bredd (bestämd av X‑dimensionen) och kodar samma GTI
 
 ![Två streckkod PNG-filer med olika höjder genererade av C#‑kod](barcode-example.png "Barcode‑generatorexempel som visar höjdvariationer")
 
-*Bildens alt‑text ovan innehåller det primära nyckelordet för tillgänglighet och SEO.*
-
 ## Hur man genererar streckkodsbild i C#
 
 `Save`‑metoden hanterar konverteringen från streckkodsdata till en bildfil. Du kan välja andra format (JPEG, BMP, SVG) genom att skicka ett annat `BarCodeImageFormat`‑enum‑värde. Exemplet använder PNG eftersom det bevarar förlustfri kvalitet och är brett stödjat.

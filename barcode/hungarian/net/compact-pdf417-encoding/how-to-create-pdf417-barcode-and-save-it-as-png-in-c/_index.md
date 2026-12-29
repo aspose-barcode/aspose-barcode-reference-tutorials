@@ -130,8 +130,6 @@ A program futtatása létrehozza a `CompactPdf417.png` fájlt a megadott könyvt
 
 ![Compact PDF417 barcode created with C#](compact-pdf417.png "Example of a compact PDF417 barcode created with C#")
 
-*A fenti alt szöveg tartalmazza az elsődleges kulcsszót, ezzel kielégítve mind az SEO, mind a hozzáférhetőségi követelményeket.*
-
 ## Teljes, futtatható példa
 
 Az összes részt összeillesztve itt egy önálló program, amelyet másolhatsz, beilleszthetsz és futtathatsz:

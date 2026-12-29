@@ -88,7 +88,7 @@ Nie są wymagane dodatkowe SDK ani zewnętrzne narzędzia.
 
 ## Jak dekodować kody PDF417 – krok po kroku
 
-Poniższe sekcje przeprowadzają przez każdy etap procesu. Główne słowo kluczowe znajduje się w nagłówku, aby spełnić wymagania SEO, a słowa kluczowe drugorzędne są naturalnie wplecione w tekst.
+Poniższe sekcje przeprowadzają przez każdy etap procesu.
 
 ### Krok 1: Utwórz `BarCodeReader` dla obrazu Macro PDF417
 

@@ -88,7 +88,7 @@ Không cần SDK hay công cụ bên ngoài nào khác.
 
 ## Cách giải mã mã vạch PDF417 – từng bước
 
-Các phần sau sẽ hướng dẫn chi tiết từng phần của quy trình. Từ khóa chính xuất hiện trong tiêu đề để đáp ứng SEO, trong khi các từ khóa phụ được lồng ghép một cách tự nhiên trong văn bản.
+Các phần sau sẽ hướng dẫn chi tiết từng phần của quy trình.
 
 ### Bước 1: Tạo một `BarCodeReader` cho hình ảnh Macro PDF417
 

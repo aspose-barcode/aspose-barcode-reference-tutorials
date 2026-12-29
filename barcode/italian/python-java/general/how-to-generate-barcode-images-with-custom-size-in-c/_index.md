@@ -157,8 +157,6 @@ Ogni immagine avrà un aspetto simile al segnaposto qui sotto (il grafico reale 
 
 ![Esempio di come generare barcode](https://example.com/placeholder.png "Esempio di come generare barcode")
 
-*Il testo alternativo dell'immagine include la parola chiave principale per accessibilità e SEO.*
-
 ## Domande comuni e casi limite
 
 | Domanda | Risposta |

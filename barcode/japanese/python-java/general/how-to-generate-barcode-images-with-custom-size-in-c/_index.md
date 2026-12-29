@@ -152,8 +152,6 @@ PNG でエクスポートするのが最も一般的な選択です。鮮明な�
 
 ![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
 
-*画像の alt テキストにはアクセシビリティと SEO のために主要キーワードが含まれています。*
-
 ## よくある質問とエッジケース
 
 | Question | Answer |

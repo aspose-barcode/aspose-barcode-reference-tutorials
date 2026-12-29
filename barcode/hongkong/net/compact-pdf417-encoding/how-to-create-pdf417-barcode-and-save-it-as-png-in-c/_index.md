@@ -128,8 +128,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 ![使用 C# 建立的緊湊 PDF417 條碼](compact-pdf417.png "使用 C# 建立的緊湊 PDF417 條碼範例")
 
-*上述的 alt 文字包含主要關鍵字，滿足 SEO 與可及性需求。*
-
 ## 完整、可執行範例
 
 將所有部份組合在一起，以下是一個可自行複製、貼上並執行的完整程式：

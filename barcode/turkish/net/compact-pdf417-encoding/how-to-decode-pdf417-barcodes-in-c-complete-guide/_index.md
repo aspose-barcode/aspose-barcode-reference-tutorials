@@ -86,7 +86,7 @@ Ek SDK'lar veya dış araçlar gerektirmez.
 
 ## PDF417 barkodlarını nasıl çözümleyebilirsiniz – adım‑adım
 
-Aşağıdaki bölümler sürecin her adımını anlatır. Birincil anahtar kelime başlıkta SEO amacıyla yer alırken, ikincil anahtar kelimeler metin içinde doğal olarak işlenir.
+Aşağıdaki bölümler sürecin her adımını anlatır.
 
 ### Adım 1: Macro PDF417 görüntüsü için bir `BarCodeReader` oluşturun
 

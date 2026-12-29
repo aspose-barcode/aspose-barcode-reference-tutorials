@@ -88,7 +88,7 @@ Non sono richiesti SDK aggiuntivi né strumenti esterni.
 
 ## Come decodificare i codici a barre PDF417 – passo‑passo
 
-Le sezioni seguenti illustrano ogni parte del processo. La parola chiave principale appare nel titolo per soddisfare la SEO, mentre le parole chiave secondarie sono integrate naturalmente nel testo.
+Le sezioni seguenti illustrano ogni parte del processo.
 
 ### Passo 1: Creare un `BarCodeReader` per un'immagine Macro PDF417
 

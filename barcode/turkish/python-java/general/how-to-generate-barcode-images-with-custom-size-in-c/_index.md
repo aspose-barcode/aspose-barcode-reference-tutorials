@@ -156,8 +156,6 @@ Her görüntü aşağıdaki yer tutucuya benzer görünecek (gerçek grafik, sa�
 
 ![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
 
-*Görsel alt metni, erişilebilirlik ve SEO için birincil anahtar kelimeyi içerir.*
-
 ## Yaygın sorular ve uç durumlar
 
 | Question | Answer |

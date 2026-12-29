@@ -161,8 +161,6 @@ A program létrehozza a `ExtPDF417Meta.png` fájlt a projekt munkakönyvtárába
 
 ![hogyan generáljunk vonalkód példakimenet PNG kép Macro PDF417 vonalkóddal](ExtPDF417Meta.png)
 
-*A kép alt szövege („hogyan generáljunk vonalkód példakimenet PNG kép”) erősíti az elsődleges kulcsszót a hozzáférhetőség és a SEO érdekében.*
-
 ## Gyakori változatok és szélhelyzetek
 
 ### Másik vonalkódtípus használata

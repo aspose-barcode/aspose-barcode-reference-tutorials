@@ -164,8 +164,6 @@ Program ini membuat `ExtPDF417Meta.png` di direktori kerja proyek. Membuka file 
 
 ![how to generate barcode example output PNG image showing a Macro PDF417 barcode](ExtPDF417Meta.png)
 
-*Teks alt gambar (“how to generate barcode example output PNG image”) memperkuat kata kunci utama untuk aksesibilitas dan SEO.*
-
 ## Variasi umum dan kasus tepi
 
 ### Menggunakan tipe barcode yang berbeda

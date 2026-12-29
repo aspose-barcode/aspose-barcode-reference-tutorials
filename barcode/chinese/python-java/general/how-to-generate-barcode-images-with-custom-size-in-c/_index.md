@@ -152,8 +152,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 ![如何生成条形码示例](https://example.com/placeholder.png "如何生成条形码示例")
 
-*图片的 alt 文本包含主要关键词，以提升可访问性和 SEO 效果。*
-
 ## 常见问题与边缘情况
 
 | 问题 | 答案 |

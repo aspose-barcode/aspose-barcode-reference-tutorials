@@ -88,7 +88,7 @@ Tidak diperlukan SDK atau alat eksternal tambahan.
 
 ## Cara mendekode barcode PDF417 – langkah‑demi‑langkah
 
-Bagian-bagian berikut menjelaskan setiap bagian proses. Kata kunci utama muncul di judul untuk memenuhi SEO, sementara kata kunci sekunder disisipkan secara alami di seluruh teks.
+Bagian-bagian berikut menjelaskan setiap bagian proses.
 
 ### Langkah 1: Buat `BarCodeReader` untuk gambar Macro PDF417
 

@@ -87,7 +87,7 @@ No additional SDKs or external tools are required.
 
 ## How to decode PDF417 barcodes – step‑by‑step
 
-The following sections walk through each part of the process. The primary keyword appears in the heading to satisfy SEO, while the secondary keywords are woven naturally throughout the text.
+The following sections walk through each part of the process.
 
 ### Step 1: Create a `BarCodeReader` for a Macro PDF417 image
 

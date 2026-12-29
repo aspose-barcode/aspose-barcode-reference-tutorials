@@ -165,8 +165,6 @@ Il programma crea `ExtPDF417Meta.png` nella directory di lavoro del progetto. Ap
 
 ![esempio di output di generazione di codice a barre PNG che mostra un codice a barre Macro PDF417](ExtPDF417Meta.png)
 
-*Il testo alternativo dell’immagine (“esempio di output di generazione di codice a barre PNG che mostra un codice a barre Macro PDF417”) rinforza la parola chiave principale per l’accessibilità e la SEO.*
-
 ## Varianti comuni e casi limite
 
 ### Utilizzare un tipo di codice a barre diverso

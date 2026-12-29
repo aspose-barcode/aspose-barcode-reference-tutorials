@@ -85,7 +85,7 @@ url: /ja/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete
 
 ## PDF417 バーコードをデコードする方法 – ステップバイステップ
 
-以下のセクションでは、プロセスの各部分を順に解説します。主要キーワードは見出しに入れて SEO を満たし、二次キーワードは本文中に自然に織り交ぜています。
+以下のセクションでは、プロセスの各部分を順に解説します。
 
 ### 手順 1: Macro PDF417 画像用の `BarCodeReader` を作成する
 

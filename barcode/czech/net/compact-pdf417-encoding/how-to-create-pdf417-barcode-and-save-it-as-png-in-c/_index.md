@@ -128,8 +128,6 @@ Když otevřete `CompactPdf417.png`, měli byste vidět svislý, vysokohustotní
 
 ![Kompaktní PDF417 čárový kód vytvořený v C#](compact-pdf417.png "Příklad kompaktního PDF417 čárového kódu vytvořeného v C#")
 
-*Alt text výše obsahuje primární klíčové slovo, splňující jak požadavky SEO, tak přístupnosti.*
-
 ## Kompletní, spustitelný příklad
 
 Spojením všech částí dohromady zde máte samostatný program, který můžete zkopírovat, vložit a spustit:

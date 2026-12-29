@@ -86,7 +86,7 @@ Inga ytterligare SDK:er eller externa verktyg krävs.
 
 ## Så dekodar du PDF417‑streckkoder – steg‑för‑steg
 
-Följande avsnitt går igenom varje del av processen. Det primära nyckelordet visas i rubriken för att tillgodose SEO, medan de sekundära nyckelorden vävs in naturligt i texten.
+Följande avsnitt går igenom varje del av processen.
 
 ### Steg 1: Skapa en `BarCodeReader` för en Macro PDF417‑bild
 

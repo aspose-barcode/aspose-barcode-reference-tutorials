@@ -155,8 +155,6 @@ Každý obrázek bude vypadat podobně jako zástupný obrázek níže (skutečn
 
 ![Příklad generování čárového kódu](https://example.com/placeholder.png "Příklad generování čárového kódu")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro přístupnost a SEO.*
-
 ## Časté otázky a okrajové případy
 
 | Otázka | Odpověď |

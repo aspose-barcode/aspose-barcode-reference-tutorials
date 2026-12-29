@@ -155,8 +155,6 @@ Cada imagen se verá similar al marcador de posición a continuación (el gráfi
 
 ![Ejemplo de cómo generar código de barras](https://example.com/placeholder.png "Ejemplo de cómo generar código de barras")
 
-*El texto alternativo de la imagen incluye la palabra clave principal para accesibilidad y SEO.*
-
 ## Preguntas frecuentes y casos límite
 
 | Pregunta | Respuesta |

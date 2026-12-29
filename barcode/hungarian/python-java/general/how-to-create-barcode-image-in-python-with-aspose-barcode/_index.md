@@ -144,8 +144,6 @@ A szkript futtatása `generated_barcodes/DatabarOmni30.png` fájlt hoz létre. A
 
 ![Képernyőkép egy generált vonalkód képről Pythonban az Aspose.BarCode használatával](https://example.com/og-image.png "Vonalkód kép generálva az Aspose.BarCode által")
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ami segít mind az SEO-ban, mind az akadálymentességben.*
-
 ## Hogyan generáljunk vonalkódot Pythonban – alternatív szimbólumok
 
 Miközben a példa **Databar Omni‑directional**-t használ, az Aspose.BarCode tucatnyi más szabványt támogat, például QR Code, Code128 és EAN13. A szimbólum váltása olyan egyszerű, mint az `EncodeTypes` enum módosítása:

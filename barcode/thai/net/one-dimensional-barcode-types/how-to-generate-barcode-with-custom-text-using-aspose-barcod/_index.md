@@ -162,8 +162,6 @@ dotnet run
 
 ![ตัวอย่างผลลัพธ์การสร้างบาร์โค้ด PNG แสดงบาร์โค้ด Macro PDF417](ExtPDF417Meta.png)
 
-*ข้อความแทนภาพ (alt text) (“how to generate barcode example output PNG image”) ช่วยเสริมคีย์เวิร์ดหลักเพื่อการเข้าถึงและ SEO.*
-
 ## ความแตกต่างทั่วไปและกรณีขอบ
 
 ### ใช้ประเภทบาร์โค้ดอื่น

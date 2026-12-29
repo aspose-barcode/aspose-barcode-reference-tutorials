@@ -88,7 +88,7 @@ Nem szükséges további SDK vagy külső eszköz.
 
 ## Hogyan dekódoljuk a PDF417 vonalkódokat – lépésről‑lépésre
 
-Az alábbi szakaszok részletesen bemutatják a folyamat minden részletét. Az elsődleges kulcsszó a címsorban szerepel a SEO érdekében, míg a másodlagos kulcsszavak természetesen szövevben jelennek meg.
+Az alábbi szakaszok részletesen bemutatják a folyamat minden részletét.
 
 ### 1. lépés: `BarCodeReader` létrehozása Macro PDF417 képhez
 

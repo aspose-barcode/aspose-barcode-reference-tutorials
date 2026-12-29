@@ -130,8 +130,6 @@ Oba obrazy mają tę samą szerokość (określoną przez wymiar X) i kodują id
 
 ![Dwa pliki PNG z kodami kreskowymi o różnych wysokościach wygenerowane przez kod C#](barcode-example.png "Przykład generatora kodów kreskowych pokazujący wariacje wysokości")
 
-*Tekst alternatywny obrazu powyżej zawiera główne słowo kluczowe dla dostępności i SEO.*
-
 ## Jak wygenerować obraz kodu kreskowego w C#
 
 Metoda `Save` obsługuje konwersję danych kodu kreskowego do pliku obrazu. Możesz wybrać inne formaty (JPEG, BMP, SVG), przekazując inną wartość wyliczeniową `BarCodeImageFormat`. Przykład używa PNG, ponieważ zachowuje jakość bezstratną i jest szeroko wspierany.

@@ -84,7 +84,7 @@ url: /zh/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete
 
 ## 如何解码 PDF417 条码 – 步骤详解
 
-以下章节将逐步演示整个过程。主要关键词出现在标题中以满足 SEO，次要关键词自然嵌入正文。
+以下章节将逐步演示整个过程。
 
 ### 步骤 1：为 Macro PDF417 图像创建 `BarCodeReader`
 

@@ -130,8 +130,6 @@ Les deux images partagent la même largeur (déterminée par la dimension X) et 
 
 ![Deux fichiers PNG de code-barres avec des hauteurs différentes générés par du code C#](barcode-example.png "Exemple de générateur de code-barres montrant les variations de hauteur")
 
-*Le texte alternatif de l'image ci‑dessus contient le mot‑clé principal pour l'accessibilité et le SEO.*
-
 ## Comment générer une image de code-barres en C#
 
 La méthode `Save` gère la conversion des données du code-barres en fichier image. Vous pouvez choisir d'autres formats (JPEG, BMP, SVG) en passant une valeur différente de l'énumération `BarCodeImageFormat`. L'exemple utilise le PNG car il conserve une qualité sans perte et est largement supporté.

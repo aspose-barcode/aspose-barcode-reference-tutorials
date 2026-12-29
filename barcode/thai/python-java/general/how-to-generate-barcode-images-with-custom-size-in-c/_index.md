@@ -154,8 +154,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 ![ตัวอย่างวิธีสร้างบาร์โค้ด](https://example.com/placeholder.png "ตัวอย่างวิธีสร้างบาร์โค้ด")
 
-*ข้อความ alt ของภาพรวมถึงคีย์เวิร์ดหลักเพื่อการเข้าถึงและ SEO.*
-
 ## คำถามทั่วไปและกรณีขอบ
 
 | คำถาม | คำตอบ |

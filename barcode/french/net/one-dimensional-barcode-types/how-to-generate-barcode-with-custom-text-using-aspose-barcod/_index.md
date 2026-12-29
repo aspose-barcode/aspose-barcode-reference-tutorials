@@ -163,8 +163,6 @@ Le programme crée `ExtPDF417Meta.png` dans le répertoire de travail du projet.
 
 ![exemple de sortie de génération de code-barres image PNG montrant un code-barres Macro PDF417](ExtPDF417Meta.png)
 
-*Le texte alternatif de l’image (« how to generate barcode example output PNG image ») renforce le mot‑clé principal pour l’accessibilité et le SEO.*
-
 ## Variantes courantes et cas limites
 
 ### Utiliser un type de code-barres différent

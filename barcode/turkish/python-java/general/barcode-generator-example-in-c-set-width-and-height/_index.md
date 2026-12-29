@@ -126,8 +126,6 @@ Her iki görüntü de aynı genişliği (X‑dimension tarafından belirlenir) p
 
 ![C# kodu ile oluşturulan farklı yüksekliklerde iki barkod PNG dosyası](barcode-example.png "Yükseklik varyasyonlarını gösteren barkod oluşturucu örneği")
 
-*Yukarıdaki görüntü alt metni, erişilebilirlik ve SEO için birincil anahtar kelimeyi içerir.*
-
 ## C#'ta barkod görüntüsü nasıl oluşturulur
 
 `Save` yöntemi, barkod verisini bir görüntü dosyasına dönüştürmeyi yönetir. Farklı bir `BarCodeImageFormat` enum değeri geçirerek diğer formatları (JPEG, BMP, SVG) seçebilirsiniz. Örnek, kayıpsız kaliteyi koruduğu ve yaygın olarak desteklendiği için PNG kullanır.

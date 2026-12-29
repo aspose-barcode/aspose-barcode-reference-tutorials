@@ -132,8 +132,6 @@ Menjalankan program akan membuat `CompactPdf417.png` di direktori yang ditentuka
 
 ![Barcode PDF417 kompak yang dibuat dengan C#](compact-pdf417.png "Contoh barcode PDF417 kompak yang dibuat dengan C#")
 
-*Teks alt di atas berisi kata kunci utama, memenuhi persyaratan SEO dan aksesibilitas.*
-
 ## Contoh lengkap yang dapat dijalankan
 
 Menggabungkan semua bagian, berikut adalah program mandiri yang dapat Anda salin, tempel, dan jalankan:

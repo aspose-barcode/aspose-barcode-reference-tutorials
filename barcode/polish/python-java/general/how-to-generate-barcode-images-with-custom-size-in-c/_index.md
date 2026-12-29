@@ -156,8 +156,6 @@ Każdy obraz będzie wyglądał podobnie do poniższego zastępczego (rzeczywist
 
 ![Przykład generowania kodu kreskowego](https://example.com/placeholder.png "Przykład generowania kodu kreskowego")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla dostępności i SEO.*
-
 ## Częste pytania i przypadki brzegowe
 
 | Pytanie | Odpowiedź |

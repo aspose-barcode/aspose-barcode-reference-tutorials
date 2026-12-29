@@ -154,8 +154,6 @@ Mỗi hình ảnh sẽ trông tương tự như hình placeholder dưới đây 
 
 ![Ví dụ cách tạo mã vạch](https://example.com/placeholder.png "Ví dụ cách tạo mã vạch")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để hỗ trợ truy cập và SEO.*
-
 ## Các câu hỏi thường gặp và trường hợp đặc biệt
 
 | Câu hỏi | Câu trả lời |

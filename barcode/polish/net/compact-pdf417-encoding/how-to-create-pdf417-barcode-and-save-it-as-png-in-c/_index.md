@@ -130,8 +130,6 @@ Uruchomienie programu tworzy `CompactPdf417.png` w określonym katalogu. Obraz w
 
 ![Kompaktowy kod kreskowy PDF417 utworzony w C#](compact-pdf417.png "Przykład kompaktowego kodu kreskowego PDF417 utworzonego w C#")
 
-*Powyższy tekst alternatywny zawiera główne słowo kluczowe, spełniając zarówno wymagania SEO, jak i dostępności.*
-
 ## Pełny, działający przykład
 
 Łącząc wszystkie elementy, oto samodzielny program, który możesz skopiować, wkleić i uruchomić:

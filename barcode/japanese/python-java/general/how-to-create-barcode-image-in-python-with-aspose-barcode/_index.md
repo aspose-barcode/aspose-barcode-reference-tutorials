@@ -143,8 +143,6 @@ Running the script produces `generated_barcodes/DatabarOmni30.png`. The image lo
 
 ![Aspose.BarCode を使用して Python で生成されたバーコード画像のスクリーンショット](https://example.com/og-image.png "Aspose.BarCode によって生成されたバーコード画像")
 
-*The alt text includes the primary keyword, helping both SEO and accessibility.*
-
 ## How to generate barcode python – alternative symbologies
 
 While the example uses **Databar Omni‑directional**, Aspose.BarCode supports dozens of other standards, such as QR Code, Code128, and EAN13. Switching symbology is as simple as changing the `EncodeTypes` enum:

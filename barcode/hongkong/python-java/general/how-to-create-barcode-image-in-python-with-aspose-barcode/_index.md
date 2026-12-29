@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 ![使用 Aspose.BarCode 產生的 Python 條碼圖像螢幕截圖](https://example.com/og-image.png "由 Aspose.BarCode 產生的條碼圖像")
 
-*此 alt 文字包含主要關鍵字，有助於 SEO 與無障礙使用。*
-
 ## 如何產生條碼 python – 替代符號集
 
 雖然本例使用 **Databar Omni‑directional**，Aspose.BarCode 亦支援數十種其他標準，例如 QR Code、Code128 與 EAN13。只要更改 `EncodeTypes` 列舉即可切換符號集：

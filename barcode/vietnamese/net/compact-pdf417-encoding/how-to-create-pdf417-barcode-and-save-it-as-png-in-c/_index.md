@@ -130,8 +130,6 @@ Chạy chương trình sẽ tạo ra tệp `CompactPdf417.png` trong thư mục 
 
 ![Mã vạch PDF417 gọn được tạo bằng C#](compact-pdf417.png "Ví dụ về mã vạch PDF417 gọn được tạo bằng C#")
 
-*Văn bản thay thế (alt text) ở trên chứa từ khóa chính, đáp ứng cả yêu cầu SEO và khả năng truy cập.*
-
 ## Ví dụ đầy đủ, có thể chạy
 
 Kết hợp tất cả các phần lại, dưới đây là một chương trình tự chứa mà bạn có thể sao chép, dán và chạy:

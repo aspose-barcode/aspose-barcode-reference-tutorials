@@ -165,8 +165,6 @@ Program tworzy plik `ExtPDF417Meta.png` w katalogu roboczym projektu. Otwierają
 
 ![przykładowy wynik generowania kodu kreskowego PNG pokazujący kod Macro PDF417](ExtPDF417Meta.png)
 
-*Tekst alternatywny obrazu („przykładowy wynik generowania kodu kreskowego PNG”) wzmacnia główne słowo kluczowe pod kątem dostępności i SEO.*
-
 ## Typowe warianty i przypadki brzegowe
 
 ### Użycie innego typu kodu kreskowego

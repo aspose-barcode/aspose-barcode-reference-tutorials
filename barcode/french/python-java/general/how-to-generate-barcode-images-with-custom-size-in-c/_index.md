@@ -158,8 +158,6 @@ Chaque image ressemblera à l’exemple ci‑dessous (le graphique réel dépend
 
 ![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour l’accessibilité et le SEO.*
-
 ## Questions fréquentes et cas limites
 
 | Question | Réponse |

@@ -127,8 +127,6 @@ Ambas imágenes comparten el mismo ancho (determinado por la X‑dimension) y co
 
 ![Dos archivos PNG de códigos de barras con diferentes alturas generados por código C#](barcode-example.png "Ejemplo de generador de códigos de barras mostrando variaciones de altura")
 
-*El texto alternativo de la imagen anterior contiene la palabra clave principal para accesibilidad y SEO.*
-
 ## Cómo generar una imagen de código de barras en C#
 
 El método `Save` se encarga de la conversión de los datos del código de barras a un archivo de imagen. Puedes elegir otros formatos (JPEG, BMP, SVG) pasando un valor diferente del enum `BarCodeImageFormat`. El ejemplo usa PNG porque preserva calidad sin pérdidas y es ampliamente compatible.

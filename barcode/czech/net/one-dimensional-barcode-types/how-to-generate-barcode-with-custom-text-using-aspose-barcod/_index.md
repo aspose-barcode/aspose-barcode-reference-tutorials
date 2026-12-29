@@ -163,8 +163,6 @@ Program vytvoří soubor `ExtPDF417Meta.png` v pracovním adresáři projektu. O
 
 ![příklad výstupu generování čárového kódu PNG obrázek zobrazující čárový kód Macro PDF417](ExtPDF417Meta.png)
 
-*Alt text obrázku (“příklad výstupu generování čárového kódu PNG obrázek”) posiluje hlavní klíčové slovo pro přístupnost a SEO.*
-
 ## Běžné varianty a okrajové případy
 
 ### Použití jiného typu čárového kódu

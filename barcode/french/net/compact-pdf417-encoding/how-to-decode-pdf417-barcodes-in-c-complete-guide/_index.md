@@ -88,7 +88,7 @@ Aucun SDK supplémentaire ou outil externe n’est requis.
 
 ## Comment décoder les codes-barres PDF417 – étape par étape
 
-Les sections suivantes parcourent chaque partie du processus. Le mot‑clé principal apparaît dans le titre pour répondre au SEO, tandis que les mots‑clés secondaires sont intégrés naturellement dans le texte.
+Les sections suivantes parcourent chaque partie du processus.
 
 ### Étape 1 : Créer un `BarCodeReader` pour une image Macro PDF417
 

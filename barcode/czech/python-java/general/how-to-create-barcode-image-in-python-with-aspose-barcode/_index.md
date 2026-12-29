@@ -145,8 +145,6 @@ Spuštěním skriptu se vytvoří `generated_barcodes/DatabarOmni30.png`. Obráz
 
 ![Snímek obrazovky vygenerovaného obrázku čárového kódu v Pythonu pomocí Aspose.BarCode](https://example.com/og-image.png "Obrázek čárového kódu vygenerovaný pomocí Aspose.BarCode")
 
-*Alt text obsahuje hlavní klíčové slovo, což pomáhá jak SEO, tak přístupnosti.*
-
 ## Jak generovat čárový kód v Pythonu – alternativní symbologie
 
 Zatímco příklad používá **Databar Omni‑directional**, Aspose.BarCode podporuje desítky dalších standardů, jako jsou QR Code, Code128 a EAN13. Přepnutí symbologie je tak jednoduché jako změna výčtu `EncodeTypes`:

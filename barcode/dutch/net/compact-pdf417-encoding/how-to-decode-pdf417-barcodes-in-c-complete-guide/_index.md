@@ -86,7 +86,7 @@ Er zijn geen extra SDK's of externe tools vereist.
 
 ## Hoe PDF417 barcodes te decoderen – stap‑voor‑stap
 
-De volgende secties lopen elk onderdeel van het proces door. Het primaire trefwoord staat in de kop om aan SEO‑vereisten te voldoen, terwijl de secundaire trefwoorden natuurlijk door de tekst zijn verweven.
+De volgende secties lopen elk onderdeel van het proces door.
 
 ### Stap 1: Maak een `BarCodeReader` voor een Macro PDF417‑afbeelding
 

@@ -128,8 +128,6 @@ Cả hai hình ảnh đều có cùng chiều rộng (được xác định bở
 
 ![Hai tệp PNG mã vạch với các chiều cao khác nhau được tạo bằng mã C#](barcode-example.png "Ví dụ tạo mã vạch thể hiện các biến thể chiều cao")
 
-*Văn bản thay thế hình ảnh ở trên chứa từ khóa chính để hỗ trợ truy cập và SEO.*
-
 ## Cách tạo hình ảnh mã vạch trong C#
 
 Phương thức `Save` xử lý việc chuyển đổi dữ liệu mã vạch thành tệp hình ảnh. Bạn có thể chọn các định dạng khác (JPEG, BMP, SVG) bằng cách truyền một giá trị enum `BarCodeImageFormat` khác. Ví dụ này sử dụng PNG vì nó giữ nguyên chất lượng không mất dữ liệu và được hỗ trợ rộng rãi.

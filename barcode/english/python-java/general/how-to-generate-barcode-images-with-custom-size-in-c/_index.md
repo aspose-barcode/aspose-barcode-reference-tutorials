@@ -154,8 +154,6 @@ Each image will look similar to the placeholder below (the actual graphic depend
 
 ![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
 
-*The image alt text includes the primary keyword for accessibility and SEO.*
-
 ## Common questions and edge cases
 
 | Question | Answer |

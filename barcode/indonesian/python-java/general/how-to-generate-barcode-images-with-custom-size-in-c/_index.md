@@ -154,8 +154,6 @@ Setiap gambar akan terlihat mirip dengan placeholder di bawah (grafik sebenarnya
 
 ![Cara menghasilkan barcode contoh](https://example.com/placeholder.png "Cara menghasilkan barcode contoh")
 
-*Teks alt gambar mencakup kata kunci utama untuk aksesibilitas dan SEO.*
-
 ## Pertanyaan umum dan kasus tepi
 
 | Pertanyaan | Jawaban |

@@ -88,7 +88,7 @@ Než začnete, ujistěte se, že máte:
 
 ## Jak dekódovat PDF417 čárové kódy – krok za krokem
 
-Následující sekce vás provede každou částí procesu. Hlavní klíčové slovo se objevuje v nadpisu pro SEO, zatímco sekundární klíčová slova jsou přirozeně zapracována do textu.
+Následující sekce vás provede každou částí procesu.
 
 ### Krok 1: Vytvořit `BarCodeReader` pro obrázek s Macro PDF417
 

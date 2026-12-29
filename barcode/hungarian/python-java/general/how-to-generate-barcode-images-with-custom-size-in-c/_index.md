@@ -154,8 +154,6 @@ Minden kép hasonló lesz az alábbi helyőrzőhöz (a tényleges grafika a mega
 
 ![Hogyan generáljunk vonalkód példát](https://example.com/placeholder.png "Hogyan generáljunk vonalkód példát")
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a hozzáférhetőség és SEO érdekében.*
-
 ## Gyakori kérdések és szélhelyzetek
 
 | Kérdés | Válasz |

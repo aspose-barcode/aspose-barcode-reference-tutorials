@@ -145,8 +145,6 @@ Menjalankan skrip menghasilkan `generated_barcodes/DatabarOmni30.png`. Gambar te
 
 ![Tangkapan layar gambar barcode yang dihasilkan dengan Python menggunakan Aspose.BarCode](https://example.com/og-image.png "Gambar barcode yang dihasilkan oleh Aspose.BarCode")
 
-*Teks alt mencakup kata kunci utama, membantu SEO dan aksesibilitas.*
-
 ## Cara menghasilkan barcode python – simbol alternatif
 
 Meskipun contoh menggunakan **Databar Omni‑directional**, Aspose.BarCode mendukung puluhan standar lain, seperti QR Code, Code128, dan EAN13. Mengganti simbol semudah mengubah enum `EncodeTypes`:

@@ -160,8 +160,6 @@ Chương trình tạo file `ExtPDF417Meta.png` trong thư mục làm việc củ
 
 ![ví dụ tạo mã vạch đầu ra PNG hiển thị mã vạch Macro PDF417](ExtPDF417Meta.png)
 
-*Văn bản thay thế của hình ảnh (“ví dụ tạo mã vạch đầu ra PNG”) củng cố từ khóa chính cho khả năng truy cập và SEO.*
-
 ## Các biến thể phổ biến và trường hợp đặc biệt
 
 ### Sử dụng loại mã vạch khác

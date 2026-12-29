@@ -127,8 +127,6 @@ Kedua gambar memiliki lebar yang sama (ditentukan oleh X‑dimension) dan mengko
 
 ![Dua file PNG barcode dengan tinggi berbeda yang dihasilkan oleh kode C#](barcode-example.png "Contoh generator barcode yang menunjukkan variasi tinggi")
 
-*Teks alt gambar di atas berisi kata kunci utama untuk aksesibilitas dan SEO.*
-
 ## Cara menghasilkan gambar barcode dalam C#
 
 Metode `Save` menangani konversi dari data barcode ke file gambar. Anda dapat memilih format lain (JPEG, BMP, SVG) dengan memberikan nilai enum `BarCodeImageFormat` yang berbeda. Contoh ini menggunakan PNG karena mempertahankan kualitas lossless dan didukung secara luas.

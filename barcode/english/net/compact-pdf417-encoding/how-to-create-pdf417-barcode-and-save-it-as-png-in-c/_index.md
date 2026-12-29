@@ -132,8 +132,6 @@ Running the program creates `CompactPdf417.png` in the specified directory. The 
 
 ![Compact PDF417 barcode created with C#](compact-pdf417.png "Example of a compact PDF417 barcode created with C#")
 
-*The alt text above contains the primary keyword, satisfying both SEO and accessibility requirements.*
-
 ## Full, runnable example
 
 Putting all pieces together, here is a self‑contained program you can copy, paste, and run:
