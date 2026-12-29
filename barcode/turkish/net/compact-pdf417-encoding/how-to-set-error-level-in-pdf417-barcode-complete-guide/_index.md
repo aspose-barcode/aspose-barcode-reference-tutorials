@@ -54,10 +54,6 @@ title: PDF417 Barkodunda Hata Seviyesini Nasıl Ayarlarsınız – Tam Rehber
 url: /tr/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 Barkodunda Hata Seviyesini Ayarlama – Tam Kılavuz
 
 PDF417 barkod oluştururken **hata ayarlamanın** nasıl olduğunu hiç merak ettiniz mi? Yalnız değilsiniz—çoğu geliştirici, zorlu ortamlarda tarama için daha dayanıklı bir barkoda ihtiyaç duyduklarında bu soruna takılıyor. İyi haber? Hata‑düzeltme seviyesini ayarlamak Aspose.BarCode ile çok kolay ve ayrıca **PDF417 nasıl oluşturulur** konusunda kendi özel metninizle öğrenebileceksiniz.
@@ -180,8 +176,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

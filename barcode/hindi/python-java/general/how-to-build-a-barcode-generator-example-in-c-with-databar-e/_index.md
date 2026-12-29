@@ -31,10 +31,6 @@ title: C# में DataBar Expanded Stacked के साथ बारकोड
 url: /hi/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर उदाहरण – C# में DataBar Expanded Stacked बारकोड बनाएं
 
 यदि आपको एक **बारकोड जेनरेटर उदाहरण** चाहिए जो .NET प्रोजेक्ट में काम करे, तो यह गाइड आपको Aspose.BarCode लाइब्रेरी का उपयोग करके C# में बारकोड जेनरेट करने का पूरा तरीका दिखाता है। आप देखेंगे कि कैसे DataBar Expanded Stacked बारकोड को कॉलम‑आधारित लेआउट और रो‑आधारित लेआउट दोनों के लिए कॉन्फ़िगर किया जाता है, और आपको तैयार‑चलाने‑योग्य कोड मिलेगा जो PNG इमेज बनाता है।
@@ -222,8 +218,3 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

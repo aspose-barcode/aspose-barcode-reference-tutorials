@@ -84,10 +84,6 @@ url: /id/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan mode kinerja tinggi untuk membaca kode batang dengan cepat di Java
 
 Dalam aplikasi Java modern, **aktifkan mode kinerja tinggi** ketika Anda perlu membaca kode batang dengan cepat dan andal, terutama pada stasiun pemindaian berkapasitas tinggi atau saat memproses batch gambar besar. Aspose.BarCode untuk Java menyediakan **pembaca kode batang kinerja tinggi** yang memungkinkan Anda beralih ke konfigurasi yang dioptimalkan, menyesuaikan pengaturan kualitas, dan menjaga akurasi pengenalan pada puncaknya. Panduan ini akan membawa Anda melalui langkah‑langkah tepat, menjelaskan mengapa peningkatan kecepatan penting, dan menunjukkan cara mengatasi masalah deteksi umum.
@@ -217,10 +213,3 @@ A: Kunjungi [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) resmi 
 - [Baca Kode Batang dari Gambar – Menguasai Ekstraksi Wilayah Kode Batang di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Mendapatkan Kualitas Pengenalan Kode Batang dalam Persen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Buat Kode Batang Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

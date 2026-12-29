@@ -53,10 +53,6 @@ title: Postai vonalkód generálása C#-ban – Teljes útmutató a Planet Barco
 url: /hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód generálása C#‑ban – Teljes útmutató a Planet vonalkóddal
 
 Valaha is szükséged volt **postai vonalkód** generálására egy .NET projektben, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor levelezési megoldásokat épít, különösen, ha a postai szolgáltató egy adott **Planet** szimbólumot követel.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód Aspose‑szal](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Vonalkód kép generálása – Code 93 Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

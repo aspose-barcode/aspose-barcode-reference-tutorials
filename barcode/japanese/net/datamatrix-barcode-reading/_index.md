@@ -48,10 +48,6 @@ url: /ja/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix バーコードの読み取り方法
 
 If you need to **how to read datamatrix** efficiently in a .NET environment, this guide gives you a step‑by‑step walkthrough of reading, configuring structured append, and generating DataMatrix barcodes with Aspose.BarCode for .NET. You’ll see why the library is a top choice, what you must prepare beforehand, and where to find the most useful code snippets.
@@ -132,10 +128,3 @@ A: はい。`ReadMultipleBarcodes` を `true` に設定した `BarcodeReader` �
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix アペンドを読む方法](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Aspose.BarCode for .NET (C#) で ASCII モードの DataMatrix バーコードを生成する](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

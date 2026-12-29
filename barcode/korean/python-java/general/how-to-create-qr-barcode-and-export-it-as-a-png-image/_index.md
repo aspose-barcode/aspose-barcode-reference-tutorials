@@ -54,10 +54,6 @@ title: QR 바코드를 생성하고 PNG 이미지로 내보내는 방법
 url: /ko/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR 바코드 생성 및 PNG 이미지로 내보내는 방법
 
 .NET 애플리케이션에서 **QR 바코드 생성**이 필요하다면, 이 가이드는 **QR 코드 생성 방법**, **Micro QR** 버전 구성, 그리고 보고서, 모바일 앱 또는 인쇄물에 사용할 수 있는 **QR 이미지** 파일을 만드는 방법을 정확히 보여줍니다. 이 솔루션은 최신 Aspose.BarCode for .NET (v23.9)와 함께 동작하며 C# 코드 몇 줄만 필요합니다.
@@ -234,8 +230,3 @@ QR barcode saved to QRVersionM4.png
 - [Aspose.Barcode로 바코드 이미지 생성 – 단계별 가이드](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [C#에서 Aspose.BarCode를 사용해 바코드 이미지 생성 및 PNG 형식 저장](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [C#에서 마이크로 PDF417 바코드 생성 및 PNG 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

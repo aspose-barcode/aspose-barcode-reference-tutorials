@@ -76,10 +76,6 @@ url: /el/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode ετικέτας προϊόντος με περίγραμμα ITF-14 σε .NET
 
 Σε αυτό το tutorial θα μάθετε πώς να **δημιουργήσετε barcode ετικέτας προϊόντος** προσαρμόζοντας το περίγραμμα ενός barcode ITF‑14 χρησιμοποιώντας το Aspose.BarCode για .NET. Θα περάσουμε από τον ορισμό του τύπου περιγράμματος, τη ρύθμιση του πάχους του και την αποθήκευση του αποτελέσματος ως εικόνα PNG υψηλής ποιότητας—ιδανική για ετικέτες προϊόντων, ετικέτες αποστολής ή οποιαδήποτε ροή εργασίας διαχείρισης αποθεμάτων.
@@ -208,11 +204,3 @@ gen.Save($"{path}ITF14BorderSize15Pixels.png", BarCodeImageFormat.Png);
 - [Πώς να δημιουργήσετε ITF-14 Barcode .NET – Πλήρη μαθήματα Aspose.BarCode](/barcode/net/)
 - [Πώς να δημιουργήσετε ζώνη ησυχίας Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Δημιουργία PNG Barcode με Aspose.BarCode για .NET: Μονοδιάστατες γεμιστές μπάρες](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

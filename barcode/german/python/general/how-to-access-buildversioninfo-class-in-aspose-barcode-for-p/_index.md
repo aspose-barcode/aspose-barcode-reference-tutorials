@@ -72,10 +72,6 @@ title: Wie greift man auf die BuildVersionInfo‑Klasse in Aspose.Barcode für P
 url: /de/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So greifen Sie auf die BuildVersionInfo‑Klasse in Aspose.Barcode für Python zu
 
 Wenn Sie die **BuildVersionInfo‑Klasse** im Aspose.Barcode Python‑SDK benötigen, zeigt Ihnen diese Anleitung eine vollständige, sofort ausführbare Lösung. Der genaue Produktname, Versionsnummern und das Veröffentlichungsdatum helfen Ihnen zu prüfen, dass die richtige Bibliotheks‑Build eingesetzt wird – das ist für Fehlersuche und Compliance unerlässlich.
@@ -247,8 +243,3 @@ All diese Themen bauen auf der Fähigkeit auf, **Bibliotheks‑Versionen abzuruf
 Sie wissen nun, wie Sie die **BuildVersionInfo‑Klasse** im Aspose.Barcode Python‑SDK nutzen, um Produktnamen, Haupt‑/Nebenversion und Veröffentlichungsdatum abzurufen und gängige Randfälle zu behandeln. Das Einbinden dieser Metadaten in Logs oder UI‑Komponenten gibt Ihnen die Sicherheit, dass die korrekte SDK‑Build verwendet wird – ein entscheidender Faktor für Debugging, Compliance und automatisierte Tests.
 
 Passen Sie das Beispiel gern an Ihre eigenen CI‑Pipelines an, fügen Sie ausgefeiltere Versionsprüfungen hinzu oder kombinieren Sie die Ausgabe mit anderen Aspose.Barcode‑Funktionen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

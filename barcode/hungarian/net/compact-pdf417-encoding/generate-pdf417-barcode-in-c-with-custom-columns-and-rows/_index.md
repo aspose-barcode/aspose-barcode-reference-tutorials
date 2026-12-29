@@ -47,10 +47,6 @@ title: PDF417 vonalkód generálása C#-ban egyedi oszlopokkal és sorokkal
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf417 vonalkód generálása C#-ban – teljes programozási útmutató
 
 Ha **pdf417 vonalkódot** kell generálnia egy .NET alkalmazásban, ez az útmutató megmutatja, hogyan teheti ezt néhány kódsorral. Egy gyakorlati példát láthat, amely beállítja az oszlopok és sorok számát, majd PNG képként menti az eredményt. Ugyanaz a megközelítés bármilyen kódolni kívánt szövegre alkalmazható, így számlákhoz, jegyekhez vagy személyi igazolványokhoz is adaptálható.
@@ -219,8 +215,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hogyan mentsünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Hogyan generáljunk PDF417 vonalkódot – teljes programozási útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

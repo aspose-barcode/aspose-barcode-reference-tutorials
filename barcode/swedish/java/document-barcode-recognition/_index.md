@@ -15,10 +15,6 @@ url: /sv/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser streckkoder i dokument med Aspose.BarCode – Mästarkunskaper i Java-igenkänning
 
 Är du redo att lyfta dina Java‑applikationer till nya höjder? I den här omfattande guiden **kommer du att lära dig hur man läser streckkoder** från en mängd olika dokumentformat med Aspose.BarCode. Oavsett om du är en erfaren utvecklare eller precis har börjat, ger dessa handledningar dig förtroendet att integrera streckkoddetektering i Java, öka dataextraktion och effektivisera dokumentarbetsflöden.
@@ -89,10 +85,3 @@ A: Verifiera att streckkodssymbologin stöds och att bildens upplösning uppfyll
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

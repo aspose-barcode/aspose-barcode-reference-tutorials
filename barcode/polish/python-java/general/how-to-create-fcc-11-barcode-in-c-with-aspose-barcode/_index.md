@@ -54,10 +54,6 @@ title: Jak utworzyć kod kreskowy FCC 11 w C# przy użyciu Aspose.BarCode
 url: /pl/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy FCC 11 w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **utworzyć kod kreskowy FCC 11** w aplikacji .NET, ten przewodnik pokaże Ci dokładny wymagany kod. Zobaczysz, jak skonfigurować wymiary kodu kreskowego, wybrać odpowiednią tabelę kodowania i zapisać wynik jako plik PNG.
@@ -221,8 +217,6 @@ Te praktyczne wskazówki pochodzą z rzeczywistych wdrożeń rozwiązań kodów 
 
 Poniżej znajduje się samodzielny program, który możesz skopiować do nowego projektu konsolowego (`dotnet new console`) i uruchomić bez modyfikacji.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -230,8 +224,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy java – kod kreskowy Australia Post z Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Utwórz jednowymiarowy Databar GS1 Encoding z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

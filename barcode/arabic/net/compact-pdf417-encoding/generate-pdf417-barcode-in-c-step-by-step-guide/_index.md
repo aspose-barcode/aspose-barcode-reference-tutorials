@@ -35,10 +35,6 @@ title: إنشاء باركود PDF417 في C# – دليل خطوة بخطوة
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود PDF417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في تطبيق .NET، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى برنامجًا كاملاً قابلاً للتنفيذ يُنشئ باركود PDF417 مضغوط، يخصص حجمه، ويحفظ الصورة كملف PNG.
@@ -218,8 +214,3 @@ Barcode saved to C:\Barcodes\CompactPdf417.png
 - [كيفية إنشاء باركود PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

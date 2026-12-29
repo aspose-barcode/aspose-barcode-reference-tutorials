@@ -52,10 +52,6 @@ title: Παράδειγμα γεννήτριας barcode – δημιουργή�
 url: /el/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα δημιουργού barcode – δημιουργία κωδικών Planet και RM4SCC με προσαρμοσμένο ύψος
 
 Αν ψάχνετε για ένα **barcode generator example**, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε **πώς να δημιουργήσετε εικόνες planet barcode**, θα μάθετε **πώς να ορίσετε το ύψος του barcode** και θα κατανοήσετε τις μικρές διαφορές μεταξύ αυτόματης και χειροκίνητης προσαρμογής μεγέθους.
@@ -231,8 +227,3 @@ if __name__ == "__main__":
 - [Πώς να αποθηκεύσετε PNG από ένα παράδειγμα δημιουργού barcode σε Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Πώς να δημιουργήσετε PNG κωδικού Planet με Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για να δημιουργήσετε κωδικό Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

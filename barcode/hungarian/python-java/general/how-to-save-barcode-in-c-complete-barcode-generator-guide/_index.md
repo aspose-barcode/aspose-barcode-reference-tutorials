@@ -69,10 +69,6 @@ title: Hogyan menthetünk vonalkódot C#-ban – teljes vonalkód-generátor út
 url: /hu/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot C#-ban – teljes vonalkód generátor útmutató
 
 A vonalkód képek mentése C#-ban gyakori követelmény, amikor postai vonalkódokat kell beágyazni számlákba, szállítási címkékbe vagy készletcímkékbe. Ez az útmutató végigvezet egy gyakorlati **c# barcode generator** munkafolyamaton, a Planet vonalkód létrehozásától a kitöltött és üres sávok PNG fájlok exportálásáig.
@@ -256,8 +252,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a PNG-t DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hogyan generáljon DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hogyan generáljon vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

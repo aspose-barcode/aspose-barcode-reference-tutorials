@@ -47,10 +47,6 @@ title: Vytvořit PDF417 čárový kód v C# s vlastními sloupci a řádky
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření pdf417 čárového kódu v C# – kompletní programovací průvodce
 
 Pokud potřebujete **vytvořit pdf417 čárový kód** v .NET aplikaci, tento průvodce vám ukáže, jak na to pomocí několika řádků kódu. Uvidíte praktický příklad, který nastavuje počet sloupců a řádků a poté výsledek uloží jako PNG obrázek. Stejný přístup funguje pro jakýkoli text, který chcete zakódovat, takže jej můžete přizpůsobit fakturám, vstupenkám nebo ID kartám.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárový kód v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Jak uložit čárový kód v C# – generovat PDF417 čárové kódy](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Jak generovat PDF417 čárový kód – kompletní programovací průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

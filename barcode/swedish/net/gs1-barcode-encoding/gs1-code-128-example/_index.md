@@ -85,10 +85,6 @@ url: /sv/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar code 128 streckkod med GS1 med Aspose.BarCode
 
 I den här handledningen kommer du att lära dig hur du **skapar code 128 streckkod** som följer GS1‑standarden med hjälp av Aspose.BarCode‑biblioteket för .NET. Oavsett om du behöver en streckkod för lager, frakt eller kassa, guidar den dig genom varje steg—från att sätta upp utvecklingsmiljön till att spara den slutliga bilden—så att du kan börja generera pålitliga streckkoder på några minuter.
@@ -203,11 +199,3 @@ A: Aspose erbjuder eviga, prenumerations‑ och molnbaserade licensmodeller. En 
 
 - [Hur man skapar ITF-14 streckkod .NET – Omfattande Aspose.BarCode-handledningar](/barcode/net/)
 - [Generera endimensionella Databar 2D streckkoder med Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,12 +14,7 @@ url: /cs/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst čárové kódy v konkrétním pořadí pomocí Javy
-
 
 ## Úvod
 
@@ -163,10 +158,3 @@ Navštivte fórum podpory [zde](https://forum.aspose.com/c/barcode/13).
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode 24.10 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

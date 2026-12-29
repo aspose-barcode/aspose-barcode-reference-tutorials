@@ -56,10 +56,6 @@ title: Hogyan használjunk C#‑os vonalkódgenerátort a Planet és RM4SCC vona
 url: /hu/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk C#-os vonalkódgenerátort Planet és RM4SCC vonalkódokhoz
 
 Ha **barcode generator C#**‑re van szükséged, amely lehetővé teszi a Planet vonalkód képek generálását és a pontos vonalmagasság szabályozását, ez a bemutató pontosan megmutatja, hogyan teheted ezt. Látni fogod az automatikus méretezést és a rögzített magasságú technikákat, valamint az egyes beállítások mögötti indoklást.
@@ -239,8 +235,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#-ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator példa C#-ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Hogyan mentsünk vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

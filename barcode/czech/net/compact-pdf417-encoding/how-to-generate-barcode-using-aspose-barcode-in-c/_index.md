@@ -64,10 +64,6 @@ title: Jak generovat čárový kód pomocí Aspose.Barcode v C#
 url: /cs/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód pomocí Aspose.Barcode v C#
 
 Pokud potřebujete **jak generovat čárový kód** pro desktopovou nebo webovou aplikaci, Aspose.Barcode poskytuje jednoduché API. Tento tutoriál vám přesně ukáže, jak vygenerovat čárový kód MicroPdf417, přizpůsobit jeho rozměry a uložit výsledek jako soubor PNG. Také uvidíte, jak **vytvořit čárový kód pomocí Aspose** pro jiné formáty, aniž byste opustili IDE.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

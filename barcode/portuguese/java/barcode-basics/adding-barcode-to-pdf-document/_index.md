@@ -54,10 +54,6 @@ url: /pt/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar código de barras java – adicionar código de barras ao PDF usando Aspose
 
 ## Introdução
@@ -193,10 +189,3 @@ Agora você sabe **como gerar código de barras Java** e incorporá‑lo a docum
 - [Adicionar código de barras ao PDF – Conceitos básicos de código de barras](/barcode/java/barcode-basics/)
 - [Como gerar imagem de código de barras em Java com Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Gerar código de barras Java: salvar em streams com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

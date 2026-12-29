@@ -50,10 +50,6 @@ title: Hogyan generáljunk DataMatrix vonalkódot Pythonban az Aspose.BarCode se
 url: /hu/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk DataMatrix vonalkódot Pythonban az Aspose.BarCode segítségével
 
 Ha **DataMatrix vonalkódot** szeretnél **generálni Pythonban**, miközben **orosz szöveget** kódolsz, ez az útmutató pontos lépéseket mutat. Megmutatjuk a teljes, futtatható példát, amely egy kiterjesztett kódszöveget épít, beállítja a vonalkódot, és egyetlen szkriptben elmenti a képet.
@@ -241,8 +237,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

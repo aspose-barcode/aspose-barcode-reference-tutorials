@@ -45,10 +45,6 @@ title: Cách tạo mã vạch bưu chính trong C# bằng Aspose.BarCode
 url: /vi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# với Aspose.BarCode
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho các ứng dụng gửi thư, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch bằng thư viện Aspose.BarCode. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, tạo cả mã vạch Planet (chiều cao được tính tự động) và mã vạch RM4SCC với chiều cao thanh được chỉ định rõ ràng.
@@ -196,17 +192,10 @@ Các bước tiếp theo bạn có thể khám phá:
 
 Hãy thoải mái thử nghiệm các ký hiệu khác (ví dụ, `EncodeTypes.Postnet`) và chia sẻ kết quả của bạn với cộng đồng. Chúc lập trình vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

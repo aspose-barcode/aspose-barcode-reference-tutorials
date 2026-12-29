@@ -65,10 +65,6 @@ title: 如何在 C# 中保存条形码——完整的条形码生成器指南
 url: /zh/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存条形码 – 完整条形码生成器指南
 
 在 C# 中保存条形码图像是一个常见需求，当您需要将邮政条形码嵌入发票、运单或库存标签时。本指南将带您完成实用的 **c# barcode generator** 工作流，从创建 Planet 条形码到导出填充条和空条的 PNG 文件。
@@ -254,8 +250,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [使用 Aspose.BarCode 将 DataMatrix C40 保存为 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [生成条形码 – Code 39 配置 使用 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

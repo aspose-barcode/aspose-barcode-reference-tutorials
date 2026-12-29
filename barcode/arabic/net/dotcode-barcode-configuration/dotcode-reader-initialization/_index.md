@@ -64,10 +64,6 @@ url: /ar/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء DotCode باستخدام Aspose.BarCode لـ .NET
 
 ## مقدمة
@@ -188,10 +184,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DotCode, "Aspose"
 - [كيفية إنشاء باركود DotCode – دليل التكوين](/barcode/net/dotcode-barcode-configuration/)
 - [إنشاء باركود DotCode .NET (الوضع التلقائي) باستخدام Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [كيفية قراءة باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

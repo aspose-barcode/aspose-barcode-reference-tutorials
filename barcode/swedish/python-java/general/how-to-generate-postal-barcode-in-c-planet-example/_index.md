@@ -52,10 +52,6 @@ title: Hur man genererar poststreckkod i C# – planetexempel
 url: /sv/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar poststreckkod i C# – planetexempel
 
 Om du behöver generera poststreckkod i C# guidar den här guiden dig genom en komplett lösning. Du får se ett praktiskt planet‑streckkodsexempel som kodar en numerisk sträng, låter dig ställa in streckkodens bredd och sparar både fyllda och tomma stapelbilder.
@@ -237,8 +233,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Hur man ställer in bredd och genererar en Planet‑streckkod i C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Skapa poststreckkod i C# – fullständigt generatorexempel](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /vi/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo code128 barcode java: Đặt Đơn vị Kích thước cho Hình ảnh Mã vạch
 
 ## Giới thiệu
@@ -207,15 +203,8 @@ A: Thư viện hỗ trợ hàng chục ký hiệu, bao gồm CODE_128, QR_CODE, 
 **Kiểm tra với:** Aspose.BarCode for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Mã vạch Java – Đặt Độ phân giải Hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Cách tạo nhãn mã vạch nhỏ trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Kích thước Mã vạch Tùy chỉnh Java - Cấu hình Kích thước Chính xác với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

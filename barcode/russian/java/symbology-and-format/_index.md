@@ -16,10 +16,6 @@ url: /ru/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание QR-кода Java – Символика и Формат
 
 ## Введение
@@ -119,10 +115,3 @@ weight: 26
 **Последнее обновление:** 2026-04-29  
 **Тестировано с:** Aspose.BarCode for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

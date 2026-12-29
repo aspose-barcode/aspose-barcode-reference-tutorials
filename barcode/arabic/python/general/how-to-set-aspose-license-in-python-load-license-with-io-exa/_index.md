@@ -49,10 +49,6 @@ title: كيفية تعيين ترخيص Aspose في بايثون – تحميل 
 url: /ar/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين ترخيص Aspose في بايثون – مثال تحميل الترخيص باستخدام io
 
 إذا كنت بحاجة إلى **كيفية تعيين ترخيص Aspose** لمكتبة Aspose.BarCode في بايثون، فإن هذا الدليل يزودك بحل جاهز للتنفيذ. ستتعرف على كيفية تعيين ترخيص Aspose و**تحميل الترخيص باستخدام io** عندما يكون ملف الترخيص مدمجًا، أو مُحمَّلًا، أو مُزوَّدًا كدفق.
@@ -209,8 +205,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

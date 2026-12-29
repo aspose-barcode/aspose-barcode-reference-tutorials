@@ -70,10 +70,6 @@ title: Cara Membuat Tutorial Generator Barcode dalam C# yang Menghasilkan Barcod
 url: /id/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Tutorial Generator Barcode di C# yang Membuat Barcode PDF417 Kompak
 
 Jika Anda mencari **tutorial generator barcode** yang menjelaskan setiap baris kode, Anda berada di tempat yang tepat. Panduan ini menunjukkan cara **menghasilkan gambar barcode PDF417**, **membuat file barcode kompak**, dan mendemonstrasikan praktik terbaik untuk skenario **c# generate pdf417**.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Cara Menghasilkan Barcode PDF417 di C# dengan Dimensi Khusus](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Menghasilkan Barcode PDF417 dengan Pengaturan Kompak di C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

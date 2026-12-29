@@ -33,10 +33,6 @@ title: Vonalkód generátor C# – vonalkód kép generálása
 url: /hu/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – vonalkód kép generálása
 
 Ha szükséged van egy barcode generator C#-ra, amely képes DataBar Expanded Stacked vonalkód képet generálni, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan konfigurálhatod az oszlop- és sorbeállításokat, mentheted az eredményt PNG-ként, és hogyan adaptálhatod a kódot más szimbólumokra.
@@ -213,8 +209,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Vonalkód kép generálása – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

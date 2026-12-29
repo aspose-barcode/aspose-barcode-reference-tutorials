@@ -9,10 +9,6 @@ url: /cs/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu EAN-13 s doplňkovými údaji – Aspose.BarCode pro .NET
 
 V tomto praktickém tutoriálu **vytvoříte čárový kód EAN-13**, který obsahuje doplňkové údaje EAN‑2 nebo EAN‑5, a uvidíte, jak **generovat PNG soubory čárových kódů** pomocí několika řádků C#. Ať už budujete systém pokladny v maloobchodě, logistickou aplikaci nebo jednoduchý nástroj pro inventuru, možnost přidat doplňkové informace činí vaše čárové kódy mnohem užitečnějšími.
@@ -148,10 +144,3 @@ Pro podrobnější průzkum si prohlédněte kompletní referenční příručku
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

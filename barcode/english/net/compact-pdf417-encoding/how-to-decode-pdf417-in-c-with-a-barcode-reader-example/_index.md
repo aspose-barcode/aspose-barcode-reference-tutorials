@@ -32,10 +32,6 @@ title: How to decode PDF417 in C# with a barcode reader example
 url: /net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to decode PDF417 in C# with a barcode reader example
 
 If you need to decode PDF417 in C#, this guide shows you exactly how to decode PDF417 from an image file. You’ll learn to read barcodes from image, access the extended Macro PDF417 fields, and integrate the solution into any .NET project.
@@ -223,17 +219,10 @@ In this tutorial you learned how to decode PDF417 in C# by reading barcodes from
 
 Next, explore related topics such as **reading QR codes**, **batch barcode processing**, and **generating PDF417 barcodes** to broaden your document‑automation toolkit. Feel free to experiment with different image sources, integrate the code into ASP.NET services, or extend it to store the extracted metadata in a database. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Read barcode from image – C# barcode reader example](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 如何在 Python 中設定 Aspose 授權 – 使用 io 載入授權範例
 url: /zh-hant/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中設定 Aspose 授權 – 使用 io 載入授權範例
 
 如果你需要 **how to set Aspose license**（設定 Aspose 授權）於 Python 的 Aspose.BarCode 函式庫，本教學提供即用的解決方案。你將會看到如何設定 Aspose 授權以及 **load license with io**（使用 io 載入授權），當授權檔案是嵌入的、下載的或以串流方式提供時。
@@ -207,8 +203,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 - [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [如何在 Aspose.BarCode for Python.NET 中套用授權](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [如何在 Python 中使用 Aspose.BarCode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch b
 url: /vi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh Mã Vạch Planet trong C# – Cách Tạo Mã Vạch Bưu Chính
 
 Bạn đã bao giờ cần **tạo hình ảnh mã vạch planet** trong một dự án .NET nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn **cách tạo mã vạch bưu chính** bằng cách sử dụng Aspose.BarCode, và sau đó chỉ ra **cách lưu hình ảnh mã vạch** vào đĩa dưới dạng tệp PNG.  
@@ -279,8 +275,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Tạo hình ảnh mã vạch – Code 93 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

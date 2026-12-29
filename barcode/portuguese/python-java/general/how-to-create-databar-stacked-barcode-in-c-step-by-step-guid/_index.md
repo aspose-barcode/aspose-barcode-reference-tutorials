@@ -37,10 +37,6 @@ title: Como criar código de barras databar empilhado em C# – guia passo a pas
 url: /pt/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar código de barras databar empilhado em C# – guia passo a passo
 
 Se você precisar **criar código de barras databar empilhado** em uma aplicação .NET, este guia mostra exatamente como fazer. Você verá como configurar a X‑dimension, alterar a proporção e salvar o código de barras como arquivos PNG.
@@ -214,8 +210,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar imagens PNG de databar com C# e Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Como definir colunas para um código de barras Databar Expanded Stacked – guia completo em C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Código de barras databar stacked omnidirectional em C# – Guia completo](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

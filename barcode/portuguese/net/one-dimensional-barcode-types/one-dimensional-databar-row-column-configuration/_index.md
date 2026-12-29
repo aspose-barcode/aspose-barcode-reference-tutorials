@@ -10,10 +10,6 @@ url: /pt/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar Databar barcode .NET – Configuração de Linhas e Colunas
 
 Nos ambientes de varejo e logística de hoje, que se movem rapidamente, você frequentemente precisa **gerar Databar barcode .NET** imagens que se ajustem a restrições de layout específicas, como um número definido de linhas ou colunas. Seja construindo um sistema de gerenciamento de inventário com geração de código de barras ou uma aplicação ponto‑de‑venda, o Aspose.BarCode for .NET fornece um **exemplo de barcode generator C#** simples para atender a essas necessidades.
@@ -158,10 +154,3 @@ Explore a documentação completa [aqui](https://reference.aspose.com/barcode/ne
 **Última atualização:** 2026-02-28  
 **Testado com:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Δημιουργία κώδικα PDF417 με το Aspose – Πλήρη�
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Barcode PDF417 με Aspose – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε barcode PDF417** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα διαχειριστεί τα macro metadata χωρίς προβλήματα; Δεν είστε μόνοι. Σε αυτό το tutorial θα σας δείξουμε **πώς να δημιουργήσετε PDF417 barcode** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode, να ορίσετε όλα τα macro πεδία και να αποθηκεύσετε το αποτέλεσμα ως PNG—όλα σε λίγες γραμμές C#.
@@ -227,8 +223,3 @@ class Program
 - [Πώς να Δημιουργήσετε Barcode – Συμπαγές PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε κώδικα γραμμωτού – Συμπαγές PDF417 με Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να χρησιμοποιήσετε Aspose.BarCode για δημιουργία συμπαγούς PDF417 barcode](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

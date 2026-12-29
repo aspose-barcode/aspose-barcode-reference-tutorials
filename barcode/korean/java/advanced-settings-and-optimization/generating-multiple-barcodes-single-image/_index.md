@@ -55,10 +55,6 @@ url: /ko/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR 코드 java 만들기 – 하나의 이미지에 여러 바코드 생성
 
 ## 소개
@@ -241,10 +237,3 @@ A: `offset` 및 캔버스 크기 계산이 모든 바코드 높이를 올바르�
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

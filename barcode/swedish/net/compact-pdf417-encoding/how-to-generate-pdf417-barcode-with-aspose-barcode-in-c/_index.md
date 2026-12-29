@@ -53,10 +53,6 @@ title: Hur man genererar PDF417-streckkod med Aspose.BarCode i C#
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417 streckkod med Aspose.BarCode i C#
 
 Om du behöver **generera PDF417 streckkod** i en .NET-applikation, visar den här guiden en komplett, färdig‑att‑köra lösning. Du kommer att se hur Aspose.BarCode gör processen enkel samtidigt som du får fin‑granulär kontroll över **compact PDF417**, **barcode XDimension**, och **PDF417 columns**.
@@ -245,7 +241,6 @@ Typiska fel inkluderar otillräckliga skrivbehörigheter eller ett bildformat so
 - **barcode XDimension** – Styr den visuella vikten på varje stapel. För liten gör streckkoden oläslig; för stor slösar utrymme.
 - **PDF417 columns** – Färre kolumner ger en smalare streckkod men ökar antalet rader
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -253,8 +248,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417 streckkod med Aspose – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Generera PDF417 streckkod med kompakta inställningar i C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
 - [Hur man sparar streckkod och genererar PDF417 med Aspose i C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak uložit čárový kód v C# – Generovat PDF417 čárové kódy
 url: /cs/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód v C# – Generování PDF417 čárových kódů
 
 Už jste se někdy zamysleli, **jak uložit čárový kód** obrázky přímo z vaší C# aplikace? Možná budujete systém pro vstupenky, sledování zásob, nebo jen potřebujete rychlý způsob, jak vložit data do tisknutelného formátu. Ať už je to jakkoli, jste na správném místě. V tomto průvodci vás provedeme přesné kroky k vygenerování PDF417 čárového kódu a jeho uložení jako PNG souboru – žádné tajemné knihovny, žádné skryté triky.
@@ -220,17 +216,10 @@ I při použití solidní knihovny se vývojáři často setkávají s několika
 
 4. **
 
-
 ## Co se naučíte dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

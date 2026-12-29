@@ -33,10 +33,6 @@ title: Δημιουργία γραμμωτού κώδικα PDF417 σε C# – �
 url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode PDF417 σε C# – οδηγός δημιουργού barcode
 
 Αν χρειάζεστε **να δημιουργήσετε barcode PDF417** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode μπορείτε να κωδικοποιήσετε δυαδικά δεδομένα, να μεταβείτε στον κωδικοποιητή PDF417 σε δυαδική λειτουργία και να εξάγετε μια εικόνα PNG υψηλής ανάλυσης με λίγες μόνο γραμμές C#.
@@ -94,8 +90,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## Βήμα 4: Αρχικοποίηση του δημιουργού barcode και διαμόρφωση του PDF417 σε δυαδική λειτουργία
 
-
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -103,8 +97,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο λόγο διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

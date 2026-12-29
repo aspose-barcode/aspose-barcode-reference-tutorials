@@ -55,10 +55,6 @@ title: PDF417 vonalkód létrehozása C#‑ben – lépésről‑lépésre útmu
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 ## Gyors válaszok
@@ -217,10 +213,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

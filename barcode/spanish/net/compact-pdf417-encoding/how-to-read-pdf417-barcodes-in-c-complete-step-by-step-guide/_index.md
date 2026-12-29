@@ -62,10 +62,6 @@ title: Cómo leer códigos de barras PDF417 en C# – guía completa paso a paso
 url: /es/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer códigos de barras PDF417 en C# – guía completa paso a paso
 
 Si necesitas **how to read pdf417** en una aplicación .NET, esta guía te muestra el código exacto y el razonamiento que necesitas. Al final de las dos primeras frases sabrás cómo leer una imagen de código de barras en C# usando la popular clase `BarCodeReader`, y tendrás un ejemplo listo para ejecutar que extrae cada pieza de los metadatos Macro PDF417.
@@ -254,8 +250,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar códigos de barras en C# – Generar códigos PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Cómo leer PDF417 en C# – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Cómo establecer nivel de error en código de barras PDF417 – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

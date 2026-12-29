@@ -53,10 +53,6 @@ url: /zh/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Barcode 创建 Codabar 条形码 – 生成器和读取器 API
 
 在本综合指南中，您将学习如何使用 Aspose.Barcode for .NET 和 Java **创建 codabar barcode** 图像。无论您是构建销售点终端、图书馆管理系统，还是物流跟踪解决方案，本教程都会引导您了解生成器、读取器以及实现可靠条形码工作流所需的关键自定义选项。
@@ -95,9 +91,8 @@ Aspose.Barcode 提供 **跨平台支持**（在 .NET 和 Java 上运行），对
 > **专业提示：** 当您需要 **configure pdf417 barcode** 参数（例如错误纠正级别或行/列）时，同一 `BarcodeGenerator` 类在 `Pdf417EncodeMode` 下提供专用属性。
 
 ## Aspose.Barcode .NET 教程
-{{% alert color="primary" %}}
-踏上编码之旅，掌握 Aspose.Barcode——终极的生成器和读取器 API，通过我们的综合教程。无论您是经验丰富的开发者还是刚入门，我们的指南都会带您了解安装过程，剖析条形码创建的细节，并帮助您轻松自定义条形码。学习优化技术以提升性能，确保您的应用顺畅运行。今天提升您的编码技能，释放 Aspose.Barcode 的全部潜能，使条形码生成和扫描成为轻松掌握的艺术。
-{{% /alert %}}
+> [!NOTE]
+> 踏上编码之旅，掌握 Aspose.Barcode——终极的生成器和读取器 API，通过我们的综合教程。无论您是经验丰富的开发者还是刚入门，我们的指南都会带您了解安装过程，剖析条形码创建的细节，并帮助您轻松自定义条形码。学习优化技术以提升性能，确保您的应用顺畅运行。今天提升您的编码技能，释放 Aspose.Barcode 的全部潜能，使条形码生成和扫描成为轻松掌握的艺术。
 
 以下是一些有用资源的链接：
 
@@ -116,9 +111,8 @@ Aspose.Barcode 提供 **跨平台支持**（在 .NET 和 Java 上运行），对
 - [DotCode 条形码配置](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode Java 教程
-{{% alert color="primary" %}}
-深入 Java 编码的动态世界，阅读 Aspose.BarCode for Java 的综合教程与示例。无论您是希望提升技能的资深开发者，还是渴望探索条形码集成领域的新手，这系列教程都提供了全方位的指南。从基础的 [条形码基础](./java/barcode-basics/) 到高级主题如 [高级设置与优化](./java/advanced-settings-and-optimization/)，每个教程都旨在为您提供在 Java 应用中实现无缝集成、定制和识别条形码所需的知识。提升您的编码之旅，释放 Aspose.BarCode 的巨大潜能，通过一步步的指导和实用示例，掌握条形码操作的艺术。
-{{% /alert %}}
+> [!NOTE]
+> 深入 Java 编码的动态世界，阅读 Aspose.BarCode for Java 的综合教程与示例。无论您是希望提升技能的资深开发者，还是渴望探索条形码集成领域的新手，这系列教程都提供了全方位的指南。从基础的 [条形码基础](./java/barcode-basics/) 到高级主题如 [高级设置与优化](./java/advanced-settings-and-optimization/)，每个教程都旨在为您提供在 Java 应用中实现无缝集成、定制和识别条形码所需的知识。提升您的编码之旅，释放 Aspose.BarCode 的巨大潜能，通过一步步的指导和实用示例，掌握条形码操作的艺术。
 
 以下是一些有用资源的链接：
 
@@ -161,10 +155,3 @@ A: 忘记包含必需的起始/停止符号（A、B、C 或 D）会导致生成�
 **最后更新：** 2026-09-18  
 **测试环境：** Aspose.Barcode 24.11 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

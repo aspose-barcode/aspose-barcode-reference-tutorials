@@ -36,10 +36,6 @@ url: /ja/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # エラー訂正付き aztec barcode .net の作成方法
 
 このステップバイステップのチュートリアルでは、Aspose.BarCode for .NET ライブラリを使用して、さまざまなエラー訂正レベルを含む **create aztec barcode .net** 画像の作成方法を学びます。パッケージング、チケット発行、モバイルスキャンなど、堅牢なバーコードが必要な場合でも、エラーレベルを制御することでデータ容量と損傷に対する耐性のバランスを取ることができます。各設定オプションを順に解説し、必要なコードを示し、なぜその設定が重要なのかを説明します。
@@ -181,10 +177,3 @@ A: はい。各スレッドが独自の `BarcodeGenerator` インスタンスを
 - [Aztec コードテキストエンコーディング（Aspose.BarCode for .NET）](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [カスタムアスペクト比で Aztec バーコードを生成する方法（Aspose.BarCode for .NET）](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec Symbol Mode のマスタリング（Aspose.BarCode for .NET）](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

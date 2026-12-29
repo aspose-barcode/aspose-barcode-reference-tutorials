@@ -67,10 +67,6 @@ title: Jak vygenerovat rozšířený databar vrstvený čárový kód v C#
 url: /cs/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat rozšířený databar stacked čárový kód v C#
 
 Pokud potřebujete v C# vygenerovat **databar expanded stacked** čárový kód, tento návod vám ukáže jak. Symbolika databar expanded stacked je ideální pro kódování velkého množství dat v kompaktní podobě a obrázek můžete vytvořit pomocí několika řádků kódu. Také se naučíte, jak **generovat obrázky čárových kódů** v různých formátech a přizpůsobit řádky nebo sloupce tak, aby vyhovovaly vašemu skenovacímu prostředí.
@@ -297,7 +293,6 @@ namespace DatabarExpandedStackedDemo
 
 **Očekávaný výstup**
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -305,8 +300,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit sloupce pro Databar Expanded Stacked čárový kód – kompletní C# návod](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Jak vytvořit příklad generátoru čárových kódů v C# s DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked čárový kód – jak jej vygenerovat a nastavit velikost v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

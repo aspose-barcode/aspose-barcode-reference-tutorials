@@ -59,10 +59,6 @@ schemas:
     answer: The library works with .NET Framework 4.6+, .NET Core 3.1+, and .NET 5/6/7.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Codabar Barcode Image – Start/Stop & Checksum
 
 If you’re a .NET developer who needs to **create codabar barcode image** files that scan reliably in libraries, blood banks, or logistics, you’ve come to the right place. This tutorial explains why start/stop symbols are mandatory, how Aspose.BarCode for .NET makes checksum handling painless, and which best‑practice settings keep your barcodes compliant with industry standards.
@@ -154,11 +150,3 @@ A: The library works with .NET Framework 4.6+, .NET Core 3.1+, and .NET 
 - [Generate Codabar Barcode with Start/Stop Characters in Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [How to Add Checksum to Codabar Barcodes Using Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

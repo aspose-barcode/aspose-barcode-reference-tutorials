@@ -59,10 +59,6 @@ title: C#で郵便バーコードを作成 – 完全なジェネレーター例
 url: /ja/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で郵便バーコードを作成 – 完全ジェネレーター例
 
 .NET プロジェクトで **郵便バーコードを作成** する方法を、膨大なドキュメントを探さずに知りたくなったことはありませんか？ あなたは一人ではありません。メールラベルシステムを構築する場合でも、まとめて郵便料金を自動化する場合でも、きれいなバーコード PNG を生成できることは必須スキルです。このチュートリアルでは、**バーコードジェネレーター例** を通して、**バーコード画像** を **バーコード PNG 形式** で **エクスポート** する方法を詳しく解説します。
@@ -266,8 +262,3 @@ class Program
 - [C# でバーコード画像を作成 – GS1 DataMatrix 例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Aspose.BarCode for .NET でドットコード拡張コードテキストを作成する方法](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [.NET でエラー訂正付き Aztec バーコードを作成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

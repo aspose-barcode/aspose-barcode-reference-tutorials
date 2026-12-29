@@ -51,10 +51,6 @@ title: Cómo crear un código de barras PDF417 y guardarlo como PNG en C#
 url: /es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un código de barras PDF417 y guardarlo como PNG en C#
 
 Si necesitas **crear un código de barras PDF417** en una aplicación .NET, esta guía te muestra exactamente cómo hacerlo. Obtendrás un fragmento de C# listo para usar que genera un archivo **PNG de código de barras** de alta calidad, y comprenderás cada configuración que influye en el resultado.
@@ -258,8 +254,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un código de barras pdf417 en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [Cómo generar un código de barras micro pdf417 en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Cómo crear un código de barras PDF417 en C# con modo compacto](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Jak utworzyć plik PNG z kodem kreskowym o niestandardowym współczynnik
 url: /pl/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik PNG z kodem kreskowym o niestandardowym współczynniku proporcji w C#
 
 Jeśli potrzebujesz **utworzyć plik PNG z kodem kreskowym** w C#, ten przewodnik pokaże Ci **jak ustawić współczynnik proporcji** 15 dla stosowanego kodu DataBar omnidirectional. Przejdziemy przez każde wywołanie API, wyjaśnimy, dlaczego współczynnik proporcji ma znaczenie, i dostarczymy kompletny, gotowy do uruchomienia przykład, który możesz wkleić do dowolnego projektu .NET.
@@ -175,8 +171,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć obrazy PNG databar w C# i Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Jak utworzyć stosowany kod databar w C# z Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Dostosuj stosowany omnidirectional Aspect Ratio dla databar w .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

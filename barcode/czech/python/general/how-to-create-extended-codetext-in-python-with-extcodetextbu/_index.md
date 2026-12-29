@@ -51,10 +51,6 @@ title: Jak vytvořit rozšířený kódový text v Pythonu pomocí ExtCodetextBu
 url: /cs/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit rozšířený kódový text v Pythonu pomocí ExtCodetextBuilder
 
 Pokud potřebujete **vytvořit rozšířený kódový text** pro aplikace čárových kódů nebo datových matic, tento návod vám přesně ukáže, jak to provést v Pythonu. Uvidíte, jak kombinovat prostý text, přidávat sekce ECI (Extended Channel Interpretation) pro Unicode znaky a získat jediný, správně formátovaný řetězec připravený k zakódování.
@@ -272,8 +268,3 @@ Nyní víte, jak **vytvořit rozšířený kódový text** v Pythonu pomocí `Ex
 3. Získejte finální řetězec a předávejte jej svému generátoru čárových kódů.
 
 Podle výše uvedeného vzoru můžete zvládnout libovolnou kombinaci ASCII a Unicode dat, vyhnout se běžným chybám kódování a vytvořit řetězce připravené pro čárové kódy, které fungují napříč širokou škálou skenerů. Experimentujte s různými ECI, integrujte builder do svého datového potrubí a získáte pevný základ pro všechny své potřeby rozšířeného kódového textu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: สร้างบาร์โค้ด 4‑คอลัมน์ Databar
 url: /th/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด databar 4‑คอลัมน์ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างบาร์โค้ด databar 4‑คอลัมน์** ใน C# บทแนะนำนี้จะแสดงให้คุณเห็นอย่างละเอียด เราจะอธิบายขั้นตอนการสร้าง DataBar Expanded Stacked barcode, การกำหนดค่าคอลัมน์สี่คอลัมน์, และการบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -232,8 +228,3 @@ class FullExample
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

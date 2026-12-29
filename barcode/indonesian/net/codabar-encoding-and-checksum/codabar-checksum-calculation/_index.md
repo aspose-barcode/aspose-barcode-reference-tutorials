@@ -40,10 +40,6 @@ url: /id/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan kode batang Codabar dengan checksum (Aspose.BarCode .NET)
 
 Codabar adalah simbol barcode linear yang banyak diadopsi dan digunakan dalam logistik, perpustakaan, dan perawatan kesehatan. **Menghasilkan kode batang Codabar dengan checksum** secara dramatis meningkatkan integritas data dengan menangkap kesalahan transkripsi sebelum menimbulkan masalah. Dalam tutorial ini Anda akan belajar cara menambahkan checksum saat Anda *menghasilkan kode batang Codabar* dengan Aspose.BarCode untuk .NET, dan Anda akan melihat kedua mode checksum Mod10 dan Mod16 beraksi.
@@ -144,8 +140,6 @@ Jika Anda mengalami tantangan apa pun, komunitas Aspose.BarCode siap membantu di
 **Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -180,9 +174,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Hasilkan Kode Batang Codabar dengan Karakter Start/Stop di Aspose.BarCode untuk .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
 - [Hasilkan Kode Batang DataMatrix – Panduan Pro dengan Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

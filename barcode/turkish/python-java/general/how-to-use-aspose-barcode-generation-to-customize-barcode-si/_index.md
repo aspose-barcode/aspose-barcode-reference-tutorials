@@ -35,10 +35,6 @@ title: Aspose barkod oluşturmayı C#'ta barkod boyutunu özelleştirmek için n
 url: /tr/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aspose barkod oluşturmayı kullanarak barkod boyutunu özelleştirme
 
 Eğer Aspose barkod oluşturmayı gerçekleştirmeniz ve çıktının tam boyutunu kontrol etmeniz gerekiyorsa, bu kılavuz size tam süreci gösterir. Modül genişliğini nasıl ayarlayacağınızı, çubuk yüksekliğini nasıl değiştireceğinizi ve sonucu bir PNG görüntüsü olarak nasıl kaydedeceğinizi birkaç kısa adımda göreceksiniz.
@@ -171,8 +167,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java ile Aspose'da barkod boyutlarını özelleştirme](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Java ile Aspose.BarCode kullanarak özel barkod boyutu ayarlama](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Java’da Barkod Kenar Boşluklarını Ayarlama – Aspose ile Barkod Görüntüsü Boşluğunu Düzenleme](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

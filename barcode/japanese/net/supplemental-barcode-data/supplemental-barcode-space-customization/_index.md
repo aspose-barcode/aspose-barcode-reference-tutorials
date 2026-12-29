@@ -8,10 +8,6 @@ url: /ja/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用した補足スペースカスタマイズによるバーコード画像の生成方法
 
 今日の急速に変化する小売・物流環境では、正確なレイアウト要件に合致した **バーコード画像** ファイルを **生成** できることが不可欠です。製品ライン向けに **EAN13 バーコード** ラベルを作成する場合でも、補足データの視覚的間隔を微調整する場合でも、Aspose.BarCode for .NET はフルコントロールを提供します。このチュートリアルでは、ジェネレータの設定から **バーコード幅の調整**、最終的に **バーコード PNG** ファイルの **保存** まで、全工程を順に解説しますので、数分で完璧にカスタマイズされたバーコードを作成できます。
@@ -115,13 +111,6 @@ A: はい、Aspose.BarCode for .NET は個人・商用の両方で使用可能�
 
 ## 結論
 これで、Aspose.BarCode for .NET を使用してカスタム X‑Dimension と補足スペースを設定した **バーコード画像** ファイルを **生成** するための完全なハンズオンガイドが手に入りました。幅と補足スペースを調整することで、事実上すべてのラベリング要件に対応できます—**EAN13 バーコードの作成**、**バーコード幅の調整**、またはウェブや印刷用の **バーコード PNG の保存** が必要な場合でも。ぜひ他のバーコードタイプや画像形式でも試してみて、基盤を拡張してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

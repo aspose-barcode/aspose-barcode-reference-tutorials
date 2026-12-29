@@ -48,10 +48,6 @@ title: Cách tạo mã vạch trong C# bằng Aspose.BarCode – hướng dẫn 
 url: /vi/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch đầy trong C# bằng Aspose.BarCode
 
 Nếu bạn cần **cách tạo mã vạch đầy** trong một ứng dụng .NET, hướng dẫn này sẽ trình bày quy trình hoàn chỉnh. Bạn sẽ tạo một mã vạch Planet bưu chính với các thanh đầy (solid), sau đó tạo một phiên bản mã vạch thanh trống của cùng một mã, chỉ bằng một thay đổi dòng lệnh duy nhất.
@@ -206,17 +202,10 @@ Từ đây, bạn có thể khám phá các tính năng bổ sung như thêm vă
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo mã vạch planet trống, tạo mã vạch bưu chính trong C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Cách tạo mã vạch bưu chính trong C# với Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

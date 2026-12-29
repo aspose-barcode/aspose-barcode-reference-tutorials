@@ -54,10 +54,6 @@ title: Crea il codice a barre Planet in C# – Guida completa passo passo
 url: /it/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea il codice a barre Planet in C# – Guida completa passo‑passo
 
 Hai mai dovuto **creare immagini di codice a barre planet** ma non sapevi quali proprietà modificare? Non sei solo. Molti sviluppatori si trovano in difficoltà quando le barre riempite di default non soddisfano le specifiche, o quando la larghezza della barra deve corrispondere alla DPI della stampante.  
@@ -273,8 +269,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea codice a barre con Aspose - Imposta le dimensioni X & Y in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Come creare immagini di codice a barre code128 in Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Come creare codice a barre code128 in Java e impostare l’altezza della barra](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

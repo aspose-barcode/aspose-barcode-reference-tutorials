@@ -30,10 +30,6 @@ title: 使用 Java 為 Planet 符號生成條碼圖像
 url: /zh-hant/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 Planet 符號的條碼圖像（Java）
 
 如果您需要 **產生條碼圖像** 用於 Planet 符號，本指南將帶您完成整個流程。無論您是構建郵件自動化系統或自訂追蹤解決方案，您都將學會如何 **建立 planet 條碼**，並設定 **自訂條碼尺寸** 以及輪廓（空心）條。
@@ -193,8 +189,3 @@ public class PlanetBarcodeDemo {
 - [如何建立帶實心與空心條的 planet 條碼](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [建立 planet 條碼圖像 – 步驟指南](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [如何在 Java 產生條碼：建立精確條碼圖像](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

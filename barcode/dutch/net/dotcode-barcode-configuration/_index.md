@@ -37,10 +37,6 @@ url: /nl/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DotCode-barcodes te genereren – Configuratiegids
 
 ## Introductie
@@ -155,8 +151,3 @@ Leer hoe u DotCode gestructureerde append‑modus configureert met Aspose.BarCod
 - [Pas DotCode aspect‑ratio aan met Aspose.BarCode voor .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode uitgebreide code‑tekstconfiguratie met Aspose.BarCode voor .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode coderingsmodus (Auto) in Aspose.BarCode voor .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

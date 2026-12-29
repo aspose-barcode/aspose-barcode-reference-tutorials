@@ -34,10 +34,6 @@ title: Generera PDF417‑streckkod och skapa streckkod‑PNG i C#
 url: /sv/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera PDF417-streckkod och skapa streckkod PNG i C#
 
 Om du behöver **generera PDF417-streckkod** för ett boardingkort, biljett eller lageretikett, visar den här guiden exakt hur du gör det i C#. På de första raderna ser du ett komplett, körbart exempel som skapar en PDF417-streckkod och sparar den som en PNG-bild. Du får också lära dig **hur du skapar PDF417** med en anpassad layout så att streckkoden passar exakt den storlek du kräver.
@@ -236,8 +232,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417-streckkod med Aspose – Komplett guide](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Skapa en PDF417-streckkod med anpassad layout i C# med Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Hur man genererar PDF417-streckkod i C# – kompakt exempel](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

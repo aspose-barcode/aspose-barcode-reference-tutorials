@@ -70,10 +70,6 @@ url: /es/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear código de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET
 
 ## Introducción
@@ -190,15 +186,8 @@ Si encuentra algún desafío, la comunidad está lista para ayudar en el [foro d
 **Probado con:** Aspose.BarCode 24.11 para .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo generar códigos de barras DataMatrix ECC 000-140 con Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Cómo leer códigos de barras DataMatrix con Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Crear PNG de código de barras – Relación de aspecto DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

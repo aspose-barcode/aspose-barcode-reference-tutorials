@@ -14,10 +14,6 @@ url: /ru/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить поля штрих‑кода Java
 
 ## Введение
@@ -136,10 +132,3 @@ bb.save(dataDir + "barcode-image-margins.jpg");
 **Последнее обновление:** 2026-04-23  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

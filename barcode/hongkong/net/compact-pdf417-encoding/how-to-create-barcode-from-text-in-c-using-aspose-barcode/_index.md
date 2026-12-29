@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 從文字建立條碼
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 從文字建立條碼
 
 如果您需要在 .NET 應用程式中**從文字建立條碼**，本指南提供即時可執行的解決方案。您將看到如何**產生 PDF417 條碼**影像、控制模組寬度、欄位數量，並在不離開 IDE 的情況下啟用緊湊模式。
@@ -210,8 +206,3 @@ namespace Pdf417Demo
 - [在 C# 中產生 PDF417 條碼 – 建立 PDF417 條碼 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [如何在 C# 中使用 Aspose.BarCode 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [如何在 C# 中建立 PDF417 條碼影像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

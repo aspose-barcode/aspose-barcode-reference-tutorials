@@ -54,10 +54,6 @@ title: Как сгенерировать штрих‑код с помощью A
 url: /ru/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код с помощью Aspose в C#
 
 Создание штрих‑кода в C# простое, когда вы используете библиотеку Aspose.BarCode. В этом руководстве показано, как **создать штрих‑код с Aspose** шаг за шагом, охватывая формат MacroPdf417, общие настройки внешнего вида и сохранение результата в виде PNG‑изображения.
@@ -275,8 +271,3 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 - [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode для .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Как создать изображение штрих‑кода PDF417 в C# с Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Как генерировать Aztec штрих‑код с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

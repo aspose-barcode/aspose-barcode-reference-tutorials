@@ -13,10 +13,6 @@ url: /zh-hant/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用校驗碼建立 Codabar 條碼 Java 圖像
 
 ## 簡介
@@ -157,10 +153,3 @@ A: 可以，您可從 [here](https://releases.aspose.com/) 下載免費試用版
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

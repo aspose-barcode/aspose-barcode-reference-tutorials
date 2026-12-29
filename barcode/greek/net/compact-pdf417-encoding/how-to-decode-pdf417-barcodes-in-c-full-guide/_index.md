@@ -35,10 +35,6 @@ title: Πώς να αποκωδικοποιήσετε τους κωδικούς 
 url: /el/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκωδικοποιήσετε τους κωδικούς PDF417 σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **how to decode pdf417** σε ένα έργο .NET, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να διαβάζετε πολλαπλούς κωδικούς από μια μόνο εικόνα και να εμφανίζετε τα δεδομένα του κωδικού σε καθαρή έξοδο κονσόλας. Στο τέλος θα έχετε ένα έτοιμο‑για‑εκτέλεση πρόγραμμα C# που διαχειρίζεται την αποκωδικοποίηση Macro PDF417 χωρίς κανένα ελλιπές στοιχείο.
@@ -206,8 +202,3 @@ Decoding finished. Press any key to exit.
 - [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Πώς να δημιουργήσετε κωδικό PDF417 με Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να ορίσετε επίπεδο σφάλματος σε κωδικό PDF417 – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Πώς να συμπληρώσετε το barcode σε C# χρησιμο�
 url: /el/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γεμίσετε barcode σε C# χρησιμοποιώντας Aspose.BarCode
 
 Αν χρειάζεστε **πώς να γεμίσετε barcode** σε μια εφαρμογή .NET, αυτό το tutorial δείχνει τη πλήρη διαδικασία. Θα δημιουργήσετε ένα postal Planet barcode με συμπαγείς γραμμές, στη συνέχεια θα δημιουργήσετε μια έκδοση με κενές γραμμές του ίδιου barcode, όλα με μια αλλαγή μιας γραμμής κώδικα.
@@ -208,17 +204,10 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

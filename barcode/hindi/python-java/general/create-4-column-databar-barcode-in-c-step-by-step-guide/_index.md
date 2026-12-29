@@ -51,10 +51,6 @@ title: C# में 4‑कॉलम डेटाबार बारकोड �
 url: /hi/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में 4‑कॉलम डेटाबार बारकोड बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको C# में **4‑कॉलम डेटाबार बारकोड** बनाना है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाएगा। हम DataBar Expanded Stacked बारकोड जेनरेट करने, चार कॉलम कॉन्फ़िगर करने, और परिणाम को PNG इमेज के रूप में सहेजने की प्रक्रिया को चरण‑दर‑चरण बताएँगे।
@@ -232,8 +228,3 @@ class FullExample
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

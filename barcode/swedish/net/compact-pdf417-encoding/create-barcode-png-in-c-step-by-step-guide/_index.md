@@ -34,10 +34,6 @@ title: Skapa streckkod PNG i C# – Steg‑för‑steg guide
 url: /sv/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod PNG i C# – Komplett programmeringsgenomgång
 
 Har du någonsin undrat hur man **skapar streckkod PNG**-filer från C# utan att rycka ur håret? Du är inte ensam. Oavsett om du behöver en GS1‑Micro‑PDF417 för en fraktetikett eller en enkel QR‑kod för en marknadsföringsflygblad, så gör behärskning av **c# barcode generator** hela processen till en barnlek.
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية إنشاء رمز شريطي PDF417 في C# – دليل خط�
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي PDF417 في C# – دليل كامل خطوة بخطوة
 
 هل احتجت إلى **إنشاء رمز شريطي PDF417** لكن لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يتعاملون لأول مرة مع الرموز الشريطية ثنائية الأبعاد. الخبر السار؟ ببضع أسطر من C# يمكنك تحويل أي سلسلة إلى صورة PDF417 قابلة للمسح، والتحكم في حجمها بدقة، وحتى تحديد تخطيط الأعمدة والصفوف المخصص.
@@ -223,11 +219,6 @@ class Program
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -237,11 +228,3 @@ dotnet add package Aspose.BarCode
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Generate Micro Pdf417 Barcode In C Complete Guide](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

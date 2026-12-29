@@ -51,10 +51,6 @@ title: C# में डेटाबार स्टैक्ड सर्वद�
 url: /hi/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में databar stacked omnidirectional बारकोड – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि C# में **databar stacked omnidirectional barcode** बनाते समय aspect ratio कैसे सेट करें? आप अकेले नहीं हैं। कई डेवलपर्स रिटेल या लॉजिस्टिक्स लेबल्स के लिए इन बारकोड्स को फाइन‑ट्यून करने में अटकते हैं, और दस्तावेज़ थोड़ा कम लगते हैं।  
@@ -234,8 +230,3 @@ C# में **databar stacked omnidirectional** बारकोड जेनर
 - [.NET में databar stacked omnidirectional Aspect Ratio को कस्टमाइज़ करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [वन-डायमेंशनल Databar बारकोड ऊँचाई समायोजन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [बारकोड इमेज जेनरेट करें – GS1 कूपन UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

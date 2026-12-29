@@ -48,10 +48,6 @@ title: 使用 Aspose.Barcode Python 生成 Code128 条形码 – 完整指南
 url: /zh/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Barcode Python 生成 Code128 条形码 – 完整指南
 
 是否曾在 Python 项目中**生成 Code128 条形码**却不确定如何嵌入非 ASCII 字符？你并不孤单。许多开发者在尝试将数字数据与 Unicode 文本（尤其是俄文或中文）混合到同一个条形码时会卡住。好消息是？Aspose.Barcode for Python 让这变得轻而易举，并且通过正确使用*带 ECI 的条形码*，可以让全球的扫描器都能正确读取。
@@ -290,8 +286,3 @@ Code128 最多可编码 2 023 个字符，但实际受限于扫描器内存。
 - [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java：使用尺寸单位创建 CODE_128 条形码](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [如何使用 Aspose.BarCode 生成 Code 39 条形码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: C#'ta Mailmark barkodlarının boyutlarını nasıl ayarlarsınız
 url: /tr/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Mailmark Barkodları İçin Boyutları Nasıl Ayarlarsınız
 
 Eğer C#'ta bir Mailmark barkodu için **boyutları nasıl ayarlayacağınızı** öğrenmeniz gerekiyorsa, bu rehber tam adımları gösterir. X‑dimension ve bar yüksekliğini nasıl yapılandıracağınızı, ardından barkodu ek bir araç kullanmadan PNG görüntüsü olarak nasıl kaydedeceğinizi göreceksiniz.
@@ -173,17 +169,10 @@ Buradan itibaren farklı boyut değerleriyle deneyler yapabilir, kodu daha büy�
 
 *Sonraki adımlar*: QR kodları için **BarcodeGenerator dimensions** özelliğini keşfedin veya yüksek çözünürlüklü baskılar için **DPI ayarlama** konusundaki Aspose.BarCode dokümantasyonunu okuyun. Barkodu bir PDF'e gömmek isterseniz, tam uçtan uca bir çözüm için **Aspose.PDF** kütüphanesiyle bu yaklaşımı birleştirin.
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [ITF-14 Barkod Özelleştirmesi İçin Kenarlık Nasıl Ayarlanır](/barcode/english/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET ile Patch Code Barkodları Nasıl Yapılandırılır](/barcode/english/net/patch-code-configuration/)
 - [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

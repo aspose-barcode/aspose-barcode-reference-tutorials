@@ -77,10 +77,6 @@ url: /cs/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vytvořit code128 čárový kód java: nastavit jednotku velikosti pro obrázek čárového kódu
 
 ## Úvod
@@ -211,15 +207,8 @@ Volání `save()` zapíše vygenerovaný čárový kód do určené složky. For
 **Testováno s:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Generovat čárový kód Java – nastavit rozlišení obrázku pomocí Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Jak vytvořit malé štítky čárových kódů v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Vlastní velikost čárového kódu Java – nastavit přesné rozměry pomocí Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

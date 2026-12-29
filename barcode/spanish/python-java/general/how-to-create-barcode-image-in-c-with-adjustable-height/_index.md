@@ -52,10 +52,6 @@ title: Cómo crear una imagen de código de barras en C# con altura ajustable
 url: /es/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen de código de barras en C# con altura ajustable
 
 Si necesitas crear una imagen de código de barras en C# para un sistema de punto de venta o un rastreador de inventario, esta guía te muestra el flujo de trabajo completo. Verás cómo establecer los parámetros del código de barras, cambiar la altura del código de barras y generar archivos PNG de código de barras que cumplan con los requisitos visuales.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear imágenes de códigos de barras GS1 en C# – Cómo generar códigos de barras C# rápidamente](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cómo generar una imagen de código de barras en C# – Guía MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

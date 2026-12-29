@@ -80,10 +80,6 @@ title: Hogyan generáljunk vonalkódot C#-ban az Aspose.BarCode segítségével,
 url: /hu/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot C#‑ban az Aspose.BarCode‑dal és adjunk hozzá metaadatokat
 
 Ha **vonalkódot kell generálnia C#‑ban** logisztikai vagy készletkezelő rendszerhez, ez az útmutató egy teljes, termelésre kész megoldást mutat be. Megmutatjuk, hogyan hozhat létre Macro PDF417 vonalkódot, csatolhat gazdag metaadatokat, és állíthat be pontos időbélyeget – mindezt az Aspose.BarCode könyvtárral.
@@ -268,8 +264,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

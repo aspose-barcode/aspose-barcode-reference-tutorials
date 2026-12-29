@@ -33,10 +33,6 @@ title: Generera streckkodsbild för Planet‑symbologi i Java
 url: /sv/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkodbild för Planet‑symbolik i Java
 
 Om du behöver **generera streckkodbild** för Planet‑symboliken, guidar den här handledningen dig genom hela processen. Oavsett om du bygger ett postautomatiseringssystem eller en anpassad spårningslösning, kommer du att lära dig hur du **skapar planet‑streckkod** med **anpassade streckkodsdimensioner** och kontur‑ (tomma) staplar.
@@ -191,17 +187,10 @@ Du vet nu hur du **genererar streckkodbild** för Planet‑symboliken i Java, hu
 
 Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

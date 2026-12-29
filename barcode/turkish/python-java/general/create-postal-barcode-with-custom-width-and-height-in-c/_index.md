@@ -33,10 +33,6 @@ title: C#'ta özel genişlik ve yükseklik ile posta barkodu oluşturun
 url: /tr/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel genişlik ve yükseklik ile posta barkodu oluşturma
 
 Eğer C#'ta **posta barkodu** görüntüleri oluşturmanız gerekiyorsa, bu kılavuz Planet ve RM4SCC barkodlarını tam boyutlarla nasıl üreteceğinizi gösterir. İlk iki cümlenin sonunda **genişliği ayarlama** ve **barkod yüksekliğini değiştirme** için gereken tam API çağrılarını öğrenecek ve posta hizmeti spesifikasyonlarına uygun taranabilir barkodlar üretebileceksiniz.
@@ -195,14 +191,8 @@ Farklı boyutlar, kodlamalar ve çıktı formatlarıyla deney yaparak kendi post
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

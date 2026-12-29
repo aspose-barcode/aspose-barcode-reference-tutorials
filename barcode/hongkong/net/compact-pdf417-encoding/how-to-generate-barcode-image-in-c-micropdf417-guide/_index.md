@@ -47,10 +47,6 @@ title: 如何在 C# 中產生條碼圖像 – MicroPdf417 指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生條碼圖像 – MicroPdf417 指南
 
 有沒有想過在 C# 中 **如何產生條碼圖像** 而不必翻閱無盡的文件？你並不是唯一的疑問者。無論你是要建立票務系統、產品目錄，或只是需要一個快速的 QR‑style 代碼，掌握條碼產生技術都能為你節省時間與麻煩。
@@ -244,8 +240,3 @@ generator.CodeText = "https://example.com";
 - [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

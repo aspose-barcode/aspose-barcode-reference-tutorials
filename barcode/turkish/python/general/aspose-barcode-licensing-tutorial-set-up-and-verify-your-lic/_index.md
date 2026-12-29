@@ -37,10 +37,6 @@ title: Aspose barkod lisanslama öğreticisi – Python'da lisansınızı kurun 
 url: /tr/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose barkod lisanslama öğreticisi – Python'da lisansınızı kurun ve doğrulayın
 
 Eğer bir **aspose barcode licensing tutorial**'ına ihtiyacınız varsa, bu kılavuz lisansı bir dosyadan ve isteğe bağlı olarak bir akıştan nasıl yükleyeceğinizi tam olarak gösterir. Doğru lisanslama “Trial version” filigranını önler ve tüm barkod özelliklerini etkinleştirir.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.BarCode için Python'da Lisans Ayarlama – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Python'da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

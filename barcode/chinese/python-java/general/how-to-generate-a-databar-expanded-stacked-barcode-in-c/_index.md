@@ -65,10 +65,6 @@ title: 如何在 C# 中生成 DataBar Expanded Stacked 条码
 url: /zh/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成 Databar Expanded Stacked 条形码
 
 如果您需要在 C# 中生成 **databar expanded stacked** 条形码，本指南将向您展示如何操作。databar expanded stacked 符号非常适合在紧凑的形式中编码大量数据，您只需几行代码即可创建图像。您还将学习如何以不同格式 **生成条形码图像** 文件，并自定义行或列以适应您的扫描环境。
@@ -297,7 +293,6 @@ namespace DatabarExpandedStackedDemo
 
 **预期输出**
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南紧密相关的主题，构建在本教程展示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -305,8 +300,3 @@ namespace DatabarExpandedStackedDemo
 - [如何为 Databar Expanded Stacked 条形码设置列 – 完整 C# 指南](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [如何在 C# 中使用 DataBar Expanded Stacked 构建条形码生成器示例](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked 条形码指南 – 如何在 C# 中生成和调整大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

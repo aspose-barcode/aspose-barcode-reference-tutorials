@@ -13,10 +13,6 @@ url: /ar/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين هوامش الباركود Java
 
 ## مقدمة
@@ -135,10 +131,3 @@ bb.save(dataDir + "barcode-image-margins.jpg");
 **آخر تحديث:** 2026-04-23  
 **تم الاختبار باستخدام:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

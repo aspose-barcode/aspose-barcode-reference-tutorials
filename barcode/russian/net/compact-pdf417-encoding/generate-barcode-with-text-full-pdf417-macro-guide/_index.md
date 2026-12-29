@@ -32,10 +32,6 @@ title: Создание штрихкода с текстом – Полное �
 url: /ru/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрихкода с текстом – Полное руководство по Macro PDF417
 
 Когда‑нибудь задумывались **как генерировать PDF417** штрихкоды, которые также включают пользовательский текст? В этом руководстве вы увидите точно, как **создавать штрихкод с текстом** с помощью Aspose.BarCode for .NET, и мы пройдем все настройки, необходимые для символа Macro PDF417. Без лишних слов, только полностью готовый пример, который вы можете сразу добавить в свой проект.
@@ -234,8 +230,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: تكوين تخطيط الباركود Databar في بايثون – دل
 url: /ar/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين تخطيط الباركود Databar في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **configure Databar barcode layout in Python**، فهذا الدليل يشرح لك العملية بالكامل. ستتعرف على كيفية ضبط عدد الأعمدة أو الصفوف لباركود Databar Expanded Stacked وكيفية حفظ الصورة الناتجة باستدعاء واحد لمكتبة مولد الباركود.
@@ -246,8 +242,3 @@ print(f"Row layout saved to {row_path}")
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

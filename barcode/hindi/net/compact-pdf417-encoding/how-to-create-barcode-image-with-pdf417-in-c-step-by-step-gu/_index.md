@@ -53,10 +53,6 @@ title: C# में PDF417 के साथ बारकोड इमेज क�
 url: /hi/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 के साथ बारकोड इमेज कैसे बनाएं – चरण‑बद्ध गाइड
 
 यदि आपको .NET एप्लिकेशन में **बारकोड इमेज बनानी** है, तो यह गाइड आपको बिल्कुल **PDF417 बारकोड कैसे जेनरेट करें** को कस्टम लेआउट के साथ दिखाएगा और उसे PNG फ़ाइल के रूप में सेव करेगा। आप पूरा, चलने योग्य कोड देखेंगे, समझेंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है, और सामान्य pitfalls सीखेंगे ताकि आपका बारकोड प्रोडक्शन में विश्वसनीय रूप से काम करे।
@@ -238,8 +234,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

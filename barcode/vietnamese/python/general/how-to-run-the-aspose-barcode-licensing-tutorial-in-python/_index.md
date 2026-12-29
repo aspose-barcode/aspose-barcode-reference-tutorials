@@ -35,10 +35,6 @@ title: Cách chạy hướng dẫn cấp phép aspose.barcode trong Python
 url: /vi/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy hướng dẫn cấp phép aspose.barcode trong Python
 
 Nếu bạn đang tìm kiếm **hướng dẫn cấp phép aspose.barcode**, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách tải và áp dụng tệp giấy phép Aspose.BarCode để bạn có thể bắt đầu tạo mã vạch mà không bị giới hạn đánh giá.
@@ -179,17 +175,10 @@ Bạn đã hoàn thành **hướng dẫn cấp phép aspose.barcode** trong Pyth
 
 Chúc bạn lập trình vui vẻ và tận hưởng sức mạnh của Aspose.Barcode trong các dự án Python của mình!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

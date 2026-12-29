@@ -36,10 +36,6 @@ title: How to adjust barcode bar height in DataBar Omni‑Directional generator
 url: /python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to adjust barcode bar height in DataBar Omni‑Directional generator
 
 If you need to **adjust barcode bar height** for a DataBar Omni‑Directional barcode, this guide shows you exactly how. You’ll see a complete, runnable Python example that changes the bar height from 30 px to 60 px while keeping the X‑dimension and image format consistent.
@@ -197,17 +193,10 @@ From here you can experiment with other heights, different module sizes, or swit
 
 Happy coding, and keep your barcodes crisp and perfectly sized!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

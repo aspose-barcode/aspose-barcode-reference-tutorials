@@ -31,10 +31,6 @@ title: C#でQRコードを作成し、画像としてエクスポートする方
 url: /ja/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で QR バーコードを作成し画像としてエクスポートする方法
 
 マーケティングキャンペーン、在庫システム、認証フローなどで **QR バーコードを作成** する必要がある場合、本ガイドではその手順を正確に示します。QR コード画像の生成、UTF‑8 文字用の ECI の有効化、結果を PNG ファイルとしてエクスポートする方法を、Aspose.BarCode ライブラリの **BarcodeGenerator** クラスを使って解説します。
@@ -205,8 +201,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Java で Aspose.BarCode ライブラリを使用して QR コードを生成する方法](/barcode/english/java/barcode-rendering-techniques/)
 - [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

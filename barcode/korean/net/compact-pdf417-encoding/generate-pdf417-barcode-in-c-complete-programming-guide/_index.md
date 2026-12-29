@@ -61,10 +61,6 @@ title: C#에서 PDF417 바코드 생성 – 완전한 프로그래밍 가이드
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 완전 프로그래밍 가이드
 
 .NET 앱에서 **PDF417 바코드 생성**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 탑승권 프린터, 창고 스캐너를 만들든, 2‑D 바코드를 실험하든, PDF417을 구현하는 것은 생각보다 쉽습니다.
@@ -260,8 +256,3 @@ C#에서 **PDF417 바코드 생성**에 필요한 모든 내용을 다루었습�
 - [바코드 만들기 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 바코드 생성 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Java에서 Aspose.BarCode로 바코드 이미지 생성](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

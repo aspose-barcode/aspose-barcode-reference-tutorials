@@ -45,10 +45,6 @@ title: C#で郵便プラネットバーコードを作成する方法
 url: /ja/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で郵便プラネットバーコードを作成する方法
 
 .NET アプリケーションで **郵便プラネットバーコードを作成** する必要がある場合、このガイドでは Aspose.BarCode ライブラリを使用して **プラネットバーコードを生成する方法** を正確に示します。X‑dimension の設定方法、塗りつぶしバーと空白バーの切り替え、PNG 形式での画像保存方法が分かります。
@@ -244,8 +240,3 @@ Planet バーコードは数値入力のみ受け付けます。文字や記号�
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

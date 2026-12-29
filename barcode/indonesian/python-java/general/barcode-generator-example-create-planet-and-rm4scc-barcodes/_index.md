@@ -51,10 +51,6 @@ title: Contoh generator kode batang – buat kode batang Planet dan RM4SCC denga
 url: /id/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh generator barcode – buat barcode Planet dan RM4SCC dengan tinggi khusus
 
 Jika Anda mencari **contoh generator barcode**, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat **cara membuat gambar barcode planet**, mempelajari **cara mengatur tinggi barcode**, dan memahami perbedaan kecil antara penyesuaian otomatis dan manual. Tutorial ini membahas dua skenario realistis: barcode Planet yang menggunakan tinggi default (otomatis), dan barcode RM4SCC di mana tinggi dipaksa menjadi 100 px. Pada akhir tutorial Anda dapat menghasilkan file PNG untuk jenis barcode yang didukung dengan satu API yang konsisten.
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Cara membuat PNG barcode planet dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Cara menggunakan generator barcode C# untuk membuat barcode Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

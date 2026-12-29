@@ -61,10 +61,6 @@ url: /el/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εικόνας Barcode Codabar – Έναρξη/Διακοπή & Έλεγχος Αθροίσματος
 
 Εάν είστε προγραμματιστής .NET που χρειάζεται να **create codabar barcode image** αρχεία που σαρώνονται αξιόπιστα σε βιβλιοθήκες, τράπεζες αίματος ή λογιστικές, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός εξηγεί γιατί τα σύμβολα έναρξης/διακοπής είναι υποχρεωτικά, πώς το Aspose.BarCode για .NET κάνει τη διαχείριση του ελέγχου αθροίσματος απλή, και ποιες ρυθμίσεις βέλτιστων πρακτικών διατηρούν τα barcodes σας σύμφωνα με τα βιομηχανικά πρότυπα.
@@ -153,10 +149,3 @@ A: Η βιβλιοθήκη λειτουργεί με .NET Framework 4.6+, .NET
 - [Δημιουργία Codabar Barcode με Χαρακτήρες Έναρξης/Διακοπής στο Aspose.BarCode για .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Πώς να Προσθέσετε Έλεγχο Αθροίσματος σε Codabar Barcodes Χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Πλήρη Tutorials και Παραδείγματα του Aspose.BarCode για .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ title: Vytvořte obrázek poštovního čárového kódu v C# – průvodce krok
 url: /cs/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku poštovního čárového kódu v C# – krok za krokem
 
 Pokud potřebujete **vytvořit obrázek poštovního čárového kódu** v C#, tento návod vám přesně ukáže jak. Pokryjeme **jak generovat poštovní čárový kód**, **jak nastavit rozměry čárového kódu** a jak **vytvořit planet čárový kód** pro běžné poštovní standardy.
@@ -201,8 +197,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

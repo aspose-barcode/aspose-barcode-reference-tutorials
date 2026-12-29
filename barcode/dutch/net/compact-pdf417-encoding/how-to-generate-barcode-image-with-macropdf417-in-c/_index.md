@@ -54,10 +54,6 @@ title: Hoe een barcode‑afbeelding genereren met MacroPdf417 in C#
 url: /nl/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te genereren met MacroPdf417 in C#
 
 Als je een **barcode‑afbeelding** moet **genereren** in een .NET‑applicatie, laat deze gids je precies zien hoe je dat doet met **Aspose.BarCode for .NET**. We lopen stap voor stap door het maken van een **MacroPdf417‑barcode**, het configureren van de metadata en het opslaan van het resultaat als een PNG‑bestand.
@@ -182,8 +178,6 @@ De bestandsgrootte van de afbeelding zal ongeveer 30‑40 KB bedragen, afhanke
 1. **Visuele inspectie** – De barcode moet een reeks gestapelde kolommen tonen met een stille zone (witte marge) eromheen.  
 2. **Decodeertest** – Gebruik een barcode‑scanner‑app of de Aspose.BarCode `BarCodeReader`‑klasse om de afbeelding terug te lezen en te bevestigen dat alle metadata‑velden correct zijn ingebed.  
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -191,8 +185,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [How to generate barcode with custom text using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

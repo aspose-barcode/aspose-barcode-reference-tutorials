@@ -47,10 +47,6 @@ url: /vi/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch DotCode .NET – Tùy chỉnh tỷ lệ khung hình
 
 Nếu bạn cần **tạo mã vạch DotCode .NET** giải pháp phù hợp với không gian chật hẹp hoặc yêu cầu bố cục cụ thể, Aspose.BarCode cho .NET cung cấp cho bạn toàn quyền kiểm soát. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quá trình tạo mã vạch DotCode và điều chỉnh tỷ lệ khung hình sao cho nó hiển thị chính xác như bạn mong muốn trên bao bì, nhãn mác hoặc màn hình di động.  
@@ -149,12 +145,3 @@ Aspose.BarCode provides a comprehensive set of features for DotCode generation, 
 - [Cấu hình Văn bản Mã mở rộng DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cấu hình Chế độ Nối cấu trúc DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

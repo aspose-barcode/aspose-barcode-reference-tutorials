@@ -14,10 +14,6 @@ url: /ru/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как раскрасить изображения штрих‑кодов в Java с помощью Aspose.BarCode
 
 ## Введение
@@ -161,10 +157,3 @@ bb.save(dataDir + "colorizeBarcode.png");
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.BarCode 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

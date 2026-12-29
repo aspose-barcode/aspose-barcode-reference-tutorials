@@ -11,10 +11,6 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One‑Dimensional Databar के लिए बारकोड ऊँचाई कैसे समायोजित करें
 
 स्वचालित लेबलिंग की दुनिया में, **बारकोड ऊँचाई** को समायोजित करना सफल स्कैन और विफल स्कैन के बीच अंतर बना सकता है। Aspose.BarCode for .NET के साथ आप प्रत्येक तत्व पर पिक्सेल‑सटीक नियंत्रण प्राप्त करते हैं, जिसमें बार की ऊँचाई भी शामिल है। यह ट्यूटोरियल आपको One‑Dimensional Databar की बारकोड ऊँचाई (पिक्सेल में) बदलने के सटीक चरणों से परिचित कराएगा, ताकि आप अपने पैकेजिंग, प्रिंटिंग या UI आवश्यकताओं के अनुसार आउटपुट को अनुकूलित कर सकें। चलिए शुरू करते हैं!
@@ -131,10 +127,3 @@ Aspose.BarCode for .NET विभिन्न फ़ॉर्मेट में
 **अंतिम अपडेट:** 2026-02-28  
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

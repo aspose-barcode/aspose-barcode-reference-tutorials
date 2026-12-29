@@ -54,10 +54,6 @@ url: /nl/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode te genereren – Compacte PDF417-codering
 
 ## Inleiding
@@ -142,34 +138,25 @@ De hoge gegevensdichtheid en robuuste foutcorrectie van Compact PDF417 maken het
 
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
-
 
 ### [How to generate PDF417 barcode in C# with Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [Create PDF417 barcode in C# using Aspose.BarCode – step‑by‑step guide](./create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
 
 ### [How to generate PDF417 barcode in C# with Macro‑PDF417 settings](./how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
 
-
 ### [How to create micro PDF417 barcode and convert it to PNG in C#](./how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-
 
 ### [How to read barcode from image c# using Aspose.BarCode](./how-to-read-barcode-from-image-c-using-aspose-barcode/)
 
-
 ### [How to create micro pdf417 barcode in C# and save it as PNG](./how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
 
 ### [How to create barcode from text in C# with Aspose.BarCode](./how-to-create-barcode-from-text-in-c-with-aspose-barcode/)
 
 ### [How to use Aspose Barcode Generator C# for a MacroPdf417 barcode](./how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/)
 
 ### [Generate PDF417 barcode in C# using Aspose – step‑by‑step guide](./generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/)
-
 
 ### [Generate PDF417 barcode with compact settings in C#](./generate-pdf417-barcode-with-compact-settings-in-c/)
 
@@ -216,13 +203,6 @@ Leer hoe je met Aspose.BarCode een Macro PDF417 barcode genereert in C#.
 ### [Hoe barcode PNG te maken in C# – stap‑voor‑stap gids](./how-to-create-barcode-png-in-c-step-by-step-guide/)
 
 Leer hoe je een barcode als PNG-afbeelding genereert in C# met Aspose.BarCode, inclusief voorbeeldcode en exportinstellingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gerelateerde tutorials
 

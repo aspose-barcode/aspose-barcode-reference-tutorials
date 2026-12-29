@@ -36,10 +36,6 @@ title: Wie man einen PDF417-Barcode in C# erstellt und als PNG speichert
 url: /de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417-Barcode in C# erstellt und als PNG speichert
 
 Wenn Sie **einen PDF417-Barcode** in einer C#‑Anwendung erstellen müssen, zeigt Ihnen dieses Tutorial die genauen Schritte. Sie sehen, wie eine Barcode‑Generator‑C#‑Bibliothek jede Zeichenkette in ein scanbares PDF417‑Bild umwandeln kann und wie PNG‑Dateien ohne zusätzliche Werkzeuge gespeichert werden.
@@ -194,8 +190,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Wie man PDF417‑Barcode generiert – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Wie man Barcode‑Quiet‑Zone für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

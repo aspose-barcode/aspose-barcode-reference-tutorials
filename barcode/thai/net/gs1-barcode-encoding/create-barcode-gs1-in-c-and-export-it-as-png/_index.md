@@ -35,10 +35,6 @@ title: สร้างบาร์โค้ด GS1 ด้วย C# และส�
 url: /th/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด GS1 ใน C# และส่งออกเป็น PNG
 
 หากคุณต้องการ **สร้างบาร์โค้ด GS1** ในแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ทำได้อย่างชัดเจน คุณจะได้เห็นวิธีที่สั้นกระชับในการสร้างภาพบาร์โค้ด PNG และส่งออกภาพบาร์โค้ดไปยังดิสก์ทั้งหมดด้วยคลาส Aspose.BarCode `BarcodeGenerator`
@@ -191,8 +187,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Create barcode PNG in C# – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Create barcode image in C# – complete programming guide](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

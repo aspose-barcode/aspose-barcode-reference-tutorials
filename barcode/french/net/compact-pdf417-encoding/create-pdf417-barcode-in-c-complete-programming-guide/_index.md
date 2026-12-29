@@ -54,10 +54,6 @@ title: Créer un code-barres PDF417 en C# – Guide complet de programmation
 url: /fr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code-barres PDF417 en C# – Guide de programmation complet
 
 Vous vous êtes déjà demandé comment **créer un code‑barres PDF417** dans un projet .NET sans fouiller des forums à l’infini ? Vous n’êtes pas seul. Que vous construisiez un système de billetterie, une imprimante de cartes d’embarquement ou une carte d’identité sécurisée, un code‑barres PDF417 peut contenir beaucoup de données dans une image compacte et lisible.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

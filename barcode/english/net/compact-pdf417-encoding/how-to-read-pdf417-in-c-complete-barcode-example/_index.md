@@ -50,10 +50,6 @@ title: How to Read PDF417 in C# – Complete Barcode Example
 url: /net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read PDF417 in C# – Complete Barcode Example
 
 Ever wondered **how to read PDF417** barcode in a C# application without pulling your hair out? You're not the only one. Whether you're building a logistics scanner, a ticket validator, or just need to pull data from a PDF417‑encoded ID, the process can feel a bit mysterious at first.  
@@ -252,17 +248,10 @@ Decoding complete. Press any key to exit.
 
 If the image contains more than one barcode,
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

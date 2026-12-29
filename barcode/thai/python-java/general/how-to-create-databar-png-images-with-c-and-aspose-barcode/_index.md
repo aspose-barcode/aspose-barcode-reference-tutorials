@@ -34,10 +34,6 @@ title: วิธีสร้างภาพ PNG ของ databar ด้วย C
 url: /th/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพ PNG ของ DataBar ด้วย C# และ Aspose.BarCode
 
 หากคุณต้องการ **สร้างไฟล์ PNG ของ databar** ในแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้างรหัส DataBar แบบ stacked omnidirectional กำหนดค่าพารามิเตอร์สำคัญ และบันทึกไฟล์ PNG สองไฟล์ที่มีอัตราส่วนภาพต่างกัน
@@ -149,8 +145,3 @@ X‑dimension ควบคุมขนาดของบาร์ที่เล
 - [วิธีสร้างและปรับความสูงของบาร์โค้ด One-Dimensional Databar ด้วย Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [สร้าง One-Dimensional Databar การเข้ารหัส GS1 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [สร้างบาร์โค้ด Databar ของ Aspose.BarCode ด้วย .NET API – การกำหนดค่าแถวและคอลัมน์](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

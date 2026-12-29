@@ -9,10 +9,6 @@ url: /th/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 (การเข้ารหัส Compact PDF417)
 
 ## บทนำ
@@ -84,7 +80,6 @@ Aspose.BarCode ให้คุณตั้งค่าคุณสมบัต�
 ## บทแนะนำการเข้ารหัส Compact PDF417
 ### [สร้างบาร์โค้ด PDF417 และสร้าง PNG ของบาร์โค้ดใน C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to generate PDF417 barcode with Aspose.Barcode in C#](./how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 
 ### [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
@@ -120,10 +115,3 @@ Aspose.BarCode ให้คุณตั้งค่าคุณสมบัต�
 ### [วิธีสร้างบาร์โค้ด PDF417 ใน C# – คู่มือฉบับสมบูรณ์](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 ### [วิธีถอดรหัสบาร์โค้ด PDF417 ใน C# – คู่มือฉบับสมบูรณ์](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

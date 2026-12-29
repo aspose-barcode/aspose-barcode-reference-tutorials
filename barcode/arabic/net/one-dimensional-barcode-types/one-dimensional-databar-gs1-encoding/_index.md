@@ -10,10 +10,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة Databar أحادية البُعد مع ترميز GS1 باستخدام Aspose.BarCode
 
 في هذا الدرس ستقوم **بإنشاء شيفرات Databar أحادية البُعد** التي تتوافق مع معيار GS1، باستخدام مكتبة Aspose.BarCode لـ .NET. سواء كنت تحتاج إلى تحقق صارم من GS1 أو شيفرة أكثر مرونة، سنستعرض كل خطوة — من تثبيت المكتبة إلى معالجة استثناءات الترميز — حتى تتمكن من توليد شيفرات موثوقة في تطبيقاتك الخاصة.
@@ -129,10 +125,3 @@ catch (Exception e)
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

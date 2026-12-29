@@ -53,10 +53,6 @@ title: PDF417 vonalkód generálása C#-ban – teljes útmutató kompakt elrend
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása C#‑ban – teljes útmutató
 
 Ha **PDF417 vonalkódot** kell generálnia egy .NET alkalmazásban, ez a bemutató pontosan megmutatja, hogyan teheti meg. Egy tömör, termelésre kész példát láthat, amely egy kompakt PDF417 vonalkódot hoz létre, testreszabja az X‑dimenziót, és PNG képként menti az eredményt.
@@ -244,8 +240,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk vonalkód képet kiegészítő tér testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

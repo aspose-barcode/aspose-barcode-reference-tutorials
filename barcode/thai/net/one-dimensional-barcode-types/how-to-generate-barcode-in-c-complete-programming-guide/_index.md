@@ -52,10 +52,6 @@ title: วิธีสร้างบาร์โค้ดใน C# – คู�
 url: /th/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดใน C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัย **วิธีสร้างบาร์โค้ด** ใน C# โดยไม่ต้องต่อสู้กับไลบรารีที่ซับซ้อนหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการแท็กสินค้าขนาดเล็กหรือ QR ticket ที่ดูทันสมัย การสร้างบาร์โค้ดโดยโปรแกรมสามารถช่วยประหยัดเวลาได้จริง ในบทแนะนำนี้เราจะเดินผ่านทุกขั้นตอน—**วิธีตั้งค่าขนาด**, ปรับแต่งเลย์เอาต์, และสุดท้ายส่งออก **ตัวสร้างบาร์โค้ดสำหรับ PNG**  
@@ -272,8 +268,3 @@ class BatchGenerator
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/)
 - [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

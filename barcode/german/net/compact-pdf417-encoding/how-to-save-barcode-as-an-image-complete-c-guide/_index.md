@@ -36,10 +36,6 @@ title: Wie man einen Barcode als Bild speichert – vollständige C#‑Anleitung
 url: /de/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode speichert – vollständige C#-Anleitung
 
 Wenn Sie in einer .NET-Anwendung **wie man Barcode speichert** benötigen, zeigt Ihnen dieses Tutorial die genauen Schritte. Sie erzeugen einen MicroPDF417-Barcode, passen seine Abmessungen an, wählen die Spaltenanzahl und schreiben das Bild schließlich als PNG-Datei auf die Festplatte. Am Ende des Leitfadens verstehen Sie, warum jede Einstellung wichtig ist und wie Sie in nur wenigen C#‑Zeilen ein produktionsreifes Barcode‑Bild erzeugen.
@@ -231,10 +227,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode‑PNG in C Schritt‑für‑Schritt‑Anleitung erstellen](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Wie man Barcode‑Bild in C Micropdf417‑Leitfaden erzeugt](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Barcode‑Größe in C anpassen – Leitfaden zur Erzeugung von Pdf417‑Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

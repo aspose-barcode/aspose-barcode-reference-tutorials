@@ -33,10 +33,6 @@ title: Cara menghasilkan gambar barcode dan mengekspornya di C#
 url: /id/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode dan mengekspornya di C#
 
 Jika Anda perlu **cara menghasilkan barcode** gambar dalam aplikasi .NET, panduan ini menunjukkan langkah‑langkah tepat untuk membuat barcode Planet dan RM4SCC serta **cara mengekspor barcode** sebagai file PNG. Anda akan mendapatkan contoh kode yang siap dijalankan, penjelasan setiap pengaturan, dan tips untuk menghindari jebakan umum.
@@ -193,17 +189,10 @@ Anda kini tahu **cara menghasilkan barcode** gambar di C# dan **cara mengekspor 
 
 Selamat coding, dan semoga barcode Anda dapat dipindai dengan lancar!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [how to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

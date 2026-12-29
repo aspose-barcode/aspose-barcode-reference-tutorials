@@ -78,10 +78,6 @@ url: /ja/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 クーポン補足スペース構成
 
 このチュートリアルでは、Aspose.BarCode for .NET を使用して GS1 クーポン補足スペースの **バーコードカスタムスペース** を作成します。補足スペースの調整は、低解像度スキャナーで **バーコードの読み取り易さを向上** させる必要がある場合や、小売業者が指定する余白に準拠する際に不可欠です。このガイドの最後までに、補足スペースが重要な理由、プログラムでの設定方法、異なるピクセル値で画像を生成する方法が理解できるようになります。
@@ -196,11 +192,3 @@ A: はい、[Aspose temporary license website](https://purchase.aspose.com/tempo
 
 - [.NET API を使用した Aspose.BarCode Databar バーコードの生成 – 行と列の構成](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 生成帶文字的條碼 – 完整 PDF417 巨集指南
 url: /zh-hant/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生帶文字的條碼 – 完整 PDF417 Macro 教學
 
 有沒有想過 **如何產生同時內嵌自訂文字的 PDF417** 條碼？在本教學中，你將會看到如何使用 Aspose.BarCode for .NET **產生帶文字的條碼**，並一步步說明 Macro PDF417 符號所需的所有設定。內容精簡、直接，提供一個完整可執行的範例，讓你今天就能把它放入專案中使用。
@@ -232,8 +228,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

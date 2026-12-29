@@ -63,10 +63,6 @@ title: C#'ta DataBar Stacked ile barkod boyutunu nasıl değiştiririz
 url: /tr/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile DataBar Stacked Omni‑Directional Barkod Boyutunu Değiştirme
 
 Bir .NET uygulamasında **barkod boyutunu nasıl değiştireceğinizi** öğrenmek istiyorsanız, bu kılavuz DataBar Stacked Omni‑Directional barkod üreteci kullanarak tam adımları gösterir. X‑boyutunu piksel olarak nasıl kontrol edeceğinizi, barkod en‑boy oranını nasıl ayarlayacağınızı ve sonucu PNG dosyası olarak nasıl kaydedeceğinizi göreceksiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Barkod Boyutunu Ayarlama – Codablock F En‑Boy Oranı ile Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

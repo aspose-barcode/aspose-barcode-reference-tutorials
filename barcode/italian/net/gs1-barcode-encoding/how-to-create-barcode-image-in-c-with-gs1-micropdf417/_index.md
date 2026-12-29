@@ -35,10 +35,6 @@ title: Come creare un'immagine di codice a barre in C# con GS1 MicroPDF417
 url: /it/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un'immagine di barcode in C# con GS1 MicroPDF417
 
 Se hai bisogno di **creare un'immagine di barcode** in C#, questa guida ti mostra una soluzione completa, pronta‑all‑uso. Vedrai **come generare i dati del barcode** secondo lo standard GS1, configurare il generatore e esportare un file PNG di alta qualità.
@@ -222,8 +218,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

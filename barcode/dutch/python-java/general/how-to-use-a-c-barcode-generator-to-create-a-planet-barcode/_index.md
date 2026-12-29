@@ -43,10 +43,6 @@ title: Hoe een C#-barcodegenerator te gebruiken om een Planet-barcode te maken
 url: /nl/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een C# barcodegenerator te gebruiken om een Planet barcode te maken
 
 Als je een **c# barcode generator** nodig hebt die een Planet barcode kan produceren, laat deze tutorial je precies zien hoe je dat doet. Je ziet een volledig, uitvoerbaar voorbeeld dat de resolutie aanpast, lege balken rendert en het resultaat opslaat als een PNG‑afbeelding.
@@ -169,7 +165,6 @@ Vanaf hier kun je experimenteren met batch‑generatie, verschillende uitvoerfor
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -177,8 +172,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe breedte in te stellen en een Planet barcode te genereren in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Hoe barcode‑afbeeldingen op te slaan met Barcode Generator C# – stapsgewijze gids](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Hoe barcode generator C# te gebruiken voor Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

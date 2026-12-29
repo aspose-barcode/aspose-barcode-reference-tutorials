@@ -67,10 +67,6 @@ url: /zh-hant/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 產生條碼時加入補充碼
 
 ## 簡介
@@ -217,11 +213,3 @@ Aspose.BarCode for Java 設計可在 Java 8 至 Java 21 之間運作，涵�
 - [如何產生條碼 Java – 完整設定指南](/barcode/java/barcode-configuration/)
 - [在 Java 中套用檢查碼驗證 – Aspose.BarCode 指南](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [如何在 Java 使用 Aspose.Barcode 為條碼加入說明文字](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

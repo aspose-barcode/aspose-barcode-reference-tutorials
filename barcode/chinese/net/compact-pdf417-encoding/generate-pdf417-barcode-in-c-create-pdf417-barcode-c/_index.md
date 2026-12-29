@@ -70,10 +70,6 @@ title: 在 C# 中生成 PDF417 条码 – 创建 PDF417 条码 C#
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中生成 PDF417 条形码 – 完整编程演练
 
 是否曾想过如何在 C# 应用程序中**生成 PDF417 条形码**，而无需在无尽的论坛帖子中苦苦搜索？你并不是唯一有此困惑的人。无论是构建票务系统、制作安全身份证，还是仅仅需要一种快速将数据嵌入可打印格式的方式，掌握 PDF417 格式都能为你节省数小时的试错时间。
@@ -206,8 +202,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 保存后，你可以使用任意图像查看器打开 PNG。为了再次确认条形码编码了预期的数据，可使用 Aspose 的 `BarCodeReader`：
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在此基础上进一步学习。每个资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -215,8 +209,3 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [如何使用 Aspose.BarCode 创建条形码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Java 条形码库 – 使用 Aspose 将条形码添加到 PDF](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

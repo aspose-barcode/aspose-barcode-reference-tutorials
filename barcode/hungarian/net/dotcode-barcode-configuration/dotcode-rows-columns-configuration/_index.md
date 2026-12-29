@@ -75,10 +75,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dotcode vonalkód sorok és oszlopok létrehozása az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -185,12 +181,6 @@ Ha bármilyen kihívással szembesül, vagy mélyebben szeretne elmerülni, teki
 **Tesztelve:** Aspose.BarCode for .NET 24.11 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -229,11 +219,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [DotCode vonalkód létrehozása .NET (Auto mód) az Aspose.BarCode segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Hogyan hozzunk létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Dotcode vonalkód létrehozása .NET – Strukturált hozzáfűzés az Aspose segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

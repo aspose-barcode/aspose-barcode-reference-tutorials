@@ -30,10 +30,6 @@ title: Barcode oluşturucu örneğiyle C#'ta barkod resmi oluşturma
 url: /tr/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile barkod resmi oluşturma – barkod oluşturucu örneği
 
 Ürün etiketleme, envanter takibi veya mobil tarama için **create barcode image C#**'a ihtiyacınız varsa, bu kılavuz eksiksiz bir çözüm sunar. **barcode generator example C#**'ı göreceksiniz; bu örnek modül genişliğini, çubuk yüksekliğini yapılandırır ve sadece birkaç satır kodla PNG dosyalarını kaydeder.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện khả năng đọc mã vạch với kích thước tùy chỉnh trong Java
 
 ## Giới thiệu
@@ -239,10 +235,3 @@ Phát hiện và giải mã mọi mã vạch 1D có trong một hình ảnh.
 - [Đặt độ phân giải hình ảnh mã vạch](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Đặt đơn vị kích thước hình ảnh mã vạch](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Cấu hình kích thước tùy chỉnh mã vạch](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

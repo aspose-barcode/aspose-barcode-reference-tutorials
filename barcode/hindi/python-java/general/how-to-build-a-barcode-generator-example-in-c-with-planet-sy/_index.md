@@ -32,10 +32,6 @@ title: C# में Planet सिम्बोलॉजी के साथ ब�
 url: /hi/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर उदाहरण – प्लैनेट बारकोड जेनरेट करें और बारकोड इमेज बनाएं
 
 यदि आपको C# में **बारकोड जेनरेटर उदाहरण** चाहिए, तो यह गाइड आपको ठीक‑ठीक दिखाता है कि कैसे केवल कुछ पंक्तियों के कोड में प्लैनेट बारकोड जेनरेट करें और बारकोड इमेज बनाएं। आप एक पूर्ण, तैयार‑चलाने योग्य समाधान देखेंगे जिसे आप किसी भी .NET प्रोजेक्ट में डाल सकते हैं।
@@ -211,8 +207,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [प्लैनेट बारकोड इमेज बनाएं – स्टेप‑बाय‑स्टेप गाइड](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [बारकोड जेनरेटर C# – प्लैनेट बारकोड और RM4SCC उदाहरण](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [बारकोड इमेज C# में बारकोड जेनरेटर उदाहरण के साथ बनाएं](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

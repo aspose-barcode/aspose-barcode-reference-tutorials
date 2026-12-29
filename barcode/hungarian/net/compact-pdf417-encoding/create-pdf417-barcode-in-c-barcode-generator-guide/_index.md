@@ -69,10 +69,6 @@ title: PDF417 vonalkód létrehozása C#‑ban – Vonalkód-generátor útmutat
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása C#‑ban – Vonalkód generátor útmutató
 
 Valaha is szükséged volt **PDF417 vonalkód** létrehozására egy C# alkalmazásban, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először foglalkozik kétdimenziós vonalkódokkal. A jó hír? A beépített **C# PDF417 vonalkód generátor** segítségével néhány sor kóddal teljes funkcionalitású vonalkódot hozhatsz létre.
@@ -257,8 +253,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan hozzunk létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET‑tel](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Vonalkód kép létrehozása C#‑ban – Codablock F sorok és oszlopok konfigurálása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

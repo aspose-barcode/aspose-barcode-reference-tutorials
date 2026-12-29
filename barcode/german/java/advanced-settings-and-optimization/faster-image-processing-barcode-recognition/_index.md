@@ -84,10 +84,6 @@ url: /de/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivieren Sie den Hochleistungsmodus, um Barcodes schnell in Java zu lesen
 
 In modernen Java‑Anwendungen **enable high performance mode**, wenn Sie Barcodes schnell und zuverlässig lesen müssen, insbesondere an Hochdurchsatz‑Scanning‑Stationen oder bei der Verarbeitung großer Bildchargen. Aspose.BarCode für Java liefert einen **high performance barcode reader**, der Ihnen ermöglicht, zu einer optimierten Konfiguration zu wechseln, Qualitätseinstellungen fein abzustimmen und die Erkennungsgenauigkeit auf höchstem Niveau zu halten. Dieser Leitfaden führt Sie durch die genauen Schritte, erklärt, warum der Geschwindigkeitsboost wichtig ist, und zeigt, wie häufige Erkennungsprobleme behoben werden können.
@@ -217,10 +213,3 @@ A: Besuchen Sie das offizielle [Aspose.BarCode‑Forum](https://forum.aspose.com
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Getting Barcode Recognition Quality in Percent](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

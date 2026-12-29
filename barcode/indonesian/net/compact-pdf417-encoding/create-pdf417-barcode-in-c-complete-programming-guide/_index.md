@@ -53,10 +53,6 @@ title: Membuat Kode Bar PDF417 di C# – Panduan Pemrograman Lengkap
 url: /id/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Barcode PDF417 di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana **membuat barcode PDF417** dalam proyek .NET tanpa harus mencari‑cari di forum yang tak berujung? Anda tidak sendirian. Baik Anda sedang membangun sistem tiket, printer boarding‑pass, atau kartu identitas yang aman, barcode PDF417 dapat menampung banyak data dalam gambar yang kompak dan dapat dipindai.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

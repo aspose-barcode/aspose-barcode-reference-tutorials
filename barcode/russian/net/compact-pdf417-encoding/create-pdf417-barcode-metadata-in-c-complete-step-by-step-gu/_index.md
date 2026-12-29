@@ -64,10 +64,6 @@ title: Создание метаданных штрих‑кода PDF417 в C# 
 url: /ru/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание метаданных штрих‑кода PDF417 в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **создать метаданные штрих‑кода PDF417** в C#, но вы не знали, какие свойства настроить? Вы не одиноки — разработчики часто сталкиваются с проблемой, когда спецификация требует такие вещи, как идентификаторы файлов, количество сегментов или пользовательские метки времени.  
@@ -289,10 +285,3 @@ Aspose.BarCode может обрабатывать файлы до 10 МБ н�
 - [Создание штрих‑кода Pdf417 с Aspose Barcode: пошаговое руководство](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Пример Aspose Barcode: генерация Macro Pdf417 в C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Как сгенерировать изображение штрих‑кода Pdf417 в C с помощью Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

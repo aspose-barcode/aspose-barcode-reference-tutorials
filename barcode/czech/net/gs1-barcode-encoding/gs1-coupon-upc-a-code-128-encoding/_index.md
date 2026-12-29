@@ -70,10 +70,6 @@ url: /cs/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 kupón UPC-A Code 128 kódování
 
 ## Úvod
@@ -229,11 +225,3 @@ A: Nastavte `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` a u
 - [Generovat Aztec čárový kód s textovým kódováním pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Průvodce krok za krokem](/barcode/net/datamatrix-barcode-configuration/)
 - [Generovat jednorozměrné Databar 2D čárové kódy pomocí Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Cara mengatur parameter barcode di C# menggunakan Aspose.BarCode
 url: /id/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur parameter barcode di C# menggunakan Aspose.BarCode
 
 Jika Anda perlu **cara mengatur barcode** dalam proyek C#, panduan ini menunjukkan proses lengkapnya. Anda akan belajar cara membuat barcode, mengonfigurasi dimensi X, memilih jumlah kolom, dan menyimpan hasilnya sebagai file PNG—semua dengan satu contoh yang dapat dijalankan.
@@ -191,17 +187,10 @@ Anda kini mengetahui **cara mengatur barcode** dimensi, jumlah kolom, dan format
 
 Silakan bereksperimen dengan dimensi X yang berbeda, jumlah kolom, dan payload data. Pembuatan barcode adalah alat yang kuat—setelah Anda menguasai alur kerja dasar **cara mengatur barcode**, memperluasnya untuk memenuhi kebutuhan bisnis apa pun menjadi sangat mudah. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

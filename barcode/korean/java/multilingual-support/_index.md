@@ -13,10 +13,6 @@ url: /ko/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다국어 PDF417 바코드 Java
 
 ## 소개
@@ -85,10 +81,3 @@ A: 예, Aspose.BarCode for Java는 최소 API 레벨 21을 요구하는 Android 
 **마지막 업데이트:** 2026-04-23  
 **테스트 환경:** Aspose.BarCode for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

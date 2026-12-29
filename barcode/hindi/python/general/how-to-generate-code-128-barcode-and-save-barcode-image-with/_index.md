@@ -35,10 +35,6 @@ title: Aspose.BarCode के साथ Code 128 बारकोड कैस�
 url: /hi/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ Code 128 बारकोड कैसे जनरेट करें और बारकोड इमेज को सहेजें
 
 यदि आपको Python प्रोजेक्ट में **Code 128 बारकोड** जनरेट करना है और **बारकोड इमेज** सहेजनी है, तो यह ट्यूटोरियल सटीक चरण दिखाता है। Aspose.BarCode के `ExtCodetextBuilder` का उपयोग करके आप एक ही पेलोड में साधारण टेक्स्ट और यूनिकोड सेगमेंट एम्बेड कर सकते हैं, फिर परिणाम को PNG फ़ाइल के रूप में रेंडर कर सकते हैं।
@@ -165,8 +161,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [Aspose.Barcode Python के साथ Code128 बारकोड जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Python में बारकोड कैसे जनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Aspose.Barcode के साथ Python में QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

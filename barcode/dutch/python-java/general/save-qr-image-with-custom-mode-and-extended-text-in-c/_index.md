@@ -62,10 +62,6 @@ title: QR-afbeelding opslaan met aangepaste modus en uitgebreide tekst in C#
 url: /nl/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR-afbeelding opslaan met aangepaste modus en uitgebreide tekst in C#
 
 Als je **QR-afbeelding wilt opslaan** terwijl je de coderingsmodus beheert, laat deze gids je precies zien hoe je dat doet. Je leert hoe je de QR-modus instelt, het uiterlijk van de barcode aanpast, en een uitgebreide QR-code maakt die verschillende tekensets combineert — inclusief UTF‑8-tekst.
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode op te slaan als afbeelding – volledige C#‑gids](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Barcode‑afbeelding maken en PNG‑formaat opslaan in C# met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

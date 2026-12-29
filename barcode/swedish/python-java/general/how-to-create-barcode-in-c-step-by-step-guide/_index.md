@@ -37,10 +37,6 @@ title: Hur man skapar en streckkod i C# – steg‑för‑steg‑guide
 url: /sv/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkod i C# – steg‑för‑steg guide
 
 Om du behöver **how to create barcode** i en .NET‑applikation, visar den här handledningen en kortfattad, produktionsklar lösning. Du kommer att lära dig hur du **generate barcode C#** kod, konfigurerar en **custom barcode height**, och **change barcode height** dynamiskt utan att lämna din IDE.
@@ -179,8 +175,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkodsbild i C# med justerbar höjd](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Hur man ändrar streckkodshöjd i C# – komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Hur man skapar PDF417‑streckkod i C# med en streckkodsgenerator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

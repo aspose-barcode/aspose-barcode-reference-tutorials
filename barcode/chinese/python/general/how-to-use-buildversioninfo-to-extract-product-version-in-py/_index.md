@@ -29,10 +29,6 @@ title: 如何在 Python 中使用 BuildVersionInfo 提取产品版本
 url: /zh/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 BuildVersionInfo 提取产品版本
 
 如果您需要 **使用 BuildVersionInfo** 来读取 Aspose.BarCode 的元数据，本指南将准确展示如何操作。完成本教程后，您将能够仅用几行代码 **提取产品版本** 信息、程序集版本、文件版本和发布日期。
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [如何打印 Aspose.Barcode 的版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [在 Python 中创建条码 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

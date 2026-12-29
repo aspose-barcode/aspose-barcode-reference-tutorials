@@ -50,10 +50,6 @@ title: 如何在 Python 中使用 Aspose.BarCode 產生條碼
 url: /zh-hant/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.BarCode 產生條碼
 
 有沒有想過在 Python 專案中 **如何產生條碼**，卻不想與低階影像函式庫糾纏？你並不是唯一有此疑問的人。無論你是要建立運送標籤系統、票務平台，或只是需要一個快速的 QR Code 來示範，掌握條碼產生技術都能為你節省大量的試錯時間。
@@ -244,8 +240,3 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [如何在 Java 中使用 Aspose.BarCode 為條碼影像上色](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

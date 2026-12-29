@@ -54,10 +54,6 @@ title: PDF417 बारकोड में एरर लेवल कैसे �
 url: /hi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड में त्रुटि स्तर कैसे सेट करें – पूर्ण गाइड
 
 क्या आपने कभी PDF417 बारकोड बनाते समय **त्रुटि कैसे सेट करें** के बारे में सोचा है? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को यह समस्या आती है जब उन्हें कठोर वातावरण में स्कैनिंग के लिए अधिक मजबूत बारकोड चाहिए। अच्छी खबर यह है कि Aspose.BarCode के साथ त्रुटि‑सुधार स्तर को समायोजित करना बहुत आसान है, और आप **PDF417 कैसे जनरेट करें** अपने कस्टम टेक्स्ट के साथ भी सीखेंगे।
@@ -180,8 +176,3 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [.NET में एरर करेक्शन के साथ Aztec बारकोड कैसे बनाएं](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [.NET के लिए Aspose.BarCode के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

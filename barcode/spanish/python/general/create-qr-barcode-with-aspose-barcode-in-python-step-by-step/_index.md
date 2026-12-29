@@ -55,10 +55,6 @@ title: Crear código de barras QR con Aspose.BarCode en Python – guía paso a 
 url: /es/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras QR con Aspose.BarCode en Python – guía paso a paso
 
 Si necesitas **crear un código de barras QR** en Python, este tutorial te guía a través de todo el proceso usando la biblioteca Aspose.BarCode. Ya sea que estés codificando IDs de productos, texto multilingüe o datos personalizados, verás cómo construir un codetext extendido, ajustar la configuración visual y guardar la imagen final en un único script ejecutable.
@@ -259,8 +255,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear codetext extendido de dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Crear código de barras aspose .net - Configuración del texto de DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

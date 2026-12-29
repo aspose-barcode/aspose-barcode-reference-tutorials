@@ -34,10 +34,6 @@ url: /zh-hant/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何自訂條碼 – Code 16K 編碼（使用 .NET）
 
 ## 介紹
@@ -110,15 +106,8 @@ A: 使用 Aspose.BarCode 的 `Validate` 方法或任意第三方條碼驗證工�
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

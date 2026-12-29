@@ -31,10 +31,6 @@ title: C# में कस्टम आकार के साथ बारक�
 url: /hi/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम आकार के साथ बारकोड इमेज कैसे जनरेट करें
 
 यदि आपको पोस्टल ऑटोमेशन, इन्वेंटरी ट्रैकिंग, या इवेंट टिकटों के लिए **how to generate barcode** की आवश्यकता है, तो यह गाइड आपको C# में एक पूर्ण, तैयार‑से‑चलाने योग्य समाधान दिखाता है। आप **how to change barcode size** और **export barcode image** फ़ाइलों को PNG फ़ॉर्मेट में अपने IDE से बाहर निकले बिना भी सीखेंगे।
@@ -188,8 +184,3 @@ PNG के रूप में एक्सपोर्ट करना सब�
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

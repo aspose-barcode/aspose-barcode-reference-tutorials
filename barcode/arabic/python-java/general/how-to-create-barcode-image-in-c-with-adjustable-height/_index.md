@@ -51,10 +51,6 @@ title: كيفية إنشاء صورة باركود في C# بارتفاع قاب
 url: /ar/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة الباركود في C# مع ارتفاع قابل للتعديل
 
 إذا كنت بحاجة إلى إنشاء صورة باركود في C# لنظام نقاط البيع أو متتبع المخزون، يوضح لك هذا الدليل سير العمل الكامل. ستتعرف على كيفية ضبط معلمات الباركود، تغيير ارتفاع الباركود، وتوليد ملفات PNG للباركود التي تلبي المتطلبات البصرية.
@@ -216,8 +212,3 @@ class Program
 - [إنشاء صور باركود GS1 في C# – كيفية توليد باركود C# بسرعة](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [كيفية توليد وضبط ارتفاع الباركود لباركود Databar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية توليد صورة باركود في C# – دليل MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

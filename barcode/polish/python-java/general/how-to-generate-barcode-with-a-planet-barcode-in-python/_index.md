@@ -61,10 +61,6 @@ title: Jak wygenerować kod kreskowy typu Planet w Pythonie
 url: /pl/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy Planet w Pythonie
 
 Jeśli potrzebujesz dowiedzieć się **jak generować kod kreskowy** w Pythonie, ten przewodnik przeprowadzi Cię przez cały proces. Pokażemy również, jak **utworzyć kod kreskowy Planet** z konfigurowalnymi wymiarami i pustymi paskami, a następnie zapisać wynik jako obraz PNG.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod kreskowy Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Jak utworzyć kod kreskowy z tekstem używając formatu Planet w Pythonie](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

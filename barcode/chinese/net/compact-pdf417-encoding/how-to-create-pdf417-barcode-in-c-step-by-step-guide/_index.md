@@ -29,10 +29,6 @@ title: 如何在 C# 中创建 PDF417 条码 – 步骤指南
 url: /zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 pdf417 条形码 – 步骤指南
 
 如果您需要在 .NET 应用程序中 **创建 pdf417 条形码**，本教程将向您展示具体操作方法。您将看到如何使用 Aspose.BarCode 库在 C# 中生成 pdf417 条形码图像，并最终得到一个可直接使用的 PNG 文件。
@@ -189,8 +185,3 @@ namespace Pdf417Demo
 - [在 C# 中创建 PDF417 条形码元数据 – 完整步骤指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [如何在 C# 中读取 PDF417 – 完整条形码示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [在 C# 中创建 PDF417 条形码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

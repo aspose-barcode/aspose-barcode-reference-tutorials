@@ -59,10 +59,6 @@ title: Comment définir la licence Aspose en Python pour le code‑barres
 url: /fr/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la licence Aspose en Python pour le code‑barres
 
 Si vous vous demandez **comment définir la licence Aspose** dans un projet Python, vous êtes au bon endroit. Ce tutoriel vous montre les étapes exactes pour charger une licence Aspose.BarCode à partir d'un fichier ou d'un flux afin que la bibliothèque fonctionne sans restrictions d'évaluation. À la fin du guide, vous pourrez générer des codes‑barres en toute confiance, que vous exécutiez le code localement ou au sein d'un service web.
@@ -227,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Tutoriel de licence Aspose barcode – configurer et vérifier votre licence en Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Comment définir la licence Aspose en Python – charger la licence avec un exemple io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [Comment générer des images de code‑barres en Python avec Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /id/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperbaiki barcode buram dengan mengatur DPI di Java
 
 ## Pendahuluan
@@ -199,17 +195,8 @@ Dengan mengikuti langkah‑langkah ini Anda kini mengetahui **cara memperbaiki b
 **Diuji Dengan:** Aspose.BarCode for Java 24.10  
 **Penulis:** Aspose  
 
-
-
 ## Tutorial terkait
 
 - [Cara Membuat Barcode Aspose Java - Sesuaikan Kualitas Gambar](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Ukuran Barcode Kustom Java – Pengaturan Lanjutan dan Optimasi](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Vytvořte PNG čárový kód v C# – krok za krokem
 url: /cs/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG čárového kódu v C# – krok za krokem
 
 Pokud potřebujete **create barcode PNG** v C#, tento tutoriál vám ukáže přesně jak. Vygenerujete vrstvený omnidirekcionální DataBar čárový kód, uložíte jej jako PNG soubor a naučíte se **jak změnit poměr stran** tak, aby vyhovoval různým skenovacím prostředím.
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: How to create PDF417 barcode and export PNG in C#
 url: /net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode and export PNG in C#
 
 If you need to **create PDF417 barcode** in a .NET application, this guide shows you how to generate a barcode image, adjust its dimensions, and save it as a PNG file. You’ll see a complete, runnable example that uses the Aspose.BarCode library, so you can copy the code directly into your own project.
@@ -194,17 +190,10 @@ These extensions let you build a full‑featured barcode generation service that
 
 *You have learned how to create a PDF417 barcode, customize its dimensions, render a barcode image, and save it as a PNG file using C#. Apply the patterns shown here to other barcode types and image formats to broaden your automation capabilities.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak generovat čárový kód v C# – vytvořit obrázek čárového kód
 url: /cs/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód v C# – vytvořit obrázek čárového kódu c# s DataBar Expanded
 
 Generování čárového kódu v C# je častý požadavek, když potřebujete vložit strojově čitelná data do svých aplikací. Tento průvodce vám ukáže, jak vytvořit obrázek čárového kódu c# pomocí knihovny Aspose.BarCode, zakázat 2‑D komponentu composite a uložit výsledek jako soubory PNG.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

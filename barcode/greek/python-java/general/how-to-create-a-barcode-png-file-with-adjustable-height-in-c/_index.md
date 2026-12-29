@@ -47,10 +47,6 @@ title: Πώς να δημιουργήσετε ένα αρχείο PNG barcode μ
 url: /el/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα αρχείο PNG barcode με ρυθμιζόμενο ύψος σε C#
 
 Αν χρειάζεται να δημιουργήσετε ένα **αρχείο PNG barcode** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που επιδεικνύει **πώς να δημιουργήσετε εικόνες barcode** και πώς να **ρυθμίσετε το ύψος του barcode** για διαφορετικές περιπτώσεις χρήσης.
@@ -214,8 +210,3 @@ class Program
 - [Πώς να δημιουργήσετε και να ρυθμίσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας το Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Πώς να δημιουργήσετε Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

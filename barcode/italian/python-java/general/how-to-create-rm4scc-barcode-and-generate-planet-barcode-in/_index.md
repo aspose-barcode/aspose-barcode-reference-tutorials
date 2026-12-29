@@ -36,10 +36,6 @@ title: Come creare un codice a barre RM4SCC e generare il codice a barre Planet 
 url: /it/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre RM4SCC e generare il codice a barre planet in C#
 
 Se hai bisogno di **creare un codice a barre RM4SCC** per applicazioni postali, questa guida ti mostra i passaggi esatti. Imparerai anche come **generare un codice a barre planet** con altezze sia automatiche che fisse, così lo stesso codice funziona per qualsiasi simbologia postale.
@@ -220,8 +216,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea codice a barre RM4SCC in C# – Guida completa per impostare l'altezza](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Generatore di codici a barre C# – esempio di creazione di codice a barre Planet e RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Genera codice a barre postale in C# – Guida completa con codice a barre Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

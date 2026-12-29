@@ -58,10 +58,6 @@ url: /cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód – Kompaktní PDF417 s Aspise.BarCode pro .NET
 
 ## Úvod
@@ -190,14 +186,8 @@ Nyní jste se naučili **how to create barcode** obrázky pomocí Aspose.BarCode
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
 - [Kódování textu Aztec Code s Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

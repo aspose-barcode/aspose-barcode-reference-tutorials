@@ -51,10 +51,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/getting-all-possible-1d-ba
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何快速在 Java 中使用 Aspose.BarCode 解碼條碼
 
 ## 簡介
@@ -174,10 +170,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [閱讀條碼 Java：高效能條碼讀取器以加快圖像處理](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [從圖像讀取條碼 – 精通使用 Aspose.BarCode 在 Java 中提取條碼區域](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 取得條碼辨識品質百分比](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

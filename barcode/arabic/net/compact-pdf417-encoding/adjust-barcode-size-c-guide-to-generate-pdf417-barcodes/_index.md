@@ -35,10 +35,6 @@ title: ضبط حجم الباركود – دليل C# لإنشاء باركود 
 url: /ar/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط حجم الباركود – دليل C# الكامل لإنشاء باركود PDF417
 
 هل حاولت **ضبط حجم الباركود** وانتهى الأمر بصورة ضبابية أو غير قابلة للقراءة؟ لست وحدك. في العديد من المشاريع—سواء كان نظام تذاكر، طابعة ملصقات مستودع، أو تطبيق هاتف محمول—الحصول على الأبعاد الصحيحة لباركود PDF417 يمكن أن يصنع الفارق في تجربة المستخدم.
@@ -221,8 +217,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء باركود – PDF417 مدمج مع Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

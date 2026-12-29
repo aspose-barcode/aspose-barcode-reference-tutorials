@@ -62,10 +62,6 @@ title: Cara menampilkan info dari perpustakaan barcode di Python
 url: /id/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menampilkan info dari pustaka barcode di Python
 
 Jika Anda perlu **menampilkan info** dari pustaka barcode, panduan ini menunjukkan secara tepat cara mengambil dan mencetak nama produk, nomor versi, versi assembly, dan tanggal rilis. Solusi ini bekerja dengan paket `barcode` standar dan hanya memerlukan beberapa baris kode, sehingga Anda dapat menambahkannya ke skrip apa pun secara langsung.
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [menampilkan nama produk menggunakan pustaka Python barcode – panduan langkah demi langkah](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Cara Membuat Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cara Membuat Barcode di C# – Panduan Lengkap Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

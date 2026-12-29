@@ -53,10 +53,6 @@ title: 如何在 C# 中读取 PDF417 – 完整条形码读取示例
 url: /zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中读取 PDF417 – 完整条码读取示例
 
 是否曾经想过 **如何在 .NET 项目中读取 PDF417** 而不必在无尽的文档中搜索？你并不是唯一的。无论是扫描驾驶执照、登机牌，还是自定义库存标签，可靠地提取这些数据都是现实需求。  
@@ -272,8 +268,3 @@ class Program
 - [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条码](/barcode/english/net/datamatrix-barcode-reading/)
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode for .NET 为 Code 16K 条码创建安静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

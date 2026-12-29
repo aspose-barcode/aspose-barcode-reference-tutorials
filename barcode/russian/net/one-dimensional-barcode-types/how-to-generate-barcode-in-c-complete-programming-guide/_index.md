@@ -53,10 +53,6 @@ title: Как генерировать штрих‑код в C# – полно
 url: /ru/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались **как генерировать штрих‑код** в C# без борьбы с непонятными библиотеками? Вы не одиноки. Нужно ли вам небольшая бирка для инвентаря или стильный QR‑код для билета, создание штрих‑кода программно может существенно сэкономить время. В этом руководстве мы пройдём каждый шаг — **как задать размеры**, настроить макет и, наконец, экспортировать **генератор штрих‑кода для PNG**‑изображений.
@@ -275,8 +271,3 @@ class BatchGenerator
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

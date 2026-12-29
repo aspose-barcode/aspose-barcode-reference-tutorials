@@ -42,10 +42,6 @@ title: 如何在 C# 中使用自定义布局创建 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自定义布局创建 PDF417 条码
 
 如果您需要为票务系统、库存标签或移动应用扫描 **创建 pdf417 条码**，本教程将展示完整的实现过程。您将看到如何快速生成 PDF417，以及如何自定义 PDF417 的列数和行数，使条码符合您的设计约束。
@@ -247,8 +243,3 @@ Pdf417Helper.CreatePdf417(
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate barcode and customize PDF417 barcode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [How to create PDF417 barcode and export PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

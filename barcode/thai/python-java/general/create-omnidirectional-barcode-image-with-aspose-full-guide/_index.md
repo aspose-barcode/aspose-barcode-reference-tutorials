@@ -51,10 +51,6 @@ title: สร้างภาพบาร์โค้ดแบบหลายท�
 url: /th/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดแบบหลายทิศทางด้วย Aspose – คู่มือเต็ม
 
 เคยต้องการ **สร้างภาพบาร์โค้ดแบบหลายทิศทาง** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการโลจิสติกส์และค้าปลีก ฟอร์แมต DataBar Stacked Omnidirectional คือเคล็ดลับสำหรับการเข้ารหัสที่กะทัดรัดและความหนาแน่นสูง.  
@@ -267,8 +263,3 @@ catch (ArgumentException ex)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

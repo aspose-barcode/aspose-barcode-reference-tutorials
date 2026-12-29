@@ -54,10 +54,6 @@ title: Jak vygenerovat čárový kód se speciálními znaky v C#
 url: /cs/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód se speciálními znaky v C#
 
 Pokud potřebujete v C# vygenerovat čárový kód se speciálními znaky, tento návod vám poskytne kompletní, připravené řešení. Ať už kódujete diakritické písmena jako **Å** nebo symboly jako **©**, níže uvedené kroky vám umožní vytvořit čárový kód MacroPdf417, který zachová každý znak přesně tak, jak jste jej zadali.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Čárový kód se speciálními znaky – Kompletní průvodce generováním PDF417 pomocí](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Jak vygenerovat obrázek PDF417 čárového kódu v C# s Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

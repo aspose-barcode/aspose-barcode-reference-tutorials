@@ -31,10 +31,6 @@ title: Создание штрих‑кода RM4SCC в C# – Полное ру
 url: /ru/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода RM4SCC в C# – Полное руководство по установке высоты
 
 Когда‑нибудь вам нужно было **создать штрих‑код RM4SCC** в приложении .NET, но вы не знали, как управлять его размером? Вы не одиноки. Независимо от того, создаёте ли вы систему рассылки или панель логистики, правильная высота штрих‑кода может стать разницей между успешным сканированием и неудачей.
@@ -265,8 +261,3 @@ dotnet run
 - [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Как создать тихую зону штрих‑кода для Code 16K с использованием Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

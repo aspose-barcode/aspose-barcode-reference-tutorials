@@ -10,10 +10,6 @@ url: /el/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Ποσοστού Πλατύ-Στενό Μονοδιάστατου
 
 Αναζητάτε πώς να **δημιουργήσετε barcode** εύκολα στις .NET εφαρμογές σας; Το Aspose.BarCode for .NET κάνει τη δημιουργία barcode σε έργα Visual Studio απλή και ισχυρή. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία μονοδιάστατων barcode με προσαρμοσμένο ποσοστό πλατύ-στενό, θα εξηγήσουμε γιατί το ποσοστό είναι σημαντικό και θα σας δείξουμε πώς να το ρυθμίσετε για διαφορετικά περιβάλλοντα σάρωσης.
@@ -145,10 +141,3 @@ A: Ναι, η ιδιότητα `WideNarrowRatio` εφαρμόζεται σε ό�
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

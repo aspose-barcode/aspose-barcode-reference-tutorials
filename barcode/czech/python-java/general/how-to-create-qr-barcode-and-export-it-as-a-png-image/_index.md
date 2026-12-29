@@ -55,10 +55,6 @@ title: Jak vytvořit QR kód a exportovat jej jako PNG obrázek
 url: /cs/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit QR barcode a exportovat jej jako PNG obrázek
 
 Pokud potřebujete **vytvořit QR barcode** v aplikaci .NET, tento průvodce vám přesně ukáže **jak generovat QR** kódy, nakonfigurovat verzi **Micro QR** a **vytvořit QR image** soubory, které lze použít v reportech, mobilních aplikacích nebo tištěných materiálech. Řešení funguje s nejnovější verzí Aspose.BarCode pro .NET (v23.9) a vyžaduje jen několik řádků kódu v C#.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode – krok za krokem](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Jak vytvořit micro pdf417 čárový kód a vygenerovat PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

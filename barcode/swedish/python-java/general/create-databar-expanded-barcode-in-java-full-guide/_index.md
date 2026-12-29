@@ -33,10 +33,6 @@ title: Skapa Databar Expanded-streckkod i Java – fullständig guide
 url: /sv/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa databar expanded barcode i Java – fullständig guide
 
 Om du behöver **skapa databar expanded barcode** i Java, visar den här handledningen exakt **hur du genererar databar**-bilder med hjälp av Aspose.BarCode-biblioteket. Du kommer också att lära dig hur du konfigurerar **barcode generator rows** och **export barcode image**-filer i PNG-format.
@@ -170,8 +166,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod java: Skapa en exakt streckkodbild](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [databar expanded stacked streckkodsguide – hur man genererar och dimensionerar den i C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Hur man skapar omnidirektionell Databar-streckkod i C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

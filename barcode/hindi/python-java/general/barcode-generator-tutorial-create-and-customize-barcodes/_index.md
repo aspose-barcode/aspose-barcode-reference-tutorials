@@ -35,10 +35,6 @@ title: 'बारकोड जेनरेटर ट्यूटोरियल:
 url: /hi/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर ट्यूटोरियल: बारकोड बनाना और अनुकूलित करना
 
 यदि आपको एक **barcode generator tutorial** चाहिए, तो यह गाइड आपको टेक्स्ट से बारकोड बनाने, उसकी दिखावट को अनुकूलित करने, और उसे इमेज के रूप में एक्सपोर्ट करने की पूरी प्रक्रिया से परिचित कराएगा। चाहे आप शिपिंग लेबल सिस्टम बना रहे हों या प्रोडक्ट इन्वेंटरी टूल, आप कुछ ही कोड लाइनों में बारकोड के आयाम, रंग, और फ़ाइल फ़ॉर्मेट को कैसे अनुकूलित किया जाए, देखेंगे।
@@ -187,8 +183,3 @@ class Program
 - [जावा में Aspose.BarCode के साथ बारकोड टेक्स्ट को जेनरेट और पोजिशन करना सीखें – टेक्स्ट और स्टाइल को कस्टमाइज़ करें](/barcode/english/java/text-and-styling/)
 - [जावा में Aspose.BarCode के साथ code128 बारकोड इमेजेज कैसे बनाएं](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [जावा में Aspose.BarCode के साथ बारकोड इमेज कैसे जेनरेट करें](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

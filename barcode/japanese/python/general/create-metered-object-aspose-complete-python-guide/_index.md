@@ -45,10 +45,6 @@ title: Asposeでメータードオブジェクトを作成 – 完全Pythonガ�
 url: /ja/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metered Object Aspose の作成 – 完全な Python ガイド
 
 Python プロジェクトで **create metered object aspose** する方法を考えたことはありますか？バーコードスキャナーのプロトタイプを作っていて、ライセンス手順でつまずいているかもしれません。正しい呼び出し方さえ分かれば、メーターライセンスの設定は意外と簡単です。このチュートリアルでは、**set public private keys** に必要な正確なコードを順に解説し、各行がなぜ重要なのかを説明し、ライセンスが有効かどうかを確認する方法を示します。
@@ -299,8 +295,3 @@ python aspose_metered_demo.py
 - [Aspose.Barcode で Codabar バーコードを作成 – ジェネレータ＆リーダー API](/barcode/english/)
 - [Java でバーコード生成 - Aspose.BarCode を使用してコードテキストを設定](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Java でバーコード生成 – Aspose.BarCode で画像解像度を設定](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

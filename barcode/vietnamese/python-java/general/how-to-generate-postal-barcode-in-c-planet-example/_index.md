@@ -50,10 +50,6 @@ title: Cách tạo mã vạch bưu chính trong C# – ví dụ planet
 url: /vi/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# – ví dụ Planet
 
 Nếu bạn cần tạo mã vạch bưu chính trong C#, hướng dẫn này sẽ đưa bạn qua một giải pháp hoàn chỉnh. Bạn sẽ thấy một ví dụ thực tế về mã vạch Planet mã hoá một chuỗi số, cho phép bạn đặt độ rộng của mã vạch và lưu cả hình ảnh các thanh đầy và trống.
@@ -237,8 +233,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Cách đặt độ rộng và tạo mã vạch Planet trong C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

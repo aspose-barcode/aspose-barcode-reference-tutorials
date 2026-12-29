@@ -8,10 +8,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用した 1 次元 Databar の GS1 エンコードの作成
 
 このチュートリアルでは、.NET 用 Aspose.BarCode ライブラリを使用して、GS1 標準に準拠した **1 次元 Databar** バーコードを **作成** します。厳格な GS1 検証が必要な場合でも、より柔軟なバーコードが必要な場合でも、ライブラリのインストールからエンコード例外の処理まで、すべての手順を詳しく解説しますので、独自のアプリケーションで信頼性の高いバーコードを生成できます。
@@ -127,10 +123,3 @@ GS1 エンコードは、バーコード内のデータ（例: 製品識別子�
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

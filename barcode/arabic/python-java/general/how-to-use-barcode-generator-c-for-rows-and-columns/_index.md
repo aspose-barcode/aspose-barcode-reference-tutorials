@@ -64,10 +64,6 @@ title: كيفية استخدام مولد الباركود C# للصفوف وا�
 url: /ar/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولّد الباركود C# للصفوف والأعمدة
 
 إذا كنت بحاجة إلى **مولّد باركود C#** يتيح لك التحكم في التخطيط البصري لباركود Databar Expanded Stacked، فإن هذا الدليل يقدم لك حلًا كاملاً وقابلاً للتنفيذ. ستتعلم **كيفية ضبط الصفوف** و**كيفية ضبط الأعمدة** بحيث يتطابق الصورة المولدة مع التصميم الدقيق الذي تحتاجه.
@@ -243,8 +239,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

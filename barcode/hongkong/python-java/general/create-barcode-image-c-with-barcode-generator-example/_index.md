@@ -28,10 +28,6 @@ title: 使用條碼產生器範例在 C# 中建立條碼圖像
 url: /zh-hant/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用條碼產生器範例在 C# 中建立條碼影像
 
 如果您需要 **在 C# 中建立條碼影像** 以供產品標籤、庫存追蹤或行動掃描使用，本教學將示範完整解決方案。您將看到一個 **條碼產生器範例 C#**，只需幾行程式碼即可設定模組寬度、條碼高度，並將 PNG 檔案儲存下來。
@@ -193,8 +189,3 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

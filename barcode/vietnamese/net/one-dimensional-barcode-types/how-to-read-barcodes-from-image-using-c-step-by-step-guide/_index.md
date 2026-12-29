@@ -53,10 +53,6 @@ title: Cách đọc mã vạch từ hình ảnh bằng C# – hướng dẫn t�
 url: /vi/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch từ hình ảnh bằng C# – hướng dẫn từng bước
 
 Nếu bạn cần **đọc mã vạch từ hình ảnh** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc bài học, bạn sẽ có một chương trình hoàn chỉnh, có thể chạy được, trích xuất cả dữ liệu mã vạch cơ bản và các trường riêng của Macro PDF417.
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [How to read barcode from image c# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

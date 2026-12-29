@@ -66,10 +66,6 @@ url: /sv/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod och lägger till den i PDF i Java
 
 ## Introduktion
@@ -197,11 +193,3 @@ Förbättra dina Java‑applikationer med streckkodigenkänning med Aspose.BarCo
 - [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Generera streckkod i Java med Aspose.BarCode – Specificera symbologi](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Hur man genererar streckkod i Java: Skapa och ställa in storlek för hela bilden](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

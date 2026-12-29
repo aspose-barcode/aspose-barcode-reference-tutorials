@@ -54,10 +54,6 @@ title: วิธีสร้างบาร์โค้ดดาวเครา�
 url: /th/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Planet barcode ด้วยแถบเต็มและแถบว่าง
 
 หากคุณต้องการ **สร้าง planet barcode** ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่า如何สร้างทั้งเวอร์ชันแถบเต็มและแถบว่าง คุณจะได้เรียนรู้วิธีตั้งความกว้างของแถบ (X‑dimension) การสลับคุณสมบัติ `FilledBars` และการบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดด้วยไลบรารี Aspose.Barcode  
@@ -235,8 +231,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [สร้าง planet barcode ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

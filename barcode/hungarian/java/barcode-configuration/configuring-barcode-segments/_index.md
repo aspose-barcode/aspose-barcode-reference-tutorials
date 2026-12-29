@@ -69,10 +69,6 @@ url: /hu/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód konfigurálása szegmensekkel Java-ban
 
 A mai gyorsan változó digitális világban a **hogyan generáljunk szegmentált vonalkódot java** hatékonyan gyakori kérdés a Java fejlesztők körében. Az Aspose.BarCode for Java egyszerűvé teszi ezt a feladatot, lehetővé téve, hogy néhány kódsorral összetett, szegmentált adatokat tartalmazó vonalkódokat hozzunk létre. Ez az útmutató végigvezeti a teljes folyamaton – a környezet beállításától a kész kép mentéséig –, hogy magabiztosan hozzáadhassa a vonalkód funkciót bármely Java alkalmazáshoz.
@@ -189,15 +185,8 @@ A: Igen, fedezze fel az Aspose.BarCode funkcióit a [ingyenes próba](https://re
 **Tesztelve:** Aspose.BarCode Java 24.11 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan generáljunk vonalkódot Java – Teljes konfigurációs útmutató](/barcode/java/barcode-configuration/)
 - [Vonalkód generálása Java: Mentés stream-ekbe az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java vonalkód könyvtár – Vonalkód hozzáadása PDF-hez az Aspose használatával](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

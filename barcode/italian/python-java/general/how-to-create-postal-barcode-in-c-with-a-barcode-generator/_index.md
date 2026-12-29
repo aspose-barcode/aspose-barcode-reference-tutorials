@@ -35,10 +35,6 @@ title: Come creare un codice a barre postale in C# con un generatore di codici a
 url: /it/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre postale in C# con un generatore di codici a barre
 
 Se hai bisogno di **creare un codice a barre postale** per un sistema di spedizione, questa guida mostra il flusso di lavoro completo. Vedrai come generare il codice a barre, impostare l’altezza delle barre e salvare i file PNG risultanti usando un generatore di codici a barre in C#.
@@ -202,8 +198,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare immagini di codice a barre postale in C# usando Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [Come creare un codice a barre postale in C# con dimensioni personalizzate e output PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Crea immagini di codice a barre postale – Cambia facilmente l’altezza del codice a barre](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

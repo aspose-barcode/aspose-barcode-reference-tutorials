@@ -58,10 +58,6 @@ url: /tr/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Barkod Okuyucu Kütüphanesi: Aspose.BarCode ile Barkod Yönelimini Algıla
 
 ## Giriş
@@ -176,11 +172,3 @@ A5: Aspose.BarCode dokümantasyonunda kapsamlı örnek kodlar bulunuyor ([Aspose
 - [Görüntüden Barkod Okuma – Aspose.BarCode ile Java’da Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java’da Barkod Okuma: Daha Hızlı Görüntü İşleme İçin Yüksek Performanslı Barkod Okuyucu](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Java’da Aspose.BarCode Kullanarak 1D Barkodları Nasıl Okunur](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /sv/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Patch Code-streckkoder med Aspose.BarCode för .NET
 
 I den här handledningen kommer du att lära dig **hur man genererar Patch Code-streckkoder med aspose barcode .net**. Patch Codes är tvådimensionella symboler som hjälper till att organisera och hämta dokument i stora arkiv. I slutet av guiden kommer du att kunna lägga till Patch Code-streckkoder i vilken .NET‑applikation som helst med bara några rader kod.
@@ -139,10 +135,3 @@ I den här handledningen utforskade vi hur man genererar Patch Code‑streckkode
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

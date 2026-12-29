@@ -53,10 +53,6 @@ title: Hur man genererar streckkod i C# – Komplett programmeringsguide
 url: /sv/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod i C# – Komplett programmeringsguide
 
 Har du någonsin undrat **hur man genererar streckkod** i C# utan att kämpa med kryptiska bibliotek? Du är inte ensam. Oavsett om du behöver en liten lageretikett eller en elegant biljett‑QR, kan det vara en riktig tidsbesparing att skapa en streckkod programmässigt. I den här handledningen går vi igenom varje steg—**hur man ställer in dimensioner**, finjusterar layouten och slutligen exporterar en **streckkodsgenerator för PNG**‑bilder.
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

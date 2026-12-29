@@ -57,10 +57,6 @@ title: C#'ta çok yönlü barkod oluşturma – Adım Adım Rehber
 url: /tr/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta çok yönlü barkod oluşturma – Adım Adım Kılavuz
 
 Hiç GS1 DataBar Omni‑Directional sembolojesine uygun bir C# barkod oluşturmanın nasıl olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Bu öğreticide **çok yönlü barkod** görüntülerini sıfırdan oluşturacağız, X‑boyutunu ayarlayacağız ve çubuk yüksekliğiyle oynayacağız—hepsi Aspose.BarCode kütüphanesini kullanarak.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

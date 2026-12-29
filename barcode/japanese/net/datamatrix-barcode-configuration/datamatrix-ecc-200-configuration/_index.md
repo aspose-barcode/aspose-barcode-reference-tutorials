@@ -66,10 +66,6 @@ url: /ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用して DataMatrix バーコード (ECC 200) を作成する方法
 
 ## はじめに
@@ -186,15 +182,8 @@ Aspose.BarCode for .NET を使用して **DataMatrix バーコード** (ECC 20
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.BarCode for .NET を使用して DataMatrix ECC 000-140 バーコードを生成する方法](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Aspose.BarCode for .NET を使用して DataMatrix バーコードを読み取る方法](/barcode/net/datamatrix-barcode-reading/)
 - [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

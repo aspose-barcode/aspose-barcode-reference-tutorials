@@ -31,10 +31,6 @@ title: 如何在 C# 中解码 PDF417 条形码 – 完整指南
 url: /zh/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中解码 PDF417 条形码 – 完整指南
 
 如果您需要在 .NET 项目中 **how to decode pdf417**，本教程将向您展示具体步骤。您将看到如何从单张图片中读取多个条形码并在清晰的控制台输出中显示条形码数据。完成后，您将拥有一个可直接运行的 C# 程序，能够处理 Macro PDF417 解码且没有任何缺失。
@@ -202,8 +198,3 @@ Decoding finished. Press any key to exit.
 - [如何在 C# 中读取 PDF417 – 完整条形码示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [如何设置 PDF417 条形码的错误级别 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

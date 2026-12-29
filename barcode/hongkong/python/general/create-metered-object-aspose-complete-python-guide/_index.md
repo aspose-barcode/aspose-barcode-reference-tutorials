@@ -45,10 +45,6 @@ title: 建立計量物件 Aspose – 完整 Python 指南
 url: /zh-hant/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Aspose 計量物件 – 完整 Python 指南
 
 有沒有想過如何在 Python 專案中 **create metered object aspose**？也許你正在原型開發條碼掃描器，而授權步驟總是卡住你。好消息是，只要知道正確的呼叫方式，設定計量授權其實相當簡單。在本教學中，我們會一步步示範你需要的 **set public private keys** 程式碼，說明每一行的意義，並展示如何驗證授權是否已啟用。
@@ -284,8 +280,3 @@ python aspose_metered_demo.py
 - [使用 Aspose.Barcode 建立 Codabar 條碼 – 產生器與讀取器 API](/barcode/english/)
 - [產生條碼 Java - 使用 Aspose.BarCode 設定條碼文字](/barcode/english/java/text-and-styling/setting-code-text/)
 - [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /cs/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace řádků a sloupců Codablock F v Aspose.BarCode pro .NET
 
 V tomto podrobném tutoriálu **vytvoříte obrázek čárového kódu c#** konfigurací řádků a sloupců Codablock F pomocí Aspose.BarCode pro .NET. Codablock F je vysoce hustý 2D čárový kód široce používaný pro **generování čárových kódů na přepravní štítky** v aplikacích, jako je sledování zásilek, inventář ve skladu a dokumentace přepravy. Provedeme vás každým příkladem, vysvědíme, proč je každé nastavení důležité, a ukážeme, jak přizpůsobit velikost čárového kódu specifikacím vašeho štítku.
@@ -193,14 +189,8 @@ A: Oficiální dokumentace poskytuje další ukázky a pokročilé scénáře. V
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přizpůsobit čárový kód – Poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

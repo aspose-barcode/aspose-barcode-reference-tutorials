@@ -47,10 +47,6 @@ url: /fr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une image de code-barres en Java – guide complet
 
 Si vous devez **créer une image de code-barres** en Java rapidement et de manière fiable, vous êtes au bon endroit. Ce hub regroupe tous les tutoriels Aspose.BarCode for Java dont vous pourriez avoir besoin — des concepts de base aux techniques de rendu avancées. Que vous cherchiez à **manipuler des images de code-barres**, **lire des codes-barres depuis un PDF en Java**, ou **configurer la symbologie des codes-barres**, nous avons empaqueté le savoir en guides courts et pratiques que vous pouvez suivre étape par étape.
@@ -202,10 +198,3 @@ Débloquez le potentiel de la génération de codes‑barres Java avec Aspose.Ba
 - [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Taille personnalisée de code‑barres Java - Configurer des dimensions exactes avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Comment générer un code‑barres Java : enregistrer dans des flux avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

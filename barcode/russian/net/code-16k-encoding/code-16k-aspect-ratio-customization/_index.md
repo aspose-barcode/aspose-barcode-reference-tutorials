@@ -60,10 +60,6 @@ url: /ru/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка соотношения сторон штрих‑кода Code 16K с помощью Aspose.BarCode для .NET
 
 Создание штрих‑кодов программно может показаться сложным, но с правильным **barcode generator tutorial c#** вы сможете приступить к работе за считанные минуты. В этом руководстве вы узнаете, как **create custom barcode .net** решения, генерирующие штрих‑коды Code 16K с любым необходимым соотношением сторон. Независимо от того, создаёте ли вы настольную систему учёта запасов или веб‑решение для маркировки, приведённые ниже шаги дают вам полный контроль над соотношением ширины к высоте, обеспечивая надёжное сканирование и профессиональный внешний вид.
@@ -190,8 +186,3 @@ A5: Да, вы можете скачать полностью функциона
 - [Как настроить штрих‑код – кодирование Code 16K с помощью .NET](/barcode/net/code-16k-encoding/)
 - [Как создать тихую зону штрих‑кода для Code 16K с использованием Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Как сгенерировать штрих‑код Aztec с пользовательским соотношением сторон с помощью Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

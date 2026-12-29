@@ -47,10 +47,6 @@ title: 條碼產生器範例 – 建立 Planet 與 RM4SCC 條碼並自訂高度
 url: /zh-hant/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條碼產生器範例 – 使用自訂高度建立 Planet 與 RM4SCC 條碼
 
 如果您在尋找 **barcode generator example**，本指南提供完整、可直接執行的解決方案。您將會看到 **how to create planet barcode** 圖片的製作方式、學習 **how to set barcode height** 的設定方法，並了解自動與手動尺寸之間的細微差異。
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [如何使用 Python 產生 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [如何使用 C# 條碼產生器建立 Planet 條碼](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

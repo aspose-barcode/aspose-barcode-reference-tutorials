@@ -92,10 +92,6 @@ title: C#でバーコードジェネレータのQRバイトを使用する方法
 url: /ja/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で barcode generator QR bytes を使用する方法
 
 QR バーコードで生のバイトデータを扱う必要がある場合、**barcode generator QR bytes** アプローチを使用すると、提供したデータをそのままエンコードできます。このチュートリアルでは、バイト配列から QR コードを作成し、C# で **QR コードのサイズをカスタマイズ**する方法をステップバイステップで説明します。
@@ -243,8 +239,3 @@ namespace QrBytesExample
 - [Barcode Generator .NET を使用した Aztec バイトのエンコード方法](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose バーコード生成を使用して C# でバーコードサイズをカスタマイズする方法](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [バーコードジェネレーターチュートリアル：バーコードの作成とカスタマイズ](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

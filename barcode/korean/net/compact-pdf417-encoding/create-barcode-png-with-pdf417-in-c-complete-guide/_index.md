@@ -34,10 +34,6 @@ title: C#에서 PDF417로 바코드 PNG 만들기 – 완전 가이드
 url: /ko/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417으로 바코드 PNG 만들기 – 완전 가이드
 
 C# 코드에서 **바코드 PNG 만들기**가 필요하다면, 이 가이드가 정확한 방법을 보여줍니다. PDF417 바코드 생성, 행 변경, 주요 매개변수 설정을 단계별로 안내한 뒤 결과를 PNG 이미지로 저장합니다.
@@ -228,8 +224,3 @@ PNG는 손실 없는 품질을 제공하므로, 특히 바코드를 인쇄할 �
 - [C#에서 PDF417 바코드를 생성하고 PNG로 내보내는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Aspose.BarCode를 사용해 C#에서 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [C#에서 사용자 정의 종횡비로 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

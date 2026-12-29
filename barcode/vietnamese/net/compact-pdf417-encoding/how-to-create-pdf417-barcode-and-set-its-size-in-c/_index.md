@@ -34,10 +34,6 @@ title: Cách tạo mã vạch PDF417 và đặt kích thước trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch PDF417 và đặt kích thước trong C#
 
 Nếu bạn cần **tạo mã vạch PDF417** trong C#, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch, kiểm soát kích thước của nó và lưu kết quả dưới dạng tệp ảnh. Dù bạn đang xây dựng hệ thống vé, nhãn logistics, hay chứng chỉ bảo mật, việc nắm vững định dạng PDF417 cho phép bạn mã hoá lượng lớn dữ liệu trong một hình ảnh gọn gàng.
@@ -235,8 +231,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách Đặt Mức Lỗi trong Mã Vạch PDF417 – Hướng Dẫn Đầy Đủ](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Tạo Siêu Dữ Liệu Mã Vạch PDF417 trong C# – Hướng Dẫn Chi Tiết](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

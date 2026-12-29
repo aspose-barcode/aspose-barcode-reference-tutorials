@@ -37,10 +37,6 @@ title: Πώς να ορίσετε το ύψος του barcode και να δη�
 url: /el/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το ύψος του barcode, δημιουργήστε barcode DataBar σε C#
 
 Αν χρειάζεστε να **how to set barcode** διαστάσεις προγραμματιστικά, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να δημιουργήσετε ένα DataBar Omni‑directional barcode, να προσαρμόσετε το ύψος του και να αποθηκεύσετε και τις δύο εκδόσεις ως αρχεία PNG.
@@ -203,8 +199,3 @@ class Program
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Πώς να δημιουργήσετε εικόνες PNG databar με C# και Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Πώς να δημιουργήσετε barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

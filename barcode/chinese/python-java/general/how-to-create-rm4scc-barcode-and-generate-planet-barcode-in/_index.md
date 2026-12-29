@@ -31,10 +31,6 @@ title: 如何在 C# 中创建 RM4SCC 条码并生成 Planet 条码
 url: /zh/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 RM4SCC 条形码并生成 Planet 条形码
 
 如果您需要为邮政应用 **创建 RM4SCC 条形码**，本指南将向您展示具体步骤。您还将学习如何 **生成 Planet 条形码**，包括自动高度和固定高度两种方式，从而使相同的代码适用于任何邮政符号。
@@ -215,8 +211,3 @@ class Program
 - [在 C# 中创建 RM4SCC 条形码 – 设置高度的完整指南](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [条形码生成器 C# – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [在 C# 中生成邮政条形码 – 包含 Planet 条形码的完整指南](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

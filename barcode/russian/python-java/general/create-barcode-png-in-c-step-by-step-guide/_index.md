@@ -54,10 +54,6 @@ title: Создание PNG‑штрихкода в C# – пошаговое �
 url: /ru/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG‑изображения штрих‑кода в C# – пошаговое руководство
 
 Если вам нужно **создать PNG‑изображение штрих‑кода** в C#, это руководство покажет, как это сделать. Вы сгенерируете многослойный всенаправленный DataBar‑штрих‑код, сохраните его в файл PNG и узнаете **как изменить соотношение сторон**, чтобы адаптировать его к различным условиям сканирования.
@@ -208,8 +204,3 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

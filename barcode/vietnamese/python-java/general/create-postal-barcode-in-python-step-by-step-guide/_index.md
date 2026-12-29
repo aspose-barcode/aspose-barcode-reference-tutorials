@@ -31,10 +31,6 @@ title: Tạo mã vạch bưu chính trong Python – hướng dẫn từng bư�
 url: /vi/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch bưu chính trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho các ứng dụng gửi thư, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Python. Bạn sẽ thấy một ví dụ ngắn gọn, có thể chạy được, chuyển một chuỗi đơn giản thành hình ảnh PNG chất lượng cao bằng ký hiệu RM4SCC.  
@@ -201,8 +197,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Cách tạo mã vạch từ chuỗi trong Python bằng Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [Cách tạo ảnh mã vạch trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

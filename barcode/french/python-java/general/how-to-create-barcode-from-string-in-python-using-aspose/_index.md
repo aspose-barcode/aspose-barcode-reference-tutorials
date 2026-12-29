@@ -35,10 +35,6 @@ title: Comment créer un code‑barres à partir d’une chaîne en Python avec 
 url: /fr/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres à partir d’une chaîne en Python avec Aspose
 
 Si vous devez **créer un code‑barres à partir d’une chaîne** rapidement, Aspose.Barcode pour Python rend cela simple. Dans ce guide, vous verrez exactement **comment générer des images de code‑barres**, ajuster la dimension X et enregistrer le résultat au format PNG — le tout en quelques lignes de code.
@@ -217,8 +213,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

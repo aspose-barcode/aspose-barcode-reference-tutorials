@@ -31,10 +31,6 @@ title: Create RM4SCC barcode C# and set barcode height
 url: /python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create RM4SCC barcode C# and set barcode height
 
 Create RM4SCC barcode C# quickly using the Aspose.BarCode library. This tutorial shows **how to set barcode height** and customize other visual properties so the barcode fits your layout exactly.
@@ -176,17 +172,10 @@ class Program
         planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", Bar
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

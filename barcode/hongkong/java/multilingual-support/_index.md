@@ -12,10 +12,6 @@ url: /zh-hant/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多語言 PDF417 條碼 Java
 
 ## 介紹
@@ -80,10 +76,3 @@ PDF417 是一種堆疊式線性條碼格式，可編碼大量資料，包括 Uni
 **最後更新：** 2026-04-23  
 **測試版本：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

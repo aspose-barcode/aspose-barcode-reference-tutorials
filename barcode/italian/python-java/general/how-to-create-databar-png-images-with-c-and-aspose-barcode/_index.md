@@ -35,10 +35,6 @@ title: Come creare immagini PNG databar con C# e Aspose.BarCode
 url: /it/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare immagini PNG databar con C# e Aspose.BarCode
 
 Se hai bisogno di **creare file PNG databar** in un'applicazione .NET, questa guida ti mostra esattamente come fare. Vedrai un esempio completo e eseguibile che genera codici DataBar impilati omnidirezionali, configura i parametri chiave e salva due file PNG con diversi rapporti di aspetto.
@@ -150,8 +146,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare e regolare l'altezza del codice a barre One-Dimensional Databar usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Creare codifica GS1 One-Dimensional Databar con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Generare codice a barre Databar Aspose.BarCode usando l'API .NET – Configurazione di righe e colonne](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

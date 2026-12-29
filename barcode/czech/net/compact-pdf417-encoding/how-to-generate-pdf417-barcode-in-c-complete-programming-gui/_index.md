@@ -55,10 +55,6 @@ title: Jak vygenerovat čárový kód PDF417 v C# – kompletní programovací p
 url: /cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat PDF417 čárový kód v C# – kompletní programovací průvodce
 
 Pokud potřebujete **vygenerovat PDF417 čárový kód** v .NET aplikaci, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který vytvoří PDF417 čárový kód, nastaví jeho rozměry a uloží jej jako PNG obrázek.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vygenerovat PDF417 čárový kód v C# s vlastními rozměry](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Jak vygenerovat PDF417 čárový kód v C# a nastavit velikost čárového kódu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Jak vygenerovat PDF417 čárový kód v C# s generátorem čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

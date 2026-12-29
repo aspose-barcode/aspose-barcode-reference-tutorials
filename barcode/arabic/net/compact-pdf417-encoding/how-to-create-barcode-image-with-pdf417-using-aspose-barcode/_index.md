@@ -34,10 +34,6 @@ title: كيفية إنشاء صورة باركود بصيغة PDF417 باستخ�
 url: /ar/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود PDF417 باستخدام Aspose.BarCode في C#
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** لملصق منتج أو تذكرة أو نظام جرد، يوضح لك هذا الدليل الخطوات الدقيقة. سنقوم بإنشاء باركود PDF417، وضبط عدد الأعمدة، وتمكين الاختصار بحيث يبقى الصورة مدمجة. في النهاية ستحصل على ملف PNG جاهز للاستخدام يمكنك تضمينه في أي مكان.
@@ -209,8 +205,3 @@ Barcode image saved to: C:/Barcodes/CompactPdf417.png
 
 - [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /it/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea codice a barre codabar con Aspose.Barcode – API generatore e lettore
 
 ## Risposte rapide
@@ -92,9 +88,8 @@ Per generare un codice a barre Codabar utilizzi la classe `BarcodeGenerator`, ch
 > **Suggerimento professionale:** Quando hai bisogno di impostare i parametri **configure pdf417 barcode** (ad es., livello di correzione degli errori o righe/colonne), la stessa classe `BarcodeGenerator` offre proprietà dedicate sotto `Pdf417EncodeMode`.
 
 ## Tutorial Aspose.Barcode per .NET
-{{% alert color="primary" %}}
-Intraprendi un viaggio di programmazione per padroneggiare Aspose.Barcode, l'API definitiva per generatore e lettore, con i nostri tutorial completi. Che tu sia uno sviluppatore esperto o alle prime armi, la nostra guida ti accompagnerà attraverso il processo di installazione, svelerà le complessità della creazione di codici a barre e ti consentirà di personalizzare i tuoi codici con facilità. Impara tecniche di ottimizzazione per migliorare le prestazioni, garantendo che le tue applicazioni funzionino senza intoppi. Eleva le tue competenze di programmazione oggi e sblocca il pieno potenziale di Aspose.Barcode, trasformando la generazione e la scansione dei codici a barre in un'arte padroneggiata in poco tempo.
-{{% /alert %}}
+> [!NOTE]
+> Intraprendi un viaggio di programmazione per padroneggiare Aspose.Barcode, l'API definitiva per generatore e lettore, con i nostri tutorial completi. Che tu sia uno sviluppatore esperto o alle prime armi, la nostra guida ti accompagnerà attraverso il processo di installazione, svelerà le complessità della creazione di codici a barre e ti consentirà di personalizzare i tuoi codici con facilità. Impara tecniche di ottimizzazione per migliorare le prestazioni, garantendo che le tue applicazioni funzionino senza intoppi. Eleva le tue competenze di programmazione oggi e sblocca il pieno potenziale di Aspose.Barcode, trasformando la generazione e la scansione dei codici a barre in un'arte padroneggiata in poco tempo.
 
 Queste sono alcune risorse utili:
  
@@ -113,9 +108,8 @@ Queste sono alcune risorse utili:
 - [Configurazione Codice a Barre DotCode](./net/dotcode-barcode-configuration/)
 
 ## Tutorial Aspose.Barcode per Java
-{{% alert color="primary" %}}
-Immergiti nel dinamico mondo della programmazione Java con tutorial e esempi completi di Aspose.BarCode per Java. Che tu sia uno sviluppatore esperto desideroso di migliorare le proprie competenze o un neofita pronto a esplorare l'integrazione dei codici a barre, questa serie di tutorial offre una guida olistica. Dalle basi fondamentali di [Barcode Basics](./java/barcode-basics/) a temi avanzati come [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), ogni tutorial è progettato per fornirti le conoscenze necessarie per un'integrazione fluida, personalizzazione e riconoscimento dei codici a barre nelle applicazioni Java. Eleva il tuo percorso di programmazione e sblocca il vasto potenziale di Aspose.BarCode, padroneggiando l'arte della manipolazione dei codici a barre con guide passo‑passo ed esempi pratici.
-{{% /alert %}}
+> [!NOTE]
+> Immergiti nel dinamico mondo della programmazione Java con tutorial e esempi completi di Aspose.BarCode per Java. Che tu sia uno sviluppatore esperto desideroso di migliorare le proprie competenze o un neofita pronto a esplorare l'integrazione dei codici a barre, questa serie di tutorial offre una guida olistica. Dalle basi fondamentali di [Barcode Basics](./java/barcode-basics/) a temi avanzati come [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), ogni tutorial è progettato per fornirti le conoscenze necessarie per un'integrazione fluida, personalizzazione e riconoscimento dei codici a barre nelle applicazioni Java. Eleva il tuo percorso di programmazione e sblocca il vasto potenziale di Aspose.BarCode, padroneggiando l'arte della manipolazione dei codici a barre con guide passo‑passo ed esempi pratici.
 
 Queste sono alcune risorse utili:
 
@@ -158,10 +152,3 @@ A: Dimenticare di includere i simboli di avvio/fine richiesti (A, B, C o D) rend
 **Ultimo aggiornamento:** 2026-09-18  
 **Testato con:** Aspose.Barcode 24.11 per .NET & Java  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

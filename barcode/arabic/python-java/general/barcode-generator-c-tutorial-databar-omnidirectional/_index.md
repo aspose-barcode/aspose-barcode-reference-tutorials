@@ -35,10 +35,6 @@ title: 'دليل توليد الباركود بلغة C#: DataBar Omnidirectiona
 url: /ar/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل توليد الباركود C# – إنشاء باركود DataBar Omnidirectional
 
 إذا كنت تبحث عن **دليل توليد الباركود C#**، فقد وصلت إلى المكان الصحيح. يشرح هذا الدليل كيفية إنشاء باركود DataBar Omnidirectional، وضبط XDimension بالبكسل، وتعديل ارتفاع الخطوط لإنتاج صور PNG.
@@ -182,8 +178,3 @@ namespace BarcodeDemo
 - [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [كيفية ضبط ارتفاع الباركود، إنشاء باركود DataBar في C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [كيفية إنشاء باركود Databar Omnidirectional في C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

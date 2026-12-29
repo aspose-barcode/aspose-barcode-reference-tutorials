@@ -64,10 +64,6 @@ title: How to Set License in Aspose.BarCode for Python – Complete Guide
 url: /python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set License in Aspose.BarCode for Python – Complete Guide
 
 Ever wondered **how to set license** for Aspose.BarCode when you’re coding in Python .NET? You’re not alone—many developers hit a snag the moment they try to run their first barcode generation script because the library refuses to work without a valid license.  
@@ -268,17 +264,10 @@ def main():
     if not apply
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

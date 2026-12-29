@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 맞춤 높이 만들기 – 일차원 바코드
 
 .NET 애플리케이션에서 **바코드 맞춤 높이**를 만들어야 할 때, Aspose.BarCode for .NET은 일차원 바코드의 시각적 모양을 완벽히 제어할 수 있게 해줍니다. 재고 라벨, POS 영수증, 배송 태그 등을 만들든, 바코드 높이를 미세 조정하면 최적의 스캔 성능과 깔끔한 외관을 확보할 수 있습니다. 이 단계별 가이드에서는 Aspose.BarCode for .NET을 사용해 일차원 바코드의 높이를 조정하는 방법을 모두 살펴보겠습니다.
@@ -117,10 +113,3 @@ A: 자세한 사용법은 [여기](https://reference.aspose.com/barcode/net/)의
 **마지막 업데이트:** 2026-02-22  
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

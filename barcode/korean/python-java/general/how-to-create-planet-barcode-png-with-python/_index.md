@@ -52,10 +52,6 @@ title: Python으로 행성 바코드 PNG 만들기
 url: /ko/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Planet 바코드 PNG 만들기
 
 Python을 사용하여 **planet barcode PNG**를 만들어야 한다면, 이 튜토리얼은 전체 과정을 단계별로 안내합니다. 또한 **planet barcode 생성 방법**을 단계별로 배우고, 외관을 설정한 뒤 고품질 PNG 이미지로 저장하는 방법을 배울 수 있습니다.
@@ -183,8 +179,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Python에서 바코드 PNG 만들기 – 전체 Aspose.Barcode 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Python에서 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [채워진 바와 빈 바를 사용한 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

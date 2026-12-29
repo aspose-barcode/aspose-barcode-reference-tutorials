@@ -48,10 +48,6 @@ title: Skapa Metered‑objekt Aspose – Komplett Python‑guide
 url: /sv/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Metered Object Aspose – Komplett Python-guide
 
 Har du någonsin undrat hur man **create metered object aspose** i ett Python‑projekt? Kanske prototyper du en streckkodsläsare och licenssteget ger dig problem. Den goda nyheten är att konfigurera en metered‑licens är ganska enkelt när du vet vilka anrop som behövs. I den här handledningen går vi igenom exakt kod du behöver för att **set public private keys**, förklarar varför varje rad är viktig, och visar hur du verifierar att licensen är aktiv.
@@ -305,8 +301,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

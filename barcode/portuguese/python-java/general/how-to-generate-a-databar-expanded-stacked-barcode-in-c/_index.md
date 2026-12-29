@@ -67,10 +67,6 @@ title: Como gerar um código de barras Databar Expanded Stacked em C#
 url: /pt/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar um código de barras databar expanded stacked em C#
 
 Se você precisar gerar um **databar expanded stacked** barcode em C#, este guia mostra como fazer. A simbologia databar expanded stacked é ideal para codificar grandes quantidades de dados de forma compacta, e você pode criar a imagem com apenas algumas linhas de código. Você também aprenderá como **gerar arquivos de imagem de código de barras** em diferentes formatos e personalizar linhas ou colunas para adequar ao seu ambiente de escaneamento.
@@ -306,8 +302,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Como definir colunas para um código de barras Databar Expanded Stacked – guia completo em C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Como criar um exemplo de gerador de código de barras em C# com DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [Guia de código de barras databar expanded stacked – como gerar e dimensionar em C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

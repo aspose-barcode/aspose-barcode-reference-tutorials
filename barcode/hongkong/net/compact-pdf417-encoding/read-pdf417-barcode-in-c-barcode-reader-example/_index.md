@@ -41,10 +41,6 @@ title: 在 C# 中建立主控台條碼掃描器 – 讀取 PDF417 條碼範例
 url: /zh-hant/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立主控台條碼掃描器 – 讀取 PDF417 條碼範例
 
 `BarCodeReader` 是 Aspose.BarCode 的核心類別，用於從影像解碼條碼並返回詳細的中繼資料。如果您需要從影像中讀取 PDF417 條碼資料，本指南將示範如何在 C# 中使用 **BarCodeReader** 類別。您將學習一個 **create console barcode scanner** 範例，該範例同時支援 macro PDF417，且能在單一影像中讀取多個條碼。
@@ -251,10 +247,3 @@ A: 啟用錯誤更正選項，例如 `reader.RecognitionOptions.CorrectErrors = 
 - [如何在 C 中讀取 Pdf417 – 完整條碼讀取器範例](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [讀取多個條碼 C 完整指南（含 Pdf417）](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [從影像解碼條碼 – 使用 C 條碼讀取器範例](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

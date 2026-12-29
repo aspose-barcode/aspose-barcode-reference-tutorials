@@ -68,10 +68,6 @@ url: /hi/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose के साथ बारकोड आयामों को अनुकूलित कैसे करें
 
 जब आपको लेबल, टिकट या इन्वेंट्री टैग के लिए **Aspose के साथ बारकोड बनाना** आवश्यक हो, तो प्रत्येक बार के सटीक आकार को नियंत्रित करना आवश्यक है। इस ट्यूटोरियल में आप **बारकोड को कैसे अनुकूलित करें** के आयाम—X‑डायमेंशन (संकीर्ण बार की चौड़ाई) और Y‑डायमेंशन (कुल बार की ऊँचाई)—को Aspose.BarCode Java API का उपयोग करके सीखेंगे। अंत तक आप **बारकोड को अनुकूलित** कर सकेंगे, **बारकोड इमेज जावा जनरेट करें**, और किसी भी Java प्रोजेक्ट के लिए आत्मविश्वास से **Aspose के साथ बारकोड बनाएं** कर सकेंगे।
@@ -208,11 +204,3 @@ Aspose.BarCode for Java के साथ X और Y आयामों का �
 - [कस्टम बारकोड आकार जावा - Aspose.BarCode के साथ सटीक आयाम कॉन्फ़िगर करें](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [जावा में Aspose.BarCode के साथ छोटे बारकोड लेबल कैसे बनाएं](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [बारकोड मार्जिन सेट करें जावा – Aspose के साथ बारकोड इमेज स्पेसिंग समायोजित करें](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

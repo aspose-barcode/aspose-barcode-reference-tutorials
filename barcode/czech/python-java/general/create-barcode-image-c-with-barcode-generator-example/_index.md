@@ -31,10 +31,6 @@ title: Vytvořte obrázek čárového kódu v C# s příkladem generátoru čár
 url: /cs/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu C# pomocí příkladu generátoru čárových kódů
 
 Pokud potřebujete **vytvořit obrázek čárového kódu C#** pro označování produktů, sledování zásob nebo mobilní skenování, tento průvodce ukazuje kompletní řešení. Uvidíte **příklad generátoru čárových kódů C#**, který nastavuje šířku modulu, výšku čáry a ukládá soubory PNG během několika řádků kódu.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Vytvoření obrázku čárového kódu C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Příklad generátoru čárových kódů – vytvoření DataBar obrázku v C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

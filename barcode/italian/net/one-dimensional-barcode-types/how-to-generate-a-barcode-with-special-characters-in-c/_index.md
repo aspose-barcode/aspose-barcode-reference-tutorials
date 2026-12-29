@@ -54,10 +54,6 @@ title: Come generare un codice a barre con caratteri speciali in C#
 url: /it/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre con caratteri speciali in C#
 
 Se hai bisogno di generare un codice a barre con caratteri speciali in C#, questa guida ti mostra una soluzione completa, pronta all'uso. Che tu stia codificando lettere accentate come **Å** o simboli come **©**, i passaggi seguenti ti consentono di creare un codice a barre MacroPdf417 che preserva ogni carattere esattamente come lo hai digitato.
@@ -227,8 +223,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Codice a barre con caratteri speciali – Guida completa alla generazione di PDF417](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Come generare un'immagine di codice a barre con Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Come generare un'immagine di codice a barre PDF417 in C# con Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

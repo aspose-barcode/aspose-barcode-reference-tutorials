@@ -60,10 +60,6 @@ title: C#でカスタムモードと拡張テキストを使用してQR画像を
 url: /ja/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムモードと拡張テキストで QR 画像を保存する（C#）
 
 エンコーディングモードを制御しながら **QR 画像を保存** したい場合、本ガイドではその手順を詳しく解説します。QR モードの設定方法、バーコードの外観カスタマイズ方法、UTF‑8 テキストを含む複数文字セットを混在させた拡張 QR コードの作成方法を学べます。
@@ -235,8 +231,3 @@ QR モードを制御しながら **QR 画像を保存** し、外観プロパ�
 - [How to save barcode as an image – complete C# guide](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose.BarCode ile ASP.NET'te GS1 barkodu nasıl oluşturulur
 url: /tr/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET'te Aspose.BarCode ile GS1 barkod nasıl oluşturulur
 
 If you need to **how to create GS1 barcode** in an ASP.NET application, this guide shows you the exact steps. You will see how to generate a barcode from a string, configure the visual appearance, and save the result as a PNG image.
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [GS1 ile kod 128 barkod nasıl oluşturulur Aspose.BarCode kullanarak](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur Aspose.BarCode for .NET Kullanarak](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [ITF-14 Barkod .NET Nasıl Oluşturulur – Kapsamlı Aspose.BarCode Öğreticileri](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose 메터드 객체 생성 – 파이썬 완전 가이드
 url: /ko/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 메터링 객체 만들기 – 완전한 Python 가이드
 
 Ever wondered how to **create metered object aspose** in a Python project? Maybe you’re prototyping a barcode scanner and the licensing step keeps tripping you up. The good news is that setting up a metered license is pretty painless once you know the right calls. In this tutorial we’ll walk through the exact code you need to **set public private keys**, explain why each line matters, and show you how to verify that the license is active.
@@ -344,8 +340,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Barcode로 Codabar 바코드 생성 – 생성기 및 리더 API](/barcode/english/)
 - [Java에서 바코드 생성 – Aspose.BarCode를 사용해 코드 텍스트 설정](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Java에서 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

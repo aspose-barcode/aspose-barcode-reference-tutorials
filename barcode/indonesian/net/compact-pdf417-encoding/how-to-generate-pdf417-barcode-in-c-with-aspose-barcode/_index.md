@@ -56,10 +56,6 @@ title: Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode
 url: /id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode
 
 Jika Anda perlu **menghasilkan barcode PDF417** dalam aplikasi .NET, panduan ini menunjukkan solusi singkat, menyeluruh. Anda akan melihat cara membuat barcode, menyesuaikan ukurannya, dan menulis hasilnya ke file PNG—semua dengan library Aspose.BarCode.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 - [Cara menghasilkan barcode PDF417 dan merendernya sebagai PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [Cara menghasilkan barcode PDF417 di C# dan mengatur ukuran barcode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak vytvořit čárový kód z textu v C# pomocí Aspose.BarCode
 url: /cs/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód z textu v C# pomocí Aspose.BarCode
 
 Pokud potřebujete **vytvořit čárový kód z textu** v .NET aplikaci, tento průvodce poskytuje připravené řešení k okamžitému spuštění. Ukážeme si, jak **generovat PDF417 čárový kód** obrázky, řídit šířku modulu, počet sloupců a povolit kompaktní režim, aniž byste opustili své IDE.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generovat PDF417 čárový kód v C# – Vytvořit PDF417 čárový kód C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [Jak generovat PDF417 čárový kód pomocí Aspose.BarCode v C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [Jak vytvořit PDF417 čárový kód obrázek v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

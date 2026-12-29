@@ -31,10 +31,6 @@ title: Jak zapisać kod kreskowy jako obraz przy użyciu Aspose.BarCode dla .NET
 url: /pl/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać kod kreskowy jako obraz przy użyciu Aspose.BarCode dla .NET
 
 Jeśli potrzebujesz dowiedzieć się **jak zapisać kod kreskowy** wygenerowany przez Aspose.BarCode, ten przewodnik dostarcza gotowe rozwiązanie. Zobaczysz, jak **utworzyć kod kreskowy przy użyciu Aspose**, skonfigurować opcje MacroPdf417 oraz zapisać wynik do pliku PNG w zaledwie kilku linijkach C#.
@@ -217,7 +213,6 @@ class Program
                 Console.WriteLine($"File ID: {reader.Get
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
@@ -225,8 +220,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wygenerować kod kreskowy Code 128 i zapisać obraz kodu kreskowego przy użyciu Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Jak utworzyć kod PDF417 i zapisać go jako PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Jak stworzyć obraz kodu kreskowego z Aspose.Barcode – przewodnik krok po kroku](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

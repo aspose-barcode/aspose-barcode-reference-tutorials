@@ -58,10 +58,6 @@ title: Tworzenie obrazu kodu pocztowego w C# – Kompletny przewodnik krok po kr
 url: /pl/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz kodu kreskowego pocztowego w C# – Pełny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć obraz kodu kreskowego pocztowego** w C#, ale nie byłeś pewien, które właściwości dostosować? Nie jesteś sam. Niezależnie od tego, czy tworzysz system etykiet pocztowych, czy po prostu eksperymentujesz z symbologią pocztową, opanowanie właściwych wywołań API sprawia, że wszystko jest proste jak bułka z masłem.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy — typy jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generować kod kreskowy — konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak generować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer Databar barcode .NET – Rij‑ en kolomconfiguratie
 
 In de hedendaagse snelbewegende retail‑ en logistieke omgevingen moet u vaak **Databar barcode .NET**‑afbeeldingen genereren die passen binnen specifieke lay-outbeperkingen, zoals een vastgesteld aantal rijen of kolommen. Of u nu een barcode‑generatie‑inventarisbeheersysteem of een point‑of‑sale‑applicatie bouwt, Aspose.BarCode for .NET biedt u een eenvoudig **barcode generator C# voorbeeld** om aan die behoeften te voldoen.
@@ -155,10 +151,3 @@ Verken de uitgebreide documentatie [hier](https://reference.aspose.com/barcode/n
 **Laatst bijgewerkt:** 2026-02-28  
 **Getest met:** Aspose.BarCode 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

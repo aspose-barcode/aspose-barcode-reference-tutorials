@@ -62,10 +62,6 @@ title: Jak změnit velikost čárového kódu v C# pomocí DataBar Stacked
 url: /cs/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit velikost čárového kódu v C# pomocí DataBar Stacked
 
 Pokud potřebujete **jak změnit velikost čárového kódu** v .NET aplikaci, tento průvodce ukazuje přesné kroky pomocí generátoru čárových kódů DataBar Stacked Omni‑Directional. Uvidíte, jak ovládat X‑dimenzi v pixelech, upravit poměr stran čárového kódu a uložit výsledek jako PNG soubor.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak upravit velikost čárového kódu – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

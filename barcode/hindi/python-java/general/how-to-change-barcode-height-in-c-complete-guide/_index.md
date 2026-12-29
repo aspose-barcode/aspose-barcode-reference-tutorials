@@ -49,10 +49,6 @@ title: C# में बारकोड की ऊँचाई कैसे ब�
 url: /hi/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड की ऊँचाई कैसे बदलें – पूर्ण गाइड
 
 C# में बारकोड की ऊँचाई बदलना एक सामान्य चुनौती है जब आपको ऐसा बारकोड चाहिए जो किसी विशिष्ट लेबल या पैकेजिंग डिज़ाइन में फिट हो। इस ट्यूटोरियल में हम बारकोड जेनरेट करने, उसकी बार ऊँचाई समायोजित करने, और इसे PNG इमेज के रूप में सेव करने की प्रक्रिया को देखेंगे—सभी **barcode generator C#** लाइब्रेरी का उपयोग करके।
@@ -229,8 +225,3 @@ namespace BarcodeHeightDemo
 - [How to Change Border – ITF-14 Barcode Border Type Generation](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

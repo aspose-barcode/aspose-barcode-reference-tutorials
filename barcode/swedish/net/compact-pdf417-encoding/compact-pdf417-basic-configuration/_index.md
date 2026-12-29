@@ -57,10 +57,6 @@ url: /sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkod – Compact PDF417 med Aspise.BarCode för .NET
 
 ## Introduktion
@@ -187,15 +183,8 @@ Du har nu lärt dig **hur man skapar streckkod**‑bilder med Aspose.BarCode fö
 **Testad med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Omfattande handledningar och exempel på Aspose.BarCode för .NET](/barcode/net/)
 - [Aztec‑kodtextkodning med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ title: Pythonでバーコードを作成 – Databar Expanded Stacked 生成の�
 url: /ja/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Barcode Python – Databar Expanded Stacked の生成完全ガイド
 
 Ever needed to **create barcode python** but weren’t sure which library to pick or how the API works? You’re not alone—many developers hit that wall when they first try to embed machine‑readable symbols into their apps.  
@@ -280,8 +276,3 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 - [Java でバーコードを生成する方法：正確なバーコード画像の作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Java で Code128 バーコードを作成し、バーの高さを設定する方法](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

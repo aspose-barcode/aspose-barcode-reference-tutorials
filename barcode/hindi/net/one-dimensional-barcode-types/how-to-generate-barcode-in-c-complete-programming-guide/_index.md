@@ -52,10 +52,6 @@ title: C# में बारकोड कैसे बनाएं – पू�
 url: /hi/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे जेनरेट करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी सोचे हैं **C# में बारकोड कैसे जेनरेट करें** बिना जटिल लाइब्रेरीज़ के साथ झगड़े? आप अकेले नहीं हैं। चाहे आपको एक छोटा इन्वेंटरी टैग चाहिए या एक स्टाइलिश टिकट QR, प्रोग्रामेटिकली बारकोड बनाना वास्तव में समय बचा सकता है। इस ट्यूटोरियल में हम हर कदम पर चलेंगे—**डायमेंशन कैसे सेट करें**, लेआउट को ट्यून करें, और अंत में **PNG इमेज के लिए बारकोड जेनरेटर** को एक्सपोर्ट करें।
@@ -274,8 +270,3 @@ Run it after creating a simple `products.csv`:
 - [बारकोड कैसे जेनरेट करें - एक-आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
 - [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ कोड 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

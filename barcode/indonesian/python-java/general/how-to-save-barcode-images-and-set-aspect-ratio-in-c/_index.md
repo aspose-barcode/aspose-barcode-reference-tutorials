@@ -35,10 +35,6 @@ title: Cara menyimpan gambar barcode dan mengatur rasio aspek di C#
 url: /id/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan gambar barcode dan mengatur rasio aspek di C#
 
 Jika Anda perlu mengetahui **cara menyimpan barcode** dalam bentuk gambar di C#, panduan ini menunjukkan langkah‑langkah tepatnya. Kami juga akan membahas **cara mengatur rasio aspek** untuk barcode DataBar Stacked Omnidirectional, sehingga Anda dapat mengontrol kepadatan visual simbol yang dihasilkan. Pada akhir tutorial Anda akan memiliki dua file PNG—masing‑masing dengan rasio aspek yang berbeda—tersimpan di folder pilihan Anda.
@@ -211,8 +207,3 @@ Silakan bereksperimen dengan rasio aspek dan format gambar yang berbeda untuk me
 - [Cara menghasilkan gambar barcode di C# dengan DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Cara membuat gambar barcode dan mengatur rasio aspeknya di C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Cara menyimpan gambar barcode di C# menggunakan API BarcodeGenerator](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

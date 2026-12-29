@@ -36,10 +36,6 @@ title: Barcode Image Format in C# – Complete Guide to Exporting Barcodes
 url: /python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Image Format in C# – Complete Guide to Exporting Barcodes
 
 Ever wondered why some barcode images look fuzzy while others are razor‑sharp? The **barcode image format** is the hidden lever that decides whether your scanner reads the code on the first try or throws an error. In this tutorial we’ll answer **how to export barcode** files from C# and give you full control over **custom barcode dimensions**, especially the **barcode pixel height** that many developers overlook.
@@ -209,17 +205,10 @@ Ready for the next step? Try exporting the same barcode as SVG to keep it vector
 
 Happy coding, and may your scans always be green!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

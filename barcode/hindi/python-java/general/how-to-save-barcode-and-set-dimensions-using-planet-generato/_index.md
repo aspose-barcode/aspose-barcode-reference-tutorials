@@ -53,10 +53,6 @@ title: Planet जनरेटर का उपयोग करके बार�
 url: /hi/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet जनरेटर का उपयोग करके बारकोड सहेजना और आयाम सेट करना
 
 **बारकोड सहेजना** एक सामान्य कार्य है जब आप प्रोग्रामेटिक रूप से बारकोड बनाते हैं। इस ट्यूटोरियल में आप सीखेंगे **आयाम कैसे सेट करें** और **Aspose.BarCode Python API** के साथ **Planet बारकोड** इमेजेज़ बनाकर उन्हें PNG फ़ाइलों के रूप में डिस्क पर स्टोर करें।
@@ -232,8 +228,3 @@ Happy coding, and enjoy the crisp, printable barcodes you can now generate with 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

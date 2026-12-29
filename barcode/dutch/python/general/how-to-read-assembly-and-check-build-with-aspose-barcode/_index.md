@@ -50,10 +50,6 @@ title: Hoe een assembly te lezen en de build te controleren met Aspose.Barcode
 url: /nl/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe assembly te lezen en build te controleren met Aspose.Barcode
 
 Als je **hoe assembly te lezen** informatie uit de Aspose.Barcode‑bibliotheek nodig hebt, biedt deze gids een volledige oplossing. Je leert ook **hoe versie**‑details te verkrijgen en **hoe build**‑datums te controleren, allemaal in een paar regels Python‑code.
@@ -247,17 +243,10 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **hoe assembly**‑i
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to generate barcode with Aspose.Barcode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

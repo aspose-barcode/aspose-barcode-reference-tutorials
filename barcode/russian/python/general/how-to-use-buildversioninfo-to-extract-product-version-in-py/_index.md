@@ -31,10 +31,6 @@ title: Как использовать BuildVersionInfo для извлечен�
 url: /ru/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать BuildVersionInfo для получения версии продукта в Python
 
 Если вам нужно **использовать BuildVersionInfo** для чтения метаданных Aspose.BarCode, это руководство покажет, как это сделать. К концу урока вы сможете **извлекать информацию о версии продукта**, версию сборки, версию файла и дату выпуска, используя всего несколько строк кода.
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [Как вывести версию Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Как установить лицензию в Aspose.BarCode для Python – Полное руководство](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Создание PNG‑штрих‑кода в Python – Полное руководство Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

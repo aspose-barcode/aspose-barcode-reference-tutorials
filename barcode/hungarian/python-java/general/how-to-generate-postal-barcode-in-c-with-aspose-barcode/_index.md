@@ -47,10 +47,6 @@ title: Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode segítsé
 url: /hu/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode segítségével
 
 Ha **postai vonalkódot** kell generálnia levelezési alkalmazásokhoz, ez az útmutató pontosan megmutatja, hogyan kell vonalkódot generálni az Aspose.BarCode könyvtár segítségével. Egy teljes, futtatható példát fog látni, amely létrehozza a Planet vonalkódot (magasság automatikusan kiszámítva) és egy RM4SCC vonalkódot kifejezett sávmagassággal.
@@ -205,8 +201,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkód képet kiegészítő térköz testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

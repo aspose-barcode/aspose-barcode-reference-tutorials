@@ -47,10 +47,6 @@ title: Hogyan használjuk a BarCodeReader-t C#-ban a képekben lévő vonalkódo
 url: /hu/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a BarCodeReader-t C#-ban vonalkódok képekből történő olvasásához
 
 Ha gyors vonalkódolvasásra van szükséged a **BarCodeReader használatával**, ez az útmutató pontosan ezt mutatja be. Akár egy értékesítési pont (POS) rendszert építesz, akár a dokumentumok automatizált feldolgozását valósítod meg, néhány sor kóddal megtanulod, hogyan olvass vonalkódokat képekből C# projektekben.
@@ -248,8 +244,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [c# vonalkód olvasó tutorial – Macro PDF417 vonalkódok lépésről‑lépésre olvasása a GroupDocs.Barcode használatával](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Hogyan használjunk vonalkód generátort C#-ban Macro PDF417-hez](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Vonalkód olvasása képből C#‑ban – teljes útmutató Macro PDF417‑val](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

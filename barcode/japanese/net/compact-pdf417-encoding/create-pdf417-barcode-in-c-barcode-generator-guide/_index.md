@@ -65,10 +65,6 @@ title: C#でPDF417バーコードを作成する – バーコードジェネレ
 url: /ja/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを作成 – バーコードジェネレータガイド
 
 C# アプリケーションで **PDF417 バーコードを作成** したいが、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。朗報です！組み込みの **C# PDF417 バーコードジェネレータ** を使えば、数行のコードでフル機能のバーコードを生成できます。
@@ -255,8 +251,3 @@ class Program
 - [バーコード作成 – コンパクト PDF417 を Aspose.BarCode で実装](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [dotcode の拡張 codetext を Aspose.BarCode for .NET で作成](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

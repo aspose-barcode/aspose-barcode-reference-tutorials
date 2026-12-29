@@ -38,10 +38,6 @@ url: /hi/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉटकोड बारकोड कैसे जनरेट करें – कॉन्फ़िगरेशन गाइड
 
 ## परिचय
@@ -156,8 +152,3 @@ Aspose.BarCode for .NET के साथ डॉटकोड स्ट्रक�
 - [Aspose.BarCode for .NET के साथ डॉटकोड एस्पेक्ट रेशियो कस्टमाइज़ करें](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोड टेक्स्ट कॉन्फ़िगरेशन](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET में डॉटकोड एन्कोडिंग मोड (ऑटो)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

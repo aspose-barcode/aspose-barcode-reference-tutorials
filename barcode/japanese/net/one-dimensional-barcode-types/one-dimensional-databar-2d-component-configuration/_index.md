@@ -8,10 +8,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一次元データバー 2D コンポーネント構成
 
 ## クイック回答
@@ -136,10 +132,3 @@ A: `XDimension` の値を上げ、バーコードと背景のコントラスト�
 **最終更新日:** 2026-02-28  
 **テスト環境:** Aspose.BarCode 24.12 for .NET  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

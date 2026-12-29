@@ -63,10 +63,6 @@ title: วิธีสร้างบาร์โค้ดโดยใช้ Asp
 url: /th/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดโดยใช้ Aspose.Barcode ใน C#
 
 หากคุณต้องการ **how to generate barcode** สำหรับแอปพลิเคชันเดสก์ท็อปหรือเว็บ, Aspose.Barcode มี API ที่ใช้งานง่าย บทเรียนนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องสร้างบาร์โค้ด MicroPdf417 อย่างไร ปรับขนาดตามต้องการ และบันทึกผลลัพธ์เป็นไฟล์ PNG คุณยังจะได้เห็นวิธี **create barcode with Aspose** สำหรับรูปแบบอื่นโดยไม่ต้องออกจาก IDE.
@@ -246,8 +242,3 @@ MicroPdf417 สามารถเก็บข้อมูลได้สูง�
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือฉบับสมบูรณ์](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

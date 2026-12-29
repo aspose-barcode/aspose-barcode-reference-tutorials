@@ -51,10 +51,6 @@ title: วิธีสร้างภาพบาร์โค้ดไปรษ�
 url: /th/python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดไปรษณีย์ด้วย Python
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ดไปรษณีย์** สำหรับระบบการส่งจดหมาย คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธี **สร้างบาร์โค้ดด้วยข้อมูล**, ปรับพารามิเตอร์ด้านภาพ และสุดท้ายบันทึกเป็นไฟล์ PNG คุณภาพสูง
@@ -220,8 +216,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

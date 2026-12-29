@@ -49,10 +49,6 @@ title: C#'ta postal planet barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta posta gezegeni barkodu nasıl oluşturulur
 
 Bir .NET uygulamasında **postal planet barkodu oluşturmanız** gerekiyorsa, bu kılavuz Aspose.BarCode kütüphanesini kullanarak **planet barkodu nasıl oluşturulur** konusunda tam olarak size gösterir. X‑boyutunu nasıl yapılandıracağınızı, dolu ve boş çubuklar arasında nasıl geçiş yapacağınızı ve görüntüleri PNG formatında nasıl kaydedeceğinizi göreceksiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta boş planet barkodu oluşturma, posta barkodu oluşturma](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C#'ta Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

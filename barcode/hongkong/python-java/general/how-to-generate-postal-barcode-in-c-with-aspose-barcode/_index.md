@@ -44,10 +44,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 產生郵政條碼
 url: /zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 產生郵政條碼
 
 如果您需要 **產生郵政條碼** 以供郵寄應用程式使用，本指南將一步步示範如何使用 Aspose.BarCode 函式庫產生條碼。您將看到完整、可執行的範例，建立自動計算高度的 Planet 條碼以及具有明確條碼高度的 RM4SCC 條碼。
@@ -195,7 +191,6 @@ class Program
 
 歡迎嘗試不同的符號（例如 `EncodeTypes.Postnet`），並將您的成果分享給社群。祝開發順利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -203,8 +198,3 @@ class Program
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

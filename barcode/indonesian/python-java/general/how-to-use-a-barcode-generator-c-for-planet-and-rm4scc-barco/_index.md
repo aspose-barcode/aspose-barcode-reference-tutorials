@@ -56,10 +56,6 @@ title: Cara menggunakan generator barcode C# untuk barcode Planet dan RM4SCC
 url: /id/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan generator barcode C# untuk barcode Planet dan RM4SCC
 
 Jika Anda membutuhkan **generator barcode C#** yang memungkinkan Anda menghasilkan gambar barcode Planet dan mengontrol tinggi bar secara tepat, tutorial ini menunjukkan cara melakukannya. Anda akan melihat teknik ukuran otomatis maupun tinggi tetap, serta alasan di balik setiap pengaturan.
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

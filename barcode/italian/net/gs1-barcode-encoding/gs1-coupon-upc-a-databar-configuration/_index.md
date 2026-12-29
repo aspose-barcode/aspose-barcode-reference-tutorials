@@ -68,10 +68,6 @@ url: /it/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera immagine barcode – GS1 Coupon UPC‑A Databar
 
 ## Introduzione
@@ -194,11 +190,3 @@ Esplora tutte le funzionalità della libreria nella [documentazione di Aspose.Ba
 - [Genera barcode da stringa – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Genera barcode Databar Aspose.BarCode usando .NET API – Configurazione riga e colonna](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Come generare e regolare l'altezza del barcode per One-Dimensional Databar usando Aspose.BarCode per .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

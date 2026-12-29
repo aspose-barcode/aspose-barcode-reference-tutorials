@@ -56,10 +56,6 @@ title: 如何读取 PDF417 条码 c# – 完整的分步指南
 url: /zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取 PDF417 条形码 C# – 完整分步指南
 
 是否曾好奇**如何读取 PDF417**从图像中使用 C#？你并非唯一有此疑问的开发者。大多数开发者在需要从扫描文档中提取扩展的 Macro‑PDF417 字段时会遇到瓶颈。好消息是，只需几行代码，你就可以**read PDF417 barcode c#**，在同一图片中解码多个条形码，并获取规范提供的所有隐藏属性。
@@ -347,9 +343,3 @@ A: 有——在调用 `ReadBarCodes()` 后，使用 `result => result.CodeType =
 - [如何使用 Aspose 在 C 中生成 Pdf417 条形码图像](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)  
 - [使用 Aspose Barcode 创建 Pdf417 条形码的分步指南](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)  
 - [读取多个条形码 C 完整指南（使用 Pdf417）](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

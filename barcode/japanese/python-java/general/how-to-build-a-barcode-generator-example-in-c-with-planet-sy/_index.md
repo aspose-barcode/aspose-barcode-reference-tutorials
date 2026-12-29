@@ -30,10 +30,6 @@ title: C# と Planet シンボロジーでバーコードジェネレータの�
 url: /ja/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータ例 – Planet バーコードを生成しバーコード画像を作成
 
 C# で **barcode generator example** が必要な場合、このガイドでは数行のコードだけで Planet バーコードを生成し、バーコード画像を作成する方法を正確に示します。任意の .NET プロジェクトに組み込める、完全で実行可能なソリューションをご覧いただけます。
@@ -205,8 +201,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [Planet バーコード画像作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – Planet バーコードと RM4SCC の例作成](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C# でバーコード画像を作成 – barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C#'ta özel sütun ve satırlarla pdf417 barkodu oluşturun
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta pdf417 barkod oluşturma – tam programlama rehberi
 
 Bir .NET uygulamasında **pdf417 barkod oluşturmanız** gerekiyorsa, bu rehber birkaç satır kodla nasıl yapacağınızı gösterir. Sütun ve satır sayısını yapılandıran pratik bir örnek göreceksiniz, ardından sonucu PNG görüntüsü olarak kaydedeceksiniz. Aynı yaklaşım, kodlamak istediğiniz herhangi bir metin için çalışır, böylece faturalar, biletler veya kimlik kartları için uyarlayabilirsiniz.
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#’ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#’ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

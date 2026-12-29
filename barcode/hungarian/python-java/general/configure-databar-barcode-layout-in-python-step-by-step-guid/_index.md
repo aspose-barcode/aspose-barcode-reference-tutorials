@@ -65,10 +65,6 @@ title: Databar vonalkód elrendezés konfigurálása Pythonban – lépésről l
 url: /hu/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar vonalkód elrendezésének konfigurálása Pythonban – lépésről‑lépésre útmutató
 
 Ha **Databar vonalkód elrendezését szeretné konfigurálni Pythonban**, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan állíthatja be az oszlopok vagy sorok számát egy Databar Expanded Stacked vonalkódhoz, és hogyan mentheti el a keletkezett képet egyetlen hívással a vonalkód generátor könyvtárból.
@@ -248,8 +244,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vonalkód kép létrehozása C# – Codablock F sorok és oszlopok konfigurálása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Egydimenziós Databar vonalkód magasság beállítása](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

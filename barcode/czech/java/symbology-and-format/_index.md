@@ -16,10 +16,6 @@ url: /cs/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření QR kódu v Javě – Symbolika a Formát
 
 ## Úvod
@@ -117,10 +113,3 @@ A: Naprosto – knihovna může iterovat přes každou stránku PDF a extrahovat
 **Poslední aktualizace:** 2026-04-29  
 **Testováno s:** Aspose.BarCode for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C# में बारकोड जेनरेटर का उदाह
 url: /hi/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें
 
 यदि आपको C# में **बारकोड जेनरेटर उदाहरण** चाहिए, तो यह गाइड आपको X‑डायमेंशन चौड़ाई कैसे सेट करें, बार की ऊँचाई कैसे बदलें, और बारकोड इमेज फ़ाइल कैसे जेनरेट करें, दिखाता है। आप एक पूर्ण, चलाने योग्य प्रोग्राम देखेंगे जो दो PNG फ़ाइलें विभिन्न ऊँचाइयों के साथ बनाता है।
@@ -218,8 +214,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

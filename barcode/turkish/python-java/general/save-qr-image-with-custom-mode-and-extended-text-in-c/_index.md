@@ -62,10 +62,6 @@ title: C#'ta özel mod ve genişletilmiş metinle QR görüntüsünü kaydet
 url: /tr/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel mod ve genişletilmiş metinle QR görüntüsü kaydetme C#'ta
 
 Kodlama modunu kontrol ederken **QR görüntüsü kaydetmek** istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. QR modunu nasıl ayarlayacağınızı, barkodun görünümünü nasıl özelleştireceğinizi ve birkaç karakter setini—UTF‑8 metni dahil—karıştıran genişletilmiş bir QR kodu nasıl oluşturacağınızı öğreneceksiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Barkodu görüntü olarak kaydetme – tam C# kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [C# ile barkod görüntüsü oluşturma ve PNG formatında kaydetme – Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Python ile QR Kod Görüntüsü Oluşturma – Aspose.Barcode – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

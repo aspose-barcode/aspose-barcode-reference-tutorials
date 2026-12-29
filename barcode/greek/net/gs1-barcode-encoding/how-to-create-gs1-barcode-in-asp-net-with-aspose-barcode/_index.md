@@ -53,10 +53,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα GS1 
 url: /el/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε GS1 barcode σε ASP.NET με Aspose.BarCode
 
 Αν χρειάζεστε **πώς να δημιουργήσετε GS1 barcode** σε μια εφαρμογή ASP.NET, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να δημιουργήσετε ένα barcode από μια συμβολοσειρά, να διαμορφώσετε την οπτική εμφάνιση και να αποθηκεύσετε το αποτέλεσμα ως εικόνα PNG.
@@ -239,8 +235,3 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 - [Πώς να δημιουργήσετε κωδικό 128 barcode με GS1 χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Πώς να δημιουργήσετε ITF-14 Barcode .NET – Πλήρη tutorials Aspose.BarCode](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

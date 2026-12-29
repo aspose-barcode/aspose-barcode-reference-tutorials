@@ -52,10 +52,6 @@ url: /java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Improve barcode readability with custom dimensions in Java
 
 ## Introduction
@@ -241,10 +237,3 @@ A: Absolutely. Use `BarCodeImageFormat.Png` and set the background color to tran
 - [Setting Image Resolution Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Setting Size Unit Barcode Image](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Configuring Custom Size Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

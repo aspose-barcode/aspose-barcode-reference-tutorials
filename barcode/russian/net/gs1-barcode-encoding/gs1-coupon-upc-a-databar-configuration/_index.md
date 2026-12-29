@@ -68,10 +68,6 @@ url: /ru/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода – GS1 Coupon UPC‑A Databar
 
 ## Введение
@@ -194,11 +190,3 @@ Aspose.BarCode for .NET упрощает процесс выполнения з�
 - [Создать штрих‑код из строки – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Создать штрих‑код Aspose.BarCode Databar с помощью .NET API – конфигурация строк и столбцов](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Как создать и настроить высоту штрих‑кода для одноразмерного Databar с использованием Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

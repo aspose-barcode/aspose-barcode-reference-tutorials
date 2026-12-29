@@ -48,10 +48,6 @@ title: How to create postal planet barcode in C#
 url: /python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create postal planet barcode in C#
 
 If you need to **create postal planet barcode** in a .NET application, this guide shows you exactly **how to generate planet barcode** using the Aspose.BarCode library. You will see how to configure the X‑dimension, switch between filled and empty bars, and save the images in PNG format.
@@ -240,17 +236,10 @@ You now know how to **create postal planet barcode** in C# and understand **how 
 
 For the next step, explore other postal symbologies such as **POSTNET** or **Intelligent Mail** using the same Aspose.BarCode API. Adjusting parameters like `EncodeTypes.Postnet` follows the same pattern demonstrated here, allowing you to build a comprehensive barcode generation suite in a single codebase.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

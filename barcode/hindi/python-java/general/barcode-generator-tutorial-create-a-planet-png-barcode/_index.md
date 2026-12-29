@@ -34,10 +34,6 @@ title: बारकोड जेनरेटर ट्यूटोरियल �
 url: /hi/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर ट्यूटोरियल – प्लैनेट PNG बारकोड बनाएं
 
 यदि आप एक **बारकोड जेनरेटर ट्यूटोरियल** की तलाश में हैं, तो यह गाइड आपको बिल्कुल वही दिखाता है कि कैसे Planet (POSTNET) बारकोड जेनरेट करें, बारकोड का आकार बदलें, और इसे Python का उपयोग करके PNG इमेज के रूप में सेव करें। चाहे आपको मेल लेबल्स के लिए बारकोड चाहिए या इन्वेंटरी ट्रैकिंग के लिए, आप कुछ ही चरणों में एक पूर्ण, चलाने योग्य उदाहरण प्राप्त करेंगे।
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

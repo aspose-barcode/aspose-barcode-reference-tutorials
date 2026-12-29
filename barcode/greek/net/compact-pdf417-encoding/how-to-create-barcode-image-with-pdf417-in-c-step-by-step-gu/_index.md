@@ -54,10 +54,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode με PDF417 �
 url: /el/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode με PDF417 σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε barcode PDF417** με προσαρμοσμένη διάταξη και να το αποθηκεύσετε ως αρχείο PNG. Θα δείτε τον πλήρη, εκτελέσιμο κώδικα, θα καταλάβετε γιατί κάθε ρύθμιση είναι σημαντική και θα μάθετε κοινά προβλήματα ώστε το barcode σας να λειτουργεί αξιόπιστα στην παραγωγή.
@@ -239,8 +235,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Πώς να δημιουργήσετε micro PDF417 barcode και να εξάγετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

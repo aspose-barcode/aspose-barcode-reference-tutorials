@@ -50,10 +50,6 @@ url: /ar/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين حجم الباركود المخصص في جافا باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -211,11 +207,3 @@ generator.save(dataDir + "barcode-custom-size.jpg");
 - [إنشاء باركود باستخدام Aspose - تعيين أبعاد X & Y في جافا](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [كيفية إنشاء باركود في جافا: إنشاء وتعيين الحجم للصورة الكاملة](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [كيفية إنشاء ملصقات باركود صغيرة في جافا باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

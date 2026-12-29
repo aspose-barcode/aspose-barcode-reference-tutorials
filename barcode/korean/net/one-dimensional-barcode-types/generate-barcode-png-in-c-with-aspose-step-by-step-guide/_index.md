@@ -58,10 +58,6 @@ title: Aspose를 사용한 C#에서 바코드 PNG 생성 – 단계별 가이드
 url: /ko/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose로 바코드 PNG 생성 – 단계별 가이드
 
 .NET 애플리케이션에서 **바코드 PNG 생성**이 필요하다면, 이 가이드는 Aspose.BarCode를 사용하여 수행하는 방법을 보여줍니다. **C# 바코드 이미지 생성** 코드를 배우고, 크기를 조정하고, 열을 지정하며, 결과를 PNG 파일로 저장하는 방법을 배웁니다.
@@ -249,8 +245,3 @@ return File(pngBytes, "image/png");
 - [C#에서 바코드 맞춤 크기 설정 및 이미지 저장 방법](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C#에서 바코드 이미지 PNG 생성, 높이 변경](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [Aspose.Barcode를 사용하여 C#에서 바코드 PNG 생성 방법](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 创建一维 Databar GS1 编码
 
 在本教程中，您将使用 Aspose.BarCode .NET 库**创建符合 GS1 标准的一维 Databar** 条形码。无论您需要严格的 GS1 验证还是更灵活的条码，我们都会一步步演示——从安装库到处理编码异常——帮助您在自己的应用程序中生成可靠的条码。
@@ -127,10 +123,3 @@ GS1 编码是一种标准化的数据结构（例如产品标识符），用于�
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

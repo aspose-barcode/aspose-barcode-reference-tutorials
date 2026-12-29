@@ -46,10 +46,6 @@ title: How to Print Version of Aspose.Barcode (Python)
 url: /python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Print Version of Aspose.Barcode (Python)
 
 Ever wondered **how to print version** of the Aspose.Barcode library while you’re debugging or setting up a CI pipeline? It’s a tiny step, but skipping it can lead to mysterious bugs when the library on the server differs from your local copy. In this guide we’ll walk through **how to get version** information, and even cover **how to check version** compatibility before you start generating barcodes.
@@ -244,17 +240,10 @@ Ready for the next step? Try extending the script to automatically download the 
 
 Happy coding, and may your barcode scans always be spot‑on!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

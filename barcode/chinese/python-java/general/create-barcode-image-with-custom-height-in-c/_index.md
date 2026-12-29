@@ -33,10 +33,6 @@ title: 在 C# 中创建自定义高度的条形码图像
 url: /zh/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建自定义高度的条形码图像
 
 如果你需要 **创建条形码图像** 并控制其尺寸，本指南将手把手教你如何实现。使用 Aspose.BarCode .NET 库，你可以生成 GS1‑Databar Omni‑Directional 条形码，然后 **调整高度** 以满足任何布局需求。
@@ -218,8 +214,3 @@ namespace BarcodeHeightDemo
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

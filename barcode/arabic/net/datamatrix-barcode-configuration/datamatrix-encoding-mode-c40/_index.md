@@ -58,10 +58,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع ترميز DataMatrix الرئيسي (C40) باستخدام Aspose.BarCode لـ .NET
 
 ## المقدمة
@@ -173,15 +169,8 @@ gen.Save($"{path}DataMatrixEncodeModeC40.png", BarCodeImageFormat.Png);
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [ترميز DataMatrix بالبايتات باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [ترميز DataMatrix الرئيسي بـ ASCII باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [كيفية إنشاء باركودات DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ title: Üres bolygó vonalkód létrehozása, postai vonalkód generálása C#�
 url: /hu/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban
 
 Ha **üres planet vonalkódot** kell létrehoznia egy postai rendszerhez, ez az útmutató pontosan megmutatja, hogyan teheti meg az Aspose.BarCode for .NET segítségével. Emellett megtanulja, hogyan **generáljon postai vonalkód** képeket, például Planet és RM4SCC, testreszabhatja a vonal szélességét, és szabályozhatja a kitöltött‑vonalkák opciót.
@@ -138,8 +134,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre planet vonalkód PNG-t C#-ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Postai vonalkód generálása C#-ban – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak vyplnit čárový kód v C# pomocí Aspose.BarCode – krok za krokem
 url: /cs/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyplnit čárový kód v C# pomocí Aspose.BarCode
 
 Pokud potřebujete **jak vyplnit čárový kód** v .NET aplikaci, tento tutoriál ukazuje kompletní proces. Vygenerujete poštovní Planet čárový kód s plnými pruhy a poté vytvoříte verzi se prázdnými pruhy ze stejného kódu, vše s jednou změnou řádku kódu. Průvodce pokrývá vše, co potřebujete vědět: nastavení projektu, ladění X‑dimenze, přepínání mezi plnými a prázdnými pruhy a jak ověřit vygenerované PNG soubory. Není potřeba žádná externí dokumentace – stačí zkopírovat kód, spustit jej a uvidíte výsledek.
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit prázdný planet čárový kód, vygenerovat poštovní čárový kód v C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Jak vytvořit planet čárový kód s plnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Jak vygenerovat poštovní čárový kód v C# s Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Tutoriál generátoru čárových kódů – vytvořte Planet PNG čárov
 url: /cs/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na generátor čárových kódů – vytvořte Planet PNG čárový kód
 
 Pokud hledáte **návod na generátor čárových kódů**, tento průvodce vám přesně ukáže, jak vygenerovat Planet (POSTNET) čárový kód, změnit velikost čárového kódu a uložit jej jako PNG obrázek pomocí Pythonu. Ať už potřebujete čárové kódy pro poštovní štítky nebo sledování zásob, získáte kompletní, spustitelný příklad během několika kroků.
@@ -218,8 +214,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [Jak vytvořit Planet čárový kód PNG pomocí Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Kompletní návod na generátor čárových kódů pro vytvoření Planet čárového kódu v Pythonu](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

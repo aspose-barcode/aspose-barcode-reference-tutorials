@@ -51,10 +51,6 @@ title: Cách đọc mã vạch từ hình ảnh C# bằng Aspose.BarCode
 url: /vi/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch từ hình ảnh c# bằng Aspose.BarCode
 
 Nếu bạn cần **đọc mã vạch từ hình ảnh c#**, hướng dẫn này sẽ dẫn bạn qua một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ học cách giải mã mã vạch PDF417, truy cập dữ liệu macro mở rộng của nó, và in kết quả ra console.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Đọc PDF417 trong C# – Ví dụ Mã Vạch Hoàn Chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Cách Đọc PDF417 trong C# – Ví dụ Trình Đọc Mã Vạch Hoàn Chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Cách Tạo Hình Ảnh Mã Vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

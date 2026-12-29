@@ -47,10 +47,6 @@ url: /ru/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих‑код DotCode .NET – Настройка соотношения сторон
 
 Если вам нужно **создать штрих‑код DotCode .NET** решения, которые помещаются в ограниченных пространствах или соответствуют определённым требованиям к макету, Aspose.BarCode for .NET предоставляет полный контроль. В этом руководстве мы пройдём весь процесс генерации штрих‑кода DotCode и настройки его соотношения сторон, чтобы он выглядел именно так, как вам нужно на упаковке, этикетках или экранах мобильных устройств.  
@@ -149,12 +145,3 @@ Aspose.BarCode предоставляет полный набор функций
 - [DotCode Extended Code Text Configuration with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode Structured Append Mode Configuration with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

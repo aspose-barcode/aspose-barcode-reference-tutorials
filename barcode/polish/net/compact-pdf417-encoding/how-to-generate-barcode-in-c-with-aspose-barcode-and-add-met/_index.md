@@ -78,10 +78,6 @@ title: Jak wygenerować kod kreskowy w C# przy użyciu Aspose.BarCode i dodać m
 url: /pl/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy w C# przy użyciu Aspose.BarCode i dodać metadane
 
 Jeśli potrzebujesz **generować kod kreskowy w C#** dla systemu logistycznego lub inwentaryzacji, ten przewodnik pokaże Ci kompletną, gotową do produkcji rozwiązanie. Zobaczysz, jak stworzyć kod Macro PDF417, dołączyć bogate metadane i ustawić precyzyjny znacznik czasu — wszystko przy użyciu biblioteki Aspose.BarCode.
@@ -268,8 +264,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak generować kod kreskowy w C# – Kompletny przewodnik Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [Jak generować kod kreskowy PDF417 – Kompletny przewodnik programistyczny](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Jak zapisać kod kreskowy w C# – Generowanie kodów PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

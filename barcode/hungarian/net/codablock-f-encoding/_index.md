@@ -63,10 +63,6 @@ url: /hu/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre 2D vonalkódot ASP.NET-ben Codablock F kódolással
 
 ## Gyors válaszok
@@ -142,14 +138,8 @@ V: Érvényes Aspose.BarCode licenc kötelező a termeléshez. Ingyenes próba e
 **Tesztelve:** Aspose.BarCode for .NET 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan testreszabjuk a vonalkódot – Codablock F arány testreszabása az Aspose.BarCode for .NET használatával](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Vonalkód kép létrehozása C# – Codablock F sorok és oszlopok konfigurálása](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Átfogó oktatóanyagok és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

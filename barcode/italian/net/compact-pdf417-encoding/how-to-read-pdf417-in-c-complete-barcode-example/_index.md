@@ -51,10 +51,6 @@ title: Come leggere PDF417 in C# – Esempio completo di codice a barre
 url: /it/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere PDF417 in C# – Esempio completo di barcode
 
 Ti sei mai chiesto **come leggere un barcode PDF417** in un'applicazione C# senza impazzire? Non sei l'unico. Che tu stia costruendo uno scanner logistico, un validatore di biglietti, o semplicemente abbia bisogno di estrarre dati da un documento d'identità codificato in PDF417, il processo può sembrare un po' misterioso all'inizio.  
@@ -260,8 +256,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare barcode PDF417 – Codifica PDF417 compatta](/barcode/english/net/compact-pdf417-encoding/)
 - [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come leggere barcode DataMatrix con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

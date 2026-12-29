@@ -55,10 +55,6 @@ title: C# と Aspose.Barcode を使って郵便バーコードを作成する方
 url: /ja/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Barcode で郵便バーコードを作成する方法
 
 メールシステム向けに **郵便バーコードを作成** する必要がある場合、このガイドでは C# での具体的な手順を示します。**バーコードの保存方法** を学び、塗りつぶしバーと空白バーのスタイルを切り替える方法、そして Aspose.Barcode ライブラリを使用して **Planet バーコード** 画像を生成する方法を学べます。
@@ -224,7 +220,6 @@ namespace PostalBarcodeDemo
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -232,8 +227,3 @@ namespace PostalBarcodeDemo
 - [Aspose を使用して C# で郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [C# で郵便バーコードを生成する方法 – Planet 例](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [カスタムサイズと PNG 出力で C# で郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

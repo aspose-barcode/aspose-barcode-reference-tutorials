@@ -14,10 +14,6 @@ url: /vi/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Lề Mã Vạch Java
 
 ## Giới thiệu
@@ -134,10 +130,3 @@ A: Bạn có thể mua phiên bản đầy đủ của Aspose.BarCode cho Java t
 **Cập nhật lần cuối:** 2026-04-23  
 **Kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

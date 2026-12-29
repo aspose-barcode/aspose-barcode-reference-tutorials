@@ -52,10 +52,6 @@ title: Trình tạo mã vạch C# – Hướng dẫn tùy chỉnh kích thước
 url: /vi/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình tạo mã vạch c# – Hướng dẫn kích thước mã vạch tùy chỉnh
 
 Bạn đã bao giờ tự hỏi làm sao để **barcode generator c#** tạo ra kích thước chính xác mà bạn cần chưa? Bạn không phải là người duy nhất. Dù bạn đang in nhãn sản phẩm trên sàn nhà máy hay tạo các thẻ kiểu QR cho hệ thống kho, việc có được kích thước phù hợp là rất quan trọng.
@@ -251,8 +247,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

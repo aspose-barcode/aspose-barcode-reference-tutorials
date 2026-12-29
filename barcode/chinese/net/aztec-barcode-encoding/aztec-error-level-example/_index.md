@@ -36,10 +36,6 @@ url: /zh/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用错误纠正创建 aztec 条形码 .net
 
 在本分步教程中，您将学习如何使用 Aspose.BarCode for .NET 库创建包含不同错误纠正级别的 **create aztec barcode .net** 图像。无论您是需要用于包装、票务或移动扫描的强大条形码，控制错误级别都能帮助您在数据容量和抗损坏性之间取得平衡。我们将逐一演示每个配置选项，向您展示所需的完整代码，并解释每个设置的意义。
@@ -179,10 +175,3 @@ gen.Save($"{path}AztecErrorLevel50.png", BarCodeImageFormat.Png);
 - [使用 Aspose.BarCode for .NET 的 Aztec 代码文本编码](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [精通 Aspose.BarCode for .NET 的 Aztec 符号模式](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Wie man PDF417-Barcodes generiert – Vollständiger Programmierleitfaden
 url: /de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417‑Barcode generiert – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man PDF417**‑Barcodes erzeugt, die Unicode‑Zeichen korrekt verarbeiten? Sie sind nicht allein. In vielen Inventar‑, Ticket‑ oder Dokumenten‑Tracking‑Systemen benötigen Sie einen Macro‑PDF417‑Barcode, der **barcode UTF8 encoding** respektiert, sonst werden Sonderzeichen zu Kauderwelsch.
@@ -195,8 +191,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcodes generiert – Kompakte PDF417‑Kodierung](/barcode/english/net/compact-pdf417-encoding/)
 - [Wie man Barcode erstellt – Kompakte PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Wie man DataMatrix‑Barcodes (ECC 200) generiert mit Aspose.BarCode für .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

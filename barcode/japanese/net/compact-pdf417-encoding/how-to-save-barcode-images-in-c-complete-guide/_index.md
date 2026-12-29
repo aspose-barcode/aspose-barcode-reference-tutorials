@@ -54,10 +54,6 @@ title: C#でバーコード画像を保存する方法 – 完全ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード画像を保存する方法 – 完全ガイド
 
 .NET アプリケーションで **how to save barcode** 画像を保存する必要がある場合、このチュートリアルではすぐに実行できるソリューションを示します。PDF417 バーコードの生成方法、Code 128 エミュレーションの適用方法、そして生成された PNG ファイルをディスクに書き込む方法を学びます。
@@ -225,8 +221,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode を使用した DataMatrix C40 の PNG 保存方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

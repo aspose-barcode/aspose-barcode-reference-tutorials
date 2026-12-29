@@ -30,10 +30,6 @@ title: Create a micro PDF417 barcode in C# and generate a barcode image
 url: /net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create micro PDF417 barcode in C# and generate a barcode image
 
 If you need to **create micro PDF417 barcode** in a .NET application, this guide shows you exactly how to do it and how to **create barcode image C#** files that can be used in reports, labels, or mobile apps. You’ll see a full, ready‑to‑run example, understand why each setting matters, and learn how to adapt the code for different requirements.
@@ -210,17 +206,10 @@ You now know how to **create micro PDF417 barcode** in C# and **create barcode i
 
 Feel free to experiment with the settings, replace the sample text, and incorporate the code into your own projects. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create micro PDF417 barcode and convert it to PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [How to create micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Παράδειγμα Γεννήτριας Barcode – Κατασκευή 
 url: /el/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα Γεννήτριας Barcode – Δημιουργία Εικόνας DataBar σε C#
 
 Χρειάζεστε ποτέ ένα **παράδειγμα γεννήτριας barcode** που να παράγει πραγματικό barcode χωρίς να σας τρελαίνει; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να καταλάβουν **πώς να ορίσουν διαστάσεις** για ένα DataBar Stacked Omni‑Directional barcode, ειδικά όταν η τεκμηρίωση είναι κρυμμένη κάτω από στρώματα ορολογίας.
@@ -201,8 +197,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

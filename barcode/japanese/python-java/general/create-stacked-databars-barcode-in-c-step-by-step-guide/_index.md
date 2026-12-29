@@ -35,10 +35,6 @@ title: C#でスタックされたデータバーのバーコードを作成す�
 url: /ja/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でスタック型データバーコードを作成する – ステップバイステップガイド
 
 .NET プロジェクトで **スタック型データバーコード** を作成する必要がある場合、このチュートリアルで具体的な手順を示します。X‑dimension の設定、アスペクト比の切り替え、結果を PNG ファイルとして保存する方法を、すべて Aspose.BarCode ライブラリを使って学びます。
@@ -199,8 +195,3 @@ namespace StackedDataBarDemo
 - [C# でデータバー スタック型バーコードを作成する – ステップバイステップガイド](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [C# でデータバー スタック型全方向バーコード – 完全ガイド](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C# と Aspose.BarCode でデータバー PNG 画像を作成する方法](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Buat kode batang PDF417 dengan pengaturan kompak di C#
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan kode batang PDF417 dengan pengaturan kompak di C#
 
 Jika Anda perlu **menghasilkan kode batang PDF417** dalam aplikasi .NET, panduan ini menunjukkan cara melakukannya dengan Aspose.Barcode untuk .NET. Kami akan menjelaskan pembuatan generator, mengonfigurasi kolom, X‑dimension, dan mengaktifkan mode kompak sehingga simbol yang dihasilkan sekecil mungkin.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menghasilkan Kode Batang PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
 - [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

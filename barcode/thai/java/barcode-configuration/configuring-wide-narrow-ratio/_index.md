@@ -70,10 +70,6 @@ url: /th/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงการอ่านบาร์โค้ดด้วยอัตรากว้าง‑แคบ CODE_128
 
 ## บทนำ
@@ -185,15 +181,8 @@ A: เยี่ยมชมฟอรั่มชุมชน Aspose.BarCode ท�
 **ทดสอบกับ:** Aspose.BarCode for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [ตรวจจับการวางแนบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [วิธีสร้างภาพบาร์โค้ด code128 ใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

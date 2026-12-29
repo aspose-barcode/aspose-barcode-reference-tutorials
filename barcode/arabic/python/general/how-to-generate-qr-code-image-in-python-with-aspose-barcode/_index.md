@@ -61,10 +61,6 @@ title: كيفية إنشاء صورة رمز QR في بايثون باستخدا
 url: /ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل
 
 هل تساءلت يوماً **كيف تنشئ صورة رمز QR** في بايثون دون البحث في عشرات المكتبات؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة موثوقة لتضمين نص متعدد اللغات—مثل الروسية أو العربية أو الرموز التعبيرية—داخل رمز QR، وغالباً ما تقصر المكتبات المدمجة في ذلك.
@@ -295,7 +291,6 @@ generator.parameters.qr.logo_image = logo
 
 الآن بعد أن عرفت **كيفية إنشاء رمز QR**
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -303,8 +298,3 @@ generator.parameters.qr.logo_image = logo
 - [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء نص موسع لباركود dotcode باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

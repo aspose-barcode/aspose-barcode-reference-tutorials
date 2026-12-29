@@ -40,10 +40,6 @@ url: /fr/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres Codabar avec somme de contrôle (Aspose.BarCode .NET)
 
 Codabar est une symbologie de code-barres linéaire largement adoptée dans la logistique, les bibliothèques et le secteur de la santé. **Générer un code-barres Codabar avec somme de contrôle** améliore considérablement l'intégrité des données en détectant les erreurs de transcription avant qu'elles ne posent problème. Dans ce tutoriel, vous apprendrez comment ajouter une somme de contrôle lors de la *génération d'un code-barres Codabar* avec Aspose.BarCode pour .NET, et vous verrez les deux modes de somme de contrôle Mod10 et Mod16 en action.
@@ -144,8 +140,6 @@ Si vous rencontrez des difficultés, la communauté Aspose.BarCode est prête à
 **Testé avec :** Aspose.BarCode 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -180,9 +174,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Générer un code‑barres Codabar avec caractères de début/fin dans Aspose.BarCode pour .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Tutoriels et exemples complets d'Aspose.BarCode pour .NET](/barcode/net/)
 - [Générer un code‑barres DataMatrix – Guide pro avec Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

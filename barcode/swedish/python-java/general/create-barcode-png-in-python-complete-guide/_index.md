@@ -34,10 +34,6 @@ title: Skapa streckkod PNG i Python – Komplett guide
 url: /sv/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod PNG i Python – Komplett guide
 
 Har du någonsin behövt **create barcode PNG** men varit osäker på vilket bibliotek eller vilka inställningar du ska använda? Du är inte ensam. I många lager- eller kassasystem är första steget att omvandla rådata till en skarp PNG‑bild som skannrarna älskar.  
@@ -191,8 +187,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar code128-streckkod i Java och sätter stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Hur man genererar streckkod java: Skapa en exakt streckkodsbild](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Skapa streckkod PNG – DataMatrix-aspektförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hur man skapar en QR‑kod och exporterar den som en PNG‑bild
 url: /sv/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar QR‑streckkod och exporterar den som en PNG‑bild
 
 Om du behöver **create QR barcode** i en .NET‑applikation visar den här guiden exakt **how to generate QR**‑koder, hur du konfigurerar en **Micro QR**‑version och **create QR image**‑filer som kan användas i rapporter, mobilappar eller tryckt material. Lösningen fungerar med den senaste Aspose.BarCode för .NET (v23.9) och kräver bara några få rader C#‑kod.
@@ -233,8 +229,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkodbild med Aspose.Barcode – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Skapa streckkodbild och spara i PNG‑format i C# med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Hur man skapar micro pdf417‑streckkod och genererar PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

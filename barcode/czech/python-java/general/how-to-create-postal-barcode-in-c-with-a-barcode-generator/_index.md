@@ -34,10 +34,6 @@ title: Jak vytvořit poštovní čárový kód v C# pomocí generátoru čárov�
 url: /cs/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit poštovní čárový kód v C# pomocí generátoru čárových kódů
 
 Pokud potřebujete **vytvořit poštovní čárový kód** pro poštovní systém, tento návod ukazuje kompletní pracovní postup. Uvidíte, jak vygenerovat čárový kód, nastavit výšku čáry a uložit výsledné PNG soubory pomocí generátoru čárových kódů v C#.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

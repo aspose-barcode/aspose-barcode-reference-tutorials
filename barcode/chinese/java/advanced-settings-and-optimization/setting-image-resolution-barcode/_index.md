@@ -50,10 +50,6 @@ url: /zh/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何通过在 Java 中设置 DPI 来修复模糊的条形码
 
 ## 介绍
@@ -204,10 +200,3 @@ bb.save(dataDir + "barcode-image-resolution.jpg");
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Custom Barcode Size Java – Advanced Settings and Optimization](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

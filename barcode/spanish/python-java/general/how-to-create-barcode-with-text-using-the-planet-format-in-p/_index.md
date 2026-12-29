@@ -36,10 +36,6 @@ title: Cómo crear un código de barras con texto usando el formato Planet en Py
 url: /es/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un código de barras con texto usando el formato Planet en Python
 
 Si necesitas **crear un código de barras con texto** para un sistema de correo, este tutorial te muestra exactamente cómo hacerlo. Verás un ejemplo conciso, de extremo a extremo, que genera un código de barras Planet, ajusta la resolución y guarda el resultado como una imagen PNG.
@@ -237,8 +233,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar códigos de barras en Python – guía completa paso a paso](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Crear PNG de código de barras en Python – guía paso a paso](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Cómo crear PNG de código de barras Planet con Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

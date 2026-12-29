@@ -76,10 +76,6 @@ url: /de/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Produktetiketten-Barcode mit ITF-14-Rahmen in .NET
 
 In diesem Tutorial lernen Sie, wie Sie **Produktetiketten-Barcode** erstellen, indem Sie den Rahmen eines ITF‑14-Barcodes mit Aspose.BarCode für .NET anpassen. Wir gehen darauf ein, wie man den Rahmentyp festlegt, seine Dicke anpasst und das Ergebnis als hochqualitatives PNG‑Bild speichert – ideal für Produktetiketten, Versandetiketten oder jede Inventar‑Verwaltungs‑Arbeitsablauf.
@@ -210,11 +206,3 @@ Für weitere Details lesen Sie die offizielle Dokumentation [Aspose.BarCode fo
 - [Wie man ITF-14‑Barcode in .NET erstellt – Umfassende Aspose.BarCode‑Tutorials](/barcode/net/)
 - [Wie man die Quiet‑Zone für ITF-14‑Barcode mit Aspose.BarCode für .NET erstellt](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [PNG‑Barcode mit Aspose.BarCode für .NET generieren: Ein‑dimensional gefüllte Balken](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

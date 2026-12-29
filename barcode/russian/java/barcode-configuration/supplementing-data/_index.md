@@ -70,10 +70,6 @@ url: /ru/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить дополнение при генерации штрих‑кода в Java
 
 ## Введение
@@ -222,11 +218,3 @@ Aspose.BarCode for Java разработан для работы с Java 8‑2
 - [Как сгенерировать штрих‑код Java – Полное руководство по конфигурации](/barcode/java/barcode-configuration/)
 - [Применить проверку контрольной суммы Java – Руководство Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Как добавить подпись к штрих‑коду в Java с использованием Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

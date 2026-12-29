@@ -32,10 +32,6 @@ title: كيفية استخدام مولد الباركود C# لإنشاء با�
 url: /ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود C# لإنشاء باركود DataBar
 
 إذا كنت بحاجة إلى **barcode generator C#** لإنشاء باركود عالي الجودة، يوضح هذا الدليل كيفية **إنشاء ملفات PNG للباركود** و**إنشاء باركود DataBar** مع صفوف وأعمدة مخصصة. سواء كنت تبني نظام جرد تجزئة أو منصة تذاكر، فإن الخطوات أدناه تمكنك من إنتاج باركود DataBar Expanded Stacked في مثال واحد مستقل.
@@ -196,8 +192,3 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 - [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

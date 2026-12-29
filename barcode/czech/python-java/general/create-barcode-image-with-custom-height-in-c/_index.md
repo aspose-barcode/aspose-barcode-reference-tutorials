@@ -37,10 +37,6 @@ title: Vytvořte obrázek čárového kódu s vlastní výškou v C#
 url: /cs/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu s vlastní výškou v C#
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** a řídit jeho rozměry, tento návod vám ukáže přesně jak. Pomocí knihovny Aspose.BarCode .NET můžete vygenerovat GS1‑Databar Omni‑Directional čárový kód a poté **upravit výšku**, aby vyhovovala jakémukoli požadavku na rozvržení.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

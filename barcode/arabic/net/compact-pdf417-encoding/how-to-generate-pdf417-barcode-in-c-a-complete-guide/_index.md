@@ -33,10 +33,6 @@ title: كيفية إنشاء باركود PDF417 في C# – دليل كامل
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شريط رمز PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء شريط رمز PDF417** لتذكرة هاتفية، بطاقة هوية، أو ملصق جرد، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستتعرف على كيفية إنشاء صورة شريط رمز، تقليل حجمها، وتحديد أبعاد شريط الرمز بدقة باستخدام بضع أسطر من كود C#.
@@ -218,8 +214,3 @@ class Program
 - [كيفية إنشاء شريط رمز PDF417 في C# وتحديد حجم شريط الرمز](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [كيفية إنشاء شريط رمز PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [كيفية إنشاء شريط رمز micro PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

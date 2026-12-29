@@ -34,10 +34,6 @@ title: Πώς να χρησιμοποιήσετε μια γεννήτρια barc
 url: /el/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar barcode
 
 Αν χρειάζεστε έναν **barcode generator C#** για τη δημιουργία barcode υψηλής ποιότητας, αυτός ο οδηγός σας δείχνει πώς να **δημιουργήσετε αρχεία PNG barcode** και **να δημιουργήσετε DataBar barcode** με προσαρμοσμένες σειρές και στήλες. Είτε χτίζετε ένα σύστημα αποθεμάτων λιανικής είτε μια πλατφόρμα έκδοσης εισιτηρίων, τα παρακάτω βήματα σας επιτρέπουν να παραγάγετε ένα DataBar Expanded Stacked barcode σε ένα ενιαίο, αυτόνομο παράδειγμα.
@@ -198,8 +194,3 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 - [Δημιουργία barcode C# – Δημιουργία DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Παράδειγμα Barcode Generator – Δημιουργία εικόνας DataBar σε C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Σειρών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

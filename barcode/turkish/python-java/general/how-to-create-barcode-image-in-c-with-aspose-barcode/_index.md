@@ -34,10 +34,6 @@ title: Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak barkod resmi oluşturma
 
 Bir .NET uygulamasında **barcode image** oluşturmanız gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. **generate a barcode** nasıl yapılır, sütun sayısı nasıl ayarlanır, satır sayısı nasıl değiştirilir ve sonuçlar PNG dosyaları olarak nasıl kaydedilir—hepsi C# için Aspose.BarCode kütüphanesi ile.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C# BarcodeGenerator ile barkod sütunlarını ve satırlarını ayarlama](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [C# içinde barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C# içinde Aspose.Barcode ile barkod resmi oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

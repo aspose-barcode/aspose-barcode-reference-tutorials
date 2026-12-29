@@ -35,10 +35,6 @@ url: /id/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat zona tenang barcode .NET untuk Code 16K menggunakan Aspose.BarCode
 
 ## Pendahuluan
@@ -164,14 +160,8 @@ Jika Anda menghadapi tantangan apa pun, komunitas Aspose.BarCode siap membantu �
 **Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menyesuaikan Barcode – Pengkodean Code 16K dengan .NET](/barcode/net/code-16k-encoding/)
 - [tutorial generator barcode c# – Sesuaikan Rasio Aspek Barcode Code 16K dengan Aspose.BarCode untuk .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

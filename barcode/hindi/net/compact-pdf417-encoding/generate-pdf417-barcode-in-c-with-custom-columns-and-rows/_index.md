@@ -47,10 +47,6 @@ title: C# में कस्टम कॉलम और रो के साथ 
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में pdf417 बारकोड जेनरेट करें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको .NET एप्लिकेशन में **generate pdf417 barcode** करना है, तो यह गाइड आपको कुछ लाइनों के कोड के साथ यह करने का तरीका दिखाता है। आप एक व्यावहारिक उदाहरण देखेंगे जो कॉलम और रो की संख्या को कॉन्फ़िगर करता है, फिर परिणाम को PNG इमेज के रूप में सहेजता है। यही तरीका किसी भी टेक्स्ट को एन्कोड करने के लिए काम करता है, इसलिए आप इसे इनवॉइस, टिकट या आईडी कार्ड में अनुकूलित कर सकते हैं।
@@ -219,8 +215,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [C# में PDF417 बारकोड जेनरेट करने का तरीका – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# में बारकोड सहेजने का तरीका – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417 बारकोड जेनरेट करने का तरीका – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

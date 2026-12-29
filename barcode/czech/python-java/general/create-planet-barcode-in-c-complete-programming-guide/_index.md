@@ -36,10 +36,6 @@ title: Vytvořte planetární čárový kód v C# – kompletní programovací p
 url: /cs/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte planet barcode v C# – kompletní programovací průvodce
 
 Pokud potřebujete **vytvořit planet barcode** v C#, tento průvodce vám ukáže přesně, jak na to. Také se dozvíte **jak nastavit rozměry čárového kódu**, aby pruhy měly přesně požadovanou šířku.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF‑14 pomocí Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

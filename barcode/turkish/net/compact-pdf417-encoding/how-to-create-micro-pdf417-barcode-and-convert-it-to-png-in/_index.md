@@ -33,10 +33,6 @@ title: C# ile mikro PDF417 barkod oluşturma ve PNG'ye dönüştürme
 url: /tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta micro PDF417 barkod oluşturma ve PNG'ye dönüştürme
 
 Bir .NET uygulamasında **micro PDF417 barkod oluşturmanız** gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. Hem standart Micro PDF417 barkodu hem de GS1‑uyumlu bir sürüm üreten eksiksiz, çalıştırılabilir bir örnek göreceksiniz ve ardından **barkodu PNG'ye dönüştürerek** baskı veya web gösterimi gibi sonraki kullanım için hazır hale getireceksiniz.
@@ -188,8 +184,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta micro pdf417 barkod oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [C#'ta barkod PNG oluşturma – GS1 Micro PDF417 tam rehberi](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [C#'ta Micro PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak generovat pdf417 – kompletní průvodce C#
 url: /cs/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat pdf417 – kompletní průvodce v C#
 
 Pokud potřebujete **generovat pdf417** pro symbol MacroPdf417, tento tutoriál vás provede celým procesem. Uvidíte, jak nakonfigurovat makro‑specifické možnosti, vložit vlastní Unicode text a uložit čárový kód jako PNG obrázek. Na konci průvodce budete mít připravený úryvek C#, který můžete vložit do libovolného .NET projektu, ať už jde o konzolovou aplikaci, Windows službu nebo cloud‑based mikro‑službu.
@@ -291,9 +287,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Macro Pdf417 čárový kód s Aspose Barcode C](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [Upravit velikost čárového kódu C – Průvodce generováním Pdf417 čárových kódů](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Číst čárový kód z obrázku C – Kompletní průvodce s Macro Pdf417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

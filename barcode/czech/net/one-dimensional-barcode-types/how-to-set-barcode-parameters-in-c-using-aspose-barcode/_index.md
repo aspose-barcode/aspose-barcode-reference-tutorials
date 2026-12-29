@@ -32,10 +32,6 @@ title: Jak nastavit parametry čárového kódu v C# pomocí Aspose.BarCode
 url: /cs/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit parametry čárového kódu v C# pomocí Aspose.BarCode
 
 Pokud potřebujete **how to set barcode** možnosti v C# projektu, tento průvodce ukazuje kompletní proces. Naučíte se, jak vytvořit čárový kód, nastavit X‑dimenzi, vybrat počet sloupců a uložit výsledek jako PNG soubor — vše v jediném spustitelném příkladu.
@@ -196,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak vytvořit Aztec čárový kód s Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak één-dimensionale Databar GS1-codering met Aspose.BarCode
 
 In deze tutorial **maak je één-dimensionale databar** barcodes die voldoen aan de GS1-standaard, met behulp van de Aspose.BarCode bibliotheek voor .NET. Of je nu strikte GS1-validatie nodig hebt of een flexibelere barcode, we lopen elke stap door—van het installeren van de bibliotheek tot het afhandelen van coderingsuitzonderingen—zodat je betrouwbare barcodes kunt genereren in je eigen toepassingen.
@@ -129,10 +125,3 @@ Om een licentie voor Aspose.BarCode voor .NET aan te schaffen, bezoek je de [pur
 **Laatst bijgewerkt:** 2026-03-07  
 **Getest met:** Aspose.BarCode 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

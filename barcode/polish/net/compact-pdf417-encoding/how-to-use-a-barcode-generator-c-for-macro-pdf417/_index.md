@@ -35,10 +35,6 @@ title: Jak używać generatora kodów kreskowych C# dla Macro PDF417
 url: /pl/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych C# dla Macro PDF417
 
 Jeśli potrzebujesz **generatora kodów kreskowych C#**, który może generować symbol Macro PDF417 z metadanymi na poziomie pliku, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak skonfigurować wygląd kodu kreskowego, osadzić informacje makro, takie jak identyfikator pliku i liczba segmentów, oraz ostatecznie zapisać wynik jako obraz PNG.
@@ -217,8 +213,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak odczytać kod kreskowy z PDF w Javie przy użyciu Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Utwórz kod kreskowy Codabar z Aspose.Barcode – API generatora i czytnika](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

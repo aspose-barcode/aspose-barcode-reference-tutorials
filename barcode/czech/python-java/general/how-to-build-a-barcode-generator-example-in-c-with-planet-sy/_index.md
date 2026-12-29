@@ -34,10 +34,6 @@ title: Jak vytvořit příklad generátoru čárových kódů v C# s Planet symb
 url: /cs/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad generátoru čárových kódů v C# – generování Planet čárového kódu a vytvoření obrázku čárového kódu
 
 Pokud potřebujete **příklad generátoru čárových kódů** v C#, tento návod vám přesně ukáže, jak v několika řádcích kódu vygenerovat Planet čárový kód a vytvořit obrázek čárového kódu v C#. Uvidíte kompletní, připravené řešení, které můžete vložit do libovolného .NET projektu.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [vytvořit obrázek Planet čárového kódu – krok za krokem průvodce](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Generátor čárových kódů C# – vytvořit Planet čárový kód a příklad RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Vytvořit obrázek čárového kódu C# s příkladem generátoru čárových kódů](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

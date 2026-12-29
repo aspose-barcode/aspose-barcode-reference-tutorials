@@ -31,10 +31,6 @@ title: 如何在 C# 中创建 QR 条码并导出为图像
 url: /zh/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 QR 条码并导出为图像
 
 如果您需要为营销活动、库存系统或身份验证流程 **创建 QR 条码**，本指南将一步步演示完整操作。我们将生成 QR 码图像、为 UTF‑8 字符启用 ECI，并将结果导出为 PNG 文件——全部使用 Aspose.BarCode 库中的 **BarcodeGenerator** 类。
@@ -200,7 +196,6 @@ using (MemoryStream ms = new MemoryStream())
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -208,8 +203,3 @@ using (MemoryStream ms = new MemoryStream())
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate QR code java using Aspose.BarCode library](/barcode/english/java/barcode-rendering-techniques/)
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

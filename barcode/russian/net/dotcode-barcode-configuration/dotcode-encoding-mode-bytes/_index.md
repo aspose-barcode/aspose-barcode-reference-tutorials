@@ -77,10 +77,6 @@ url: /ru/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрихкода aspose с использованием DotCode (bytes) в .NET
 
 ## Введение
@@ -216,12 +212,6 @@ gen.Parameters.Barcode.DotCode.DotCodeEncodeMode = DotCodeEncodeMode.Bytes;
 **Тестировано с:** Aspose.BarCode 24.10 for .NET  
 **Автор:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 ```
@@ -231,11 +221,3 @@ gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 - [Create DotCode Barcode .NET (Auto Mode) with Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Generate DataMatrix Barcode in Bytes Mode with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

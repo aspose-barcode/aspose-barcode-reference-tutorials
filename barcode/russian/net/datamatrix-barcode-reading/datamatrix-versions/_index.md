@@ -50,10 +50,6 @@ url: /ru/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрихкоды DataMatrix с помощью Aspose.BarCode для .NET
 
 Если вам нужен надёжный способ внедрять машинно‑читаемые символы в ваши .NET‑приложения, **как генерировать DataMatrix** штрихкоды является распространённым требованием. Aspose.BarCode для .NET предлагает полностью управляемый API, который обрабатывает каждый шаг — от выбора правильной версии DataMatrix до тонкой настройки уровней коррекции ошибок — без необходимости внешних инструментов. В этом руководстве мы пройдём полный пример, объясним, почему каждый параметр важен, и покажем, как сохранить результат в виде изображения PNG или JPEG.
@@ -208,10 +204,3 @@ A: Чтобы получить временную лицензию для Aspose
 - [Как генерировать штрихкоды DataMatrix (ECC 200) с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Как генерировать штрихкоды DataMatrix ECC 000-140 с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Как считывать штрихкоды DataMatrix с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

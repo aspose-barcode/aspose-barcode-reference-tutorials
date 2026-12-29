@@ -55,10 +55,6 @@ title: كيفية اكتشاف اتجاه barcode في Java باستخدام Asp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف اتجاه الباركود في Java باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -190,10 +186,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [قراءة الباركود من الصورة – إتقان استخراج منطقة الباركود في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [قراءة الباركود Java: قارئ باركود عالي الأداء لمعالجة الصور بشكل أسرع](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [كيفية قراءة باركود 1D في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

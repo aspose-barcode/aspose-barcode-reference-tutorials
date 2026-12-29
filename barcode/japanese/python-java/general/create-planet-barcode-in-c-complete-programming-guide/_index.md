@@ -32,10 +32,6 @@ title: C#で惑星バーコードを作成する – 完全プログラミング
 url: /ja/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Planet バーコードを作成する – 完全プログラミングガイド
 
 C# で **Planet バーコードを作成** したい場合は、このガイドが手順をすべて示します。また、**バーコードのサイズを設定** する方法も解説し、必要な幅でバーが描画されるようにします。
@@ -205,7 +201,6 @@ class Program
 
 さまざまな X‑dimension の値、データ文字列、出力形式を試して、特定のワークフローに最適化してください。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -213,8 +208,3 @@ class Program
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

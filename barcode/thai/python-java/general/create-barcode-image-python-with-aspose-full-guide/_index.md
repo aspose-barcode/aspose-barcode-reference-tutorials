@@ -33,10 +33,6 @@ title: สร้างภาพบาร์โค้ดด้วย Python แ�
 url: /th/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดด้วย Python และ Aspose – คู่มือเต็ม
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ดด้วย Python**, Aspose.Barcode ให้ API ที่เรียบง่ายซึ่งลบความไม่แน่นอนออกไป คู่มือนี้จะพาคุณผ่านการสร้างบาร์โค้ด Planet, ปรับขนาดตามต้องการ, และบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดในไม่กี่บรรทัดของโค้ด Python  
@@ -184,8 +180,3 @@ Barcode saved to output/PostalPlanetBarHeight100.png
 - [วิธีสร้าง Planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)  
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)  
 - [วิธีสร้างบาร์โค้ดจากสตริงใน Python ด้วย Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

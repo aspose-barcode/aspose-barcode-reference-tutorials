@@ -63,10 +63,6 @@ title: Como criar imagem de código de barras e ajustar sua relação de aspecto
 url: /pt/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar imagem de código de barras e ajustar sua proporção em C#
 
 Se você precisa **criar imagem de código de barras** programaticamente, este guia mostra uma solução completa, pronta‑para‑executar. Você verá exatamente **como ajustar a proporção** para um código de barras DataBar empilhado omni‑direcional, um requisito que costuma aparecer em aplicações de varejo e logística.
@@ -208,8 +204,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar código de barras databar empilhado em C# com Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Como criar imagem de código de barras com Aspose.Barcode em C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Como ajustar o tamanho do código de barras – Proporção do Codablock F com Aspose.BarCode para .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

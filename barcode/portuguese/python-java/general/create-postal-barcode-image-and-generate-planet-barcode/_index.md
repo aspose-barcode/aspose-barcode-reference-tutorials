@@ -34,10 +34,6 @@ title: Criar imagem de código de barras postal e gerar código de barras planet
 url: /pt/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem de código de barras postal e gerar código de barras planet
 
 Crie uma imagem de código de barras postal em C# usando a biblioteca Aspose.BarCode. Se você precisar gerar códigos de barras planet ou RM4SCC para aplicações de correspondência, este tutorial fornece uma solução completa e pronta‑para‑executar.
@@ -167,8 +163,6 @@ Se alguma imagem parecer distorcida, verifique o seguinte:
 
 Copie o código abaixo para um novo projeto de console C#. Ele compila com .NET 6.0 e produz automaticamente as quatro imagens de código de barras.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -176,8 +170,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

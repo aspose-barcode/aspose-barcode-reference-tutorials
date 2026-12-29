@@ -37,10 +37,6 @@ title: Cara membuat barcode databar stacked di C# – panduan langkah demi langk
 url: /id/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat databar stacked barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat databar stacked barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara mengonfigurasi X‑dimension, mengubah aspect ratio, dan menyimpan barcode sebagai file PNG.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat gambar PNG databar dengan C# dan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

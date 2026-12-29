@@ -37,10 +37,6 @@ title: Skapa staplad databars streckkod i C# – steg‑för‑steg‑guide
 url: /sv/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa staplade databars streckkod i C# – steg‑för‑steg‑guide
 
 Om du behöver **skapa staplade databars streckkod** i ett .NET‑projekt visar den här handledningen exakt hur du gör. Du får se hur du konfigurerar X‑dimensionen, byter aspektförhållanden och sparar resultatet som PNG‑filer – allt med Aspose.BarCode‑biblioteket.
@@ -194,17 +190,10 @@ Nu när du kan **skapa staplade databars streckkod** med anpassade aspektförhå
 
 Lycka till med kodningen, och njut av den flexibilitet som Aspose.BarCode ger dina C#‑streckkodprojekt!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

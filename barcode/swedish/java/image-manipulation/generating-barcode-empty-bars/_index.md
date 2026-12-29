@@ -15,10 +15,6 @@ url: /sv/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Code128-streckkod med tomma staplar i Java
 
 ## Introduktion
@@ -145,10 +141,3 @@ A: Ja – instansiera en ny `BarcodeGenerator` inom din loop eller återanvänd 
 **Senast uppdaterad:** 2026-04-12  
 **Testat med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

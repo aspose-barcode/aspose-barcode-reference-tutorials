@@ -34,10 +34,6 @@ title: كيفية ضبط خصائص الباركود باستخدام مولد �
 url: /ar/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط خصائص الباركود باستخدام مولد الباركود C#
 
 ضبط خصائص الباركود أمر أساسي عندما تحتاج إلى تحكم دقيق في النمط البصري للباركود. يوضح هذا الدليل كيفية إنشاء باركود Planet، تعديل عرض وحدة الباركود، وحفظ صورة الباركود باستخدام مولد الباركود C#.
@@ -178,8 +174,3 @@ class Program
 - [كيفية حفظ الباركود في C# – إنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [دليل مولد الباركود: كيفية إنشاء باركود PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /ar/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء منطقة هادئة للباركود .NET للرمز 16K باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -164,14 +160,8 @@ A: نعم، يمكنك الوصول إلى نسخة تجريبية مجانية 
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيف تخصيص الباركود – ترميز Code 16K باستخدام .NET](/barcode/net/code-16k-encoding/)
 - [دليل مولد الباركود c# – تخصيص نسب أبعاد باركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [دروس شاملة وأمثلة على Aspose.BarCode for .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

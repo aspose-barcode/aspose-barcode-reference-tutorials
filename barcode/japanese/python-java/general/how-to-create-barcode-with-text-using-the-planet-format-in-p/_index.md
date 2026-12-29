@@ -33,10 +33,6 @@ title: PythonでPlanetフォーマットを使用してテキスト付きバー�
 url: /ja/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPlanetフォーマットを使用してテキスト付きバーコードを作成する方法
 
 メールシステム用に**テキスト付きバーコードを作成**する必要がある場合、このチュートリアルではその手順を正確に示します。Planetバーコードを生成し、解像度を調整し、結果をPNG画像として保存する簡潔なエンドツーエンドの例をご覧いただけます。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Pythonでバーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [PythonでバーコードPNGを作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [PythonでPlanetバーコードPNGを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

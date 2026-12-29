@@ -65,10 +65,6 @@ url: /th/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ด .NET ด้วย Aspose.BarCode สำหรับ DataMatrix
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **สร้างภาพบาร์โค้ด .NET** ที่สร้างและอ่านโค้ด DataMatrix ด้วย Aspose.BarCode ไม่ว่าคุณจะต้องฝังบาร์โค้ดในป้ายผลิตหรืออัตโนมัติการติดตามสินค้าคงคลัง คู่มือนี้จะพาคุณผ่านทุกขั้นตอน—from การตั้งค่าโครงการจนถึงการอ่านบาร์โค้ดกลับ—เพื่อให้คุณสามารถนำโซลูชันที่เชื่อถือได้ไปใช้ได้อย่างรวดเร็ว
@@ -206,11 +202,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.DataMatrix,
 - [วิธีอ่าน DataMatrix Barcodes ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/)  
 - [วิธีสร้าง DataMatrix Barcodes (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)  
 - [สร้าง Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

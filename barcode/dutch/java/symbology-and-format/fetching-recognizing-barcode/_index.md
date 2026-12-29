@@ -16,10 +16,6 @@ url: /nl/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees Barcode Java – Haal en Herken Barcodes
 
 ## Introductie
@@ -149,10 +145,3 @@ A: Je kunt een tijdelijke licentie **[here](https://purchase.aspose.com/temporar
 **Laatst bijgewerkt:** 2026-04-29  
 **Getest met:** Aspose.BarCode for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

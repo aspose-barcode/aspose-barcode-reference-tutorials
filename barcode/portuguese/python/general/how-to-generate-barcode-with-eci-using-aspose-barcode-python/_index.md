@@ -61,10 +61,6 @@ title: Como gerar código de barras com ECI usando Aspose.Barcode Python
 url: /pt/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar código de barras com ECI usando Aspose.Barcode Python
 
 Se você precisa saber **como gerar código de barras** que contenha tanto caracteres simples quanto dados codificados em ECI, este guia mostra o processo completo. Você verá exatamente **como adicionar eci** nas seções, ajustar o tamanho e gravar a imagem no disco com um único script executável.
@@ -245,7 +241,6 @@ os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -253,8 +248,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como gerar imagem de código de barras com personalização de espaço suplementar usando Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Como gerar imagem de código de barras em Java com Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Como gerar código de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

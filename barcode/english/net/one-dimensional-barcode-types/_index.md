@@ -8,10 +8,6 @@ url: /net/one-dimensional-barcode-types/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One-Dimensional Barcode Types
 
 ## Introduction
@@ -163,10 +159,3 @@ With this article, you'll not only gain knowledge about various one‑dimensiona
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

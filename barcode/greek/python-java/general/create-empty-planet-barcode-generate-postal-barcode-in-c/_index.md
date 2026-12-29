@@ -35,10 +35,6 @@ title: Δημιουργία κενής barcode πλανήτη, δημιουργ�
 url: /el/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής γραμμής Planet, δημιουργία ταχυδρομικού barcode σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε κενό barcode Planet** για σύστημα αλληλογραφίας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.BarCode for .NET. Θα μάθετε επίσης **πώς να δημιουργήσετε εικόνες ταχυδρομικού barcode** όπως Planet και RM4SCC, να προσαρμόσετε το πλάτος των γραμμών και να ελέγξετε την επιλογή filled‑bars.
@@ -138,8 +134,3 @@ rm4sccFilled.Save("YOUR_DIRECTORY/PostalRM4SCCFilledBars.png", BarCodeImageForma
 - [Πώς να δημιουργήσετε PNG barcode Planet με C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Barcode Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

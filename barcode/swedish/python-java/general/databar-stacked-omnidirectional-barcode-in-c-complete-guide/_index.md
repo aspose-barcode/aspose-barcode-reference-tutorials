@@ -51,10 +51,6 @@ title: databar staplad omnidirektionell streckkod i C# – Komplett guide
 url: /sv/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar staplad omnidirektionell streckkod i C# – Komplett guide
 
 Har du någonsin undrat hur man ställer in bildförhållandet när du **databar staplad omnidirektionell streckkod** i C#? Du är inte ensam. Många utvecklare stöter på problem när de försöker finjustera dessa streckkoder för detaljhandels- eller logistiklabeled, och dokumentationen kan kännas lite tunn.  
@@ -214,8 +210,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

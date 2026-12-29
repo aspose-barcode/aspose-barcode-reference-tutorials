@@ -46,10 +46,6 @@ title: Crea scanner di codici a barre da console in C# – esempio di lettura de
 url: /it/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea scanner di codici a barre da console in C# – esempio di lettura di codice a barre PDF417
 
 `BarCodeReader` è la classe principale di Aspose.BarCode che decodifica i codici a barre dalle immagini e restituisce metadati dettagliati. Se hai bisogno di leggere i dati del codice a barre PDF417 da un'immagine, questa guida ti mostra come farlo con la classe **BarCodeReader** in C#. Imparerai un esempio di **creare scanner di codici a barre da console** che gestisce anche macro PDF417 e può leggere più codici a barre in un'unica immagine.
@@ -258,11 +254,3 @@ A: Abilita le opzioni di correzione degli errori come `reader.RecognitionOptions
 - [Come leggere Pdf417 in C – Esempio completo di lettore di codici a barre](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Leggi più codici a barre C – Guida completa con Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Decodifica codice a barre da immagine con un esempio di lettore di codici a barre C](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Generování čárových kódů Databar Expanded Stacked v C#
 url: /cs/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu Databar Expanded Stacked v C#
 
 Pokud potřebujete v C# vygenerovat čárový kód **Databar Expanded Stacked**, tento průvodce vám přesně ukáže **jak vytvořit** obrázky čárových kódů s vlastními řádky a sloupci. Uvidíte **jak nastavit řádky**, jak nastavit sloupce a jak **vytvořit soubory s obrázkem čárového kódu** pomocí třídy Aspose.BarCode `BarcodeGenerator`.
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /vi/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình không gian bổ sung phiếu giảm giá GS1
 
 ## Câu trả lời nhanh
@@ -193,11 +189,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết cách **tạo k
 
 - [Tạo mã vạch Databar Aspose.BarCode bằng API .NET – Cấu hình Hàng & Cột](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn chi tiết](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

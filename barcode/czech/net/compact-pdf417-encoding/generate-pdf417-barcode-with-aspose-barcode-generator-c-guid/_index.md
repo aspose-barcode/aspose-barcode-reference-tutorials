@@ -48,10 +48,6 @@ title: Generování čárového kódu PDF417 pomocí Aspose Barcode Generator �
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování PDF417 čárového kódu pomocí Aspose Barcode Generator – průvodce pro C#
 
 Pokud potřebujete **generovat PDF417 čárový kód** v .NET projektu, tento tutoriál vám přesně ukáže, jak to provést pomocí **Aspose Barcode Generator**. Uvidíte kompletní, spustitelný příklad, který vytvoří kompaktní PDF417 symbol, přizpůsobí jeho velikost a uloží výsledek jako PNG soubor.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit čárový kód a generovat PDF417 pomocí Aspose v C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Jak generovat PDF417 čárový kód a vykreslit jej jako PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [Jak generovat PDF417 čárový kód v C# a nastavit velikost čárového kódu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

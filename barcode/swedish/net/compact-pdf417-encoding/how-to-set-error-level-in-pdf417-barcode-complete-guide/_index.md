@@ -53,10 +53,6 @@ title: Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide
 url: /sv/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide
 
 Har du någonsin undrat **hur man ställer in fel** när du genererar en PDF417‑streckkod? Du är inte ensam – de flesta utvecklare stöter på detta när de behöver en mer robust streckkod för skanning i tuffa miljöer. Den goda nyheten? Att justera felkorrigeringsnivån är enkelt med Aspose.BarCode, och du får även lära dig **hur man genererar PDF417** med egen anpassad text medan du är igång.
@@ -168,17 +164,10 @@ Vi har gått igenom **hur man ställer in fel** för en PDF417‑streckkod, demo
 
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela dina egna skannade resultat. Lycka till med streckkodsskapandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

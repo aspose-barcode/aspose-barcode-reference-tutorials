@@ -52,10 +52,6 @@ title: C#'ta GS1 Barkod Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile GS1 Barkod Oluşturma – Tam Adım‑Adım Kılavuz
 
 C# kullanarak **GS1 barkod oluşturmayı** nasıl yapacağınızı hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Bir depo tarama sistemi geliştiriyor olun ya da bir mobil uygulamaya ürün verilerini gömmek isteyin, GS1 barkod oluşturmayı öğrenmek her .NET geliştiricisi için sağlam bir beceridir.
@@ -241,8 +237,3 @@ Artık **GS1 barkod** görüntüleri oluşturabildiğinize göre, aşağıdaki k
 - [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [DotCode barkod görüntüsü oluştur – satır ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

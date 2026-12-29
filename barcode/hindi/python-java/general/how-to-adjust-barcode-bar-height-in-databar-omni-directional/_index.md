@@ -37,10 +37,6 @@ title: DataBar Omni‑Directional जेनरेटर में बारक�
 url: /hi/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar Omni‑Directional जेनरेटर में बारकोड बार की ऊँचाई कैसे समायोजित करें
 
 यदि आपको DataBar Omni‑Directional बारकोड के लिए **बारकोड बार की ऊँचाई** समायोजित करनी है, तो यह गाइड आपको ठीक‑ठीक दिखाता है। आप एक पूर्ण, चलाने योग्य Python उदाहरण देखेंगे जो बार की ऊँचाई को 30 px से 60 px तक बदलता है जबकि X‑dimension और इमेज फ़ॉर्मेट को समान रखता है।
@@ -205,8 +201,3 @@ python adjust_barcode_height.py
 - [GS1 DataBar Omni‑Directional बारकोड के लिए चौड़ाई सेट करने और ऊँचाई समायोजित करने का तरीका](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Python में Omni Directional Databar और बारकोड इमेज बनाएं](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net बारकोड जेनरेटर – बारकोड ऊँचाई बदलें](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

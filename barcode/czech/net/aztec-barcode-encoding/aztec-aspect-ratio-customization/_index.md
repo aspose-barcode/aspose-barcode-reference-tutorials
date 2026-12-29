@@ -57,10 +57,6 @@ url: /cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET
 
 V tomto tutoriálu se naučíte, jak **generovat Aztec čárové kódy** jako obrázky a jemně doladit jejich poměr stran tak, aby vyhovovaly požadavkům designu vaší .NET aplikace. Ať už potřebujete dokonale čtvercový kód pro jmenovku nebo širší rozložení pro mobilní vstupenku, Aspose.BarCode pro .NET proces zjednodušuje, je spolehlivý a rychlý.
@@ -206,15 +202,8 @@ A: Aspose.BarCode plně podporuje Unicode. Ukázka `"Åspóse.Barcóde©"` tuto 
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Mastering Aztec Symbol Mode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

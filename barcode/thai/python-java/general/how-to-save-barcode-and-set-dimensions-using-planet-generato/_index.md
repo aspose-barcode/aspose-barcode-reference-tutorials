@@ -53,10 +53,6 @@ title: วิธีบันทึกบาร์โค้ดและกำห�
 url: /th/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดและตั้งค่าขนาดโดยใช้ Planet generator
 
 **How to save barcode** เป็นงานทั่วไปที่ต้องทำทุกครั้งเมื่อคุณสร้างบาร์โค้ดโดยอัตโนมัติในโปรแกรม ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีตั้งค่าขนาด** และ **สร้างภาพบาร์โค้ด Planet** ด้วย Aspose.BarCode Python API แล้วบันทึกเป็นไฟล์ PNG บนดิสก์
@@ -232,8 +228,3 @@ Happy coding, and enjoy the crisp, printable barcodes you can now generate with 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/generating-multiple-barcod
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 QR code java – 在單一圖像上產生多個條碼
 
 ## 簡介
@@ -240,10 +236,3 @@ A: 確認 `offset` 與畫布尺寸計算正確考慮所有條碼的高度；調�
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: كيفية قراءة الباركود من صورة باستخدام C# 
 url: /ar/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود من صورة باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **قراءة الباركود من صورة** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. في نهاية البرنامج التعليمي ستحصل على برنامج كامل قابل للتنفيذ يستخرج كلًا من بيانات الباركود الأساسية والحقول الخاصة بـ Macro PDF417.
@@ -264,8 +260,3 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 - [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [How to read barcode from image c# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

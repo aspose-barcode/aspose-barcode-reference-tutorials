@@ -51,10 +51,6 @@ url: /hi/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code128 बारकोड जावा बनाएं – Aspose.BarCode का उपयोग करके कोड टेक्स्ट सेट करें
 
 इस ट्यूटोरियल में, आप Aspose.BarCode जावा लाइब्रेरी का उपयोग करके **Code128 बारकोड जावा** कैसे बनाते हैं, सीखेंगे। चाहे आप इन्वेंटरी सिस्टम, दस्तावेज़‑ट्रैकिंग समाधान, या किसी भी एप्लिकेशन को बना रहे हों जिसे बारकोड की आवश्यकता हो, हम आपको हर चरण से ले जाएंगे—**Code128** बारकोड को इंस्टैंसिएट करने से लेकर कोड टेक्स्ट को कस्टमाइज़ करने और बार की चौड़ाई को फाइन‑ट्यून करने तक। अंत में, आपके पास एक तैयार‑इमेज होगी जिसे आप जहाँ भी चाहें एम्बेड कर सकते हैं।
@@ -147,18 +143,11 @@ Aspose.BarCode for Java एक व्यापक फीचर सेट प्�
 **परीक्षित संस्करण:** Aspose.BarCode 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में डेटा मैट्रिक्स बारकोड बनाएं और कोड टेक्स्ट लोकेशन सेट करें](/barcode/java/text-and-styling/setting-code-text-location/)
 - [जावा में Aspose.BarCode के साथ बारकोड टेक्स्ट रंग कैसे सेट करें](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [जावा में बारकोड जनरेट करें – Aspose.BarCode के साथ इमेज रिज़ॉल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

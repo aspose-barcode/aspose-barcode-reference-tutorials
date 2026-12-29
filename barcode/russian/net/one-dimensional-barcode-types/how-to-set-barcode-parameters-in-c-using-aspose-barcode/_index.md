@@ -32,10 +32,6 @@ title: Как задать параметры штрихкода в C# с пом
 url: /ru/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать параметры штрих‑кода в C# с помощью Aspose.BarCode
 
 Если вам нужно **как задать параметры штрих‑кода** в проекте C#, это руководство покажет полный процесс. Вы узнаете, как создать штрих‑код, настроить X‑размер, выбрать количество колонок и сохранить результат в PNG‑файл — всё в одном работающем примере.
@@ -198,8 +194,3 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

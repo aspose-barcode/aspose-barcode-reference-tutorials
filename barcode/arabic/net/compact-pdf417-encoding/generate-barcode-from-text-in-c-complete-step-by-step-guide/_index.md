@@ -35,10 +35,6 @@ title: إنشاء باركود C# – دليل شامل خطوة بخطوة
 url: /ar/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود c# – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **generate barcode c#** في تطبيق .NET، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعرف على كيفية إنشاء باركود، إدارة الأحرف الخاصة، وإنشاء تنفيذ PDF417 barcode C# يعمل مباشرةً دون الحاجة إلى إعدادات إضافية.
@@ -292,10 +288,3 @@ class Program
 - [إنشاء باركود Pdf417 باستخدام Aspose Barcode دليل خطوة بخطوة](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
 - [إنشاء باركود PNG باستخدام Aspose.BarCode لـ .NET: أشرطة أحادية البعد مملوءة](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Generar código de barras PDF417 como PNG en C# – guía paso a paso
 url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras PDF417 como PNG en C# – guía paso a paso
 
 Si necesitas **generar código de barras PDF417** en una aplicación .NET, esta guía te muestra exactamente cómo crear el código de barras y guardarlo como una imagen PNG. Aprenderás cómo configurar el diseño del código de barras, establecer el número de columnas y filas, y producir un archivo que puede usarse en inventario, emisión de tickets o escenarios de escaneo móvil.
@@ -174,7 +170,6 @@ A partir de aquí puedes explorar configuraciones adicionales como nivel de corr
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -182,8 +177,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar código de barras PDF417 – Guía completa de programación](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Cómo generar código de barras PDF417 en C# y establecer el tamaño del código de barras](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

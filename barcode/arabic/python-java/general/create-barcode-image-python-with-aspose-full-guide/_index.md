@@ -33,10 +33,6 @@ title: إنشاء صورة باركود بايثون باستخدام Aspose –
 url: /ar/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود بايثون باستخدام Aspose – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بايثون**، توفر مكتبة Aspose.Barcode واجهة برمجة تطبيقات نظيفة تُزيل التخمين. يوضح هذا الدليل كيفية إنشاء باركود من نوع Planet، وتخصيص حجمه، وحفظ النتيجة كملف PNG—كل ذلك في بضع أسطر من كود بايثون.
@@ -186,8 +182,3 @@ Barcode saved to output/PostalPlanetBarHeight100.png
 - [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية إنشاء باركود من سلسلة نصية في بايثون باستخدام Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

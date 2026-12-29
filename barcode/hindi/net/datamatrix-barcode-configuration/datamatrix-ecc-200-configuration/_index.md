@@ -68,10 +68,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे बनाएं
 
 ## परिचय
@@ -189,15 +185,8 @@ A: बिल्कुल – जेनरेशन कोड को लूप �
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.BarCode for .NET के साथ DataMatrix ECC 000-140 बारकोड कैसे जनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/net/datamatrix-barcode-reading/)
 - [बारकोड PNG बनाएं – DataMatrix आस्पेक्ट रेशियो – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

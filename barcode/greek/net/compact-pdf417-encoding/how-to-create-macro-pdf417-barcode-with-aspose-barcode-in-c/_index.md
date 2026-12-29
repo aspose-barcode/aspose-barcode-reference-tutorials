@@ -59,10 +59,6 @@ title: Πώς να δημιουργήσετε μακρο‑PDF417 barcode με �
 url: /el/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε μακρο‑PDF417 barcode με Aspose.BarCode σε C#
 
 Εάν χρειάζεται να **δημιουργήσετε μακρο‑PDF417 barcode** σε μια εφαρμογή .NET, αυτό το tutorial δείχνει τα ακριβή βήματα. Θα δείτε πώς να ρυθμίσετε τα μακρο‑συγκεκριμένα μεταδεδομένα, να προσαρμόσετε τις οπτικές ρυθμίσεις και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PNG.
@@ -264,8 +260,3 @@ Macro PDF417 barcode saved to YOUR_DIRECTORY/ExtPDF417Meta.png
 - [Πώς να δημιουργήσετε εικόνα PDF417 barcode σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Ανάγνωση barcode από εικόνα C# – πλήρης οδηγός με Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Πώς να δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

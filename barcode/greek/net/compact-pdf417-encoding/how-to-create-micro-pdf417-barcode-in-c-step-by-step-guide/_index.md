@@ -48,10 +48,6 @@ title: Πώς να δημιουργήσετε μικρό κωδικό PDF417 σ�
 url: /el/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε μικρό PDF417 barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε μικρό PDF417 barcode** για σύστημα έκδοσης εισιτηρίων, ετικέτα αποθέματος ή κινητή σάρωση, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε το πλήρες πρόγραμμα C# που δημιουργεί ένα barcode PNG, θα μάθετε πώς να ορίζετε τις διαστάσεις του barcode και θα κατανοήσετε κάθε επιλογή διαμόρφωσης.
@@ -208,8 +204,3 @@ namespace MicroPdf417Demo
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να δημιουργήσετε Aztec barcode με Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

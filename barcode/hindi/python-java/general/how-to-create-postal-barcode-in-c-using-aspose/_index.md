@@ -34,10 +34,6 @@ title: Aspose का उपयोग करके C# में पोस्ट�
 url: /hi/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose का उपयोग करके पोस्टल बारकोड कैसे बनाएं
 
 यदि आपको **create postal barcode** के लिए एक मेलिंग वर्कफ़्लो की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे एक barcode generator C# ऑब्जेक्ट को कॉन्फ़िगर करें, आयाम समायोजित करें, और एक PNG इमेज बनाएं जो पोस्टल मानकों को पूरा करती है।
@@ -158,8 +154,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [ITF-14 बारकोड .NET कैसे बनाएं – व्यापक Aspose.BarCode ट्यूटोरियल्स](/barcode/english/net/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए Barcode क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode का उपयोग करके Code 16K के लिए .NET में barcode क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

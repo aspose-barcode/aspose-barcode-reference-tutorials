@@ -44,10 +44,6 @@ title: Δημιουργία console barcode scanner σε C# – παράδειγ
 url: /el/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σάρωσης barcode σε κονσόλα με C# – παράδειγμα ανάγνωσης barcode PDF417
 
 `BarCodeReader` είναι η βασική κλάση του Aspose.BarCode που αποκωδικοποιεί barcode από εικόνες και επιστρέφει λεπτομερή μεταδεδομένα. Αν χρειάζεστε να διαβάσετε δεδομένα barcode PDF417 από μια εικόνα, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με την κλάση **BarCodeReader** σε C#. Θα μάθετε ένα παράδειγμα **δημιουργίας σάρωσης barcode σε κονσόλα** που επίσης διαχειρίζεται macro PDF417 και μπορεί να διαβάσει πολλαπλά barcode σε μία εικόνα.
@@ -254,11 +250,3 @@ A: Ενεργοποιήστε επιλογές διόρθωσης σφαλμάτ
 - [Πώς να διαβάσετε Pdf417 σε C πλήρες παράδειγμα Barcode Reader](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Διαβάστε πολλαπλά Barcodes C πλήρης οδηγός με Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Αποκωδικοποίηση Barcode από Εικόνα με Παράδειγμα C Barcode Reader](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

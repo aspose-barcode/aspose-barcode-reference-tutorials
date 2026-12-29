@@ -67,10 +67,6 @@ url: /ru/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка высоты полос в Java
 
 ## Введение
@@ -180,14 +176,8 @@ generator.save(dataDir + "barsHeight.jpg");
 **Тестировано с:** Aspose.BarCode for Java 24.12 (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Создание штрих‑кода CODE_128 с единицей измерения размера](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Генерация штрих‑кода Java – Установка текста кода с помощью Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

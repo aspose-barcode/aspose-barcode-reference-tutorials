@@ -9,10 +9,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-r
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂 .NET 中 databar stacked omnidirectional 長寬比
 
 在條碼的世界裡，精準與客製化是達成理想結果的關鍵。在本教學中，你將學習如何使用 Aspose.BarCode for .NET **自訂 databar stacked omnidirectional 長寬比**。我們會把流程拆解成一步一步的說明，解釋每個設定的原因，並示範如何產生最終影像。現在就開始吧！
@@ -142,10 +138,3 @@ A: 你可以在 **[here](https://purchase.aspose.com/temporary-license/)** 申�
 **最後更新：** 2026-02-25  
 **測試環境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

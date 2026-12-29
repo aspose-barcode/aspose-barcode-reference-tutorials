@@ -51,10 +51,6 @@ title: Cara Membaca PDF417 di C# – Contoh Lengkap Barcode
 url: /id/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca PDF417 di C# – Contoh Lengkap Barcode
 
 Pernah bertanya-tanya **cara membaca PDF417** barcode dalam aplikasi C# tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Baik Anda sedang membangun pemindai logistik, validator tiket, atau hanya perlu mengambil data dari ID yang dienkode PDF417, prosesnya bisa terasa agak misterius pada awalnya.  
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Membuat Barcode PDF417 – Pengkodean PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

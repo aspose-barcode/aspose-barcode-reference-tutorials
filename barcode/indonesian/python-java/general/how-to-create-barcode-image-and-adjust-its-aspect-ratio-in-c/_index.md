@@ -62,10 +62,6 @@ title: Cara membuat gambar barcode dan mengatur rasio aspeknya di C#
 url: /id/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode dan menyesuaikan rasio aspeknya di C#
 
 Jika Anda perlu **membuat gambar barcode** secara programatik, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat secara tepat **cara menyesuaikan rasio aspek** untuk barcode DataBar stacked omni‑directional, sebuah kebutuhan yang sering muncul dalam aplikasi ritel dan logistik.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

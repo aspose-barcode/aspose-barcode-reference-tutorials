@@ -51,10 +51,6 @@ title: Как создать микро PDF417 штрих‑код в C#
 url: /ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать микро PDF417 штрих‑код в C#  
 
 Если вам нужно **быстро создать микро PDF417 штрих‑код**, это руководство покажет вам готовое, готовое к запуску решение. Вы увидите, как создать генератор штрих‑кода, настроить X‑dimension, выбрать количество столбцов и, наконец, сохранить результат в виде PNG‑изображения — используя библиотеку Aspose.BarCode для .NET.
@@ -188,8 +184,3 @@ Micro PDF417 barcode saved to MicroPdf417.png
 - [Создать PNG штрих‑кода в C# – полное руководство по GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Как создать macro PDF417 штрих‑код в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Создать PDF417 штрих‑код в C# с помощью Aspose.BarCode – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

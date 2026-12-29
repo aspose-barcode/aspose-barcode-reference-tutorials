@@ -32,10 +32,6 @@ title: 空のプラネットバーコードを作成し、C#で郵便バーコ�
 url: /ja/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空のプラネットバーコードを作成し、C#で郵便バーコードを生成する
 
 If you need to **create empty planet barcode** for a mailing system, this guide shows you exactly how to do it with Aspose.BarCode for .NET. You will also learn **how to generate postal barcode** images such as Planet and RM4SCC, customize bar width, and control the filled‑bars option.
@@ -135,8 +131,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C# でプラネットバーコード PNG を作成する方法 – ステップバイステップガイド](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [C# で郵便バーコードを生成する – Planet バーコード付き完全ガイド](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Aspose.BarCode を使用して C# で郵便バーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

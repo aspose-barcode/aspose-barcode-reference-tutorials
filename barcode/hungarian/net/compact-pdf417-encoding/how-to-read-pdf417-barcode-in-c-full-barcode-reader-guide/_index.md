@@ -55,10 +55,6 @@ title: Hogyan olvassuk be a PDF417 vonalkódot C#-ban – teljes vonalkód-olvas
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a PDF417 vonalkódot C#‑ban – teljes vonalkód-olvasó útmutató
 
 Ha **hogyan olvassuk be a PDF417 vonalkódot** egy .NET alkalmazásban, ez az útmutató egy kész‑a‑futtatáshoz megoldást mutat be. Meg fogja látni, hogyan **olvassuk be a vonalkódot képből C#‑ban** egy népszerű vonalkód könyvtár segítségével, és hogyan kapjuk meg minden Macro PDF417 attribútumot extra eszközök nélkül.
@@ -246,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan olvassuk be a PDF417-et C#‑ban – teljes vonalkód-olvasó útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Hogyan dekódoljuk a PDF417-et C#‑ban egy vonalkód-olvasó példával](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Hogyan hozzunk létre PDF417 vonalkód képet C#‑ban Macro PDF417 opciókkal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: c# 바코드 리더 튜토리얼 – 매크로 PDF417 바코드 단계별
 url: /ko/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 바코드 리더 튜토리얼 – Macro PDF417 바코드 단계별 읽기
 
 실제 Macro PDF417 심볼을 디코딩하는 **c# barcode reader tutorial**이 필요하다면, 여기가 바로 맞는 곳입니다. 이 가이드는 `BarCodeReader` 인스턴스를 생성하고, 모든 Macro PDF417 필드를 추출하며, 실제 스캔 프로젝트에서 마주하게 될 다양한 엣지 케이스를 처리하는 방법을 단계별로 안내합니다.
@@ -187,8 +183,3 @@ Scanning complete. Press any key to exit.
 - [C#에서 PDF417 읽는 방법 – 완전한 바코드 리더 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose.BarCode를 사용해 C#에서 매크로 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [C#에서 Macro‑PDF417 설정으로 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

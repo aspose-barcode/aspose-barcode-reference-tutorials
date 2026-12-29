@@ -14,10 +14,6 @@ url: /tr/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.BarCode Kullanarak Barkod Görüntülerini Renkli Hale Getirme
 
 ## Giriş
@@ -161,10 +157,3 @@ Yukarıdaki adımları izleyerek, artık **how to colorize barcode** görüntül
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen:** Aspose.BarCode 24.11 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Trình tạo mã vạch C# – Tạo hình ảnh DataBar Expanded Stacked
 url: /vi/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình tạo mã vạch C# – Hướng dẫn đầy đủ về DataBar Expanded Stacked
 
 Bạn đã bao giờ tự hỏi làm thế nào để sử dụng **barcode generator c#** tạo ra những hình ảnh sắc nét, có thể quét được trong vài giây? Có thể bạn đã nhìn chằm chằm vào một dự án trống, không chắc cột hay hàng nên đặt ở đâu, hoặc làm thế nào để thực sự *generate barcode image* file mà không gặp rắc rối. Vậy thì bạn đang ở đúng chỗ. Trong hướng dẫn này, chúng ta sẽ thiết lập một ứng dụng console nhỏ, tạo một mã vạch DataBar Expanded Stacked, tinh chỉnh bố cục của nó, và lưu kết quả dưới dạng PNG—tất cả đều với thư viện **barcode generator c#**.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo ảnh mã vạch DotCode – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tạo ảnh mã vạch c# – Cấu hình Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Tạo ảnh mã vạch – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

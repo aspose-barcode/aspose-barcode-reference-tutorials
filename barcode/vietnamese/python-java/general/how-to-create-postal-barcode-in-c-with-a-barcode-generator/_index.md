@@ -33,10 +33,6 @@ title: Cách tạo mã vạch bưu chính trong C# bằng trình tạo mã vạc
 url: /vi/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# bằng trình tạo mã vạch
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh. Bạn sẽ thấy cách tạo mã vạch, thiết lập chiều cao thanh, và lưu các tệp PNG kết quả bằng một trình tạo mã vạch C#.
@@ -204,8 +200,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

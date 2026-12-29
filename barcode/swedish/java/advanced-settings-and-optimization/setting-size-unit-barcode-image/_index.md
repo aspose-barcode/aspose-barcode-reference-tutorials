@@ -75,10 +75,6 @@ url: /sv/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa code128 barcode java: Ställ in storleksenhet för streckkodsbild
 
 ## Introduktion
@@ -205,15 +201,8 @@ A: Biblioteket stöder dussintals symbologier, inklusive CODE_128, QR_CODE, UPC_
 **Testad med:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hur man skapar små streckkodsetiketter i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Anpassad streckkodsstorlek Java – Konfigurera exakta dimensioner med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

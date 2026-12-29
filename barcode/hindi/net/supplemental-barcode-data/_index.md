@@ -10,10 +10,6 @@ url: /hi/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET के साथ EAN-2 बारकोड बनाएं
 
 ## परिचय
@@ -108,10 +104,3 @@ A: सुनिश्चित करें कि `SupplementSpace` कम स�
 **अंतिम अपडेट:** 2026-03-07  
 **परीक्षण किया गया:** Aspose.BarCode for .NET 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

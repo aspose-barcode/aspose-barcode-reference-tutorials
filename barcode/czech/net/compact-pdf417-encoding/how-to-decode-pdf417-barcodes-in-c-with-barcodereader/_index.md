@@ -58,10 +58,6 @@ title: Jak dekódovat PDF417 čárové kódy v C# pomocí BarCodeReader
 url: /cs/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekódovat PDF417 čárové kódy v C# pomocí BarCodeReader
 
 Pokud potřebujete **jak dekódovat PDF417** čárové kódy v .NET aplikaci, tento průvodce vás provede celým procesem. Také objevíte **jak číst PDF417** data, jako jsou identifikátory souborů a segmentů MacroPdf417, vše pomocí několika řádků C#.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak číst PDF417 v C# – Kompletní průvodce krok za krokem](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Jak číst PDF417 v C# – Kompletní příklad čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Jak generovat PDF417 čárový kód – Kompletní programovací průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

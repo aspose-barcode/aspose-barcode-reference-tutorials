@@ -76,10 +76,6 @@ url: /hi/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कोड128 बारकोड जावा बनाएं: बारकोड इमेज के लिए साइज यूनिट सेट करें
 
 ## परिचय
@@ -209,15 +205,8 @@ A: लाइब्रेरी कई सिम्बोलॉजीज़ क�
 **टेस्टेड विद:** Aspose.BarCode for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [जेनरेट बारकोड जावा – इमेज रिज़ॉल्यूशन सेट करें Aspose.BarCode के साथ](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode के साथ जावा में छोटे बारकोड लेबल कैसे बनाएं](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [कस्टम बारकोड साइज जावा - Aspose.BarCode के साथ सटीक डाइमेंशन कॉन्फ़िगर करें](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

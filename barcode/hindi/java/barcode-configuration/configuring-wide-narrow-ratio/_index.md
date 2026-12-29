@@ -71,10 +71,6 @@ url: /hi/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CODE_128 विस्तृत‑संकुचित अनुपात के साथ बारकोड पठनीयता में सुधार
 
 ## परिचय
@@ -190,15 +186,8 @@ generator.save(dataDir + "wideNarrowRatio.png");
 **परीक्षण किया गया:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [बारकोड जावा जनरेट करें – Aspose.BarCode के साथ इमेज रिज़ॉल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode के साथ जावा में बारकोड अभिविन्यास का पता लगाएँ](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Aspose.BarCode के साथ जावा में code128 बारकोड छवियां कैसे बनाएं](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

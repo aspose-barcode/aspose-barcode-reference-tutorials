@@ -36,10 +36,6 @@ title: .NET में PDF417 बारकोड बनाएं – पूर्
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में PDF417 बारकोड बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी .NET एप्लिकेशन में **PDF417 बारकोड बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं *बारकोड कैसे जनरेट करें* जो विशिष्ट लेआउट में फिट हो और फ़ाइल साइज बड़ा न हो।  
@@ -195,8 +191,3 @@ Console.WriteLine($"Barcode saved to: {path}");
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET के साथ कस्टम एस्पेक्ट रेशियो वाला Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

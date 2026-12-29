@@ -30,10 +30,6 @@ title: Aspose.BarCode for .NET を使用してバーコードを画像として�
 url: /ja/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用してバーコードを画像として保存する方法
 
 Aspose.BarCode が生成した **バーコードを画像として保存する方法** が知りたい方のために、すぐに実行できるソリューションを提供します。数行の C# で **Aspose でバーコードを作成**し、MacroPdf417 のオプションを設定し、結果を PNG ファイルに書き出す方法が分かります。
@@ -223,8 +219,3 @@ class Program
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Como usar um gerador de código de barras C# para criar um código de bar
 url: /pt/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar um gerador de código de barras C# para criar um código de barras Planet
 
 Se você precisa de um **c# barcode generator** que possa produzir um código de barras Planet, este tutorial mostra exatamente como fazer isso. Você verá um exemplo completo e executável que ajusta a resolução, renderiza barras vazias e salva o resultado como uma imagem PNG.
@@ -178,8 +174,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como definir largura e gerar um código de barras Planet em C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Como salvar imagens de código de barras com Barcode Generator C# – guia passo a passo](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Como usar barcode generator C# para código de barras Planet](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

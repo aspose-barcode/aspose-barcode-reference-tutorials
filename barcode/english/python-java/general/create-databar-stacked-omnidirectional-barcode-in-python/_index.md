@@ -36,10 +36,6 @@ title: Create Databar Stacked Omnidirectional Barcode in Python
 url: /python-java/general/create-databar-stacked-omnidirectional-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Databar Stacked Omnidirectional Barcode in Python
 
 Ever needed to **create databar stacked omnidirectional** barcode in Python but weren’t sure where to start? You’re not alone—many developers hit that wall when they first play with the `BarcodeGenerator` class. The good news is that the whole process is pretty straightforward once you understand the key properties.
@@ -202,15 +198,8 @@ What’s next? Try swapping the payload to a different GTIN, play with colors by
 
 Got questions about a particular use‑case or run into an error? Drop a comment below, and I’ll be happy to help. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

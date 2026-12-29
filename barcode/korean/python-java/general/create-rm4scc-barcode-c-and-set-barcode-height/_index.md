@@ -30,10 +30,6 @@ title: C#에서 RM4SCC 바코드 생성 및 바코드 높이 설정
 url: /ko/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RM4SCC 바코드 C# 만들기 및 바코드 높이 설정
 
 Aspose.BarCode 라이브러리를 사용하여 RM4SCC 바코드 C#를 빠르게 생성합니다. 이 튜토리얼에서는 **바코드 높이 설정 방법**과 레이아웃에 정확히 맞도록 다른 시각적 속성을 커스터마이즈하는 방법을 보여줍니다.
@@ -142,8 +138,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 다음 코드를 `Program.cs`에 복사합니다. 프로젝트를 빌드하고 실행하면 `GeneratedBarcodes` 폴더에 세 개의 PNG 파일이 생성됩니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방법을 탐색할 수 있습니다.
@@ -151,8 +145,3 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 - [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Aspose.BarCode를 사용하여 .NET에서 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET으로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

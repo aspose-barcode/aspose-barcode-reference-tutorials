@@ -35,10 +35,6 @@ title: Как создать изображения штрихкодов пла�
 url: /ru/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображения штрихкода Planet в C# с помощью BarcodeGenerator
 
 Если вам нужно **создать штрихкод Planet** изображения в .NET‑приложении, этот учебник покажет вам точные шаги. Вы узнаете, как генерировать как заполненный, так и пустой штрихкод Planet, настроить ширину полосы и экспортировать результаты в файлы PNG — всё с помощью библиотеки Aspose.BarCode for .NET.
@@ -212,8 +208,3 @@ class PlanetBarcodeDemo
 - [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – пример создания Planet barcode и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Генерация почтового штрихкода в C# – Полное руководство с Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

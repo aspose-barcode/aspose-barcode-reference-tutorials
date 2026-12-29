@@ -56,10 +56,6 @@ schemas:
     answer: A commercial license is mandatory for non‑trial deployments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Barcode – Compact PDF417 with Aspise.BarCode for .NET
 
 ## Introduction
@@ -186,15 +182,8 @@ You’ve now learned **how to create barcode** images using Aspose.BarCode for .
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

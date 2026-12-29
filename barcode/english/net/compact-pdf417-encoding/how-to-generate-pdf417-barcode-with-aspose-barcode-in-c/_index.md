@@ -53,10 +53,6 @@ title: How to generate PDF417 barcode with Aspose.BarCode in C#
 url: /net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate PDF417 barcode with Aspose.BarCode in C#
 
 If you need to **generate PDF417 barcode** in a .NET application, this guide shows you a complete, ready‑to‑run solution. You’ll see how Aspose.BarCode makes the process straightforward while giving you fine‑grained control over **compact PDF417**, **barcode XDimension**, and **PDF417 columns**.
@@ -245,17 +241,10 @@ Typical failures include insufficient write permissions or an unsupported image 
 - **barcode XDimension** – Controls the visual weight of each bar. Too small makes the barcode unreadable; too large wastes space.
 - **PDF417 columns** – Fewer columns produce a narrower barcode but increase the number of rows
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Generate PDF417 barcode with compact settings in C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

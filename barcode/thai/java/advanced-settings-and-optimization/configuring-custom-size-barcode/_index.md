@@ -50,10 +50,6 @@ url: /th/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าขนาดบาร์โค้ดแบบกำหนดเองใน Java ด้วย Aspose.BarCode
 
 ## บทนำ
@@ -209,11 +205,3 @@ A: Yes, the API processes thousands of barcodes per minute on standard server ha
 - [สร้างบาร์โค้ดด้วย Aspose - ตั้งค่ามิติ X & Y ใน Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [วิธีสร้างบาร์โค้ดใน Java: การสร้างและตั้งค่าขนาดสำหรับภาพทั้งหมด](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [วิธีสร้างป้ายบาร์โค้ดขนาดเล็กใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

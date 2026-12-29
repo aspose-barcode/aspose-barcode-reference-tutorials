@@ -68,10 +68,6 @@ url: /pl/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie wysokości pasków w Javie
 
 ## Wprowadzenie
@@ -180,15 +176,8 @@ A: Odwiedź forum Aspose.BarCode [forum Aspose.BarCode](https://forum.aspose.com
 **Testowano z:** Aspose.BarCode for Java 24.12 (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Generowanie kodu kreskowego Java – Ustaw rozdzielczość obrazu z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Tworzenie kodu kreskowego CODE_128 z jednostką rozmiaru](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generowanie kodu kreskowego Java – Ustaw tekst kodu przy użyciu Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

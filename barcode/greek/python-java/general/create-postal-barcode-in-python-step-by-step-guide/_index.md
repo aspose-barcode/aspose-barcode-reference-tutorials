@@ -32,10 +32,6 @@ title: Δημιουργία ταχυδρομικού γραμμωτού κώδι
 url: /el/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ταχυδρομικού barcode σε Python – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **create postal barcode** για εφαρμογές αποστολής, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με Python. Θα δείτε ένα σύντομο, εκτελέσιμο παράδειγμα που μετατρέπει μια απλή συμβολοσειρά σε μια εικόνα PNG υψηλής ποιότητας χρησιμοποιώντας τη συμβολική RM4SCC.  
@@ -202,8 +198,3 @@ if __name__ == "__main__":
 - [Πώς να δημιουργήσετε ταχυδρομικό barcode σε Python με το Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Πώς να δημιουργήσετε barcode από συμβολοσειρά σε Python χρησιμοποιώντας το Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [Πώς να δημιουργήσετε εικόνα barcode σε Python με το Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

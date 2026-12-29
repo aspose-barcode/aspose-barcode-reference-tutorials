@@ -55,10 +55,6 @@ title: 'Použijte ExtCodeTextBuilder Aspose: generujte QR kódy s kombinovaným 
 url: /cs/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # použijte extcodetextbuilder aspose – Vytvořte QR kódy s kombinovaným ECI textem
 
 Už jste se někdy zamýšleli, jak **použít extcodetextbuilder aspose** k vložení jak obyčejné angličtiny, tak cyrilických znaků do jediného QR kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují kombinovat ASCII a ne‑ASCII data, zejména když cílový skener očekává správné ECI (Extended Channel Interpretation) značky.  
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generovat čárový kód v Javě – Nastavit text kódu pomocí Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Vytvořit čárový kód aspose .net – Konfigurace textu DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Kódování textu Aztec Code s Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 在 Python 中設定 Databar 條碼版面 – 步驟指南
 url: /zh-hant/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中配置 Databar 條碼佈局 – 步驟指南
 
 如果您需要 **在 Python 中配置 Databar 條碼佈局**，本指南將帶您完整操作。您將了解如何為 Databar Expanded Stacked 條碼設定欄位（columns）或列（rows）的數量，以及如何僅透過一次呼叫條碼產生器函式庫即保存產生的圖像。
@@ -239,7 +235,6 @@ print(f"Row layout saved to {row_path}")
 
 *祝編程愉快！若本教學對您有幫助，請與同事分享，或留下您在佈局上遇到的挑戰評論。*
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，能在本篇示範的技巧之上，協助您掌握更多 API 功能並探索其他實作方式：
@@ -247,8 +242,3 @@ print(f"Row layout saved to {row_path}")
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

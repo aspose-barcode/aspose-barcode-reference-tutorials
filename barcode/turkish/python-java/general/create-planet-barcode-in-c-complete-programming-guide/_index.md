@@ -35,10 +35,6 @@ title: C# ile gezegen barkodu oluşturma – kapsamlı programlama rehberi
 url: /tr/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Planet barkodu oluşturma – tam programlama rehberi
 
 C#'ta **planet barkodu oluşturmanız** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Ayrıca **barkod boyutlarını nasıl ayarlayacağınızı** keşfedecek ve çubukların istediğiniz tam genişlikte görüntülenmesini sağlayacaksınız.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Code 16K için barkod sessiz bölgesi oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [ITF-14 için Barkod Sessiz Bölgesi Oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [.NET'te hata düzeltmeli Aztec barkodu oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

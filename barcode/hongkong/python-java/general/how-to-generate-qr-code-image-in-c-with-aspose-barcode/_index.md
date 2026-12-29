@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 產生 QR 碼圖像
 url: /zh-hant/python-java/general/how-to-generate-qr-code-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 產生 QR Code 圖片
 
 如果您需要為網站入口、行動應用程式或印刷徽章 **產生 QR Code 圖片**，本教學將完整示範如何在 C# 中完成。您將會看到如何設定 QR 條碼選項、讓程式庫自動挑選最佳版本，最後 **匯出 QR** 為高品質的 PNG 檔案。
@@ -180,8 +176,3 @@ class Program
 - [如何在 Python 中使用 Aspose.Barcode 產生 QR Code 圖片 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [如何在 C# 中使用 Aspose.BarCode 產生條碼圖片](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [如何在 C# 中設定條碼自訂尺寸並儲存圖片](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

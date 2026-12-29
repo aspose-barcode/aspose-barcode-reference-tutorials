@@ -61,10 +61,6 @@ title: Cách giải mã PDF417 và đọc nhiều mã vạch trong C#
 url: /vi/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giải mã PDF417 và đọc nhiều mã vạch trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **read multiple barcodes C#** từ một hình ảnh duy nhất? Có thể bạn có một loạt nhãn vận chuyển, một bức ảnh ghép vé, hoặc một tài liệu PDF417 chứa nhiều mã trong một bức ảnh. Trong công việc hàng ngày, tôi đã gặp chính vấn đề này—cho đến khi tôi khám phá ra `BarCodeReader` của Aspose.BarCode. Bài hướng dẫn này sẽ chỉ cho bạn cách giải mã mọi mã vạch trong một hình ảnh, xác định mỗi PDF417 có ở chế độ compact (truncated) hay không, và xử lý kết quả một cách sạch sẽ.
@@ -265,10 +261,3 @@ A: Một file giấy phép duy nhất có thể dùng trên nhiều server miễ
 **Cập nhật lần cuối:** 2026-10-04  
 **Kiểm tra với:** Aspose.BarCode 23.9 for .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

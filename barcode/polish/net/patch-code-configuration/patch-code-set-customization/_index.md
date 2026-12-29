@@ -9,10 +9,6 @@ url: /pl/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wiele kodów kreskowych – Dostosowanie zestawu kodów Patch
 
 W tym samouczku **utworzysz wiele kodów kreskowych** przy użyciu Aspose.BarCode dla .NET, koncentrując się na rodzinie Patch Code. Niezależnie od tego, czy budujesz system zarządzania dokumentami, czy potrzebujesz oznaczyć zasoby, generowanie kilku obrazów kodów kreskowych jednocześnie oszczędza czas i zmniejsza liczbę błędów. Przejdziemy przez wymagania wstępne, zaimportujemy niezbędne przestrzenie nazw, a następnie pokażemy przykład krok po kroku, który pozwala **dostosować wartości kodu Patch** oraz **zapisować pliki PNG kodów kreskowych** na dysku.
@@ -156,10 +152,3 @@ Tak, możesz uzyskać pomoc i dołączyć do dyskusji na forum Aspose.BarCode po
 **Ostatnia aktualizacja:** 2026-03-02  
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

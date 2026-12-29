@@ -52,10 +52,6 @@ title: Cara menggunakan generator barcode C# untuk kode DataBar
 url: /id/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan generator barcode C# untuk kode DataBar
 
 Jika Anda membutuhkan **c# barcode generator** yang dapat menghasilkan simbol DataBar stacked Omni‑Directional, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat cara menghasilkan gambar barcode, mengontrol dimensi X, dan mengubah rasio aspek tanpa meninggalkan IDE.
@@ -261,17 +257,10 @@ Jika Anda ingin mengeksplorasi lebih lanjut, coba:
 
 Bereksperimenlah dengan nilai `AspectRatio`, ukuran dimensi X, dan format output yang berbeda untuk mencocokkan kebutuhan spesifik Anda.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

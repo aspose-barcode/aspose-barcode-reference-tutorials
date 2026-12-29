@@ -52,10 +52,6 @@ title: Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou
 url: /cs/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou
 
 Pokud potřebujete v C# vytvořit obrázek čárového kódu pro pokladní systém nebo sledování zásob, tento průvodce vám ukáže kompletní postup. Uvidíte, jak nastavit parametry čárového kódu, změnit výšku kódu a vygenerovat PNG soubory čárových kódů, které splňují vizuální požadavky.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

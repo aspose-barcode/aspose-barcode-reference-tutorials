@@ -49,10 +49,6 @@ title: Hoe de barcodehoogte te wijzigen in C# – Complete gids
 url: /nl/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de barcodehoogte in C# te wijzigen – Complete gids
 
 Hoe de barcodehoogte in C# te wijzigen is een veelvoorkomend obstakel wanneer je een barcode nodig hebt die past bij een specifiek label of verpakkingsontwerp. In deze tutorial lopen we door het genereren van een barcode, het aanpassen van de balkhoogte, en het opslaan als een PNG‑afbeelding — allemaal met de **barcode generator C#**‑bibliotheek.
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe de rand te wijzigen – ITF-14 barcode randtype generatie](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

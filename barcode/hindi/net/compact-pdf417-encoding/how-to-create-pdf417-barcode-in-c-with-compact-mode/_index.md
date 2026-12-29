@@ -33,10 +33,6 @@ title: C# में कॉम्पैक्ट मोड के साथ PDF41
 url: /hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कॉम्पैक्ट मोड के साथ PDF417 बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड बनाना** है, तो यह गाइड आपको ठीक-ठीक बताता है कि कैसे करना है। आप देखेंगे कि **कॉम्पैक्ट मोड कैसे सक्षम करें**, कॉलम की संख्या कैसे सेट करें, और BarcodeGenerator C# लाइब्रेरी का उपयोग करके परिणाम को PNG इमेज के रूप में कैसे सहेजें।
@@ -189,8 +185,3 @@ class Program
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /nl/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcodes in documenten lezen met Aspose.BarCode – Java‑herkenning onder de knie
 
 Bent u klaar om uw Java‑toepassingen naar een hoger niveau te tillen? In deze uitgebreide gids **leert u hoe u barcodes** kunt lezen uit verschillende documentformaten met Aspose.BarCode. Of u nu een ervaren ontwikkelaar bent of net begint, deze tutorials geven u het vertrouwen om barcode‑detectie Java‑breed te integreren, de gegevens­extractie te verbeteren en document‑workflows te stroomlijnen.
@@ -90,10 +86,3 @@ A: Controleer of de barcode‑symbologie wordt ondersteund en of de beeldresolut
 **Laatst bijgewerkt:** 2026-04-08  
 **Getest met:** Aspose.BarCode for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

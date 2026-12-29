@@ -35,10 +35,6 @@ title: Hogyan készítsünk PDF417 barcode képet C#‑ban – teljes útmutató
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF417 vonalkód képet C#‑ban – teljes útmutató
 
 Ha **PDF417 vonalkód képet** kell létrehoznod egy .NET alkalmazásban, jó helyen jársz. Akár beszállókártya címkéket nyomtatsz, készletadatokat kódolsz, vagy mobiljegykiadási rendszert építesz, a PDF417 nagy kapacitású, kétdimenziós vonalkódokat biztosít. Ez az útmutató megmutatja, hogyan generálhatod a képet az Aspose.BarCode segítségével, és hogyan állíthatod be az oszlopokat, hogy a vonalkód a lehető legkompaktabb legyen.
@@ -234,10 +230,3 @@ dotnet add package Aspose.BarCode
 - [PDF417 vonalkód létrehozása Aspose teljes útmutatóval](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [PDF417 vonalkód kép generálása C‑vel az Aspose‑dal](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [PDF417 vonalkód létrehozása C‑ben lépésről‑lépésre útmutató](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /hu/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód kép forgatása Java-ban
 
 ## Bevezetés
@@ -133,10 +129,3 @@ Most már megtanulta, **hogyan forgassa meg a vonalkód képeket** Java-ban az A
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

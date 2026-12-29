@@ -10,10 +10,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de barcodehoogte aanpassen voor één-dimensionale Databar
 
 In de wereld van geautomatiseerde etikettering kan **hoe je de barcode** afmetingen aanpassen het verschil maken tussen een succesvolle scan en een mislukte scan. Met Aspose.BarCode for .NET krijg je pixel‑perfecte controle over elk element, inclusief de balkhoogte. Deze tutorial leidt je stap voor stap door het aanpassen van de barcodehoogte (in pixels) voor een één‑dimensionale Databar, zodat je de output kunt afstemmen op je verpakking, drukwerk of UI‑vereisten. Laten we beginnen!
@@ -127,10 +123,3 @@ Voel je vrij om te experimenteren met verschillende hoogtes, ze te combineren me
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

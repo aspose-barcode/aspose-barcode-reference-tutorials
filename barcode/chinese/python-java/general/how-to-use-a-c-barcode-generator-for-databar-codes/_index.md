@@ -50,10 +50,6 @@ title: 如何使用 C# 条码生成器生成 DataBar 条码
 url: /zh/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 条形码生成器生成 DataBar 条码
 
 如果您需要一个 **c# barcode generator** 能生成 DataBar stacked Omni‑Directional 符号，本指南提供完整、可直接运行的解决方案。您将看到如何生成条形码图像、控制 X‑dimension，以及在不离开 IDE 的情况下更改宽高比。
@@ -266,8 +262,3 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 - [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 调整 Codablock F 条码的宽高比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成并调整一维 DataBar 条码的高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

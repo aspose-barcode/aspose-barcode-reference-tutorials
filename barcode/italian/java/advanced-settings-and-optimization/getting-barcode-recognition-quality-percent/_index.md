@@ -53,10 +53,6 @@ url: /it/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperare la percentuale di qualità del codice a barre usando Aspose.Barcode Java
 
 ## Introduzione
@@ -180,8 +176,6 @@ Sfruttando **Aspose.Barcode Java**, puoi recuperare facilmente la **percentuale 
 **Testato con:** Aspose.Barcode Java 24.11  
 **Autore:** Aspose  
 
-
-
 ## Tutorial correlati
 
 - [Leggere il codice a barre da immagine – Padronanza dell'estrazione della regione del codice a barre in Java con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
@@ -213,10 +207,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

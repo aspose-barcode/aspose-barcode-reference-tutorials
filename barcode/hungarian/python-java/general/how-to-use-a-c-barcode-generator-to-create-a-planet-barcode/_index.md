@@ -45,10 +45,6 @@ title: Hogyan használjunk C#-os vonalkód-generátort a Planet vonalkód létre
 url: /hu/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk C# vonalkódgenerátort a Planet vonalkód létrehozásához
 
 Ha szükséged van egy **c# barcode generator**-ra, amely képes Planet vonalkódot előállítani, ez a bemutató pontosan megmutatja, hogyan kell ezt megtenni. Egy teljes, futtatható példát láthatsz, amely beállítja a felbontást, üres sávokat jelenít meg, és PNG képként menti az eredményt.
@@ -174,8 +170,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#-ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Hogyan mentsünk vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Hogyan használjuk a barcode generator C#‑t Planet vonalkódhoz](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

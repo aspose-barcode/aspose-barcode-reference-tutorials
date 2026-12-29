@@ -36,10 +36,6 @@ title: Hogyan állítsuk be a Mailmark vonalkódok méreteit C#‑ban
 url: /hu/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a méreteket a Mailmark vonalkódokhoz C#-ban
 
 Ha **a méretek beállítására** van szükséged egy Mailmark vonalkódhoz C#-ban, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan konfigurálhatod az X‑dimenziót és a vonalmagasságot, majd hogyan mentheted a vonalkódot PNG képként extra eszközök nélkül.
@@ -179,8 +175,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

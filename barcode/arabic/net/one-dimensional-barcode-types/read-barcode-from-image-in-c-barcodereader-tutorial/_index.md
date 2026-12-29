@@ -34,10 +34,6 @@ title: قراءة الباركود من صورة في C# – دليل BarCodeRea
 url: /ar/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة الباركود من صورة في C# – دليل BarCodeReader
 
 إذا كنت بحاجة إلى **قراءة الباركود من صورة** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام الفئة `BarCodeReader`. ستتعرف أيضًا على كيفية **قراءة عدة باركودات C#**، فك تشفير رمز PDF417، والحصول على مثال كامل **C# BarCodeReader** يمكنك نسخه إلى مشروعك.
@@ -243,7 +239,6 @@ PDF417 text: 0987654321
 * جرّب كائن `ReaderParameters` لضبط سرعة ودقة الكشف.  
 * اجمع قراءة الباركود مع مكتبات ما قبل معالجة الصور (
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -251,8 +246,3 @@ PDF417 text: 0987654321
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

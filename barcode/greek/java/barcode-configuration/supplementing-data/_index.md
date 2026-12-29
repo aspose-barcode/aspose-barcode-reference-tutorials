@@ -70,10 +70,6 @@ url: /el/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε συμπλήρωμα κατά τη δημιουργία barcode σε Java
 
 ## Εισαγωγή
@@ -220,10 +216,3 @@ generator.save(dataDir + "supplementData.jpg");
 - [Πώς να δημιουργήσετε Barcode Java – Οδηγός πλήρους διαμόρφωσης](/barcode/java/barcode-configuration/)
 - [Εφαρμογή επικύρωσης Checksum σε Java – Οδηγός Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Πώς να προσθέσετε λεζάντα σε Barcode σε Java χρησιμοποιώντας Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

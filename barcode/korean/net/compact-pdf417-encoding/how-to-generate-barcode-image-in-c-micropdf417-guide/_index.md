@@ -49,10 +49,6 @@ title: C#에서 바코드 이미지 생성 방법 – MicroPdf417 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 생성 방법 – MicroPdf417 가이드
 
 끝없는 문서를 뒤져보지 않고도 C#에서 **바코드 이미지 생성 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 티켓 시스템을 구축하든, 제품 카탈로그를 만들든, 혹은 빠른 QR‑스타일 코드를 원하든, 바코드 생성 마스터는 시간과 골칫거리를 줄여줍니다.
@@ -260,8 +256,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

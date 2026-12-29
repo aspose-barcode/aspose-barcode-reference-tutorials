@@ -55,10 +55,6 @@ title: Comment lire un code‑barres à partir d’une image en C# avec Aspose.B
 url: /fr/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire un code‑barres à partir d’une image en C# avec Aspose.BarCode
 
 Si vous avez besoin de **comment lire un code‑barres à partir d’une image** dans une application .NET, ce guide montre les étapes exactes avec Aspose.BarCode. Que vous traitiez des documents numérisés, des reçus ou des étiquettes d’inventaire, vous verrez comment lire le code‑barres, extraire les métadonnées Macro PDF417 et gérer les cas limites typiques.
@@ -292,17 +288,10 @@ Vous devriez voir le type de code‑barres, le texte décodé et tous les champs
 
 Dans ce tutoriel, vous avez appris **comment lire un code‑barres à partir d’une image** en utilisant Aspose.BarCode pour C#. Le guide a couvert la configuration du **lecteur de code‑barres C#**,
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to read PDF417 barcode c# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

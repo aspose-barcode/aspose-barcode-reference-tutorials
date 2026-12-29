@@ -51,10 +51,6 @@ title: C# में Aspose.BarCode के साथ टेक्स्ट से
 url: /hi/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ टेक्स्ट से बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **टेक्स्ट से बारकोड बनाना** है, तो यह गाइड पूरी प्रक्रिया को समझाता है। आप एक तैयार‑चलाने‑योग्य उदाहरण देखेंगे जो **PDF417 बारकोड जेनरेट करता** है और साथ ही **कैसे PDF417 बारकोड जेनरेट करें** को कॉम्पैक्ट लेआउट में दिखाता है।
@@ -194,8 +190,3 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 - [How to generate PDF417 barcode in C# – compact example](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /ja/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用した DataMatrix 構造化付加構成
 
 .NET アプリケーションで構造化付加を使用して **how to read datamatrix** を探している開発者の方には、Aspose.BarCode for .NET が最適なソリューションです。このステップバイステップガイドでは、複数のシンボルに分割された DataMatrix バーコードの生成とデコードの方法を解説します。チュートリアルの最後までに、Aspose.BarCode for .NET を使って DataMatrix 構造化付加バーコードの作成、設定、読み取りが自在にできるようになります。
@@ -167,8 +163,3 @@ A5: はい、Aspose.BarCode for .NET は QR コード、Code 128、EAN‑13 �
 - [Aspose.BarCode for .NET を使用した DataMatrix リーダープログラミング](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Aspose.BarCode for .NET で DataMatrix バーコードを生成](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Aspose.BarCode for .NET で DataMatrix マクロ構成をマスター](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

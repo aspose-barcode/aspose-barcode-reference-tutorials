@@ -34,10 +34,6 @@ title: Maak een postbarcode-afbeelding en genereer een planeetbarcode
 url: /nl/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een postbarcode‑afbeelding en genereer een planet‑barcode
 
 Maak een postbarcode‑afbeelding in C# met behulp van de Aspose.BarCode‑bibliotheek. Als je een planet‑barcode of RM4SCC‑barcodes moet genereren voor mailingtoepassingen, biedt deze tutorial een complete, kant‑en‑klare oplossing.
@@ -165,8 +161,6 @@ Als een afbeelding vervormd lijkt, controleer dan het volgende:
 
 Kopieer de onderstaande code naar een nieuw C#‑console‑project. Het compileert met .NET 6.0 en produceert automatisch alle vier de barcode‑afbeeldingen.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -174,8 +168,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een postbarcode‑afbeelding met aangepaste hoogtes in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Hoe maak je een RM4SCC‑barcode en genereer je een planet‑barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Maak een postbarcode‑afbeelding in C# – stap‑voor‑stap‑gids](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

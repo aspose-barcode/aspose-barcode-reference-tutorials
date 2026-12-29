@@ -35,10 +35,6 @@ title: Generate barcode c# – पूर्ण चरण‑दर‑चरण �
 url: /hi/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड c# उत्पन्न करें – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **generate barcode c#** करने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया से परिचित कराएगा। आप देखेंगे कि कैसे बारकोड उत्पन्न करें, विशेष अक्षरों को संभालें, और एक PDF417 बारकोड C# कार्यान्वयन बनाएं जो तुरंत काम करता है।
@@ -292,11 +288,3 @@ class Program
 - [Aspose Barcode के साथ Pdf417 बारकोड बनाएं – चरण‑दर‑चरण गाइड](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे उत्पन्न करें – चरण‑दर‑चरण गाइड](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET के साथ PNG बारकोड उत्पन्न करें: एक‑आयामी भरे हुए बार](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

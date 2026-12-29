@@ -34,10 +34,6 @@ title: إنشاء صورة الباركود باستخدام مولد البار
 url: /ar/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود باستخدام مولد باركود C# – دليل
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** بسرعة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام مولد باركود C#. ستتعلم كيفية توليد باركودات متعددة، تغيير نسبة العرض إلى الارتفاع، وحفظ كل صورة كملف PNG.
@@ -217,8 +213,3 @@ foreach (int ratio in ratios)
 - [إنشاء باركود PNG – نسبة عرض DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [دروس مولد الباركود c# – تخصيص نسب عرض باركود Code 16K مع Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

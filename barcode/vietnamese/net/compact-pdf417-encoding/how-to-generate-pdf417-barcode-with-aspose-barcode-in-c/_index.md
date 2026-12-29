@@ -54,10 +54,6 @@ title: Cách tạo mã vạch PDF417 với Aspose.BarCode trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch PDF417 với Aspose.BarCode trong C#
 
 Nếu bạn cần **tạo mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách Aspose.BarCode làm cho quá trình này trở nên đơn giản đồng thời cung cấp cho bạn khả năng kiểm soát chi tiết về **PDF417 compact**, **barcode XDimension**, và **các cột PDF417**.
@@ -253,8 +249,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Tạo mã vạch PDF417 với cài đặt compact trong C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
 - [Cách lưu mã vạch và tạo PDF417 với Aspose trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Tạo Mã Vạch Bưu Chính bằng C# – Ví dụ Trình Tạo Đầy �
 url: /vi/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Bưu Chính trong C# – Ví Dụ Trình Tạo Toàn Diện
 
 Bạn đã bao giờ tự hỏi cách **tạo mã vạch bưu chính** trong dự án .NET mà không phải lục lọi vô số tài liệu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống nhãn gửi thư hay tự động hoá việc gửi bưu kiện hàng loạt, việc tạo một file PNG mã vạch sạch sẽ là kỹ năng không thể thiếu. Trong hướng dẫn này, chúng ta sẽ đi qua một **ví dụ trình tạo mã vạch** hoàn chỉnh, cho thấy cách **xuất file ảnh mã vạch** ở **định dạng PNG**.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Barcode Generator를 사용해 C#로 바코드 이미지 만드는 방법
 url: /ko/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Barcode Generator를 사용해 바코드 이미지 만들기
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. Barcode Generator C# 라이브러리를 사용해 DataBar stacked omnidirectional 바코드를 생성하고, 픽셀 크기를 설정하며, 종횡비를 변경하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -184,8 +180,3 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

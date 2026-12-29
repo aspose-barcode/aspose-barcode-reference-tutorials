@@ -59,10 +59,6 @@ title: Cara membuat gambar kode batang pos di C# menggunakan Aspose.BarCode
 url: /id/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode pos di C# menggunakan Aspose.BarCode
 
 Jika Anda perlu **membuat barcode pos** dalam proyek .NET, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara menghasilkan barcode Planet dan RM4SCC, beralih antara bar yang terisi dan kosong, serta menyimpan hasilnya sebagai file PNG—semua dengan beberapa baris kode C#.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

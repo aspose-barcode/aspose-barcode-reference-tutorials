@@ -34,10 +34,6 @@ title: Databar Expanded Stacked 바코드의 열 설정 방법 – 완전 C# 가
 url: /ko/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드
 
 Databar Expanded Stacked 바코드의 **열 설정 방법**이 필요하다면, 이 튜토리얼이 정확한 단계들을 보여줍니다. 소매 라벨링 시스템이든 물류 애플리케이션이든, 열과 행을 제어하면 바코드 크기와 스캔 신뢰성을 미세 조정할 수 있습니다. 또한 **바코드 생성 방법** 이미지 생성, 행 수 조정, 그리고 **바코드 파일 저장**을 디스크에 올바르게 하는 방법을 확인할 수 있습니다.
@@ -213,8 +209,3 @@ PNG 파일 중 하나를 이미지 뷰어로 열면, 스캔 준비가 된 선명
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

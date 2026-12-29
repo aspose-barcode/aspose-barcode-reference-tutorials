@@ -14,10 +14,6 @@ url: /it/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica la convalida del checksum Java
 
 Creare codici a barre affidabili è un requisito fondamentale per qualsiasi sistema che scambia dati tramite codici visivi. In questo tutorial **applica la convalida del checksum Java** con Aspose.BarCode, garantendo che ogni valore scansionato sia verificato per l'accuratezza prima di essere elaborato.
@@ -115,10 +111,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **Ultimo aggiornamento:** 2026-04-08  
 **Testato con:** Aspose.BarCode 24.12 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

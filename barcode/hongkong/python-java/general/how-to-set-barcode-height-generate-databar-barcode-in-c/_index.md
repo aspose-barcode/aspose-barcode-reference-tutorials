@@ -31,10 +31,6 @@ title: 如何設定條碼高度，並在 C# 中產生 DataBar 條碼
 url: /zh-hant/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定條碼高度，於 C# 產生 DataBar 條碼
 
 如果您需要以程式方式 **how to set barcode** 設定條碼尺寸，本指南將示範完整步驟。您將學習如何產生 DataBar Omni‑directional 條碼、調整其高度，並將兩個版本儲存為 PNG 檔案。
@@ -197,8 +193,3 @@ class Program
 - [如何使用 Aspose.BarCode for .NET 產生與調整單維 DataBar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [如何使用 C# 與 Aspose.BarCode 建立 DataBar PNG 影像](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [如何產生自訂尺寸的條碼並以 C# 儲存影像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как установить свойства штрихкода с пом
 url: /ru/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить свойства штрихкода с помощью генератора штрихкодов C#
 
 Установка свойств штрихкода имеет решающее значение, когда требуется точный контроль над визуальным стилем штрихкода. В этом руководстве показано, как сгенерировать штрихкод Planet, настроить ширину модуля штрихкода и сохранить изображение штрихкода с помощью генератора штрихкодов C#.
@@ -178,8 +174,3 @@ class Program
 - [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Руководство по генератору штрихкодов: Как сгенерировать штрихкод PDF417 в C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Как установить уровень ошибки в штрихкоде PDF417 – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: كيفية إنشاء باركود PDF417 في C# باستخدام Barcod
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 في C# باستخدام BarcodeGenerator
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في تطبيق .NET، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ يضبط X‑Dimension، يختار عدد الأعمدة، ويحفظ النتيجة كصورة PNG.
@@ -276,8 +272,3 @@ namespace Pdf417Demo
 - [إنشاء باركود PDF417 كـ PNG في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 - [كيفية إنشاء باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [كيفية إنشاء باركود PDF417 في C# بأبعاد مخصصة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

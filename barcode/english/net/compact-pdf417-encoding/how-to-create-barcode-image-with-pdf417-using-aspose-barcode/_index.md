@@ -31,10 +31,6 @@ title: Generate barcode image with PDF417 using Aspose.BarCode in C#
 url: /net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode image with PDF417 using Aspose.BarCode in C#
 
 If you need to **create barcode image** for a product label, ticket, or inventory system, this guide shows you the exact steps. We’ll generate a PDF417 barcode, adjust the column count, and enable truncation so the image stays compact. By the end you’ll have a ready‑to‑use PNG file that you can embed anywhere.
@@ -202,16 +198,9 @@ You now know **how to create barcode image** files with Aspose.BarCode, how to *
 
 Ready to integrate barcode generation into your next project? Try adding the generated PNG to a web page, a PDF invoice, or a mobile app’s assets and see how quickly the workflow improves.
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

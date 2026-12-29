@@ -37,10 +37,6 @@ title: C# में PDF417 बारकोड बनाएं – चरण‑�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate PDF417 barcode in C# – step‑by‑step guide
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड उत्पन्न** करना है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाएगा कि कैसे करना है। आप एक पूर्ण, चलने योग्य प्रोग्राम देखेंगे जो एक कॉम्पैक्ट PDF417 बारकोड बनाता है, उसके आकार को कस्टमाइज़ करता है, और इमेज को PNG फ़ाइल के रूप में सेव करता है।
@@ -213,7 +209,6 @@ Barcode saved to C:\Barcodes\CompactPdf417.png
 
 Happy coding!
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -221,8 +216,3 @@ Happy coding!
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

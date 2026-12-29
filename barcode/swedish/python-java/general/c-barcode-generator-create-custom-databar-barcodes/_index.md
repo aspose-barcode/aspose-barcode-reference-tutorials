@@ -56,10 +56,6 @@ title: 'C#-streckkodsgenerator: skapa anpassade DataBar-streckkoder'
 url: /sv/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# streckkodsgenerator: skapa anpassade DataBar-streckkoder
 
 Om du behöver en **c# barcode generator** som kan producera DataBar Expanded Stacked‑symboler, visar den här guiden exakt hur du genererar streckkods‑bilder med anpassade rader och kolumner. Du kommer att lära dig att konfigurera databar‑parametrar, justera streckkodsstorlek och spara resultatet som PNG‑filer.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

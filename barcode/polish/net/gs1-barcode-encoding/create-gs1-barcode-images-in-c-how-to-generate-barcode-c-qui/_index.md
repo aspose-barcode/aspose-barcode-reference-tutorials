@@ -35,10 +35,6 @@ title: Tworzenie obrazów kodów kreskowych GS1 w C# – Jak szybko generować k
 url: /pl/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obrazy kodów kreskowych GS1 w C# – Jak wygenerować kod kreskowy w C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć obrazy kodów kreskowych gs1** na etykietę opakowania, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W tym samouczku zobaczysz dokładnie **jak wygenerować kod kreskowy c#**, który tworzy obrazy GS1‑MicroPDF417 w ciągu kilku minut.
@@ -208,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak wygenerować kod kreskowy – konfiguracja Code 39 przy użyciu Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

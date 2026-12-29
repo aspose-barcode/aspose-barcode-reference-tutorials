@@ -61,10 +61,6 @@ title: Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használ
 url: /hu/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használatával
 
 Ha szeretnéd megtudni, **hogyan generálj vonalkódot**, amely egyszerű karaktereket és ECI‑kódolt adatokat egyaránt tartalmaz, ez az útmutató bemutatja a teljes folyamatot. Pontosan látni fogod, **hogyan adjunk hozzá eci** szekciókat, állítsuk be a méretet, és írjuk a képet lemezre egyetlen, futtatható szkripttel.
@@ -245,7 +241,6 @@ os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
 ```
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -253,8 +248,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk vonalkód képet kiegészítő tér testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
 - [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode .NET számára](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

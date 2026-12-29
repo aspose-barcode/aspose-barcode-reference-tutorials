@@ -7,12 +7,7 @@ weight: 23
 url: /cs/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódování čárového kódu GS1
-
 
 ## Úvod
 dnešním uspěchaném světě obchodu a obchodu je potřeba efektivního a přesného kódování čárových kódů důležitější než kdy jindy. Čárové kódy GS1 jsou standardem pro identifikaci a sledovatelnost produktů a zvládnutí jejich tvorby je cennou dovedností. Pokud se chcete ponořit do světa čárových kódů GS1, jste na správném místě.
@@ -72,10 +67,3 @@ Naučte se v C# pomocí Aspose.BarCode vytvořit GS1 čárový kód a exportovat
 Naučte se generovat GS1 čárový kód v ASP.NET pomocí Aspose.BarCode. Kompletní průvodce krok za krokem.
 ### [Jak vytvořit obrázek čárového kódu v C# s GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Naučte se generovat obrázek čárového kódu GS1 MicroPDF417 v C# pomocí Aspose.BarCode během několika kroků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

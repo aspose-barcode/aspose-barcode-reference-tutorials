@@ -34,10 +34,6 @@ title: Python으로 바코드 PNG 생성하기 – 완전 가이드
 url: /ko/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 바코드 PNG 만들기 – 완전 가이드
 
 바코드 PNG를 **생성**해야 했지만 어떤 라이브러리나 설정을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 재고 관리나 결제 시스템에서 첫 번째 단계는 원시 데이터를 스캐너가 좋아하는 선명한 PNG 이미지로 변환하는 것입니다.  
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Java에서 바코드 생성: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Barcode PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

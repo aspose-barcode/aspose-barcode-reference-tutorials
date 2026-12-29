@@ -35,10 +35,6 @@ title: Tạo mã vạch c# – hướng dẫn đầy đủ từng bước
 url: /vi/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch c# – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **generate barcode c#** trong một ứng dụng .NET, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn sẽ thấy cách tạo mã vạch, quản lý ký tự đặc biệt và tạo một triển khai PDF417 barcode C# hoạt động ngay lập tức.
@@ -292,11 +288,3 @@ A: Có. Sử dụng thuộc tính `BarcodeGenerator.Image` để tải ảnh log
 - [Tạo Mã Vạch Pdf417 Với Aspose Barcode Hướng Dẫn Từng Bước](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Cách Tạo Mã DataMatrix Bằng Aspose.BarCode cho .NET – Hướng Dẫn Từng Bước](/barcode/net/datamatrix-barcode-configuration/)
 - [Tạo Mã PNG Với Aspose.BarCode cho .NET: Các Thanh Đầy Một Chiều](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

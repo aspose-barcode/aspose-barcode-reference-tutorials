@@ -52,10 +52,6 @@ title: Buat gambar barcode di C# dengan BarCodeGenerator
 url: /id/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode di C# dengan BarCodeGenerator
 
 Jika Anda perlu **membuat gambar barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya dengan kelas `BarCodeGenerator`. Baik Anda sedang membangun sistem POS ritel atau alat pelacakan inventaris, Anda akan belajar menghasilkan simbol DataBar, mengontrol ukuran gambar barcode, dan menghasilkan beberapa barcode dalam satu kali proses.
@@ -218,8 +214,6 @@ Jika tinggi tidak mencerminkan nilai yang Anda tetapkan, periksa:
 
 Berikut adalah program lengkap yang menggabungkan semua langkah mulai dari inisialisasi hingga verifikasi. Salin kode ke dalam proyek konsol baru dan jalankan.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -227,8 +221,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yan
 - [Hasilkan gambar barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Cách tạo mã QR và xuất nó dưới dạng hình ảnh trong C#
 url: /vi/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo QR barcode và xuất nó dưới dạng hình ảnh trong C#
 
 Nếu bạn cần **create QR barcode** cho chiến dịch marketing, hệ thống quản lý tồn kho, hoặc quy trình xác thực, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Chúng tôi sẽ hướng dẫn tạo hình ảnh mã QR, bật ECI cho ký tự UTF‑8, và xuất kết quả ra file PNG—tất cả đều sử dụng lớp **BarcodeGenerator** từ thư viện Aspose.BarCode.
@@ -209,8 +205,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo hình ảnh mã QR trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cách tạo mã QR bằng Java sử dụng thư viện Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Cách tạo hình ảnh mã PDF417 trong C# – hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

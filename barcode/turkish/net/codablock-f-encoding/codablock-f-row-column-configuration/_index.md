@@ -52,10 +52,6 @@ url: /tr/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codablock F Satır ve Sütunlarını Aspose.BarCode for .NET'te Yapılandırma
 
 Bu adım‑adım öğreticide, Aspose.BarCode for .NET ile Codablock F satır ve sütunlarını yapılandırarak **create barcode image c#** oluşturacaksınız. Codablock F, paket takibi, depo envanteri ve nakliye belgeleri gibi **generate shipping label barcode** uygulamaları için yaygın olarak kullanılan yüksek yoğunluklu bir 2D barkoddur. Her örneği inceleyecek, her ayarın neden önemli olduğunu açıklayacak ve barkod boyutunu etiket gereksinimlerinize nasıl uyarlayacağınızı göstereceğiz.
@@ -193,14 +189,8 @@ C: Resmi dokümantasyon ek örnekler ve ileri senaryolar sunar. Dokümanları [b
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Codablock F En Boy Oranını Aspose.BarCode for .NET ile Özelleştirme](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode barkod görüntüsü oluşturma – satırlar ve sütunlar (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET Kapsamlı Öğreticiler ve Örnekler](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,10 +60,6 @@ url: /th/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเข้ารหัส Aztec Bytes ด้วย Barcode Generator .NET
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีเข้ารหัสบาร์โค้ด Aztec** ด้วย **barcode generator .NET** ที่ให้โดย Aspose.BarCode เราจะครอบคลุมตั้งแต่การติดตั้งไลบรารีและการนำเข้า namespace ไปจนถึงการแปลงอาร์เรย์ไบต์เป็นสตริงใน C#, การสร้างบาร์โค้ด Aztec 2‑D, การบันทึกภาพ, และสุดท้ายการอ่านบาร์โค้ด Aztec เพื่อตรวจสอบผลลัพธ์ เมื่อเสร็จสิ้นคุณจะสามารถฝังข้อมูลไบนารีใด ๆ — ไฟล์, แฮช, หรือข้อมูลเข้ารหัส — ลงในสัญลักษณ์ Aztec ได้โดยตรง
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [การเข้ารหัสข้อความ Aztec Code ด้วย Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างบาร์โค้ด Aztec พร้อมการแก้ไขข้อผิดพลาดใน .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

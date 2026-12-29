@@ -61,10 +61,6 @@ url: /tr/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Barkodunu Metin Kodlamasıyla Aspose.BarCode for .NET Kullanarak Oluşturma
 
 ## Giriş
@@ -185,11 +181,3 @@ C: Denemeyi [buradan](https://releases.aspose.com/) indirebilirsiniz. Topluluk d
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec Bayt Kodlaması barcode generator .net kullanarak](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose.BarCode for .NET ile Aztec Sembol Modunu Ustalıkla Kullanma](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

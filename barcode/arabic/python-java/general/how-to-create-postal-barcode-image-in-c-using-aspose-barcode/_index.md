@@ -63,10 +63,6 @@ title: كيفية إنشاء صورة باركود بريدي في C# باستخ
 url: /ar/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بريدي** في C#، فإن Aspose.BarCode توفر واجهة برمجة تطبيقات نظيفة تتعامل مع الجزء الصعب. سواءً كنت تبني نظام ملصقات بريدية أو خدمة التحقق من العناوين، يوضح لك هذا الدليل بالضبط كيفية إنشاء باركودات Planet و RM4SCC، والتبديل بين الأعمدة المملوءة والفارغة، وتصدير النتيجة كملفات PNG.
@@ -254,8 +250,3 @@ catch (ArgumentException ex)
 - [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة كامل](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [توليد باركود بريدي في C# – دليل كامل مع باركود Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

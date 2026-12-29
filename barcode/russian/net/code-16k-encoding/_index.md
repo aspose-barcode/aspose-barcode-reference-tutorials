@@ -36,10 +36,6 @@ url: /ru/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить штрих‑код – кодирование Code 16K с .NET
 
 ## Введение
@@ -112,14 +108,8 @@ A: Используйте метод `Validate` Aspose.BarCode или любой
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [руководство по генератору штрих‑кода c# – Настройка соотношений сторон Code 16K с Aspose.BarCode для .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Как создать тихую зону штрих‑кода для Code 16K с использованием Aspose.BarCode для .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ title: Hur man ändrar streckkodens storlek i C# med DataBar Stacked
 url: /sv/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ändrar du streckkodsstorlek i C# med DataBar Stacked
 
 Om du behöver **hur du ändrar streckkodsstorlek** i en .NET‑applikation, visar den här guiden de exakta stegen med DataBar Stacked Omni‑Directional‑streckkodsgeneratorn. Du kommer att se hur du styr X‑dimensionen i pixlar, justerar streckkodens bildförhållande och sparar resultatet som en PNG‑fil.
@@ -204,8 +200,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

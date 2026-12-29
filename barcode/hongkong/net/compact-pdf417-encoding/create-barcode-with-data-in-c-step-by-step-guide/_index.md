@@ -42,10 +42,6 @@ title: 使用 C# 建立帶資料的條碼 — 步驟指南
 url: /zh-hant/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立含資料的條碼 – 完整程式教學
 
 是否曾在 .NET 應用程式中需要 **建立含資料的條碼**，卻不確定要使用哪個 API？你並不孤單。無論是為庫存貼標、列印票證，或在行動裝置掃描時嵌入資訊，掌握條碼產生都是每位 C# 開發者的實用技能。
@@ -217,8 +213,3 @@ namespace BarcodeDemo
 - [如何使用 Aspose.BarCode 建立緊縮版 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [建立 DotCode 條碼影像 – 設定列與欄 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [建立 DataMatrix 條碼 PNG – 調整長寬比 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

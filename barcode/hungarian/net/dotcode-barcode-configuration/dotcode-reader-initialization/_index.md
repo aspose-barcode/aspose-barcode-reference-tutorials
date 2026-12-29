@@ -66,10 +66,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk DotCode-ot az Aspose.BarCode for .NET segítségével
 
 ## Bevezetés
@@ -188,11 +184,3 @@ A5: Igen, letöltheti az ingyenes próba verziót a [Aspose.BarCode ingyenes pr�
 - [Hogyan generáljunk DotCode vonalkódokat – Konfigurációs útmutató](/barcode/net/dotcode-barcode-configuration/)
 - [DotCode vonalkód létrehozása .NET (Automatikus mód) az Aspose.BarCode-dal](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [DataMatrix vonalkódok olvasása az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

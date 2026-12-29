@@ -31,10 +31,6 @@ title: Skapa PDF417-streckkod med Aspose – Komplett guide
 url: /sv/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF417-streckkod med Aspose – Komplett guide
 
 Har du någonsin behövt **skapa PDF417-streckkod** men varit osäker på vilket bibliotek som hanterar makrometadata utan huvudvärk? Du är inte ensam. I den här handledningen visar vi dig **hur du genererar PDF417-streckkod** med Aspose.BarCode-biblioteket, sätter alla makrofält och sparar resultatet som en PNG—allt i några få rader C#.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man skapar en streckkod – PDF417 kompakt med Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man använder Aspose.BarCode för att skapa kompakt PDF417‑streckkod](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

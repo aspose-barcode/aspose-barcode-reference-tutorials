@@ -51,10 +51,6 @@ title: Tạo mã vạch GS1 trong C# – Hướng dẫn chi tiết từng bướ
 url: /vi/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo GS1 Barcode trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create GS1 barcode** bằng C# mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống quét kho hay cần nhúng dữ liệu sản phẩm vào ứng dụng di động, việc thành thạo việc tạo mã vạch GS1 là một kỹ năng vững chắc cho bất kỳ nhà phát triển .NET nào.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo ảnh mã vạch c# – Cấu hình hàng & cột Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cách tạo vùng yên tĩnh (Quiet Zone) cho ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

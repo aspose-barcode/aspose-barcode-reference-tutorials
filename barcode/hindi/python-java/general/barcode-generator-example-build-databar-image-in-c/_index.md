@@ -37,10 +37,6 @@ title: बारकोड जेनरेटर उदाहरण – C# मे
 url: /hi/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर उदाहरण – C# में DataBar इमेज बनाना
 
 क्या आपको कभी **बारकोड जेनरेटर उदाहरण** चाहिए था जो वास्तव में वास्तविक‑दुनिया का बारकोड प्रिंट करे बिना आपके बाल खींचे? आप अकेले नहीं हैं। अधिकांश डेवलपर्स एक बाधा का सामना करते हैं जब वे DataBar Stacked Omni‑Directional बारकोड के **डायमेंशन सेट करने के तरीके** को समझने की कोशिश करते हैं, खासकर जब दस्तावेज़ीकरण शब्दजाल की परतों में छिपा हो।
@@ -200,8 +196,3 @@ class Program
 - [बारकोड जेनरेट करने का तरीका - एक-आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
 - [बारकोड इमेज C# बनाना – GS1 DataMatrix उदाहरण](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) जेनरेट करने का तरीका](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

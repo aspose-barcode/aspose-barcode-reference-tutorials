@@ -48,10 +48,6 @@ title: 在 C# 中创建 PDF417 条码 – 完整的逐步指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF417 条码 – 完整分步指南
 
 是否曾需要**创建 pdf417 条码**却不确定该选用哪个库或哪些设置？你并不孤单——许多开发者在首次接触 GS1‑Micro‑PDF417 时都会遇到这种困惑。好消息是，只需几行 C# 代码，你就能生成格式完美的条码，微调外观，并直接将图像保存到磁盘。
@@ -199,7 +195,6 @@ class Program
 
 动手试一试，调节设置，你就拥有了可投入生产的强大条码引擎。还有疑问或想深入了解？在下方留言——祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇均提供完整可运行的代码示例和逐步解释。
@@ -207,8 +202,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

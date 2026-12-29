@@ -56,10 +56,6 @@ title: Πώς να διαβάσετε γραμμωτό κώδικα από ει�
 url: /el/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε barcode από εικόνα σε C# χρησιμοποιώντας Aspose.BarCode
 
 Αν χρειάζεστε **πώς να διαβάσετε barcode από εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός δείχνει τα ακριβή βήματα με το Aspose.BarCode. Είτε επεξεργάζεστε σαρωμένα έγγραφα, αποδείξεις ή ετικέτες αποθεμάτων, θα δείτε πώς να διαβάσετε το barcode, να εξάγετε τα μεταδεδομένα Macro PDF417 και να διαχειριστείτε τυπικές περιπτώσεις άκρων.
@@ -300,8 +296,3 @@ dotnet run
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to read PDF417 barcode c# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ko/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose를 사용하여 바코드 크기 맞춤하기
 
 라벨, 티켓 또는 재고 태그용 **Aspose로 바코드 생성**이 필요할 때, 각 바의 정확한 크기를 제어하는 것이 필수적입니다. 이 튜토리얼에서는 Aspose.BarCode Java API를 사용하여 **바코드 크기 맞춤**—X‑dimension(좁은 바 너비)과 Y‑dimension(전체 바 높이)—방법을 배웁니다. 끝까지 읽으면 **바코드 맞춤**, **Java에서 바코드 이미지 생성**, 그리고 **Aspose로 바코드 생성**을 어떤 Java 프로젝트에서도 자신 있게 할 수 있게 됩니다.
@@ -216,10 +212,3 @@ Aspose.BarCode for Java를 사용하면 X‑dimension(바 너비)과 Y‑dimensi
 - [Custom Barcode Size Java - Configure Exact Dimensions with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [How to create small barcode labels in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

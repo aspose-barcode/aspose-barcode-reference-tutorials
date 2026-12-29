@@ -38,10 +38,6 @@ title: Nem ASCII karakterek kódolása QR-kódban és a QR-kód képének menté
 url: /hu/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem ASCII karakterek kódolása QR-kódban és QR-kód kép mentése
 
 Ha **nem ASCII karakterek kódolása** egy QR-kódban, ez az útmutató pontosan megmutatja, hogyan teheted meg, majd **QR-kód kép mentése** a lemezre. Akár orosz, kínai vagy emoji adatokat kezelsz, az ExtCodetextBuilder lehetővé teszi, hogy egyszerű szöveget és ECI‑kódolt szegmenseket keverj anélkül, hogy manuálisan kellene bájtokat manipulálni.
@@ -205,8 +201,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Code128 vonalkód generálása Aspose.Barcode Python – Teljes útmutató](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Termék nevének megjelenítése Python vonalkód könyvtárral – lépésről‑lépésre útmutató](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

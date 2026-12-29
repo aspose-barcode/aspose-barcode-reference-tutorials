@@ -61,10 +61,6 @@ title: Hur man genererar streckkod med ECI med Aspose.Barcode Python
 url: /sv/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du streckkod med ECI med Aspose.Barcode Python
 
 Om du behöver veta **hur man genererar streckkod** som innehåller både vanliga tecken och ECI‑kodad data, visar den här guiden hela processen. Du får se exakt **hur man lägger till eci**‑sektioner, justerar storlek och skriver bilden till disk med ett enda, körbart skript.
@@ -245,17 +241,10 @@ os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
 ```
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man genererar streckkodsbild med anpassning av tilläggsutrymme med Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

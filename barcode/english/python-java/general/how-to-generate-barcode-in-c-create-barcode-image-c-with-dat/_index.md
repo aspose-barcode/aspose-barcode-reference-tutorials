@@ -33,10 +33,6 @@ title: How to generate barcode in C# – create barcode image c# with DataBar Ex
 url: /python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate barcode in C# – create barcode image c# with DataBar Expanded
 
 How to generate barcode in C# is a frequent requirement when you need to embed machine‑readable data into your applications. This guide shows you how to create barcode image c# using the Aspose.BarCode library, disable the 2‑D composite component, and save the result as PNG files.
@@ -226,17 +222,10 @@ You now know how to generate barcode in C# and create barcode image c# with full
 
 *Next steps*: try generating QR codes, experiment with different image resolutions, or embed the generated PNGs into a PDF using Aspose.PDF. These extensions build on the same `BarcodeGenerator` API and keep your workflow consistent.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

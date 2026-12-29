@@ -33,10 +33,6 @@ title: كيفية فك تشفير باركودات PDF417 في C# – دليل �
 url: /ar/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فك تشفير الباركود PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **how to decode pdf417** في مشروع .NET، فإن هذا الدرس يوضح لك الخطوات الدقيقة. ستتعرف على كيفية قراءة عدة باركودات من صورة واحدة وعرض بيانات الباركود في مخرجات وحدة تحكم واضحة. في النهاية ستحصل على برنامج C# جاهز للتشغيل يتعامل مع فك تشفير Macro PDF417 دون أي نقص.
@@ -204,8 +200,3 @@ Decoding finished. Press any key to exit.
 - [كيفية قراءة PDF417 في C# – مثال باركود كامل](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

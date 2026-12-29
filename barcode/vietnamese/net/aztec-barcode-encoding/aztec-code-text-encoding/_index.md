@@ -61,10 +61,6 @@ url: /vi/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Aztec với mã hoá văn bản bằng Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -186,11 +182,3 @@ A: Tải bản dùng thử từ [here](https://releases.aspose.com/). Hỗ trợ
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Mã hoá byte Aztec bằng trình tạo mã vạch .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Làm chủ chế độ ký hiệu Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

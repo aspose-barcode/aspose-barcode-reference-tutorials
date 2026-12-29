@@ -61,10 +61,6 @@ url: /th/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด DataMatrix ในโหมด Bytes ด้วย Aspose.BarCode สำหรับ .NET
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **สร้างบาร์โค้ด DataMatrix** โดยใช้โหมดการเข้ารหัส Bytes และจากนั้น **อ่านบาร์โค้ด DataMatrix** กลับด้วย Aspose.BarCode สำหรับ .NET ไม่ว่าคุณจะกำลังสร้างระบบจัดการคลังสินค้า หรือแอปพลิเคชันจองตั๋วบนมือถือ คู่มือบาร์โค้ดแบบขั้นตอนต่อขั้นตอนด้านล่างจะแสดงให้คุณเห็นอย่างชัดเจนว่าตั้งค่าการสร้างบาร์โค้ดอย่างไร ผลิตภาพคุณภาพสูง และถอดรหัสอีกครั้ง—ทั้งหมดในเพียงไม่กี่บรรทัดของ C#.
@@ -191,10 +187,3 @@ A: ใช่, คุณสามารถรับใบอนุญาตชั
 - [การเข้ารหัส DataMatrix ใน ASCII ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [อ่านบาร์โค้ด DataMatrix C# – สร้างโหมด DataMatrix (อัตโนมัติ)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [วิธีการสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

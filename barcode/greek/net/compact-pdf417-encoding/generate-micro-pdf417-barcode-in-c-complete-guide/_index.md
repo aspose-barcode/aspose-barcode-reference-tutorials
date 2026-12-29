@@ -68,10 +68,6 @@ title: Δημιουργία μικρού γραμμωτού κώδικα PDF417 
 url: /el/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρού κωδικού Micro PDF417 σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε μικρό κωδικό pdf417** απευθείας από την εφαρμογή σας C#; Δεν είστε οι μόνοι. Είτε ετικετοποιείτε αποθέματα, κωδικοποιείτε σύντομες διευθύνσεις URL, είτε δημιουργείτε μια προσαρμοσμένη λύση σάρωσης, η εξοικείωση με αυτόν τον μικρό αλλά ισχυρό 2‑Δ κώδικα μπορεί να σας εξοικονομήσει πολύ κόπο.
@@ -257,8 +253,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

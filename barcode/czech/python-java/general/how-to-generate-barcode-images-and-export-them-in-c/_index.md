@@ -31,10 +31,6 @@ title: Jak generovat obrázky čárových kódů a exportovat je v C#
 url: /cs/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat obrázky čárových kódů a exportovat je v C#
 
 Pokud potřebujete **jak generovat čárový kód** obrázky v .NET aplikaci, tento průvodce vám ukáže přesné kroky k vytvoření čárových kódů Planet a RM4SCC a následně **jak exportovat čárový kód** soubory jako PNG soubory. Dostanete připravený ukázkový kód, popis každého nastavení a tipy na běžné úskalí.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Vytvořte GS1 čárové kódy v C# – Jak rychle generovat čárový kód v C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [jak generovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

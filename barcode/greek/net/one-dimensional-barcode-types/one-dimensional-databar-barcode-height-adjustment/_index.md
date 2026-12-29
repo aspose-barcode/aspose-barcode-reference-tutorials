@@ -11,10 +11,6 @@ url: /el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ρυθμίσετε το Ύψος του Barcode για One‑Dimensional Databar
 
 Στον κόσμο της αυτοματοποιημένης σήμανσης, **πώς να ρυθμίσετε τις διαστάσεις του barcode** μπορεί να κάνει τη διαφορά μεταξύ μιας επιτυχημένης σάρωσης και μιας αποτυχίας. Με το Aspose.BarCode για .NET έχετε έλεγχο pixel‑perfect σε κάθε στοιχείο, συμπεριλαμβανομένου του ύψους των γραμμών. Αυτό το tutorial σας οδηγεί βήμα‑βήμα στην αλλαγή του ύψους του barcode (σε pixel) για ένα One‑Dimensional Databar, ώστε να προσαρμόσετε το αποτέλεσμα στις απαιτήσεις συσκευασίας, εκτύπωσης ή UI. Ας ξεκινήσουμε!
@@ -131,10 +127,3 @@ gen.Save($"{path}DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 **Τελευταία Ενημέρωση:** 2026-02-28  
 **Δοκιμασμένο Με:** Aspose.BarCode 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

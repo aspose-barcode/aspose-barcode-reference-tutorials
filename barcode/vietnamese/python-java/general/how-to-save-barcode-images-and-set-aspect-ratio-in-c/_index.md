@@ -35,10 +35,6 @@ title: Cách lưu ảnh mã vạch và đặt tỷ lệ khung hình trong C#
 url: /vi/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu ảnh mã vạch và đặt tỷ lệ khung hình trong C#
 
 Nếu bạn cần biết **cách lưu ảnh mã vạch** trong C#, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Chúng tôi cũng sẽ đề cập đến **cách đặt tỷ lệ khung hình** cho các mã vạch DataBar Stacked Omnidirectional, để bạn có thể kiểm soát mật độ hiển thị của các ký hiệu được tạo ra. Khi kết thúc bài học, bạn sẽ có hai tệp PNG—mỗi tệp có một tỷ lệ khung hình khác nhau—được lưu vào thư mục bạn chọn.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo ảnh mã vạch trong C# với DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Cách tạo ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Cách lưu ảnh mã vạch trong C# bằng API BarcodeGenerator](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

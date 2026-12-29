@@ -36,10 +36,6 @@ title: إنشاء شيفرة باركود Databar مكدسة في C# – دلي�
 url: /ar/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة شريطية مكدسة DataBar في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء شيفرة شريطية مكدسة DataBar** بصور في C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام مكتبة Aspose.BarCode. ستتعلم كيفية ضبط بعد X، وتغيير نسبة أبعاد الشيفرة، وحفظ النتيجة كملفات PNG—كل ذلك في بضع خطوات مختصرة.
@@ -184,8 +180,3 @@ class Program
 
 - [ضبط ارتفاع شيفرة DataBar أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [إنشاء صورة شيفرة شريطية – قسيمة GS1 UPC-A DataBar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

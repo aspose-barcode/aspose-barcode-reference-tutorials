@@ -34,10 +34,6 @@ title: Vytvořte rozšířený databar čárový kód v Javě – kompletní pr�
 url: /cs/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření rozšířeného databar čárového kódu v Javě – kompletní průvodce
 
 Pokud potřebujete **vytvořit rozšířený databar čárový kód** v Javě, tento tutoriál vám přesně ukáže **jak generovat databar** obrázky pomocí knihovny Aspose.BarCode. Také se naučíte, jak nakonfigurovat **řádky generátoru čárových kódů** a **exportovat obrázek čárového kódu** ve formátu PNG.
@@ -171,8 +167,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Průvodce rozšířeným stacked databar čárovým kódem – jak jej generovat a nastavit v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Jak vytvořit omnidirekcionální Databar čárový kód v C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cách in phiên bản của Aspose.Barcode (Python)
 url: /vi/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách In Phiên Bản của Aspose.Barcode (Python)
 
 Bạn đã bao giờ tự hỏi **cách in phiên bản** của thư viện Aspose.Barcode khi đang gỡ lỗi hoặc thiết lập pipeline CI chưa? Đó là một bước nhỏ, nhưng bỏ qua nó có thể gây ra những lỗi bí ẩn khi thư viện trên máy chủ khác với bản sao cục bộ của bạn. Trong hướng dẫn này, chúng ta sẽ đi qua **cách lấy thông tin phiên bản**, và thậm chí đề cập **cách kiểm tra tính tương thích phiên bản** trước khi bắt đầu tạo mã vạch.
@@ -252,8 +248,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo ảnh Barcode trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Cách tạo mã Aztec với tỷ lệ tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

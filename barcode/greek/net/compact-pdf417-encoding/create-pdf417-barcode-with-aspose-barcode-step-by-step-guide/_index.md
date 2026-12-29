@@ -33,10 +33,6 @@ title: Δημιουργία barcode PDF417 με το Aspose.BarCode – βήμα
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode PDF417 με Aspose.BarCode – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε barcode PDF417** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε barcode PDF417 με Aspose.BarCode. Θα δείτε ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα, θα καταλάβετε γιατί κάθε ρύθμιση είναι σημαντική, και θα μάθετε πώς να προσαρμόσετε τον κώδικα για διαφορετικά σενάρια.
@@ -223,8 +219,3 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε PDF417 Barcode – Compact PDF417 Κωδικοποίηση](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να διαβάσετε barcode από PDF σε Java χρησιμοποιώντας Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

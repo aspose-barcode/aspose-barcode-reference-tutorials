@@ -60,10 +60,6 @@ title: Jak nastavit šířku a upravit výšku GS1 DataBar Omni‑Directional č
 url: /cs/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit šířku a upravit výšku pro GS1 DataBar Omni‑Directional čárový kód v C#
 
 Nastavení šířky GS1 DataBar Omni‑Directional čárového kódu je častý úkol, když potřebujete přesné rozměry pro skenovací zařízení. V tomto tutoriálu se také naučíte **jak změnit výšku**, aby čárový kód dokonale zapadl do vašeho rozvržení. Průvodce vás provede celým procesem, od nastavení projektu až po plně spustitelný ukázkový kód.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak změnit výšku čárového kódu v C# – Kompletní průvodce](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Jak použít generátor čárových kódů v C# k vytvoření DataBar Omni‑directional čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

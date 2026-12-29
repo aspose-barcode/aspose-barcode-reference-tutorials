@@ -62,10 +62,6 @@ title: Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#
 url: /cs/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** programově, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte přesně **jak upravit poměr stran** pro DataBar stacked omni‑directional čárový kód, požadavek, který se často objevuje v maloobchodě a logistických aplikacích.
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit databar stacked čárový kód v C# s Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Jak upravit velikost čárového kódu – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

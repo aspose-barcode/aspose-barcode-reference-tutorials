@@ -60,10 +60,6 @@ title: Cara membaca gambar barcode di C# – panduan contoh lengkap
 url: /id/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Gambar Barcode di C# – Panduan Contoh Lengkap
 
 Jika Anda perlu **cara membaca barcode** dari sebuah gambar dalam aplikasi .NET, panduan ini memberikan solusi siap‑jalankan. Anda akan melihat contoh **c# barcode reader** lengkap yang bekerja dengan simbol Macro‑PDF417 dan dapat **membaca beberapa barcode** dari satu gambar.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Baca barcode dari gambar C# – panduan lengkap dengan Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Cara membuat barcode macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Cara Membaca PDF417 di C# – Contoh Lengkap Pembaca Barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

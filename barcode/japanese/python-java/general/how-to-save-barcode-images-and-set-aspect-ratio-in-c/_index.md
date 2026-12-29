@@ -32,10 +32,6 @@ title: C#でバーコード画像を保存し、アスペクト比を設定す�
 url: /ja/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード画像を保存し、アスペクト比を設定する方法
 
 C# で **バーコードを保存する方法** を知りたい場合、このガイドでは正確な手順を示します。また、DataBar Stacked Omnidirectional バーコードの **アスペクト比を設定する方法** もカバーし、生成されたシンボルの視覚的密度を制御できるようにします。チュートリアルの最後までに、異なるアスペクト比を持つ 2 つの PNG ファイルが、任意のフォルダーに保存されます。
@@ -210,8 +206,3 @@ class Program
 - [DataBar Stacked Omni‑Directional を使用した C# でのバーコード画像生成方法](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [C# でバーコード画像を作成し、アスペクト比を調整する方法](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [BarcodeGenerator API を使用した C# でのバーコード画像保存方法](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

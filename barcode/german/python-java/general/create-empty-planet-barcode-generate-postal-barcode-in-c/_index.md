@@ -35,10 +35,6 @@ title: Leeren Planet-Barcode erstellen, Post-Barcode in C# generieren
 url: /de/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeren Planet‑Barcode erstellen, Post‑Barcode in C# generieren
 
 Wenn Sie für ein Versand‑System **einen leeren Planet‑Barcode** erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das mit Aspose.BarCode für .NET erledigen. Sie lernen außerdem **wie man Post‑Barcodes** wie Planet und RM4SCC erzeugt, die Balkenbreite anpasst und die Option für gefüllte Balken steuert.
@@ -138,8 +134,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Planet‑Barcode‑PNG mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Post‑Barcode in C# generieren – Komplett‑Leitfaden mit Planet‑Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Wie man einen Post‑Barcode in C# mit Aspose.BarCode generiert](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

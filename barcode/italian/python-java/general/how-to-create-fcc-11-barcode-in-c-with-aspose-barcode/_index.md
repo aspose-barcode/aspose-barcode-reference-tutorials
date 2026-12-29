@@ -55,10 +55,6 @@ title: Come creare un codice a barre FCC 11 in C# con Aspose.BarCode
 url: /it/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre FCC 11 in C# con Aspose.BarCode
 
 Se hai bisogno di **creare un codice a barre FCC 11** in un'applicazione .NET, questa guida ti mostra il codice esatto necessario. Vedrai come configurare le dimensioni del codice a barre, scegliere la tabella di codifica corretta e salvare il risultato come file PNG.
@@ -224,8 +220,6 @@ Questi consigli pratici derivano da implementazioni reali di soluzioni di codici
 
 Di seguito trovi un programma autonomo che puoi copiare in un nuovo progetto console (`dotnet new console`) ed eseguire senza modifiche.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -233,8 +227,3 @@ I seguenti tutorial trattano argomenti strettamente correlati che si basano sull
 - [Come generare barcode java – Barcode Australia Post con Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Crea codifica Databar unidimensionale GS1 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Come creare zona silenziosa barcode .NET per Code 16K usando Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

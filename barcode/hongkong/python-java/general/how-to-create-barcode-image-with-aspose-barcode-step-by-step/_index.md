@@ -33,10 +33,6 @@ title: 使用 Aspose.Barcode 建立條碼圖像的逐步指南
 url: /zh-hant/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Barcode 建立條碼圖像 – 步驟指南
 
 如果您需要以程式方式 **create barcode image**（建立條碼圖像），本教學將完整示範。您將學會 **change barcode size**（變更條碼尺寸）、設定 **barcode module width**（條碼模組寬度），以及 **generate postal barcode**（產生符合郵政標準的郵件條碼）輸出。
@@ -212,8 +208,3 @@ class Program
 - [如何在 C# 中使用 Aspose.Barcode 建立條碼圖像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [如何產生自訂尺寸的條碼並在 C# 中儲存圖像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [在 C# 中建立郵件條碼圖像 – 步驟指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

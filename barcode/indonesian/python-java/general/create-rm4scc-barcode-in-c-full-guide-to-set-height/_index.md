@@ -31,10 +31,6 @@ title: Buat Kode Bar RM4SCC di C# – Panduan Lengkap Mengatur Tinggi
 url: /id/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode RM4SCC di C# – Panduan Lengkap untuk Mengatur Tinggi
 
 Pernah perlu **create RM4SCC barcode** dalam aplikasi .NET tetapi tidak yakin cara mengontrol ukurannya? Anda tidak sendirian. Baik Anda membangun sistem pengiriman surat atau dasbor logistik, mendapatkan tinggi barcode yang tepat dapat menjadi perbedaan antara pemindaian yang berhasil dan yang gagal.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan Aztec barcode dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

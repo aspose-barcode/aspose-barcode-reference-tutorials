@@ -37,10 +37,6 @@ title: Formát obrázku čárového kódu v C# – Kompletní průvodce exportem
 url: /cs/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formát obrázku čárového kódu v C# – Kompletní průvodce exportem čárových kódů
 
 Už jste se někdy ptali, proč některé obrázky čárových kódů vypadají rozmazaně, zatímco jiné jsou ostře řezané? **Formát obrázku čárového kódu** je skrytý páka, která rozhoduje, zda váš skener načte kód na první pokus nebo vyhodí chybu. V tomto tutoriálu odpovíme na **how to export barcode** soubory z C# a poskytneme vám plnou kontrolu nad **custom barcode dimensions**, zejména **barcode pixel height**, kterou mnoho vývojářů přehlíží.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Vytvořit obrázek čárového kódu v C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

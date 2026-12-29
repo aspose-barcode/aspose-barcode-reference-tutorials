@@ -36,10 +36,6 @@ title: Format Gambar Barcode di C# – Panduan Lengkap Mengekspor Barcode
 url: /id/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Gambar Barcode di C# – Panduan Lengkap Mengekspor Barcode
 
 Pernah bertanya-tanya mengapa beberapa gambar barcode tampak buram sementara yang lain tajam bagaikan pisau? **Format gambar barcode** adalah tuas tersembunyi yang menentukan apakah pemindai Anda membaca kode pada percobaan pertama atau menghasilkan error. Dalam tutorial ini kami akan menjawab **cara mengekspor barcode** dari C# dan memberi Anda kontrol penuh atas **dimensi barcode khusus**, terutama **tinggi piksel barcode** yang sering diabaikan oleh banyak pengembang.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

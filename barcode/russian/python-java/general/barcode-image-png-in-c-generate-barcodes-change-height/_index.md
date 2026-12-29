@@ -36,10 +36,6 @@ title: Изображение штрихкода PNG в C# — генера�
 url: /ru/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение штрихкода PNG в C# – генерация штрихкодов, изменение высоты
 
 Если вам нужен **barcode image PNG** в C#, это руководство проведёт вас через весь процесс. Вы узнаете, как генерировать почтовые штрихкоды, создавать штрихкод Planet и менять высоту штрихкода, не покидая IDE.
@@ -171,17 +167,10 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

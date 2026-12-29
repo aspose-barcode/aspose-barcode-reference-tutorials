@@ -13,10 +13,6 @@ url: /tr/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.BarCode ile Barkod Metin Rengini Ayarlama
 
 ## Giriş
@@ -125,10 +121,3 @@ Artık Aspose.BarCode kullanarak Java'da **barkod metin rengini ayarlamayı** ö
 **Son Güncelleme:** 2026-05-04  
 **Test Edilen Versiyon:** Aspose.BarCode 24.12 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

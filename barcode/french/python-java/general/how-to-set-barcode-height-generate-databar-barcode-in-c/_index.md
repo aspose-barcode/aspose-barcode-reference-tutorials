@@ -36,10 +36,6 @@ title: Comment définir la hauteur du code-barres, générer un code-barres Data
 url: /fr/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la hauteur du code‑barres, générer un code‑barres DataBar en C#
 
 Si vous devez **comment définir le code‑barres** dimensions de façon programmatique, ce guide vous montre les étapes exactes. Vous apprendrez à générer un code‑barres DataBar omnidirectionnel, à ajuster sa hauteur et à enregistrer les deux versions au format PNG.
@@ -204,8 +200,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

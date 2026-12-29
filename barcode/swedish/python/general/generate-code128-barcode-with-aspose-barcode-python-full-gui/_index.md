@@ -50,10 +50,6 @@ title: Generera Code128-streckkod med Aspose.Barcode Python – Fullständig gui
 url: /sv/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Code128-streckkod med Aspose.Barcode Python – Fullständig guide
 
 Har du någonsin behövt **generera Code128-streckkod** i ett Python‑projekt men varit osäker på hur du bäddar in icke‑ASCII‑tecken? Du är inte ensam. Många utvecklare stöter på problem när de försöker blanda numerisk data med Unicode‑text—särskilt ryska eller kinesiska—i en enda streckkod. Den goda nyheten? Aspose.Barcode för Python gör det enkelt, och med rätt användning av *barcode with ECI* kan du hålla allt läsbart för skannrar världen över.
@@ -316,8 +312,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man skapar Code128-streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: Skapa CODE_128-streckkod med storleksenhet](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Hur man genererar streckkod – Code 39-konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

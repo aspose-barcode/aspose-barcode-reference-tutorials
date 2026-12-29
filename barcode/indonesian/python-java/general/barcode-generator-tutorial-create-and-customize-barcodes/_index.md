@@ -35,10 +35,6 @@ title: 'Tutorial generator barcode: buat dan sesuaikan barcode'
 url: /id/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial generator barcode: buat dan sesuaikan barcode
 
 Jika Anda membutuhkan **tutorial generator barcode**, panduan ini akan memandu Anda melalui proses lengkap membuat barcode dari teks, menyesuaikan tampilannya, dan mengekspornya sebagai gambar. Baik Anda sedang membangun sistem label pengiriman atau alat inventaris produk, Anda akan melihat cara menyesuaikan dimensi barcode, warna, dan format file hanya dengan beberapa baris kode.
@@ -185,8 +181,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Pelajari Cara Menghasilkan dan Menempatkan Teks Barcode di Java dengan Aspose.BarCode – Sesuaikan Teks dan Gaya](/barcode/english/java/text-and-styling/)
 - [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

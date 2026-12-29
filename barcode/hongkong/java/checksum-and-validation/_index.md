@@ -49,10 +49,6 @@ url: /zh-hant/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 校驗碼與驗證
 
 在現代的 Java 應用程式中，**產生 Codabar 條碼** 同時確保校驗碼有效對於資料完整性與可靠掃描至關重要。本教學由 Aspose.BarCode for Java 提供支援，示範如何建立 Codabar 條碼、顯示其校驗碼，並驗證結果，讓您的軟體保持穩健、安全且可投入生產。
@@ -133,8 +129,6 @@ A: 任何支援 Java 8 以上的 IDE——如 IntelliJ IDEA、Eclipse、NetBea
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
 
-
-
 ## 相關教學
 
 [如何在 Java 中建立帶校驗碼的 Codabar 條碼影像](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
@@ -146,10 +140,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

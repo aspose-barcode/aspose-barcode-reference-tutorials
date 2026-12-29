@@ -9,10 +9,6 @@ url: /ar/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي EAN-2 باستخدام Aspose.BarCode لـ .NET
 
 ## المقدمة
@@ -104,10 +100,3 @@ weight: 27
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.BarCode لـ .NET 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

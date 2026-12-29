@@ -34,10 +34,6 @@ title: Δημιουργία εικόνας ταχυδρομικού γραμμω
 url: /el/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας ταχυδρομικού barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα ταχυδρομικού barcode** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα καλύψουμε **πώς να δημιουργήσετε ταχυδρομικό barcode**, **πώς να ορίσετε τις διαστάσεις του barcode**, και πώς να **δημιουργήσετε Planet barcode** για κοινά ταχυδρομικά πρότυπα.
@@ -198,8 +194,3 @@ Barcodes/
 - [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

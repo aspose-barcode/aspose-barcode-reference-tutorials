@@ -31,10 +31,6 @@ title: เครื่องสร้างบาร์โค้ด C# – ส�
 url: /th/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวสร้างบาร์โค้ด C# – สร้างภาพบาร์โค้ด
 
 หากคุณต้องการตัวสร้างบาร์โค้ด C# ที่สามารถสร้างภาพบาร์โค้ดสำหรับ DataBar Expanded Stacked คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีกำหนดค่าคอลัมน์และแถว, บันทึกผลลัพธ์เป็น PNG, และปรับโค้ดสำหรับสัญลักษณ์อื่น ๆ
@@ -211,8 +207,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [สร้างภาพบาร์โค้ด – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

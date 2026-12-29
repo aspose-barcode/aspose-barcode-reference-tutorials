@@ -47,10 +47,6 @@ title: Tạo mã vạch pdf417 trong C# với các cột và hàng tùy chỉnh
 url: /vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch pdf417 trong C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **tạo mã vạch pdf417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chỉ với vài dòng code. Bạn sẽ thấy một ví dụ thực tế cấu hình số cột và hàng, sau đó lưu kết quả dưới dạng ảnh PNG. Cách tiếp cận này hoạt động với bất kỳ văn bản nào bạn muốn mã hoá, vì vậy bạn có thể áp dụng cho hoá đơn, vé, hoặc thẻ ID.
@@ -221,8 +217,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

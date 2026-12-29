@@ -47,10 +47,6 @@ title: Jak vytvořit PNG soubor s čárovým kódem s nastavitelnou výškou v C
 url: /cs/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubor PNG s čárovým kódem s nastavitelnou výškou v C#
 
 Pokud potřebujete v C# vytvořit **soubor PNG s čárovým kódem**, tento návod vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který demonstruje **jak generovat čárový kód** obrázky a jak **upravit výšku čárového kódu** pro různé případy použití.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 条形码生成器教程：在 C# 中捕获无效条码
 url: /zh/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器教程 – 在 C# 中捕获无效代码
 
 如果您正在寻找一个 **条形码生成器教程**，不仅可以生成条形码图像，还能保护您的应用免受错误输入的影响，那么您来对地方了。本指南将带您完成完整的工作流：安装库、配置验证、生成图像，以及在代码文本无效时处理异常。
@@ -236,7 +232,6 @@ namespace BarcodeDemo
 
 请记住，在调用 `GenerateBarCodeImage` 之前 **先验证输入** 是保持系统可靠、扫描无误的最佳方式。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
@@ -244,8 +239,3 @@ namespace BarcodeDemo
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

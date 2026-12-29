@@ -53,10 +53,6 @@ title: DataBar kodları için C# barkod üreteci nasıl kullanılır
 url: /tr/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar kodları için C# barkod üreteci nasıl kullanılır
 
 Eğer DataBar yığılmış Omni‑Directional semboller üretebilen bir **c# barcode generator**'a ihtiyacınız varsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Barkod görüntülerini nasıl oluşturacağınızı, X‑boyutunu nasıl kontrol edeceğinizi ve IDE'den çıkmadan en‑boy oranını nasıl değiştireceğinizi göreceksiniz.
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Barkod Boyutunu Ayarlama – Codablock F En‑boy Oranı Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama – Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

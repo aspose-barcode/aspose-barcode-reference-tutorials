@@ -57,10 +57,6 @@ title: Hogyan készítsünk vonalkód PNG-t C#-ban – lépésről lépésre út
 url: /hu/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk vonalkód PNG-t C#‑ban – lépésről‑lépésre útmutató
 
 Ha **vonalkód PNG** fájlokat kell létrehoznod C# kódból, ez a tutorial néhány sorban bemutat egy teljes megoldást. Megmutatjuk, hogyan állítsd be az oszlopokat, módosítsd a modulméretet, és ments egy kompakt PDF417 vonalkódot PNG képként – mindezt egyetlen, könnyen érthető példával.
@@ -279,8 +275,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan készítsünk PDF417 vonalkódot és mentsük PNG‑ként C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Hogyan készítsünk PDF417 vonalkódot és állítsuk be a méretét C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Hogyan készítsünk PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

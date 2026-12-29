@@ -47,10 +47,6 @@ title: C#에서 사용자 정의 열 및 행으로 PDF417 바코드 생성
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 pdf417 바코드 생성 – 완전 프로그래밍 가이드
 
 .NET 애플리케이션에서 **pdf417 바코드 생성**이 필요하다면, 이 가이드는 몇 줄의 코드로 수행하는 방법을 보여줍니다. 열과 행 수를 설정하고 결과를 PNG 이미지로 저장하는 실용적인 예제를 확인할 수 있습니다. 동일한 접근 방식은 인코딩하려는 모든 텍스트에 적용할 수 있으므로 청구서, 티켓 또는 신분증 등에 맞게 조정할 수 있습니다.
@@ -221,8 +217,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [C#에서 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 바코드 저장 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417 바코드 생성 – 완전 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

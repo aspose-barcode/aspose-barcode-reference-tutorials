@@ -65,10 +65,6 @@ title: Vonalkód kép létrehozása C#‑ban – teljes programozási útmutató
 url: /hu/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódoljon vonalkód képet C#‑ban – teljes programozási útmutató
 
 Ha .NET alkalmazásban **vonalkód képet kell létrehozni**, ez az útmutató pontosan megmutatja, **hogyan generáljon vonalkódot** az Aspose.BarCode könyvtár segítségével. Megtudja, hogyan szabályozza a **vonalkód magasság pixelben**, hogyan mentse a képet, és hogyan állítson elő **több vonalkódot** anélkül, hogy kódot duplikálná.
@@ -296,8 +292,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyedi magasságú vonalkód létrehozása – Egydimenziós vonalkódok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

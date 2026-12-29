@@ -35,10 +35,6 @@ title: Contoh generator barcode di C# – atur lebar dan tinggi
 url: /id/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh generator barcode dalam C# – mengatur lebar dan tinggi
 
 Jika Anda membutuhkan **contoh generator barcode** dalam C#, panduan ini menunjukkan cara mengatur lebar X‑dimension, cara mengubah tinggi bar, dan cara menghasilkan file gambar barcode. Anda akan melihat program lengkap yang dapat dijalankan yang menghasilkan dua file PNG dengan tinggi yang berbeda.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cara Mengatur Border untuk Kustomisasi Barcode ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

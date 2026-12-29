@@ -36,10 +36,6 @@ title: Planet-Barcode in C# erstellen – vollständiger Programmierleitfaden
 url: /de/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Planet-Barcodes in C# – vollständige Programmieranleitung
 
 Wenn Sie in C# **einen Planet-Barcode erstellen** müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Außerdem erfahren Sie **wie Sie die Barcode‑Abmessungen festlegen**, sodass die Striche exakt die gewünschte Breite haben.
@@ -216,8 +212,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Barcode‑Ruhezone für Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Wie man die Barcode‑Ruhezone für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Wie man einen Aztec‑Barcode mit Fehlerkorrektur in .NET erstellt](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

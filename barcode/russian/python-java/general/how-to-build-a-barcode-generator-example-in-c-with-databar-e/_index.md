@@ -32,10 +32,6 @@ title: Как создать пример генератора штрихкод�
 url: /ru/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # пример генератора штрихкодов – создание DataBar Expanded Stacked штрихкодов в C#
 
 Если вам нужен **пример генератора штрихкодов**, который работает в проекте .NET, это руководство покажет, как именно генерировать штрихкоды C# с помощью библиотеки Aspose.BarCode. Вы увидите, как настроить DataBar Expanded Stacked штрихкод как для колонного, так и для строкового расположения, и получите готовый к запуску код, создающий PNG‑изображения.
@@ -223,8 +219,3 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 - [Пример генератора штрихкодов в C# – установка колонок, строк и экспорт изображения](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Генерация Databar штрихкода Aspose.BarCode с помощью .NET API – настройка строк и колонок](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Пример генератора штрихкодов в C# – установка ширины и высоты](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

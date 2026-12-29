@@ -47,10 +47,6 @@ title: Generera pdf417-streckkod i C# med anpassade kolumner och rader
 url: /sv/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera pdf417-streckkod i C# – komplett programmeringsguide
 
 Om du behöver **generera pdf417-streckkod** i en .NET-applikation visar den här guiden hur du gör det med några få rader kod. Du får se ett praktiskt exempel som konfigurerar antalet kolumner och rader och sedan sparar resultatet som en PNG-bild. Samma metod fungerar för vilken text du vill koda, så du kan anpassa den för fakturor, biljetter eller ID-kort.
@@ -219,8 +215,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man genererar PDF417-streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Hur man genererar PDF417‑streckkod – komplett programmeringsguide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

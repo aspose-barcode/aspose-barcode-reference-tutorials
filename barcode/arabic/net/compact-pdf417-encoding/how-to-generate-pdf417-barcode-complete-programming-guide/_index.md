@@ -30,10 +30,6 @@ title: كيفية إنشاء شيفرة PDF417 – دليل برمجي كامل
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف يتم إنشاء باركود PDF417** الذي يتعامل بشكل صحيح مع أحرف Unicode؟ لست وحدك. في العديد من أنظمة الجرد، التذاكر، أو تتبع المستندات ستحتاج إلى باركود Macro PDF417 يحترم **barcode UTF8 encoding**، وإلا ستحول الأحرف الخاصة إلى رموز غير مفهومة.
@@ -197,8 +193,3 @@ You should see:
 - [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

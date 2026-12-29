@@ -55,10 +55,6 @@ title: Jak stworzyć plik PNG z kodem kreskowym w C# – przewodnik krok po krok
 url: /pl/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik PNG z kodem kreskowym w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć plik PNG z kodem kreskowym** z kodu C#, ten tutorial pokaże Ci kompletną rozwiązanie w zaledwie kilku linijkach. Zobaczysz, jak ustawić kolumny, dostosować rozmiar modułu i zapisać kompaktowy kod PDF417 jako obraz PNG — wszystko w jednym, łatwym do zrozumienia przykładzie.
@@ -275,8 +271,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod PDF417 i zapisać go jako PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Jak utworzyć kod PDF417 i ustawić jego rozmiar w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Jak utworzyć kod PDF417 w C# w trybie kompaktowym](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

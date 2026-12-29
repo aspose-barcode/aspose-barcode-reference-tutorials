@@ -32,10 +32,6 @@ title: Jak nastavit čárový kód v C# – kompletní průvodce Aspose.BarCode
 url: /cs/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit čárový kód v C# – kompletní průvodce Aspose.BarCode
 
 Pokud potřebujete **jak nastavit čárový kód** v .NET aplikaci, tento tutoriál vám ukáže přesné kroky pomocí Aspose.BarCode. Uvidíte, jak změnit makro znaky, upravit vizuální parametry a **vytvořit soubory s obrázkem čárového kódu v C#**, které lze uložit přímo na disk.
@@ -154,8 +150,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak vytvořit rozšířený kódový text dotcode s Aspose.BarCode pro .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Jak nastavit okraj pro přizpůsobení čárového kódu ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

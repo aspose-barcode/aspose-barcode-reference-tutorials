@@ -51,10 +51,6 @@ url: /tr/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DPI ayarlayarak Java'da bulanık barkodu düzeltme
 
 ## Giriş
@@ -202,10 +198,3 @@ Bu adımları izleyerek Aspose.BarCode ile **Java'da barkod oluştururken** **bu
 - [Aspose Java ile Barkod Oluşturma - Görüntü Kalitesini Ayarlama](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java’da Özel Barkod Boyutu – Gelişmiş Ayarlar ve Optimizasyon](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

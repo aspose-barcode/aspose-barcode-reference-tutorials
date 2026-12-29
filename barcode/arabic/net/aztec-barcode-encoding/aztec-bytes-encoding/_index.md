@@ -60,10 +60,6 @@ url: /ar/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ترميز بايتات Aztec باستخدام مولد الباركود .NET
 
 في هذا الدرس الشامل ستتعلم **كيفية ترميز Aztec** باستخدام **مولد الباركود .NET** المقدم من Aspose.BarCode. سنغطي كل شيء بدءًا من تثبيت المكتبة واستيراد المساحات الاسمية إلى تحويل مصفوفة البايت إلى سلسلة في C#، إنشاء باركود Aztec ثنائي الأبعاد، حفظ الصورة، وأخيرًا قراءة باركود Aztec للتحقق من النتيجة. في النهاية ستتمكن من تضمين أي حمولة ثنائية—ملفات، تجزئات، أو بيانات مشفرة—مباشرةً في رمز Aztec.
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [ترميز نص كود Aztec باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركود Aztec مع تصحيح الأخطاء في .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

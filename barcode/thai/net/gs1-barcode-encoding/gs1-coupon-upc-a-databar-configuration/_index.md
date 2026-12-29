@@ -66,10 +66,6 @@ url: /th/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ด – GS1 Coupon UPC‑A Databar
 
 ## บทนำ
@@ -193,10 +189,3 @@ Aspose.BarCode for .NET ทำให้กระบวนการ **generate ba
 - [สร้างบาร์โค้ดจากสตริง – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [สร้างบาร์โค้ด Databar ของ Aspose.BarCode ด้วย .NET API – การกำหนดแถวและคอลัมน์](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [วิธีสร้างและปรับความสูงของบาร์โค้ดสำหรับ One-Dimensional Databar ด้วย Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

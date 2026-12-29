@@ -36,10 +36,6 @@ schemas:
     answer: The comprehensive API reference is available [here](https://reference.aspose.com/barcode/net/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create aztec barcode .net with error correction
 
 In this step‑by‑step tutorial, you’ll learn how to **create aztec barcode .net** images that include different error‑correction levels using the Aspose.BarCode library for .NET. Whether you need a robust barcode for packaging, ticketing, or mobile scanning, controlling the error level helps you balance data capacity and resilience against damage. We’ll walk through each configuration option, show you the exact code you need, and explain why each setting matters.
@@ -181,11 +177,3 @@ If you run into any challenges, the community is active on the [Aspose.BarCode f
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Mastering Aztec Symbol Mode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

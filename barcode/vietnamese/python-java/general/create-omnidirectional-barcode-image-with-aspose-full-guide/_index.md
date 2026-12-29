@@ -51,10 +51,6 @@ title: Tạo hình ảnh mã vạch đa hướng với Aspose – Hướng dẫn
 url: /vi/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch Omnidirectional với Aspose – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo hình ảnh mã vạch omnidirectional** nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất. Trong nhiều dự án logistics và bán lẻ, định dạng DataBar Stacked Omnidirectional là công thức bí mật cho việc mã hoá gọn gàng, mật độ cao.  
@@ -285,8 +281,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo Barcode Aspose Java - Điều chỉnh chất lượng hình ảnh](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 20
 url: /hi/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक-आयामी भरी हुई बार्स कॉन्फ़िगरेशन
-
 
 क्या आप अपने .NET अनुप्रयोगों में पेशेवर और अनुकूलन योग्य बारकोड उत्पन्न करना चाह रहे हैं? आगे कोई तलाश नहीं करें! .NET के लिए Aspose.BarCode आपकी बारकोड निर्माण प्रक्रिया को सुव्यवस्थित करने के लिए यहां है, जो आपकी विशिष्ट आवश्यकताओं को पूरा करने के लिए कई सुविधाओं और अनुकूलन विकल्पों की पेशकश करता है। इस व्यापक ट्यूटोरियल में, हम आपको नेमस्पेस आयात करने से लेकर एक-आयामी भरे हुए बार उत्पन्न करने तक, .NET के लिए Aspose.BarCode का उपयोग करने की मूल बातें बताएंगे। आएँ शुरू करें!
 
@@ -105,9 +100,3 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configura
 
 ### क्या मैं .NET के लिए Aspose.BarCode का अस्थायी लाइसेंस खरीद सकता हूँ?
  हां, आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं[इस लिंक](https://purchase.aspose.com/temporary-license/), जो आपको सीमित अवधि के लिए लाइब्रेरी का उपयोग करने की अनुमति देता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

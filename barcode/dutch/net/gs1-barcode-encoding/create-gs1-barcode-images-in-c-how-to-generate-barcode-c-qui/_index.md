@@ -33,10 +33,6 @@ title: GS1-barcodeafbeeldingen maken in C# – Hoe genereer je snel een barcode 
 url: /nl/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak GS1 Barcode-afbeeldingen in C# – Hoe barcode C# te genereren
 
 Heb je ooit **gs1 barcode images maken** voor een verpakkingslabel, maar wist je niet waar te beginnen? Je bent niet de enige. In deze tutorial zie je precies **hoe barcode c# te genereren** code die GS1‑MicroPDF417‑afbeeldingen produceert in een paar minuten.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode-quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hoe barcode-quiet zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

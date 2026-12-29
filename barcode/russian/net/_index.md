@@ -52,10 +52,6 @@ url: /ru/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать ITF-14 штрих‑код .NET – Полные руководства Aspose.BarCode
 
 В этом руководстве вы узнаете, как **создавать проекты ITF-14 barcode .NET** с использованием Aspose.BarCode для .NET. Независимо от того, разрабатываете ли вы решение для упаковки, систему управления складом или любое приложение, требующее надёжных 14‑значных штрих‑кодов GTIN‑14, мы проведём вас через основные концепции, параметры настройки и рекомендации по лучшим практикам. Вы получите чёткое представление о том, почему ITF‑14 является отраслевым стандартом для транспортных контейнеров и как Aspose.BarCode упрощает реализацию.
@@ -171,15 +167,8 @@ generator.Save("itf14.png", BarCodeImageFormat.Png);
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Генерация типа рамки ITF-14 штрих‑кода](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [руководство по генератору штрих‑кодов c# – Настройка соотношения сторон Code 16K с Aspose.BarCode для .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

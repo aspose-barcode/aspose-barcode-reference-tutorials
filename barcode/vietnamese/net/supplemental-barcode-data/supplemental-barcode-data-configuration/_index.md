@@ -9,10 +9,6 @@ url: /vi/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã vạch EAN-13 với Dữ liệu Bổ sung – Aspose.BarCode cho .NET
 
 Trong tutorial thực hành này, bạn sẽ **tạo mã vạch EAN-13** có bao gồm dữ liệu bổ sung EAN‑2 hoặc EAN‑5, và bạn sẽ thấy cách **tạo file PNG cho mã vạch** chỉ với vài dòng C#. Dù bạn đang xây dựng hệ thống thanh toán bán lẻ, ứng dụng logistics, hay công cụ quản lý tồn kho đơn giản, khả năng thêm thông tin bổ sung sẽ làm cho mã vạch của bạn trở nên hữu ích hơn nhiều.
@@ -150,10 +146,3 @@ Bây giờ bạn đã biết cách **tạo mã vạch EAN-13** với dữ liệu
 **Cập nhật lần cuối:** 2026-03-07  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

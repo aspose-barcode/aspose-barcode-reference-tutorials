@@ -30,10 +30,6 @@ title: C#でカスタム高さの郵便バーコード画像を作成する方�
 url: /ja/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタム高さの郵便バーコード画像を作成する方法
 
 メールラベル用に **郵便バーコード画像を作成** する必要がある場合、このチュートリアルでは正確な手順を示します。Planet バーコードの生成方法、バーの高さの調整方法、結果を PNG ファイルとして保存する方法を学びます—すべて Aspose.BarCode ライブラリ for .NET を使用します。
@@ -209,8 +205,3 @@ class Program
 - [C#で郵便バーコード画像を作成する – ステップバイステップガイド](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [郵便バーコード画像の作成 – バーコードの高さを簡単に変更](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [C#でカスタム寸法の郵便バーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

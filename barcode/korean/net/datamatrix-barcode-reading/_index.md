@@ -50,10 +50,6 @@ url: /ko/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix 바코드 읽는 방법
 
 .NET 환경에서 **DataMatrix 읽는 방법**을 효율적으로 수행해야 한다면, 이 가이드는 Aspose.BarCode for .NET을 사용하여 읽기, 구조화된 추가 구성 및 DataMatrix 바코드 생성에 대한 단계별 안내를 제공합니다. 라이브러리가 최고의 선택인 이유, 사전에 준비해야 할 사항, 가장 유용한 코드 스니펫을 찾을 수 있는 위치를 확인할 수 있습니다.
@@ -126,11 +122,3 @@ A: 예—`ReadMultipleBarcodes`를 `true`로 설정한 `BarcodeReader`를 사용
 - [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET으로 DataMatrix Append 읽는 방법](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Aspose.BarCode for .NET (C#)으로 ASCII 모드에서 DataMatrix 바코드 생성](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

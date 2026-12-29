@@ -31,10 +31,6 @@ title: Buat kode batang RM4SCC C# dan atur tinggi kode batang
 url: /id/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode RM4SCC C# dan atur tinggi barcode
 
 Buat barcode RM4SCC C# dengan cepat menggunakan pustaka Aspose.BarCode. Tutorial ini menunjukkan **cara mengatur tinggi barcode** dan menyesuaikan properti visual lainnya sehingga barcode pas dengan tata letak Anda secara tepat.
@@ -143,8 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Salin kode berikut ke dalam `Program.cs`. Bangun dan jalankan proyek; tiga file PNG akan muncul di folder `GeneratedBarcodes`.
 
-
-
 ## What Should You Learn Next?
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -152,8 +146,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Cara membuat barcode code128 Java dan mengatur tinggi bar](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cara membuat zona diam barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cara membuat barcode Aztec dengan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

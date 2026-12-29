@@ -15,10 +15,6 @@ url: /sv/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du codabar streckkod java-bild med kontrollsumma
 
 ## Introduktion
@@ -159,10 +155,3 @@ A: Ja, du kan utforska funktionerna i Aspose.BarCode genom att ladda ner gratisp
 **Senast uppdaterad:** 2026-04-05  
 **Testad med:** Aspose.BarCode för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

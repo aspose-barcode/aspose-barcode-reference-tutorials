@@ -28,10 +28,6 @@ title: 如何使用 Aspose.BarCode for .NET 將條碼儲存為圖像
 url: /zh-hant/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 將條碼儲存為圖像
 
 如果您想了解 **如何儲存條碼**（由 Aspose.BarCode 產生），本指南提供即時可執行的解決方案。您將看到如何 **使用 Aspose 建立條碼**、設定 MacroPdf417 選項，並僅用幾行 C# 程式碼將結果寫入 PNG 檔案。
@@ -169,8 +165,6 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 
 以下為結合所有步驟的完整程式碼。將其複製到新的主控台專案中並執行。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -178,8 +172,3 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 - [如何產生 Code 128 條碼並使用 Aspose.BarCode 儲存條碼圖像](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [如何在 C# 中建立 PDF417 條碼並儲存為 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [如何使用 Aspose.Barcode 建立條碼圖像 – 步驟指南](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

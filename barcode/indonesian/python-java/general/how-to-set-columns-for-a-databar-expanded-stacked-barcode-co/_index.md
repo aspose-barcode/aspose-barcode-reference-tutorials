@@ -38,10 +38,6 @@ title: Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan le
 url: /id/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur kolom untuk Databar Expanded Stacked barcode – panduan lengkap C#
 
 Jika Anda perlu **how to set columns** untuk barcode Databar Expanded Stacked, tutorial ini menunjukkan langkah‑langkah tepatnya. Baik Anda membangun sistem pelabelan ritel atau aplikasi logistik, mengontrol kolom dan baris memungkinkan Anda menyesuaikan ukuran barcode dan keandalan pemindaian. Selain itu, Anda akan melihat **how to generate barcode** gambar, menyesuaikan jumlah baris, dan dengan benar **barcode save file** ke disk.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

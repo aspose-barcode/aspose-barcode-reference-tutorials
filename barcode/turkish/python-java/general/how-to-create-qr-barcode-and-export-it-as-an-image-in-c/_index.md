@@ -34,10 +34,6 @@ title: C#'ta QR barkod nasıl oluşturulur ve görüntü olarak dışa aktarıl�
 url: /tr/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR barkod nasıl oluşturulur ve C#'ta görüntü olarak dışa aktarılır
 
 Bir pazarlama kampanyası, envanter sistemi veya kimlik doğrulama akışı için **QR barkod oluşturmanız** gerektiğinde, bu kılavuz tam olarak nasıl yapılacağını gösterir. QR kod görüntüsü oluşturmayı, UTF‑8 karakterler için ECI'yi etkinleştirmeyi ve sonucu bir PNG dosyasına dışa aktarmayı adım adım anlatacağız—tüm bunlar Aspose.BarCode kütüphanesinin **BarcodeGenerator** sınıfı ile.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Python ile QR Kod Görüntüsü Nasıl Oluşturulur – Aspose.Barcode – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Java ile QR kod nasıl oluşturulur – Aspose.BarCode kütüphanesi kullanarak](/barcode/english/java/barcode-rendering-techniques/)
 - [C#'ta PDF417 barkod görüntüsü nasıl oluşturulur – tam kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

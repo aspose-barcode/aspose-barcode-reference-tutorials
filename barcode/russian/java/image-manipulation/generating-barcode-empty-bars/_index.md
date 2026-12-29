@@ -15,10 +15,6 @@ url: /ru/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код Code128 с пустыми полосами в Java
 
 ## Введение
@@ -145,10 +141,3 @@ A: Да — создайте новый `BarcodeGenerator` внутри цикл
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

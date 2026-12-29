@@ -62,10 +62,6 @@ title: Tworzenie kodu kreskowego pocztowego w C# – pełny przykład generatora
 url: /pl/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie kodu pocztowego w C# – Pełny przykład generatora
 
 Zastanawiałeś się kiedyś, jak **utworzyć kod pocztowy** w projekcie .NET, nie przeszukując niekończącej się dokumentacji? Nie jesteś sam. Niezależnie od tego, czy budujesz system etykiet pocztowych, czy automatyzujesz masową wysyłkę, generowanie czystego pliku PNG z kodem kreskowym to niezbędna umiejętność. W tym samouczku przeprowadzimy Cię przez kompletny **przykład generatora kodów kreskowych**, który dokładnie pokazuje, jak **wyeksportować obraz kodu kreskowego** w **formacie PNG**.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Jak utworzyć rozszerzony kod tekstowy dotcode przy użyciu Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Jak utworzyć kod Aztec z korekcją błędów w .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: إنشاء باركود GS1 في C# وتصديره كملف PNG
 url: /ar/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي GS1 في C# وتصديره كملف PNG
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي GS1** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستشاهد حلاً مختصراً يولد صورة رمز شريطي بصيغة PNG ويصدّر صورة الرمز إلى القرص، كل ذلك باستخدام فئة Aspose.BarCode `BarcodeGenerator`.
@@ -189,8 +185,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 - [إنشاء صور رموز شريطية GS1 في C# – كيفية توليد رمز شريطي C# بسرعة](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [إنشاء رمز شريطي PNG في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [إنشاء صورة رمز شريطي في C# – دليل برمجة كامل](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

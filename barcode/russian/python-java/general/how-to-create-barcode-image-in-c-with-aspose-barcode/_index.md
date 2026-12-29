@@ -34,10 +34,6 @@ title: Как создать изображение штрихкода в C# с 
 url: /ru/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода в C# с помощью Aspose.BarCode
 
 Если вам нужно **создать изображение штрих‑кода** в приложении .NET, это руководство покажет вам полное, готовое к запуску решение. Вы увидите, как **генерировать штрих‑код**, настроить количество столбцов, изменить количество строк и сохранить результаты в виде PNG‑файлов — всё с помощью библиотеки Aspose.BarCode для C#.
@@ -224,8 +220,3 @@ Barcode image creation complete.
 - [Как задать столбцы и строки штрих‑кода с помощью C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Как сгенерировать штрих‑код с пользовательским размером и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Как создать изображение штрих‑кода с Aspose.Barcode в C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

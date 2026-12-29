@@ -63,10 +63,6 @@ title: Configureer Databar‑barcode‑indeling in Python – stapsgewijze handl
 url: /nl/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer Databar barcode lay-out in Python – stapsgewijze handleiding
 
 Als je **Databar barcode lay-out in Python** moet configureren, leidt deze gids je door het volledige proces. Je ziet hoe je het aantal kolommen of rijen voor een Databar Expanded Stacked barcode instelt en hoe je de resulterende afbeelding opslaat met één aanroep van de barcode‑generatorbibliotheek.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak DotCode barcode afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Maak barcode afbeelding c# – Configureer Codablock F rijen & kolommen](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Eéndimensionale Databar barcode hoogte‑aanpassing](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

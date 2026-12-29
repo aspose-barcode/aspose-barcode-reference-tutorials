@@ -46,10 +46,6 @@ title: C# में समायोज्य ऊँचाई के साथ �
 url: /hi/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में समायोज्य ऊँचाई के साथ बारकोड PNG फ़ाइल कैसे बनाएं
 
 यदि आपको C# में **बारकोड PNG फ़ाइल** बनानी है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो **बारकोड** छवियों को उत्पन्न करने और विभिन्न उपयोग‑केसों के लिए **बारकोड ऊँचाई** समायोजित करने का प्रदर्शन करता है।
@@ -213,8 +209,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

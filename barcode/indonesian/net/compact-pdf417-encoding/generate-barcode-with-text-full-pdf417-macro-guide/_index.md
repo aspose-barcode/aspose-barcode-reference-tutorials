@@ -32,10 +32,6 @@ title: Buat kode batang dengan teks – Panduan Lengkap PDF417 Macro
 url: /id/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan barcode dengan teks – Panduan Lengkap Macro PDF417
 
 Pernah bertanya‑tanya **bagaimana cara menghasilkan PDF417** barcode yang juga menyematkan teks khusus? Dalam tutorial ini Anda akan melihat secara tepat bagaimana **menghasilkan barcode dengan teks** menggunakan Aspose.BarCode untuk .NET, dan kami akan membahas setiap pengaturan yang Anda perlukan untuk simbol Macro PDF417. Tanpa basa‑basi, hanya contoh lengkap yang dapat dijalankan yang dapat Anda masukkan ke dalam proyek Anda hari ini.
@@ -236,8 +232,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hoe een barcode‑afbeelding te genereren met Aspose.BarCode in C#
 url: /nl/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te genereren met Aspose.BarCode in C#
 
 Als je een **barcode‑afbeelding wilt genereren** voor een retail‑ of logistiek systeem, leidt deze gids je door een complete, productie‑klare oplossing. Je ziet hoe je een DataBar Expanded‑barcode maakt die voldoet aan de GS1‑normen, hoe je GS1‑validatie in‑ en uitschakelt, en hoe je coderingsfouten op een nette manier afhandelt.
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je de barcode‑hoogte genereert en aanpast voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hoe je DataMatrix‑barcodes genereert met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hoe je een Aztec‑barcode genereert met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

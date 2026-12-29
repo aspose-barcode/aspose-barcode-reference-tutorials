@@ -50,10 +50,6 @@ title: Gerar código de barras Code128 com Aspose.Barcode Python – Guia comple
 url: /pt/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar Código de Barras Code128 com Aspose.Barcode Python – Guia Completo
 
 Já precisou **gerar código de barras Code128** em um projeto Python, mas não sabia como incorporar caracteres não‑ASCII? Você não está sozinho. Muitos desenvolvedores encontram dificuldades ao tentar misturar dados numéricos com texto Unicode—especialmente russo ou chinês—dentro de um único código de barras. A boa notícia? Aspose.Barcode para Python facilita isso, e com o uso correto de *barcode with ECI* você pode manter tudo legível para scanners em todo o mundo.
@@ -316,8 +312,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar imagens de código de barras code128 em Java com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: Criar código de barras CODE_128 com unidade de tamanho](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

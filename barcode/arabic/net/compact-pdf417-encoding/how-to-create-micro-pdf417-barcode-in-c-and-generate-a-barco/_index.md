@@ -33,10 +33,6 @@ title: كيفية إنشاء باركود Micro PDF417 في C# وتوليد صو
 url: /ar/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي micro PDF417 في C# وتوليد صورة للرمز الشريطي
 
 إذا كنت بحاجة إلى **create micro PDF417 barcode** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك وكيفية **create barcode image C#** الملفات التي يمكن استخدامها في التقارير أو الملصقات أو التطبيقات المحمولة. سترى مثالًا كاملًا جاهزًا للتنفيذ، وتفهم لماذا كل إعداد مهم، وتتعلم كيفية تعديل الشيفرة لتلبية متطلبات مختلفة.
@@ -220,8 +216,3 @@ foreach (var product in productList)
 - [كيفية إنشاء رمز شريطي micro PDF417 وتحويله إلى PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [إنشاء PNG للرمز الشريطي في C# – دليل كامل لـ GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [كيفية إنشاء رمز شريطي micro PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

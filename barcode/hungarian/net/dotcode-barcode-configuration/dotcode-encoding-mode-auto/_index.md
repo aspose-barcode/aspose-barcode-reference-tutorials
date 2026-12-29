@@ -56,10 +56,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode vonalkód .NET (Auto mód) létrehozása az Aspose.BarCode segítségével
 
 A .NET környezetben a vonalkód generálásakor az Aspose.BarCode for .NET egy sokoldalú és erőteljes eszköz, amely lehetővé teszi, hogy **create dotcode barcode .net** gyorsan és megbízhatóan. Akár tapasztalt fejlesztő vagy, akár most kezded, ez a bemutató lépésről lépésre végigvezet az Auto kódolási módon, így könnyedén generálhatsz magas minőségű DotCode szimbólumokat.
@@ -175,15 +171,9 @@ A mélyebb testreszabáshoz – például ember által olvasható szöveg hozzá
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Kapcsolódó bemutatók
 
 - [DotCode képarány testreszabása az Aspose.BarCode for .NET segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DotCode olvasó inicializálása az Aspose.BarCode for .NET segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

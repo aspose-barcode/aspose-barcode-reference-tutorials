@@ -60,10 +60,6 @@ title: 如何在 C# 中创建条形码图像并调整其宽高比
 url: /zh/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建条形码图像并调整其宽高比
 
 如果您需要以编程方式**创建条形码图像**，本指南提供了一个完整、可直接运行的解决方案。您将看到如何**调整宽高比**以适用于 DataBar 堆叠全方向条码，这在零售和物流应用中经常出现的需求。
@@ -205,8 +201,3 @@ foreach (var gtin in gtins)
 - [如何在 C# 中使用 Aspose.Barcode 创建堆叠式 DataBar 条码](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [如何使用 Aspose.BarCode for .NET 调整条码大小 – Codablock F 宽高比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

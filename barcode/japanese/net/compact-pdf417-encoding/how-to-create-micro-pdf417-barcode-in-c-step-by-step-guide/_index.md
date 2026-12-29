@@ -44,10 +44,6 @@ title: C#でマイクロPDF417バーコードを作成する方法 – ステッ
 url: /ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でマイクロ PDF417 バーコードを作成する方法 – ステップバイステップガイド
 
 チケットシステム、在庫ラベル、モバイルスキャン用に **マイクロ PDF417 バーコードを作成** する必要がある場合、本チュートリアルで手順をすべて解説します。バーコード PNG を生成する完全な C# プログラムを確認し、バーコードのサイズ設定方法や各構成オプションの意味を理解できます。
@@ -204,8 +200,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

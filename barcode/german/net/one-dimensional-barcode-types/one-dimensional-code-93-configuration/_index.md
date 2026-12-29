@@ -17,10 +17,6 @@ Check for any "RTL formatting" note; not needed.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Bild generieren – Eindimensionaler Code 93 mit Aspose.BarCode
 
 ## Einführung
@@ -137,10 +133,3 @@ A: Ein Community‑Forum für Support und Diskussionen finden Sie unter [Aspose.
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.BarCode 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

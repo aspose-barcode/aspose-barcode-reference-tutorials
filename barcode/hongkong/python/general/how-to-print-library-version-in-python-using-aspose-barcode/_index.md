@@ -49,10 +49,6 @@ title: 如何在 Python 中使用 Aspose.Barcode 列印函式庫版本
 url: /zh-hant/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.Barcode 列印函式庫版本
 
 如果您需要 **列印函式庫版本 python** 以取得 Aspose.Barcode 套件的版本資訊，本教學將一步步示範。您將看到一段簡短的腳本，不僅能列印產品名稱，還能 **取得主要與次要版本** 編號，並 **擷取產品版本** 資訊於一次呼叫完成。
@@ -230,8 +226,3 @@ python show_version.py
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

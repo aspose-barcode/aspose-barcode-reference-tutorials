@@ -45,10 +45,6 @@ title: Aspose.BarCode를 사용하여 C#에서 우편 바코드 생성하는 방
 url: /ko/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.BarCode를 사용한 우편 바코드 생성 방법
 
 메일링 애플리케이션을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 Aspose.BarCode 라이브러리를 사용하여 바코드를 생성하는 방법을 정확히 보여줍니다. 자동으로 높이가 계산되는 Planet 바코드와 명시적인 바 높이를 가진 RM4SCC 바코드를 모두 생성하는 완전하고 실행 가능한 예제를 확인할 수 있습니다.
@@ -201,8 +197,3 @@ class Program
 - [Aspose.BarCode를 사용한 보조 공간 맞춤 바코드 이미지 생성 방법](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Aspose.BarCode를 사용한 바코드 생성 – Code 39 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

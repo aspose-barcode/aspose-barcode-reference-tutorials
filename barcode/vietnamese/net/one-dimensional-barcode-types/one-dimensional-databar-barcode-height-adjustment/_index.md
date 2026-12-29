@@ -11,10 +11,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Điều Chỉnh Chiều Cao Mã Vạch cho One-Dimensional Databar
 
 Trong thế giới dán nhãn tự động, **cách điều chỉnh kích thước mã vạch** có thể tạo ra sự khác biệt giữa một lần quét thành công và một lần quét thất bại. Với Aspose.BarCode cho .NET, bạn có được kiểm soát pixel‑perfect đối với mọi yếu tố, bao gồm cả chiều cao các thanh. Hướng dẫn này sẽ dẫn bạn qua các bước chính xác để thay đổi chiều cao mã vạch (theo pixel) cho One‑Dimensional Databar, để bạn có thể tùy chỉnh đầu ra phù hợp với bao bì, in ấn hoặc yêu cầu giao diện người dùng. Hãy bắt đầu!
@@ -131,10 +127,3 @@ Hãy thoải mái thử nghiệm với các chiều cao khác nhau, kết hợp 
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

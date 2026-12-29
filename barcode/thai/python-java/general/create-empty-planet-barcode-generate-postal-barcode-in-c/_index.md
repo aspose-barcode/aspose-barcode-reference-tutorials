@@ -33,10 +33,6 @@ title: สร้างบาร์โค้ดดาวเคราะห์ว�
 url: /th/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Planet barcode แบบว่าง, สร้าง Postal barcode ด้วย C#
 
 หากคุณต้องการ **สร้าง Planet barcode แบบว่าง** สำหรับระบบไปรษณีย์ คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.BarCode for .NET คุณยังจะได้เรียนรู้ **วิธีสร้างภาพ Postal barcode** เช่น Planet และ RM4SCC ปรับความกว้างของบาร์, และควบคุมตัวเลือก filled‑bars
@@ -136,8 +132,3 @@ RM4SCC เป็น barcode ของ USPS รุ่นใหม่ที่เ�
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

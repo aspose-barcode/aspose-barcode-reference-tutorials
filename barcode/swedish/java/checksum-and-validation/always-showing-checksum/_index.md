@@ -33,10 +33,6 @@ url: /sv/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodskontrollsumma i Java med Aspose.BarCode
 
 ## Introduktion
@@ -150,14 +146,8 @@ A: Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary
 **Testad med:** Aspose.BarCode for Java latest version  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa code128 streckkod java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Hur man skapar codabar streckkodsbild med kontrollsumma i Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Hur man skapar PDF Java-dokument med en streckkod med Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

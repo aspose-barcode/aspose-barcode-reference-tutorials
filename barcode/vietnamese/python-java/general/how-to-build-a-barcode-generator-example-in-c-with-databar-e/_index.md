@@ -31,10 +31,6 @@ title: Cách xây dựng ví dụ trình tạo mã vạch trong C# với DataBar
 url: /vi/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ tạo mã vạch – tạo mã DataBar Expanded Stacked trong C#
 
 Nếu bạn cần một **barcode generator example** hoạt động trong dự án .NET, hướng dẫn này sẽ cho bạn thấy cách tạo mã vạch C# bằng thư viện Aspose.BarCode. Bạn sẽ thấy cách cấu hình một mã DataBar Expanded Stacked cho cả bố cục dựa trên cột và bố cục dựa trên hàng, và bạn sẽ có mã sẵn chạy để tạo ra các hình PNG.
@@ -222,8 +218,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Ví dụ tạo mã vạch trong C# – Đặt cột, hàng & Xuất ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Tạo mã Databar Aspose.BarCode bằng .NET API – Cấu hình hàng & cột](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Ví dụ tạo mã vạch trong C# – Đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

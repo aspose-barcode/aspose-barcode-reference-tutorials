@@ -67,10 +67,6 @@ url: /el/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode java – Δημιουργία Barcode Australia Post σε Java
 
 ## Εισαγωγή
@@ -195,11 +191,3 @@ generator.save(dataDir + "australiaPostBarcode.png");
 - [Πώς να Δημιουργήσετε Barcode Java – Οδηγός Πλήρους Διαμόρφωσης](/barcode/java/barcode-configuration/)
 - [Πώς να Δημιουργήσετε Εικόνα Barcode σε Java με Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Δημιουργία Barcode Java – Ορισμός Ανάλυσης Εικόνας με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

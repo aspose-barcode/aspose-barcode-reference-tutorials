@@ -34,10 +34,6 @@ title: Hur man ställer in streckkodshöjd, genererar DataBar‑streckkod i C#
 url: /sv/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in streckkodshöjd, generera DataBar-streckkod i C#
 
 Om du behöver **how to set barcode** dimensioner programatiskt, visar den här guiden de exakta stegen. Du kommer att lära dig hur du genererar en DataBar Omni‑directional streckkod, justerar dess höjd och sparar båda versionerna som PNG‑filer.
@@ -200,8 +196,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

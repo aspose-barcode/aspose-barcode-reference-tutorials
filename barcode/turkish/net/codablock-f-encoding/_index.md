@@ -63,10 +63,6 @@ url: /tr/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 2D Barkod ASP.NET'i Codablock F Kodlamasıyla Nasıl Oluşturulur
 
 Bu öğreticide **create 2d barcode aspnet** projeleri oluşturacaksınız – yüksek yoğunluklu veri için ideal, kompakt yığılmış lineer bir format olan Codablock F. En‑boy oranını ayarlamayı, satır ve sütunları yapılandırmayı ve barkodu herhangi bir .NET UI'ına yerleştirebileceğiniz bir görüntü olarak render etmeyi adım adım göstereceğiz. Sonunda ASP.NET Core, MVC veya WebForms uygulamalarına ekleyebileceğiniz üretim‑hazır bir kod parçacığına sahip olacaksınız.
@@ -143,14 +139,8 @@ Aspose.BarCode for .NET içinde Codablock F satır ve sütunlarını nasıl ya
 **Test Edilen:** Aspose.BarCode for .NET 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Barkodu Özelleştirme - Aspose.BarCode for .NET ile Codablock F En‑boy Oranı](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Barkod görüntüsü oluşturma c# – Codablock F Satır ve Sütunlarını Yapılandırma](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Aspose.BarCode for .NET'in Kapsamlı Öğreticileri ve Örnekleri](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

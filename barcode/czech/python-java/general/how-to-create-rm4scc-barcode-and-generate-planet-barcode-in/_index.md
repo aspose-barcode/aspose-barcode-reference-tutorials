@@ -35,10 +35,6 @@ title: Jak vytvořit čárový kód RM4SCC a vygenerovat planetární čárový 
 url: /cs/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód RM4SCC a vygenerovat planet čárový kód v C#
 
 Pokud potřebujete **vytvořit čárový kód RM4SCC** pro poštovní aplikace, tento návod vám ukáže přesné kroky. Také se naučíte, jak **vygenerovat planet čárový kód** s automatickou i pevnou výškou, takže stejný kód funguje pro jakoukoli poštovní symbologii.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

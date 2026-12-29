@@ -38,10 +38,6 @@ title: Format obrazu kodu kreskowego w C# – Kompletny przewodnik po eksportowa
 url: /pl/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format obrazu kodu kreskowego w C# – Kompletny przewodnik po eksportowaniu kodów kreskowych
 
 Zastanawiałeś się kiedyś, dlaczego niektóre obrazy kodów kreskowych wyglądają na rozmyte, a inne są ostrym jak brzytwa? **barcode image format** jest ukrytym dźwignią, która decyduje, czy Twój skaner odczyta kod za pierwszym razem, czy zgłosi błąd. W tym tutorialu odpowiemy na **how to export barcode** pliki z C# i damy Ci pełną kontrolę nad **custom barcode dimensions**, szczególnie **barcode pixel height**, które wielu programistów pomija.
@@ -218,8 +214,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Tworzenie obrazu kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Tworzenie obrazu kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

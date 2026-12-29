@@ -33,10 +33,6 @@ title: Jak vygenerovat čárový kód PDF417 v C# a nastavit jeho velikost
 url: /cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PDF417 čárový kód v C# a nastavit velikost čárového kódu
 
 Pokud potřebujete **generovat PDF417 čárový kód** v .NET aplikaci, tento průvodce vás provede celým procesem. Uvidíte přesně **jak generovat PDF417** s Aspose.BarCode, upravit **nastavení velikosti čárového kódu** a vytvořit kompaktní PNG, který lze vložit do reportů nebo mobilních aplikací.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárový kód – Kompaktní kódování PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Průvodce krok za krokem](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

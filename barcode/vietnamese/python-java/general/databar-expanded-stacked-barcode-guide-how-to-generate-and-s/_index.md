@@ -70,10 +70,6 @@ title: Hướng dẫn mã vạch Databar Expanded Stacked – cách tạo và đ
 url: /vi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao để tạo một mã vạch **databar expanded stacked** mà không phải lục lọi qua vô số tài liệu API? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống thanh toán bán lẻ hay máy in nhãn logistics, việc nắm vững loại mã vạch này có thể tiết kiệm cho bạn hàng giờ thử‑và‑sai.
@@ -294,8 +290,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

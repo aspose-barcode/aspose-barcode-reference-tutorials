@@ -29,10 +29,6 @@ title: Pythonで郵便バーコードを作成する – ステップバイス�
 url: /ja/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで郵便バーコードを作成する – ステップバイステップガイド
 
 メールアプリケーション向けに **create postal barcode** が必要な場合、本ガイドでは Python を使って正確に作成する方法を示します。シンプルな文字列を RM4SCC シンボロジーを使用した高品質 PNG 画像に変換する、簡潔で実行可能なサンプルをご覧いただけます。  
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /ar/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين قابلية قراءة الباركود بأبعاد مخصصة في Java
 
 ## مقدمة
@@ -240,10 +236,3 @@ weight: 29
 - [ضبط دقة صورة الباركود](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [تعيين وحدة حجم صورة الباركود](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [تكوين حجم مخصص للباركود](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

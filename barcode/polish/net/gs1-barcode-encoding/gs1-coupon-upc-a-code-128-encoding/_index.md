@@ -70,10 +70,6 @@ url: /pl/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kodowanie GS1 Coupon UPC-A Code 128
 
 ## Wprowadzenie
@@ -229,11 +225,3 @@ A: Ustaw `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` i dost
 - [Generuj kod Aztec z kodowaniem tekstu przy użyciu Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode for .NET – przewodnik krok po kroku](/barcode/net/datamatrix-barcode-configuration/)
 - [Generuj jednowymiarowe kody Databar 2D przy użyciu Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

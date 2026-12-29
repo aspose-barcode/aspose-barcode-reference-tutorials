@@ -54,10 +54,6 @@ title: C# 바코드 생성기 예제 – 열, 행 설정 및 이미지 내보내
 url: /ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 바코드 생성기 예제 – 전체 안내
 
 C#에서 **barcode generator example**을 만들어 컬럼과 행을 조정하고 결과를 이미지로 내보내는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 맞춤 레이아웃 옵션으로 DataBar Expanded Stacked 바코드를 빠르게 생성해야 할 때 난관에 봉착합니다. 이 튜토리얼에서는 그 문제를 단계별로 해결하면서 **컬럼 설정 방법**, **행 설정 방법**, 그리고 최종적으로 **barcode image** 파일을 **내보내는 방법**을 깔끔하고 프로덕션 수준의 코드로 보여드립니다.
@@ -269,7 +265,6 @@ C# 바코드 이미지 생성에 대한 질문이 있거나 특정 라벨 프린
 
 ---
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -277,8 +272,3 @@ C# 바코드 이미지 생성에 대한 질문이 있거나 특정 라벨 프린
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

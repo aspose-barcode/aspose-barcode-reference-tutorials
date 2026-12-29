@@ -34,10 +34,6 @@ title: Hướng dẫn tạo mã vạch – tạo mã vạch Planet PNG
 url: /vi/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo mã vạch – tạo mã vạch Planet PNG
 
 Nếu bạn đang tìm kiếm một **barcode generator tutorial**, hướng dẫn này sẽ cho bạn thấy cách tạo mã vạch Planet (POSTNET), thay đổi kích thước mã vạch và lưu nó dưới dạng ảnh PNG bằng Python. Dù bạn cần mã vạch cho nhãn thư gửi hay theo dõi tồn kho, bạn sẽ có một ví dụ hoàn chỉnh, có thể chạy ngay trong vài bước.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hướng dẫn tạo mã vạch đầy đủ để tạo mã vạch Planet trong Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

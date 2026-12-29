@@ -14,10 +14,6 @@ url: /cs/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obarvit obrázky čárových kódů v Javě pomocí Aspose.BarCode
 
 ## Úvod
@@ -161,10 +157,3 @@ Po provedení výše uvedených kroků máte nyní pevný základ pro **jak obar
 **Poslední aktualizace:** 2026-04-12  
 **Testováno s:** Aspose.BarCode 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

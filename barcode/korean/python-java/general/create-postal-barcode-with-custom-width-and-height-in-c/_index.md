@@ -32,10 +32,6 @@ title: C#에서 사용자 지정 너비와 높이로 우편 바코드 만들기
 url: /ko/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 너비와 높이로 우편 바코드 생성
 
 C#에서 **우편 바코드** 이미지를 생성해야 할 경우, 이 가이드는 Planet 및 RM4SCC 바코드를 정확한 크기로 만드는 방법을 보여줍니다. 처음 두 문장을 읽고 나면 **set width**와 **change barcode height**에 대한 정확한 API 호출 방법을 알게 되어, 우편 서비스 사양에 맞는 스캔 가능한 바코드를 만들 수 있습니다.
@@ -199,8 +195,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

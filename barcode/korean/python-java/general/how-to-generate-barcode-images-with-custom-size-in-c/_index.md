@@ -31,10 +31,6 @@ title: C#에서 사용자 지정 크기의 바코드 이미지를 생성하는 �
 url: /ko/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 크기로 바코드 이미지 생성하기
 
 우편 자동화, 재고 추적 또는 이벤트 티켓용 **how to generate barcode**가 필요하다면, 이 가이드는 C#에서 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 또한 **how to change barcode size**와 **export barcode image** 파일을 IDE를 떠나지 않고 PNG 형식으로 내보내는 방법도 배울 수 있습니다.
@@ -188,8 +184,3 @@ PNG로 내보내는 것이 가장 일반적인 선택이며, 선명한 가장자
 - [Aspose.BarCode for .NET을 사용한 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET을 사용한 사용자 정의 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET을 사용한 일차원 Databar 바코드 높이 생성 및 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

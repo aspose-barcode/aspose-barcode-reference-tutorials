@@ -50,10 +50,6 @@ title: Aspose.BarCode를 사용하여 ASP.NET에서 GS1 바코드 생성 방법
 url: /ko/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET에서 Aspose.BarCode를 사용하여 GS1 바코드 생성 방법
 
 ASP.NET 애플리케이션에서 **how to create GS1 barcode**가 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 문자열에서 바코드를 생성하고, 시각적 모양을 구성하며, 결과를 PNG 이미지로 저장하는 방법을 확인할 수 있습니다.
@@ -234,8 +230,3 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 - [Aspose.BarCode를 사용하여 GS1 코드 128 바코드 생성 방법](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [.NET용 Aspose.BarCode를 사용하여 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [.NET용 ITF-14 바코드 생성 – 포괄적인 Aspose.BarCode 튜토리얼](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

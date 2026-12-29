@@ -46,10 +46,6 @@ title: How to create micro PDF417 barcode in C# – step‑by‑step guide
 url: /net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create micro PDF417 barcode in C# – step‑by‑step guide
 
 If you need to **create micro PDF417 barcode** for a ticketing system, inventory label, or mobile scan, this tutorial shows you exactly how. You’ll see the complete C# program that generates a barcode PNG, learn how to set barcode dimensions, and understand each configuration option.
@@ -199,17 +195,10 @@ Next, explore related topics such as **creating QR codes with Aspose.BarCode**, 
 
 Feel free to experiment with different data strings, column counts, and X‑dimension values to suit your specific scanning environment. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

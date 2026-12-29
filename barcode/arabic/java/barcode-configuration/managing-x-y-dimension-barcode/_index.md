@@ -66,10 +66,6 @@ url: /ar/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تخصيص أبعاد الباركود في Java باستخدام Aspose
 
 عندما تحتاج إلى **إنشاء باركود باستخدام Aspose** للملصقات أو التذاكر أو بطاقات المخزون، فإن التحكم في الحجم الدقيق لكل شريط أمر أساسي. في هذا الدرس ستتعلم **كيفية تخصيص أبعاد الباركود** — كل من البُعد X (عرض الشريط الضيق) والبُعد Y (ارتفاع الشريط الكلي) — باستخدام Aspose.BarCode Java API. في النهاية ستتمكن من **تخصيص الباركود**، **إنشاء صورة باركود java**، وبثقة **إنشاء باركود باستخدام Aspose** لأي مشروع Java.
@@ -204,10 +200,3 @@ public static void setYDimension() throws IOException {
 - [حجم باركود مخصص Java - تكوين أبعاد دقيقة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [كيفية إنشاء ملصقات باركود صغيرة في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [ضبط هوامش الباركود Java – تعديل تباعد صورة الباركود باستخدام Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

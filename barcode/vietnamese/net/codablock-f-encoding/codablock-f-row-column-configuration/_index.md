@@ -51,10 +51,6 @@ url: /vi/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Codablock F Hàng & Cột trong Aspose.BarCode cho .NET
 
 Trong hướng dẫn từng bước này, bạn sẽ **create barcode image c#** bằng cách cấu hình hàng và cột Codablock F với Aspose.BarCode cho .NET. Codablock F là một mã vạch 2D mật độ cao được sử dụng rộng rãi cho các ứng dụng **generate shipping label barcode** như theo dõi bưu kiện, quản lý kho, và tài liệu vận tải. Chúng tôi sẽ đi qua từng ví dụ, giải thích lý do mỗi thiết lập quan trọng, và chỉ cho bạn cách khớp kích thước mã vạch với thông số nhãn của bạn.
@@ -192,15 +188,8 @@ Aspose.BarCode cho .NET giúp bạn **create barcode image c#** một cách dễ
 **Kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

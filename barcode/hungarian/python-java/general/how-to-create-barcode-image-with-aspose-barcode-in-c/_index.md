@@ -57,10 +57,6 @@ title: Hogyan készítsünk vonalkód képet az Aspose.Barcode segítségével C
 url: /hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével C#-ban
 
 Ha .NET alkalmazásban **vonalkód képet létrehozni** kell, az Aspose.Barcode egyszerűvé teszi. Ez az útmutató bemutatja, hogyan **vonalkód PNG-t generálni**, testre szabja a vonalkód méreteit, és helyesen **vonalkód mentése** fájlokat a lemezre.
@@ -265,8 +261,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan generáljunk vonalkód képet kiegészítő térköz testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C# में पोस्टल बारकोड इमेज बना
 url: /hi/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको C# में **पोस्टल बारकोड इमेज** बनानी है, तो यह गाइड आपको बिल्कुल बताता है कैसे। हम कवर करेंगे **पोस्टल बारकोड कैसे जेनरेट करें**, **बारकोड के आयाम कैसे सेट करें**, और सामान्य पोस्टल मानकों के लिए **प्लैनेट बारकोड कैसे जेनरेट करें**।
@@ -198,8 +194,3 @@ Barcodes/
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

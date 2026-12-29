@@ -33,10 +33,6 @@ title: C#에서 바코드 생성기 예제 만드는 방법
 url: /ko/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성기 예제 – 완전 프로그래밍 가이드
 
 .NET 프로젝트에 **바코드 생성기 예제**가 필요하다면, 이 가이드는 C#을 사용해 DataBar Omni‑Directional 바코드를 생성, 구성 및 저장하는 방법을 정확히 보여줍니다. 높이 변경, 바코드 차원 조정, 고품질 PNG 이미지 출력 방법을 배울 수 있으며, 모든 과정을 하나의 실행 가능한 콘솔 애플리케이션에서 수행합니다.
@@ -268,8 +264,3 @@ namespace BarcodeDemo
 - [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 생성 및 조정 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

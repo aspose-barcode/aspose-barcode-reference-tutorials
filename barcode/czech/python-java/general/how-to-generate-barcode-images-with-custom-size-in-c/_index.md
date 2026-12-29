@@ -32,10 +32,6 @@ title: Jak generovat obrázky čárových kódů s vlastní velikostí v C#
 url: /cs/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat obrázky čárových kódů s vlastní velikostí v C#
 
 Pokud potřebujete **jak generovat čárový kód** pro poštovní automatizaci, sledování zásob nebo vstupenky na akce, tento průvodce vám představí kompletní, připravené řešení v C#. Také se naučíte **jak změnit velikost čárového kódu** a **exportovat obrázek čárového kódu** ve formátu PNG, aniž byste opustili své IDE.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

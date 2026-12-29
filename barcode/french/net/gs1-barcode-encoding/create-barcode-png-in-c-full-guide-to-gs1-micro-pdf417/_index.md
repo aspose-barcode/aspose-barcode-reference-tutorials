@@ -63,10 +63,6 @@ title: Créer un PNG de code‑barres en C# – guide complet du GS1 Micro PDF41
 url: /fr/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG de code-barres en C# – guide complet du GS1 Micro PDF417
 
 Si vous devez **créer un PNG de code-barres** dans une application .NET, ce guide vous montre exactement comment procéder. Vous apprendrez à générer un code-barres PDF417 en C# et à voir les modèles d'**utilisation du générateur de code-barres** qui fonctionnent en production.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Comment enregistrer un PNG en utilisant DataMatrix C40 avec Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Comment générer un code-barres – Configuration Code 39 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

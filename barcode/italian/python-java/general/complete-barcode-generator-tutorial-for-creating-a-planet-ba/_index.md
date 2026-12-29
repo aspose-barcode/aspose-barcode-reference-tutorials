@@ -57,10 +57,6 @@ title: Tutorial completo di generatore di codici a barre per creare un codice a 
 url: /it/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial completo per generare barcode e creare un Planet barcode in Python
 
 Se ti serve un **tutorial per generare barcode** che ti guidi nella creazione di un Planet barcode, questa guida fornisce una soluzione pronta all'uso. Imparerai a creare un Planet barcode, impostare la larghezza delle barre, configurare le barre vuote e salvare il risultato come immagine PNG—tutto in pochi passaggi concisi.
@@ -191,17 +187,10 @@ Queste estensioni ti permettono di costruire un motore di creazione barcode comp
 
 Seguendo questo **tutorial per generare barcode**, ora sai come **creare planet barcode** con barre vuote e come **generare planet barcode** adatti ai flussi di lavoro postali. Sperimenta con i parametri, incorpora il generatore nelle tue applicazioni e ottieni risultati affidabili ogni volta.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

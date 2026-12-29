@@ -48,10 +48,6 @@ title: Comment créer un code‑barres micro PDF417 en C# – guide étape par �
 url: /fr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code-barres micro PDF417 en C# – guide étape par étape
 
 Si vous devez **créer un code-barres micro PDF417** pour un système de billetterie, une étiquette d'inventaire ou une numérisation mobile, ce tutoriel vous montre exactement comment faire. Vous verrez le programme complet en C# qui génère un PNG de code-barres, apprendrez à définir les dimensions du code-barres et comprendrez chaque option de configuration.
@@ -208,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Comment générer un code‑barres PDF417 – Encodage PDF417 compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Comment créer un code‑barres Aztec avec Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

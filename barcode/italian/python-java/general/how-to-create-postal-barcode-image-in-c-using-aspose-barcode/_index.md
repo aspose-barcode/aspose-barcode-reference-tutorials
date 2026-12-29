@@ -65,10 +65,6 @@ title: Come creare un'immagine di codice a barre postale in C# utilizzando Aspos
 url: /it/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un'immagine di codice a barre postale in C# usando Aspose.BarCode
 
 Se hai bisogno di **creare un'immagine di codice a barre postale** in C#, Aspose.BarCode fornisce un'API pulita che gestisce il lavoro pesante. Che tu stia costruendo un sistema di etichette di spedizione o un servizio di verifica degli indirizzi, questa guida ti mostra esattamente come generare codici a barre Planet e RM4SCC, passare da barre riempite a barre vuote e esportare il risultato come file PNG.
@@ -256,8 +252,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea immagine di codice a barre postale in C# – Guida completa passo‑passo](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Genera codice a barre postale in C# – Guida completa con codice a barre Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Come generare un codice a barre postale in C# con Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

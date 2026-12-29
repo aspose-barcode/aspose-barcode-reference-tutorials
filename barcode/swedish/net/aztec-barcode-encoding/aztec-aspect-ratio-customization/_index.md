@@ -57,10 +57,6 @@ url: /sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET
 
 I den här handledningen lär du dig hur du **genererar Aztec‑streckkod** bilder och finjusterar deras bildförhållande för att matcha designkraven i din .NET‑applikation. Oavsett om du behöver en perfekt fyrkantig streckkod för ett namnbricka eller en bredare layout för en mobilbiljett, gör Aspose.BarCode för .NET processen enkel, pålitlig och snabb.
@@ -206,15 +202,8 @@ A: Aspose.BarCode har fullt stöd för Unicode. Exemplet `"Åspóse.Barcóde©"`
 **Testad med:** Aspose.BarCode 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Aztec‑kodtextkodning med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hur man skapar Aztec‑streckkod med felkorrigering i .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Behärska Aztec‑symbolläge med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

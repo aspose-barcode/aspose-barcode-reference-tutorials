@@ -32,10 +32,6 @@ title: Cách xây dựng ví dụ trình tạo mã vạch bằng C# với ký hi
 url: /vi/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ tạo mã vạch trong C# – tạo mã Planet và tạo ảnh mã vạch
 
 Nếu bạn cần một **ví dụ tạo mã vạch** trong C#, hướng dẫn này sẽ cho bạn thấy cách tạo mã Planet và tạo ảnh mã vạch c# chỉ trong vài dòng code. Bạn sẽ thấy một giải pháp hoàn chỉnh, sẵn sàng chạy mà có thể đưa vào bất kỳ dự án .NET nào.
@@ -211,8 +207,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

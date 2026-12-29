@@ -29,10 +29,6 @@ title: Aspose.BarCodeでPDF417バーコードを作成する – ステップバ
 url: /ja/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode で PDF417 バーコードを作成する – ステップバイステップ ガイド
 
 .NET アプリケーションで **PDF417 バーコードを作成** する必要がある場合、このガイドでは Aspose.BarCode を使用して PDF417 バーコードを生成する方法を示します。完全に実行可能なサンプルを確認し、各設定が重要な理由を理解し、さまざまなシナリオに合わせてコードを適応させる方法を学びます。
@@ -219,8 +215,3 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 - [バーコード作成方法 – コンパクト PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 バーコード生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [Java で Aspose.BarCode を使用して PDF からバーコードを読み取る方法](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

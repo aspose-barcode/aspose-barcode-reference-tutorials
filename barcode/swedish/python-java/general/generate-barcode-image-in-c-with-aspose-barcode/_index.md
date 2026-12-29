@@ -50,10 +50,6 @@ title: Generera streckkodbild i C# med Aspose.BarCode
 url: /sv/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkodbild i C# med Aspose.BarCode
 
 Om du behöver **generera streckkodbild** programatiskt visar den här guiden exakt hur. Oavsett om du bygger ett detaljhandelslagerhanteringssystem eller en logistikspårningsportal, kommer du att se hela arbetsflödet för att skapa en Databar Omnidirectional streckkod, justera dess dimensioner och spara resultatet som en PNG‑fil.
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera streckkodbild – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

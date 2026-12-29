@@ -13,10 +13,6 @@ url: /ko/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 바코드 이미지 생성
 
 ## 소개
@@ -148,10 +144,3 @@ A: 지원 포럼은 [here](https://forum.aspose.com/c/barcode/13)에서 방문�
 **마지막 업데이트:** 2026-05-04  
 **테스트 환경:** Aspose.BarCode for Java 24.10  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

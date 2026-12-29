@@ -13,10 +13,6 @@ url: /ko/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 이미지에 테두리 추가하는 방법
 
 ## 소개
@@ -89,10 +85,3 @@ A: Aspose.BarCode는 회전된 정적 이미지를 생성할 수 있지만, 애�
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

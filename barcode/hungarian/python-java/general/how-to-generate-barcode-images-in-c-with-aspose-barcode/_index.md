@@ -51,10 +51,6 @@ title: Hogyan generáljunk vonalkód képeket C#-ban az Aspose.BarCode segítsé
 url: /hu/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képeket C#-ban az Aspose.BarCode használatával
 
 Ha **hogyan generáljunk vonalkódot** képeket szeretne egy karakterláncból .NET alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan generálhat standard Planet és RM4SCC vonalkódokat, hogyan állíthatja be a vonalak szélességét az olvashatóság érdekében, és hogyan **üres vonalkódot hozhat létre** olyan változatokban, ahol a vonalak nincsenek kitöltve. A kód a legújabb Aspose.BarCode for .NET (v.24.10) verzióval működik, és .NET 6 vagy újabb verzión fut.
@@ -292,8 +288,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre postai vonalkód képet C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Hogyan generáljunk postai vonalkódot C#-ban egyedi méretekkel](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Hogyan generáljunk vonalkód képet az Aspose.BarCode segítségével C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

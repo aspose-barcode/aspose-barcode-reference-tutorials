@@ -52,10 +52,6 @@ title: C#에서 특수 문자를 포함한 바코드 생성 방법
 url: /ko/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 특수 문자를 포함한 바코드 생성 방법
 
 C#에서 특수 문자를 포함한 바코드를 생성해야 할 때, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. **Å**와 같은 악센트 문자나 **©**와 같은 기호를 인코딩하든, 아래 단계들을 따라하면 입력한 그대로 모든 문자를 보존하는 MacroPdf417 바코드를 만들 수 있습니다.
@@ -227,8 +223,3 @@ namespace BarcodeSpecialCharsDemo
 - [특수 문자를 포함한 바코드 – PDF417 생성 완전 가이드](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Aspose.BarCode를 사용해 C#에서 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Aspose와 함께 C#에서 PDF417 바코드 이미지 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

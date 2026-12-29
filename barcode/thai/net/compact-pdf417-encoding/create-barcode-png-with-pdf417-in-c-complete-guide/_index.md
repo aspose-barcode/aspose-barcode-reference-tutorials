@@ -34,10 +34,6 @@ title: สร้างบาร์โค้ด PNG ด้วย PDF417 ใน C#
 url: /th/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PNG ของบาร์โค้ดด้วย PDF417 ใน C# – คู่มือครบถ้วน
 
 หากคุณต้องการ **สร้างไฟล์ PNG ของบาร์โค้ด** จากโค้ด C# คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมด เราจะอธิบายการสร้างบาร์โค้ด PDF417, การเปลี่ยนแถว, และการกำหนดค่าพารามิเตอร์สำคัญทั้งหมดก่อนบันทึกผลลัพธ์เป็นภาพ PNG
@@ -228,8 +224,3 @@ PNG ยังคงเป็นตัวเลือกที่ดีที่�
 - [วิธีสร้างบาร์โค้ด PDF417 และส่งออกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [วิธีสร้างไฟล์ PNG ของบาร์โค้ดด้วยอัตราส่วนภาพที่กำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

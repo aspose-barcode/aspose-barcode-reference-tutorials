@@ -53,10 +53,6 @@ url: /ru/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код java с использованием Aspose.BarCode API
 
 В этом полном руководстве вы узнаете, как генерировать штрих‑код java с помощью Aspose.BarCode, самой функциональной java‑библиотеки для штрих‑кодов на рынке. Независимо от того, создаёте ли вы настольный принтер этикеток, веб‑ориентированную систему учёта запасов или автоматизированный конвейер пакетной обработки, приведённые ниже шаги предоставят вам полный контроль над выбором символьных наборов, визуальными размерами и расширенными опциями, такими как patch‑коды. К концу руководства вы сможете создавать высококачественные штрих‑коды, соответствующие отраслевым спецификациям, и масштабировать их использование.
@@ -165,11 +161,3 @@ Learn how to configure wide‑narrow ratio in Java barcodes using Aspose.BarCode
 - [Как создать штрих‑код code128 в Java и установить высоту штриха](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Создать штрих‑код с Aspose — установить размеры X и Y в Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Как сгенерировать изображение штрих‑кода в Java с помощью Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

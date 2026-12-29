@@ -68,10 +68,6 @@ title: C# में PDF417 बारकोड बनाएं – बारक�
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड बनाएं – बारकोड जेनरेटर गाइड
 
 क्या आपको कभी C# एप्लिकेशन में **PDF417 बारकोड बनाना** पड़ा है लेकिन शुरू करने के बारे में अनिश्चित रहे हैं? आप अकेले नहीं हैं—कई डेवलपर्स पहली बार दो‑आयामी बारकोड्स को संभालते समय इसी समस्या का सामना करते हैं। अच्छी खबर? बिल्ट‑इन **C# PDF417 बारकोड जेनरेटर** के साथ आप कुछ ही लाइनों में पूरी तरह से फीचर वाला बारकोड बना सकते हैं।
@@ -254,8 +250,3 @@ class Program
 - [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [बारकोड इमेज c# – Codablock F पंक्तियों और कॉलम्स को कॉन्फ़िगर करें](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

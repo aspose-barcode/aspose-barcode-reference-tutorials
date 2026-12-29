@@ -14,10 +14,6 @@ url: /id/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mewarnai Gambar Barcode di Java dengan Aspose.BarCode
 
 ## Pendahuluan
@@ -161,10 +157,3 @@ Dengan mengikuti langkah-langkah di atas, Anda kini memiliki dasar yang kuat unt
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.BarCode 24.11 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

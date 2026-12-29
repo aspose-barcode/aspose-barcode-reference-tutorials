@@ -34,10 +34,6 @@ title: Vytvořte obrázky poštovních čárových kódů a nastavte výšku č�
 url: /cs/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte obrázky poštovních čárových kódů a nastavte výšku čárového kódu v C#
 
 Pokud potřebujete **vytvořit obrázky poštovních čárových kódů** pro poštovní aplikace, tento průvodce vám ukáže kompletní, připravené řešení k okamžitému spuštění. Uvidíte **příklad generátoru čárových kódů v C#**, který vytváří jak kódy Planet, tak RM4SCC, a naučíte se **změnit výšku čárového kódu** přímo v kódu.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net generátor čárových kódů – změna výšky čárového kódu](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Vytvořte čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

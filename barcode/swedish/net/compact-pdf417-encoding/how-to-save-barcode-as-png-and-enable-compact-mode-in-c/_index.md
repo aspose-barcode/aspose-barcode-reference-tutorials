@@ -59,10 +59,6 @@ title: Hur man sparar streckkod som PNG och aktiverar kompakt läge i C#
 url: /sv/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkod som PNG och aktiverar kompakt läge i C#
 
 Om du behöver **how to save barcode** i ett format som kan användas på webben eller i tryck, visar den här guiden de exakta stegen. Du kommer också att lära dig hur du **enable compact mode**, **adjust columns**, och **generate PDF417 barcode** med Aspose.BarCode-biblioteket för .NET.
@@ -224,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar streckkod och genererar PDF417 med Aspose i C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Hur man skapar PDF417‑streckkod i C# med kompakt läge](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Hur man skapar PDF417‑streckkod och sparar den som PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

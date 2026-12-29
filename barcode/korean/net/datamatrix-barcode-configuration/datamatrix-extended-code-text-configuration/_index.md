@@ -71,10 +71,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용하여 .NET에서 DataMatrix 코드 텍스트 생성하는 방법
 
 현대 .NET 애플리케이션에 바코드를 통합하는 것은 이제 틈새 작업이 아니라 재고, 물류 및 모바일 스캔 솔루션에 필수적인 요구 사항입니다. 이 가이드에서는 **Aspose.BarCode 사용 방법**을 배워 DataMatrix 바코드를 확장 코드 텍스트와 함께 구성하고, 이미지를 생성하며, 프로그래밍 방식으로 검증하는 방법을 알아봅니다. 이 접근 방식이 재고용 바코드 생성에 왜 이상적인지와 .NET Core 또는 .NET 6 프로젝트에 어떻게 적용되는지 확인할 수 있습니다.
@@ -204,10 +200,3 @@ A5: 공식 Aspose.BarCode 포럼이 가장 좋은 지원 채널이며, 여기에
 - [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET (C#)으로 ASCII 모드에서 DataMatrix 바코드 생성](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET을 사용하여 텍스트 인코딩이 포함된 Aztec 바코드 생성](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

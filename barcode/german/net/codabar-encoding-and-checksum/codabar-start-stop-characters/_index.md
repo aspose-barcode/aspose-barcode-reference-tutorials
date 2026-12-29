@@ -59,10 +59,6 @@ url: /de/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Codabar-Strichcodes mit Start-/Stopp‑Zeichen in Aspose.BarCode für .NET
 
 ## Einleitung
@@ -209,11 +205,3 @@ A: Treten Sie der Community im [Aspose.BarCode für .NET Support‑Forum](https:
 - [Codabar‑Start‑Stopp‑Zeichen und Prüfsumme](/barcode/net/codabar-encoding-and-checksum/)
 - [Wie man eine Prüfsumme zu Codabar‑Strichcodes mit Aspose.BarCode für .NET hinzufügt](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Umfassende Tutorials und Beispiele zu Aspose.BarCode für .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

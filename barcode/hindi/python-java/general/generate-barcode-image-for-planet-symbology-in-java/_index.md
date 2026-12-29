@@ -32,10 +32,6 @@ title: जावा में प्लैनेट सिम्बोलॉज�
 url: /hi/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Planet सिम्बोलॉजी के लिए बारकोड इमेज जनरेट करें
 
 यदि आपको Planet सिम्बोलॉजी के लिए **बारकोड इमेज जनरेट** करनी है, तो यह गाइड आपको पूरी प्रक्रिया से परिचित कराएगा। चाहे आप एक पोस्टल ऑटोमेशन सिस्टम बना रहे हों या एक कस्टम ट्रैकिंग सॉल्यूशन, आप सीखेंगे कि **planet बारकोड** को **कस्टम बारकोड डाइमेंशन** और आउटलाइन (खाली) बार के साथ कैसे **बनाएँ**।
@@ -195,8 +191,3 @@ public class PlanetBarcodeDemo {
 - [भरे और खाली बार के साथ planet बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [planet बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [जावा में बारकोड कैसे जनरेट करें: एक सटीक बारकोड इमेज बनाएं](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

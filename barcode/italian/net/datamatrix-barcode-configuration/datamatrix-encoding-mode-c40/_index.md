@@ -59,10 +59,6 @@ url: /it/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master DataMatrix Encoding Mode (C40) con Aspose.BarCode per .NET
 
 ## Introduzione
@@ -176,15 +172,8 @@ Seguendo questa **guida passo‑per‑passo**, ora sai esattamente **come genera
 **Testato con:** Aspose.BarCode 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Codifica DataMatrix in Byte con Aspose.BarCode per .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Master Codifica DataMatrix in ASCII con Aspose.BarCode per .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Come Generare Codici a Barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

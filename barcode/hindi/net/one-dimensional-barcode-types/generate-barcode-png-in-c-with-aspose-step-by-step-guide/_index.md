@@ -59,10 +59,6 @@ title: Aspose के साथ C# में बारकोड PNG जनरे�
 url: /hi/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ C# में बारकोड PNG उत्पन्न करें – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **बारकोड PNG उत्पन्न** करना है, तो यह गाइड आपको Aspose.BarCode के साथ यह करने का तरीका दिखाएगा। आप **C# में बारकोड इमेज बनाना** कोड सीखेंगे, आयाम समायोजित करेंगे, कॉलम निर्दिष्ट करेंगे, और परिणाम को PNG फ़ाइल के रूप में सहेजेंगे।
@@ -252,8 +248,3 @@ return File(pngBytes, "image/png");
 - [C# में बारकोड सेट कस्टम साइज जनरेट करें और इमेज सहेजें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C# में बारकोड इमेज PNG जनरेट करें, ऊँचाई बदलें](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [Aspose.Barcode का उपयोग करके C# में बारकोड PNG बनाना](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

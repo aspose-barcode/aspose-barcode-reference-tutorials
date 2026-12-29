@@ -37,10 +37,6 @@ title: Barcode‑afbeeldingsformaat in C# – Complete gids voor het exporteren 
 url: /nl/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑afbeeldingsformaat in C# – Complete gids voor het exporteren van barcodes
 
 Heb je je ooit afgevraagd waarom sommige barcode‑afbeeldingen wazig zijn terwijl andere haarscherp zijn? Het **barcode‑afbeeldingsformaat** is de verborgen hefboom die bepaalt of je scanner de code in één keer leest of een fout geeft. In deze tutorial beantwoorden we **hoe je barcode**‑bestanden exporteert vanuit C# en geven we je volledige controle over **aangepaste barcode‑afmetingen**, met name de **barcode‑pixelhoogte** die veel ontwikkelaars over het hoofd zien.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

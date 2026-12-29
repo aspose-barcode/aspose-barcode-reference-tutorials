@@ -44,10 +44,6 @@ url: /zh/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix 结构化追加配置（使用 Aspose.BarCode for .NET）
 
 如果您是一名开发者，想要在 .NET 应用程序中 **如何读取 datamatrix**，Aspose.BarCode for .NET 是您的首选方案。在本分步指南中，我们将演示如何生成和解码跨多个符号的 DataMatrix 条码。完成本教程后，您将能够熟练创建、配置并读取使用 Aspose.BarCode for .NET 的 DataMatrix 结构化追加条码。
@@ -169,9 +165,3 @@ A5: 支持，Aspose.BarCode for .NET 支持广泛的条码类型，包括 QR 码
 - [使用 Aspose.BarCode for .NET 的 DataMatrix 读取器编程](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [使用 Aspose.BarCode for .NET 生成 DataMatrix 条码](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [使用 Aspose.BarCode for .NET 的 DataMatrix 宏配置](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

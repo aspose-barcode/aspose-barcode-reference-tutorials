@@ -47,10 +47,6 @@ url: /ar/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض صورة باركود في Java باستخدام Aspose.BarCode
 
 ## المقدمة
@@ -156,10 +152,3 @@ Image image = bb.generateBarCodeImage();
 - [كيفية توليد باركود Java: الحفظ إلى تدفقات باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [كيفية إنشاء صورة باركود Java – إضافة حد باستخدام Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

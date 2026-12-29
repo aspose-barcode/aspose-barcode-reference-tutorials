@@ -38,10 +38,6 @@ title: Barkod Üretici Örneği – C#'ta DataBar Görseli Oluştur
 url: /tr/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Üretici Örneği – C# ile DataBar Görüntüsü Oluşturma
 
 Gerçek bir barkodu sorunsuz bir şekilde üreten bir **barkod üretici örneği**'na hiç ihtiyaç duydunuz mu? Yalnız değilsiniz. Çoğu geliştirici, özellikle belgeler jargon yığınları arasında saklıyken, DataBar Stacked Omni‑Directional barkodunun **boyutları nasıl ayarlanır** sorusunu çözerken bir duvara çarpar.
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

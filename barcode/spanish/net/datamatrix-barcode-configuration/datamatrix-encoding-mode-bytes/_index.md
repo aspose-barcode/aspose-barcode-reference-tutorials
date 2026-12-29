@@ -62,10 +62,6 @@ url: /es/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras DataMatrix en modo Bytes con Aspose.BarCode para .NET
 
 En este tutorial aprenderá cómo **generar código de barras DataMatrix** usando el modo de codificación Bytes y luego **leer el código de barras DataMatrix** con Aspose.BarCode para .NET. Ya sea que esté construyendo un sistema de gestión de almacenes o una aplicación móvil de tickets, la guía paso a paso de códigos de barras a continuación le muestra exactamente cómo configurar los ajustes del generador de códigos de barras, producir una imagen de alta calidad y decodificarla nuevamente, todo en solo unas pocas líneas de C#.
@@ -204,10 +200,3 @@ A: Sí, puede obtener una licencia temporal para Aspose.BarCode para .NET desde 
 - [Dominar la codificación DataMatrix en ASCII con Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

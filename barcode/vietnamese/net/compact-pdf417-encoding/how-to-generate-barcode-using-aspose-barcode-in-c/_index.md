@@ -63,10 +63,6 @@ title: Cách tạo mã vạch bằng Aspose.Barcode trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bằng Aspose.Barcode trong C#
 
 Nếu bạn cần **cách tạo mã vạch** cho ứng dụng desktop hoặc web, Aspose.Barcode cung cấp một API đơn giản. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch MicroPdf417, tùy chỉnh kích thước và lưu kết quả dưới dạng file PNG. Bạn cũng sẽ thấy cách **tạo mã vạch với Aspose** cho các định dạng khác mà không rời khỏi IDE.
@@ -248,8 +244,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

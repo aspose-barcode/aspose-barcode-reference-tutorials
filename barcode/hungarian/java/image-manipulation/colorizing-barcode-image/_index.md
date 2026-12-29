@@ -14,10 +14,6 @@ url: /hu/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan színezhetünk vonalkód képeket Java-ban az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -161,10 +157,3 @@ A fenti lépések követésével most már szilárd alapot szereztél **hogyan s
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

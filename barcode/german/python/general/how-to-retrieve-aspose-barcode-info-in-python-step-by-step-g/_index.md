@@ -37,10 +37,6 @@ title: Wie man Aspose.Barcode‑Informationen in Python abruft – Schritt‑fü
 url: /de/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von Aspose.Barcode-Informationen in Python – vollständige Anleitung
 
 Wenn Sie Aspose.Barcode-Informationen in Python abrufen müssen, zeigt Ihnen dieser Artikel genau, wie Sie das tun. Am Ende der Anleitung sehen Sie den Produktnamen, die Assembly-Version, die Dateiversion, die Haupt‑ und Nebennummern sowie das Veröffentlichungsdatum, die in der Konsole ausgegeben werden.
@@ -162,17 +158,10 @@ Sie wissen nun, wie Sie Aspose.Barcode‑Informationen in Python abrufen, alle r
 
 Als Nächstes können Sie verwandte Themen wie **Erzeugen von Barcodes mit Aspose.Barcode**, **Lesen von Barcode‑Bildern** und **Anpassen von Symboloptionen** erkunden. All diese Aufgaben basieren auf derselben Bibliothek, sodass die Versionsinformationen, die Sie gerade gelernt haben, Ihnen helfen, Ihre Implementierungen über Updates hinweg stabil zu halten.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

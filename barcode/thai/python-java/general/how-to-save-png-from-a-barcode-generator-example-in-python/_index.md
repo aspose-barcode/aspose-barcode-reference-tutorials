@@ -34,10 +34,6 @@ title: วิธีบันทึก PNG จากตัวอย่างเ�
 url: /th/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PNG จากตัวอย่างตัวสร้างบาร์โค้ดด้วย Python
 
 หากคุณต้องการ **วิธีบันทึก PNG** จากตัวอย่างตัวสร้างบาร์โค้ด คู่มือนี้จะแสดงขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การสร้าง DataBar แบบ Omni‑directional แบบซ้อนกัน การปรับอัตราส่วนภาพ และการส่งออกภาพบาร์โค้ดเป็นไฟล์ PNG
@@ -194,8 +190,3 @@ else:
 - [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนเต็ม](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [วิธีสร้าง PNG ของบาร์โค้ดด้วยอัตราส่วนภาพกำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [วิธีกำหนดขนาดบาร์โค้ดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

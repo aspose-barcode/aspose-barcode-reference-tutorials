@@ -35,10 +35,6 @@ title: Boş gezegen barkodu oluştur, C#'ta posta barkodu oluştur
 url: /tr/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş planet barkodu oluşturma, C# ile posta barkodu oluşturma
 
 Bir posta sistemi için **boş planet barkodu oluşturmanız** gerekiyorsa, bu kılavuz Aspose.BarCode for .NET ile bunu nasıl yapacağınızı tam olarak gösterir. Ayrıca **posta barkodu oluşturmayı** Planet ve RM4SCC gibi görüntülerle, çubuk genişliğini özelleştirmeyi ve doldurulmuş‑çubuk seçeneğini kontrol etmeyi öğreneceksiniz.
@@ -138,8 +134,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C# ile planet barkodu PNG oluşturma – adım adım kılavuz](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [C# ile Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [C# ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

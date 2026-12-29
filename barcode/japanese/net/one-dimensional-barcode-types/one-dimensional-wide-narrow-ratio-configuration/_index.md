@@ -9,10 +9,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一次元ワイド-ナローレシオ構成
 
 .NET アプリケーションで **バーコードを簡単に生成する方法** を簡単に実現したいですか？ Aspose.BarCode for .NET は、バーコード生成を Visual Studio プロジェクトでシンプルかつ強力にします。このチュートリアルでは、カスタムのワイド-ナローレシオを持つ一次元バーコードの作成方法を解説し、レシオが重要な理由と、さまざまなスキャン環境に合わせて調整する方法を示します。
@@ -148,10 +144,3 @@ A: はい、`WideNarrowRatio` プロパティは、ワイドとナロー要素�
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

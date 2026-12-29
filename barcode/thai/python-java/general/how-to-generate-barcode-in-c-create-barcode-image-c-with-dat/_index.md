@@ -32,10 +32,6 @@ title: วิธีสร้างบาร์โค้ดใน C# – สร�
 url: /th/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดใน C# – สร้างภาพบาร์โค้ด c# ด้วย DataBar Expanded
 
 การสร้างบาร์โค้ดใน C# เป็นความต้องการที่พบบ่อยเมื่อคุณต้องฝังข้อมูลที่เครื่องอ่านได้ลงในแอปพลิเคชันของคุณ คู่มือนี้จะแสดงวิธีสร้างภาพบาร์โค้ด c# ด้วยไลบรารี Aspose.BarCode, ปิดการใช้งานส่วนประกอบคอมโพสิต 2‑D, และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -232,8 +228,3 @@ Barcode images generated successfully.
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างและปรับความสูงของบาร์โค้ด One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Skapa en omnidirektionell streckkod i C# – Steg‑för‑steg‑guide
 url: /sv/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa omni‑riktad streckkod i C# – Steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man genererar en streckkod i C# som följer GS1 DataBar Omni‑Directional‑symbologin? Du är inte ensam. I den här handledningen kommer vi att **skapa omni‑riktade streckkod**‑bilder från grunden, justera X‑dimensionen och leka med stapelhöjden – allt med Aspose.BarCode‑biblioteket.
@@ -224,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hur man skapar tyst zon för ITF‑14‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /id/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode codabar java dengan checksum
 
 ## Pendahuluan
@@ -159,10 +155,3 @@ A: Ya, Anda dapat menjelajahi fitur Aspose.BarCode dengan mengunduh percobaan gr
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.BarCode for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

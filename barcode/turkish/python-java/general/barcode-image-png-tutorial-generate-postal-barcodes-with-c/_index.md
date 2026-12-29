@@ -34,10 +34,6 @@ title: barkod görüntüsü png öğreticisi – C# ile posta barkodları oluşt
 url: /tr/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barkod görüntüsü png öğreticisi – C# ile posta barkodları oluşturma
 
 Hiç bir sayı dizisini **barkod görüntüsü png** olarak nasıl oluşturacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Bir gönderi etiketi sistemi geliştiriyor olun ya da sadece posta kodlarını hızlıca görselleştirmeniz gereksin, barkod görüntüsü png oluşturmak faydalı bir beceridir. Bu rehberde piksel boyutunu ayarlamaktan bir Planet barkodu ve bir RM4SCC barkodu yaratmaya kadar tüm süreci adım adım anlatacağız; böylece dakikalar içinde posta barkod görüntüleri üretebileceksiniz.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 調整條碼大小 – C# 產生 PDF417 條碼指南
 url: /zh-hant/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 調整條碼大小 – 完整 C# 教程：生成 PDF417 條碼
 
 有沒有試過 **調整條碼大小**，結果卻得到模糊或無法辨識的圖像？你並不孤單。無論是票務系統、倉庫標籤印表機，或是手機應用程式，在許多專案中，取得正確的 PDF417 條碼尺寸都可能成為使用者體驗的關鍵。
@@ -215,8 +211,3 @@ namespace BarcodeDemo
 - [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

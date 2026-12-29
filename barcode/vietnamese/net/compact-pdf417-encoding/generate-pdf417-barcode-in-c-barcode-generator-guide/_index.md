@@ -31,10 +31,6 @@ title: Tạo mã vạch PDF417 bằng C# – hướng dẫn tạo mã vạch
 url: /vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch PDF417 trong C# – hướng dẫn tạo mã vạch
 
 Nếu bạn cần **generate PDF417 barcode** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng thư viện Aspose.BarCode, bạn có thể mã hoá dữ liệu nhị phân, chuyển bộ mã hoá PDF417 sang chế độ **Binary**, và xuất ra hình ảnh PNG độ phân giải cao chỉ trong vài dòng C#.
@@ -92,8 +88,6 @@ Chế độ Binary cho phép bạn lưu trữ bất kỳ chuỗi byte nào—h�
 
 ## Bước 4: Khởi tạo trình tạo mã vạch và cấu hình PDF417 ở chế độ nhị phân
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -101,8 +95,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

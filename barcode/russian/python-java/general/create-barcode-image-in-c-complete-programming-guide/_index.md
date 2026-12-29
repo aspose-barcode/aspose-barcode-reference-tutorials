@@ -65,10 +65,6 @@ title: Создание изображения штрих‑кода в C# — �
 url: /ru/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода в C# – полное руководство по программированию
 
 Если вам нужно **создать изображение штрих‑кода** в приложении .NET, это руководство покажет вам точно **как генерировать штрих‑код** с использованием библиотеки Aspose.BarCode. Вы увидите, как управлять **пикселями высоты штрих‑кода**, сохранять изображение и создавать **несколько штрих‑кодов** без дублирования кода.
@@ -296,8 +292,3 @@ class Program
 - [Создать штрих‑код с пользовательской высотой – Одномерные штрих‑коды](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Создать изображение штрих‑кода C# – Пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Создать изображение штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

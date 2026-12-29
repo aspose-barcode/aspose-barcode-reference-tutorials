@@ -62,10 +62,6 @@ title: Как отобразить информацию из библиотек�
 url: /ru/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вывести информацию из библиотеки barcode в Python
 
 Если вам нужно **вывести информацию** из библиотеки barcode, это руководство покажет, как точно получить и напечатать название продукта, номера версий, версию сборки и дату выпуска. Решение работает со стандартным пакетом `barcode` и требует всего несколько строк кода, так что вы можете добавить его в любой скрипт мгновенно.
@@ -269,8 +265,3 @@ print("Python:", sys.version.split()[0])
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

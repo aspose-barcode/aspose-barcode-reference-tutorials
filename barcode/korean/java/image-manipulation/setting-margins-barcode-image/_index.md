@@ -13,10 +13,6 @@ url: /ko/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 여백 설정 Java
 
 ## 소개
@@ -135,10 +131,3 @@ A: [purchase page](https://purchase.aspose.com/buy)에서 정식 버전을 구�
 **마지막 업데이트:** 2026-04-23  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

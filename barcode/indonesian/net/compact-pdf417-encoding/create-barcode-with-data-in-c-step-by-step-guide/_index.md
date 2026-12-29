@@ -44,10 +44,6 @@ title: Buat barcode dengan data di C# – Panduan Langkah demi Langkah
 url: /id/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode dengan data di C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **create barcode with data** dalam aplikasi .NET tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian. Baik Anda menandai inventaris, mencetak tiket, atau menyematkan informasi dalam pemindaian seluler, menguasai pembuatan barcode adalah keterampilan berguna bagi setiap pengembang C#.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

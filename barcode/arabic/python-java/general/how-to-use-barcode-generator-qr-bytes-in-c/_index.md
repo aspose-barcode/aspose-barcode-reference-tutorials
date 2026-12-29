@@ -92,10 +92,6 @@ title: كيفية استخدام مولد الباركود QR بايتات في 
 url: /ar/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود QR bytes في C#
 
 إذا كنت بحاجة إلى العمل مع بيانات بايت خام في باركود QR، فإن نهج **barcode generator QR bytes** يتيح لك ترميز ما تقدمه بالضبط. يشرح هذا الدليل كيفية إنشاء رمز QR من مصفوفة بايت و**تخصيص حجم رمز QR** في C#.
@@ -243,8 +239,3 @@ namespace QrBytesExample
 - [كيفية ترميز بايتات Aztec باستخدام Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [كيفية استخدام توليد باركود Aspose لتخصيص حجم الباركود في C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [دورة مولد الباركود: إنشاء وتخصيص الباركود](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

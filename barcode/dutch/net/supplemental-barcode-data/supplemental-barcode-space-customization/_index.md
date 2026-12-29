@@ -9,10 +9,6 @@ url: /nl/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Barcode‑afbeelding te genereren met Aanpassing van Aanvullende Ruimte met Aspose.BarCode
 
 In de hedendaagse, snel veranderende retail‑ en logistieke omgevingen is het kunnen **genereren van barcode‑afbeeldingen** die exact aan de lay‑outvereisten voldoen essentieel. Of je nu **EAN13‑barcode**‑labels voor een productlijn moet **maken** of de visuele afstand voor aanvullende gegevens moet afstemmen, Aspose.BarCode voor .NET biedt volledige controle. In deze tutorial lopen we het volledige proces door — van het instellen van de generator tot **aanpassen van de barcode‑breedte** en uiteindelijk **opslaan van barcode‑PNG**‑bestanden — zodat je binnen enkele minuten perfect op maat gemaakte barcodes kunt produceren.
@@ -116,13 +112,6 @@ A: Ja, Aspose.BarCode voor .NET is geschikt voor zowel persoonlijk als commercie
 
 ## Conclusie
 Je hebt nu een complete, praktische gids om **barcode‑afbeeldingen** te **genereren** met aangepaste X‑Dimension en aanvullende ruimte met behulp van Aspose.BarCode voor .NET. Door de breedte en supplement‑space aan te passen, kun je vrijwel elke label‑vereiste realiseren — of je nu een **EAN13‑barcode** moet **maken**, de **barcode‑breedte** moet **aanpassen**, of **barcode‑PNG**‑bestanden wilt **opslaan** voor web of print. Voel je vrij om te experimenteren met andere barcode‑typen en bestandsformaten om deze basis uit te breiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

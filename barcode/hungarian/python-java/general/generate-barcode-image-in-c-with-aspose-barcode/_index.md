@@ -50,10 +50,6 @@ title: Vonalkód kép generálása C#-ban az Aspose.BarCode segítségével
 url: /hu/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode kép generálása C#‑ban az Aspose.BarCode‑dal
 
 Ha **programozottan szeretnél barcode képet** generálni, ez az útmutató pontosan megmutatja, hogyan. Akár egy kiskereskedelmi készletkezelő rendszert, akár egy logisztikai nyomkövető portált építesz, láthatod a teljes munkafolyamatot egy Databar Omnidirectional barcode létrehozásához, méretei beállításához és PNG fájlként való mentéséhez.
@@ -220,8 +216,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

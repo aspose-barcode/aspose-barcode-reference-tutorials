@@ -54,10 +54,6 @@ title: Cách tạo mã vạch FCC 11 trong C# với Aspose.BarCode
 url: /vi/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch FCC 11 trong C# với Aspose.BarCode
 
 Nếu bạn cần **tạo mã vạch FCC 11** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy đoạn mã chính xác cần thiết. Bạn sẽ thấy cách cấu hình kích thước mã vạch, chọn bảng mã hóa phù hợp, và lưu kết quả dưới dạng tệp PNG.
@@ -244,7 +240,6 @@ class Program
         fcc11
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -252,8 +247,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch java – Mã vạch Australia Post với Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Tạo One-Dimensional Databar GS1 Encoding với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Cách tạo vùng yên tĩnh (quiet zone) cho mã Code 16K trong .NET bằng Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

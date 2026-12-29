@@ -86,10 +86,6 @@ url: /net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create code 128 barcode with GS1 using Aspose.BarCode
 
 In this tutorial you’ll learn how to **create code 128 barcode** that complies with the GS1 standard using the Aspose.BarCode library for .NET. Whether you need a barcode for inventory, shipping, or point‑of‑sale, this guide walks you through every step—from setting up the development environment to saving the final image—so you can start generating reliable barcodes in minutes.
@@ -204,11 +200,3 @@ A: Aspose offers perpetual, subscription, and cloud‑based licensing models. A 
 
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/net/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: .NET generador de códigos de barras – cambiar la altura del código de
 url: /es/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – cambiar la altura del código de barras
 
 ¿Alguna vez te has preguntado **cómo generar códigos de barras** sin tener que manejar una docena de herramientas de terceros? En el mundo .NET hay una forma sorprendentemente sencilla de hacerlo, y la pieza clave es el **.net barcode generator**. Con solo unas pocas líneas de C# puedes crear un símbolo GS1‑Databar Omni‑Directional, ajustar la altura de la barra y guardar el resultado en un archivo PNG.
@@ -205,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar códigos de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cómo crear texto de código extendido dotcode con Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

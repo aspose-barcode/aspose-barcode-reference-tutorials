@@ -9,10 +9,6 @@ url: /nl/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere barcodes maken – Patch Code set aanpassen
 
 In deze tutorial **maak je meerdere barcodes** met Aspose.BarCode for .NET, met focus op de Patch Code‑familie. Of je nu een document‑beheersysteem bouwt of assets moet labelen, het in één keer genereren van meerdere barcode‑afbeeldingen bespaart tijd en vermindert fouten. We lopen de vereisten door, importeren de benodigde namespaces, en laten vervolgens een stap‑voor‑stap voorbeeld zien waarmee je **patch‑barcode** waarden kunt **aanpassen** en **barcode PNG**‑bestanden naar schijf kunt opslaan.
@@ -156,10 +152,3 @@ Ja, je kunt ondersteuning zoeken en discussies volgen op het Aspose.BarCode‑fo
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

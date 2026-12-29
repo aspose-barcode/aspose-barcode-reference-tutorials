@@ -36,10 +36,6 @@ title: Jak stworzyć obraz kodu kreskowego pocztowego o niestandardowych wysoko�
 url: /pl/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego pocztowego o niestandardowych wysokościach w C#
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego pocztowego** dla etykiet mailingowych, ten tutorial pokaże Ci dokładne kroki. Dowiesz się, jak wygenerować kod Planet, dostosować wysokość pasków i zapisać wynik jako plik PNG — wszystko przy użyciu biblioteki Aspose.BarCode dla .NET.
@@ -217,8 +213,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

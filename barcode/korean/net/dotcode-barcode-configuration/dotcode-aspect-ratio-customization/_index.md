@@ -47,10 +47,6 @@ url: /ko/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode 바코드 .NET 만들기 – 종횡비 사용자 지정
 
 좁은 공간이나 특정 레이아웃 요구 사항에 맞는 **create DotCode barcode .NET** 솔루션을 만들어야 한다면, Aspose.BarCode for .NET이 완전한 제어를 제공합니다. 이 튜토리얼에서는 DotCode 바코드를 생성하고 종횡비를 조정하여 포장, 라벨 또는 모바일 화면에서 원하는 정확한 모양으로 보이도록 전체 과정을 안내합니다.  
@@ -149,12 +145,3 @@ Aspose.BarCode는 고해상도 출력, 광범위한 형식 지원, 종횡비와 
 - [Aspose.BarCode for .NET을 사용한 DotCode 확장 코드 텍스트 구성](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET을 사용한 DotCode 구조화 추가 모드 구성](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

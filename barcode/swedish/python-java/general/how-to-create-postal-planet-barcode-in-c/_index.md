@@ -48,10 +48,6 @@ title: Hur man skapar Postal Planet-streckkod i C#
 url: /sv/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar postal planet-streckkod i C#
 
 Om du behöver **skapa postal planet-streckkod** i en .NET-applikation, visar den här guiden exakt **hur man genererar planet-streckkod** med hjälp av Aspose.BarCode-biblioteket. Du kommer att se hur du konfigurerar X‑dimensionen, växlar mellan fyllda och tomma staplar, och sparar bilderna i PNG-format.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa tom planet-streckkod, generera postal streckkod i C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Hur man ställer in bredd och genererar en Planet-streckkod i C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generera postal streckkod i C# – Komplett guide med Planet-streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#'da Aspose.BarCode kullanarak PDF417 ile barkod görüntüsü nasıl ol
 url: /tr/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 kullanarak Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur
 
 Bir ürün etiketi, bilet veya envanter sistemi için **barkod resmi oluşturmanız** gerektiğinde, bu kılavuz size tam adımları gösterir. PDF417 barkodu oluşturacağız, sütun sayısını ayarlayacağız ve resmi kompakt tutmak için kırpmayı etkinleştireceğiz. Sonunda, istediğiniz yere yerleştirebileceğiniz hazır bir PNG dosyanız olacak.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [C#’ta PDF417 barkod resmi nasıl oluşturulur – tam kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [C#’ta Macro PDF417 seçenekleriyle PDF417 barkod resmi nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

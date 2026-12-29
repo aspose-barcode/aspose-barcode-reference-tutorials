@@ -57,10 +57,6 @@ url: /id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan kode batang Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET
 
 Dalam tutorial ini Anda akan belajar cara **menghasilkan gambar kode batang Aztec** dan menyesuaikan rasio aspeknya agar sesuai dengan persyaratan desain aplikasi .NET Anda. Baik Anda memerlukan kode batang berbentuk persegi sempurna untuk lencana atau tata letak yang lebih lebar untuk tiket seluler, Aspose.BarCode untuk .NET membuat prosesnya sederhana, andal, dan cepat.
@@ -193,15 +189,8 @@ A: Aspose.BarCode sepenuhnya mendukung Unicode. Contoh `"Åspóse.Barcóde©"` m
 **Tested With:** Aspose.BarCode 24.11 untuk .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Enkoding Teks Kode Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cara membuat kode batang Aztec dengan koreksi kesalahan di .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Menguasai Mode Simbol Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

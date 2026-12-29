@@ -8,10 +8,6 @@ url: /net/one-dimensional-barcode-types/one-dimensional-barcode-exception-handli
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate 1d barcode – Exception Handling with Aspose.BarCode for .NET
 
 Barcodes are the silent workhorses of retail, logistics, and many other industries. When you **generate 1d barcode** images from a .NET application, you want the process to be reliable, especially when users supply unexpected data. This tutorial shows you, step by step, how to use Aspose.BarCode for .NET to generate 1d barcode images while gracefully handling errors—so your app stays robust in Visual Studio projects.
@@ -134,10 +130,3 @@ If you have any questions or need assistance, you can visit the Aspose.BarCode f
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

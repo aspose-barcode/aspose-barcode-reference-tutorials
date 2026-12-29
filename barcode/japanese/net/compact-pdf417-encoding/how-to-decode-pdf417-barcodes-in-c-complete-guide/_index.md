@@ -59,8 +59,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -70,10 +70,6 @@ tags:
 title: C#でPDF417バーコードをデコードする方法 – 完全ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C# で PDF417 バーコードをデコードする方法 – 完全ガイド
 
@@ -253,8 +249,3 @@ class Program
 `ReadBarCodes()` メソッドは `BarCodeResultCollection` を返します。画像に PDF417 シンボルが 1 つだけ含まれていても、コレクションは機能するため、余分な条件分岐なしで常に **複数のバーコードを読み取る** コードを書けます。異なるシンボル（例: PDF417 + QR）を組み合わせた画像でも、同じループでそれぞれを取得でき、`result.CodeTypeName` でフィルタリングできます。
 
 ### フィルタ例
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

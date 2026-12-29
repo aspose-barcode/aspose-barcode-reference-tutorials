@@ -93,10 +93,6 @@ title: Cách sử dụng byte QR của trình tạo mã vạch trong C#
 url: /vi/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng barcode generator QR bytes trong C#
 
 Nếu bạn cần làm việc với dữ liệu byte thô trong mã QR, cách tiếp cận **barcode generator QR bytes** cho phép bạn mã hoá chính xác những gì bạn cung cấp. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã QR từ một mảng byte và **tùy chỉnh kích thước mã QR** trong C#.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách mã hoá Aztec Bytes bằng Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Cách sử dụng Aspose barcode generation để tùy chỉnh kích thước mã vạch trong C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Hướng dẫn barcode generator: tạo và tùy chỉnh mã vạch](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

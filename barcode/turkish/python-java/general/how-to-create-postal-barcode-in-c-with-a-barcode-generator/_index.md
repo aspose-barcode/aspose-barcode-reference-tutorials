@@ -34,10 +34,6 @@ title: C# ve bir barkod oluşturucu ile posta barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir barcode generator kullanarak posta barkodu nasıl oluşturulur
 
 Posta sistemi için **postal barkod oluşturmanız** gerekiyorsa, bu kılavuz tam iş akışını gösterir. Barkodu nasıl oluşturacağınızı, çubuk yüksekliğini nasıl ayarlayacağınızı ve C# barcode generator kullanarak ortaya çıkan PNG dosyalarını nasıl kaydedeceğinizi göreceksiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C# ile Aspose.BarCode kullanarak postal barkod görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [C# ile özel boyut ve PNG çıktısı için postal barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Postal Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Comment créer une image de code‑barres postal avec des hauteurs person
 url: /fr/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une image de code‑barres postal avec des hauteurs personnalisées en C#
 
 Si vous devez **créer une image de code‑barres postal** pour des étiquettes d’envoi, ce tutoriel vous montre les étapes exactes. Vous apprendrez à générer un code‑barres Planet, à ajuster la hauteur des barres et à enregistrer le résultat sous forme de fichier PNG — le tout avec la bibliothèque Aspose.BarCode pour .NET.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une image de code‑barres postal en C# – guide étape par étape](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Créer des images de code‑barres postaux – Modifier facilement la hauteur du code‑barres](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Comment générer un code‑barres postal en C# avec des dimensions personnalisées](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

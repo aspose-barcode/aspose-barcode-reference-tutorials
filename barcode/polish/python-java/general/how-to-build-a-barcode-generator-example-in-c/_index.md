@@ -35,10 +35,6 @@ title: Jak stworzyć przykład generatora kodów kreskowych w C#
 url: /pl/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład generatora kodów kreskowych w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **przykładu generatora kodów kreskowych** dla projektu .NET, ten przewodnik pokaże Ci dokładnie, jak utworzyć, skonfigurować i zapisać kod kreskowy DataBar Omni‑Directional przy użyciu C#. Nauczysz się, jak zmienić wysokość, dostosować wymiary kodu kreskowego oraz wyeksportować wysokiej jakości obraz PNG — wszystko w jednej, uruchamialnej aplikacji konsolowej.
@@ -268,8 +264,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego DataBar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

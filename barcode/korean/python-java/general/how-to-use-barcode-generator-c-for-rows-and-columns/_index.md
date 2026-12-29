@@ -64,10 +64,6 @@ title: 행과 열에 대한 바코드 생성기 C# 사용 방법
 url: /ko/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 행과 열을 위한 C# 바코드 생성기 사용 방법
 
 Databar Expanded Stacked 바코드의 시각적 레이아웃을 제어할 수 있는 **barcode generator C#**가 필요하다면, 이 튜토리얼이 완전하고 실행 가능한 솔루션을 제공합니다. **행 설정 방법**과 **열 설정 방법**을 배워서 생성된 이미지가 정확히 원하는 디자인과 일치하도록 할 수 있습니다.
@@ -236,17 +232,10 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 다양한 행·열 조합을 실험해 보고, 결과를 댓글에 공유해 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode guide – C#에서 생성 및 크기 조정 방법](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [C#에서 Barcode Generator 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /pl/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić niestandardowy rozmiar kodu kreskowego w Javie przy użyciu Aspose.BarCode
 
 ## Wprowadzenie
@@ -210,11 +206,3 @@ Postępując zgodnie z tymi siedmioma prostymi krokami, możesz kontrolować dok
 - [Utwórz kod kreskowy z Aspose – ustaw wymiary X i Y w Javie](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Jak wygenerować kod kreskowy w Javie: tworzenie i ustawianie rozmiaru całego obrazu](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Jak tworzyć małe etykiety kodów kreskowych w Javie z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

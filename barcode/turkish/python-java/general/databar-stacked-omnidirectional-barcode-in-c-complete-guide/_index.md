@@ -51,10 +51,6 @@ title: C#'ta databar yığılmış çok yönlü barkod – Tam Kılavuz
 url: /tr/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta databar stacked omnidirectional barcode – Tam Kılavuz
 
 C#'ta **databar stacked omnidirectional barcode** oluştururken en‑boy oranını nasıl ayarlayacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici perakende ya da lojistik etiketleri için bu barkodları ince ayar yaparken bir duvara çarpıyor ve dokümantasyon biraz yetersiz kalabiliyor.  
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

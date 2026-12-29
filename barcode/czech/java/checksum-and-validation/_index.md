@@ -52,10 +52,6 @@ url: /cs/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrolní součet a validace
 
 V moderních Java aplikacích, **generování čárového kódu Codabar** při zajištění platnosti kontrolního součtu je nezbytné pro integritu dat a spolehlivé skenování. Tento tutoriál, poháněný Aspose.BarCode pro Java, vám ukáže, jak vytvořit čárový kód Codabar, zobrazit jeho kontrolní součet a ověřit výsledek, aby váš software zůstal robustní, bezpečný a připravený do produkce.
@@ -149,10 +145,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

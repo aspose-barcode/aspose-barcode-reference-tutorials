@@ -52,10 +52,6 @@ title: كيفية إنشاء باركود كوكب بصيغة PNG باستخدا
 url: /ar/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي كوكبي PNG باستخدام Python
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي كوكبي PNG**، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام Python. ستتعلم أيضًا **كيفية توليد رمز شريطي كوكبي** خطوة بخطوة، وتكوين مظهره، وحفظ النتيجة كصورة PNG عالية الجودة.
@@ -183,8 +179,3 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีสร้างบาร์โค้ด Code 128 และบ
 url: /th/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด Code 128 และบันทึกภาพบาร์โค้ดด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างบาร์โค้ด Code 128** และ **บันทึกภาพบาร์โค้ด** ในโครงการ Python นี้ การสอนนี้จะแสดงขั้นตอนที่แน่นอน โดยใช้ `ExtCodetextBuilder` ของ Aspose.BarCode คุณสามารถฝังข้อความธรรมดาและส่วนของ Unicode ไว้ใน payload เดียว แล้วเรนเดอร์ผลลัพธ์เป็นไฟล์ PNG
@@ -165,8 +161,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [สร้างบาร์โค้ด Code128 ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [วิธีสร้างบาร์โค้ดใน Python – คู่มือขั้นตอนเต็ม](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hogyan generáljunk vonalkódot egyedi szöveggel az Aspose.BarCode for .
 url: /hu/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot egyedi szöveggel az Aspose.BarCode for .NET használatával
 
 A vonalkód egyedi szöveggel történő generálása gyakori követelmény, amikor azonosítókat, időbélyegeket vagy egyéb metaadatokat kell közvetlenül egy vizuális kódban elhelyezni. Ez a bemutató megmutatja, hogyan generáljunk Macro PDF417 vonalkódot, amely egyedi szöveget és a teljes metaadatkészletet tartalmazza, az **Aspose.BarCode** .NET könyvtár használatával.
@@ -241,8 +237,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre PDF417 vonalkódot az Aspose segítségével – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Vonalkód generálása szövegből az Aspose.BarCode használatával – C# útmutató](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Hogyan használjuk az Aspose.BarCode-ot DataMatrix kód szöveg létrehozásához .NET-ben](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

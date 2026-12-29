@@ -35,10 +35,6 @@ title: Jak vytvořit obrázek čárového kódu v C# pomocí GS1 MicroPDF417
 url: /cs/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v C# s GS1 MicroPDF417
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v C#, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte **jak generovat data čárového kódu**, která odpovídají standardu GS1, jak nakonfigurovat generátor a exportovat vysoce kvalitní PNG soubor.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Jak vytvořit obrázek poštovního čárového kódu v C# pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

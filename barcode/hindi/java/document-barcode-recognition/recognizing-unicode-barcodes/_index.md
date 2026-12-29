@@ -9,10 +9,6 @@ url: /hi/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में यूनिकोड बारकोड की पहचान
 
 ## परिचय
@@ -166,10 +162,3 @@ A: हां। `BarCodeReader` को PDF फ़ाइल पाथ के स�
 **अंतिम अपडेट:** 2025-12-21  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

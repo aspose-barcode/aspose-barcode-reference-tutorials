@@ -54,10 +54,6 @@ url: /hu/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot Java-ban az Aspose.BarCode API-val
 
 Ebben az átfogó útmutatóban megtanulja, hogyan generáljon vonalkódot Java-ban az Aspose.BarCode segítségével, a piacon elérhető legfunkciógazdagabb Java vonalkód könyvtárat. Akár asztali címkenyomtatót, web‑alapú készletkezelő rendszert vagy automatizált kötegelt feldolgozó csővezetéket épít, az alábbi lépések teljes irányítást adnak a szimbólum kiválasztása, a vizuális méretek és a fejlett opciók, például a patch kódok beállítása felett. A tutorial végére képes lesz magas minőségű vonalkódokat létrehozni, amelyek megfelelnek az ipari előírásoknak és nagy léptékben is működnek.
@@ -164,10 +160,3 @@ A: Tipikus esetekben egy 300 × 150 px Code128 vonalkód generálása keve
 - [Hogyan hozzunk létre code128 vonalkódot Java-ban és állítsuk be a vonalmagasságot](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Vonalkód létrehozása Aspose-szal – X és Y dimenziók beállítása Java-ban](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

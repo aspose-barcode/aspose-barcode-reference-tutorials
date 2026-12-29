@@ -52,10 +52,6 @@ title: 使用 extcodetextbuilder aspose：產生含混合 ECI 文字的 QR 碼
 url: /zh-hant/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 extcodetextbuilder aspose – 建立混合 ECI 文字的 QR Code
 
 有沒有想過要 **使用 extcodetextbuilder aspose** 把純英文與西里爾字元同時嵌入同一個 QR Code？你並不孤單。許多開發者在需要混合 ASCII 與非 ASCII 資料時會卡關，尤其當目標掃描器需要正確的 ECI（Extended Channel Interpretation）標記時更是如此。
@@ -229,8 +225,3 @@ qr_generator.save("qr_custom.png", BarCodeImageFormat.PNG, 300)  # 300 DPI
 - [產生條碼 Java – 使用 Aspose.BarCode 設定代碼文字](/barcode/english/java/text-and-styling/setting-code-text/)
 - [建立條碼 .NET – 設定 DataMatrix 代碼文字](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aztec 代碼文字編碼 – Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

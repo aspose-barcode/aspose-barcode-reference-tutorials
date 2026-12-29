@@ -37,10 +37,6 @@ title: Barcode‑Bild PNG in C# generieren, Höhe ändern
 url: /de/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Bild PNG in C# – Barcodes generieren, Höhe ändern
 
 Wenn Sie ein **barcode image PNG** in C# benötigen, führt Sie diese Anleitung durch den gesamten Prozess. Sie lernen, wie man Post‑Barcodes generiert, einen Planet‑Barcode erstellt und die Barcode‑Höhe ändert, ohne Ihre IDE zu verlassen.
@@ -172,7 +168,6 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -180,8 +175,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode mit benutzerdefinierter Höhe erstellen – Ein‑dimensionaler Barcode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

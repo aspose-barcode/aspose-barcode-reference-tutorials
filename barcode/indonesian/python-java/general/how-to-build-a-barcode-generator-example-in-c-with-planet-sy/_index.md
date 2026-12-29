@@ -34,10 +34,6 @@ title: Cara membuat contoh generator barcode di C# dengan simbol Planet
 url: /id/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh generator barcode di C# – menghasilkan barcode Planet dan membuat gambar barcode
 
 Jika Anda membutuhkan **contoh generator barcode** dalam C#, panduan ini menunjukkan secara tepat cara menghasilkan barcode Planet dan membuat gambar barcode c# hanya dengan beberapa baris kode. Anda akan melihat solusi lengkap yang siap‑jalan yang dapat Anda masukkan ke proyek .NET mana pun.
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Generator barcode C# – buat barcode Planet dan contoh RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Buat gambar barcode C# dengan contoh generator barcode](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

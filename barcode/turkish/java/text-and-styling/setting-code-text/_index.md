@@ -51,10 +51,6 @@ url: /tr/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code128 Barkod Java Oluşturma – Aspose.BarCode ile Kod Metnini Ayarlama
 
 Bu öğreticide, Aspose.BarCode Java kütüphanesini kullanarak **Code128 barkod Java** oluşturmayı öğreneceksiniz. İster bir envanter sistemi, bir belge‑takip çözümü, ister barkod gerektiren herhangi bir uygulama geliştirin, **Code128** barkodu başlatmaktan kod metnini özelleştirmeye ve çubuk genişliğini ince ayarlamaya kadar her adımı size göstereceğiz. Sonunda, ihtiyacınız olan yere yerleştirebileceğiniz hazır bir görüntü elde edeceksiniz.
@@ -155,18 +151,11 @@ Aspose.BarCode for Java, platformlar arasında barkod oluşturmayı basitleştir
 **Test Edilen Versiyon:** Aspose.BarCode 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java’da veri matrisi barkodu oluşturma ve kod metni konumunu ayarlama](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Aspose.BarCode ile Java’da Barkod Metin Rengini Ayarlama](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Java’da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğünü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

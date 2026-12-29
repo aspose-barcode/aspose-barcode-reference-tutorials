@@ -53,10 +53,6 @@ title: Как создать всенаправленный штрих‑код 
 url: /ru/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать всенаправленный Databar штрих‑код в C#
 
 Если вам нужно **создать всенаправленный Databar штрих‑код** в приложении .NET, это руководство покажет точные шаги. Вы увидите, как инициализировать DataBar stacked omnidirectional штрих‑код, настроить его X‑dimension, изменить соотношение сторон и сгенерировать PNG‑изображения с помощью Aspose.BarCode.
@@ -183,7 +179,6 @@ foreach (var ratio in ratios)
 
 ---
 
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -191,8 +186,3 @@ foreach (var ratio in ratios)
 - [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional штрих‑код в C# – Полное руководство](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Как сгенерировать штрих‑код в C# – создать изображение штрих‑кода c# с DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

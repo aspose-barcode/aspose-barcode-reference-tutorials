@@ -53,10 +53,6 @@ title: Hoe barcode op te slaan en afmetingen in te stellen met de Planet-generat
 url: /nl/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode op te slaan en afmetingen in te stellen met de Planet‑generator
 
 **Hoe een barcode op te slaan** is een veelvoorkomende taak wanneer je barcodes programmatisch genereert. In deze tutorial leer je **hoe je afmetingen instelt** en **Planet‑barcode**‑afbeeldingen maakt met de Aspose.BarCode Python‑API, waarna je ze als PNG‑bestanden op schijf opslaat.
@@ -232,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

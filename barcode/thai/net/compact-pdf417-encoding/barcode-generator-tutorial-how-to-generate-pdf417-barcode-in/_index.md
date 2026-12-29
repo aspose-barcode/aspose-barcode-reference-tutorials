@@ -34,10 +34,6 @@ title: 'บทแนะนำการสร้างบาร์โค้ด: �
 url: /th/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการสร้างบาร์โค้ด – สร้างบาร์โค้ด PDF417 ด้วย C#
 
 เคยสงสัยไหมว่าจะเปลี่ยนสตริงของอักษรกรีกให้เป็นบาร์โค้ด PDF417 ที่สแกนได้อย่างไร? ใน **บทแนะนำการสร้างบาร์โค้ด** นี้ เราจะพาคุณผ่านทุกขั้นตอนที่ต้องรู้ ตั้งแต่การติดตั้งไลบรารีจนถึงการบันทึกรูปภาพลงดิสก์ สุดท้ายคุณจะได้โปรแกรม C# ที่ทำงานเต็มรูปแบบและ **สร้างบาร์โค้ด PDF417** พร้อมการเข้ารหัส ECI ที่ถูกต้อง
@@ -203,8 +199,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

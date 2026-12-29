@@ -10,10 +10,6 @@ url: /id/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Zona Tenang Barcode ITF-14
 
 ## Pendahuluan
@@ -139,10 +135,3 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu cara **membuat zona t
 **Terakhir Diperbarui:** 2026-02-22  
 **Diuji Dengan:** Aspose.BarCode 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何在 C# 中建立條碼產生器範例
 url: /zh-hant/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 條碼產生器範例 – 完整程式教學
 
 如果你需要一個 **條碼產生器範例** 用於 .NET 專案，本指南將一步步說明如何使用 C# 建立、設定並儲存 DataBar Omni‑Directional 條碼。你將學會如何調整高度、改變條碼尺寸，以及輸出高品質 PNG 圖片——全部在一個可執行的主控台應用程式中完成。
@@ -259,7 +255,6 @@ namespace BarcodeDemo
 
 祝開發順利，願你的條碼永遠可被順利掃描！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，進一步深化本章所示技巧。每篇資源皆提供完整可執行的程式範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -267,8 +262,3 @@ namespace BarcodeDemo
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

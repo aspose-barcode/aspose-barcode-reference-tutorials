@@ -37,10 +37,6 @@ title: Create stacked databars barcode in C# – step‑by‑step guide
 url: /python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create stacked databars barcode in C# – step‑by‑step guide
 
 If you need to **create stacked databars barcode** in a .NET project, this tutorial shows you exactly how. You’ll see how to configure the X‑dimension, switch aspect ratios, and save the result as PNG files—all with the Aspose.BarCode library.
@@ -194,17 +190,10 @@ Now that you can **create stacked databars barcode** with custom aspect ratios, 
 
 Happy coding, and enjoy the flexibility that Aspose.BarCode brings to your C# barcode projects!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

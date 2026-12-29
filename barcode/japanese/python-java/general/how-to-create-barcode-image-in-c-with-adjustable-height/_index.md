@@ -49,10 +49,6 @@ title: C#で高さ調整可能なバーコード画像の作成方法
 url: /ja/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で調整可能な高さのバーコード画像を作成する方法
 
 POSシステムや在庫管理ツール用にC#でバーコード画像を作成する必要がある場合、このガイドでは完全なワークフローを示します。バーコードのパラメータ設定方法、バーコードの高さ変更方法、そして視覚要件を満たすバーコードPNGファイルの生成方法が分かります。
@@ -214,8 +210,3 @@ class Program
 - [C#でGS1バーコード画像を作成 – バーコードC#を素早く生成する方法](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [.NET 用 Aspose.BarCode で一次元Databarのバーコード高さを生成・調整する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [C#でバーコード画像を生成 – MicroPdf417 ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

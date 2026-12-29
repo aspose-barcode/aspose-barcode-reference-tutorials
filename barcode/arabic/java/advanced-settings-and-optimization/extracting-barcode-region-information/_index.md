@@ -51,10 +51,6 @@ url: /ar/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود في جافا واستخراج المنطقة من الصور
 
 في تطبيقات جافا الحديثة، **قراءة الباركود من صورة** هي حاجة متكررة — سواء كنت تبني أنظمة جرد، أو محقق تذاكر، أو حلول موجهة للهواتف المحمولة. تجعل Aspose.BarCode for Java هذه المهمة بسيطة، حيث تسمح لك باستخراج معلومات منطقة الباركود بدقة مع بضع أسطر من الشيفرة فقط. في هذا الدرس سنستعرض مثالًا كاملًا **للقارئ الباركود في جافا**، نوضح لك كيفية **التعرف على الباركود في الصورة**، ونشرح لماذا يعتبر استخراج منطقة الباركود مهمًا للمعالجة اللاحقة.
@@ -180,10 +176,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

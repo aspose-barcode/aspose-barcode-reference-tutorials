@@ -51,10 +51,6 @@ title: วิธีสร้างบาร์โค้ด Databar แบบห�
 url: /th/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด Databar แบบหลายทิศทางใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด Databar แบบหลายทิศทาง** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีการเริ่มต้นบาร์โค้ด DataBar stacked omnidirectional ตั้งค่ามิติ X‑dimension ปรับอัตราส่วนภาพ และสร้างภาพ PNG ด้วย Aspose.BarCode.
@@ -184,8 +180,3 @@ foreach (var ratio in ratios)
 - [วิธีใช้ตัวสร้างบาร์โค้ด C# เพื่อสร้างบาร์โค้ด DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional barcode ใน C# – คู่มือฉบับเต็ม](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [วิธีสร้างบาร์โค้ดใน C# – สร้างภาพบาร์โค้ด c# ด้วย DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

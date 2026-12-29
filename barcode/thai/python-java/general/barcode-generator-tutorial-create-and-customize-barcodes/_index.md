@@ -34,10 +34,6 @@ title: 'บทเรียนการสร้างบาร์โค้ด: �
 url: /th/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการสร้าง Barcode: สร้างและปรับแต่งบาร์โค้ด
 
 หากคุณต้องการ **barcode generator tutorial** คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมดในการสร้างบาร์โค้ดจากข้อความ ปรับแต่งลักษณะของมัน และส่งออกเป็นภาพ ไม่ว่าคุณจะกำลังสร้างระบบป้ายจัดส่งหรือเครื่องมือจัดการสินค้าคงคลัง คุณจะได้เห็นวิธีการปรับขนาดบาร์โค้ด สี และรูปแบบไฟล์ เพียงไม่กี่บรรทัดของโค้ด
@@ -186,8 +182,3 @@ class Program
 - [เรียนรู้วิธีสร้างและจัดตำแหน่งข้อความ Barcode ใน Java ด้วย Aspose.BarCode – ปรับแต่งข้อความและสไตล์](/barcode/english/java/text-and-styling/)
 - [วิธีสร้างภาพ barcode code128 ใน Java ด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [วิธีสร้างภาพ Barcode ใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

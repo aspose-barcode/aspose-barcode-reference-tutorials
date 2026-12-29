@@ -63,10 +63,6 @@ title: วิธีตั้งค่าไลเซนส์ใน Aspose.BarCo
 url: /th/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งไลเซนส์ใน Aspose.BarCode สำหรับ Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to set license** สำหรับ Aspose.BarCode เมื่อคุณเขียนโค้ดใน Python .NET หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคตั้งแต่พยายามรันสคริปต์การสร้างบาร์โค้ดแรกของพวกเขา เพราะไลบรารีจะไม่ทำงานหากไม่มีไลเซนส์ที่ถูกต้อง  
@@ -222,8 +218,6 @@ else:
 
 รวมทุกอย่างเข้าด้วยกัน นี่คือสคริปต์เดียวที่คุณสามารถรันได้ทันที มันติดตั้งแพคเกจ (หากจำเป็น) ใช้ไลเซนส์ ตรวจสอบ และสุดท้ายสร้างภาพ QR โค้ดง่าย ๆ
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -231,8 +225,3 @@ else:
 - [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [สร้างบาร์โค้ด Java - ตั้งค่า Code Text ด้วย Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [สร้างบาร์โค้ดด้วย Aspose - ตั้งค่า X & Y Dimensions ใน Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

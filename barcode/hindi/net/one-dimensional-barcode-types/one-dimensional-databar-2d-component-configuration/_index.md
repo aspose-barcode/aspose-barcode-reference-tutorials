@@ -9,10 +9,6 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वन-डायमेंशनल डेटाबार 2D कॉम्पोनेन्ट कॉन्फ़िगरेशन
 
 इस ट्यूटोरियल में आप **create barcode generator Aspose** को Aspose.BarCode .NET लाइब्रेरी का उपयोग करके वन‑डायमेंशनल डेटाबार 2D कॉम्पोनेन्ट के लिए बनाएँगे। चाहे आप रिटेल लेबल, इन्वेंटरी टैग या कोई भी एप्लिकेशन बना रहे हों जिसे कॉम्पैक्ट, हाई‑डेंसिटी डेटा की आवश्यकता हो, यह गाइड आपको प्रोजेक्ट सेटअप से लेकर अंतिम PNG इमेज को सेव करने तक हर कदम पर ले जाएगा।
@@ -139,10 +135,3 @@ A: `XDimension` वैल्यू बढ़ाएँ और बारकोड 
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

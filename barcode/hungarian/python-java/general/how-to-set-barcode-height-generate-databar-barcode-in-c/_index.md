@@ -37,10 +37,6 @@ title: Hogyan állítsuk be a vonalkód magasságát, és generáljunk DataBar v
 url: /hu/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód magasságát, generáljunk DataBar vonalkódot C#-ban
 
 Ha programozott módon kell **how to set barcode** méreteket beállítani, ez az útmutató pontos lépéseket mutat. Megtanulja, hogyan generáljon DataBar Omni‑directional vonalkódot, állítsa be a magasságát, és mentse el mindkét változatot PNG fájlokként.
@@ -203,8 +199,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan hozzunk létre databar PNG képeket C#-ban és az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Hogyan generáljunk egyedi méretű vonalkódot és mentsük el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

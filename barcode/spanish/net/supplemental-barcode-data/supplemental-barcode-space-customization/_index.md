@@ -10,10 +10,6 @@ url: /es/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar una imagen de código de barras con personalización del espacio suplementario usando Aspose.BarCode
 
 En los entornos de venta minorista y logística de hoy, poder **generar imágenes de código de barras** que cumplan con requisitos de diseño exactos es esencial. Ya sea que necesites **crear códigos de barras EAN13** para una línea de productos o afinar el espaciado visual para datos suplementarios, Aspose.BarCode para .NET te brinda control total. En este tutorial recorreremos todo el proceso—desde configurar el generador hasta **ajustar el ancho del código de barras** y finalmente **guardar archivos PNG del código de barras**—para que puedas producir códigos de barras perfectamente adaptados en minutos.
@@ -117,13 +113,6 @@ R: Sí, Aspose.BarCode para .NET es adecuado tanto para uso personal como comerc
 
 ## Conclusión
 Ahora dispones de una guía completa y práctica para **generar imágenes de código de barras** con X‑Dimension y espacio suplementario personalizados usando Aspose.BarCode para .NET. Al ajustar el ancho y el espacio suplementario, puedes cumplir prácticamente con cualquier requisito de etiquetado—ya sea que necesites **crear códigos de barras EAN13**, **ajustar el ancho del código de barras** o **guardar archivos PNG del código de barras** para web o impresión. Siéntete libre de experimentar con otros tipos de códigos de barras y formatos de imagen para ampliar esta base.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

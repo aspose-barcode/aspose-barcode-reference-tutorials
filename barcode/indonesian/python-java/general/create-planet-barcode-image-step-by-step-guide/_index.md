@@ -78,10 +78,6 @@ title: Buat gambar kode batang planet – Panduan Langkah demi Langkah
 url: /id/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create planet barcode image – Complete C# Tutorial
 
 Pernah bertanya‑tanya **bagaimana cara menghasilkan planet barcode** untuk sistem pengiriman atau aplikasi logistik? Anda bukan yang pertama kebingungan tentang hal itu. Pada tutorial ini kita akan membahas semua yang Anda perlukan untuk **create planet barcode image** file, mulai dari dasar‑dasar kelas `BarcodeGenerator` hingga menyesuaikan X‑dimension dan mengganti bar yang terisi dengan bar kosong.
@@ -306,8 +302,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

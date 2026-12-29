@@ -51,10 +51,6 @@ title: إنشاء صورة باركود متعدد الاتجاهات باستخ
 url: /ar/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود متعدد الاتجاهات باستخدام Aspose – دليل شامل
 
 هل احتجت يومًا إلى **إنشاء صورة باركود متعدد الاتجاهات** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من مشاريع اللوجستيات والبيع بالتجزئة، يُعد تنسيق DataBar Stacked Omnidirectional هو السر لتشفير مدمج وعالي الكثافة.  
@@ -285,8 +281,3 @@ catch (ArgumentException ex)
 - [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركود Aspose Java - ضبط جودة الصورة](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: كيفية إنشاء باركود FCC 11 في C# باستخدام Aspo
 url: /ar/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود FCC 11 في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء باركود FCC 11** في تطبيق .NET، يوضح لك هذا الدليل الشيفرة الدقيقة المطلوبة. ستتعرف على كيفية ضبط أبعاد الباركود، اختيار جدول الترميز المناسب، وحفظ النتيجة كملف PNG.
@@ -221,8 +217,6 @@ Australia Post يحدد ثلاثة جداول ترميز:
 
 فيما يلي برنامج مستقل يمكنك نسخه إلى مشروع وحدة تحكم جديد (`dotnet new console`) وتنفيذه دون تعديل.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -230,8 +224,3 @@ Australia Post يحدد ثلاثة جداول ترميز:
 - [كيفية إنشاء باركود جافا – باركود أستراليا بوست باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [إنشاء ترميز Databar أحادي البعد GS1 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [كيفية إنشاء منطقة هادئة للباركود .NET لتشفير Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

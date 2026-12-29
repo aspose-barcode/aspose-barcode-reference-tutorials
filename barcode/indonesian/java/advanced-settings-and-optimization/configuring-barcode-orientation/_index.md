@@ -56,10 +56,6 @@ title: Cara mendeteksi orientasi barcode di Java dengan Aspose.BarCode
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendeteksi orientasi barcode di Java dengan Aspose.BarCode
 
 ## Pendahuluan
@@ -190,10 +186,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Baca Barcode dari Gambar – Menguasai Ekstraksi Wilayah Barcode di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Baca Barcode Java: Pembaca Barcode Berkinerja Tinggi untuk Pemrosesan Gambar Lebih Cepat](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Cara membaca barcode 1D di Java menggunakan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ schemas:
     answer: .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Codabar Barcode with Start/Stop Characters in Aspose.BarCode for .NET
 
 ## Introduction
@@ -208,12 +204,3 @@ A: Join the community at the [Aspose.BarCode for .NET support forum](https://for
 - [Codabar Start Stop Characters and Checksum](/barcode/net/codabar-encoding-and-checksum/)
 - [How to Add Checksum to Codabar Barcodes Using Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /ar/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير الحدود – إنشاء نوع حد الباركود ITF-14
 
 في هذا البرنامج التعليمي ستكتشف **كيفية تغيير الحدود** لباركودات ITF‑14 باستخدام Aspose.BarCode لـ .NET. سواء كنت تبني نظام تغليف‑وسم أو تحتاج إلى تلبية معايير طباعة محددة، فإن التحكم في نوع الحد أمر أساسي. سنستعرض مثالًا كاملاً قابلاً للتنفيذ يوضح **إنشاء الباركود باستخدام C#**، حتى تتمكن من إنشاء باركودات ITF‑14 بالضبط كما تحتاج.
@@ -207,10 +203,3 @@ gen.Save($"{path}ITF14BorderFrameOut.png", BarCodeImageFormat.Png);
 - [تخصيص حد الباركود لـ ITF-14 باستخدام Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [كيفية تعيين حد لتخصيص باركود ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [كيفية إنشاء منطقة هادئة للباركود IT-14 باستخدام Aspose.BarCode لـ .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

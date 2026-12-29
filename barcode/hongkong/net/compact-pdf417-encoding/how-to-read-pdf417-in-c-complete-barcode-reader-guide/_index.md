@@ -47,10 +47,6 @@ title: 如何在 C# 中讀取 PDF417 – 完整條碼閱讀器指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中讀取 PDF417 – 完整條碼閱讀器指南
 
 如果您需要在 .NET 應用程式中 **how to read PDF417**，本指南提供即用的解決方案。您將會看到如何讀取條碼 PNG、在同一張影像中處理多個條碼，以及提取許多掃描器隱藏的擴充 PDF417 欄位。
@@ -193,8 +189,6 @@ public class Pdf417Metadata
 
 填充模型：
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
@@ -202,8 +196,3 @@ public class Pdf417Metadata
 - [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)
 - [如何使用 Aspose.BarCode 建立條碼 – 緊湊型 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

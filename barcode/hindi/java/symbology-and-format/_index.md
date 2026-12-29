@@ -15,10 +15,6 @@ url: /hi/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में QR कोड बनाना – सिम्बोलॉजी और फॉर्मेट
 
 ## परिचय
@@ -120,10 +116,3 @@ Aspose.BarCode के साथ जावा में बारकोड को
 **अंतिम अपडेट:** 2026-04-29  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

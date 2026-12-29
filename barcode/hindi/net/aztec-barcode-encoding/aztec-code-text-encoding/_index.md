@@ -62,10 +62,6 @@ url: /hi/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET का उपयोग करके टेक्स्ट एन्कोडिंग के साथ एज़टेक बारकोड जनरेट करें
 
 ## परिचय
@@ -187,11 +183,3 @@ A: ट्रायल [यहाँ](https://releases.aspose.com/) से डा
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम आस्पेक्ट रेशियो के साथ एज़टेक बारकोड कैसे जनरेट करें](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [बारकोड जेनरेटर .net का उपयोग करके एज़टेक बाइट्स एन्कोडिंग](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose.BarCode for .NET के साथ एज़टेक सिम्बल मोड में महारत हासिल करना](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

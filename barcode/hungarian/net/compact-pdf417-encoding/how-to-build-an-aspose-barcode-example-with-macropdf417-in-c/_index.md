@@ -36,10 +36,6 @@ title: Hogyan építsünk fel egy Aspose vonalkód példát MacroPdf417-vel C#-b
 url: /hu/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan építsünk egy Aspose vonalkód példát MacroPdf417 használatával C#-ban
 
 Ha szükséged van egy **aspose barcode example**-ra, amely MacroPdf417 vonalkódot hoz létre és beágyazott metaadatait olvassa, ez az útmutató bemutatja a teljes munkafolyamatot. Megmutatjuk, hogyan konfigurálod a generátort, ágyazod be a fájlszintű információkat, mented a képet, majd ugyanazt az adatot dekódolod a `BarCodeReader` segítségével.
@@ -219,8 +215,3 @@ Ezek a további témák természetesen kiterjesztik a **aspose barcode example**
 Most már rendelkezel egy teljesen működő **aspose barcode example**-nal, amely MacroPdf417 vonalkódot hoz létre, gazdag **barcode metadata**-t ágyaz be, elmenti a képet, és visszaolvassa az adatokat a `BarCodeReader` segítségével. A fenti lépések követésével a kódot különböző fájlazonosítókhoz, időbélyegekhez vagy akár az Aspose által támogatott más vonalkódtípusokhoz is igazíthatod.
 
 Nyugodtan kísérletezz további metaadatmezőkkel, változtasd meg a képformátumot, vagy integráld a generátort egy nagyobb alkalmazásba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

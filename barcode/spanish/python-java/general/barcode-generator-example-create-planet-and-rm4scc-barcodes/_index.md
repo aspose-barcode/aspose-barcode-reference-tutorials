@@ -53,10 +53,6 @@ title: Ejemplo de generador de códigos de barras – crear códigos de barras P
 url: /es/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de generador de códigos de barras – crear códigos Planet y RM4SCC con altura personalizada
 
 Si buscas un **ejemplo de generador de códigos de barras**, esta guía te ofrece una solución completa y lista para ejecutar. Verás **cómo crear imágenes de código de barras Planet**, aprenderás **cómo establecer la altura del código de barras** y comprenderás las pequeñas diferencias entre el dimensionado automático y el manual.
@@ -225,17 +221,10 @@ Este **ejemplo de generador de códigos de barras** muestra tanto **cómo crear 
 
 ¡Siéntete libre de adaptar el script, compartir tus resultados y hacernos saber qué tipos de códigos de barras agregarás a continuación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

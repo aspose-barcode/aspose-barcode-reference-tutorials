@@ -52,10 +52,6 @@ title: Streckkodsgenerator C# – Guide för anpassade streckkodsdimensioner
 url: /sv/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – Guide för anpassade streckkodsdimensioner
 
 Har du någonsin funderat på hur du får en **barcode generator c#** att producera exakt den storlek du behöver? Du är inte ensam. Oavsett om du skriver ut produktetiketter på en verkstadsgolv eller genererar QR‑liknande taggar för ett lagersystem, är rätt dimensioner avgörande.
@@ -251,8 +247,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

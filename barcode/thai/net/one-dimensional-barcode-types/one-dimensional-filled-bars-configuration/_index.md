@@ -7,12 +7,7 @@ weight: 20
 url: /th/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าแท่งเติมมิติเดียว
-
 
 คุณต้องการสร้างบาร์โค้ดแบบมืออาชีพและปรับแต่งได้ในแอปพลิเคชัน .NET ของคุณหรือไม่? ไม่ต้องมองอีกต่อไป! Aspose.BarCode สำหรับ .NET อยู่ที่นี่เพื่อปรับปรุงกระบวนการสร้างบาร์โค้ดของคุณ โดยนำเสนอคุณสมบัติและตัวเลือกการปรับแต่งมากมายเพื่อตอบสนองความต้องการเฉพาะของคุณ ในบทช่วยสอนที่ครอบคลุมนี้ เราจะแนะนำคุณเกี่ยวกับพื้นฐานของการใช้ Aspose.BarCode สำหรับ .NET ตั้งแต่การนำเข้าเนมสเปซไปจนถึงการสร้างแท่งแบบเติมมิติเดียว มาเริ่มกันเลย!
 
@@ -105,9 +100,3 @@ Aspose.BarCode สำหรับ .NET รองรับรูปแบบบ�
 
 ### ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.BarCode สำหรับ .NET ได้หรือไม่
  ใช่ คุณสามารถขอรับใบอนุญาตชั่วคราวได้จาก[ลิงค์นี้](https://purchase.aspose.com/temporary-license/)ซึ่งจะทำให้คุณสามารถใช้ห้องสมุดได้ในช่วงระยะเวลาที่จำกัด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

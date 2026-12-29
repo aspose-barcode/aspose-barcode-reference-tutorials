@@ -94,10 +94,6 @@ title: Как использовать QR‑байты генератора шт
 url: /ru/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрихкодов QR байты в C#
 
 Если вам нужно работать с необработанными байтовыми данными в QR‑штрихкоде, подход **barcode generator QR bytes** позволяет закодировать именно те данные, которые вы предоставляете. Этот учебник проведёт вас через процесс создания QR‑кода из массива байтов и **настройки размера QR‑кода** в C#.
@@ -251,8 +247,3 @@ namespace QrBytesExample
 - [How to Encode Aztec Bytes Using Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to use Aspose barcode generation to customize barcode size in C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Barcode generator tutorial: create and customize barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

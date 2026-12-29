@@ -37,10 +37,6 @@ title: Streckkodsbildformat i C# – Komplett guide för att exportera streckkod
 url: /sv/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Image Format i C# – Komplett guide för att exportera streckkoder
 
 Har du någonsin undrat varför vissa streckkodsbilder ser suddiga ut medan andra är knivskarpa? **Barcode image format** är den dolda faktorn som avgör om din scanner läser koden på första försöket eller kastar ett fel. I den här tutorialen svarar vi på **hur man exporterar streckkoder** från C# och ger dig full kontroll över **anpassade streckkodsdimensioner**, särskilt **barcode pixel height** som många utvecklare förbiser.
@@ -217,8 +213,3 @@ De följande tutorialerna behandlar närbesläktade ämnen som bygger vidare på
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

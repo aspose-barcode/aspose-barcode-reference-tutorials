@@ -50,10 +50,6 @@ title: كيفية إنشاء باركود DataMatrix في بايثون باست�
 url: /ar/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود DataMatrix في بايثون باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء باركود DataMatrix** في بايثون مع **ترميز النص الروسي**، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سترى مثالًا كاملاً قابلًا للتنفيذ يبني نصًا موسعًا، يضبط الباركود، ويحفظ الصورة في سكريبت واحد.
@@ -241,8 +237,3 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [إنشاء باركود DataMatrix في وضع ASCII باستخدام Aspose.BarCode لـ .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Tạo siêu dữ liệu mã vạch PDF417 trong C# – Hướng dẫn chi
 url: /vi/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo siêu dữ liệu mã vạch PDF417 trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **tạo siêu dữ liệu mã vạch PDF417** trong C# nhưng không chắc nên điều chỉnh thuộc tính nào không? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi đặc tả yêu cầu các thứ như ID tệp, số lượng đoạn, hoặc dấu thời gian tùy chỉnh.  
@@ -289,10 +285,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo mã vạch Pdf417 với Aspose Barcode – Hướng dẫn từng bước](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Ví dụ Aspose Barcode – Tạo Macro Pdf417 trong C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Cách tạo ảnh mã vạch Pdf417 trong C với Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

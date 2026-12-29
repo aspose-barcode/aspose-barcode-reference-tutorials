@@ -33,10 +33,6 @@ title: C# में बारकोड जेनरेटर का उपयो
 url: /hi/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Barcode Generator का उपयोग करके बारकोड इमेज बनाना
 
 यदि आपको .NET एप्लिकेशन में **बारकोड इमेज बनानी** है, तो यह गाइड आपको बिल्कुल वही दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो Barcode Generator C# लाइब्रेरी का उपयोग करके DataBar stacked omnidirectional बारकोड जेनरेट करता है, पिक्सेल साइज सेट करता है, और एस्पेक्ट रेशियो बदलता है।
@@ -184,8 +180,3 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 - [C# में बारकोड इमेज बनाना और उसका एस्पेक्ट रेशियो समायोजित करना](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [C# में कस्टम साइज सेट करके बारकोड जेनरेट करना और इमेज सेव करना](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड बनाना](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

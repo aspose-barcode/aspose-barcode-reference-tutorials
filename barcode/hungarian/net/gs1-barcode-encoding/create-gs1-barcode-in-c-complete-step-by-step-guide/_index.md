@@ -52,10 +52,6 @@ title: GS1 vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre �
 url: /hu/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 Barcode létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **GS1 vonalkód létrehozása** C#‑ban anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár raktári beolvasó rendszert építesz, akár termékadatokat kell beágyaznod egy mobilalkalmazásba, a GS1 vonalkód létrehozásának elsajátítása szilárd képesség minden .NET fejlesztő számára.
@@ -247,8 +243,3 @@ Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést – boldog k
 - [Vonalkód kép létrehozása C# – Codablock F sorok és oszlopok konfigurálása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

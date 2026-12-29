@@ -76,10 +76,6 @@ url: /de/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # code128-Barcode in Java erstellen: Einheit für Bildgröße festlegen
 
 ## Einführung
@@ -208,15 +204,8 @@ A: Die Bibliothek unterstützt Dutzende von Symboliken, darunter CODE_128, QR_CO
 **Getestet mit:** Aspose.BarCode für Java 24.12 (zum Zeitpunkt des Schreibens neueste Version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Barcode in Java generieren – Bildauflösung mit Aspose.BarCode festlegen](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Wie man kleine Barcode‑Etiketten in Java mit Aspose.BarCode erstellt](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Benutzerdefinierte Barcode‑Größe Java – Exakte Abmessungen mit Aspose.BarCode konfigurieren](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

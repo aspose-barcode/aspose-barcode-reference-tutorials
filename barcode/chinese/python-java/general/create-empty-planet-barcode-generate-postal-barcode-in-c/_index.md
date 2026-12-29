@@ -32,10 +32,6 @@ title: 在 C# 中创建空星条码并生成邮政条码
 url: /zh/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建空的 Planet 条码，生成邮政条码
 
 如果您需要为邮件系统 **创建空的 planet 条码**，本指南将向您展示如何使用 Aspose.BarCode for .NET 完成此操作。您还将学习 **如何生成邮政条码** 图像，如 Planet 和 RM4SCC，定制条宽，并控制 filled‑bars 选项。
@@ -135,8 +131,3 @@ RM4SCC 是更新的 USPS 条码，使用更高密度对同样的数据进行编�
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

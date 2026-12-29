@@ -49,10 +49,6 @@ title: كيفية قراءة PDF417 في C# – دليل شامل لقارئ ا�
 url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة PDF417 في C# – دليل قارئ الباركود الكامل
 
 إذا كنت بحاجة إلى **كيفية قراءة PDF417** في تطبيق .NET، فإن هذا الدليل يزودك بحل جاهز للتنفيذ. ستتعرف على كيفية قراءة صورة PNG لباركود، ومعالجة عدة باركودات في نفس الصورة، واستخراج الحقول الموسعة لـ PDF417 التي يخفيها العديد من الماسحات.
@@ -195,8 +191,6 @@ public class Pdf417Metadata
 
 املأ النموذج:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات المعروضة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -204,8 +198,3 @@ public class Pdf417Metadata
 - [كيفية قراءة باركود DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [قراءة باركود DataMatrix C# – توليد وضع DataMatrix (تلقائي)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

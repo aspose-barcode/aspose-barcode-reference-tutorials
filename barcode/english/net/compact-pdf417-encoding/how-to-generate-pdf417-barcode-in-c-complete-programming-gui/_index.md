@@ -55,10 +55,6 @@ title: How to generate PDF417 barcode in C# – complete programming guide
 url: /net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate PDF417 barcode in C# – complete programming guide
 
 If you need to **generate PDF417 barcode** in a .NET application, this guide shows you exactly how to do it. You’ll see a full, runnable example that creates a PDF417 barcode, configures its dimensions, and saves it as a PNG image.
@@ -234,17 +230,10 @@ You now know **how to generate PDF417 barcode** in C# from start to finish. By c
 
 Feel free to adapt the example, share your results, or ask questions in the comments. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# with Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

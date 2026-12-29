@@ -54,12 +54,6 @@ url: /hi/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग
 
 ## परिचय
@@ -144,7 +138,6 @@ Compact PDF417 की उच्च डेटा घनत्व और मजब
 
 ## Compact PDF417 एन्कोडिंग ट्यूटोरियल
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
-
 
 ### [How to decode PDF417 barcodes in C# and read barcode image C#](./how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 
@@ -261,10 +254,3 @@ Compact PDF417 की उच्च डेटा घनत्व और मजब
 ### [C# में PDF417 बारकोड को डिकोड करने का पूर्ण गाइड](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [C# में Aspose.BarCode का उपयोग करके PDF417 के साथ बारकोड इमेज कैसे बनाएं](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

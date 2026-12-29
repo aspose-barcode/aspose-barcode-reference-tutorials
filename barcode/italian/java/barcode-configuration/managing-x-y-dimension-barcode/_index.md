@@ -68,10 +68,6 @@ url: /it/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come personalizzare le dimensioni del codice a barre in Java con Aspose
 
 Quando hai bisogno di **create barcode with Aspose** per etichette, biglietti o tag di inventario, controllare la dimensione esatta di ogni barra è essenziale. In questo tutorial imparerai **how to customize barcode** le dimensioni — sia la X‑dimension (larghezza della barra stretta) sia la Y‑dimension (altezza complessiva della barra) — utilizzando l'Aspose.BarCode Java API. Alla fine sarai in grado di **customize barcode**, **generate barcode image java** e creare con fiducia **create barcode with aspose** per qualsiasi progetto Java.
@@ -218,11 +214,3 @@ Gestire le dimensioni X e Y con Aspose.BarCode per Java è semplice. Regolando l
 - [Dimensioni personalizzate del codice a barre Java - Configura dimensioni esatte con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Come creare etichette di codice a barre piccole in Java con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Imposta i margini del codice a barre Java – Regola la spaziatura dell'immagine del codice a barre con Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

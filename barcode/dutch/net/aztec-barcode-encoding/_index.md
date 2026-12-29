@@ -62,10 +62,6 @@ url: /nl/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Barcode Codering
 
 Bent u klaar om de wereld van Aztec Barcode Encoding te verkennen en te leren hoe u **Aztec barcode maken** afbeeldingen kunt maken met Aspose.BarCode for .NET? Deze bibliotheek geeft u volledige controle over grootte, foutcorrectie en gegevensrepresentatie, waardoor hij ideaal is voor alles, van mobiel ticketing tot voorraadbeheer.
@@ -167,15 +163,8 @@ A: Een gratis evaluatielicentie is beschikbaar voor testen; een commerciële lic
 **Getest met:** Aspose.BarCode 24.12 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Handleidingen
 
 - [Hoe genereer je een Aztec barcode met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec Bytes Codering met barcode generator .NET](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Hoe maak je een Aztec barcode met foutcorrectie in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

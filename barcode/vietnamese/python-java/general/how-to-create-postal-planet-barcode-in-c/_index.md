@@ -47,10 +47,6 @@ title: Cách tạo mã vạch Postal Planet bằng C#
 url: /vi/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch planet bưu chính trong C#
 
 Nếu bạn cần **tạo mã vạch planet bưu chính** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn **cách tạo mã vạch planet** bằng thư viện Aspose.BarCode. Bạn sẽ thấy cách cấu hình kích thước X, chuyển đổi giữa các thanh đầy và trống, và lưu ảnh ở định dạng PNG.
@@ -246,8 +242,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

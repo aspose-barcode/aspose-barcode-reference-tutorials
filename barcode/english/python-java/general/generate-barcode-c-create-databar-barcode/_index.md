@@ -50,10 +50,6 @@ title: Generate barcode C# – Create DataBar barcode
 url: /python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode C# – Create DataBar barcode
 
 Looking to **generate barcode C#** without wading through endless docs? You're in the right spot. In this guide we'll walk through creating a **DataBar barcode**, tweaking its dimensions, and finally **exporting the barcode image**—all with a handful of lines of C#.
@@ -214,17 +210,10 @@ Each of these topics builds on the same `BarcodeGenerator` object, so you won’
 
 **Bottom line**: you now know how to **generate barcode C#**, **customize barcode size**, **change barcode dimensions**, and **export barcode image** with Aspose.BarCode. Play around with the column/row values, swap image formats, and integrate the code into your inventory or POS system. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

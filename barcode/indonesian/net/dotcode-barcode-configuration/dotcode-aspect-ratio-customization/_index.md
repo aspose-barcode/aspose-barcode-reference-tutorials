@@ -47,10 +47,6 @@ url: /id/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode DotCode .NET – Sesuaikan Rasio Aspek
 
 Jika Anda perlu **membuat barcode DotCode .NET** yang cocok untuk ruang sempit atau persyaratan tata letak tertentu, Aspose.BarCode untuk .NET memberi Anda kontrol penuh. Dalam tutorial ini kami akan membahas seluruh proses menghasilkan barcode DotCode dan menyesuaikan rasio aspeknya sehingga terlihat persis seperti yang Anda inginkan pada kemasan, label, atau layar seluler.  
@@ -149,12 +145,3 @@ Aspose.BarCode menyediakan rangkaian fitur lengkap untuk generasi DotCode, terma
 - [Konfigurasi Teks Kode Diperluas DotCode dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Konfigurasi Mode Append Terstruktur DotCode dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

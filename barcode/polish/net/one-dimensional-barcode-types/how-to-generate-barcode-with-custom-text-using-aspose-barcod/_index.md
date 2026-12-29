@@ -64,10 +64,6 @@ title: Jak wygenerować kod kreskowy z własnym tekstem przy użyciu Aspose.BarC
 url: /pl/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy z własnym tekstem przy użyciu Aspose.BarCode dla .NET
 
 Generowanie kodu kreskowego z własnym tekstem jest częstym wymogiem, gdy trzeba osadzić identyfikatory, znaczniki czasu lub inne metadane bezpośrednio w wizualnym kodzie. Ten samouczek pokazuje, jak wygenerować kod Macro PDF417, który zawiera własny tekst oraz pełny zestaw metadanych, przy użyciu biblioteki **Aspose.BarCode** dla .NET.
@@ -245,8 +241,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generate barcode from text using Aspose.BarCode – C# Guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [How to use Aspose.BarCode to create DataMatrix code text in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Generowanie mikro‑kodu PDF417 w C# – Kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie mikro‑PDF417 w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **generować mikro‑pdf417 kod kreskowy** bezpośrednio z aplikacji C#? Nie jesteś jedyny. Niezależnie od tego, czy oznaczasz inwentarz, kodujesz krótkie adresy URL, czy budujesz własne rozwiązanie skanowania, opanowanie tego małego, a jednocześnie potężnego kodu 2‑D może zaoszczędzić Ci wiele kłopotów.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Generowanie kodu DataMatrix – przewodnik profesjonalny z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

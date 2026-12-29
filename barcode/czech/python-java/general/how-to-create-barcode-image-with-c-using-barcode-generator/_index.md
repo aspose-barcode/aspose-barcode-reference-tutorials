@@ -34,10 +34,6 @@ title: Jak vytvořit obrázek čárového kódu v C# pomocí generátoru čárov
 url: /cs/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v C# pomocí Barcode Generator
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který používá knihovnu Barcode Generator C# k vygenerování DataBar stacked omnidirectional čárového kódu, nastavení velikosti pixelu a změně poměru stran.
@@ -183,8 +179,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Jak použít barcode generator C# k vytvoření DataBar čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

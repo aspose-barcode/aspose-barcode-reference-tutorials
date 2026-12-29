@@ -79,10 +79,6 @@ url: /id/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode dotcode .NET – structured append dengan Aspose
 
 ## Pendahuluan
@@ -248,11 +244,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [Buat DotCode Barcode .NET (Mode Otomatis) dengan Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Mode Enkoding DotCode (Bytes) dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [Cara membuat dotcode extended codetext dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

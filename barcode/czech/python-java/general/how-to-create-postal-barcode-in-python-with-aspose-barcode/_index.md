@@ -58,10 +58,6 @@ title: Jak vytvořit poštovní čárový kód v Pythonu pomocí Aspose.BarCode
 url: /cs/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit poštovní čárový kód v Pythonu s Aspose.BarCode
 
 Pokud potřebujete **vytvořit poštovní čárový kód** pro poštovní systém, tento návod vám přesně ukáže, jak to provést v Pythonu. Už během několika řádků uvidíte, jak vygenerovat čárový kód, upravit jeho velikost a uložit čárový kód jako soubor PNG.
@@ -199,8 +195,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu v Pythonu s Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Jak generovat čárový kód s Aspose.BarCode v Pythonu](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

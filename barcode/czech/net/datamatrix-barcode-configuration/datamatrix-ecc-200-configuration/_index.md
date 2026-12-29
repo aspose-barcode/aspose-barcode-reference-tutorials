@@ -68,10 +68,6 @@ url: /cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit DataMatrix čárový kód (ECC 200) pomocí Aspose.BarCode pro .NET
 
 ## Úvod
@@ -188,15 +184,8 @@ Pokud narazíte na jakékoli potíže, komunita je připravena pomoci na [fóru 
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak generovat DataMatrix ECC 000-140 čárové kódy s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Vytvořit čárový kód PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

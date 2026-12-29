@@ -34,10 +34,6 @@ title: Πώς να ορίσετε στήλες και σειρές barcode με 
 url: /el/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε στήλες και σειρές barcode με C# BarcodeGenerator
 
 Εάν χρειάζεστε να ορίσετε στήλες barcode σε μια εφαρμογή C#, αυτό το tutorial δείχνει τα ακριβή βήματα που απαιτούνται. Θα δείτε πώς να διαμορφώσετε τόσο τις στήλες όσο και τις σειρές για ένα DataBar Expanded Stacked barcode, και στη συνέχεια να αποθηκεύσετε το αποτέλεσμα ως εικόνα PNG.
@@ -185,8 +181,3 @@ class Program
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

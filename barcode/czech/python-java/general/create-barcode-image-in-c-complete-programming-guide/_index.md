@@ -65,10 +65,6 @@ title: Vytvořte obrázek čárového kódu v C# – kompletní programovací pr
 url: /cs/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu v C# – kompletní programovací průvodce
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, tento průvodce vám přesně ukáže **jak generovat čárový kód** pomocí knihovny Aspose.BarCode. Uvidíte, jak ovládat **výšku čárového kódu v pixelech**, uložit obrázek a vytvořit **více čárových kódů** bez duplicitního kódu.
@@ -296,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Vytvořit obrázek čárového kódu C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

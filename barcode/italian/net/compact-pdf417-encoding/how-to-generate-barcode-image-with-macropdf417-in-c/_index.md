@@ -55,10 +55,6 @@ title: Come generare un'immagine di codice a barre con MacroPdf417 in C#
 url: /it/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un'immagine di codice a barre con MacroPdf417 in C#
 
 Se hai bisogno di **generare un'immagine di codice a barre** in un'applicazione .NET, questa guida ti mostra esattamente come farlo con **Aspose.BarCode for .NET**. Ti guideremo nella creazione di un **codice a barre MacroPdf417**, nella configurazione dei suoi metadati e nel salvataggio del risultato come file PNG.
@@ -183,8 +179,6 @@ La dimensione del file immagine sarà circa 30‑40 KB, a seconda del `XDimens
 1. **Ispezione visiva** – Il codice a barre dovrebbe mostrare una serie di colonne impilate con una zona silenziosa (margine bianco) intorno.  
 2. **Test di decodifica** – Usa un'app di scansione di codici a barre o la classe `BarCodeReader` di Aspose.BarCode per leggere nuovamente l'immagine e confermare che tutti i campi dei metadati siano correttamente incorporati.  
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -192,8 +186,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Genera immagine di codice a barre PDF417 con Aspose.BarCode in C# – guida passo‑passo](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Come generare un codice a barre con testo personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Come leggere i codici a barre da un'immagine usando C# con Aspose.BarCode – guida passo‑passo](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

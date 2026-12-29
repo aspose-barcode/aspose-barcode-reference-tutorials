@@ -9,10 +9,6 @@ url: /th/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง GS1 DataMatrix
 
 หากคุณกำลังมองหาวิธีที่เชื่อถือได้ในการ **สร้างภาพบาร์โค้ด C#** ในแอปพลิเคชัน .NET ของคุณ Aspose.BarCode for .NET ทำให้กระบวนการเป็นเรื่องง่าย ไลบรารีที่ทรงพลังนี้รองรับสัญลักษณ์หลายประเภท รวมถึง GS1 DataMatrix และให้ API ที่เรียบง่ายซึ่งทำให้คุณโฟกัสที่ตรรกะธุรกิจแทนรายละเอียดระดับต่ำของบาร์โค้ด ในไม่กี่นาทีต่อไป เราจะพาคุณผ่านตัวอย่างครบถ้วนแบบทำมือที่แสดงวิธีสร้างบาร์โค้ด GS1 DataMatrix ปรับแต่งลักษณะของมัน และบันทึกเป็นไฟล์ภาพ
@@ -131,10 +127,3 @@ A: เพิ่ม X‑dimension, เพิ่ม quiet zones (`gen.Parameters.B
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

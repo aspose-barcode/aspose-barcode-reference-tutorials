@@ -32,10 +32,6 @@ title: Δημιουργία γραμμωτού κώδικα με κείμενο 
 url: /el/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode με κείμενο – Πλήρης Οδηγός Macro PDF417
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε PDF417** barcode που ενσωματώνουν επίσης προσαρμοσμένο κείμενο; Σε αυτό το tutorial θα δείτε ακριβώς πώς να **δημιουργήσετε barcode με κείμενο** χρησιμοποιώντας Aspose.BarCode for .NET, και θα περάσουμε από κάθε ρύθμιση που χρειάζεστε για ένα σύμβολο Macro PDF417. Χωρίς περιττές πληροφορίες, μόνο ένα πλήρες, εκτελέσιμο παράδειγμα που μπορείτε να ενσωματώσετε στο έργο σας σήμερα.
@@ -214,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να δημιουργήσετε DataMatrix barcode με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Πώς να δημιουργήσετε Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

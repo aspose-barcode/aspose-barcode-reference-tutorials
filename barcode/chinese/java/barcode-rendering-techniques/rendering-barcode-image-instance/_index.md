@@ -45,10 +45,6 @@ url: /zh/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.BarCode 渲染条形码图像
 
 ## 介绍
@@ -156,10 +152,3 @@ Image image = bb.generateBarCodeImage();
 - [如何使用 Aspose.BarCode 在 Java 中生成条形码：保存到流](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [使用 Aspose.BarCode 在 Java 中生成条形码 – 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [如何使用 Aspose 在 Java 中创建条形码图像 – 添加边框](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C#'ta PDF417 barkod nasıl oluşturulur – tam bir rehber
 url: /tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 barkod nasıl oluşturulur – eksiksiz bir rehber
 
 Mobil bilet, kimlik kartı veya envanter etiketi için **PDF417 barkod oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Bir barkod görüntüsü oluşturmayı, boyutunu küçültmeyi ve sadece birkaç C# satırıyla tam barkod boyutlarını ayarlamayı göreceksiniz.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#'ta PDF417 barkod nasıl oluşturulur ve barkod boyutu nasıl ayarlanır](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [C#'ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#'ta mikro PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

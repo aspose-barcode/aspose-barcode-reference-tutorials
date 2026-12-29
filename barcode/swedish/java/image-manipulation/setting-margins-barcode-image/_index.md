@@ -14,10 +14,6 @@ url: /sv/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in streckkodsmarginaler Java
 
 ## Introduktion
@@ -134,10 +130,3 @@ A: Du kan köpa fullversionen av Aspose.BarCode för Java från [köpsidan](http
 **Senast uppdaterad:** 2026-04-23  
 **Testad med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

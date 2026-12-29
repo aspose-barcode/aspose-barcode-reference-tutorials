@@ -51,10 +51,6 @@ title: Criar código de barras PNG em Python – Guia completo do Aspose.Barcode
 url: /pt/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar barcode png em Python – Guia Completo do Aspose.Barcode
 
 Já se perguntou como **criar barcode png** sem lutar com bibliotecas de imagem de baixo nível? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira rápida e confiável de transformar dados brutos em um barcode PNG limpo, e o Aspose.Barcode torna isso muito fácil.
@@ -231,8 +227,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Criar Barcode PNG – Proporção do DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Como criar imagens de barcode code128 em Java com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

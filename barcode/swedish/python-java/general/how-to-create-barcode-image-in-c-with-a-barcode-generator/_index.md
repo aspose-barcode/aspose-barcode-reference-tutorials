@@ -36,10 +36,6 @@ title: Hur man skapar en streckkodbild i C# med en streckkodsgenerator
 url: /sv/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodbild i C# med en streckkodsgenerator
 
 Om du behöver **create barcode image**-filer programatiskt, visar den här guiden en komplett, färdig‑att‑köra lösning i C#. Genom att använda en barcode generator kan du kontrollera **barcode pixel size**, **adjust barcode height**, och definiera **custom barcode dimensions** utan att lämna din IDE.
@@ -219,8 +215,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkodbild i C# med justerbar höjd](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Skapa streckkodbild C# med barcode generator‑exempel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

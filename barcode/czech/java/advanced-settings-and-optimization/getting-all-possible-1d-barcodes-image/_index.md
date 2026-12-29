@@ -53,10 +53,6 @@ url: /cs/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rychle dekódovat čárové kódy v Javě pomocí Aspose.BarCode
 
 ## Úvod
@@ -176,10 +172,3 @@ Nyní jste se naučili **jak dekódovat čárové kódy** v Javě pomocí Aspose
 - [Číst čárový kód Java: Vysoce výkonný čteč čárových kódů pro rychlejší zpracování obrázků](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Číst čárový kód z obrázku – Ovládání extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Získání kvality rozpoznání čárových kódů v procentech](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

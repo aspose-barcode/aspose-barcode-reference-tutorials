@@ -32,10 +32,6 @@ title: Hogyan hozhatunk létre vonalkód PNG-t egyedi képaránnyal C#-ban
 url: /hu/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre barcode PNG-t egyedi képaránnyal C#-ban
 
 Ha C#-ban **barcode PNG-t** kell létrehoznod, ez az útmutató megmutatja, hogyan állítsd be a **15‑ös képarányt** egy stacked DataBar omnidirectional vonalkódhoz. Végigvezetünk minden API‑híváson, elmagyarázzuk, miért fontos a képarány, és egy teljes, futtatható példát adunk, amelyet bármely .NET projektbe beilleszthetsz.
@@ -175,8 +171,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre databar PNG képeket C#-ban és Aspose.Barcode segítségével](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Hogyan hozzunk létre stacked databar vonalkódot C#-ban Aspose.Barcode segítségével](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Databar stacked omnidirectional képarány testreszabása .NET-ben](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

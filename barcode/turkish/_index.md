@@ -55,10 +55,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode ile codabar barkod oluşturma – oluşturucu ve okuyucu API'si
 
 Bu kapsamlı rehberde, Aspose.Barcode for .NET ve Java kullanarak **codabar barkod oluştur** görüntülerini nasıl oluşturacağınızı öğreneceksiniz. Bir satış noktası terminali, bir kütüphane yönetim sistemi veya bir lojistik izleme çözümü geliştiriyor olun, öğretici size oluşturucu, okuyucu ve güvenilir barkod iş akışları sunmak için gereken temel özelleştirme seçenekleri üzerinden rehberlik eder.
@@ -92,9 +88,8 @@ Bir Codabar barkodu oluşturmak için, barkod görüntüleri oluşturmanın teme
 > **Pro tip:** **configure pdf417 barcode** parametrelerine (ör. hata düzeltme seviyesi veya satır/sütun) ihtiyacınız olduğunda, aynı `BarcodeGenerator` sınıfı `Pdf417EncodeMode` altında özel özellikler sunar.
 
 ## Aspose.Barcode for .NET öğreticileri
-{{% alert color="primary" %}}
-Aspose.Barcode'i, nihai oluşturucu ve okuyucu API'sini ustalaşmak için kapsamlı öğreticilerimizle bir kodlama yolculuğuna çıkın. İster deneyimli bir geliştirici olun, ister yeni başlıyor olun, rehberimiz kurulum sürecini adım adım anlatacak, barkod oluşturmanın inceliklerini ortaya çıkaracak ve barkodlarınızı kolayca özelleştirmenizi sağlayacak. Performansı artırmak için optimizasyon tekniklerini öğrenin, uygulamalarınızın sorunsuz çalışmasını sağlayın. Kodlama becerilerinizi bugün yükseltin ve Aspose.Barcode'in tam potansiyelini ortaya çıkarın; barkod oluşturma ve tarama bir anda ustalaşacağınız bir sanat haline gelsin.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Barcode'i, nihai oluşturucu ve okuyucu API'sini ustalaşmak için kapsamlı öğreticilerimizle bir kodlama yolculuğuna çıkın. İster deneyimli bir geliştirici olun, ister yeni başlıyor olun, rehberimiz kurulum sürecini adım adım anlatacak, barkod oluşturmanın inceliklerini ortaya çıkaracak ve barkodlarınızı kolayca özelleştirmenizi sağlayacak. Performansı artırmak için optimizasyon tekniklerini öğrenin, uygulamalarınızın sorunsuz çalışmasını sağlayın. Kodlama becerilerinizi bugün yükseltin ve Aspose.Barcode'in tam potansiyelini ortaya çıkarın; barkod oluşturma ve tarama bir anda ustalaşacağınız bir sanat haline gelsin.
 
 Aşağıda bazı yararlı kaynakların bağlantıları bulunmaktadır:
 
@@ -113,9 +108,8 @@ Aşağıda bazı yararlı kaynakların bağlantıları bulunmaktadır:
 - [DotCode Barkod Yapılandırması](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode for Java öğreticileri
-{{% alert color="primary" %}}
-Java kodlamanın dinamik dünyasına, Aspose.BarCode for Java kapsamlı öğreticileri ve örnekleriyle dalın. İster becerilerinizi geliştirmek isteyen deneyimli bir geliştirici olun, ister barkod entegrasyonu alanında keşfetmeye hevesli yeni bir kişi olun, bu öğretici serisi bütünsel bir rehber sunar. Temel [Barcode Basics](./java/barcode-basics/) konusundan [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/) gibi ileri konulara kadar, her öğretici Java uygulamalarında barkodların sorunsuz entegrasyonu, özelleştirilmesi ve tanınması için gereken bilgiyle sizi güçlendirecek şekilde hazırlanmıştır. Kodlama yolculuğunuzu yükseltin ve Aspose.BarCode'in geniş potansiyelini ortaya çıkarın; adım adım rehberlik ve pratik örneklerle barkod manipülasyonu sanatında ustalaşın.
-{{% /alert %}}
+> [!NOTE]
+> Java kodlamanın dinamik dünyasına, Aspose.BarCode for Java kapsamlı öğreticileri ve örnekleriyle dalın. İster becerilerinizi geliştirmek isteyen deneyimli bir geliştirici olun, ister barkod entegrasyonu alanında keşfetmeye hevesli yeni bir kişi olun, bu öğretici serisi bütünsel bir rehber sunar. Temel [Barcode Basics](./java/barcode-basics/) konusundan [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/) gibi ileri konulara kadar, her öğretici Java uygulamalarında barkodların sorunsuz entegrasyonu, özelleştirilmesi ve tanınması için gereken bilgiyle sizi güçlendirecek şekilde hazırlanmıştır. Kodlama yolculuğunuzu yükseltin ve Aspose.BarCode'in geniş potansiyelini ortaya çıkarın; adım adım rehberlik ve pratik örneklerle barkod manipülasyonu sanatında ustalaşın.
 
 Aşağıda bazı yararlı kaynakların bağlantıları bulunmaktadır:
 
@@ -158,10 +152,3 @@ C: Gerekli başlangıç/bitiş sembollerini (A, B, C veya D) eklemeyi unutmak, o
 **Son güncelleme:** 2026-09-18  
 **Test edildi:** Aspose.Barcode 24.11 for .NET & Java  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

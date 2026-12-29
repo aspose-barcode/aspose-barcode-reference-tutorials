@@ -60,10 +60,6 @@ url: /zh-hant/net/itf-14-barcode-customization/itf-14-barcode-border-type-genera
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何變更邊框 – ITF-14 條碼邊框類型產生
 
 在本教學中，您將學會 **如何變更** ITF‑14 條碼的邊框，使用 Aspose.BarCode for .NET。無論您是建立包裝標籤系統，或是需要符合特定印刷標準，控制邊框類型都是必須的。我們將示範一個完整、可執行的範例，展示 **使用 C# 產生條碼**，讓您能依需求產生 ITF‑14 條碼。
@@ -205,11 +201,3 @@ ITF‑14 條碼主要用於零售業的產品包裝與標籤，編碼內容包�
 - [自訂 ITF-14 條碼邊框（使用 Aspose.BarCode .NET）](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [設定 ITF-14 條碼邊框的方式](/barcode/net/itf-14-barcode-customization/)
 - [使用 Aspose.BarCode for .NET 為 ITF-14 設定靜區](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

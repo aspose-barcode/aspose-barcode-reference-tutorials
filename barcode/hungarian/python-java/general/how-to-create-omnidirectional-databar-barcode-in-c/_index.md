@@ -54,10 +54,6 @@ title: Hogyan hozzunk létre omnidirekcionális Databar vonalkódot C#‑ban
 url: /hu/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre omnidirekcionális Databar vonalkódot C#-ban
 
 Ha **omnidirekcionális Databar vonalkódot** kell létrehoznod egy .NET alkalmazásban, ez az útmutató megmutatja a pontos lépéseket. Meg fogod látni, hogyan inicializálj egy DataBar stacked omnidirectional vonalkódot, állítsd be az X‑dimenziót, módosítsd a képarányt, és generálj PNG képeket az Aspose.BarCode segítségével.
@@ -187,8 +183,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan használjunk vonalkód-generátort C#-ban DataBar omnidirekcionális vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [DataBar stacked omnidirekcionális vonalkód C#‑ban – Teljes útmutató](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Hogyan generáljunk vonalkódot C#‑ban – vonalkód kép létrehozása C#‑ban DataBar Expanded használatával](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

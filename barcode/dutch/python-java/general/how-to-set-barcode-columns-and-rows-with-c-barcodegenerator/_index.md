@@ -34,10 +34,6 @@ title: Hoe barcodekolommen en -rijen instellen met C# BarcodeGenerator
 url: /nl/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcodekolommen en -rijen in te stellen met C# BarcodeGenerator
 
 Als je barcodekolommen in een C#‑applicatie moet instellen, laat deze tutorial de exacte stappen zien die nodig zijn. Je ziet hoe je zowel kolommen als rijen voor een DataBar Expanded Stacked‑barcode configureert en vervolgens het resultaat opslaat als een PNG‑afbeelding.
@@ -185,8 +181,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Barcode Generator-voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – hoe te genereren en te dimensioneren in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator-voorbeeld in C# – breedte en hoogte instellen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

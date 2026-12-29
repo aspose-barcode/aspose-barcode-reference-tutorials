@@ -51,10 +51,6 @@ title: C#でPlanet Barcodeを作成する – 完全ステップバイステッ�
 url: /ja/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPlanetバーコードを作成 – 完全ステップバイステップガイド
 
 **create planet barcode** 画像を作成したいと思ったことはありますか、しかしどのプロパティを調整すればよいか分からなかったことはありませんか？ あなたは一人ではありません。デフォルトの塗りつぶしバーが仕様と合わなかったり、バー幅をプリンターの DPI に合わせなければならない場合、多くの開発者が壁にぶつかります。
@@ -270,8 +266,3 @@ C#で **create planet barcode** 画像を作成するために必要なすべて
 - [Aspose を使用したバーコード作成 - Java で X & Y 次元を設定](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Aspose.BarCode を使用した Java で code128 バーコード画像を作成する方法](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java で code128 バーコードを作成し、バー高さを設定する方法](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

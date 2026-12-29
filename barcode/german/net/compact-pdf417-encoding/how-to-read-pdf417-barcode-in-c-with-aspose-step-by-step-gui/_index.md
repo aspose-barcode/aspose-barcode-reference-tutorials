@@ -76,10 +76,6 @@ title: Wie man PDF417‑Barcodes in C# mit Aspose liest – Schritt‑für‑Sch
 url: /de/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417‑Barcode in C# mit Aspose liest – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **wie man PDF417‑Barcode liest** in einer .NET‑Anwendung benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie PDF417‑Barcode in C# mit der Aspose.BarCode‑Bibliothek lesen. Egal, ob Sie gescannte Dokumente, mobile Aufnahmen oder stapelweise importierte Bilder verarbeiten, der untenstehende Code dekodiert den Barcode und extrahiert jede Macro‑PDF417‑Eigenschaft, die Sie benötigen könnten.
@@ -300,17 +296,10 @@ A: Das Feld `MacroPdf417Checksum` enthält den rohen CRC‑16‑Wert. Sie könne
 * **Mehrere Segmente kombinieren** – nach dem Lesen aller Segmente sortieren Sie nach `MacroPdf417SegmentID` und verketten `CodeText`, um die ursprüngliche Nutzlast wiederherzustellen.  
 * **Performance‑Optimierung** – für Szenarien mit hohem Durchsatz können Sie eine einzelne `BarCodeReader`‑Instanz über viele Bilder hinweg wiederverwenden und
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man PDF417 in C# liest – Komplettes Barcode‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Wie man einen Macro‑PDF417‑Barcode in C# mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Barcode aus Bild in C# lesen – Komplett‑Leitfaden mit Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

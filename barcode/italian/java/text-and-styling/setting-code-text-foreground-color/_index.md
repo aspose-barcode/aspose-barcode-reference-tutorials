@@ -13,10 +13,6 @@ url: /it/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il colore del testo del codice a barre in Java con Aspose.BarCode
 
 ## Introduzione
@@ -123,10 +119,3 @@ Hai ora imparato come **impostare il colore del testo del codice a barre** in Ja
 **Ultimo aggiornamento:** 2026-05-04  
 **Testato con:** Aspose.BarCode 24.12 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

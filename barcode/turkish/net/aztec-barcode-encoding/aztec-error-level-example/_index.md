@@ -37,10 +37,6 @@ url: /tr/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec barkod .net oluşturma ve hata düzeltmesi
 
 Bu adım adım öğreticide, Aspose.BarCode .NET kütüphanesini kullanarak farklı hata düzeltme seviyeleri içeren **create aztec barcode .net** görüntülerini nasıl oluşturacağınızı öğreneceksiniz. Paketleme, biletleme veya mobil tarama için sağlam bir barkoda ihtiyacınız olsun, hata seviyesini kontrol etmek veri kapasitesi ile hasara karşı dayanıklılığı dengelemenize yardımcı olur. Her yapılandırma seçeneğini adım adım inceleyecek, ihtiyacınız olan tam kodu gösterecek ve her ayarın neden önemli olduğunu açıklayacağız.
@@ -173,10 +169,3 @@ Herhangi bir zorlukla karşılaşırsanız, topluluk [Aspose.BarCode forum](http
 - [Aspose.BarCode for .NET ile Aztec Kod Metin Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod oluşturma](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile Aztec Sembol Modunu Ustalıkla Kullanma](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

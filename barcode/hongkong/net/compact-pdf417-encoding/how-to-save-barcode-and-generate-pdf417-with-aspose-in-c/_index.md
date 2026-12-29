@@ -64,10 +64,6 @@ title: 如何在 C# 中使用 Aspose 保存條碼並產生 PDF417
 url: /zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 C# 中儲存條碼並產生 PDF417
 
 在 C# 中使用 Aspose.BarCode 儲存條碼是一項常見需求，當您需要將資料嵌入影像檔案時。本指南將帶您完整了解產生帶有宏‑metadata 的 PDF417 條碼並將結果儲存為 PNG 影像的過程。完成後，您將了解 **how to generate PDF417**、**how to set PDF417** 選項，以及最重要的 **how to save barcode** 檔案的程式化方法。
@@ -187,8 +183,3 @@ Aspose.BarCode 提供許多 PDF417 專屬參數。以下列出您可能需要的
 - [如何使用 Aspose 產生 PDF417 條碼 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [如何在 C# 中使用 Aspose 產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [如何在 C# 中使用 Aspose.BarCode 產生條碼並加入 metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

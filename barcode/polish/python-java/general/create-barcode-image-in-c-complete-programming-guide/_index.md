@@ -65,10 +65,6 @@ title: Tworzenie obrazu kodu kreskowego w C# – kompletny przewodnik programist
 url: /pl/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazu kodu kreskowego w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie **jak generować kod kreskowy** przy użyciu biblioteki Aspose.BarCode. Zobaczysz, jak kontrolować **wysokość kodu kreskowego w pikselach**, zapisywać obraz oraz tworzyć **wiele kodów kreskowych** bez duplikowania kodu.
@@ -291,7 +287,6 @@ class Program
 
 Uruchomienie tego programu
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -299,8 +294,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

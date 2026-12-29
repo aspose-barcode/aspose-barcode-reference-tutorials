@@ -68,10 +68,6 @@ title: C#에서 마이크로 PDF417 바코드 생성 – 완전 가이드
 url: /ko/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마이크로 PDF417 바코드 생성 – 완전 가이드
 
 C# 애플리케이션에서 **마이크로 PDF417 바코드 생성**을 직접 **생성**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 재고에 태그를 붙이든, 짧은 URL을 인코딩하든, 맞춤형 스캔 솔루션을 구축하든, 이 작지만 강력한 2‑D 코드를 마스터하면 많은 번거로움을 줄일 수 있습니다.
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 - [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DataMatrix 바코드 생성 – Aspose.BarCode 프로 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /zh-hant/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.BarCode 設定條碼文字顏色
 
 ## 介紹
@@ -123,10 +119,3 @@ A: 前往 [purchase page](https://purchase.aspose.com/buy) 購買授權，解鎖
 **最後更新：** 2026-05-04  
 **測試環境：** Aspose.BarCode 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

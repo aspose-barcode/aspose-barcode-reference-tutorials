@@ -54,10 +54,6 @@ schemas:
       demonstrates this capability.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET
 
 In this tutorial you’ll learn how to **generate Aztec barcode** images and fine‑tune their aspect ratio to match the design requirements of your .NET application. Whether you need a perfectly square barcode for a badge or a wider layout for a mobile ticket, Aspose.BarCode for .NET makes the process simple, reliable, and fast.
@@ -203,15 +199,8 @@ A: Aspose.BarCode fully supports Unicode. The sample `"Åspóse.Barcóde©"` dem
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Mastering Aztec Symbol Mode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

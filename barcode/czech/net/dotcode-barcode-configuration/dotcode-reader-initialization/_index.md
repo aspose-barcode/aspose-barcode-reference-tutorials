@@ -66,10 +66,6 @@ url: /cs/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat DotCode pomocí Aspose.BarCode pro .NET
 
 ## Úvod
@@ -190,11 +186,3 @@ A5: Ano, můžete si stáhnout bezplatnou zkušební verzi na [stránce bezplatn
 - [Jak generovat DotCode čárové kódy – Průvodce konfigurací](/barcode/net/dotcode-barcode-configuration/)
 - [Vytvořit DotCode čárový kód .NET (Auto režim) s Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

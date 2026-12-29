@@ -36,10 +36,6 @@ title: Как считать штрих‑код из изображения в 
 url: /ru/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считать штрих‑код с изображения C# с помощью Aspose.BarCode
 
 Если вам нужно **считать штрих‑код с изображения C#**, этот учебник покажет готовое решение, которое можно сразу запустить. Вы узнаете, как загрузить PNG‑файл, вызвать `BarCodeReader` из Aspose.BarCode и извлечь метаданные Macro PDF417, на которые опираются многие системы доставки и учёта запасов.
@@ -212,14 +208,8 @@ Console.WriteLine($"Combined Text: {combinedText}");
 
 ## Что изучать дальше?
 
-
 В следующих учебниках рассматриваются тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

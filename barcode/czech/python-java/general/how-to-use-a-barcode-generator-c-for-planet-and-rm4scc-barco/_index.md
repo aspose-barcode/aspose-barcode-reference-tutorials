@@ -56,10 +56,6 @@ title: Jak použít generátor čárových kódů v C# pro kódy Planet a RM4SCC
 url: /cs/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat generátor čárových kódů C# pro Planet a RM4SCC čárové kódy
 
 Pokud potřebujete **barcode generator C#**, který vám umožní generovat obrázky Planet čárových kódů a ovládat přesnou výšku čáry, tento tutoriál vám přesně ukáže, jak na to. Uvidíte jak automatické velikosti, tak techniky s pevnou výškou, a také důvody za každým nastavením.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Příklad barcode generator v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem průvodce](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

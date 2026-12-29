@@ -55,10 +55,6 @@ title: كيفية إنشاء الباركود باستخدام بايثون، و
 url: /ar/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود باستخدام Python، وتحديد الأعمدة والصفوف
 
 إذا كنت بحاجة إلى **كيفية إنشاء باركود** في تطبيق Python، فإن هذا الدليل يوضح لك سير العمل الكامل. سترى كيفية تعيين الأعمدة، وكيفية تعيين الصفوف، وكيفية تصدير النتيجة كملف PNG باستخدام مكتبة شائعة لتوليد الباركود.
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

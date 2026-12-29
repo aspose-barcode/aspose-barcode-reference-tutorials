@@ -35,10 +35,6 @@ title: Hur man anger dimensioner för Mailmark‑streckkoder i C#
 url: /sv/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger dimensioner för Mailmark‑streckkoder i C#
 
 Om du behöver **hur man ställer in dimensioner** för en Mailmark‑streckkod i C#, visar den här guiden de exakta stegen. Du kommer att se hur du konfigurerar X‑dimensionen och stapelhöjden, och sedan sparar streckkoden som en PNG‑bild utan extra verktyg.
@@ -178,8 +174,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man ställer in kantlinje för ITF-14‑streckkodsanpassning](/barcode/english/net/itf-14-barcode-customization/)
 - [Hur man konfigurerar Patch Code‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/patch-code-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

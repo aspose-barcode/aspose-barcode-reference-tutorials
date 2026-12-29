@@ -46,10 +46,6 @@ title: Cara membuat barcode PDF417 dengan tata letak khusus di C#
 url: /id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode PDF417 dengan tata letak khusus di C#
 
 Jika Anda perlu **membuat barcode pdf417** untuk sistem tiket, label inventaris, atau pemindaian aplikasi seluler, tutorial ini menunjukkan proses lengkapnya. Anda akan melihat cara menghasilkan PDF417 dengan cepat dan cara menyesuaikan pengaturan PDF417 seperti kolom dan baris, sehingga barcode sesuai dengan batasan desain Anda.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan barcode PDF417 di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Cara menghasilkan barcode dan menyesuaikan barcode PDF417 di C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Cara membuat barcode PDF417 dan mengekspor PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

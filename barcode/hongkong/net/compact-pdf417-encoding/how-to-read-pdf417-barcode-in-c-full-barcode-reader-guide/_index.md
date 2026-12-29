@@ -52,10 +52,6 @@ title: 如何在 C# 中讀取 PDF417 條碼 – 完整條碼閱讀指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中讀取 PDF417 條碼 – 完整條碼閱讀器指南
 
 如果您需要在 .NET 應用程式中 **how to read PDF417 barcode**，本指南將為您展示一個即時可執行的解決方案。您將會看到如何使用流行的條碼函式庫 **read barcode from image C#**，並在不需額外工具的情況下取得所有 Macro PDF417 屬性。
@@ -243,8 +239,3 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 - [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器指南](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [如何在 C# 中使用條碼閱讀器範例解碼 PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

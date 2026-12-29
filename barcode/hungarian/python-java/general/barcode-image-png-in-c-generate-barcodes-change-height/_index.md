@@ -36,10 +36,6 @@ title: Vonalkód kép PNG C#-ban, vonalkódok generálása, magasság módosít�
 url: /hu/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode image PNG C#‑ban – vonalkódok generálása, magasság módosítása
 
 Ha **barcode image PNG**-re van szükséged C#‑ban, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan generálj postai vonalkódokat, hogyan hozz létre egy Planet vonalkódot, és hogyan változtasd meg a vonalkód magasságát anélkül, hogy elhagynád az IDE‑t.
@@ -171,7 +167,6 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -179,8 +174,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyedi magasságú vonalkód létrehozása – egydimenziós vonalkódok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Barcode kép létrehozása C#‑ban – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

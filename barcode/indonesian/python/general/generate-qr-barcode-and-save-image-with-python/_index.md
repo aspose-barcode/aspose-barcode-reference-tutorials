@@ -35,10 +35,6 @@ title: Buat kode QR dan simpan gambar dengan Python
 url: /id/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat QR barcode dan simpan gambar dengan Python
 
 Jika Anda perlu **generate QR barcode** dalam aplikasi Python, panduan ini menunjukkan cara melakukannya menggunakan library Aspose.Barcode. Anda juga akan belajar cara yang benar untuk **save barcode image** ke folder lokal, mengambil detail versi library, dan menangani segmen codetext yang diperluas.
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cara membuat barcode Code 128 dan menyimpan gambar barcode dengan Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Cara membuat barcode DataMatrix di Python dengan Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

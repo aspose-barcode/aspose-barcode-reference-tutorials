@@ -70,10 +70,6 @@ url: /vi/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Patch Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -225,11 +221,3 @@ A: Tài liệu có sẵn tại [Aspose.BarCode for Java documentation](https://r
 - [Tạo Mã Vạch với Aspose - Đặt Kích thước X & Y trong Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Tạo Mã Vạch Java – Đặt Độ phân giải Ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Cách tạo ảnh mã code128 trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

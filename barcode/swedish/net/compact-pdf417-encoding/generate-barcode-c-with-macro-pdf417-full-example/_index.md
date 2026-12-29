@@ -46,10 +46,6 @@ title: Generera streckkod C# med Macro PDF417 – fullständigt exempel
 url: /sv/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkod C# med Macro PDF417 – fullständigt exempel
 
 Om du behöver **generera streckkod C#** för ett Macro PDF417‑format, visar den här guiden en färdig‑att‑köra‑lösning. Du får se hur du **genererar pdf417**, bäddar in anpassad text och **genererar streckkod bildfil** i ett enda, självständigt program.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generera streckkod bild – Code 93 med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

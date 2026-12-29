@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Planet 符號建立條碼產生器範例
 url: /zh-hant/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 條碼產生器範例 – 產生 Planet 條碼並建立條碼圖像
 
 如果您需要 C# 的 **條碼產生器範例**，本指南將精確示範如何在幾行程式碼內產生 Planet 條碼並建立條碼圖像 (c#)。您將看到一個完整、可直接執行的解決方案，能直接放入任何 .NET 專案中。
@@ -207,8 +203,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [建立 Planet 條碼圖像 – 步驟指南](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [條碼產生器 C# – 建立 Planet 條碼與 RM4SCC 範例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [使用條碼產生器範例建立 C# 條碼圖像](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

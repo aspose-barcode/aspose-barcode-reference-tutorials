@@ -85,10 +85,6 @@ url: /cs/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód code 128 s GS1 pomocí Aspose.BarCode
 
 V tomto tutoriálu se naučíte, jak **vytvořit čárový kód code 128**, který splňuje standard GS1 pomocí knihovny Aspose.BarCode pro .NET. Ať už potřebujete čárový kód pro inventář, přepravu nebo pokladnu, tento průvodce vás provede každým krokem – od nastavení vývojového prostředí až po uložení finálního obrázku – takže můžete během několika minut začít generovat spolehlivé čárové kódy.
@@ -203,10 +199,3 @@ A: Aspose nabízí trvalé, předplatné a cloud‑based licenční modely. Zku�
 
 - [Jak vytvořit ITF-14 čárový kód .NET – komplexní tutoriály Aspose.BarCode](/barcode/net/)
 - [Generovat jednorozměrné Databar 2D čárové kódy pomocí Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

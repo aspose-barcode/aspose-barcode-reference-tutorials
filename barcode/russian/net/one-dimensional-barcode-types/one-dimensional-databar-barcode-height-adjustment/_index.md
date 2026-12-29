@@ -10,10 +10,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить высоту штрихкода для одностороннего Databar
 
 В мире автоматизированной маркировки **как настроить размеры штрихкода** может стать решающим фактором между успешным сканированием и ошибкой. С Aspose.BarCode для .NET вы получаете пиксельный контроль над каждым элементом, включая высоту полос. В этом руководстве мы пошагово покажем, как изменить высоту штрихкода (в пикселях) для одностороннего Databar, чтобы вы могли адаптировать вывод под упаковку, печать или пользовательский интерфейс. Поехали!
@@ -130,10 +126,3 @@ Aspose.BarCode для .NET предоставляет возможности с�
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.BarCode 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

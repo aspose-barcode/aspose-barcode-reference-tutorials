@@ -36,10 +36,6 @@ title: Buat Kode Bar PDF417 di .NET – Panduan Pemrograman Lengkap
 url: /id/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Kode Batang PDF417 di .NET – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create PDF417 barcode** dalam aplikasi .NET tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus bertanya *how to generate barcode* yang cocok dengan tata letak tertentu tanpa membuat ukuran file menjadi besar.  
@@ -197,8 +193,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara menghasilkan kode batang Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menghasilkan Kode Batang DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

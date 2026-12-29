@@ -35,10 +35,6 @@ title: วิธีใช้ ECI ในการสร้าง QR code ด้�
 url: /th/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ ECI ในการสร้าง QR code ด้วย Python
 
 หากคุณต้องการ **how to use eci** ขณะสร้าง QR codes คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีสร้าง QR จากข้อความ, ล้าง builder, และบันทึกภาพ QR — ทั้งหมดด้วยไม่กี่บรรทัดของ Python
@@ -249,8 +245,3 @@ if __name__ == "__main__":
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

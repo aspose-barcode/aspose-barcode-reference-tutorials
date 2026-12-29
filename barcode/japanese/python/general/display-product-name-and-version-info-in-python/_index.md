@@ -32,10 +32,6 @@ title: Pythonで製品名とバージョン情報を表示する
 url: /ja/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で製品名とバージョン情報を表示する
 
 ライブラリから **製品名** を表示したい場合、このガイドが具体的な手順を示します。さらに **リリース日を出力** する方法、**バージョン取得** のやり方、**マイナーバージョンの表示** を簡潔な Python コードで学べます。
@@ -236,7 +232,6 @@ if __name__ == "__main__":
 
 ![Terminal output showing product name and version details](image.png "Terminal output")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -244,8 +239,3 @@ if __name__ == "__main__":
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

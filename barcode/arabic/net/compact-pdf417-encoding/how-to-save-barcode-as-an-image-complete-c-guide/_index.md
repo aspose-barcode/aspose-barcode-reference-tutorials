@@ -34,10 +34,6 @@ title: كيفية حفظ الباركود كصورة – دليل C# الكام�
 url: /ar/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود – دليل C# الكامل
 
 إذا كنت بحاجة إلى **how to save barcode** في تطبيق .NET، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستقوم بإنشاء باركود MicroPDF417، وتعديل أبعاده، واختيار عدد الأعمدة، وأخيرًا كتابة الصورة إلى القرص كملف PNG. في نهاية الدليل ستفهم لماذا كل إعداد مهم وكيفية إنتاج صورة باركود جاهزة للإنتاج في بضع أسطر فقط من C#.
@@ -220,7 +216,6 @@ class Program
 
 ---
 
-
 **آخر تحديث:** 2026-10-09  
 **تم الاختبار مع:** Aspose.BarCode 24.10 لـ .NET  
 **المؤلف:** Aspose
@@ -230,11 +225,3 @@ class Program
 - [إنشاء PNG للباركود في C دليل خطوة بخطوة](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [كيفية إنشاء صورة باركود في C دليل Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [ضبط حجم الباركود C دليل لإنشاء باركود Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

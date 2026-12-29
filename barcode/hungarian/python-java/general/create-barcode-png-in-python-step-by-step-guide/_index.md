@@ -64,10 +64,6 @@ title: Barcode PNG létrehozása Pythonban – lépésről lépésre útmutató
 url: /hu/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG létrehozása Pythonban – lépésről‑lépésre útmutató
 
 Ha **barcode PNG** fájlokat szeretnél létrehozni Python‑alkalmazásodból, ez a tutorial pontosan megmutatja, hogyan. Végigvezetünk a **barcode kép** generálásán az Aspose.BarCode segítségével, és különösen **planet barcode** létrehozásán egyedi méretekkel.
@@ -256,8 +252,3 @@ A fenti lépések elsajátításával most már tudod, **hogyan generálj barcod
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hur man sparar streckkod i C# – Generera PDF417‑streckkoder
 url: /sv/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du streckkod i C# – Generera PDF417‑streckkoder
 
 Har du någonsin funderat på **hur man sparar streckkod**‑bilder direkt från din C#‑applikation? Kanske bygger du ett biljettsystem, ett lagerhanteringsverktyg, eller bara behöver ett snabbt sätt att bädda in data i ett utskrivbart format. Oavsett så har du hamnat på rätt ställe. I den här guiden går vi igenom exakt vilka steg som krävs för att generera en PDF417‑streckkod och spara den som en PNG‑fil – utan mystiska bibliotek, utan dolda knep.
@@ -220,17 +216,10 @@ Att leka med dessa inställningar är det snabbaste sättet att förstå *hur ma
 
 4. **
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

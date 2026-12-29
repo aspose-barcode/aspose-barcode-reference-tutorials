@@ -69,10 +69,6 @@ url: /ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترميز GS1 Coupon UPC-A Code 128
 
 ## مقدمة
@@ -226,10 +222,3 @@ gen.Save($"{path}Gs1CouponUpcaCode128.png", BarCodeImageFormat.Png);
 - [إنشاء باركود Aztec مع ترميز النص باستخدام Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [كيفية توليد باركود DataMatrix باستخدام Aspose.BarCode for .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
 - [إنشاء باركود Databar أحادي الأبعاد 2D باستخدام Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

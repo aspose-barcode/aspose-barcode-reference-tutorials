@@ -58,10 +58,6 @@ title: Hur man läser PDF417-streckkod c# – komplett steg‑för‑steg‑guid
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så läser du PDF417-streckkod c# – komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man läser PDF417** från en bild med C#? Du är inte ensam. De flesta utvecklare stöter på problem när de måste extrahera de utökade Macro‑PDF417‑fälten från ett skannat dokument. Den goda nyheten? Med bara några rader kod kan du **läsa PDF417-streckkod c#**, avkoda flera streckkoder i samma bild och hämta varje dold egenskap som specifikationen erbjuder.
@@ -347,9 +343,3 @@ A: Ja – efter att ha anropat `ReadBarCodes()` filtrerar du samlingen med `resu
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Read Multiple Barcodes C Complete Guide With Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

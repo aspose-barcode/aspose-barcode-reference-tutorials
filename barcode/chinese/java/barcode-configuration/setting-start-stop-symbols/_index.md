@@ -42,10 +42,6 @@ url: /zh/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – 使用起始/结束符号创建条形码图像
 
 ## 介绍
@@ -200,10 +196,3 @@ generator.save(dataDir + "startAndStopSymbols.png");
 - [在 Java 中使用 Aspose.BarCode 验证校验和并创建 Codabar 条形码](/barcode/java/checksum-and-validation/)
 - [使用 Aspose 创建条形码 - 在 Java 中设置 X 与 Y 尺寸](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何生成 barcode java：创建精确条形码图像](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

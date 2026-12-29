@@ -52,10 +52,6 @@ url: /cs/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení čitelnosti čárových kódů pomocí vlastních rozměrů v Javě
 
 ## Úvod
@@ -239,10 +235,3 @@ A: Rozhodně. Použijte `BarCodeImageFormat.Png` a nastavte barvu pozadí na tra
 - [Nastavení rozlišení obrázku čárového kódu](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Nastavení jednotky velikosti obrázku čárového kódu](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Konfigurace vlastní velikosti čárového kódu](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

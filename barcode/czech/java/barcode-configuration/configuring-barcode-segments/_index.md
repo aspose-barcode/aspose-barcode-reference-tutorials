@@ -68,10 +68,6 @@ url: /cs/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace čárového kódu s segmenty v Javě
 
 V dnešním rychle se rozvíjejícím digitálním světě je **jak generovat segmentovaný čárový kód v Javě** efektivně běžnou otázkou pro vývojáře Java. Aspose.BarCode pro Java tuto úlohu zjednodušuje a umožňuje vytvořit sofistikované čárové kódy se segmentovanými daty během několika řádků kódu. Tento tutoriál vás provede celým procesem – od nastavení prostředí až po uložení finálního obrázku – takže můžete sebejistě přidat funkci čárového kódu do jakékoli Java aplikace.
@@ -188,15 +184,8 @@ A: Ano, prozkoumejte funkce Aspose.BarCode prostřednictvím [bezplatné zkušeb
 **Testováno s:** Aspose.BarCode Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak generovat čárový kód v Javě – Kompletní průvodce konfigurací](/barcode/java/barcode-configuration/)
 - [Generovat čárový kód v Javě: Ukládání do streamů s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java knihovna čárových kódů – Přidat čárový kód do PDF pomocí Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

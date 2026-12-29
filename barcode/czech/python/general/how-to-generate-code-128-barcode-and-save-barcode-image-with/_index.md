@@ -35,10 +35,6 @@ title: Jak vygenerovat čárový kód Code 128 a uložit obrázek čárového 
 url: /cs/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat čárový kód Code 128 a uložit obrázek čárového kódu pomocí Aspose.BarCode
 
 Pokud potřebujete **vygenerovat čárový kód Code 128** a **uložit obrázek čárového kódu** v projektu Python, tento tutoriál ukazuje přesné kroky. Pomocí `ExtCodetextBuilder` z Aspose.BarCode můžete vložit obyčejný text a segmenty Unicode do jednoho payloadu a poté výsledek vykreslit jako soubor PNG.
@@ -167,8 +163,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generování čárového kódu Code128 s Aspose.Barcode v Pythonu – Kompletní průvodce](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Jak generovat čárový kód v Pythonu – kompletní průvodce krok za krokem](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

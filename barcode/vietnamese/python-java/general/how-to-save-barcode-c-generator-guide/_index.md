@@ -35,10 +35,6 @@ title: Cách Lưu Mã Vạch – Hướng Dẫn Trình Tạo C#
 url: /vi/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Mã Vạch – Hướng Dẫn C# Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách lưu mã vạch** trực tiếp từ ứng dụng C# của mình chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần một cách đáng tin cậy để tạo DataBar và sau đó xuất ảnh mã vạch cho hoá đơn, vé hoặc nhãn sản phẩm. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp ngắn gọn, từ đầu đến cuối sử dụng lớp **BarcodeGenerator**, để bạn có thể tạo DataBar, điều chỉnh tỷ lệ khung hình, và cuối cùng xuất ảnh mã vạch chỉ với vài dòng code.
@@ -236,14 +232,8 @@ Chúc bạn lập trình vui vẻ, và đừng ngại thử nghiệm các symbol
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

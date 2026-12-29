@@ -33,10 +33,6 @@ title: Cara membuat contoh generator kode batang di C#
 url: /id/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh generator barcode di C# – panduan pemrograman lengkap
 
 Jika Anda membutuhkan **contoh generator barcode** untuk proyek .NET, panduan ini menunjukkan secara tepat cara membuat, mengonfigurasi, dan menyimpan barcode DataBar Omni‑Directional menggunakan C#. Anda akan belajar cara mengubah tinggi, menyesuaikan dimensi barcode, dan menghasilkan gambar PNG berkualitas tinggi—semua dalam satu aplikasi konsol yang dapat dijalankan.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

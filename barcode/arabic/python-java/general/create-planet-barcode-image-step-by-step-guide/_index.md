@@ -77,10 +77,6 @@ title: إنشاء صورة باركود كوكب – دليل خطوة بخطو�
 url: /ar/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود كوكب – دليل C# كامل
 
 هل تساءلت يومًا **كيف تُنشئ باركود كوكب** لنظام مراسلات أو تطبيق لوجستي؟ لستَ الوحيد الذي يواجه هذه المسألة. في هذا الدرس سنستعرض كل ما تحتاجه **لإنشاء صورة باركود كوكب**، بدءًا من أساسيات الفئة `BarcodeGenerator` إلى تعديل البُعد X واستبدال الأشرطة المملوءة بأخرى فارغة.
@@ -305,8 +301,3 @@ namespace PlanetBarcodeDemo
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /tr/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode kullanarak .NET'te DataMatrix kod metni oluşturma
 
 Modern .NET uygulamalarına barkod entegrasyonu artık niş bir görev değil—envanter, lojistik ve mobil tarama çözümleri için temel bir gereksinim. Bu rehberde **Aspose.BarCode nasıl kullanılacağını** öğrenecek, genişletilmiş kod metniyle bir DataMatrix barkodu yapılandıracak, görüntüyü oluşturacak ve programlı olarak doğrulayacaksınız. Bu yaklaşımın envanter barkodu oluşturmak için neden ideal olduğunu ve .NET Core veya .NET 6 projelerine nasıl uyduğunu göreceksiniz.
@@ -207,10 +203,3 @@ A5: Resmi Aspose.BarCode forumu, yardım almak için en iyi yerdir: **[Aspose.Ba
 - [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET (C#) ile ASCII modunda DataMatrix barkodu oluşturma](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET kullanarak Metin Kodlamalı Aztec Barkod Oluşturma](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hoe genereer je een barcode met speciale tekens in C#
 url: /nl/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode met speciale tekens te genereren in C#
 
 Als je een barcode met speciale tekens in C# moet genereren, laat deze gids je een complete, kant‑klaar oplossing zien. Of je nu accenten letters zoals **Å** of symbolen zoals **©** codeert, de onderstaande stappen laten je een MacroPdf417‑barcode maken die elk teken precies behoudt zoals je het hebt getypt.
@@ -180,8 +176,6 @@ Het aanpakken van deze punten zorgt ervoor dat hoe je barcode c# genereert een s
 
 Kopieer het volledige programma hieronder naar een nieuw console‑project en voer het uit. Er is geen extra configuratie nodig naast het NuGet‑pakket.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -189,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Barcode met speciale tekens – Complete gids voor het genereren van PDF417](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Hoe een barcode‑afbeelding te genereren met Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Hoe een PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ar/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فك تشفير الباركود في Java باستخدام Aspose.BarCode بسرعة
 
 ## المقدمة
@@ -172,10 +168,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [قراءة الباركود Java: قارئ باركود عالي الأداء لمعالجة الصور بشكل أسرع](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [قراءة الباركود من الصورة – إتقان استخراج منطقة الباركود في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – الحصول على جودة التعرف على الباركود بالنسبة المئوية](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

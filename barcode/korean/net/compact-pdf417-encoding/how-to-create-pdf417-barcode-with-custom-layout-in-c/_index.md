@@ -44,10 +44,6 @@ title: C#에서 사용자 지정 레이아웃으로 PDF417 바코드 생성 방�
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 레이아웃으로 PDF417 바코드 생성 방법
 
 티켓팅 시스템, 재고 태그 또는 모바일‑앱 스캔을 위해 **pdf417 바코드 생성**이 필요하다면, 이 튜토리얼은 전체 과정을 보여줍니다. PDF417을 빠르게 생성하는 방법과 열 및 행과 같은 PDF417 설정을 사용자 정의하여 바코드가 디자인 제약에 맞도록 하는 방법을 확인할 수 있습니다.
@@ -249,8 +245,3 @@ Pdf417Helper.CreatePdf417(
 - [C#에서 PDF417 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 바코드 생성 및 PDF417 바코드 사용자 정의 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [C#에서 PDF417 바코드 생성 및 PNG 내보내기 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

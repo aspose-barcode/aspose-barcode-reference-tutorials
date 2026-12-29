@@ -53,10 +53,6 @@ title: สร้างบาร์โค้ด PNG ด้วย C# – คู่
 url: /th/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PNG ของบาร์โค้ดใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างไฟล์ PNG ของบาร์โค้ด** ด้วย C# คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้สร้างบาร์โค้ด DataBar แบบ stacked omnidirectional, บันทึกเป็นไฟล์ PNG, และเรียนรู้ **วิธีเปลี่ยนอัตราส่วน** เพื่อให้เหมาะกับสภาพแวดล้อมการสแกนที่แตกต่างกัน
@@ -207,8 +203,3 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

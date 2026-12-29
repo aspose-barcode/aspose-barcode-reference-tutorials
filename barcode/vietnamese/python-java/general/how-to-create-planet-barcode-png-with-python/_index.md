@@ -53,10 +53,6 @@ title: Cách tạo mã vạch hành tinh PNG bằng Python
 url: /vi/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch Planet PNG bằng Python
 
 Nếu bạn cần **tạo mã vạch planet PNG**, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng Python. Bạn cũng sẽ học **cách tạo mã vạch planet** từng bước, cấu hình giao diện của nó và lưu kết quả dưới dạng ảnh PNG chất lượng cao.
@@ -182,8 +178,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo mã vạch png trong Python – Hướng dẫn đầy đủ Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Tạo mã vạch PNG trong Python – hướng dẫn từng bước](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

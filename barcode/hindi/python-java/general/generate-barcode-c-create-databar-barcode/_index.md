@@ -50,10 +50,6 @@ title: बारकोड जेनरेट करें C# – DataBar बा�
 url: /hi/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड C# जनरेट करें – DataBar बारकोड बनाएं
 
 क्या आप **बारकोड C# जनरेट** करना चाहते हैं बिना अनगिनत दस्तावेज़ों में उलझे? आप सही जगह पर हैं। इस गाइड में हम **DataBar बारकोड** बनाने, उसकी आयामों को समायोजित करने, और अंत में **बारकोड छवि निर्यात** करने की प्रक्रिया को कुछ ही C# लाइनों में दिखाएंगे।
@@ -221,8 +217,3 @@ class Program
 - [बारकोड छवि उत्पन्न करें – GS1 कूपन UPC‑A डेटाबार](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Aspose.BarCode for .NET के साथ कस्टम एस्पेक्ट रेशियो वाला Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [DataMatrix बारकोड जनरेट करें – Aspose.BarCode के साथ प्रो गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

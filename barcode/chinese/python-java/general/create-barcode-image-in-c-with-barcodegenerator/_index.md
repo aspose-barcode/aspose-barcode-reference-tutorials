@@ -48,10 +48,6 @@ title: 使用 BarCodeGenerator 在 C# 中创建条形码图像
 url: /zh/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 BarCodeGenerator 在 C# 中创建条形码图像
 
 如果您需要在 .NET 应用程序中**创建条形码图像**，本指南将向您展示如何使用 `BarCodeGenerator` 类完成此操作。无论您是在构建零售 POS 系统还是库存跟踪工具，您都将学习生成 DataBar 符号、控制条形码图像大小，以及一次性生成多个条形码。
@@ -216,8 +212,6 @@ foreach (var file in files)
 
 下面是完整的程序示例，涵盖从初始化到验证的所有步骤。将代码复制到新建的控制台项目中并运行。
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
@@ -225,8 +219,3 @@ foreach (var file in files)
 - [生成条形码图像 – GS1 优惠券 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

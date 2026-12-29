@@ -31,10 +31,6 @@ title: C#でPDF417バーコードを生成する方法 – 完全ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを生成する – 完全ガイド
 
 モバイルチケット、IDカード、在庫ラベル用に **PDF417 バーコードを生成** する必要がある場合、このチュートリアルでその手順を正確に示します。数行の C# コードだけで、バーコード画像の生成、サイズの縮小、正確なバーコード寸法の設定方法が分かります。
@@ -220,8 +216,3 @@ class Program
 - [C# で PDF417 バーコードを生成し、バーコードサイズを設定する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [C# で PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# でマイクロ PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

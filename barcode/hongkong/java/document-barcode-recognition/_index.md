@@ -13,10 +13,6 @@ url: /zh-hant/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在文件中使用 Aspose.BarCode 讀取條碼 – 精通 Java 識別
 
 您是否已準備好將 Java 應用程式提升到新高度？在本完整指南中，**您將學會如何使用 Aspose.BarCode 從各種文件格式中讀取條碼**。無論您是資深開發者或剛入門，這些教學都能讓您有信心在 Java 中整合條碼偵測、提升資料擷取效率，並簡化文件工作流程。
@@ -87,10 +83,3 @@ A: 請確認條碼符號系統受支援，且影像解析度符合最低 DPI 建
 **最後更新：** 2026-04-08  
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man avkodar PDF417‑streckkoder i C# – fullständig guide
 url: /sv/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man avkodar PDF417‑streckkoder i C# – fullständig guide
 
 Om du behöver **how to decode pdf417** i ett .NET‑projekt, visar den här handledningen de exakta stegen. Du kommer att se hur du läser flera streckkoder från en enda bild och visar streckkoddata i en tydlig konsolutskrift. I slutet har du ett färdigt C#‑program som hanterar Macro PDF417‑avkodning utan några saknade delar.
@@ -206,8 +202,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man läser PDF417 i C# – komplett streckkodsexempel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Hur man genererar PDF417‑streckkod med Aspose – komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hur man ställer in felnivå i PDF417‑streckkod – komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

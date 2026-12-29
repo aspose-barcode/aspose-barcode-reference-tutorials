@@ -12,10 +12,6 @@ keywords:
 - Aspose.BarCode Java image manipulation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Border to Barcode Images in Java
 
 ## Introduction
@@ -88,10 +84,3 @@ A: While Aspose.BarCode can generate rotated static images, you would need addit
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

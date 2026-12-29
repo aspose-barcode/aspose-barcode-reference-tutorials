@@ -48,10 +48,6 @@ title: Hur du skapar en mikro‑PDF417‑streckkod i C# – steg‑för‑steg�
 url: /sv/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar micro PDF417 streckkod i C# – steg‑för‑steg guide
 
 Om du behöver **skapa micro PDF417 streckkod** för ett biljettsystem, lageretikett eller mobilskanning, visar den här handledningen exakt hur. Du får se det kompletta C#‑programmet som genererar en streckkod‑PNG, lära dig hur du ställer in streckkodsdimensioner och förstå varje konfigurationsalternativ.
@@ -201,17 +197,10 @@ Nästa steg är att utforska relaterade ämnen som **att skapa QR‑koder med As
 
 Känn dig fri att experimentera med olika datasträngar, kolumnantal och X‑dimension‑värden för att passa just din skanningsmiljö. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

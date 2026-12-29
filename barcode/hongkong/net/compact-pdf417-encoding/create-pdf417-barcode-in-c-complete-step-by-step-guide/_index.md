@@ -48,10 +48,6 @@ title: 在 C# 中建立 PDF417 條碼 – 完整逐步指南
 url: /zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PDF417 條碼 – 完整步驟指南
 
 是否曾需要**建立 pdf417 條碼**，卻不確定該選擇哪個函式庫或設定？您並不孤單——許多開發者在首次嘗試 GS1‑Micro‑PDF417 時都會碰到這個問題。好消息是，只要幾行 C# 程式碼，就能產生格式正確的條碼，調整外觀，並直接將影像寫入磁碟。
@@ -206,8 +202,3 @@ class Program
 - [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /el/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε γραμμωτούς κώδικες με συγκεκριμένη σειρά χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -162,10 +158,3 @@ for (FoundBarCodes barcode : found) {
 **Τελευταία Ενημέρωση:** 2026-04-08  
 **Δοκιμάστηκε Με:** Aspose.BarCode 24.10 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan használjuk az ECI-t a QR‑kód generálásához Pythonban
 url: /hu/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az ECI-t QR-kód generálásához Pythonban
 
 Ha **how to use eci**-re van szükséged QR-kódok létrehozásakor, ez az útmutató bemutatja a pontos lépéseket. Meg fogod látni, hogyan generálj QR-kódot szövegből, hogyan töröld a builder-t, és végül hogyan mentsd el a QR-képet – mindezt néhány Python sorral.
@@ -248,8 +244,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használatával](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Hogyan generáljunk vonalkódot Pythonban – teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

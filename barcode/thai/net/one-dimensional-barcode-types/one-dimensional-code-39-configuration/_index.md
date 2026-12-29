@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่า Code 39 แบบมิติเดียว
 
 ## คำแนะนำ
@@ -123,10 +119,3 @@ gen.Save($"{path}OneCSCode39WithChecksum.png", BarCodeImageFormat.Png);
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

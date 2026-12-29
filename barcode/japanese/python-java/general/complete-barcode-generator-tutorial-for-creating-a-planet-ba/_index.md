@@ -52,10 +52,6 @@ title: PythonでPlanetバーコードを作成するための完全なバーコ�
 url: /ja/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 完全なバーコードジェネレータチュートリアル：PythonでPlanetバーコードを作成する方法
 
 Planetバーコードの作成手順を詳しく解説した **バーコードジェネレータチュートリアル** が必要な方へ。本ガイドでは、すぐに実行できるソリューションを提供します。Planetバーコードの作成、バー幅の設定、空白バーの構成、PNG画像としての保存まで、数ステップで完了します。
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

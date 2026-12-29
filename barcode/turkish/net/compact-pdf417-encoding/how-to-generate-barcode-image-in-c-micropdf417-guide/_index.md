@@ -49,10 +49,6 @@ title: C#'ta Barkod Görüntüsü Nasıl Oluşturulur – MicroPdf417 Kılavuzu
 url: /tr/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Barkod Görüntüsü Nasıl Oluşturulur – MicroPdf417 Kılavuzu
 
 C#’ta **barkod görüntüsü nasıl oluşturulur** sorusunu hiç merak ettiniz mi, sonsuz belgeler arasında dolaşmadan? Tek başınıza değilsiniz. Bir biletleme sistemi, bir ürün kataloğu oluşturuyor olun ya da sadece hızlı bir QR‑stil koduna ihtiyacınız olsun, barkod oluşturmayı öğrenmek zaman ve baş ağrısını tasarruf ettirebilir.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

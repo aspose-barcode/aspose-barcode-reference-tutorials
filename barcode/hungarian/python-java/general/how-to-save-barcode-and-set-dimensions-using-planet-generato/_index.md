@@ -53,10 +53,6 @@ title: Hogyan mentse el a vonalkódot és állítsa be a méreteket a Planet gen
 url: /hu/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot és állítsa be a méreteket a Planet generátorral
 
 **How to save barcode** gyakori feladat, amikor programozottan generál vonalkódokat. Ebben az útmutatóban megtanulja, **hogyan állítsa be a méreteket** és **hogyan hozza létre a Planet vonalkód** képeket az Aspose.BarCode Python API-val, majd hogyan tárolja őket PNG fájlokként a lemezen.
@@ -225,17 +221,10 @@ Most már tudja, **hogyan mentse el a vonalkód képeket**, **hogyan állítsa b
 
 Jó kódolást, és élvezze a tiszta, nyomtatható vonalkódokat, amelyeket most már néhány Python sorral előállíthat!
 
-
 ## Mit kellene legközelebb megtanulnia?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészletet tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

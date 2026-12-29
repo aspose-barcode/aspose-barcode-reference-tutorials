@@ -55,10 +55,6 @@ title: Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn đầy đ�
 url: /vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch PDF417 với Aspose – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch PDF417** với Aspose mà không phải lục lọi qua vô vàn tài liệu API? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống bán vé, nhãn vận chuyển, hay tài liệu bảo mật, việc nắm vững **cách tạo mã vạch PDF417** là một kỹ năng hữu ích cho bất kỳ nhà phát triển .NET nào.
@@ -244,8 +240,3 @@ Những hướng dẫn sau đây bao quát các chủ đề liên quan chặt ch
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Generátor čárových kódů v C# – Průvodce vlastními rozměry čá
 url: /cs/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – Průvodce vlastním rozměrem čárových kódů
 
 Už jste se někdy zamysleli, jak nechat **barcode generator c#** vytvořit přesně požadovanou velikost? Nejste v tom sami. Ať už tisknete štítky produktů na výrobní ploše nebo generujete QR‑stylové značky pro inventurní systém, získání správných rozměrů je zásadní.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření čárového kódu s vlastní výškou – Jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Jednorozměrná úprava výšky Databar čárového kódu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Přizpůsobení poměru stran kódu 16K s Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

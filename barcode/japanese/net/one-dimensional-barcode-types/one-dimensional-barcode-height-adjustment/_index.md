@@ -8,10 +8,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードのカスタム高さの作成 – 1次元バーコード
 
 .NET アプリケーションで **バーコードのカスタム高さを作成** する必要がある場合、Aspose.BarCode for .NET は 1 次元バーコードの外観を完全にコントロールできる機能を提供します。在庫ラベル、POS レシート、出荷タグなどを作成する際に、バーコードの高さを微調整できることで、最適なスキャン性能と洗練された外観を実現できます。このステップバイステップガイドでは、Aspose.BarCode for .NET を使用して 1 次元バーコードの高さを調整する方法をすべて解説します。
@@ -116,10 +112,3 @@ A: Aspose.BarCode の .NET プロジェクトでの使用方法についての�
 **最終更新日:** 2026-02-22  
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cara menghasilkan barcode Code 128 dan menyimpan gambar barcode dengan As
 url: /id/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode Code 128 dan menyimpan gambar barcode dengan Aspose.BarCode
 
 Jika Anda perlu **menghasilkan barcode Code 128** dan **menyimpan gambar barcode** dalam proyek Python, tutorial ini menunjukkan langkah‑langkah tepatnya. Dengan menggunakan `ExtCodetextBuilder` dari Aspose.BarCode, Anda dapat menyematkan teks biasa dan segmen Unicode dalam satu payload, kemudian merender hasilnya sebagai file PNG.
@@ -165,8 +161,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Menghasilkan Barcode Code128 dengan Aspose.Barcode Python – Panduan Lengkap](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Cara menghasilkan barcode di Python – panduan langkah demi langkah lengkap](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

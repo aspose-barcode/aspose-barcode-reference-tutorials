@@ -36,10 +36,6 @@ title: Создание Planet Barcode на C# – пошаговое руко�
 url: /ru/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода Planet в C# – пошаговое руководство
 
 Когда‑нибудь нужно было **создать штрих‑код Planet**, но не знали, с чего начать? В этом руководстве вы увидите, **как генерировать штрих‑код Planet** с помощью библиотеки Aspose.Barcode, используя как параметры высоты по умолчанию, так и пользовательские.
@@ -212,8 +208,3 @@ static void VerifyBarcodes()
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

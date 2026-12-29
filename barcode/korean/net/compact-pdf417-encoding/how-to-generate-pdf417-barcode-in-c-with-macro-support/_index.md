@@ -50,10 +50,6 @@ title: C#에서 매크로 지원을 포함한 PDF417 바코드 생성 방법
 url: /ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 매크로 지원을 포함한 PDF417 바코드 생성 방법
 
 C#에서 PDF417 바코드를 생성해야 한다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 물류 라벨 시스템을 구축하든 대용량 데이터 블록을 인코딩하든, PDF417 바코드 설정을 구성하고 매크로 PDF417 바코드를 만든 뒤 결과를 PNG 이미지로 저장하는 방법을 확인할 수 있습니다.
@@ -205,8 +201,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [C#와 Aspose.BarCode를 사용해 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Aspose.BarCode를 이용한 C# 매크로 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [C#에서 Aspose로 바코드 저장 및 PDF417 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

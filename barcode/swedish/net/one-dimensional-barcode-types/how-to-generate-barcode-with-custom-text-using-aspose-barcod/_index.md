@@ -61,10 +61,6 @@ title: Hur man genererar streckkod med anpassad text med Aspose.BarCode för .NE
 url: /sv/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här genererar du en streckkod med anpassad text med Aspose.BarCode för .NET
 
 Att generera en streckkod med anpassad text är ett vanligt krav när du behöver bädda in identifierare, tidsstämplar eller annan metadata direkt i en visuell kod. Denna handledning visar hur du genererar en Macro PDF417‑streckkod som innehåller anpassad text och en komplett uppsättning metadata, med hjälp av **Aspose.BarCode**‑biblioteket för .NET.
@@ -240,8 +236,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur du skapar PDF417‑streckkod med Aspose – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generera streckkod från text med Aspose.BarCode – C#‑guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Hur du använder Aspose.BarCode för att skapa DataMatrix‑kodtext i .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

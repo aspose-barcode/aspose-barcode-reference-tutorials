@@ -78,10 +78,6 @@ title: Παράδειγμα δημιουργού barcode – βήμα‑βήμα
 url: /el/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # παράδειγμα γεννήτριας barcode – βήμα‑βήμα οδηγός για προσαρμοσμένα μεγέθη pixel
 
 Αν χρειάζεστε ένα **παράδειγμα γεννήτριας barcode** που σας επιτρέπει να ελέγχετε κάθε pixel, αυτός ο οδηγός δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να ορίζετε το πλάτος του μονάδας, να ορίζετε ένα σταθερό ύψος γραμμής, και να δημιουργείτε τόσο κωδικούς Planet όσο και RM4SCC με προβλέψιμες διαστάσεις.
@@ -288,8 +284,3 @@ namespace BarcodeDemo
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

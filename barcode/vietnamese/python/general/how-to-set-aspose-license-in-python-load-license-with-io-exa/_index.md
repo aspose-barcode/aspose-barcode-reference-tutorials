@@ -51,10 +51,6 @@ title: Cách thiết lập giấy phép Aspose trong Python – tải giấy ph�
 url: /vi/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép Aspose trong Python – tải giấy phép bằng io ví dụ
 
 Nếu bạn cần **cách thiết lập giấy phép Aspose** cho thư viện Aspose.BarCode trong Python, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách thiết lập giấy phép Aspose và **tải giấy phép bằng io** khi tệp giấy phép được nhúng, tải xuống, hoặc cung cấp dưới dạng luồng.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

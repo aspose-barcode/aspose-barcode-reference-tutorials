@@ -9,10 +9,6 @@ url: /id/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode EAN-13 dengan Data Tambahan – Aspose.BarCode untuk .NET
 
 Dalam tutorial praktis ini Anda akan **membuat barcode EAN-13** yang mencakup data tambahan EAN‑2 atau EAN‑5, dan Anda akan melihat cara **menghasilkan file PNG barcode** dengan hanya beberapa baris C#. Baik Anda sedang membangun sistem checkout ritel, aplikasi logistik, atau alat inventaris sederhana, kemampuan menambahkan informasi tambahan membuat barcode Anda jauh lebih berguna.
@@ -150,10 +146,3 @@ Untuk eksplorasi lebih dalam, lihat panduan referensi lengkap: **[dokumentasi As
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ weight: 12
 
  content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar imagem de código de barras – Código 93 unidimensional com Aspose.BarCode
 
 ## Introdução
@@ -132,10 +128,3 @@ A: Você pode encontrar um fórum da comunidade para suporte e discussões em [A
 **Última atualização:** 2026-02-25  
 **Testado com:** Aspose.BarCode 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

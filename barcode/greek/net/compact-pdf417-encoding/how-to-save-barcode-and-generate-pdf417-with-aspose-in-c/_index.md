@@ -69,10 +69,6 @@ title: Πώς να αποθηκεύσετε το γραμμωτό κώδικα �
 url: /el/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε barcode και να δημιουργήσετε PDF417 με Aspose σε C#
 
 Το πώς να αποθηκεύσετε barcode χρησιμοποιώντας Aspose.BarCode σε C# είναι μια κοινή απαίτηση όταν χρειάζεται να ενσωματώσετε δεδομένα σε ένα αρχείο εικόνας. Αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία δημιουργίας ενός barcode PDF417 με macro‑metadata και αποθήκευσης του αποτελέσματος ως εικόνα PNG. Στο τέλος θα γνωρίζετε **πώς να δημιουργήσετε PDF417**, **πώς να ορίσετε τις επιλογές PDF417**, και, το πιο σημαντικό, **πώς να αποθηκεύσετε αρχεία barcode** προγραμματιστικά.
@@ -192,8 +188,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.Pdf417, "Sample d
 - [Πώς να δημιουργήσετε barcode PDF417 με Aspose – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Πώς να δημιουργήσετε barcode σε C# με Aspose.BarCode και να προσθέσετε metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

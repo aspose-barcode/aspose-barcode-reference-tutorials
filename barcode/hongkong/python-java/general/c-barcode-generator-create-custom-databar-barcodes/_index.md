@@ -54,10 +54,6 @@ title: C# 條碼產生器：建立自訂 DataBar 條碼
 url: /zh-hant/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 條碼產生器：建立自訂 DataBar 條碼
 
 如果您需要一個 **c# barcode generator** 能產生 DataBar Expanded Stacked 符號，本指南將完整說明如何使用自訂列與欄產生條碼影像。您將學會設定 databar 參數、調整條碼尺寸，並將結果儲存為 PNG 檔案。
@@ -240,8 +236,3 @@ class Program
 - [如何產生與調整單維 DataBar 條碼高度（使用 Aspose.BarCode for .NET）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [使用 Aspose.BarCode .NET API 產生單維 DataBar 2D 條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [使用 .NET API 產生 Aspose.BarCode DataBar 條碼 – 列與欄設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

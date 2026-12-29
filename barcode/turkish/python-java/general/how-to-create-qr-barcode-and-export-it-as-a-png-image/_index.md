@@ -55,10 +55,6 @@ title: QR barkodu nasıl oluşturulur ve PNG görüntüsü olarak dışa aktarı
 url: /tr/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR barkod nasıl oluşturulur ve PNG görüntüsü olarak dışa aktarılır
 
 Bir .NET uygulamasında **QR barkod oluşturmanız** gerektiğinde, bu kılavuz **QR** kodlarının nasıl üretileceğini, **Micro QR** sürümünün nasıl yapılandırılacağını ve raporlar, mobil uygulamalar veya basılı materyallerde kullanılabilecek **QR görüntü** dosyalarının nasıl oluşturulacağını adım adım gösterir. Çözüm, en yeni Aspose.BarCode for .NET (v23.9) ile çalışır ve yalnızca birkaç satır C# kodu gerektirir.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

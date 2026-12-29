@@ -47,10 +47,6 @@ title: Comment imprimer la version d'Aspose.Barcode (Python)
 url: /fr/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment afficher la version d'Aspose.Barcode (Python)
 
 Vous vous êtes déjà demandé **comment afficher la version** de la bibliothèque Aspose.Barcode pendant que vous déboguez ou configurez un pipeline CI ? C’est une petite étape, mais l’ignorer peut entraîner des bugs mystérieux lorsque la bibliothèque sur le serveur diffère de votre copie locale. Dans ce guide, nous parcourrons **comment obtenir la version** et même couvrir **comment vérifier la version** de compatibilité avant de commencer à générer des codes‑barres.
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Comment lire les codes‑barres DataMatrix avec Aspose.BarCode pour .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

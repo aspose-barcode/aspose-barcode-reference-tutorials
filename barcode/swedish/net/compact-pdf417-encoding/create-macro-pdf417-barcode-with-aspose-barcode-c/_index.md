@@ -36,10 +36,6 @@ title: Skapa macro PDF417-streckkod med Aspose.BarCode (C#)
 url: /sv/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa macro PDF417 streckkod med Aspose.BarCode (C#)
 
 Om du behöver **skapa macro PDF417 streckkod** i en .NET‑applikation visar den här handledningen exakt hur du gör det med Aspose.BarCode. Du kommer att se ett komplett, körbart exempel som **genererar streckkod med Aspose**, konfigurerar alla macro‑specifika fält och sparar resultatet som en PNG‑bild.
@@ -202,8 +198,6 @@ Detta kodsnutt demonstrerar hur man läser tillbaka macro‑metadata programatis
 
 Nedan är det kompletta programmet som du kan kopiera, klistra in och köra utan ändringar (förutsatt att NuGet‑paketet är installerat).
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -211,8 +205,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Aspose streckkodsexempel: generera Macro PDF417 i C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Skapa PDF417 streckkodmetadata i C# – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Hur man genererar PDF417 streckkodsbild i C# med Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: C# में DataBar Stacked Omni‑Directional के साथ बा�
 url: /hi/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DataBar Stacked Omni‑Directional के साथ बारकोड इमेज कैसे जनरेट करें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड इमेज कैसे जनरेट करें** की आवश्यकता है, तो यह ट्यूटोरियल सटीक चरण दिखाता है। आप देखेंगे कि DataBar Stacked Omni‑Directional बारकोड कैसे बनाएं, उसका एस्पेक्ट रेशियो कैसे समायोजित करें, और परिणाम को PNG फ़ाइलों के रूप में एक्सपोर्ट करें।
@@ -205,8 +201,3 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 - [डेटाबार विस्तारित स्टैक्ड बारकोड गाइड – C# में कैसे जनरेट करें और आकार निर्धारित करें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

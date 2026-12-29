@@ -46,10 +46,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 และแ�
 url: /th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 และแสดงผลเป็น PNG
 
 หากคุณต้องการ **สร้างบาร์โค้ด PDF417** ในแอปพลิเคชัน .NET นี้ จะสอนคุณอย่างละเอียด คุณจะได้เรียนรู้วิธีตั้งขนาดบาร์โค้ด, กำหนดรูปแบบ, และ **แสดงบาร์โค้ดเป็นภาพ** ด้วยเพียงไม่กี่บรรทัดของโค้ด C#.
@@ -177,8 +173,3 @@ static void Main(string[] args)
 - [How to generate PDF417 barcode in C# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

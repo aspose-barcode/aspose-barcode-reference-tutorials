@@ -36,10 +36,6 @@ title: C#'ta Barkod Nasıl Oluşturulur – Tam Aspose.BarCode Rehberi
 url: /tr/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barkod Oluşturma – Tam Aspose.BarCode Rehberi
 
 Hiç **barkod nasıl oluşturulur** diye .NET uygulamasında düşük seviyeli görüntü kodlarıyla uğraşmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal projede faturalar, gönderi etiketleri veya envanter takibi için **Aspose ile barkod oluşturmak** gerekir ve kütüphane bunu şaşırtıcı derecede sorunsuz hâle getirir.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile Codablock F En‑Boy Oranını Özelleştirme](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

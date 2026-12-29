@@ -69,10 +69,6 @@ url: /hi/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड जनरेट करते समय सप्लीमेंट कैसे जोड़ें
 
 ## परिचय
@@ -221,11 +217,3 @@ Aspose.BarCode for Java को Java 8 से लेकर Java 21 तक क
 - [जावा में बारकोड जेनरेट कैसे करें – पूर्ण कॉन्फ़िगरेशन गाइड](/barcode/java/barcode-configuration/)
 - [जावा में चेकसम वैलिडेशन लागू करें – Aspose.BarCode गाइड](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [जावा में Aspose.Barcode जावा का उपयोग करके बारकोड में कैप्शन कैसे जोड़ें](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

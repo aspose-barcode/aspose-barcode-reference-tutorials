@@ -80,10 +80,6 @@ url: /ko/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 쿠폰 보조 공간 구성
 
 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 **바코드 맞춤 공간**을 생성합니다. 보조 공간을 조정하는 것은 저해상도 스캐너에서 **바코드 가독성을 향상**시키거나 소매업체가 요구하는 여백을 충족시키는 데 필수적입니다. 이 가이드를 마치면 보조 공간의 중요성을 이해하고, 프로그래밍 방식으로 설정하는 방법과 다양한 픽셀 값으로 이미지를 생성하는 방법을 알게 됩니다.
@@ -195,11 +191,3 @@ A: 예, [Aspose temporary license website](https://purchase.aspose.com/temporary
 
 - [Aspose.BarCode Databar 바코드 생성 (.NET API) – 행 및 열 구성](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Jak ustawić kod kreskowy – kompletny przewodnik C#
 url: /pl/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić kod kreskowy – kompletny przewodnik C#
 
 Jeśli szukasz **how to set barcode** parametrów w projekcie .NET, ten tutorial pokazuje dokładne kroki, które są potrzebne. Nauczysz się **how to generate barcode** obrazów, tworzyć kod kreskowy Databar oraz kontrolować wysokość pasków piksel po pikselu — wszystko przy użyciu czystego, gotowego do produkcji kodu C#.
@@ -228,8 +224,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

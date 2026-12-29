@@ -10,10 +10,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Databar Một Chiều GS1 với Aspose.BarCode
 
 Trong hướng dẫn này, bạn sẽ **tạo mã vạch databar một chiều** tuân theo tiêu chuẩn GS1, sử dụng thư viện Aspose.BarCode cho .NET. Dù bạn cần kiểm tra GS1 nghiêm ngặt hay một mã vạch linh hoạt hơn, chúng tôi sẽ hướng dẫn từng bước—từ cài đặt thư viện đến xử lý ngoại lệ mã hoá—để bạn có thể tạo mã vạch đáng tin cậy trong các ứng dụng của mình.
@@ -129,10 +125,3 @@ Có, bạn có thể tải phiên bản dùng thử miễn phí của Aspose.Bar
 **Cập nhật lần cuối:** 2026-03-07  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

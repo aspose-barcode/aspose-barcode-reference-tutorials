@@ -15,10 +15,6 @@ url: /el/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Περιθωρίων Barcode Java
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ A: Μπορείτε να αγοράσετε την πλήρη έκδοση το�
 **Τελευταία Ενημέρωση:** 2026-04-23  
 **Δοκιμάστηκε Με:** Aspose.BarCode for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hur man skapar en streckkodsbild i C# – MicroPdf417‑guide
 url: /sv/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkodsbild i C# – MicroPdf417 Guide
 
 Har du någonsin undrat **hur man genererar streckkodsbild** i C# utan att leta igenom ändlösa dokument? Du är inte ensam. Oavsett om du bygger ett biljettsystem, en produktkatalog eller bara behöver en snabb QR‑liknande kod, kan behärskning av streckkodsskapande spara dig tid och huvudvärk.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar Aztec-streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man genererar streckkod – Endimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hur man genererar DataMatrix-streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Buat kode batang planet di C# – panduan pemrograman lengkap
 url: /id/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat barcode planet di C# – panduan pemrograman lengkap
 
 Jika Anda perlu **membuat barcode planet** di C#, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan menemukan **cara mengatur dimensi barcode** sehingga bar menghasilkan lebar yang tepat sesuai kebutuhan Anda.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cara membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

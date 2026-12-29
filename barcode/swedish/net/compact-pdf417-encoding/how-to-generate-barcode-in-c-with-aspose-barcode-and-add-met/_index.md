@@ -78,10 +78,6 @@ title: Hur man genererar en streckkod i C# med Aspose.BarCode och lägger till m
 url: /sv/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod i C# med Aspose.BarCode och lägger till metadata
 
 Om du behöver **generera streckkod i C#** för ett logistik- eller lagersystem, visar den här guiden en komplett, produktionsklar lösning. Du kommer att se hur du skapar en Macro PDF417‑streckkod, bifogar rik metadata och ställer in en exakt tidsstämpel — allt med Aspose.BarCode‑biblioteket.
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod i C# – Komplett Aspose.BarCode‑guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [Hur man genererar PDF417‑streckkod – Komplett programmeringsguide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

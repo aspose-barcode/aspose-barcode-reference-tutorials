@@ -42,10 +42,6 @@ title: C#でカスタムレイアウトのPDF417バーコードを作成する�
 url: /ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタムレイアウトの PDF417 バーコードを作成する方法
 
 チケットシステム、在庫タグ、モバイルアプリのスキャン用に **pdf417 バーコードを作成** する必要がある場合、このチュートリアルで全工程を解説します。PDF417 を素早く生成する方法と、列や行などの設定をカスタマイズしてデザイン制約に合わせる方法が分かります。
@@ -247,8 +243,3 @@ Pdf417Helper.CreatePdf417(
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate barcode and customize PDF417 barcode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [How to create PDF417 barcode and export PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

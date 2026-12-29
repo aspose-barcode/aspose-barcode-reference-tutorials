@@ -76,10 +76,6 @@ title: قراءة الباركود من الصورة – مثال قارئ با�
 url: /ar/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة الباركود من الصورة – مثال قارئ باركود C#  
 
 Need to **read barcode from image** in a C# application? You’re in the right place. In this tutorial we’ll walk through a complete *c# barcode reader example* that uses the Aspose.BarCode for .NET library to decode a Macro PDF417 barcode and pull out every piece of extended information the standard provides.
@@ -268,8 +264,3 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 - [برمجة قارئ DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [تهيئة قارئ DotCode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

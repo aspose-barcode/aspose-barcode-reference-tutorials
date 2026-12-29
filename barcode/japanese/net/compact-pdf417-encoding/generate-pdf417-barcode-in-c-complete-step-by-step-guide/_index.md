@@ -32,10 +32,6 @@ title: C# で PDF417 バーコードを生成する方法 – 完全ステップ
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを生成する方法 – 完全ステップバイステップガイド
 
 PDF417 バーコードを**生成**したことがありますか、しかしどの設定を調整すればよいか分からなかったことはありませんか？ あなただけではありません—多くの開発者が 2‑D バーコードを初めて扱うときに同じ壁にぶつかります。 良いニュースは？ 数行の C# で任意の文字列をスキャン可能な PDF417 画像に変換でき、正確なサイズを制御し、カスタムの列‑行レイアウトも定義できます。
@@ -224,11 +220,6 @@ A: `BarcodeGenerator` は `IDisposable` を実装しています。`using` ブ�
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [PDF417 バーコード生成のためのサイズ調整 C ガイド](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode の例：C でマクロ PDF417 を生成](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [C でマイクロ PDF417 バーコードを生成する完全ガイド](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

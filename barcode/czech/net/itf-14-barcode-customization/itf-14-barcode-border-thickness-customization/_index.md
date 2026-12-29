@@ -76,10 +76,6 @@ url: /cs/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte čárový kód produktové etikety s okrajem ITF-14 v .NET
 
 V tomto tutoriálu se naučíte, jak **vytvořit čárový kód produktové etikety** úpravou okraje čárového kódu ITF‑14 pomocí Aspose.BarCode pro .NET. Provedeme nastavení typu okraje, úpravu jeho tloušťky a uložení výsledku jako vysoce kvalitního PNG obrázku – ideálního pro produktové etikety, přepravní štítky nebo jakýkoli workflow správy zásob.
@@ -210,10 +206,3 @@ Pro podrobnější informace prozkoumejte oficiální dokumentaci [Aspose.BarC
 - [Jak vytvořit ITF-14 čárový kód .NET – komplexní tutoriály Aspose.BarCode](/barcode/net/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Generovat PNG čárový kód s Aspose.BarCode pro .NET: jednorozměrné vyplněné pruhy](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

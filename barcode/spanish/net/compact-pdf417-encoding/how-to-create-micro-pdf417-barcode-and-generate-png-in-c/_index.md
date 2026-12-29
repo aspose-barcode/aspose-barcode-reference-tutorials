@@ -34,10 +34,6 @@ title: Cómo crear un código de barras micro PDF417 y generar PNG en C#
 url: /es/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear códigos de barras micro pdf417 y generar PNG en C#
 
 Si necesitas **crear códigos de barras micro pdf417** para un sistema de tickets, una etiqueta de inventario o una aplicación móvil, esta guía te muestra exactamente **cómo generar un PNG de código de barras** usando C#. Obtendrás un programa completo y ejecutable, una explicación de cada opción de configuración y consejos para manejar casos límite comunes.
@@ -174,8 +170,3 @@ Abre `output.png` en cualquier visor de imágenes. El archivo debe mostrar un s�
 * **Cómo crear códigos QR con Aspose.BarCode** – flujo de trabajo similar, simbología diferente.  
 * **Incrustar PNG de código de barras en un correo electrónico HTML** – codifica la imagen en base64 e insértala en `<img src="data:image/png;base64,…">`.  
 * **Generar PDFs con códigos de barras** – combina el PNG con una biblioteca PDF como
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

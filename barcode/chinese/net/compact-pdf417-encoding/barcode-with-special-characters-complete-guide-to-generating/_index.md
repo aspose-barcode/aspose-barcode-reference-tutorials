@@ -60,10 +60,6 @@ title: 带特殊字符的条形码 – 使用 Aspose 生成 PDF417 的完整指�
 url: /zh/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带特殊字符的条形码 – 使用 Aspose 生成 PDF417 的完整指南
 
 是否曾经想过如何创建 **带特殊字符的条形码**，其中包含重音符、符号，甚至版权符号？你并不孤单。许多开发者在数据中出现 “Å”、 “é” 或 “©” 等字符时会卡住，而标准示例很少展示如何处理它们。在本教程中，我们将通过一个具体示例来解决这个问题，并演示 **如何使用 Aspose.BarCode 库生成 PDF417** 条形码。
@@ -243,8 +239,3 @@ namespace BarcodeSpecialCharsDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

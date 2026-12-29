@@ -33,10 +33,6 @@ title: Hur man skapar PDF417‑streckkod i C# med kompakt läge
 url: /sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du PDF417-streckkod i C# med kompakt läge
 
 Om du behöver **skapa PDF417-streckkod** i en .NET‑applikation visar den här guiden exakt hur du gör det. Du får se hur du **aktiverar kompakt läge**, anger antalet kolumner och sparar resultatet som en PNG‑bild med BarcodeGenerator C#‑biblioteket.
@@ -189,8 +185,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C#で惑星バーコードを作成する – 完全プログラミング
 url: /ja/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でプラネタリーバーコードを作成 – 完全プログラミングガイド
 
 **プラネタリーバーコードを作成**したいけど、どのプロパティを調整すればいいか分からないことはありませんか？ あなたは一人ではありません。プラネットシンボロジーは実際に見てみるまで少し神秘的に感じられることがあります。このガイドでは **プラネットバーコード** オブジェクトを **生成**し、**カスタムバーコード高さ** を調整し、最終的に **バーコード画像をエクスポート** して任意の郵便ワークフローで使用できるファイルを作成します。
@@ -243,8 +239,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

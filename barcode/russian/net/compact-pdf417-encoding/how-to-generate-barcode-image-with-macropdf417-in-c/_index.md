@@ -55,10 +55,6 @@ title: Как сгенерировать изображение штрихкод
 url: /ru/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать изображение штрих‑кода MacroPdf417 на C#
 
 Если вам нужно **создать изображение штрих‑кода** в приложении .NET, это руководство покажет, как сделать это с помощью **Aspose.BarCode for .NET**. Мы пройдем процесс создания **штрих‑кода MacroPdf417**, настройки его метаданных и сохранения результата в файл PNG.
@@ -183,8 +179,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 1. **Визуальная проверка** — Штрих‑код должен отображать серию вертикальных столбцов с тихой зоной (белым полем) вокруг него.  
 2. **Тест декодирования** — Используйте приложение‑сканер штрих‑кодов или класс `BarCodeReader` из Aspose.BarCode, чтобы прочитать изображение и убедиться, что все поля метаданных корректно внедрены.  
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -192,8 +186,3 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 - [Создать изображение штрих‑кода PDF417 с Aspose.BarCode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Как сгенерировать штрих‑код с пользовательским текстом, используя Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Как считывать штрих‑коды из изображения на C# с Aspose.BarCode – пошаговое руководство](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

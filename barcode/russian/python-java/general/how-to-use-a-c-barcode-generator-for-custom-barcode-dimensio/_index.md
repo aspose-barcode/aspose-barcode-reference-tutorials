@@ -37,10 +37,6 @@ title: Как использовать генератор штрихкодов �
 url: /ru/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрих‑кодов C# для пользовательских размеров штрих‑кода
 
 Если вам нужен **c# barcode generator**, позволяющий **изменять размер штрих‑кода** «на лету», это руководство покажет, как это сделать. Мы сгенерируем штрих‑код DataBar Expanded Stacked, изменим его ширину и высоту, задав пользовательские столбцы и строки, и сохраним три примерных изображения.
@@ -255,8 +251,3 @@ namespace BarcodeDemo
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

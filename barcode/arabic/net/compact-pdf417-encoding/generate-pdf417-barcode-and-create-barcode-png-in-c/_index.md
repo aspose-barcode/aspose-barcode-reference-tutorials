@@ -33,10 +33,6 @@ title: إنشاء رمز شريطي PDF417 وتوليد صورة PNG للرمز 
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توليد باركود PDF417 وإنشاء صورة PNG للباركود في C#
 
 إذا كنت بحاجة إلى **توليد باركود PDF417** لتذكرة صعود الطائرة أو التذكرة أو بطاقة المخزون، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في C#. في السطور القليلة الأولى ستجد مثالًا كاملاً قابلاً للتنفيذ يُنشئ باركود PDF417 ويحفظه كصورة PNG. ستتعلم أيضًا **كيفية إنشاء PDF417** بتخطيط مخصص بحيث يتناسب حجم الباركود مع المتطلبات الدقيقة التي تحتاجها.
@@ -235,8 +231,3 @@ generator.Parameters.Barcode.ShowCodeText = true;
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Create a PDF417 barcode with custom layout in C# using Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [How to generate PDF417 barcode in C# – compact example](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

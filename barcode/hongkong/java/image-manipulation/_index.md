@@ -12,10 +12,6 @@ url: /zh-hant/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中為條碼圖像添加邊框
 
 ## 介紹
@@ -82,10 +78,3 @@ weight: 27
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

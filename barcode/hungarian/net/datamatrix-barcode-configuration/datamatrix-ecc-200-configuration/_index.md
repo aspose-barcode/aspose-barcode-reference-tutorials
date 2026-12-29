@@ -69,10 +69,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre DataMatrix vonalkódot (ECC 200) az Aspose.BarCode for .NET segítségével
 
 ## Bevezetés
@@ -189,15 +185,8 @@ Ha bármilyen nehézségbe ütközik, a közösség a [Aspose.BarCode fórum](ht
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan generáljunk DataMatrix ECC 000-140 vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/)
 - [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

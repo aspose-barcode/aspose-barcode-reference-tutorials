@@ -48,10 +48,6 @@ title: How to Change Barcode Height in C# – Complete Guide
 url: /python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Change Barcode Height in C# – Complete Guide
 
 How to change barcode height in C# is a common hurdle when you need a barcode that fits a specific label or packaging design. In this tutorial we’ll walk through generating a barcode, adjusting its bar height, and saving it as a PNG image—all with the **barcode generator C#** library.
@@ -221,17 +217,10 @@ Next steps? Try swapping `EncodeTypes.DatabarOmniDirectional` for QR codes, expe
 
 Got questions about edge cases or library alternatives? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Change Border – ITF-14 Barcode Border Type Generation](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar 바코드 .NET 생성 – 행 및 열 구성
 
 오늘날 빠르게 변화하는 소매 및 물류 환경에서는 특정 레이아웃 제약(예: 지정된 행 또는 열 수)에 맞는 **generate Databar barcode .NET** 이미지를 자주 생성해야 합니다. 바코드 생성 재고 관리 시스템이나 POS 애플리케이션을 구축하든, Aspose.BarCode for .NET은 이러한 요구를 충족시키는 간단한 **barcode generator C# example**을 제공합니다.
@@ -156,10 +152,3 @@ Aspose.BarCode for .NET은 개발자가 다양한 애플리케이션을 위해 �
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

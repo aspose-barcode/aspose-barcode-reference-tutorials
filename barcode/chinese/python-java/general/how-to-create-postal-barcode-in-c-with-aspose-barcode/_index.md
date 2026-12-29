@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 Aspose.Barcode 创建邮政条形码
 url: /zh/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Barcode 创建邮政条码
 
 如果您需要 **创建邮政条码** 用于邮件系统，本指南将向您展示在 C# 中的完整操作步骤。您将学习 **如何保存条码** 文件、在实心条和空心条样式之间切换，以及使用 Aspose.Barcode 库 **生成 Planet 条码** 图像。
@@ -224,7 +220,6 @@ namespace PostalBarcodeDemo
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -232,8 +227,3 @@ namespace PostalBarcodeDemo
 - [How to create postal barcode in C# using Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [How to generate postal barcode in C# – planet example](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

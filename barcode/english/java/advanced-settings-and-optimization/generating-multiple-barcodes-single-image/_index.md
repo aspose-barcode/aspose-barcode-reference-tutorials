@@ -56,10 +56,6 @@ url: /java/advanced-settings-and-optimization/generating-multiple-barcodes-singl
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create QR code java – generate multiple barcodes on one image
 
 ## Introduction
@@ -236,12 +232,6 @@ A: Verify that the `offset` and canvas size calculations correctly account for a
 - [How to Generate Barcode Java: Save to Streams with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [How to Generate Barcode Java and Print Barcode with Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 
-
-
-
-
-
-
 **Last Updated:** 2026-12-19  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose
@@ -250,10 +240,3 @@ A: Verify that the `offset` and canvas size calculations correctly account for a
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

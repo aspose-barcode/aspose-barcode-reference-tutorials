@@ -54,10 +54,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย 
 url: /th/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode ใน C#
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET, Aspose.Barcode ทำให้กระบวนการง่ายขึ้น บทเรียนนี้จะแสดงวิธี **สร้างบาร์โค้ด PNG**, ปรับแต่งขนาดบาร์โค้ด, และบันทึกไฟล์ **บาร์โค้ด** ไปยังดิสก์อย่างถูกต้อง
@@ -264,8 +260,3 @@ catch (Exception ex)
 - [วิธีสร้างภาพบาร์โค้ดด้วยการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /zh/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 Java 中创建 code128 条形码
 
 ## 介绍
@@ -220,10 +216,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [如何创建 code128 条形码 Java 并设置条高度](/barcode/java/barcode-configuration/setting-bars-height/)
 - [如何使用 Aspose Java 创建条形码 - 调整图像质量](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 为条形码图像着色](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

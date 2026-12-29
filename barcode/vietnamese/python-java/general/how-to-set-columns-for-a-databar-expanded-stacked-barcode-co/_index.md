@@ -36,10 +36,6 @@ title: Cách thiết lập cột cho mã vạch Databar Expanded Stacked – hư
 url: /vi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ
 
 Nếu bạn cần **cách đặt cột** cho một mã vạch Databar Expanded Stacked, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Cho dù bạn đang xây dựng hệ thống dán nhãn bán lẻ hay một ứng dụng logistics, việc kiểm soát cột và hàng cho phép bạn tinh chỉnh kích thước mã vạch và độ tin cậy khi quét. Ngoài ra, bạn sẽ thấy **cách tạo mã vạch** dưới dạng hình ảnh, điều chỉnh số hàng, và **lưu file mã vạch** đúng cách lên đĩa.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

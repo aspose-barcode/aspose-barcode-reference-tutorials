@@ -15,10 +15,6 @@ url: /ar/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Data Matrix باستخدام مكتبة باركود جافا وتحديد موقع نص الكود
 
 ## مقدمة
@@ -141,10 +137,3 @@ generator.save(dataDir + "codetextAbove.png");
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /vi/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch và thêm vào PDF trong Java
 
 ## Giới thiệu
@@ -196,11 +192,3 @@ Nâng cao các ứng dụng Java của bạn với nhận dạng mã vạch bằ
 - [Cách đọc mã vạch từ PDF trong Java bằng Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Tạo mã vạch trong Java bằng Aspose.BarCode – Chỉ định ký hiệu](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Cách tạo mã vạch trong Java: Tạo và Đặt Kích Thước cho Toàn Bộ Hình Ảnh](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

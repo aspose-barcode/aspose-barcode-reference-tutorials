@@ -46,10 +46,6 @@ title: Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG k
 url: /hu/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre postai vonalkódot C#‑ban – lépésről‑lépésre útmutató
 
 Ha **postai vonalkódot** kell létrehoznod egy levelezési rendszerhez, ez a tutorial bemutatja a teljes folyamatot C#‑ban. Megmutatjuk, hogyan használj egy barcode generator C# könyvtárat, hogyan állítsd be a modulméretet egy **egyedi méretű vonalkód** esetén, és hogyan exportáld az eredményt **barcode image PNG** fájlként.
@@ -205,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre postai vonalkód képet C#‑ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

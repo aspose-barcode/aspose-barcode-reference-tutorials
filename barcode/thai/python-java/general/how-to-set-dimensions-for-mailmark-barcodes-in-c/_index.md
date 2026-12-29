@@ -34,10 +34,6 @@ title: วิธีกำหนดมิติของบาร์โค้ด 
 url: /th/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าขนาดสำหรับบาร์โค้ด Mailmark ใน C#
 
 หากคุณต้องการ **วิธีตั้งค่าขนาด** สำหรับบาร์โค้ด Mailmark ใน C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีกำหนดค่า X‑dimension และความสูงของบาร์ แล้วบันทึกบาร์โค้ดเป็นภาพ PNG โดยไม่ต้องใช้เครื่องมือเพิ่มเติม
@@ -177,8 +173,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [วิธีตั้งขอบสำหรับการปรับแต่งบาร์โค้ด ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [วิธีกำหนดค่า Patch Code Barcodes ด้วย Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [วิธีสร้าง DataMatrix Barcodes ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

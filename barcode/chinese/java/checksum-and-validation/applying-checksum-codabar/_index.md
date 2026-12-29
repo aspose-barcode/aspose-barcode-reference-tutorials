@@ -13,10 +13,6 @@ url: /zh/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用校验和创建 codabar 条形码 java 图像
 
 ## 介绍
@@ -157,10 +153,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

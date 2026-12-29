@@ -69,10 +69,6 @@ title: Hoe maak je een PDF417-barcode in C# met een barcodegenerator
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode te maken in C# met een barcodegenerator
 
 Als je een **PDF417-barcode wilt maken** in een .NET-toepassing, laat deze gids precies zien hoe je dat doet. Je leert **hoe je een barcode genereert** vanuit een gewone string, de symboolgrootte configureert en het resultaat opslaat als een PNG‑bestand — allemaal met behulp van een betrouwbare C# barcodegenerator.
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417-barcode te genereren in C# – volledige gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
 - [Hoe micro PDF417-barcode te maken en PNG te genereren in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
 - [Hoe macro PDF417-barcode te maken in C# met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

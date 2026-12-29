@@ -32,10 +32,6 @@ title: 在 C# 中创建行星条形码 – 完整编程指南
 url: /zh/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Planet 条形码 – 完整编程指南
 
 如果您需要在 C# 中**创建 planet 条形码**，本指南将准确展示如何操作。您还将了解**如何设置条形码尺寸**，以便条码以您所需的精确宽度呈现。
@@ -210,8 +206,3 @@ class Program
 - [如何使用 Aspose.BarCode for .NET 为 Code 16K 创建条码安静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何在 .NET 中创建带错误校正的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

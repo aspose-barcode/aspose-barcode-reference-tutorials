@@ -37,10 +37,6 @@ title: Hogyan generáljunk vonalkódot C#-ban – vonalkód kép létrehozása C
 url: /hu/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot C#‑ban – vonalkód kép létrehozása C#‑ban DataBar Expanded
 
 A vonalkód generálása C#‑ban gyakori követelmény, amikor géppel olvasható adatot kell beágyazni az alkalmazásokba. Ez az útmutató bemutatja, hogyan hozhatunk létre vonalkód képet C#‑ban az Aspose.BarCode könyvtár segítségével, hogyan tilthatjuk le a 2‑D összetett komponenst, és hogyan menthetjük az eredményt PNG fájlokként.
@@ -235,8 +231,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hogyan generáljunk és állítsuk be a vonalkód magasságát egy‑dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

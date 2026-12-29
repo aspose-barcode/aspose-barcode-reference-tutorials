@@ -35,10 +35,6 @@ title: Obraz kodu kreskowego PNG w C# – generowanie kodów kreskowych, zmiana 
 url: /pl/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz kodu kreskowego PNG w C# – generowanie kodów kreskowych, zmiana wysokości
 
 Jeśli potrzebujesz **obrazu kodu kreskowego PNG** w C#, ten przewodnik poprowadzi Cię przez cały proces. Dowiesz się, jak generować kody pocztowe, stworzyć kod Planet oraz zmienić wysokość kodu kreskowego bez wychodzenia z IDE.
@@ -170,17 +166,10 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: إنشاء باركود بالبيانات في C# – دليل خطوة 
 url: /ar/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود مع بيانات في C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء باركود مع بيانات** في تطبيق .NET لكن لم تكن متأكدًا من أي استدعاءات API تستخدم؟ لست وحدك. سواءً كنت تقوم بوسم المخزون، أو طباعة التذاكر، أو تضمين المعلومات في مسح هاتف محمول، فإن إتقان إنشاء الباركود مهارة مفيدة لأي مطور C#.
@@ -218,8 +214,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

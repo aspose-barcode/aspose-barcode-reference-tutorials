@@ -49,10 +49,6 @@ title: C#で4列データバーコードを作成する – ステップバイ�
 url: /ja/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で 4 列のデータバー バーコードを作成する – ステップバイステップ ガイド
 
 C# で **4 列のデータバー バーコード** を作成する必要がある場合、このチュートリアルで具体的な手順を示します。DataBar Expanded Stacked バーコードの生成、4 列の設定、そして結果を PNG 画像として保存する方法を順を追って説明します。
@@ -233,8 +229,3 @@ class FullExample
 - [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [.NET 用 Aspose.BarCode で dotcode 拡張コードテキストを作成する方法](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Μορφή Εικόνας Barcode σε C# – Πλήρης Οδηγός �
 url: /el/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφή Εικόνας Barcode σε C# – Πλήρης Οδηγός για Εξαγωγή Barcodes
 
 Έχετε αναρωτηθεί ποτέ γιατί μερικές εικόνες barcode φαίνονται θολές ενώ άλλες είναι απόλυτα οξίνες; Η **barcode image format** είναι το κρυφό μοχλό που αποφασίζει αν ο σαρωτής σας διαβάζει τον κώδικα με την πρώτη προσπάθεια ή εμφανίζει σφάλμα. Σε αυτό το tutorial θα απαντήσουμε **how to export barcode** αρχεία από C# και θα σας δώσουμε πλήρη έλεγχο πάνω στις **custom barcode dimensions**, ειδικά το **barcode pixel height** που παραβλέπουν πολλοί προγραμματιστές.
@@ -216,8 +212,3 @@ namespace BarcodeDemo
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: สร้างภาพบาร์โค้ดและบันทึ�
 url: /th/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดและบันทึกเป็นรูปแบบ PNG ใน C#
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีสร้างบาร์โค้ด Macro PDF417 และ **บันทึกภาพเป็นรูปแบบ PNG** ด้วย Aspose.BarCode คุณจะได้ตัวอย่างที่สมบูรณ์และสามารถรันได้พร้อมคำอธิบายของแต่ละการตั้งค่าเพื่อให้คุณปรับใช้โค้ดตามความต้องการของคุณเอง
@@ -203,8 +199,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

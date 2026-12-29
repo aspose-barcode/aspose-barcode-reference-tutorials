@@ -9,10 +9,6 @@ url: /ar/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين منطقة الهدوء للباركود ITF-14
 
 ## المقدمة
@@ -138,10 +134,3 @@ gen.Save($"{path}ITF14QuietZone30.png", BarCodeImageFormat.Png);
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hur man genererar streckkod med Python, ställer in kolumner och rader
 url: /sv/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod med Python, ställer in kolumner och rader
 
 Om du behöver **how to generate barcode** i en Python‑applikation visar den här guiden hela arbetsflödet. Du kommer att se hur du ställer in kolumner, hur du ställer in rader och hur du exporterar resultatet som en PNG‑fil med ett populärt barcode‑generator‑bibliotek.
@@ -206,8 +202,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkodsbilder i Python med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Hur man sparar PNG från ett streckkodsgenerator‑exempel i Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Hur man genererar QR‑kod‑bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

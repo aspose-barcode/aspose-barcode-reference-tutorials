@@ -17,10 +17,6 @@ url: /pl/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczytaj kod kreskowy Java – Pobierz i rozpoznaj kody kreskowe
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ O: Tymczasową licencję możesz uzyskać **[here](https://purchase.aspose.com/t
 **Ostatnia aktualizacja:** 2026-04-29  
 **Testowano z:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

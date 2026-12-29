@@ -47,10 +47,6 @@ title: Как изменить размер штрихкода с помощью
 url: /ru/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер штрихкода с помощью примера генератора штрихкодов на C#
 
 Если вам нужно **изменить размер штрихкода** в проекте .NET, это руководство покажет полное решение. Вы увидите лаконичный **barcode generator example C#**, который меняет высоту полос с 30 px до 60 px и сохраняет каждую версию как PNG‑файл.
@@ -246,8 +242,3 @@ foreach (int h in heights)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#에서 바코드 PNG 만들기 – 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 PNG 만들기 – 완전한 프로그래밍 워크스루
 
 C#에서 **create barcode PNG** 파일을 만들면서 머리를 쥐어뜯는 생각을 해본 적 있나요? 당신만 그런 것이 아닙니다. 배송 라벨을 위한 GS1‑Micro‑PDF417가 필요하든, 마케팅 전단지를 위한 간단한 QR 코드가 필요하든, **c# barcode generator** 를 마스터하면 전체 과정이 식은 죽 먹기입니다.
@@ -228,8 +224,3 @@ class Program
 - [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix C40를 사용하여 PNG 저장하기 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [.NET용 Aspose.BarCode로 사용자 정의 종횡비를 사용해 Aztec 바코드 생성하기](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

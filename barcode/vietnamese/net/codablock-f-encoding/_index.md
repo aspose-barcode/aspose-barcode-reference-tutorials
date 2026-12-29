@@ -63,10 +63,6 @@ url: /vi/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch 2D ASP.NET với Mã Hoá Codablock F
 
 Trong hướng dẫn này, bạn sẽ **create 2d barcode aspnet** các dự án sử dụng Codablock F – một định dạng tuyến tính xếp chồng gọn nhẹ lý tưởng cho dữ liệu mật độ cao. Chúng tôi sẽ hướng dẫn cách điều chỉnh tỷ lệ khung hình, cấu hình hàng và cột, và tạo mã vạch thành hình ảnh mà bạn có thể nhúng vào bất kỳ giao diện .NET nào. Khi hoàn thành, bạn sẽ có một đoạn mã sẵn sàng cho sản xuất mà có thể chèn vào các ứng dụng ASP.NET Core, MVC hoặc WebForms.
@@ -141,15 +137,8 @@ A: Giấy phép Aspose.BarCode hợp lệ là bắt buộc cho sản xuất. B�
 **Kiểm tra với:** Aspose.BarCode for .NET 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Tùy chỉnh Mã vạch - Tỷ lệ Codablock F với Aspose.BarCode cho .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Tạo hình ảnh mã vạch c# – Cấu hình Hàng & Cột Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Hướng dẫn và ví dụ toàn diện của Aspose.BarCode cho .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ title: Buat Barcode Pos di C# – Contoh Generator Lengkap
 url: /id/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode Pos di C# – Contoh Generator Lengkap
 
 Pernah bertanya-tanya bagaimana **membuat barcode pos** dalam proyek .NET tanpa harus mencari melalui dokumentasi yang tak berujung? Anda tidak sendirian. Baik Anda sedang membangun sistem label surat atau mengotomatiskan pengiriman massal, menghasilkan file PNG barcode yang bersih adalah keterampilan yang wajib dimiliki. Dalam tutorial ini kami akan membahas contoh **generator barcode** lengkap yang menunjukkan secara tepat cara **mengekspor gambar barcode** dalam **format barcode PNG**.
@@ -271,8 +267,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Cara membuat dotcode dengan teks kode ekstended menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cara membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

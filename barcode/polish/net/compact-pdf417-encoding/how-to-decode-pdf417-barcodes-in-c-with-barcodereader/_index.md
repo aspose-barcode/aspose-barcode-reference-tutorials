@@ -58,10 +58,6 @@ title: Jak dekodować kody kreskowe PDF417 w C# przy użyciu BarCodeReader
 url: /pl/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekodować kody kreskowe PDF417 w C# przy użyciu BarCodeReader
 
 Jeśli potrzebujesz **jak dekodować PDF417** kody kreskowe w aplikacji .NET, ten przewodnik przeprowadzi Cię przez cały proces. Odkryjesz także **jak odczytywać PDF417** dane, takie jak identyfikatory plików i segmentów MacroPdf417, wszystko przy użyciu kilku linii C#.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak odczytać PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Jak odczytać PDF417 w C# – Pełny przykład użycia Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Jak wygenerować kod kreskowy PDF417 – Kompletny przewodnik programistyczny](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

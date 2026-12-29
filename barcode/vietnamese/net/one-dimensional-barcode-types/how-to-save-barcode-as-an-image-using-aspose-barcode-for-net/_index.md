@@ -30,10 +30,6 @@ title: Cách lưu mã vạch dưới dạng hình ảnh bằng Aspose.BarCode ch
 url: /vi/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch dưới dạng hình ảnh bằng Aspose.BarCode cho .NET
 
 Nếu bạn cần biết **cách lưu mã vạch** được tạo bởi Aspose.BarCode, hướng dẫn này cung cấp một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách **tạo mã vạch với Aspose**, cấu hình các tùy chọn MacroPdf417, và ghi kết quả vào tệp PNG chỉ trong vài dòng C#.
@@ -221,8 +217,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch Code 128 và lưu hình ảnh mã vạch với Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Cách tạo mã vạch PDF417 và lưu dưới dạng PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

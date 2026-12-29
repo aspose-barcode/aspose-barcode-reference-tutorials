@@ -35,10 +35,6 @@ title: Hogyan készítsünk PDF417 vonalkódot és exportáljunk PNG-t C#-ban
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 barcode létrehozása és PNG exportálása C#-ban
 
 Ha .NET alkalmazásban **PDF417 vonalkódot** kell létrehoznod, ez az útmutató megmutatja, hogyan generálj vonalkód képet, állítsd be a méreteket, és mentsd PNG fájlként. Egy teljes, futtatható példát láthatsz, amely az Aspose.BarCode könyvtárat használja, így a kódot közvetlenül beillesztheted a saját projektedbe.
@@ -200,8 +196,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hogyan hozzunk létre PDF417 vonalkódot az Aspose-szal – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Hogyan mentsünk vonalkódot C#-ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Πώς να δημιουργήσετε PNG γραμμωτού κώδικ�
 url: /el/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PNG barcode με προσαρμοσμένη αναλογία διαστάσεων σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε PNG barcode** σε C#, αυτός ο οδηγός σας δείχνει **πώς να ορίσετε την αναλογία διαστάσεων** 15 για ένα στοίβαγμα DataBar omnidirectional barcode. Θα περάσουμε βήμα‑βήμα από κάθε κλήση API, θα εξηγήσουμε γιατί η αναλογία διαστάσεων είναι σημαντική και θα σας δώσουμε ένα πλήρες, εκτελέσιμο παράδειγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο .NET.
@@ -177,8 +173,3 @@ class Program
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

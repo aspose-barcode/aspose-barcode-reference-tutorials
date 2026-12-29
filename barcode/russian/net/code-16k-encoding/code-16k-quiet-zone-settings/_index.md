@@ -36,10 +36,6 @@ url: /ru/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать тихую зону штрих‑кода .NET для Code 16K с использованием Aspose.BarCode
 
 ## Введение
@@ -165,15 +161,8 @@ A: Да, вы можете получить бесплатную пробную 
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как настроить штрих‑код — кодирование Code 16K с .NET](/barcode/net/code-16k-encoding/)
 - [руководство по генератору штрих‑кодов c# — Настройка соотношений сторон Code 16K с Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Полные руководства и примеры Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

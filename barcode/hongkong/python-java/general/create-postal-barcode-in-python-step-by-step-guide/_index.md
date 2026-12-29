@@ -29,10 +29,6 @@ title: 使用 Python 建立郵政條碼 – 步驟指南
 url: /zh-hant/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 建立郵政條碼 – 步驟說明指南
 
 如果您需要 **建立郵政條碼** 以供郵寄應用，本指南將一步步示範如何使用 Python 完成。您將看到一個簡潔、可直接執行的範例，將簡單字串轉換為高品質 PNG 圖像，使用 RM4SCC 符號。
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

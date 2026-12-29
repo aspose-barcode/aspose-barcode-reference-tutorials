@@ -60,10 +60,6 @@ title: Crea codice a barre micro PDF417 in C# – guida passo‑passo
 url: /it/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea codice a barre micro PDF417 in C# – guida passo‑passo
 
 Se hai bisogno di **creare un codice a barre micro PDF417** in C#, questa guida ti mostra esattamente come fare. Ti accompagneremo nell’inizializzare un **generatore di codici a barre**, configurare la **X‑dimension**, scegliere il numero di colonne e salvare il risultato come file PNG.
@@ -239,8 +235,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Hogyan készítsünk postai vonalkódot C#-ban az Aspose.Barcode segíts�
 url: /hu/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk postai vonalkódot C#-ban az Aspose.Barcode segítségével
 
 Ha **postai vonalkódot** kell létrehoznia egy levelezési rendszerhez, ez az útmutató pontosan megmutatja, hogyan teheti ezt C#-ban. Megtanulja, **hogyan mentse el a vonalkód** fájlokat, hogyan válthat a kitöltött és az üres vonal stílusok között, és hogyan **generáljon Planet vonalkód** képeket az Aspose.Barcode könyvtár segítségével.
@@ -232,8 +228,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan készítsünk postai vonalkódot C#-ban az Aspose használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [Hogyan generáljunk postai vonalkódot C#-ban – planet példa](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

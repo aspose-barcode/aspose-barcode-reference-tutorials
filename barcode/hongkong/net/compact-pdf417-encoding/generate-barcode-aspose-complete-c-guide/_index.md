@@ -34,10 +34,6 @@ title: 如何產生 pdf417 – 完整 C# 教學指南
 url: /zh-hant/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何產生 pdf417 – 完整 C# 教學
 
 如果您需要 **產生 pdf417** 以用於 MacroPdf417 符號，本教學將帶您完整走過整個流程。您將會看到如何設定宏專屬選項、嵌入自訂 Unicode 文字，並將條碼儲存為 PNG 圖片。完成本指南後，您將擁有一段可直接放入任何 .NET 專案的 C# 程式碼，無論是主控台應用程式、Windows 服務，或是雲端微服務。
@@ -292,8 +288,3 @@ A: 可使用 Aspose.PDF 將產生的 PNG 或 SVG 影像插入 PDF 頁面，或�
 - [使用 Aspose Barcode C 建立 Macro Pdf417 條碼](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [調整條碼大小 C 指南 – 產生 Pdf417 條碼](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [使用 C 從影像讀取條碼 – 完整宏 Pdf417 教學](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /cs/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výšky čar v Javě
 
 ## Úvod
@@ -180,15 +176,8 @@ A: Navštivte fórum Aspose.BarCode na [Aspose.BarCode forum](https://forum.aspo
 **Testováno s:** Aspose.BarCode pro Java 24.12 (nejnovější)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Generování čárového kódu Java – nastavení rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Vytvoření čárového kódu CODE_128 s jednotkou velikosti](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generování čárového kódu Java – nastavení textu kódu pomocí Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

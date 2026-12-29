@@ -66,10 +66,6 @@ title: 如何在 Aspose.Barcode for Python 中存取 BuildVersionInfo 類別
 url: /zh-hant/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Barcode for Python 中存取 BuildVersionInfo 類別
 
 如果您需要 **存取 BuildVersionInfo 類別**（BuildVersionInfo class）於 Aspose.Barcode Python SDK，本指南將提供完整、可直接執行的解決方案。了解精確的產品名稱、版本號碼與發行日期，可協助您驗證已部署的程式庫版本是否正確，這對於除錯與合規性檢查相當重要。
@@ -241,8 +237,3 @@ logger.info("Release date: %s", build_info.RELEASE_DATE)
 您現在已掌握如何在 Aspose.Barcode Python SDK 中 **存取 BuildVersionInfo 類別**，取得產品名稱、主要/次要版本號以及發行日期，並能處理常見的例外情況。將此中繼資料整合至日誌或 UI 元件，可讓您確信使用的 SDK 建置正確，這對除錯、合規以及自動化測試皆相當關鍵。
 
 歡迎將範例套用於您的 CI 流程、加入更進階的版本檢查，或與其他 Aspose.Barcode 功能結合使用。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

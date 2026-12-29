@@ -58,10 +58,6 @@ title: Cara membuat barcode rm4scc dan mengontrol tingginya di C#
 url: /id/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat rm4scc barcode dan mengontrol tinggiannya di C#
 
 Jika Anda perlu **create rm4scc barcode** untuk sistem pengiriman surat, panduan ini menunjukkan secara tepat cara menghasilkan barcode pos dan mengatur tinggi bar yang presisi. Anda akan melihat baik pendekatan default (ukuran otomatis) maupun teknik tinggi eksplisit, sehingga Anda dapat memilih metode yang sesuai dengan kebutuhan desain Anda.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Cara mengatur lebar dan menghasilkan barcode Planet di C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

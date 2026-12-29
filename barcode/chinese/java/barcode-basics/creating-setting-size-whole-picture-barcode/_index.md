@@ -7,10 +7,6 @@ weight: 11
 url: /zh/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Java中使用条形码创建整张图片并设置大小
 
 ## 介绍
@@ -118,9 +114,3 @@ ImageIO.write(img, "png", outputfile);
 ### Q5：是否可以选择临时许可证？
 
  A5：是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

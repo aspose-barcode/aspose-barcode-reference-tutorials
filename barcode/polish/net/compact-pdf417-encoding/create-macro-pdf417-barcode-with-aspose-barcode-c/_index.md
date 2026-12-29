@@ -38,10 +38,6 @@ title: Utwórz makro kodu kreskowego PDF417 przy użyciu Aspose.BarCode (C#)
 url: /pl/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy macro PDF417 przy użyciu Aspose.BarCode (C#)
 
 Jeśli potrzebujesz **utworzyć kod kreskowy macro PDF417** w aplikacji .NET, ten samouczek pokaże Ci dokładnie, jak to zrobić przy pomocy Aspose.BarCode. Zobaczysz kompletny, gotowy do uruchomienia przykład, który **generuje kod kreskowy z Aspose**, konfiguruje wszystkie pola specyficzne dla makra i zapisuje wynik jako obraz PNG.
@@ -206,8 +202,6 @@ Ten fragment pokazuje, jak odczytać metadane makro programowo, potwierdzając, 
 
 Poniżej znajduje się kompletny program, który możesz skopiować, wkleić i uruchomić bez modyfikacji (zakładając, że pakiet NuGet jest zainstalowany).
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -215,8 +209,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Aspose barcode example: generate Macro PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

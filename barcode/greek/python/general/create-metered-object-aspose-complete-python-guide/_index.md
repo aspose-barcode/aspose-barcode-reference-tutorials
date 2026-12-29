@@ -48,10 +48,6 @@ title: Δημιουργία Μετρημένου Αντικειμένου Aspose
 url: /el/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Metered Object Aspose – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **create metered object aspose** σε ένα έργο Python; Ίσως να δημιουργείτε ένα πρωτότυπο σαρωτή barcode και το βήμα της αδειοδότησης να σας προκαλεί προβλήματα. Τα καλά νέα είναι ότι η ρύθμιση μιας μετρημένης άδειας είναι αρκετά απλή μόλις γνωρίζετε τις σωστές κλήσεις. Σε αυτό το tutorial θα περάσουμε από τον ακριβή κώδικα που χρειάζεστε για να **set public private keys**, θα εξηγήσουμε γιατί κάθε γραμμή είναι σημαντική, και θα σας δείξουμε πώς να επαληθεύσετε ότι η άδεια είναι ενεργή.
@@ -284,8 +280,3 @@ python aspose_metered_demo.py
 - [Δημιουργία Codabar Barcode με Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Δημιουργία Barcode Java - Ορισμός Κειμένου Κώδικα με χρήση Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Δημιουργία Barcode Java – Ορισμός Ανάλυσης Εικόνας με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

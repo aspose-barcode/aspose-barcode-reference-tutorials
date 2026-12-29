@@ -55,10 +55,6 @@ title: Jak stworzyć kod kreskowy planety z wypełnionymi i pustymi słupkami
 url: /pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy planet z wypełnionymi i pustymi paskami
 
 Jeśli potrzebujesz **utworzyć kod kreskowy planet** w C#, ten przewodnik pokaże Ci dokładnie, jak wygenerować zarówno wersje z wypełnionymi, jak i pustymi paskami. Zobaczysz, jak ustawić szerokość paska (X‑dimension), przełączyć właściwość `FilledBars` oraz zapisać wyniki jako pliki PNG — wszystko przy użyciu biblioteki Aspose.Barcode.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

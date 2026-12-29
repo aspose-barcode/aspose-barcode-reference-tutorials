@@ -50,10 +50,6 @@ title: إنشاء صورة باركود في C# باستخدام BarCodeGenerato
 url: /ar/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود في C# باستخدام BarCodeGenerator
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام فئة `BarCodeGenerator`. سواءً كنت تبني نظام نقاط بيع تجزئة أو أداة تتبع مخزون، ستتعلم كيفية إنشاء رموز DataBar، والتحكم في حجم صورة الباركود، وإنتاج عدة باركودات في تشغيل واحد.
@@ -212,8 +208,6 @@ foreach (var file in files)
 
 فيما يلي البرنامج الكامل الذي يدمج جميع الخطوات من التهيئة حتى التحقق. انسخ الكود إلى مشروع وحدة تحكم جديد وشغّله.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -221,8 +215,3 @@ foreach (var file in files)
 - [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

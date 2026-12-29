@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode σε C# με 
 url: /el/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode σε C# με έναν barcode generator
 
 Αν χρειάζεστε **δημιουργία αρχείων εικόνας barcode** προγραμματιστικά, αυτός ο οδηγός σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση σε C#. Χρησιμοποιώντας έναν barcode generator μπορείτε να ελέγξετε το **μέγεθος pixel του barcode**, **να προσαρμόσετε το ύψος του barcode**, και να ορίσετε **προσαρμοσμένες διαστάσεις barcode** χωρίς να αφήσετε το IDE σας.
@@ -220,8 +216,3 @@ class Program
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

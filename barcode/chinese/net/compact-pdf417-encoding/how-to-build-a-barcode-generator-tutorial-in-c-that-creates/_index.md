@@ -64,10 +64,6 @@ title: 如何在 C# 中构建条码生成器教程，以创建紧凑的 PDF417 �
 url: /zh/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中构建条形码生成器教程，以创建紧凑的 PDF417 条码
 
 如果您正在寻找一个 **barcode generator tutorial**，能够逐行带您了解代码，那么您来对地方了。本指南展示了如何 **generate PDF417 barcode** 图像、**create compact barcode** 文件，并演示了 **c# generate pdf417** 场景的最佳实践。
@@ -230,8 +226,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [如何在 C# 中保存条码 – 生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [如何在 C# 中使用自定义尺寸生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [在 C# 中使用紧凑设置生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

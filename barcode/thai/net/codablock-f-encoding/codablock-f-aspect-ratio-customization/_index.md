@@ -57,10 +57,6 @@ url: /th/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งอัตราส่วนภาพของ Codablock F ด้วย Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -177,10 +173,3 @@ A: เอกสารอย่างเป็นทางการของ Aspo
 - [วิธีปรับแต่งบาร์โค้ด - การเข้ารหัส Codablock F ด้วย Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [ปรับแต่งอัตราส่วนภาพของ DotCode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

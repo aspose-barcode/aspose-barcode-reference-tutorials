@@ -51,10 +51,6 @@ title: Cách tạo mã vạch GS1 trong ASP.NET với Aspose.BarCode
 url: /vi/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch GS1 trong ASP.NET với Aspose.BarCode
 
 Nếu bạn cần **cách tạo mã vạch GS1** trong một ứng dụng ASP.NET, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách tạo mã vạch từ một chuỗi, cấu hình giao diện hiển thị, và lưu kết quả dưới dạng ảnh PNG.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch code 128 với GS1 bằng Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode Tutorials](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

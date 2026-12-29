@@ -32,10 +32,6 @@ title: 如何在 C# 中创建 PDF417 条形码图像 – 完整指南
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 PDF417 条码图像 – 完整指南
 
 如果你需要在 .NET 应用程序中 **创建 PDF417 条码图像**，你来对地方了。无论是打印登机牌标签、编码库存数据，还是构建移动票务系统，PDF417 都能提供高容量的二维条码。本指南将展示如何使用 Aspose.BarCode 生成图像，以及如何设置列以使条码尽可能紧凑。
@@ -226,11 +222,3 @@ dotnet add package Aspose.BarCode
 - [使用 Aspose 完整指南创建 Pdf417 条码](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [如何使用 Aspose 在 C# 中生成 Pdf417 条码图像](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [在 C 中创建 Pdf417 条码的分步指南](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

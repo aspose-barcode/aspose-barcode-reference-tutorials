@@ -60,10 +60,6 @@ url: /nl/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de aspectverhoudingen van Code 16K-barcode aan met Aspose.BarCode voor .NET
 
 Dynamisch barcodes maken kan ontmoedigend aanvoelen, maar met de juiste **barcode generator tutorial c#** ben je binnen enkele minuten operationeel. In deze gids leer je hoe je **create custom barcode .net** oplossingen maakt die Code 16K‑barcodes genereren met elke gewenste aspect‑ratio. Of je nu een desktop‑inventarisatiesysteem bouwt of een web‑gebaseerde labeloplossing, de onderstaande stappen geven je volledige controle over de breedte‑tot‑hoogte verhoudingen, waardoor betrouwbare scanning en een professionele uitstraling gegarandeerd zijn.
@@ -185,8 +181,3 @@ In deze gids hebben we een praktische **barcode generator tutorial c#** gedemons
 - [Hoe pas je barcode aan – Code 16K codering met .NET](/barcode/net/code-16k-encoding/)
 - [Hoe een barcode‑quiet‑zone maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hoe een Aztec‑barcode genereren met aangepaste aspectratio met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ title: Crea codice a barre PDF417 in C# – Guida completa passo passo
 url: /it/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un barcode PDF417 in C# – Guida completa passo‑paso
 
 Hai mai dovuto **creare barcode pdf417** ma non sapevi quale libreria o impostazione scegliere? Non sei solo: molti sviluppatori si trovano di fronte a questo ostacolo quando si avvicinano per la prima volta a GS1‑Micro‑PDF417. La buona notizia è che, con poche righe di C#, puoi generare un barcode perfettamente formattato, modificarne l’aspetto e salvare l’immagine direttamente su disco.
@@ -210,8 +206,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come creare zona silenziosa per barcode ITF-14 usando Aspose.BarCode per .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Come creare barcode Aztec con correzione d’errore in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

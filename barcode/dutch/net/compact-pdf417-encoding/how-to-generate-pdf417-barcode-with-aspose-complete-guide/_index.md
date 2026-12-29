@@ -55,10 +55,6 @@ title: Hoe PDF417‑barcode te genereren met Aspose – Complete gids
 url: /nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417 Barcode te Genereren met Aspose – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je een PDF417** barcode kunt genereren met Aspose zonder eindeloos door de API‑documentatie te moeten graven? Je bent niet de enige. Of je nu een ticketsysteem, een verzendetiket of een beveiligd document bouwt, het beheersen van **hoe je een PDF417** genereert is een handige vaardigheid voor elke .NET‑ontwikkelaar.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Barcode te Maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hoe DataMatrix barcode te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Hoe DataMatrix Barcodes (ECC 200) te Genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

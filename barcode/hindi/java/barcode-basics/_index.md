@@ -66,10 +66,6 @@ url: /hi/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड उत्पन्न करने और PDF में जोड़ने का तरीका
 
 ## परिचय
@@ -197,11 +193,3 @@ Aspose.BarCode for Java का उपयोग करके अपने जा�
 - [जावा में Aspose.BarCode का उपयोग करके PDF से बारकोड पढ़ना](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Aspose.BarCode के साथ जावा में बारकोड जनरेट करना – सिम्बोलॉजी निर्दिष्ट करना](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [जावा में बारकोड जनरेट करना: पूरी तस्वीर का आकार बनाना और सेट करना](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

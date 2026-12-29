@@ -59,10 +59,6 @@ title: C#에서 PDF417 바코드를 디코딩하는 방법 – 단계별 가이�
 url: /ko/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 디코딩 방법 – 단계별 가이드
 
 C#에서 **PDF417 디코딩 방법**이 필요하다면, 이 튜토리얼은 완전하고 실행 가능한 솔루션을 제공합니다. **바코드 리더 예제**를 통해 **바코드 읽는 방법**을 시연하고, 매크로 정보를 추출하며, 결과를 콘솔에 출력합니다.
@@ -281,8 +277,3 @@ dotnet run
 - [How to read PDF417 in C# – complete barcode reader guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

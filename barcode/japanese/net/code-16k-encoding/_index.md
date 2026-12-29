@@ -35,10 +35,6 @@ url: /ja/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードのカスタマイズ方法 – Code 16K エンコーディング（.NET）
 
 ## はじめに
@@ -111,14 +107,8 @@ A: Aspose.BarCode の `Validate` メソッドや任意のサードパーティ�
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [バーコードジェネレーターチュートリアル C# – Aspose.BarCode for .NET で Code 16K バーコードのアスペクト比をカスタマイズ](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET を使用して Code 16K のバーコードクワイエットゾーンを作成する方法](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET の包括的なチュートリアルとサンプル](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

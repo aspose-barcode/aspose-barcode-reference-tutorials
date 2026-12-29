@@ -53,10 +53,6 @@ url: /id/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Barcode Java dan Mengekstrak Wilayah dari Gambar
 
 Dalam aplikasi Java modern, **membaca barcode dari gambar** adalah kebutuhan yang sering—baik Anda membangun sistem inventaris, validator tiket, atau solusi mobile‑first. Aspose.BarCode untuk Java membuat tugas ini sederhana, memungkinkan Anda mengekstrak informasi wilayah barcode yang tepat dengan hanya beberapa baris kode. Dalam tutorial ini kami akan membahas contoh **pembaca barcode Java lengkap**, menunjukkan cara **mengenali barcode dalam gambar**, dan menjelaskan mengapa mengekstrak wilayah barcode penting untuk pemrosesan lanjutan.
@@ -182,10 +178,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã vạch ITF-14 .NET – Hướng dẫn Toàn diện Aspose.BarCode
 
 Trong hướng dẫn này, bạn sẽ khám phá cách **tạo mã vạch ITF-14 .NET** bằng Aspose.BarCode cho .NET. Dù bạn đang xây dựng giải pháp đóng gói, hệ thống quản lý kho, hay bất kỳ ứng dụng nào cần mã GTIN‑14 14‑chữ số đáng tin cậy, chúng tôi sẽ hướng dẫn bạn qua các khái niệm thiết yếu, tùy chọn tùy chỉnh và các mẹo thực hành tốt nhất. Bạn sẽ có cái nhìn rõ ràng về lý do ITF‑14 là tiêu chuẩn công nghiệp cho các container vận chuyển và cách Aspose.BarCode giúp việc triển khai trở nên đơn giản.
@@ -171,15 +167,8 @@ A: Chắc chắn. Đặt `ImageResolution.DpiX` và `DpiY` thành 300 hoặc cao
 **Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Kiểu Viền Mã vạch ITF-14](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [hướng dẫn tạo generator mã vạch c# – Tùy chỉnh tỷ lệ khung Code 16K với Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Cách tạo mã Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

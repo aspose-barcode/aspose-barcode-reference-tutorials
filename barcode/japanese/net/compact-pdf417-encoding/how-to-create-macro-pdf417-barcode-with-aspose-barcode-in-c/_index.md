@@ -56,10 +56,6 @@ title: C#でAspose.BarCodeを使用してマクロPDF417バーコードを作成
 url: /ja/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用した C# でのマクロ PDF417 バーコードの作成方法
 
 .NET アプリケーションで **マクロ PDF417 バーコードを作成** する必要がある場合、このチュートリアルでは正確な手順を示します。マクロ固有のメタデータの設定方法、ビジュアル設定の調整方法、そして結果を PNG ファイルとして保存する方法が分かります。
@@ -259,8 +255,3 @@ CCITT‑16 チェックサム（`MacroPdf417Checksum`）は追加のエラーチ
 - [C# で Macro PDF417 オプションを使用した PDF417 バーコード画像の作成方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [C# で画像からバーコードを読み取る – Macro PDF417 を使用した完全ガイド](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Aspose を使用した PDF417 バーコードの作成方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

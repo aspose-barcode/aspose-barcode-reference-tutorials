@@ -33,10 +33,6 @@ title: C#'ta barkod görüntüsü oluştur ve PNG formatında kaydet
 url: /tr/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod resmi oluşturma ve PNG formatında kaydetme
 
 Bir .NET uygulamasında **barkod resmi oluşturmanız** gerekiyorsa, bu kılavuz Aspose.BarCode kullanarak bir Macro PDF417 barkodu oluşturmayı ve **resmi PNG formatında kaydetmeyi** gösterir. Tam, çalıştırılabilir bir örnek ve her ayarın açıklamasını alacaksınız, böylece kodu kendi gereksinimlerinize göre uyarlayabilirsiniz.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Barcode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Macro PDF417 seçenekleriyle C#'ta PDF417 barkod resmi nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Aspose.BarCode ile C# kullanarak görüntüden barkod okuma – adım adım kılavuz](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

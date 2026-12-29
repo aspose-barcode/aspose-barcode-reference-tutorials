@@ -38,10 +38,6 @@ title: Cómo generar códigos de barras, establecer un tamaño personalizado y g
 url: /es/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar códigos de barras con tamaño personalizado y guardar la imagen en C#
 
 Si necesitas **cómo generar códigos de barras** en una aplicación .NET, este tutorial te muestra una solución completa. Verás cómo ajustar el **tamaño personalizado del código de barras** y **guardar la imagen del código de barras** con solo unas pocas líneas de código C#.
@@ -196,17 +192,10 @@ Saved DatabarAspectRatio15.jpg
 
 Los cuatro archivos de imagen aparecerán en el programa
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo generar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

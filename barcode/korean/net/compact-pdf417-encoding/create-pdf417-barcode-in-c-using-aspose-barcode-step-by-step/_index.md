@@ -31,10 +31,6 @@ title: Aspose.BarCode를 사용하여 C#에서 PDF417 바코드 생성 – 단�
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode를 사용하여 PDF417 바코드 생성 – 단계별 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 튜토리얼은 전체 과정을 단계별로 안내합니다. 기본 바코드 생성, 컴팩트 모드 활성화, 매크로 메타데이터 추가, 마이크로 변형 생성 방법을 명확한 설명과 실행 가능한 코드와 함께 확인할 수 있습니다.
@@ -234,8 +230,3 @@ namespace Pdf417Demo
 - [C#에서 pdf417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 컴팩트 모드로 PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Aspose.BarCode를 사용해 C#에서 매크로 PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

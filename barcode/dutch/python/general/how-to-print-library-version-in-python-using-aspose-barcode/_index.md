@@ -53,10 +53,6 @@ title: Hoe de bibliotheekversie af te drukken in Python met Aspose.Barcode
 url: /nl/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de bibliotheekversie af te drukken in Python met Aspose.Barcode
 
 Als je de **print library version python** voor het Aspose.Barcode‑pakket moet weergeven, laat deze gids je precies zien hoe. Je ziet een kort script dat niet alleen de productnaam afdrukt, maar je ook in staat stelt **get major minor version**‑nummers en **extract product version**‑informatie in één oproep te verkrijgen.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een licentie in te stellen voor Aspose.BarCode voor Python – Complete gids](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Hoe een QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Genereer Code128‑barcode met Aspose.Barcode Python – Volledige gids](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

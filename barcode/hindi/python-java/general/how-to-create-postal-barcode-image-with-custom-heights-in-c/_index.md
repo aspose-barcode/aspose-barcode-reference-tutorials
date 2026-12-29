@@ -33,10 +33,6 @@ title: C# में कस्टम ऊँचाइयों के साथ �
 url: /hi/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम ऊँचाई के साथ पोस्टल बारकोड इमेज कैसे बनाएं
 
 यदि आपको **पोस्टल बारकोड इमेज** बनानी है मेलिंग लेबल के लिए, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप सीखेंगे कि कैसे Planet बारकोड जेनरेट करें, बार की ऊँचाई समायोजित करें, और परिणाम को PNG फ़ाइल के रूप में सेव करें—सब Aspose.BarCode लाइब्रेरी for .NET के साथ।
@@ -214,8 +210,3 @@ class Program
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

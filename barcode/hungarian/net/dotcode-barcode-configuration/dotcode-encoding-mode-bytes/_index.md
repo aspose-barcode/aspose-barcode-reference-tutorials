@@ -78,10 +78,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose vonalkód generálása DotCode (bájtok) használatával .NET-ben
 
 ## Bevezetés
@@ -217,12 +213,6 @@ További részletes útmutatásért tekintsd meg újra a hivatalos Aspose.BarCod
 **Tesztelve:** Aspose.BarCode 24.10 for .NET  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 ```
@@ -232,11 +222,3 @@ gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 - [DotCode vonalkód létrehozása .NET-ben (Auto mód) az Aspose.BarCode használatával](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [DataMatrix vonalkód generálása Bytes módban az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

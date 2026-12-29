@@ -51,10 +51,6 @@ title: Cách đọc PDF417 trong C# – Ví dụ hoàn chỉnh về mã vạch
 url: /vi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc PDF417 trong C# – Ví dụ Đầy Đủ về Mã Vạch
 
 Bạn đã bao giờ tự hỏi **cách đọc mã vạch PDF417** trong một ứng dụng C# mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một máy quét logistics, một bộ kiểm tra vé, hay chỉ cần lấy dữ liệu từ một CMND được mã hoá PDF417, quá trình này có thể cảm thấy hơi bí ẩn lúc đầu.  
@@ -253,17 +249,10 @@ Decoding complete. Press any key to exit.
 
 Nếu ảnh chứa hơn một mã vạch,
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

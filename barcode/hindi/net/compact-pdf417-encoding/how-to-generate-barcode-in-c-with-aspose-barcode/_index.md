@@ -30,10 +30,6 @@ title: Aspose.BarCode के साथ C# में बारकोड कैस
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ बारकोड कैसे जनरेट करें
 
 यदि आपको .NET प्रोजेक्ट में **बारकोड कैसे जनरेट करें** पता होना चाहिए, तो यह ट्यूटोरियल Aspose.BarCode लाइब्रेरी का उपयोग करके पूरी प्रक्रिया को समझाता है। आप यह भी सीखेंगे कि **बारकोड का आकार कैसे सेट करें** ताकि इमेज आपके UI या प्रिंटिंग आवश्यकताओं में फिट हो सके।
@@ -157,8 +153,3 @@ Happy coding, and enjoy the flexibility that Aspose.BarCode brings to your .NET 
 - [C# में Aspose के साथ PDF417 बारकोड इमेज कैसे जनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose के साथ PDF417 बारकोड कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [C# में बारकोड कैसे जनरेट करें – पूर्ण Aspose.BarCode गाइड](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

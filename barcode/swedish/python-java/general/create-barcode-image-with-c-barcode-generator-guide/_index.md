@@ -35,10 +35,6 @@ title: Skapa streckkodbild med C#-streckkodsgenerator – guide
 url: /sv/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild med C# streckkodsgenerator – guide
 
 Om du snabbt behöver **skapa streckkodbild**, visar den här guiden hur du gör det med en C# streckkodsgenerator. Du kommer att lära dig att generera flera streckkoder, ändra bildförhållandet och spara varje bild som en PNG‑fil.
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkod PNG – DataMatrix Bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Anpassa Code 16K streckkod bildförhållanden med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

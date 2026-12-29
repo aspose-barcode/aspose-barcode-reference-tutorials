@@ -35,10 +35,6 @@ title: Cómo crear imágenes de códigos de barras planetarios en C# con Barcode
 url: /es/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear imágenes de códigos de barras Planet en C# con BarcodeGenerator
 
 Si necesita **crear códigos de barras planet** en una aplicación .NET, este tutorial le muestra los pasos exactos. Aprenderá cómo generar tanto un código de barras Planet relleno como uno vacío, ajustar el ancho de las barras y exportar los resultados como archivos PNG, todo con la biblioteca Aspose.BarCode para .NET.
@@ -212,8 +208,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear código de barras Planet en C# – Guía completa paso a paso](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Generador de códigos de barras C# – crear código de barras Planet y ejemplo RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generar código de barras postal en C# – Guía completa con código de barras Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#でPDF417バーコード用のbarcode generator asposeの使用方法
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコード用 Aspose バーコードジェネレータの使用方法
 
 C# で PDF417 バーコード画像を生成することは、特にエンタープライズレベルの追跡のために MacroPDF417 メタデータを埋め込む必要がある場合、迷路のように感じられます。このガイドでは、**barcode generator aspose** を使用して高密度の PDF417 バーコードを作成し、豊富なメタデータフィールドを設定し、あらゆるデバイスで確実にスキャンできる鮮明な PNG ファイルとしてエクスポートする方法を学びます。
@@ -198,11 +194,3 @@ A: はい、UTF‑8 文字列をエンコードできます。Aspose は自動�
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Create Pdf417 Barcode With Aspose Complete Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Generate Pdf417 Barcode In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

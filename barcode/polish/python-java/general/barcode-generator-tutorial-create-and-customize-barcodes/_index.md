@@ -35,10 +35,6 @@ title: 'Poradnik generatora kodów kreskowych: twórz i dostosowuj kody kreskowe
 url: /pl/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek generatora kodów kreskowych: tworzenie i dostosowywanie kodów kreskowych
 
 Jeśli potrzebujesz **samouczka generatora kodów kreskowych**, ten przewodnik przeprowadzi Cię przez cały proces tworzenia kodu kreskowego z tekstu, dostosowywania jego wyglądu i eksportowania go jako obrazu. Niezależnie od tego, czy budujesz system etykiet wysyłkowych, czy narzędzie do inwentaryzacji produktów, zobaczysz, jak dostosować wymiary kodu kreskowego, kolory i format pliku w zaledwie kilku linijkach kodu.
@@ -187,8 +183,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dowiedz się, jak generować i pozycjonować tekst kodu kreskowego w Javie z Aspose.BarCode – Dostosowywanie tekstu i stylu](/barcode/english/java/text-and-styling/)
 - [Jak tworzyć obrazy kodów kreskowych code128 w Javie z Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Jak generować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

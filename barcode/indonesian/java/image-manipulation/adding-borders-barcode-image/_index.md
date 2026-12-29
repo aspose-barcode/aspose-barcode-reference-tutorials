@@ -17,10 +17,6 @@ url: /id/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Gambar Barcode Java – Tambahkan Bingkai dengan Aspose
 
 Membuat gambar barcode di Java adalah kebutuhan umum, dan banyak pengembang bertanya **bagaimana menambahkan bingkai** agar barcode lebih menonjol pada dokumen cetak atau layar. Dalam panduan ini Anda akan **membuat gambar barcode java** dan belajar cara **menghasilkan barcode dengan bingkai** menggunakan pustaka Aspose.BarCode, memberi Anda kontrol penuh atas gaya, lebar, warna, dan margin.
@@ -174,10 +170,3 @@ Anda kini memiliki solusi lengkap, end‑to‑end untuk **membuat gambar barcode
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

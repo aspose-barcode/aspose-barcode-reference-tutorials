@@ -14,10 +14,6 @@ url: /ja/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコード Java の読み取り – バーコードの取得と認識
 
 ## はじめに
@@ -147,10 +143,3 @@ A: 評価目的で一時ライセンスは **[here](https://purchase.aspose.com/
 **最終更新日:** 2026-04-29  
 **テスト環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

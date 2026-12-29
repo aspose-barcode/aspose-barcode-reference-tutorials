@@ -16,10 +16,6 @@ url: /cs/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Data Matrix čárový kód pomocí Java knihovny pro čárové kódy a nastavte umístění textu kódu
 
 ## Úvod
@@ -142,10 +138,3 @@ Nyní jste se naučili, jak **vytvořit Data Matrix čárový kód** v Javě pom
 **Poslední aktualizace:** 2026-05-04  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

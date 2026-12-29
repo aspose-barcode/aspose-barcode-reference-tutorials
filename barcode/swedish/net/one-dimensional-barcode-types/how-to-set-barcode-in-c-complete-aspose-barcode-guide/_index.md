@@ -32,10 +32,6 @@ title: Hur man sätter streckkod i C# – komplett Aspose.BarCode-guide
 url: /sv/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in streckkod i C# – komplett Aspose.BarCode-guide
 
 Om du behöver **how to set barcode** i en .NET-applikation, visar den här handledningen de exakta stegen med Aspose.BarCode. Du kommer att se hur du ändrar makrokartor, justerar visuella parametrar och **create barcode image C#**-filer som kan sparas direkt till disk.
@@ -154,8 +150,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man skapar dotcode utökad kodtext med Aspose.BarCode för .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Hur man ställer in kant för ITF-14 streckkodsanpassning](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: دليل كامل لتوليد الباركود لإنشاء باركود
 url: /ar/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل كامل لتوليد الباركود لإنشاء رمز Planet في بايثون
 
 إذا كنت بحاجة إلى **دليل توليد باركود** يشرح لك خطوة بخطوة كيفية إنشاء رمز Planet، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. ستتعلم كيفية إنشاء رمز Planet، ضبط عرض الشريط، تكوين الأشرطة الفارغة، وحفظ النتيجة كصورة PNG—كل ذلك في بضع خطوات مختصرة.
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء رمز Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية توليد باركود في بايثون – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [كيفية إنشاء رمز Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

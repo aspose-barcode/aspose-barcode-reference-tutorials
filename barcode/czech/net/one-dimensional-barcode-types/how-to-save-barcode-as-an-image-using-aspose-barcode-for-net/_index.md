@@ -30,10 +30,6 @@ title: Jak uložit čárový kód jako obrázek pomocí Aspose.BarCode pro .NET
 url: /cs/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód jako obrázek pomocí Aspose.BarCode pro .NET
 
 Pokud potřebujete vědět **jak uložit čárový kód** generovaný pomocí Aspose.BarCode, tento průvodce poskytuje připravené řešení připravené k spuštění. Uvidíte, jak **vytvořit čárový kód pomocí Aspose**, nakonfigurovat možnosti MacroPdf417 a zapsat výsledek do souboru PNG během několika řádků C#.
@@ -169,8 +165,6 @@ Spuštěním tohoto úryvku se vypíše původní řetězec a makro‑specifick�
 
 Níže je kompletní program, který kombinuje všechny kroky. Zkopírujte jej do nového konzolového projektu a spusťte jej.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -178,8 +172,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vygenerovat čárový kód Code 128 a uložit obrázek čárového kódu pomocí Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Jak vytvořit PDF417 čárový kód a uložit jej jako PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode – krok za krokem průvodce](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

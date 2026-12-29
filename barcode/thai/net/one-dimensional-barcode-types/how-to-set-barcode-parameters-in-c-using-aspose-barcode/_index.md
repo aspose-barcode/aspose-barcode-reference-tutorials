@@ -31,10 +31,6 @@ title: วิธีตั้งค่าพารามิเตอร์บา�
 url: /th/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าพารามิเตอร์บาร์โค้ดใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **how to set barcode** ตัวเลือกในโครงการ C# คู่มือนี้จะแสดงกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีสร้างบาร์โค้ด, กำหนดค่า X‑dimension, เลือกจำนวนคอลัมน์, และบันทึกผลลัพธ์เป็นไฟล์ PNG — ทั้งหมดในตัวอย่างเดียวที่สามารถรันได้
@@ -197,8 +193,3 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 - [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

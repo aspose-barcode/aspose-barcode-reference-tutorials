@@ -54,10 +54,6 @@ title: Crea immagine di codice a barre omnidirezionale con Aspose – Guida comp
 url: /it/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea immagine di codice a barre omnidirezionale con Aspose – Guida completa
 
 Hai mai avuto bisogno di **creare un'immagine di codice a barre omnidirezionale** ma non eri sicuro di quale libreria scegliere? Non sei il solo. In molti progetti di logistica e retail, il formato DataBar Stacked Omnidirectional è il segreto per una codifica compatta e ad alta densità.  
@@ -288,8 +284,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Come creare un codice a barre Aspose Java - Regolare la qualità dell'immagine](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Come generare un'immagine di codice a barre in Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

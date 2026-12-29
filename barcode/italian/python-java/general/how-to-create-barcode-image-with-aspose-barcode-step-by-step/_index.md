@@ -39,10 +39,6 @@ title: Come creare un'immagine di codice a barre con Aspose.Barcode – guida pa
 url: /it/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un'immagine di codice a barre con Aspose.Barcode – guida passo‑passo
 
 Se hai bisogno di **creare un'immagine di codice a barre** programmaticamente, questo tutorial ti mostra esattamente come fare. Imparerai a **cambiare le dimensioni del codice a barre**, impostare la **larghezza del modulo del codice a barre** e **generare un codice a barre postale** conforme agli standard postali.
@@ -216,8 +212,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un'immagine di codice a barre con Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Come generare un codice a barre impostando dimensioni personalizzate e salvare l'immagine in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Crea un'immagine di codice postale in C# – guida passo‑passo](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách thiết lập cột và hàng mã vạch với C# BarcodeGenerator
 url: /vi/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập cột và hàng cho mã vạch bằng C# BarcodeGenerator
 
 Nếu bạn cần thiết lập cột cho mã vạch trong một ứng dụng C#, hướng dẫn này sẽ chỉ cho bạn các bước chính xác cần thực hiện. Bạn sẽ thấy cách cấu hình cả cột và hàng cho mã vạch DataBar Expanded Stacked, sau đó lưu kết quả dưới dạng ảnh PNG.
@@ -185,8 +181,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Ví dụ Trình tạo Mã vạch trong C# – Thiết lập Cột, Hàng & Xuất ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Ví dụ Trình tạo Mã vạch trong C# – thiết lập chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

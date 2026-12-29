@@ -29,10 +29,6 @@ title: 우편 바코드 이미지 만들기 – 바코드 높이 쉽게 변경
 url: /ko/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 우편 바코드 이미지 생성 – 바코드 높이 쉽게 변경하기
 
 우편 바코드 이미지를 **생성**해야 하는데 바 높이를 어떻게 조절해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 Planet이나 RM4SCC 바코드를 다룰 때 이 문제에 부딪힙니다. 좋은 소식은 몇 가지 속성만 바꾸면 높이를 조절할 수 있다는 점—복잡한 문서를 뒤져볼 필요가 없습니다.
@@ -215,8 +211,3 @@ class Program
 - [바코드 사용자 정의 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Code 16K용 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [ITF-14 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

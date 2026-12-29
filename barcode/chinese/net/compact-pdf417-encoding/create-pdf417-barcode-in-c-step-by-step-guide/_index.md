@@ -52,10 +52,6 @@ title: 在 C# 中创建 PDF417 条码 – 步骤指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF417 条码（C#） – 步骤指南
 
 如果您需要在 .NET 应用程序中**创建 PDF417 条码**，本指南将准确展示如何生成 PDF417 条码以及如何将条码图像保存为 PNG 文件。您将得到一个紧凑的图像，适用于移动扫描、票务系统或标签打印机。
@@ -218,10 +214,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: 'C#''de Barkod Görüntüsü PNG: Barkod Oluşturma, Yüksekliği Değiş
 url: /tr/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barcode Görüntüsü PNG – barkod oluşturma, yüksekliği değiştirme
 
 Eğer C#'ta bir **barcode image PNG**'ye ihtiyacınız varsa, bu rehber sizi sürecin tamamından geçirir. Posta barkodları oluşturmayı, Planet barkodu yaratmayı ve barkod yüksekliğini IDE'nizden çıkmadan değiştirmeyi öğreneceksiniz.
@@ -133,8 +129,6 @@ rm4sccGenerator.Save(Path.Combine(outputFolder, "RM4SCCBarHeight100.png"),
 
 Tüm adımları bir araya getirdiğinizde dört PNG dosyası oluşturan tek bir, bağımsız program elde edersiniz:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
@@ -142,8 +136,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Barkod Özel Yükseklik Oluştur – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Barkod Görüntüsü C# Oluştur – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

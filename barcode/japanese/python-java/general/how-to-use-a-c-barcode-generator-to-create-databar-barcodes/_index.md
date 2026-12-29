@@ -32,10 +32,6 @@ title: C# バーコードジェネレーターを使用して、カスタム列�
 url: /ja/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# バーコードジェネレーターを使用して、カスタム列と行で DataBar バーコードを作成する方法
 
 正確な列と行の構成で DataBar バーコードを生成できる **c# barcode generator** が必要な場合、このチュートリアルでその方法を詳しく解説します。列と行の調整がなぜ重要かを理解し、4 列と 3 行の DataBar Expanded Stacked バーコードの両方を作成する、完全に実行可能なサンプルを入手できます。
@@ -251,8 +247,3 @@ namespace DatabarDemo
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /ko/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용한 문서에서 바코드 읽기 – Java 인식 마스터하기
 
 ## 빠른 답변
@@ -86,10 +82,3 @@ A: 바코드 심볼이 지원되는지와 이미지 해상도가 최소 DPI 권�
 **마지막 업데이트:** 2026-04-08  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

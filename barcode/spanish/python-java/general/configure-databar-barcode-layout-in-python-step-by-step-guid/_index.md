@@ -65,10 +65,6 @@ title: Configura el diseño del código de barras Databar en Python – guía pa
 url: /es/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el diseño del código de barras Databar en Python – guía paso a paso
 
 Si necesitas **configurar el diseño del código de barras Databar en Python**, esta guía te lleva a través de todo el proceso. Verás cómo establecer el número de columnas o filas para un código de barras Databar Expanded Stacked y cómo guardar la imagen resultante con una única llamada a la biblioteca generadora de códigos de barras.
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Crear imagen de código de barras c# – Configurar filas y columnas de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Ajuste de altura del código de barras Databar unidimensional](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

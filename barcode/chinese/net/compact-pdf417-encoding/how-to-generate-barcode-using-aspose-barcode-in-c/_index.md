@@ -61,10 +61,6 @@ title: 如何在 C# 中使用 Aspose.Barcode 生成条形码
 url: /zh/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Barcode 生成条形码
 
 如果您需要为桌面或 Web 应用程序 **生成条形码**，Aspose.Barcode 提供了简洁的 API。本教程将完整演示如何生成 MicroPdf417 条形码、定制其尺寸并将结果保存为 PNG 文件。您还将看到如何 **使用 Aspose 创建条形码** 以生成其他格式，而无需离开 IDE。
@@ -246,8 +242,3 @@ MicroPdf417 最多可存储 1 KB 数据。若数据更大，请切换到完整
 - [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

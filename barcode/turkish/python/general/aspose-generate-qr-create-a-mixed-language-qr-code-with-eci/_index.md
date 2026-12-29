@@ -34,10 +34,6 @@ title: 'Aspose QR oluşturma: Python''da ECI ile çok dilli QR kodu oluştur.'
 url: /tr/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR: ECI ile Python’da karışık‑dilli QR kodu oluşturma
 
 Birden fazla dil içeren **aspose generate qr** görüntülerine ihtiyacınız varsa, bu kılavuz sadece birkaç Python satırıyla nasıl yapacağınızı gösterir. ECI (Extended Channel Identifier) segmentlerini nasıl ekleyeceğinizi, düz ve kodlanmış metni nasıl birleştireceğinizi ve sonunda hem İngilizce hem de Rusça karakterleri gösteren bir QR barkodu oluşturmayı öğreneceksiniz.
@@ -200,8 +196,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Python’da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [extcodetextbuilder aspose kullanımı: Karışık ECI Metinli QR Kodları Oluşturma](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [Aspose.Barcode Python ile ECI kullanarak barkod oluşturma](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

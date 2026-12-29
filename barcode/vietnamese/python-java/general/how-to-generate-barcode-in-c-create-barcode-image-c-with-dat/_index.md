@@ -34,10 +34,6 @@ title: Cách tạo mã vạch trong C# – tạo hình ảnh mã vạch C# với
 url: /vi/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch trong C# – tạo hình ảnh mã vạch c# với DataBar Expanded
 
 Tạo mã vạch trong C# là một yêu cầu thường gặp khi bạn cần nhúng dữ liệu có thể đọc được bằng máy vào ứng dụng của mình. Hướng dẫn này chỉ cho bạn cách tạo hình ảnh mã vạch c# bằng thư viện Aspose.BarCode, tắt thành phần tổng hợp 2‑D và lưu kết quả dưới dạng file PNG.
@@ -234,8 +230,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

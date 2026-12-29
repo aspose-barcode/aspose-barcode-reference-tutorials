@@ -9,10 +9,6 @@ url: /sv/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 DataMatrix‑exempel
 
 Om du letar efter ett pålitligt sätt att **create barcode image C#** i dina .NET‑applikationer, gör Aspose.BarCode for .NET processen enkel. Detta kraftfulla bibliotek stöder ett brett spektrum av symbologier, inklusive GS1 DataMatrix, och erbjuder ett rent API som låter dig fokusera på din affärslogik istället för lågnivå‑detaljer om streckkoder. Under de kommande minuterna går vi igenom ett komplett, praktiskt exempel som visar hur du genererar en GS1 DataMatrix‑streckkod, anpassar dess utseende och sparar den som en bildfil.
@@ -129,10 +125,3 @@ För mer information och detaljerad dokumentation, se [Aspose.BarCode for .NET�
 **Senast uppdaterad:** 2026-02-22  
 **Testad med:** Aspose.BarCode for .NET (senaste versionen)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

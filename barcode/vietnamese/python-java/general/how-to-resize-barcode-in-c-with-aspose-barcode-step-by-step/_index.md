@@ -49,10 +49,6 @@ title: Cách thay đổi kích thước mã vạch trong C# với Aspose.BarCode
 url: /vi/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước mã vạch trong C# với Aspose.BarCode – hướng dẫn từng bước
 
 Nếu bạn cần **cách thay đổi kích thước mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn đoạn mã chính xác để sao chép‑dán và chạy ngay hôm nay. Bạn sẽ học cách **tạo mã vạch C#**, điều chỉnh chiều cao thanh, và **xuất ảnh mã vạch** mà không rời khỏi IDE của mình.
@@ -252,8 +248,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo và Điều Chỉnh Chiều Cao Mã Vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cách Tạo Mã Vạch DataMatrix Sử Dụng Aspose.BarCode cho .NET – Hướng Dẫn Từng Bước](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

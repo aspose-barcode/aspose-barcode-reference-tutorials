@@ -82,10 +82,6 @@ url: /net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 coupon supplement space configuration
 
 In this tutorial you’ll **create barcode custom space** for the GS1 Coupon Supplement Space using Aspose.BarCode for .NET. Adjusting the supplement space is essential when you need to **increase barcode readability** on low‑resolution scanners or comply with retailer‑mandated margins. By the end of this guide you’ll understand why the supplement space matters, how to set it programmatically, and how to generate images with different pixel values.
@@ -197,11 +193,3 @@ By following the steps above you now know how to **create barcode custom space**
 
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

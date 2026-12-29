@@ -66,10 +66,6 @@ url: /ja/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコード画像を生成 – GS1 クーポン UPC‑A Databar
 
 ## はじめに
@@ -193,10 +189,3 @@ Aspose.BarCode for .NET は **generate barcode .net** タスクのプロセス�
 - [文字列からバーコードを生成 – GS1 クーポン UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [.NET API を使用して Aspose.BarCode Databar バーコードを生成 – 行と列の構成](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET を使用して一次元 Databar のバーコード高さを生成および調整する方法](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

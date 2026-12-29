@@ -55,10 +55,6 @@ title: Как сгенерировать штрих‑код с помощью P
 url: /ru/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих-код с помощью Python, задать столбцы и строки
 
 Если вам нужно **как генерировать штрих‑код** в приложении на Python, это руководство покажет вам полный рабочий процесс. Вы увидите, как задать столбцы, как задать строки и как экспортировать результат в файл PNG с использованием популярной библиотеки для генерации штрих‑кодов.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [Как генерировать изображения штрих‑кодов в Python с использованием Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Как сохранить PNG из примера генератора штрих‑кода в Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

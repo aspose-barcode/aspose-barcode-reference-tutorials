@@ -52,10 +52,6 @@ title: ExtCodetextBuilder ile Python’da genişletilmiş kod metni nasıl oluş
 url: /tr/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da ExtCodetextBuilder ile genişletilmiş kod metni oluşturma
 
 Eğer barkod veya data‑matrix uygulamaları için **genişletilmiş kod metni oluşturmanız** gerekiyorsa, bu rehber Python'da bunu nasıl yapacağınızı tam olarak gösterir. Düz metni nasıl birleştireceğinizi, Unicode karakterler için ECI (Extended Channel Interpretation) bölümleri eklemeyi ve kodlamaya hazır tek, doğru biçimlendirilmiş bir dize almayı göreceksiniz.
@@ -273,8 +269,3 @@ Artık Python'da `ExtCodetextBuilder` kullanarak **genişletilmiş kod metni olu
 3. Son dizeyi alın ve barkod üreticinizle besleyin.
 
 Yukarıdaki deseni izleyerek ASCII ve Unicode verisinin herhangi bir karışımını yönetebilir, yaygın kodlama hatalarından kaçınabilir ve çeşitli tarayıcılarda çalışan barkod‑hazır dizeler üretebilirsiniz. Farklı ECIs ile deney yapın, builder'ı veri akışınıza entegre edin ve genişletilmiş‑kodmetni ihtiyaçlarınız için sağlam bir temel oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

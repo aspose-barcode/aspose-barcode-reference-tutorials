@@ -37,10 +37,6 @@ title: Jak nastavit vlastnosti čárového kódu pomocí generátoru čárových
 url: /cs/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit vlastnosti čárového kódu pomocí C# Barcode Generator
 
 Nastavení vlastností čárového kódu je nezbytné, když potřebujete přesnou kontrolu nad vizuálním stylem čárového kódu. Tento průvodce vám ukáže, jak vygenerovat Planet čárový kód, upravit šířku modulu čárového kódu a uložit obrázek čárového kódu pomocí C# Barcode Generator.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit čárový kód v C# – Generovat PDF417 čárové kódy](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Tutorial generátoru čárových kódů: Jak vygenerovat PDF417 čárový kód v C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Jak nastavit úroveň chyby v PDF417 čárovém kódu – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

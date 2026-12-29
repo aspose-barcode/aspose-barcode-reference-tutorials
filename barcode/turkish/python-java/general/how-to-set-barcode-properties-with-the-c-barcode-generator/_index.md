@@ -36,10 +36,6 @@ title: C# Barkod Oluşturucu ile barkod özelliklerini nasıl ayarlarsınız
 url: /tr/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Barcode Generator ile barkod özelliklerini ayarlama
 
 Barkod özelliklerini ayarlamak, bir barkodun görsel stilini hassas bir şekilde kontrol etmeniz gerektiğinde çok önemlidir. Bu kılavuz, Planet barkodu nasıl oluşturacağınızı, barkod modül genişliğini nasıl ayarlayacağınızı ve C# Barcode Generator kullanarak barkod görüntüsünü nasıl kaydedeceğinizi gösterir.
@@ -178,8 +174,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [C#'ta Barkod Kaydetme – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barkod Oluşturucu Eğitimi: C#'ta PDF417 Barkodu Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [PDF417 Barkodunda Hata Seviyesi Nasıl Ayarlanır – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

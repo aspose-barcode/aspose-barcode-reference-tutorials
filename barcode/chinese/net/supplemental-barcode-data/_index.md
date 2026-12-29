@@ -8,10 +8,6 @@ url: /zh/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 创建 EAN-2 条形码
 
 ## 介绍
@@ -106,10 +102,3 @@ A: 确认 `SupplementSpace` 至少为 2 X‑Dimension 单位，并且安静区
 **最后更新：** 2026-03-07  
 **测试环境：** Aspose.BarCode for .NET 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

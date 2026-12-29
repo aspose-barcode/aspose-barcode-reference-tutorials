@@ -35,10 +35,6 @@ title: Comment générer un code‑barres PDF417 en C# – guide complet
 url: /fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres PDF417 en C# – guide complet
 
 Si vous devez **générer un code-barres PDF417** pour un ticket mobile, une carte d'identité ou une étiquette d'inventaire, ce tutoriel vous montre exactement comment le faire. Vous verrez comment générer une image de code-barres, réduire sa taille et définir les dimensions exactes du code-barres avec seulement quelques lignes de code C#.
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment générer un code-barres PDF417 en C# et définir la taille du code-barres](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Comment générer un code-barres PDF417 en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Comment générer un code-barres micro PDF417 en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

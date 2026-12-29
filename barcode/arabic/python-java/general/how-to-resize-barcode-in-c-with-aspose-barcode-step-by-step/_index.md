@@ -46,10 +46,6 @@ title: كيفية تغيير حجم الباركود في C# باستخدام As
 url: /ar/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم الباركود في C# باستخدام Aspose.BarCode – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية تغيير حجم الباركود** في تطبيق .NET، فإن هذا الدليل يوضح الكود الدقيق الذي يمكنك نسخه‑ولصقه وتشغيله اليوم. ستتعلم كيفية **إنشاء باركود C#**، وضبط ارتفاع الخط، و**تصدير صورة الباركود** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -249,8 +245,3 @@ Saved 60‑pixel barcode.
 - [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية إنشاء باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: ตัวอย่างการสร้างบาร์โค้ด 
 url: /th/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างตัวสร้างบาร์โค้ด – สร้างภาพ DataBar ด้วย C#
 
 เคยต้องการ **ตัวอย่างตัวสร้างบาร์โค้ด** ที่จริงจังและสร้างบาร์โค้ดจริงได้โดยไม่ต้องบิดหัวไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อต้องกำหนด **วิธีตั้งค่าขนาด** สำหรับบาร์โค้ด DataBar Stacked Omni‑Directional โดยเฉพาะเมื่อเอกสารอธิบายซับซ้อนเกินไป
@@ -199,8 +195,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

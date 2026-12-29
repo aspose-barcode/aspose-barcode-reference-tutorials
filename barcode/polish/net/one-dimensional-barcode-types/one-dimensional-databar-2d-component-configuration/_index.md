@@ -10,10 +10,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja komponentu One‑Dimensional Databar 2D
 
 W tym samouczku **utworzysz generator kodów kreskowych Aspose** dla komponentu One‑Dimensional Databar 2D przy użyciu biblioteki Aspose.BarCode .NET. Niezależnie od tego, czy tworzysz etykiety detaliczne, znaczniki inwentarzowe, czy dowolną aplikację wymagającą kompaktowych, wysokiej gęstości danych, ten przewodnik poprowadzi Cię przez każdy krok — od konfiguracji projektu po zapisanie gotowych obrazów PNG.
@@ -140,10 +136,3 @@ O: Zwiększ wartość `XDimension` i zapewnij wystarczający kontrast między ko
 **Ostatnia aktualizacja:** 2026-02-28  
 **Testowane z:** Aspose.BarCode 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

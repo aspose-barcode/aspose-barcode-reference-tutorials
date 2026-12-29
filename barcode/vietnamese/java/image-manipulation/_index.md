@@ -13,10 +13,6 @@ url: /vi/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Viền cho Hình Ảnh Mã Vạch trong Java
 
 ## Giới thiệu
@@ -89,10 +85,3 @@ A: Mặc dù Aspose.BarCode có thể tạo hình ảnh tĩnh đã quay, bạn s
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

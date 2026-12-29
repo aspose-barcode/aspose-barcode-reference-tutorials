@@ -78,10 +78,6 @@ title: Vytvořte obrázek planetárního čárového kódu – průvodce krok za
 url: /cs/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vytvořte planet barcode image – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak generovat planet barcode** pro poštovní systém nebo logistickou aplikaci? Nejste první, kdo se nad tím trápí. V tomto tutoriálu projdeme vše, co potřebujete k **vytvořit planet barcode image** souborům, od základů třídy `BarcodeGenerator` po ladění X‑dimenze a výměnu plných pruhů za prázdné.
@@ -306,8 +302,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit DotCode čárový kód – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vytvořit čárový kód C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Vytvořit čárový kód c# – konfigurace řádků a sloupců Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

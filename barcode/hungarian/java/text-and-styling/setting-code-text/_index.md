@@ -53,10 +53,6 @@ url: /hu/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code128 vonalkód Java létrehozása – Kód szöveg beállítása az Aspose.BarCode segítségével
 
 Ebben az útmutatóban megtanulja, hogyan **hozzon létre Code128 vonalkódot Java** az Aspose.BarCode Java könyvtár segítségével. Akár egy készletkezelő rendszert, egy dokumentum‑követő megoldást vagy bármilyen alkalmazást épít, amelynek szüksége van vonalkódokra, lépésről lépésre végigvezetjük – a **Code128** vonalkód példányosításától a kódszöveg testreszabásáig és a vonal szélességének finomhangolásáig. A végére egy használatra kész képet kap, amelyet bárhol beágyazhat.
@@ -157,18 +153,11 @@ Az Aspose.BarCode for Java átfogó funkciókészletet kínál, amely egyszerűs
 **Tesztelve:** Aspose.BarCode 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Data matrix vonalkód létrehozása és a kódszöveg helyzetének beállítása Java-ban](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Hogyan állítsuk be a vonalkód szövegszínét Java-ban az Aspose.BarCode segítségével](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Vonalkód generálása Java-ban – Kép felbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

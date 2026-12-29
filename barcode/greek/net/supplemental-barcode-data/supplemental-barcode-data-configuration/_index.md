@@ -10,10 +10,6 @@ url: /el/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode EAN-13 με συμπληρωματικά δεδομένα – Aspose.BarCode για .NET
 
 Σε αυτό το πρακτικό tutorial θα **δημιουργήσετε barcode EAN-13** που περιλαμβάνει συμπληρωματικά δεδομένα EAN‑2 ή EAN‑5, και θα δείτε πώς να **δημιουργήσετε αρχεία PNG barcode** με λίγες μόνο γραμμές C#. Είτε χτίζετε σύστημα ταμείου λιανικής, εφαρμογή logistics, είτε ένα απλό εργαλείο αποθεμάτων, η δυνατότητα προσθήκης συμπληρωματικών πληροφοριών κάνει τα barcodes σας πολύ πιο χρήσιμα.
@@ -151,10 +147,3 @@ gen.Save($"{path}SupplementEAN5.png", BarCodeImageFormat.Png);
 **Τελευταία ενημέρωση:** 2026-03-07  
 **Δοκιμασμένο με:** Aspose.BarCode 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية إنشاء رمز شريطي PDF417 في C# باستخدام A
 url: /ar/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي PDF417 في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **create PDF417 barcode C#** بسرعة وموثوقية، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام Aspose.BarCode. سترى كل الإعدادات المطلوبة، من الأبعاد الأساسية إلى مجموعة الحقول الوصفية Macro PDF417 الكاملة، وستنتهي بصورة PNG جاهزة للمعالجة اللاحقة.
@@ -254,10 +250,3 @@ namespace MacroPdf417Demo
 - [كيفية إنشاء صورة رمز PDF417 في C باستخدام Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء رمز شريطي – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [دروس مولد الرمز الشريطي: كيفية إنشاء رمز PDF417](/barcode/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /de/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ein‑dimensionaler Code‑128‑Konfiguration – Barcode mit Prüfziffer
 
 Wenn Sie ein .NET‑Entwickler sind und nach einem leistungsstarken Werkzeug suchen, um **barcode with checksum** zu erzeugen, ist Aspose.BarCode für .NET Ihre erste Wahl. Dieser Leitfaden führt Sie durch das Erstellen ein‑dimensionaler Code 128‑Barcodes, erklärt, warum die Prüfziffer wichtig ist, und zeigt, wie derselbe Ansatz in **barcode generation .NET Core**‑Projekten und **inventory barcode .NET**‑Szenarien passt. Egal, ob Sie ein Lagerverwaltungssystem oder einen einfachen Etikettendrucker bauen, Sie werden sehen, wie einfach es ist, zuverlässige, normkonforme Barcodes zu Ihrer Anwendung hinzuzufügen.
@@ -137,10 +133,3 @@ A: Sie können Hilfe suchen und Ihre Erfahrungen im Aspose.BarCode für .NET‑F
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.BarCode 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

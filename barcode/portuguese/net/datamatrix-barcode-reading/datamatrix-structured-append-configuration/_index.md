@@ -45,10 +45,6 @@ url: /pt/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuração de Append Estruturado DataMatrix com Aspose.BarCode para .NET
 
 Se você é um desenvolvedor procurando **how to read datamatrix** usando append estruturado em suas aplicações .NET, Aspose.BarCode para .NET é a sua solução ideal. Neste guia passo a passo, vamos percorrer a geração e decodificação de códigos de barras DataMatrix que são divididos em vários símbolos. Ao final deste tutorial, você estará confortável em criar, configurar e ler códigos de barras DataMatrix com append estruturado usando Aspose.BarCode para .NET.
@@ -165,8 +161,3 @@ R5: Sim, Aspose.BarCode para .NET suporta uma ampla variedade de tipos de códig
 - [Programação do Leitor DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Gerar códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Configuração Mestre de Macro DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

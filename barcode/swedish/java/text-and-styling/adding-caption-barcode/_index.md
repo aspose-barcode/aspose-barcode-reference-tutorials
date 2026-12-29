@@ -16,10 +16,6 @@ url: /sv/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en bildtext till streckkod i Java med Aspose.Barcode Java
 
 ## Introduktion
@@ -141,10 +137,3 @@ Aspose.BarCode‑communityforumet är en utmärkt plats för support och diskuss
 **Senast uppdaterad:** 2026-05-04  
 **Testat med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

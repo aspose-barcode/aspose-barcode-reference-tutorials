@@ -32,10 +32,6 @@ title: PDF417-Barcode mit Aspose erstellen – Komplettanleitung
 url: /de/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-Barcode mit Aspose erstellen – Komplettanleitung
 
 Haben Sie jemals **PDF417-Barcode erstellen** müssen, waren sich aber nicht sicher, welche Bibliothek die Makro‑Metadaten ohne Aufwand verarbeitet? Sie sind nicht allein. In diesem Tutorial zeigen wir Ihnen **wie man PDF417-Barcode generiert** mit der Aspose.BarCode-Bibliothek, setzen alle Makrofelder und speichern das Ergebnis als PNG – alles in wenigen Zeilen C#.
@@ -224,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

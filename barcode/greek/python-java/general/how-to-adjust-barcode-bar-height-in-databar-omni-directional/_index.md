@@ -37,10 +37,6 @@ title: Πώς να ρυθμίσετε το ύψος των γραμμών του
 url: /el/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε το ύψος των γραμμών του barcode σε γεννήτρια DataBar Omni‑Directional
 
 Αν χρειάζεται να **προσαρμόσετε το ύψος των γραμμών του barcode** για ένα barcode DataBar Omni‑Directional, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα Python που αλλάζει το ύψος των γραμμών από 30 px σε 60 px ενώ διατηρεί το X‑dimension και τη μορφή εικόνας σταθερά.
@@ -205,8 +201,3 @@ python adjust_barcode_height.py
 - [Πώς να ορίσετε το πλάτος και να προσαρμόσετε το ύψος για ένα GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Δημιουργία omni directional databar και εικόνας barcode σε Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – αλλαγή ύψους barcode](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /nl/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de barcode-afbeeldingskwaliteit aan in Java met Aspose.BarCode
 
 Het integreren van barcodes in Java‑toepassingen kan de gegevensverzameling en voorraadprocessen aanzienlijk verbeteren. Met **Aspose.BarCode for Java** kun je **de barcode‑afbeeldingskwaliteit aanpassen** om kristalheldere afbeeldingen te produceren die voldoen aan de eisen voor hoge‑dichtheid afdrukken. In deze tutorial lopen we de exacte stappen door om een CODE_128‑barcode te genereren, de resolutie fijn af te stellen en het resultaat met optimale kwaliteit op te slaan.
@@ -156,11 +152,3 @@ A: Gebruik `bb.getParameters().getImage().setBackgroundColor(Color.getWhite());`
 - [Barcode genereren Java – Afbeeldingsresolutie instellen met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [High Performance Barcode Reader: Snellere beeldverwerking voor barcode‑herkenning in Java met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Hoe barcode genereren in Java: Een exacte barcode‑afbeelding maken](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

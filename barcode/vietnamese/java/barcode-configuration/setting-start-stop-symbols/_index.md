@@ -43,10 +43,6 @@ url: /vi/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Tạo hình ảnh mã vạch với ký hiệu bắt đầu/kết thúc
 
 ## Giới thiệu
@@ -199,11 +195,3 @@ Bạn đã học cách **create barcode image java** và chính xác **set start
 - [Xác thực checksum và tạo mã vạch Codabar trong Java với Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Tạo mã vạch với Aspose - Đặt kích thước X & Y trong Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

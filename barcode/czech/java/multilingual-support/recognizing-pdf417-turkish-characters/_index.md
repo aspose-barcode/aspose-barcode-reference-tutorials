@@ -14,10 +14,6 @@ url: /cs/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst PDF417 čárové kódy s tureckými znaky v Javě
 
 ## Úvod
@@ -128,10 +124,3 @@ S Aspose.BarCode pro Java se **jak číst PDF417** čárové kódy obsahující 
 **Poslední aktualizace:** 2026-04-23  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

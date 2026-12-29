@@ -66,10 +66,6 @@ url: /cs/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat čárový kód a přidat jej do PDF v Javě
 
 ## Úvod
@@ -198,11 +194,3 @@ Vylepšete své Java aplikace rozpoznáváním čárových kódů pomocí Aspose
 - [Jak číst čárový kód z PDF v Javě pomocí Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Generování čárového kódu v Javě pomocí Aspose.BarCode – Specifikace symbologie](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Jak vygenerovat čárový kód v Javě: Vytvoření a nastavení velikosti celého obrázku](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

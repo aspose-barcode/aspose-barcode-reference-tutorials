@@ -44,10 +44,6 @@ title: วิธีสร้างไฟล์ PNG ของบาร์โค�
 url: /th/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ PNG ของบาร์โค้ดที่สามารถปรับความสูงได้ใน C#
 
 หากคุณต้องการสร้าง **ไฟล์ PNG ของบาร์โค้ด** ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งสาธิต **วิธีสร้างภาพบาร์โค้ด** และ **วิธีปรับความสูงของบาร์โค้ด** สำหรับกรณีการใช้งานที่แตกต่างกัน
@@ -211,8 +207,3 @@ A: ใช้ `generator.Parameters.Image.BackgroundColor = Color.White;` (หร
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

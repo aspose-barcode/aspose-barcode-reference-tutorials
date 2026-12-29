@@ -66,10 +66,6 @@ url: /zh-hant/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose 自訂條碼尺寸
 
 當您需要為標籤、票證或庫存標籤 **create barcode with Aspose** 時，精確控制每條條紋的尺寸是必須的。在本教學中，您將學習 **how to customize barcode** 的尺寸——包括 X‑dimension（窄條寬度）和 Y‑dimension（整體條高）——使用 Aspose.BarCode Java API。完成後，您將能夠 **customize barcode**、**generate barcode image java**，並自信地 **create barcode with aspose** 於任何 Java 專案。
@@ -216,11 +212,3 @@ A: 可以，請於 **[temporary license request page](https://purchase.aspose.co
 - [自訂條碼尺寸 Java - 使用 Aspose.BarCode 設定精確尺寸](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 建立小尺寸條碼標籤](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [設定條碼邊距 Java – 使用 Aspose 調整條碼圖像間距](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

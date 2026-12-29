@@ -50,10 +50,6 @@ title: ExtCodetextBuilder を使用して Python で拡張コードテキスト�
 url: /ja/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExtCodetextBuilderを使用して拡張コードテキストを作成する方法
 
 バーコードやデータマトリックスの用途で **拡張コードテキストを作成** する必要がある場合、このガイドでは Python での具体的な手順を示します。プレーンテキストを組み合わせ、Unicode 文字用に ECI（Extended Channel Interpretation）セクションを追加し、エンコード用に正しくフォーマットされた単一の文字列を取得する方法が分かります。
@@ -271,8 +267,3 @@ def test_extended_codetext():
 3. 最終文字列を取得し、バーコードジェネレータに渡す。
 
 上記パターンに従えば、ASCII と Unicode の混在データを自在に扱え、一般的なエンコーディングエラーを回避し、幅広いスキャナーで動作するバーコード対応文字列を生成できます。さまざまな ECI を試し、ビルダーをデータパイプラインに統合すれば、拡張コードテキストのすべてのニーズに対応できる堅牢な基盤が手に入ります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

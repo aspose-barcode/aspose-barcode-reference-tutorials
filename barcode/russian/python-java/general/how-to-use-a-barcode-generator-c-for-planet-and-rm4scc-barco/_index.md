@@ -56,10 +56,6 @@ title: Как использовать генератор штрихкодов C
 url: /ru/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрих‑кодов C# для штрих‑кодов Planet и RM4SCC
 
 Если вам нужен **barcode generator C#**, позволяющий генерировать изображения штрих‑кода Planet и управлять точной высотой полос, этот учебник покажет вам, как это сделать. Вы увидите как автоматическое масштабирование, так и техники фиксированной высоты, а также обоснование каждого параметра.
@@ -242,8 +238,3 @@ foreach (var val in values)
 - [Как задать ширину и сгенерировать штрих‑код Planet в C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Пример генератора штрих‑кодов в C# — задать ширину и высоту](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Как сохранять изображения штрих‑кодов с Barcode Generator C# — пошаговое руководство](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

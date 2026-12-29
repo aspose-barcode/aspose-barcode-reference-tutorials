@@ -63,10 +63,6 @@ title: Создание почтового штрихкода в C# – Пол�
 url: /ru/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание почтового штрихкода в C# – Полный пример генератора
 
 Когда‑то задавались вопросом, как **создать почтовый штрихкод** в проекте .NET без бесконечного поиска в документации? Вы не одиноки. Будь то система печати почтовых ярлыков или автоматизация массовой отправки, генерация чистого PNG‑изображения штрихкода — необходимый навык. В этом руководстве мы пройдем полный **пример генератора штрихкода**, показывающий, как **экспортировать изображение штрихкода** в **формате PNG**.
@@ -265,7 +261,6 @@ class Program
 
 Вы
 
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -273,8 +268,3 @@ class Program
 - [Создание изображения штрихкода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Как создать расширенный codetext для dotcode с Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Как создать Aztec‑штрихкод с коррекцией ошибок в .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

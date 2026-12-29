@@ -60,10 +60,6 @@ title: Hur man läser streckkodsbilder i C# – fullständig exempelguide
 url: /sv/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser streckkodsbilder i C# – fullständig exempelguide
 
 Om du behöver **how to read barcode** data från en bild i en .NET‑applikation, ger den här guiden dig en färdig‑att‑köra lösning. Du kommer att se ett komplett **c# barcode reader example** som fungerar med Macro‑PDF417‑symboler och kan **read multiple barcodes** från en enda bild.
@@ -261,8 +257,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Hur man skapar macro PDF417 streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Hur man läser PDF417 i C# – komplett streckkodsläsarexempel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

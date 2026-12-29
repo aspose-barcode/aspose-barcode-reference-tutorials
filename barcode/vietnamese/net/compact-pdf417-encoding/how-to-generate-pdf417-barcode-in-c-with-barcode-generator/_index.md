@@ -33,10 +33,6 @@ title: Cách tạo mã vạch PDF417 trong C# bằng Barcode Generator
 url: /vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch PDF417 trong C# với Barcode Generator
 
 Nếu bạn cần **tạo mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Sử dụng thư viện **barcode generator C# PDF417** bạn có thể điều chỉnh kích thước, cột, hàng và định dạng ảnh chỉ với vài dòng code.
@@ -188,17 +184,10 @@ Bạn có thể mở bất kỳ ảnh nào bằng trình xem tiêu chuẩn để
 
 Bây giờ bạn đã biết cách **tạo mã vạch PDF417** trong C# bằng thư viện **barcode generator C# PDF417**. Bài hướng dẫn đã đề cập đến việc thiết lập độ phân giải, điều khiển
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách tạo mã vạch PDF417 – Mã hoá PDF417 gọn gàng](/barcode/english/net/compact-pdf417-encoding/)
 - [Cách tạo mã vạch – PDF417 gọn gàng với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

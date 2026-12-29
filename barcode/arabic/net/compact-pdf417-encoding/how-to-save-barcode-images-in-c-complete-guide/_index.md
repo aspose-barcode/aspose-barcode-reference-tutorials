@@ -55,10 +55,6 @@ title: كيفية حفظ صور الباركود في C# – دليل كامل
 url: /ar/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ صور الباركود في C# – دليل كامل
 
 إذا كنت بحاجة إلى **كيفية حفظ الباركود** صور في تطبيق .NET، فإن هذا الدرس يوضح لك حلاً جاهزًا للتنفيذ. ستتعلم كيفية إنشاء باركود PDF417، وتطبيق محاكاة Code 128، وكتابة ملفات PNG الناتجة إلى القرص.
@@ -226,8 +222,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

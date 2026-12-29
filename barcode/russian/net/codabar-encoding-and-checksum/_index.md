@@ -61,10 +61,6 @@ url: /ru/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода Codabar – старт/стоп и контрольная сумма
 
 Если вы разработчик .NET и вам нужно **создавать изображения штрих‑кода codabar**, которые надёжно считываются в библиотеках, банках крови или логистике, вы попали по адресу. В этом руководстве объясняется, почему символы старт/стоп обязательны, как Aspose.BarCode для .NET упрощает работу с контрольной суммой и какие настройки‑лучшие практики обеспечивают соответствие ваших штрих‑кодов отраслевым стандартам.
@@ -156,10 +152,3 @@ A: Библиотека работает с .NET Framework 4.6+, .NET Core�
 - [Создать штрих‑код Codabar с символами начала/конца в Aspose.BarCode для .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Как добавить контрольную сумму к штрих‑кодам Codabar с помощью Aspose.BarCode для .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

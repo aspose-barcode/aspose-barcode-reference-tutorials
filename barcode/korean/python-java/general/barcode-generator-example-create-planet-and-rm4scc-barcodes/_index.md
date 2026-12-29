@@ -49,10 +49,6 @@ title: 바코드 생성기 예제 – 맞춤 높이로 Planet 및 RM4SCC 바코�
 url: /ko/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 예제 – Planet 및 RM4SCC 바코드를 사용자 정의 높이로 생성
 
 바코드 생성기 예제를 찾고 있다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. **planet 바코드 생성 방법** 이미지와 **바코드 높이 설정 방법**을 배우고 자동 및 수동 크기 지정 간의 작은 차이점을 이해하게 됩니다.
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 - [Python에서 바코드 생성기 예제로 PNG 저장하는 방법](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Python으로 Planet 바코드 PNG 생성하기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [C# 바코드 생성기로 Planet 바코드 만들기](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

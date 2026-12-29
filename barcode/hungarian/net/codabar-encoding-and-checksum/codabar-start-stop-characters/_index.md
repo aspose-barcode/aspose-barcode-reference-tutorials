@@ -59,10 +59,6 @@ url: /hu/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar vonalkód létrehozása kezdő/álló karakterekkel az Aspose.BarCode for .NET-ben
 
 ## Bevezetés
@@ -212,11 +208,3 @@ A: Csatlakozz a közösséghez a [Aspose.BarCode for .NET támogatási fórumban
 - [Codabar kezdő/álló karakterek és ellenőrzőösszeg](/barcode/net/codabar-encoding-and-checksum/)
 - [Hogyan adjunk hozzá ellenőrzőösszeget a Codabar vonalkódokhoz az Aspose.BarCode for .NET használatával](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Átfogó útmutatók és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

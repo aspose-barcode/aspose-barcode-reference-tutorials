@@ -35,10 +35,6 @@ title: Как использовать генератор штрихкодов C
 url: /ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрихкодов C# для создания DataBar Omni‑directional штрихкодов
 
 Если вам нужен **barcode generator C#**, способный создавать PNG‑изображения высокого качества, это руководство вам поможет. Вы узнаете, как генерировать PNG‑файлы штрихкодов, создавать DataBar Omni‑directional штрихкод и регулировать высоту штрихкода, не выходя из IDE.
@@ -197,8 +193,3 @@ foreach (var gtin in gtins)
 - [Как генерировать и регулировать высоту штрихкода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Создание 2D штрихкодов One-Dimensional Databar с помощью Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Как генерировать DataMatrix штрихкоды с использованием Aspose.BarCode для .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

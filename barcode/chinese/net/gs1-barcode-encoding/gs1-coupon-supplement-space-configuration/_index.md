@@ -80,10 +80,6 @@ url: /zh/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1优惠券补充空间配置
 
 在本教程中，您将使用 Aspose.BarCode for .NET **create barcode custom space**，用于 GS1 Coupon Supplement Space。调整补充空间在需要 **increase barcode readability**（针对低分辨率扫描仪）或遵守零售商规定的边距时至关重要。阅读完本指南后，您将了解补充空间为何重要、如何以编程方式设置它，以及如何生成具有不同像素值的图像。
@@ -198,10 +194,3 @@ A: 是的，可从 [Aspose temporary license website](https://purchase.aspose.co
 
 - [使用 .NET API 生成 Aspose.BarCode Databar 条形码 – 行列配置](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码的分步指南](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /cs/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přizpůsobit rozměry čárového kódu v Javě s Aspose
 
 Když potřebujete **vytvořit čárový kód pomocí Aspose** pro štítky, vstupenky nebo inventární značky, je nezbytné řídit přesnou velikost každého pruhu. V tomto tutoriálu se naučíte **jak přizpůsobit čárový kód** – jak X‑rozměr (šířka úzkého pruhu), tak Y‑rozměr (celková výška pruhu) – pomocí Aspose.BarCode Java API. Na konci budete schopni **přizpůsobit čárový kód**, **generovat obrázek čárového kódu java** a s jistotou **vytvořit čárový kód s aspose** pro jakýkoli Java projekt.
@@ -218,11 +214,3 @@ Správa X a Y rozměrů pomocí Aspose.BarCode pro Java je jednoduchá. Úpravou
 - [Vlastní velikost čárového kódu Java – Konfigurace přesných rozměrů s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Jak vytvořit malé štítky čárových kódů v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Nastavit okraje čárového kódu Java – Upravit rozestupy obrázku čárového kódu s Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

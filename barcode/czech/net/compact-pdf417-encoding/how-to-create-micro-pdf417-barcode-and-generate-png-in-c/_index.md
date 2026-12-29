@@ -34,10 +34,6 @@ title: Jak vytvořit mikro PDF417 čárový kód a vygenerovat PNG v C#
 url: /cs/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit mikro pdf417 čárový kód a vygenerovat PNG v C#
 
 Pokud potřebujete **vytvořit mikro pdf417 čárový kód** pro systém vstupenek, štítek inventáře nebo mobilní aplikaci, tento návod vám přesně ukáže **jak vygenerovat čárový kód PNG** pomocí C#. Získáte kompletní, spustitelný program, vysvětlení každé konfigurační možnosti a tipy pro řešení běžných okrajových případů.
@@ -174,8 +170,3 @@ Otevřete `output.png` v libovolném prohlížeči obrázků. Soubor by měl zob
 * **Jak vytvořit QR kódy pomocí Aspose.BarCode** – podobný workflow, jiná symbologie.
 * **Vkládání PNG čárového kódu do HTML e‑mailu** – zakódujte obrázek do base64 a vložte jej do `<img src="data:image/png;base64,…">`.
 * **Generování PDF s čárovými kódy** – kombinujte PNG s PDF knihovnou jako
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

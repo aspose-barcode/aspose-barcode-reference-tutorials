@@ -63,10 +63,6 @@ url: /fr/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres Aztec avec encodage de texte en utilisant Aspose.BarCode pour .NET
 
 ## Introduction
@@ -188,10 +184,3 @@ A: Download the trial from [ici](https://releases.aspose.com/). Community suppor
 - [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Encodage d'octets Aztec avec le générateur de code‑barres .NET](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Maîtriser le mode symbole Aztec avec Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

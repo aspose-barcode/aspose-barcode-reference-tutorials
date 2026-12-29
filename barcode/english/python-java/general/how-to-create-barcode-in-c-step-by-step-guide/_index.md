@@ -37,10 +37,6 @@ title: How to create barcode in C# – step‑by‑step guide
 url: /python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode in C# – step‑by‑step guide
 
 If you need to **how to create barcode** in a .NET application, this tutorial shows you a concise, production‑ready solution. You’ll learn how to **generate barcode C#** code, configure a **custom barcode height**, and **change barcode height** dynamically without leaving your IDE.
@@ -172,17 +168,10 @@ From here you can explore other symbologies, integrate the images into reports, 
 
 *Ready to level up? Try generating QR codes, add color filters, or embed the barcode into an ASP.NET Core MVC view. Happy coding!*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [How to create PDF417 barcode in C# with a barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

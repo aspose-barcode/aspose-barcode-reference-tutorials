@@ -60,10 +60,6 @@ url: /cs/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG čárového kódu – poměr stran DataMatrix – Aspose.BarCode
 
 Generování **barcode PNG** s vlastním poměrem stran DataMatrix je běžný požadavek, když potřebujete **vytvořit barcode PNG** soubory, které odpovídají konkrétním rozložení. V tomto tutoriálu projdeme přesné kroky k **vytvoření barcode PNG** souborů pomocí Aspose.BarCode pro .NET, vysvětlíme, proč můžete chtít upravit poměr stran, a ukážeme, jak jemně doladit výstup pro vaši aplikaci.
@@ -170,14 +166,8 @@ Pro podrobnější průzkum si prohlédněte oficiální [dokumentaci](https://r
 **Testováno s:** Aspose.BarCode 24.12 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Generovat DataMatrix čárový kód – profesionální průvodce s Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Mistrovské kódování DataMatrix v ASCII s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

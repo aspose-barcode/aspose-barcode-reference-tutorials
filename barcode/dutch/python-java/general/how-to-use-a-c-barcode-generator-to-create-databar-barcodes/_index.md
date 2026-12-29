@@ -35,10 +35,6 @@ title: Hoe een C#-barcodegenerator te gebruiken om DataBar-barcodes te maken met
 url: /nl/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een C# barcodegenerator te gebruiken om DataBar-barcodes te maken met aangepaste kolommen en rijen
 
 Als je een **c# barcode generator** nodig hebt die DataBar-barcodes kan produceren met precieze kolom- en rijconfiguraties, laat deze tutorial je precies zien hoe. Je zult zien waarom het aanpassen van kolommen en rijen belangrijk is, en je krijgt een compleet, kant‑klaar voorbeeld dat zowel een 4‑koloms als een 3‑rij DataBar Expanded Stacked barcode maakt.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode‑kolommen en -rijen in te stellen met C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator‑voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

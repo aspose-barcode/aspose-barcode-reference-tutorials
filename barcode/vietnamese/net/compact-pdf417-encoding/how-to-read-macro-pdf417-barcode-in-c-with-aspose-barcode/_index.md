@@ -59,10 +59,6 @@ title: Cách đọc mã vạch macro PDF417 trong C# với Aspose.BarCode
 url: /vi/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc macro PDF417 barcode trong C# với Aspose.BarCode
 
 Nếu bạn cần **đọc macro PDF417 barcode** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **đọc barcodes from image C#** bằng thư viện Aspose.BarCode, trích xuất mọi trường Macro PDF417 mở rộng, và xử lý các trường hợp đặc biệt thường gặp.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Đọc mã vạch từ hình ảnh C# – hướng dẫn hoàn chỉnh với Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Cách tạo macro PDF417 barcode trong C# bằng Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Cách đọc PDF417 barcode trong C# với Aspose – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

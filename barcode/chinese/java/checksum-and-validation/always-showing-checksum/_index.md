@@ -33,10 +33,6 @@ url: /zh/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 Java 中创建条形码校验和
 
 ## 介绍
@@ -148,15 +144,8 @@ A: 您可以在[此处](https://purchase.aspose.com/temporary-license/)获取临
 **测试环境：** Aspose.BarCode for Java 最新版本  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Create code128 barcode java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [How to create codabar barcode image with checksum in Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [How to create PDF Java document with a barcode using Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

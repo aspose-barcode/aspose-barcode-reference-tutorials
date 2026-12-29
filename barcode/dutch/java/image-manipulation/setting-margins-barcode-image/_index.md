@@ -14,10 +14,6 @@ url: /nl/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel Barcode-marges in Java
 
 ## Introductie
@@ -134,10 +130,3 @@ A: Je kunt de volledige versie van Aspose.BarCode voor Java kopen via de [aankoo
 **Laatst bijgewerkt:** 2026-04-23  
 **Getest met:** Aspose.BarCode for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

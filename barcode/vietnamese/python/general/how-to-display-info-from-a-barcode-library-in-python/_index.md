@@ -63,10 +63,6 @@ title: Cách hiển thị thông tin từ thư viện mã vạch trong Python
 url: /vi/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách hiển thị thông tin từ thư viện barcode trong Python
 
 Nếu bạn cần **cách hiển thị thông tin** từ một thư viện barcode, hướng dẫn này sẽ chỉ cho bạn cách lấy và in tên sản phẩm, số phiên bản, phiên bản assembly và ngày phát hành. Giải pháp hoạt động với gói `barcode` chuẩn và chỉ yêu cầu vài dòng mã, vì vậy bạn có thể thêm ngay vào bất kỳ script nào.
@@ -265,14 +261,8 @@ Hãy thoải mái thử nghiệm mã, tích hợp vào công cụ của mình, v
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

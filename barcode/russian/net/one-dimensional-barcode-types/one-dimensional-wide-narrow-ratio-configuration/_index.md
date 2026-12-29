@@ -10,10 +10,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Одномерная настройка отношения широких‑узких полос
 
 Ищете, как **как генерировать штрих‑код** без усилий в ваших .NET‑приложениях? Aspose.BarCode for .NET делает генерацию штрих‑кодов в проектах Visual Studio простой и мощной. В этом руководстве мы пройдем процесс создания одномерных штрих‑кодов с пользовательским отношением широких‑узких полос, объясним, почему это отношение важно, и покажем, как настроить его для разных условий сканирования.
@@ -147,10 +143,3 @@ Aspose.BarCode for .NET поддерживает широкий спектр с�
 **Последнее обновление:** 2026-03-02  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

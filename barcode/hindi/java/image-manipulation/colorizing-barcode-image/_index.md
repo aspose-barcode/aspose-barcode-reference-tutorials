@@ -14,10 +14,6 @@ url: /hi/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.BarCode के साथ बारकोड छवियों को रंगीन बनाने का तरीका
 
 ## परिचय
@@ -161,10 +157,3 @@ bb.save(dataDir + "colorizeBarcode.png");
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षण किया गया:** Aspose.BarCode 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

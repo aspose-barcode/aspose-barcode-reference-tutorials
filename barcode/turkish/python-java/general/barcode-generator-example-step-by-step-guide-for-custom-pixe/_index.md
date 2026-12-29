@@ -77,10 +77,6 @@ title: Barkod oluşturucu örneği – özel piksel boyutları için adım adım
 url: /tr/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barkod oluşturucu örneği – özel piksel boyutları için adım adım kılavuz
 
 Eğer her pikseli kontrol etmenizi sağlayan bir **barcode generator example** istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. Modül genişliğini ayarlamayı, sabit bir çubuk yüksekliği tanımlamayı ve hem Planet hem de RM4SCC barkodlarını öngörülebilir boyutlarla üretmeyi öğreneceksiniz.
@@ -287,8 +283,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

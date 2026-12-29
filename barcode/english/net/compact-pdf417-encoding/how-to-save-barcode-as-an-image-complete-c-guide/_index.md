@@ -35,10 +35,6 @@ title: How to save barcode as an image – complete C# guide
 url: /net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save barcode – complete C# guide
 
 If you need to **how to save barcode** in a .NET application, this tutorial shows you the exact steps. You’ll generate a MicroPDF417 barcode, tweak its dimensions, choose the column count, and finally write the image to disk as a PNG file. By the end of the guide you’ll understand why each setting matters and how to produce a production‑ready barcode image in just a few lines of C#.
@@ -219,11 +215,6 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-10-09  
@@ -235,11 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Barcode Png In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [How To Generate Barcode Image In C Micropdf417 Guide](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

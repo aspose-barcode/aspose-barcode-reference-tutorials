@@ -53,10 +53,6 @@ url: /tr/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da barkod nasıl okunur ve görüntülerden bölge nasıl çıkarılır
 
 Modern Java uygulamalarında, **görüntüden barkod okuma** sık bir gereksinimdir—ister envanter sistemleri, bilet doğrulayıcıları ya da mobil‑öncelikli çözümler geliştirin. Aspose.BarCode for Java bu görevi basitleştirir, sadece birkaç satır kodla kesin barkod bölgesi bilgilerini çıkarmanızı sağlar. Bu öğreticide tam bir **java barkod okuyucu örneği** üzerinden ilerleyecek, **görüntüde barkodu tanıma** yöntemini gösterecek ve barkod bölgesini çıkarmanın sonraki işleme neden önemli olduğunu açıklayacağız.
@@ -179,10 +175,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

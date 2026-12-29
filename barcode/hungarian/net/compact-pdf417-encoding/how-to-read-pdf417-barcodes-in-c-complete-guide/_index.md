@@ -34,10 +34,6 @@ title: Hogyan olvassuk be a PDF417 vonalkódokat C#-ban – teljes útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a PDF417 vonalkódokat C#‑ban – teljes útmutató
 
 Ha **hogyan olvassuk be a PDF417** vonalkódokat szeretne egy .NET alkalmazásban, ez az útmutató egy azonnal futtatható megoldást nyújt. Megtanulja, hogyan olvasson be több vonalkódot egyetlen képből, hogyan nyerje ki a teljes MacroPdf417 adatkészletet, és hogyan jelenítse meg a konzolon. A megközelítés az Aspose.BarCode for .NET könyvtárral működik, és csak néhány sor kódot igényel.
@@ -226,8 +222,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan olvassuk be a PDF417 vonalkódokat török karakterekkel Java‑ban](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Hogyan használjuk az Aspose‑t PDF417 vonalkódhoz (kínai) Java‑ban](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

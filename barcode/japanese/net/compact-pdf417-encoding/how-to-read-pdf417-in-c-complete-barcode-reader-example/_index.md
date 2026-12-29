@@ -53,10 +53,6 @@ title: C#でPDF417を読み取る方法 – 完全なバーコードリーダー
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDF417を読み取る方法 – 完全なバーコードリーダー例
 
 .NETプロジェクトで**PDF417の読み取り方法**を、膨大なドキュメントを探さずに知りたくありませんか？ あなたは一人ではありません。運転免許証、搭乗券、カスタム在庫タグなどをスキャンし、データを確実に抽出することは実務上の重要なニーズです。  
@@ -272,8 +268,3 @@ Happy coding, and may your scans always be clean!
 - [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/english/net/datamatrix-barcode-reading/)
 - [Aspose.BarCode で Compact PDF417 を作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET で Code 16K の静寂領域（quiet zone）を設定する方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

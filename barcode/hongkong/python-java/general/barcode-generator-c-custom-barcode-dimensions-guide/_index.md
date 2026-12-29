@@ -48,10 +48,6 @@ title: 條碼產生器 C# – 自訂條碼尺寸指南
 url: /zh-hant/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – 自訂條碼尺寸指南
 
 有沒有想過如何讓 **barcode generator c#** 正好產生你需要的尺寸？你並不是唯一的疑問者。無論是於生產線上列印商品標籤，或是為庫存系統產生 QR‑style 標籤，取得正確的尺寸都是關鍵。
@@ -247,8 +243,3 @@ foreach (int h in heights)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

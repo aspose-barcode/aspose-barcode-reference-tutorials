@@ -14,10 +14,6 @@ url: /zh-hant/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立條碼圖像 – 使用 Aspose 添加邊框
 
 在 Java 中建立條碼圖像是常見需求，許多開發者想知道**如何添加邊框**，以使條碼在列印文件或螢幕上更突出。在本指南中，您將**create barcode image java**，並學習如何**產生帶邊框的 barcode**，使用 Aspose.BarCode 函式庫，讓您能完整控制樣式、寬度、顏色與邊距。
@@ -173,10 +169,3 @@ A: 有，您可下載[免費試用版](https://releases.aspose.com/) 以體驗�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.BarCode 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

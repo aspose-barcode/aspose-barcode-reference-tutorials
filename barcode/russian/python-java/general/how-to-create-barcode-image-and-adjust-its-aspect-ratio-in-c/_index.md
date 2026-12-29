@@ -63,10 +63,6 @@ title: Как создать изображение штрихкода и нас
 url: /ru/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода и настроить его соотношение сторон в C#
 
 Если вам нужно **создать изображение штрих‑кода** программно, это руководство покажет готовое решение, готовое к запуску. Вы увидите, **как настроить соотношение сторон** для штрих‑кода DataBar stacked omni‑directional — требование, часто встречающееся в розничной торговле и логистике.
@@ -208,8 +204,3 @@ foreach (var gtin in gtins)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

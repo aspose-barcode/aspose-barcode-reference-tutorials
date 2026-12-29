@@ -39,10 +39,6 @@ title: Formato de Imagen de Código de Barras en C# – Guía Completa para Expo
 url: /es/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de Imagen de Código de Barras en C# – Guía Completa para Exportar Códigos de Barras
 
 ¿Alguna vez te has preguntado por qué algunas imágenes de códigos de barras se ven borrosas mientras que otras son nítidas como una cuchilla? El **formato de imagen de código de barras** es la palanca oculta que decide si tu escáner lee el código en el primer intento o genera un error. En este tutorial responderemos **cómo exportar códigos de barras** desde C# y te daremos control total sobre **dimensiones personalizadas de códigos de barras**, especialmente la **altura de píxel del código de barras** que muchos desarrolladores pasan por alto.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo generar un código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Crear imagen de código de barras C# – Ejemplo de GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

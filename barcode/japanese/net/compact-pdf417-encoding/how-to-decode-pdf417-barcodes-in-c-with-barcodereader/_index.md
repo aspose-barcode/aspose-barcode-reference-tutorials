@@ -58,10 +58,6 @@ title: C# と BarCodeReader を使用して PDF417 バーコードをデコー�
 url: /ja/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と BarCodeReader を使用した PDF417 バーコードのデコード方法
 
 .NET アプリケーションで **PDF417 のデコード方法** が必要な場合、本ガイドが全工程を案内します。**PDF417 の読み取り** 方法（MacroPdf417 ファイルやセグメント識別子など）も、数行の C# コードで実現できます。
@@ -224,8 +220,3 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Vonalkód-generátor példa C#-ban – szélesség és magasság beállí
 url: /hu/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód-generátor példa C#-ban – szélesség és magasság beállítása
 
 Ha **barcode generator example**-ra van szükséged C#-ban, ez az útmutató megmutatja, hogyan állítsd be az X‑dimenzió szélességét, hogyan változtasd meg a vonal magasságát, és hogyan generálj vonalkód képfájlt. Egy teljes, futtatható programot láthatsz, amely két különböző magasságú PNG fájlt hoz létre.
@@ -217,8 +213,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk vonalkódot – Egy-dimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan állítsunk be keretet az ITF-14 vonalkód testreszabásához](/barcode/english/net/itf-14-barcode-customization/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

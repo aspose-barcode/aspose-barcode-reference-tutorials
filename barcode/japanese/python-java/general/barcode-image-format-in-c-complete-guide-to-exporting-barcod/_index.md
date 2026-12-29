@@ -33,10 +33,6 @@ title: C# におけるバーコード画像フォーマット – バーコー�
 url: /ja/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# におけるバーコード画像フォーマット – バーコードエクスポート完全ガイド
 
 バーコード画像がぼやけて見えることと、シャープに表示されることの違いに疑問を抱いたことはありませんか？ **バーコード画像フォーマット** は、スキャナーがコードを最初の試みで読み取るかエラーを返すかを左右する隠れたレバーです。このチュートリアルでは **C# でバーコードをエクスポートする方法** に答え、特に多くの開発者が見落としがちな **バーコードピクセル高さ** を含む **カスタムバーコード寸法** を完全にコントロールできるようにします。
@@ -213,8 +209,3 @@ Happy coding, and may your scans always be green!
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [C# でバーコード画像を作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

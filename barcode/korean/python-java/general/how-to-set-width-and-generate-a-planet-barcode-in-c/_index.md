@@ -32,10 +32,6 @@ title: C#에서 너비를 설정하고 Planet 바코드를 생성하는 방법
 url: /ko/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 너비 설정 및 Planet 바코드 생성 방법
 
 Planet 바코드의 **how to set width**가 필요하다면, 이 가이드는 전체 과정을 보여줍니다. 또한 **how to make empty** 바, **how to fill bars** 및 Aspose.BarCode for .NET을 사용한 **generate Planet barcode** 정확한 단계도 확인할 수 있습니다.
@@ -182,8 +178,3 @@ Both barcodes generated successfully.
 - [C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Java에서 빈 바를 가진 Code128 바코드 만들기](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Java에서 Aspose.BarCode를 사용해 바코드 이미지 생성](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

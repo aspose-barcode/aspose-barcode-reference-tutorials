@@ -12,9 +12,7 @@ weight: 24
 
  missing markdown.
 
-Let's construct final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's construct final answer.
 
 # ITF-14 Barkod Özelleştirme
 
@@ -99,10 +97,3 @@ E: Tüm özellikler Aspose.BarCode for .NET 24.x ve sonrası sürümlerde mevcut
 **Son Güncelleme:** 2026-02-20  
 **Test Edildiği:** Aspose.BarCode for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

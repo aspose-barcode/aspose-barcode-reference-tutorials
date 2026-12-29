@@ -59,10 +59,6 @@ title: Как читать PDF417 barcode c# – полное пошаговое
 url: /ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать штрих‑код PDF417 c# – полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом **как читать PDF417** с изображения с помощью C#? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужно извлечь расширенные поля Macro‑PDF417 из отсканированного документа. Хорошая новость? Всего несколькими строками кода вы можете **читать штрих‑код PDF417 c#**, декодировать несколько штрих‑кодов на одной картинке и получить все скрытые свойства, предусмотренные спецификацией.
@@ -350,9 +346,3 @@ namespace Pdf417ReaderDemo
 - [Как сгенерировать изображение штрих‑кода Pdf417 в C с Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Создание штрих‑кода Pdf417 с Aspose Barcode пошаговое руководство](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Чтение нескольких штрих‑кодов C Полное руководство с Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

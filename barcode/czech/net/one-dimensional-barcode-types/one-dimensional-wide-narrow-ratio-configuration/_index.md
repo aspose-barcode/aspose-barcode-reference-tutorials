@@ -10,10 +10,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace poměru široko‑úzký u jednorozměrných čárových kódů
 
 Hledáte **how to generate barcode** snadno ve svých .NET aplikacích? Aspose.BarCode pro .NET usnadňuje generování čárových kódů ve Visual Studio projektech a je výkonný. V tomto tutoriálu vás provedeme tvorbou jednorozměrných čárových kódů s vlastním poměrem široko‑úzký, vysvětlíme, proč je poměr důležitý, a ukážeme, jak jej upravit pro různé skenovací prostředí.
@@ -147,10 +143,3 @@ A: Ano, vlastnost `WideNarrowRatio` se vztahuje na všechny 1D symbologie, kter�
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

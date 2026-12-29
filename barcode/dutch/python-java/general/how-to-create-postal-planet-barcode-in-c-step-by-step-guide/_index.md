@@ -34,10 +34,6 @@ title: Hoe maak je een Postal Planet‑barcode in C# – stapsgewijze handleidin
 url: /nl/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een postal planet barcode in C# – stapsgewijze handleiding
 
 Als je **postal planet barcode** afbeeldingen moet maken in een .NET‑applicatie, laat deze tutorial je een kant‑klaar werkende oplossing zien. Of je nu een verzendetiket‑systeem of een adres‑verificatietool bouwt, je ziet precies hoe je zowel varianten met gevulde staven als lege staven kunt genereren met de Aspose.Barcode `BarcodeGenerator`‑klasse.
@@ -178,8 +174,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Planet Barcode Afbeelding in C# – Hoe Postal Barcode te Genereren](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode generator C# – maak Planet barcode en RM4SCC voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Maak Planet Barcode in C# – Volledige Stapsgewijze Handleiding](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

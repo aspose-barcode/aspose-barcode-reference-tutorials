@@ -48,10 +48,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό barcode σ�
 url: /el/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε ταχυδρομικό barcode** για ένα σύστημα αλληλογραφίας, αυτό το tutorial σας δείχνει τη πλήρη διαδικασία σε C#. Θα δείτε πώς να χρησιμοποιήσετε μια βιβλιοθήκη δημιουργίας barcode σε C#, να προσαρμόσετε το μέγεθος της μονάδας για ένα **barcode προσαρμοσμένου μεγέθους**, και να εξάγετε το αποτέλεσμα ως αρχείο **barcode image PNG**.
@@ -209,8 +205,3 @@ class Program
 - [Πώς να δημιουργήσετε εικόνα ταχυδρομικού barcode σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Πώς να δημιουργήσετε barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

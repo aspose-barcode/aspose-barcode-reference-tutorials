@@ -45,10 +45,6 @@ title: Hoe PDF417-barcode te maken met Aspose – Complete stapsgewijze handleid
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode maken met Aspose – Complete stapsgewijze handleiding
 
 Heb je je ooit afgevraagd **hoe je een PDF417**-barcode maakt met Aspose zonder door verspreide documentatie te hoeven zoeken? Je bent niet de enige. Veel ontwikkelaars komen vast te zitten wanneer ze rijke metadata in een Macro PDF417‑symbool moeten opnemen en eindigen met trial‑and‑error code die nooit helemaal werkt.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

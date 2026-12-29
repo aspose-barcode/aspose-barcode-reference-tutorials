@@ -34,10 +34,6 @@ title: How to set barcode properties with the C# Barcode Generator
 url: /python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set barcode properties with the C# Barcode Generator
 
 How to set barcode properties is essential when you need precise control over a barcode’s visual style. This guide shows you how to generate a Planet barcode, adjust the barcode module width, and save the barcode image using the C# Barcode Generator.
@@ -171,17 +167,10 @@ You now know how to set barcode properties using the C# Barcode Generator, how t
 
 Next, explore related topics such as **c# barcode generator performance tuning**, **embedding barcodes in PDF documents**, and **creating QR codes with custom colors**. Experiment with different `EncodeTypes` and image formats to find the best fit for your project.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator Tutorial: How to Generate PDF417 Barcode in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

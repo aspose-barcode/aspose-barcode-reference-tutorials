@@ -9,10 +9,6 @@ url: /ko/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다중 바코드 생성 – 패치 코드 세트 사용자 정의
 
 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 **다중 바코드**를 생성하고, 패치 코드 계열에 중점을 둡니다. 문서 관리 시스템을 구축하거나 자산에 라벨을 붙여야 할 때, 한 번에 여러 바코드 이미지를 생성하면 시간 절약과 오류 감소에 도움이 됩니다. 필수 조건을 살펴보고, 필요한 네임스페이스를 가져온 뒤, **패치 바코드** 값을 **사용자 정의**하고 **바코드 PNG** 파일을 디스크에 저장하는 단계별 예제를 보여드립니다.
@@ -156,10 +152,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **마지막 업데이트:** 2026-03-02  
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

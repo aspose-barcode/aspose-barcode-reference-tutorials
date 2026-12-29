@@ -33,10 +33,6 @@ title: Jak vytvořit mikro PDF417 čárový kód a převést jej do PNG v C#
 url: /cs/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit mikro PDF417 čárový kód a převést jej do PNG v C#
 
 Pokud potřebujete **vytvořit mikro PDF417 čárový kód** v .NET aplikaci, tento tutoriál vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který generuje jak standardní Micro PDF417 čárový kód, tak i verzi splňující GS1, a poté **převede čárový kód do PNG** pro následné použití, například tisk nebo zobrazení na webu.
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit mikro pdf417 čárový kód v C# a uložit jej jako PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Vytvořit PNG čárového kódu v C# – kompletní průvodce GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Generovat Micro PDF417 čárový kód v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

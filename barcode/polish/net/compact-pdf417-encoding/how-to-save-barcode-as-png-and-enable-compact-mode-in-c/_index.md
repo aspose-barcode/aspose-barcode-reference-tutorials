@@ -59,10 +59,6 @@ title: Jak zapisać kod kreskowy jako PNG i włączyć tryb kompaktowy w C#
 url: /pl/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać kod kreskowy jako PNG i włączyć tryb kompaktowy w C#
 
 Jeśli potrzebujesz **jak zapisać kod kreskowy** w formacie, który można używać w sieci lub w druku, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także, jak **włączyć tryb kompaktowy**, **dostosować kolumny** oraz **wygenerować kod kreskowy PDF417** przy użyciu biblioteki Aspose.BarCode dla .NET.
@@ -226,8 +222,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

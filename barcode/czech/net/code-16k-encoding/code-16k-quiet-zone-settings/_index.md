@@ -36,10 +36,6 @@ url: /cs/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode
 
 ## Úvod
@@ -165,14 +161,8 @@ Pokud narazíte na jakékoli potíže, komunita Aspose.BarCode je připravena po
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přizpůsobit čárový kód – kódování Code 16K s .NET](/barcode/net/code-16k-encoding/)
 - [tutorial generátoru čárových kódů c# – Přizpůsobení poměrů stran Code 16K pomocí Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

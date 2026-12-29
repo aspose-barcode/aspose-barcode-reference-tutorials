@@ -47,10 +47,6 @@ title: PythonでAsposeライセンスを設定する方法 – ioを使用した
 url: /ja/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose ライセンスを設定する方法 – io を使用したライセンスのロード例
 
 Aspose.BarCode ライブラリの **Aspose ライセンスの設定方法** が必要な場合、このチュートリアルはすぐに実行できるソリューションを提供します。ライセンスファイルが埋め込まれている場合、ダウンロードされた場合、またはストリームとして提供される場合に、**io を使用したライセンスのロード** 方法と Aspose ライセンスの設定方法を確認できます。
@@ -209,8 +205,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

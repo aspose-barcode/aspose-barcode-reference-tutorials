@@ -32,10 +32,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 ด้วย C
 url: /th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 ด้วย C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **สร้างบาร์โค้ด PDF417** สำหรับตั๋วมือถือ, บัตรประจำตัว, หรือป้ายสินค้าคงคลัง, บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นวิธีสร้างภาพบาร์โค้ด, ลดขนาด, และกำหนดขนาดบาร์โค้ดที่ต้องการด้วยเพียงไม่กี่บรรทัดของโค้ด C#.
@@ -221,8 +217,3 @@ class Program
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

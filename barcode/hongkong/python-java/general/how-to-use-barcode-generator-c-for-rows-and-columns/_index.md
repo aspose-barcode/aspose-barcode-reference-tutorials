@@ -62,10 +62,6 @@ title: 如何在 C# 中使用條碼產生器處理列與欄
 url: /zh-hant/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 barcode generator 設定列與欄
 
 如果您需要一個 **barcode generator C#**，讓您能控制 Databar Expanded Stacked 條碼的視覺佈局，本教學提供完整、可執行的解決方案。您將學習 **如何設定列** 以及 **如何設定欄**，使產生的圖像符合您所需的精確設計。
@@ -239,8 +235,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [如何為 Databar Expanded Stacked 條碼設定欄 – 完整 C# 教學](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked 條碼指南 – 如何在 C# 中產生與調整大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator 範例（C#） – 設定欄、列與匯出影像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

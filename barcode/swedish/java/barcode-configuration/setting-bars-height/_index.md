@@ -66,10 +66,6 @@ url: /sv/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in stapelhöjd i Java
 
 ## Introduktion
@@ -176,15 +172,8 @@ A: Besök Aspose.BarCode‑forumet [Aspose.BarCode forum](https://forum.aspose.c
 **Testad med:** Aspose.BarCode for Java 24.12 (latest)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Skapa CODE_128‑streckkod med storleksenhet](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

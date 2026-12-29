@@ -13,10 +13,6 @@ url: /th/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้การตรวจสอบ Checksum ใน Java
 
 การสร้างบาร์โค้ดที่เชื่อถือได้เป็นความต้องการหลักสำหรับระบบใด ๆ ที่แลกเปลี่ยนข้อมูลผ่านรหัสภาพ ในบทแนะนำนี้คุณจะ **apply checksum validation java** ด้วย Aspose.BarCode เพื่อให้ค่าที่สแกนแต่ละครั้งได้รับการตรวจสอบความถูกต้องก่อนนำไปประมวลผล
@@ -114,10 +110,3 @@ A: ดูที่ [documentation](https://reference.aspose.com/barcode/java/) �
 **อัปเดตล่าสุด:** 2026-04-08  
 **ทดสอบด้วย:** Aspose.BarCode 24.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 建立郵政條碼圖像 – 輕鬆調整條碼高度
 url: /zh-hant/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立郵件條碼圖像 – 輕鬆變更條碼高度
 
 曾經需要**建立郵件條碼圖像**，卻不確定如何控制條碼高度嗎？你並不孤單；許多開發者在使用 Planet 或 RM4SCC 條碼時都會遇到這個問題。好消息是，你只需要更改幾個屬性即可調整高度，無需翻閱晦澀的文件。
@@ -214,8 +210,3 @@ class Program
 - [建立條碼自訂高度 – 一維條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

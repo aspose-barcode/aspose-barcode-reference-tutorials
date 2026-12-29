@@ -51,10 +51,6 @@ title: Hoe maak je uitgebreide codetekst in Python met ExtCodetextBuilder
 url: /nl/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je uitgebreide codetekst in Python met ExtCodetextBuilder
 
 Als je **uitgebreide codetekst** moet maken voor barcode‑ of data‑matrix‑toepassingen, laat deze gids je precies zien hoe je dat in Python doet. Je ziet hoe je platte tekst combineert, ECI‑ (Extended Channel Interpretation) secties toevoegt voor Unicode‑tekens, en een enkele, correct geformatteerde string ophaalt die klaar is voor codering.
@@ -272,8 +268,3 @@ Je weet nu hoe je **uitgebreide codetekst** in Python kunt **maken** met `ExtCod
 3. Haal de uiteindelijke string op en geef deze aan je barcode‑generator.
 
 Door het bovenstaande patroon te volgen kun je elke mix van ASCII‑ en Unicode‑data verwerken, veelvoorkomende coderingsfouten vermijden, en barcode‑klaar strings produceren die werken met een breed scala aan scanners. Experimenteer met verschillende ECIs, integreer de builder in je datapijplijn, en je hebt een solide basis voor al je extended‑codetext behoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

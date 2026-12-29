@@ -13,10 +13,6 @@ url: /th/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 บาร์โค้ดหลายภาษา Java
 
 ## บทนำ
@@ -83,10 +79,3 @@ A: ใช่, Aspose.BarCode for Java ทำงานในโครงการ
 **อัปเดตล่าสุด:** 2026-04-23  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Databar Expanded Stacked バーコードの列設定方法 – 完全 C# 
 url: /ja/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded Stacked バーコードの列設定方法 – 完全な C# ガイド
 
 Databar Expanded Stacked バーコードの **列設定方法** が必要な場合、このチュートリアルでは正確な手順を示します。小売ラベリングシステムや物流アプリケーションを構築する場合でも、列と行を制御することでバーコードのサイズとスキャン信頼性を微調整できます。さらに、**バーコード生成方法** の画像作成、行数の調整、そして **バーコードのファイル保存** 方法も確認できます。
@@ -212,8 +208,3 @@ class Program
 - [バーコード生成方法 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
 - [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

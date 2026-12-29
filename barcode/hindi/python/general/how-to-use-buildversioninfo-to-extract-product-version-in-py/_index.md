@@ -32,10 +32,6 @@ title: Python में प्रोडक्ट वर्ज़न निका
 url: /hi/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BuildVersionInfo का उपयोग करके Python में प्रोडक्ट वर्ज़न निकालने का तरीका
 
 यदि आपको **BuildVersionInfo** का उपयोग करके Aspose.BarCode के मेटाडेटा को पढ़ना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे करना है। ट्यूटोरियल के अंत तक आप **प्रोडक्ट वर्ज़न** जानकारी, असेंबली वर्ज़न, फ़ाइल वर्ज़न, और रिलीज़ डेट को कुछ ही लाइनों के कोड से निकाल सकेंगे।
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 - [Aspose.Barcode (Python) का संस्करण कैसे प्रिंट करें](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.BarCode for Python में लाइसेंस कैसे सेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Python में बारकोड PNG बनाएं – पूर्ण Aspose.Barcode गाइड](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

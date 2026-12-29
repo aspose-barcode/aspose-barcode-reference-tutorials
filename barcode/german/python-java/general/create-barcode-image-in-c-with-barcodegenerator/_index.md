@@ -52,10 +52,6 @@ title: Barcode-Bild in C# mit BarCodeGenerator erstellen
 url: /de/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Bild in C# mit BarCodeGenerator erstellen
 
 Wenn Sie ein **barcode image** in einer .NET‑Anwendung erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie dies mit der `BarCodeGenerator`‑Klasse tun. Egal, ob Sie ein Einzelhandels‑POS‑System oder ein Inventar‑Tracking‑Tool entwickeln, Sie lernen, DataBar‑Symbole zu erzeugen, die Größe des barcode image zu steuern und mehrere Barcodes in einem Durchlauf zu produzieren.
@@ -218,8 +214,6 @@ Wenn die Höhe nicht den von Ihnen gesetzten Wert widerspiegelt, prüfen Sie:
 
 Unten finden Sie das vollständige Programm, das alle Schritte von der Initialisierung bis zur Verifizierung enthält. Kopieren Sie den Code in ein neues Konsolenprojekt und führen Sie ihn aus.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -227,8 +221,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode‑Bild erzeugen – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Wie man eine Barcode‑Quiet‑Zone für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

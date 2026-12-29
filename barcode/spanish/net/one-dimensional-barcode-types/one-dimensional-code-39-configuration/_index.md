@@ -16,9 +16,7 @@ Make sure to keep URLs unchanged.
 
 Also keep shortcodes at end.
 
-Let's craft.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft.
 
 # Configuración unidimensional de Code 39
 
@@ -130,10 +128,3 @@ Siguiendo estos simples pasos, puedes **generar imágenes de códigos de barras*
 **Última actualización:** 2026-02-25  
 **Probado con:** Aspose.BarCode 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

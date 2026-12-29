@@ -37,10 +37,6 @@ title: Crear código de barras de planeta vacío, generar código de barras post
 url: /es/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras planetario vacío, generar código de barras postal en C#
 
 Si necesita **crear un código de barras planetario vacío** para un sistema de correo, esta guía le muestra exactamente cómo hacerlo con Aspose.BarCode para .NET. También aprenderá **cómo generar códigos de barras postales** en imágenes como Planet y RM4SCC, personalizar el ancho de las barras y controlar la opción de barras rellenas.
@@ -140,8 +136,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear código de barras Planet PNG con C# – guía paso a paso](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generar código de barras postal en C# – guía completa con código de barras Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Cómo generar código de barras postal en C# con Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: How to create barcode image in C# with adjustable height
 url: /python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode image in C# with adjustable height
 
 If you need to create barcode image in C# for a point‑of‑sale system or inventory tracker, this guide shows you the complete workflow. You’ll see how to set barcode parameters, change barcode height, and generate barcode PNG files that meet visual requirements.
@@ -211,17 +207,10 @@ You now know how to **create barcode image** in C#, **how to set barcode** dimen
 
 Next, explore related topics such as **change barcode height** dynamically based on user input, embed barcodes in PDF reports using Aspose.PDF, or switch to QR‑code generation with `EncodeTypes.QR`. Experiment with different symbologies and output formats to fully master barcode creation in C#.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

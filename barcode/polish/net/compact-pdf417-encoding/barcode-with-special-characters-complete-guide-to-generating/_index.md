@@ -65,10 +65,6 @@ title: Kod kreskowy ze specjalnymi znakami – Kompletny przewodnik po generowan
 url: /pl/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kod kreskowy ze znakami specjalnymi – Kompletny przewodnik po generowaniu PDF417 przy użyciu Aspose
 
 Zastanawiałeś się kiedyś, jak stworzyć **kod kreskowy ze znakami specjalnymi**, który zawiera akcenty, symbole lub nawet znaki copyright? Nie jesteś sam. Wielu programistów napotyka problemy, gdy ich dane zawierają znaki takie jak „Å”, „é” czy „©”, a standardowe przykłady rzadko pokazują, jak sobie z nimi radzić. W tym samouczku przeprowadzimy Cię przez konkretny przykład, który nie tylko rozwiązuje ten problem, ale także demonstruje **jak generować PDF417** kody kreskowe przy użyciu biblioteki Aspose.BarCode.
@@ -239,7 +235,6 @@ Masz teraz solidny, kompleksowy przepis na tworzenie **kodu kreskowego ze znakam
 
 Gotowy na kolejny krok? Spróbuj zamienić format obrazu na SVG, poeksperymentuj z większymi ładunkami
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -247,8 +242,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

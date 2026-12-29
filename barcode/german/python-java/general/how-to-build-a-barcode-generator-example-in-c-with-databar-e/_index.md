@@ -31,10 +31,6 @@ title: Wie man ein Barcode‑Generator‑Beispiel in C# mit DataBar Expanded�
 url: /de/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-Generator-Beispiel – DataBar Expanded Stacked Barcodes in C# erstellen
 
 Wenn Sie ein **barcode generator example** benötigen, das in einem .NET‑Projekt funktioniert, zeigt Ihnen dieser Leitfaden genau, wie Sie Barcode‑C# mit der Aspose.BarCode‑Bibliothek erzeugen. Sie sehen, wie Sie einen DataBar Expanded Stacked‑Barcode sowohl für ein spaltenbasiertes Layout als auch für ein zeilenbasiertes Layout konfigurieren, und Sie erhalten sofort ausführbaren Code, der PNG‑Bilder erzeugt.
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode-Generator-Beispiel in C# – Spalten, Zeilen festlegen & Bild exportieren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Aspose.BarCode Databar‑Barcode mit .NET‑API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Barcode‑Generator‑Beispiel in C# – Breite und Höhe festlegen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

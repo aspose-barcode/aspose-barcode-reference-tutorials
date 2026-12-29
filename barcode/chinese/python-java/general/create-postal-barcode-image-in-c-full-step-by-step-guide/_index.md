@@ -54,10 +54,6 @@ title: 在 C# 中创建邮政条形码图像 – 完整分步指南
 url: /zh/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建邮政条码图像 – 完整分步指南
 
 是否曾经需要在 C# 中 **创建邮政条码图像**，却不确定该调整哪些属性？你并不孤单。无论是构建邮件标签系统，还是仅仅在尝试邮政符号，掌握正确的 API 调用都能让整个过程轻而易举。
@@ -236,8 +232,3 @@ namespace PostalBarcodeDemo
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

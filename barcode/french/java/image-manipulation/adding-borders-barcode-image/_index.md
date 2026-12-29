@@ -16,10 +16,6 @@ url: /fr/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une image de code‑barres Java – Ajouter une bordure avec Aspose
 
 Créer des images de code‑barres en Java est une exigence courante, et de nombreux développeurs se demandent **comment ajouter une bordure** pour faire ressortir le code‑barres sur les documents imprimés ou les écrans. Dans ce guide, vous **créerez une image de code‑barres Java** et apprendrez comment **générer un code‑barres avec bordure** en utilisant la bibliothèque Aspose.BarCode, vous offrant un contrôle complet sur le style, la largeur, la couleur et les marges.
@@ -175,10 +171,3 @@ Vous disposez désormais d’une solution complète, de bout en bout, pour **cr�
 **Dernière mise à jour :** 2026-04-12  
 **Testé avec :** Aspose.BarCode 24.11 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

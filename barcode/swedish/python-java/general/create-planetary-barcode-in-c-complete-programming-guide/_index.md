@@ -47,10 +47,6 @@ title: Skapa en planetarisk streckkod i C# – Komplett programmeringsguide
 url: /sv/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa planetär streckkod i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **create planetary barcode** men varit osäker på vilka egenskaper du ska justera? Du är inte ensam; Planet‑symbologin kan kännas lite mystisk tills du ser den i praktiken. I den här guiden kommer vi att **generate planet barcode**‑objekt, justera en **custom barcode height**, och slutligen **export barcode image**‑filer som fungerar med alla postarbetsflöden.
@@ -235,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkod med anpassad höjd – Endimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

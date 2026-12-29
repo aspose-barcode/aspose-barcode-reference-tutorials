@@ -54,10 +54,6 @@ title: C# में PDF417 बारकोड बनाएं – स्टे�
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड बनाना** है, तो यह गाइड आपको बिल्कुल दिखाएगा कि PDF417 बारकोड कैसे जेनरेट करें और बारकोड इमेज को PNG फ़ाइल के रूप में कैसे सहेजें। आप एक कॉम्पैक्ट इमेज प्राप्त करेंगे जो मोबाइल स्कैनिंग, टिकटिंग सिस्टम या लेबल प्रिंटर के लिए बहुत उपयुक्त है।
@@ -220,10 +216,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

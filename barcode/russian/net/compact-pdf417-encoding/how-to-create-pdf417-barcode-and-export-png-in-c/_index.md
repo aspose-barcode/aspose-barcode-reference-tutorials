@@ -34,10 +34,6 @@ title: Как создать штрих‑код PDF417 и экспортиро�
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код PDF417 и экспортировать PNG в C#
 
 Если вам нужно **создать штрих‑код PDF417** в приложении .NET, это руководство покажет, как сгенерировать изображение штрих‑кода, настроить его размеры и сохранить в файл PNG. Вы увидите полностью готовый, исполняемый пример, использующий библиотеку Aspose.BarCode, который можно скопировать прямо в свой проект.
@@ -201,8 +197,3 @@ class Program
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

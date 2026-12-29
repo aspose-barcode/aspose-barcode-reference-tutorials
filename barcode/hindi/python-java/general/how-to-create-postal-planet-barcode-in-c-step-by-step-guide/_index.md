@@ -34,10 +34,6 @@ title: C# में पोस्टल प्लैनेट बारकोड 
 url: /hi/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल प्लैनेट बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **postal planet barcode** छवियां बनानी हैं, तो यह ट्यूटोरियल एक तैयार‑से‑चलाने‑योग्य समाधान दिखाता है। चाहे आप मेल‑लेबल सिस्टम बना रहे हों या पता‑सत्यापन टूल, आप देखेंगे कि Aspose.Barcode `BarcodeGenerator` क्लास के साथ भरे‑बार और खाली‑बार दोनों संस्करण कैसे उत्पन्न किए जाते हैं।
@@ -176,8 +172,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [C# में Planet बारकोड इमेज बनाएं – पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [C# में बारकोड जेनरेटर – Planet बारकोड और RM4SCC उदाहरण बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C# में Planet बारकोड बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

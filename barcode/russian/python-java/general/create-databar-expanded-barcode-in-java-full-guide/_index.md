@@ -34,10 +34,6 @@ title: Создание штрих‑кода Databar Expanded в Java — по�
 url: /ru/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Databar Expanded штрих‑кода в Java – полное руководство
 
 Если вам нужно **создать Databar Expanded штрих‑код** в Java, этот учебник покажет, **как генерировать изображения Databar** с помощью библиотеки Aspose.BarCode. Вы также узнаете, как настроить **строки генератора штрих‑кода** и **экспортировать файлы изображения штрих‑кода** в формате PNG.
@@ -164,17 +160,10 @@ Databar Expanded позволяет управлять количеством к
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

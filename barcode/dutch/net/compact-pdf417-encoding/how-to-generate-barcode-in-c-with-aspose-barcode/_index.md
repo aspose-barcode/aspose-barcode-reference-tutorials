@@ -30,10 +30,6 @@ title: Hoe een barcode te genereren in C# met Aspose.BarCode
 url: /nl/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode te genereren in C# met Aspose.BarCode
 
 Als je wilt weten **hoe je een barcode kunt genereren** in een .NET‑project, leidt deze tutorial je stap voor stap door het volledige proces met behulp van de Aspose.BarCode‑bibliotheek. Je leert ook hoe je de **barcode‑grootte kunt instellen** zodat de afbeelding past bij je UI‑ of afdrukvereisten.
@@ -152,14 +148,8 @@ Veel programmeerplezier, en geniet van de flexibiliteit die Aspose.BarCode biedt
 
 ## Wat moet je hierna leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

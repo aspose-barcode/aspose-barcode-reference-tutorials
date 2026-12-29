@@ -75,10 +75,6 @@ title: 创建行星条形码图像 – 分步指南
 url: /zh/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 planet 条形码图像 – 完整 C# 教程
 
 是否曾好奇 **如何生成 planet 条形码** 用于邮件系统或物流应用？你并不是第一个为此抓头的人。在本教程中，我们将逐步讲解创建 **planet 条形码图像** 文件所需的全部内容，从 `BarcodeGenerator` 类的基础到调整 X‑dimension 以及将实心条替换为空心条。
@@ -313,8 +309,3 @@ namespace PlanetBarcodeDemo
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [创建条形码图像 c# – 配置 Codablock F 行与列](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

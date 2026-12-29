@@ -31,10 +31,6 @@ title: How to create barcode PNG with a custom aspect ratio in C#
 url: /python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode PNG with a custom aspect ratio in C#
 
 If you need to **create barcode PNG** in C#, this guide shows you **how to set aspect ratio** 15 for a stacked DataBar omnidirectional barcode. We'll walk through each API call, explain why the aspect ratio matters, and give you a complete, runnable example you can drop into any .NET project.
@@ -169,17 +165,10 @@ In this tutorial you learned how to **create barcode PNG** in C# and precisely *
 
 Next, you might explore **how to set aspect ratio** for other barcode types (e.g., QR Code or Code 128) or integrate the generator into an ASP .NET Core service that returns barcode images on demand. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

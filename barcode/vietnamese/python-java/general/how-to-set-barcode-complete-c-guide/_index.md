@@ -33,10 +33,6 @@ title: Cách thiết lập mã vạch – hướng dẫn C# đầy đủ
 url: /vi/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập mã vạch – hướng dẫn đầy đủ C# 
 
 Nếu bạn đang tìm kiếm **cách thiết lập mã vạch** trong một dự án .NET, hướng dẫn này sẽ chỉ cho bạn các bước cần thiết. Bạn sẽ học **cách tạo mã vạch** dưới dạng hình ảnh, tạo mã Databar, và kiểm soát chiều cao thanh pixel‑by‑pixel — tất cả bằng mã C# sạch sẽ, sẵn sàng cho môi trường production.  
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)  
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)  
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

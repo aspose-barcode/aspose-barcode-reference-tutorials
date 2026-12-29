@@ -57,10 +57,6 @@ url: /fr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code‑barres codabar avec Aspose.Barcode – API générateur et lecteur
 
 Dans ce guide complet, vous apprendrez à **créer des images de code‑barres codabar** en utilisant Aspose.Barcode pour .NET et Java. Que vous construisiez un terminal point de vente, un système de gestion de bibliothèque ou une solution de suivi logistique, le tutoriel vous guide à travers le générateur, le lecteur et les principales options de personnalisation nécessaires pour fournir des flux de travail de code‑barres fiables.
@@ -94,9 +90,8 @@ Pour générer un code‑barres Codabar, vous utilisez la classe `BarcodeGenerat
 > **Astuce :** Lorsque vous devez **configure pdf417 barcode** paramètres (par ex., le niveau de correction d’erreurs ou le nombre de lignes/colonnes), la même classe `BarcodeGenerator` propose des propriétés dédiées sous `Pdf417EncodeMode`.
 
 ## Tutoriels Aspose.Barcode pour .NET
-{{% alert color="primary" %}}
-Entamez un voyage de programmation pour maîtriser Aspose.Barcode, l’API ultime de génération et de lecture, grâce à nos tutoriels complets. Que vous soyez un développeur chevronné ou que vous débutiez, notre guide vous accompagnera à travers le processus d’installation, dévoilera les subtilités de la création de codes‑barres et vous permettra de personnaliser vos codes‑barres en toute simplicité. Apprenez des techniques d’optimisation pour améliorer les performances, assurant que vos applications fonctionnent sans accroc. Élevez vos compétences de codage dès aujourd’hui et exploitez tout le potentiel d’Aspose.Barcode, faisant de la génération et de la lecture de codes‑barres un art maîtrisé en un rien de temps.
-{{% /alert %}}
+> [!NOTE]
+> Entamez un voyage de programmation pour maîtriser Aspose.Barcode, l’API ultime de génération et de lecture, grâce à nos tutoriels complets. Que vous soyez un développeur chevronné ou que vous débutiez, notre guide vous accompagnera à travers le processus d’installation, dévoilera les subtilités de la création de codes‑barres et vous permettra de personnaliser vos codes‑barres en toute simplicité. Apprenez des techniques d’optimisation pour améliorer les performances, assurant que vos applications fonctionnent sans accroc. Élevez vos compétences de codage dès aujourd’hui et exploitez tout le potentiel d’Aspose.Barcode, faisant de la génération et de la lecture de codes‑barres un art maîtrisé en un rien de temps.
 
 - [Encodage Codabar et Somme de contrôle](./net/codabar-encoding-and-checksum/)
 - [Encodage Codablock F](./net/codablock-f-encoding/)
@@ -113,9 +108,8 @@ Entamez un voyage de programmation pour maîtriser Aspose.Barcode, l’API ultim
 - [Configuration du DotCode Barcode](./net/dotcode-barcode-configuration/)
 
 ## Tutoriels Aspose.Barcode pour Java
-{{% alert color="primary" %}}
-Plongez dans le monde dynamique du codage Java avec des tutoriels et exemples complets d’Aspose.BarCode pour Java. Que vous soyez un développeur chevronné cherchant à améliorer vos compétences ou un nouveau venu désireux d’explorer l’intégration de codes‑barres, cette série de tutoriels offre un guide holistique. Du [Barcode Basics](./java/barcode-basics/) fondamental aux sujets avancés comme [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), chaque tutoriel est conçu pour vous donner les connaissances nécessaires à une intégration fluide, à la personnalisation et à la reconnaissance des codes‑barres dans les applications Java. Élevez votre parcours de codage et libérez le vaste potentiel d’Aspose.BarCode, maîtrisant l’art de la manipulation des codes‑barres grâce à des instructions pas à pas et des exemples pratiques.
-{{% /alert %}}
+> [!NOTE]
+> Plongez dans le monde dynamique du codage Java avec des tutoriels et exemples complets d’Aspose.BarCode pour Java. Que vous soyez un développeur chevronné cherchant à améliorer vos compétences ou un nouveau venu désireux d’explorer l’intégration de codes‑barres, cette série de tutoriels offre un guide holistique. Du [Barcode Basics](./java/barcode-basics/) fondamental aux sujets avancés comme [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), chaque tutoriel est conçu pour vous donner les connaissances nécessaires à une intégration fluide, à la personnalisation et à la reconnaissance des codes‑barres dans les applications Java. Élevez votre parcours de codage et libérez le vaste potentiel d’Aspose.BarCode, maîtrisant l’art de la manipulation des codes‑barres grâce à des instructions pas à pas et des exemples pratiques.
 
 - [Bases du code‑barres](./java/barcode-basics/)
 - [Reconnaissance de code‑barres de document](./java/document-barcode-recognition/)
@@ -156,10 +150,3 @@ R : Omettre d’inclure les symboles de début/fin requis (A, B, C ou D) rendr
 **Dernière mise à jour :** 2026-09-18  
 **Testé avec :** Aspose.Barcode 24.11 for .NET & Java  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

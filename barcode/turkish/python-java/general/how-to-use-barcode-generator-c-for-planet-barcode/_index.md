@@ -34,10 +34,6 @@ title: Planet barkodu için C# barkod üreteci nasıl kullanılır
 url: /tr/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet barkodu için barcode generator C# nasıl kullanılır
 
 Eğer **barcode generator C#** kullanarak bir Planet barkodu üretmek istiyorsanız, bu kılavuz size eksiksiz bir çözüm sunar. **barcode oluşturma** verilerini nasıl üreteceğinizi, görünümü nasıl özelleştireceğinizi ve **barcode görüntüsünü** PNG dosyası olarak sadece birkaç satır kodla nasıl dışa aktaracağınızı öğreneceksiniz.
@@ -190,8 +186,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Barcode generator C# – barkod görüntüsü oluşturma](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [C#’ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Üretilir](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [C#’ta Barcode Generator Örneği – Sütun, Satır Ayarlama & Görüntü Dışa Aktarma](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

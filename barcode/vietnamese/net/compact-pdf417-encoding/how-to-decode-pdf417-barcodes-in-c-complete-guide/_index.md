@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: Cách giải mã mã vạch PDF417 trong C# – hướng dẫn đầy đủ
 url: /vi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách giải mã mã vạch PDF417 trong C# – hướng dẫn đầy đủ
 
@@ -258,8 +254,3 @@ Khi bạn chỉ cần phát hiện một loại mã vạch duy nhất, thay th�
 `Phương thức `ReadBarCodes()` trả về một `BarCodeResultCollection`. Ngay cả khi hình ảnh chỉ chứa một ký hiệu PDF417, collection vẫn hoạt động, nghĩa là bạn luôn có thể viết mã để **đọc nhiều mã vạch** mà không cần các điều kiện phụ. Đối với hình ảnh kết hợp các ký hiệu khác nhau (ví dụ, PDF417 + QR), vòng lặp tương tự sẽ đưa ra từng mã, và bạn có thể lọc bằng `result.CodeTypeName`.
 
 ### Example filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

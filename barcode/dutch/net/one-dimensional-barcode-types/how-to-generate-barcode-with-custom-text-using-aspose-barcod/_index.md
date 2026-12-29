@@ -62,10 +62,6 @@ title: Hoe een barcode met aangepaste tekst genereren met Aspose.BarCode voor .N
 url: /nl/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode met aangepaste tekst te genereren met Aspose.BarCode voor .NET
 
 Hoe een barcode met aangepaste tekst te genereren is een veelvoorkomende eis wanneer je identifiers, tijdstempels of andere metadata direct in een visuele code wilt opnemen. Deze tutorial laat zien hoe je een Macro PDF417‑barcode maakt die aangepaste tekst en een volledige set metadata bevat, met behulp van de **Aspose.BarCode**‑bibliotheek voor .NET.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een PDF417‑barcode te maken met Aspose – Complete stap‑voor‑stap‑gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Barcode genereren vanuit tekst met Aspose.BarCode – C#‑gids](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Hoe Aspose.BarCode te gebruiken om DataMatrix‑code‑tekst te maken in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

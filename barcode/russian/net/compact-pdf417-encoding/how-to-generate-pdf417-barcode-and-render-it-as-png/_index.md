@@ -46,10 +46,6 @@ title: Как сгенерировать штрих‑код PDF417 и отоб�
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код PDF417 и отобразить его как PNG
 
 Если вам нужно **сгенерировать штрих‑код PDF417** в приложении .NET, этот учебник покажет вам, как это сделать. Вы увидите, как задать размер штрих‑кода, настроить макет и **отобразить штрих‑код в изображении** всего несколькими строками кода C#.
@@ -177,8 +173,3 @@ static void Main(string[] args)
 - [Как сгенерировать штрих‑код PDF417 в C# – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Как сгенерировать микроштрих‑код PDF417 в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как установить уровень ошибки в штрих‑коде PDF417 – полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

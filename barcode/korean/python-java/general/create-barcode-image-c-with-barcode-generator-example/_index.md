@@ -30,10 +30,6 @@ title: 바코드 생성기 예제로 C# 바코드 이미지 만들기
 url: /ko/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 이미지 C# 생성 - 바코드 생성기 예제
 
 제품 라벨링, 재고 추적 또는 모바일 스캔을 위해 **create barcode image C#**가 필요하다면, 이 가이드는 완전한 솔루션을 보여줍니다. **barcode generator example C#**를 통해 모듈 너비, 바 높이를 설정하고 몇 줄의 코드만으로 PNG 파일을 저장하는 방법을 확인할 수 있습니다.
@@ -195,8 +191,3 @@ Happy coding, and enjoy the flexibility that C# provides for barcode image creat
 - [C#에서 바코드 생성기 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [C#에서 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

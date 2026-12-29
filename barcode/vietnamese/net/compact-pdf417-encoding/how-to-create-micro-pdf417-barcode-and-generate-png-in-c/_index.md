@@ -33,10 +33,6 @@ title: Cách tạo mã vạch micro PDF417 và tạo PNG trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch micro pdf417 và tạo PNG trong C#
 
 Nếu bạn cần **create micro pdf417 barcode** cho hệ thống bán vé, nhãn hàng tồn kho, hoặc ứng dụng di động, hướng dẫn này cho bạn biết chính xác **how to generate barcode PNG** bằng C#. Bạn sẽ nhận được một chương trình hoàn chỉnh, có thể chạy được, giải thích từng tùy chọn cấu hình, và các mẹo xử lý các trường hợp khó gặp.
@@ -173,8 +169,3 @@ Mở `output.png` bằng bất kỳ trình xem ảnh nào. Tệp sẽ hiển th�
 * **How to create QR codes with Aspose.BarCode** – quy trình tương tự, ký hiệu khác.  
 * **Embedding barcode PNG in an HTML email** – mã hoá base64 hình ảnh và chèn vào `<img src="data:image/png;base64,…">`.  
 * **Generating barcode PDFs** – kết hợp PNG với một thư viện PDF như
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

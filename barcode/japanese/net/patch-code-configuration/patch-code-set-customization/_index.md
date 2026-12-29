@@ -8,10 +8,6 @@ url: /ja/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複数のバーコード作成 – パッチコードセットのカスタマイズ
 
 このチュートリアルでは、Aspose.BarCode for .NET を使用して **複数のバーコード** を作成します。対象は Patch Code ファミリーです。文書管理システムを構築する場合や資産にラベルを付ける必要がある場合、一度に複数のバーコード画像を生成できるため、時間の節約とエラーの削減が可能です。前提条件の確認、必要な名前空間のインポート、そして **パッチバーコード** の値をカスタマイズし **PNG 形式で保存** する手順をステップバイステップで解説します。
@@ -155,10 +151,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **最終更新日:** 2026-03-02  
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

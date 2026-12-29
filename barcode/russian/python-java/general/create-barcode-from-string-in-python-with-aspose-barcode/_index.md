@@ -49,10 +49,6 @@ title: Создание штрихкода из строки в Python с пом
 url: /ru/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрихкода из строки в Python с Aspose.BarCode
 
 Если вам нужно **создать штрихкод из строки** в Python, это руководство покажет точные шаги с Aspose.BarCode. Вы узнаете, как **сгенерировать штрихкод Code 128**, настроить его внешний вид и **сохранить штрихкод PNG** на диск. Решение работает на любой платформе, поддерживающей Python 3.9+, и требует всего несколько строк кода.
@@ -219,8 +215,3 @@ Barcode saved to output/barcode.png
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

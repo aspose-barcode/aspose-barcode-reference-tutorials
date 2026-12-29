@@ -36,10 +36,6 @@ title: Jak utworzyć kod kreskowy PDF417 w C# i zapisać go jako PNG
 url: /pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy PDF417 w C# i zapisać go jako PNG
 
 Jeśli potrzebujesz **utworzyć kod kreskowy PDF417** w aplikacji C#, ten tutorial pokaże Ci dokładne kroki. Zobaczysz, jak biblioteka generatora kodów kreskowych C# może zamienić dowolny ciąg znaków w skanowalny obraz PDF417 oraz jak zapisać pliki PNG bez dodatkowych narzędzi.
@@ -196,8 +192,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak wygenerować kod kreskowy PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

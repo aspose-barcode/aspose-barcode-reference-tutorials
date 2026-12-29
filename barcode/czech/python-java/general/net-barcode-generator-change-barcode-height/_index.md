@@ -58,10 +58,6 @@ title: .NET generátor čárových kódů – změna výšky čárového kódu
 url: /cs/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – změna výšky čárového kódu
 
 Už jste se někdy zamýšleli **jak generovat čárový kód** obrázky bez používání desítek nástrojů třetích stran? Ve světě .NET existuje překvapivě jednoduchý způsob, jak to udělat, a klíčovým prvkem je **.net barcode generator**. Pouhými několika řádky C# můžete vytvořit symbol GS1‑Databar Omni‑Directional, upravit výšku čáry a uložit výsledek do souboru PNG.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak vytvořit rozšířený kódový text pro dotcode pomocí Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) pomocí Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

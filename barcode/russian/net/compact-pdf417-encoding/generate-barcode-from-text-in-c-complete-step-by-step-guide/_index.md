@@ -35,10 +35,6 @@ title: Создание штрих‑кода c# – полное пошагов
 url: /ru/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрихкода c# – полное пошаговое руководство
 
 Если вам нужно **generate barcode c#** в приложении .NET, это руководство проведёт вас через весь процесс. Вы увидите, как генерировать штрихкод, работать со специальными символами и создать реализацию MicroPdf417 на C#, которая работает «из коробки».
@@ -294,11 +290,3 @@ class Program
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
 - [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

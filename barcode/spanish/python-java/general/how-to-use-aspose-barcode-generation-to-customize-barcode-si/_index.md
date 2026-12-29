@@ -37,10 +37,6 @@ title: Cómo usar la generación de códigos de barras de Aspose para personaliz
 url: /es/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar la generación de códigos de barras Aspose para personalizar el tamaño del código de barras en C#
 
 Si necesitas realizar la generación de códigos de barras Aspose y controlar el tamaño exacto del resultado, esta guía te muestra el proceso completo. Verás cómo establecer el ancho del módulo, cambiar la altura de la barra y guardar el resultado como una imagen PNG, todo en unos pocos pasos concisos.
@@ -173,8 +169,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo personalizar dimensiones de códigos de barras en Java con Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cómo establecer un tamaño de código de barras personalizado en Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Establecer márgenes de código de barras en Java – Ajustar el espaciado de la imagen del código de barras con Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: إنشاء باركود PDF417 في C# – دليل مولد البارك
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة PDF417 في C# – دليل مولد الباركود
 
 إذا كنت بحاجة إلى **إنشاء شيفرة PDF417** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام مكتبة Aspose.BarCode يمكنك ترميز البيانات الثنائية، وتبديل مُشفّر PDF417 إلى الوضع الثنائي، وإنتاج صورة PNG عالية الدقة ببضع أسطر فقط من C#.
@@ -94,8 +90,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## الخطوة 4: تهيئة مولد الباركود وتكوين PDF417 للوضع الثنائي
 
-
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -103,8 +97,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء شيفرات PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

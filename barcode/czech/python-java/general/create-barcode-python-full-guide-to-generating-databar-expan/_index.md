@@ -61,10 +61,6 @@ title: Vytvoření čárového kódu v Pythonu – Kompletní průvodce generov�
 url: /cs/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu v Pythonu – Kompletní průvodce generováním Databar Expanded Stacked
 
 Už jste někdy potřebovali **create barcode python**, ale nebyli jste si jisti, kterou knihovnu zvolit nebo jak API funguje? Nejste sami – mnoho vývojářů narazí na tuto překážku, když poprvé zkusí vložit strojově čitelné symboly do svých aplikací.  
@@ -270,7 +266,6 @@ Každé z těchto témat přirozeně zahrnuje naše sekundární klíčová slov
 
 Nyní máte pevný základ pro **create barcode python**
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -278,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

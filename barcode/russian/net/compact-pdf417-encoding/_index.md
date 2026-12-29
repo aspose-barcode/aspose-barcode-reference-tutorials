@@ -54,10 +54,6 @@ url: /ru/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код PDF417 – Компактное кодирование PDF417
 
 ## Введение
@@ -140,63 +136,43 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
 
 ### [Как создать изображение штрих‑кода PDF417 с использованием Aspose.BarCode в C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
-
 ### [How to generate PDF417 barcode in C# with BarcodeGenerator](./how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-
 
 ### [How to generate PDF417 barcode in C# with Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-
 
 ### [Как сгенерировать штрих‑код PDF417 в C# с Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-
 
 ### [Как считать штрих‑код PDF417 в C# – полное руководство по программированию](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
-
 ### [Как считать macro PDF417 штрих‑код в C# с Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-
 
 ### [How to generate PDF417 barcode in C# with macro support](./how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-support/)
 
-
 ### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
-
 
 ### [How to create PDF417 barcodes with Aspose.BarCode in C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 
-
 ### [How to create PDF417 barcode in C# with a barcode generator](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
 
 ### [How to generate PDF417 barcode in C# with Macro‑PDF417 settings](./how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
 
-
 ### [How to create micro pdf417 barcode in C# and save it as PNG](./how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
 
 ### [How to generate PDF417 barcode in C# and set barcode size](./how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 
-
 ### [How to generate PDF417 barcode with Aspose.BarCode in C#](./how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-
 
 ### [Как создать штрих‑код из текста в C# с Aspose.BarCode](./how-to-create-barcode-from-text-in-c-with-aspose-barcode/)
 
-
 ### [Create PDF417 barcode with Aspose.BarCode – step‑by‑step guide](./create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
-
 
 ### [How to decode PDF417 barcodes in C# with BarCodeReader](./how-to-decode-pdf417-barcodes-in-c-with-barcodereader/)
 
@@ -246,19 +222,10 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 - [Как создать микро PDF417 штрих‑код в C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
-
 - [Как использовать генератор штрих‑кода C# для Macro PDF417](./how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 
 - [Как создать macro PDF417 штрих‑код с Aspose.BarCode в C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
 
 - [Как сгенерировать штрих‑код PDF417 в C# – полное руководство](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 - [Как создать macro PDF417 штрих‑код с Aspose.BarCode в C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)

@@ -83,10 +83,6 @@ url: /ar/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين وضع الأداء العالي لقراءة الباركود بسرعة في جافا
 
 في تطبيقات جافا الحديثة، **تمكين وضع الأداء العالي** عندما تحتاج إلى قراءة الباركود بسرعة وموثوقية، خاصةً في محطات المسح ذات الإنتاجية العالية أو عند معالجة دفعات كبيرة من الصور. توفر Aspose.BarCode لجافا **قارئ باركود عالي الأداء** يتيح لك التبديل إلى تكوين مُحسّن، وضبط إعدادات الجودة بدقة، والحفاظ على دقة التعرف في أقصاها. يشرح هذا الدليل الخطوات الدقيقة، ويوضح لماذا تعتبر زيادة السرعة مهمة، ويظهر كيفية استكشاف مشكلات الكشف الشائعة.
@@ -216,10 +212,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [قراءة الباركود من الصورة – إتقان استخراج منطقة الباركود في جافا باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode جافا – الحصول على جودة التعرف على الباركود بالنسبة المئوية](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [إنشاء باركود جافا – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: PDF417-Barcode in C# generieren – PDF417-Barcode in C# erstellen
 url: /de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-Barcode in C# generieren – Vollständiger Programmier‑Walkthrough
 
 Haben Sie sich jemals gefragt, wie man **PDF417‑Barcode** in einer C#‑Anwendung erzeugt, ohne endlose Forum‑Threads zu durchsuchen? Sie sind nicht allein. Egal, ob Sie ein Ticket‑System, einen sicheren Ausweis oder einfach nur eine schnelle Möglichkeit benötigen, Daten in einem druckbaren Format einzubetten – das Beherrschen des PDF417‑Formats kann Ihnen Stunden an Trial‑and‑Error ersparen.
@@ -209,18 +205,10 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Nach dem Speichern können Sie die PNG mit jedem Bildbetrachter öffnen. Um sicherzugehen, dass der Barcode die gewünschten Daten kodiert, verwenden Sie Asposes `BarCodeReader`:
 
-
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

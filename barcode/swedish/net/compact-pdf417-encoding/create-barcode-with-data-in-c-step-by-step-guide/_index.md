@@ -44,10 +44,6 @@ title: Skapa streckkod med data i C# – Steg‑för‑steg‑guide
 url: /sv/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod med data i C# – Komplett programmeringsgenomgång
 
 Har du någonsin behövt **skapa streckkod med data** i en .NET‑app men varit osäker på vilka API‑anrop du ska använda? Du är inte ensam. Oavsett om du märker lager, skriver ut biljetter eller bäddar in information i en mobilskanning, är det en användbar färdighet för varje C#‑utvecklare att behärska streckkodsskapande.
@@ -219,8 +215,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Skapa DotCode‑streckkod bild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Skapa streckkod PNG – DataMatrix‑bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

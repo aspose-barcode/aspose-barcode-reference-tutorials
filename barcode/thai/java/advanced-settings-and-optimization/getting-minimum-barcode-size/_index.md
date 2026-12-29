@@ -75,10 +75,6 @@ url: /th/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างป้ายบาร์โค้ดขนาดเล็กใน Java ด้วย Aspose.BarCode
 
 ## บทนำ
@@ -202,10 +198,3 @@ A: ใช่, คุณสามารถดาวน์โหลดรุ่น
 - [กำหนดขนาดบาร์โค้ดแบบกำหนดเองใน Java - ตั้งค่ามิติที่แม่นยำด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: สร้างบาร์โค้ด CODE_128 ด้วยหน่วยขนาด](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

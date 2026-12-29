@@ -58,10 +58,6 @@ url: /hu/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR kód létrehozása Java-ban – több vonalkód generálása egy képen
 
 ## Bevezetés
@@ -244,10 +240,3 @@ Ellenőrizze, hogy az `offset` és a vászonméret számítások helyesen veszik
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

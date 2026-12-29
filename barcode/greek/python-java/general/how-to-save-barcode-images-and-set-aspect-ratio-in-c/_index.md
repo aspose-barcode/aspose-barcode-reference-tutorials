@@ -37,10 +37,6 @@ title: Πώς να αποθηκεύσετε εικόνες barcode και να �
 url: /el/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε εικόνες barcode και να ορίσετε την αναλογία διαστάσεων σε C#
 
 Αν χρειάζεστε να μάθετε **πώς να αποθηκεύσετε barcode** εικόνες σε C#, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα καλύψουμε επίσης **πώς να ορίσετε την αναλογία διαστάσεων** για τα DataBar Stacked Omnidirectional barcodes, ώστε να ελέγχετε την οπτική πυκνότητα των παραγόμενων συμβόλων. Στο τέλος του tutorial θα έχετε δύο αρχεία PNG—κάθε ένα με διαφορετική αναλογία διαστάσεων—αποθηκευμένα σε φάκελο της επιλογής σας.
@@ -215,8 +211,3 @@ class Program
 - [Πώς να δημιουργήσετε εικόνα barcode σε C# με DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Πώς να αποθηκεύσετε εικόνες barcode σε C# χρησιμοποιώντας το BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

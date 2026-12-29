@@ -38,10 +38,6 @@ url: /it/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare codici a barre DotCode – Guida alla configurazione
 
 ## Introduzione
@@ -152,9 +148,3 @@ Impara a configurare la modalità Structured Append DotCode con Aspose.BarCode p
 - [Personalizza il rapporto d'aspetto DotCode con Aspose.BarCode per .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Configurazione del testo esteso del codice DotCode con Aspose.BarCode per .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Modalità di codifica DotCode (Auto) in Aspose.BarCode per .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -45,10 +45,6 @@ title: كيفية تغيير حجم الباركود باستخدام مثال �
 url: /ar/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم الباركود باستخدام مثال مولد باركود في C#
 
 إذا كنت تحتاج إلى **كيفية تغيير حجم الباركود** في مشروع .NET، يوضح هذا الدليل الحل الكامل. سترى مثالًا مختصرًا **لإنشاء باركود في C#** يغيّر ارتفاع الخط من 30 بكسل إلى 60 بكسل ويحفظ كل نسخة كملف PNG.
@@ -242,8 +238,3 @@ foreach (int h in heights)
 - [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [كيفية تغيير حجم الباركود في C# باستخدام Aspose.BarCode – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

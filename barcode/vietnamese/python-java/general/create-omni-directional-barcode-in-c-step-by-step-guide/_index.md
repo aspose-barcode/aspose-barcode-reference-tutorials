@@ -56,10 +56,6 @@ title: Tạo mã vạch đa hướng trong C# – Hướng dẫn từng bước
 url: /vi/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo mã vạch omni-directional trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để tạo một mã vạch C# tuân thủ chuẩn GS1 DataBar Omni‑Directional? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ **tạo mã vạch omni-directional** từ đầu, điều chỉnh X‑dimension và thay đổi chiều cao thanh—tất cả đều sử dụng thư viện Aspose.BarCode.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách tạo Barcode – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cách tạo vùng yên tĩnh (Quiet Zone) cho ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách tạo vùng yên tĩnh cho Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ All code block placeholders remain.
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับความสูงของบาร์โค้ดสำหรับ One-Dimensional Databar
 
 ในโลกของการติดฉลากอัตโนมัติ, **วิธีปรับบาร์โค้ด** ให้ได้ขนาดที่เหมาะสมอาจเป็นตัวกำหนดความสำเร็จหรือความล้มเหลวของการสแกน. ด้วย Aspose.BarCode for .NET คุณจะได้การควบคุมระดับพิกเซลที่สมบูรณ์แบบสำหรับทุกองค์ประกอบ, รวมถึงความสูงของบาร์. บทแนะนำนี้จะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อเปลี่ยนความสูงของบาร์โค้ด (เป็นพิกเซล) สำหรับ One‑Dimensional Databar, เพื่อให้คุณปรับผลลัพธ์ให้เข้ากับบรรจุภัณฑ์, การพิมพ์, หรือความต้องการ UI ของคุณ. เริ่มกันเลย!
@@ -134,10 +130,3 @@ Aspose.BarCode for .NET มีตัวเลือกให้บันทึ�
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

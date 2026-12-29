@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με ρυθμίσεις Macro‑PDF417
 
 Αν χρειάζεστε **πώς να δημιουργήσετε γραμμωτό κώδικα PDF417** για μια ροή εργασίας εγγράφων, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να ρυθμίσετε τις παραμέτρους Macro‑PDF417, να ορίσετε τις διαστάσεις του γραμμωτού κώδικα και να εξάγετε το αποτέλεσμα ως εικόνα PNG—όλα σε ένα ενιαίο, εκτελέσιμο πρόγραμμα C#.
@@ -207,8 +203,3 @@ namespace Pdf417MacroDemo
 - [Δημιουργία γραμμωτού κώδικα C# με Macro PDF417 – πλήρες παράδειγμα](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 – Πλήρης οδηγός προγραμματισμού](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -92,10 +92,6 @@ title: C#에서 바코드 생성기 QR 바이트 사용 방법
 url: /ko/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성기 QR 바이트 사용 방법
 
 QR 바코드에서 원시 바이트 데이터를 다루어야 할 경우, **barcode generator QR bytes** 접근 방식은 제공한 데이터를 정확히 인코딩할 수 있게 해줍니다. 이 튜토리얼에서는 바이트 배열에서 QR 코드를 생성하고 C#에서 **QR 코드 크기 맞춤**하는 방법을 단계별로 안내합니다.
@@ -249,8 +245,3 @@ namespace QrBytesExample
 - [Barcode Generator .NET을 사용한 Aztec 바이트 인코딩 방법](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose 바코드 생성을 사용하여 C#에서 바코드 크기 맞춤하는 방법](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [바코드 생성기 튜토리얼: 바코드 생성 및 맞춤](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

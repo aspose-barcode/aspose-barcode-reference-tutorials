@@ -37,10 +37,6 @@ title: Hogyan lehet makró PDF417 vonalkódot létrehozni C#-ban az Aspose.BarCo
 url: /hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával
 
 Ha **macro PDF417 vonalkódot** kell létrehoznia egy .NET alkalmazásban, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan állíthatja be a vizuális megjelenést, definiálhatja a PDF417 elrendezést, és ágyazhatja be a macro‑PDF417 metaadatokat, hogy a vonalkód több fájlra legyen felosztva.
@@ -206,7 +202,6 @@ namespace MacroPdf417Demo
 
 Most már tudja, hogyan **hozzon létre macro PDF417 vonalkódot** C#‑ban az Aspose.BarCode segítségével, hogyan szabályozza a **vonalkód X‑dimenzióját**, hogyan konfigurálja a **PDF417 oszlopszámot**, és hogyan ágyazza be a szükséges **macro PDF417 fájl szegmentálási** metaadatokat. A teljes példa egy termelés‑kész megközelítést mutat be, amelyet könnyen testreszabhat saját projektjeihez.
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
@@ -214,8 +209,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – συμπαγές παράδειγμα
 
 Αν χρειάζεστε **δημιουργία γραμμωτού κώδικα PDF417** σε εφαρμογή C#, αυτός ο οδηγός σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δημιουργήσουμε έναν συμπαγή γραμμωτό κώδικα PDF417, θα ρυθμίσουμε το πλάτος του μονάδας, θα ορίσουμε τον αριθμό των στηλών και θα αποθηκεύσουμε το αποτέλεσμα ως εικόνα PNG—όλα με τη βιβλιοθήκη Aspose.BarCode .NET.
@@ -187,8 +183,3 @@ namespace Pdf417Demo
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Generate PDF417 Barcode in C# – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

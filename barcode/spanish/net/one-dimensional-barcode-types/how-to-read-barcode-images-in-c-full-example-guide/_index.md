@@ -60,10 +60,6 @@ title: Cómo leer imágenes de códigos de barras en C# – guía completa con e
 url: /es/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer imágenes de códigos de barras en C# – guía completa con ejemplo
 
 Si necesitas **cómo leer códigos de barras** de una imagen en una aplicación .NET, esta guía te brinda una solución lista para ejecutar. Verás un **ejemplo de lector de códigos de barras en C#** que funciona con símbolos Macro‑PDF417 y puede **leer varios códigos de barras** de una sola imagen.
@@ -261,8 +257,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Leer código de barras desde imagen C# – guía completa con Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Cómo crear código de barras macro PDF417 en C# usando Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Cómo leer PDF417 en C# – ejemplo completo de lector de códigos de barras](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

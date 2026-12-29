@@ -58,10 +58,6 @@ title: C# में Aspose.BarCode का उपयोग करके पोस
 url: /hi/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode का उपयोग करके पोस्टल बारकोड इमेज कैसे बनाएं
 
 यदि आपको .NET प्रोजेक्ट में **postal barcode बनाएं** इमेज बनानी हैं, तो यह गाइड एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे Planet और RM4SCC बारकोड जेनरेट करें, भरे हुए और खाली बार के बीच स्विच करें, और परिणामों को PNG फ़ाइलों के रूप में सहेजें—सिर्फ कुछ ही लाइनों के C# कोड से।
@@ -250,8 +246,3 @@ class PostalBarcodeDemo
 - [भरे और खाली बार के साथ planet barcode कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [C# में RM4SCC बारकोड कैसे बनाएं और planet barcode जेनरेट करें](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [C# में पोस्टल बारकोड जेनरेट करें – Planet Barcode के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

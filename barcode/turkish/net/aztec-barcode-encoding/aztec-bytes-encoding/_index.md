@@ -60,10 +60,6 @@ url: /tr/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Baytlarını Barcode Generator .NET Kullanarak Nasıl Kodlarsınız
 
 Bu kapsamlı öğreticide, Aspose.BarCode tarafından sağlanan **barcode generator .NET** ile **Aztec'i nasıl kodlayacağınızı** öğreneceksiniz. Kütüphaneyi kurmaktan, ad alanlarını içe aktarmaya, C#'ta bir bayt dizisini string'e dönüştürmeye, 2‑D Aztec barkodu oluşturmaya, görüntüyü kaydetmeye ve son olarak sonucu doğrulamak için Aztec barkodunu okumaya kadar her şeyi kapsayacağız. Sonunda, herhangi bir ikili yükü—dosyalar, hash'ler veya şifreli veriler—doğrudan bir Aztec sembolüne gömebileceksiniz.
@@ -195,11 +191,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aspose.BarCode for .NET ile Aztec Kod Metni Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [.NET'te hata düzeltmeli Aztec barkodu nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

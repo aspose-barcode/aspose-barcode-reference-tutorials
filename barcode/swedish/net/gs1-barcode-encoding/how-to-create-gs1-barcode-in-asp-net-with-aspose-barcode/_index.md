@@ -51,10 +51,6 @@ title: Hur man skapar GS1-streckkod i ASP.NET med Aspose.BarCode
 url: /sv/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar GS1‑streckkod i ASP.NET med Aspose.BarCode
 
 Om du behöver **hur man skapar GS1‑streckkod** i en ASP.NET‑applikation, visar den här guiden de exakta stegen. Du kommer att se hur du genererar en streckkod från en sträng, konfigurerar det visuella utseendet och sparar resultatet som en PNG‑bild.
@@ -235,8 +231,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar code 128‑streckkod med GS1 med Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Hur man skapar Barcode Quiet Zone för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hur man skapar ITF-14‑streckkod .NET – Omfattande Aspose.BarCode‑handledningar](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

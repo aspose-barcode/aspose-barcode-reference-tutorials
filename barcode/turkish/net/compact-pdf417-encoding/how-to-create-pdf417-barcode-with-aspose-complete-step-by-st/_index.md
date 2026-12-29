@@ -46,10 +46,6 @@ title: Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Adım Adım Kılavuz
 url: /tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Adım‑Adım Kılavuz
 
 Aspose ile **PDF417 barkod nasıl oluşturulur** diye hiç merak ettiniz mi, dağınık dokümanlar arasında gezinmeden? Tek başınıza değilsiniz. Birçok geliştirici, Macro PDF417 sembolüne zengin meta verileri eklemeleri gerektiğinde bir duvara çarpar ve hiç tam olarak çalışmayan deneme‑yanılma kodları yazar.
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Barkod Nasıl Oluşturulur – Compact PDF417 (Aspose.BarCode)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET kullanarak](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

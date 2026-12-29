@@ -56,10 +56,6 @@ title: Comment générer un code-barres avec Python, définir les colonnes et le
 url: /fr/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres avec Python, définir les colonnes et les lignes
 
 Si vous avez besoin de **comment générer un code-barres** dans une application Python, ce guide vous montre le flux de travail complet. Vous verrez comment définir les colonnes, comment définir les lignes, et comment exporter le résultat sous forme de fichier PNG en utilisant une bibliothèque populaire de génération de code-barres.
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer des images de code‑barres en Python avec Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Comment enregistrer un PNG à partir d’un exemple de générateur de code‑barres en Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Comment générer une image de QR Code en Python avec Aspose.Barcode – Guide complet](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

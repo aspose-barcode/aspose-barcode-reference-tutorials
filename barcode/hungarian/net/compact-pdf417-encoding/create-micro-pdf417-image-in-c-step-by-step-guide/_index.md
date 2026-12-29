@@ -34,10 +34,6 @@ title: Micro PDF417 kép létrehozása C#‑ban – lépésről‑lépésre útm
 url: /hu/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Micro PDF417 kép létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha **micro PDF417 képet kell létrehoznod** egy .NET alkalmazásban, ez a tutorial megmutatja, hogyan teheted ezt néhány C# sorral. Meg fogod látni a pontos kódot a PDF417 vonalkód C#‑ban történő generálásához, valamint azt, hogyan állítható be a méret, az oszlopszám és a fájlformátum.
@@ -217,8 +213,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Vonalkód kép létrehozása C#‑ban – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

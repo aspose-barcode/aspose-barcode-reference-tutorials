@@ -9,10 +9,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie kodu kreskowego 1D – Obsługa wyjątków z Aspose.BarCode for .NET
 
 Kody kreskowe są cichymi siłaczami handlu detalicznego, logistyki i wielu innych branż. Gdy **generujesz obrazy kodów kreskowych 1D** z aplikacji .NET, chcesz, aby proces był niezawodny, szczególnie gdy użytkownicy podają nieoczekiwane dane. Ten samouczek pokazuje krok po kroku, jak używać Aspose.BarCode for .NET do generowania obrazów kodów kreskowych 1D, jednocześnie elegancko obsługując błędy — aby Twoja aplikacja była odporna w projektach Visual Studio.
@@ -135,10 +131,3 @@ Jeśli masz pytania lub potrzebujesz pomocy, możesz odwiedzić forum wsparcia A
 **Ostatnia aktualizacja:** 2026-02-22  
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

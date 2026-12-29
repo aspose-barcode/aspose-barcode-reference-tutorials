@@ -65,10 +65,6 @@ title: Créer des métadonnées de code-barres PDF417 en C# – Guide complet é
 url: /fr/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des métadonnées de code‑barres PDF417 en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer des métadonnées de code‑barres PDF417** en C# sans savoir quelles propriétés ajuster ? Vous n'êtes pas seul — les développeurs se heurtent souvent à un mur lorsque la spécification exige des identifiants de fichier, le nombre de segments ou des horodatages personnalisés.  
@@ -290,11 +286,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui prolongent les
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

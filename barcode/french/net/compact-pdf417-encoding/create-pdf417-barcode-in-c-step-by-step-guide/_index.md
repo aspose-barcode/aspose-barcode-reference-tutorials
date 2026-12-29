@@ -54,10 +54,6 @@ title: Créer un code-barres PDF417 en C# – guide étape par étape
 url: /fr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code‑barres PDF417 en C# – guide étape par étape
 
 Si vous devez **créer un code‑barres PDF417** dans une application .NET, ce guide vous montre exactement comment générer un code‑barres PDF417 et comment enregistrer l’image du code‑barres au format PNG. Vous obtiendrez une image compacte qui fonctionne très bien pour la numérisation mobile, les systèmes de billetterie ou les imprimantes d’étiquettes.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

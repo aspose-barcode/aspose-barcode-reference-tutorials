@@ -33,10 +33,6 @@ title: Πώς να ορίσετε το πλάτος και να δημιουργ
 url: /el/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το πλάτος και να δημιουργήσετε έναν κώδικα Planet σε C#
 
 Αν χρειάζεστε **how to set width** για έναν κώδικα Planet, αυτός ο οδηγός δείχνει τη πλήρη διαδικασία. Θα δείτε επίσης **how to make empty** γραμμές, **how to fill bars**, και τα ακριβή βήματα για **generate Planet barcode** με το Aspose.BarCode για .NET.
@@ -183,8 +179,3 @@ Both barcodes generated successfully.
 - [Δημιουργία εικόνας κώδικα Planet σε C# – Πώς να δημιουργήσετε ταχυδρομικό κώδικα](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Πώς να δημιουργήσετε κώδικα Code128 με κενές γραμμές σε Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Πώς να δημιουργήσετε εικόνα κώδικα σε Java με το Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

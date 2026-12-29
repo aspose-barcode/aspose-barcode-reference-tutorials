@@ -31,10 +31,6 @@ title: RM4SCC बारकोड C# बनाएं और बारकोड �
 url: /hi/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RM4SCC बारकोड C# बनाएं और बारकोड ऊँचाई सेट करें
 
 Aspose.BarCode लाइब्रेरी का उपयोग करके RM4SCC बारकोड C# जल्दी बनाएं। यह ट्यूटोरियल **बारकोड ऊँचाई कैसे सेट करें** और अन्य दृश्य गुणों को अनुकूलित करने का तरीका दिखाता है ताकि बारकोड आपके लेआउट में बिल्कुल फिट हो।
@@ -143,8 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 निम्नलिखित कोड को `Program.cs` में कॉपी करें। प्रोजेक्ट को बिल्ड और रन करें; तीन PNG फ़ाइलें `GeneratedBarcodes` फ़ोल्डर में दिखाई देंगी।
 
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -152,8 +146,3 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 - [कोड128 बारकोड जावा कैसे बनाएं और बार ऊँचाई सेट करें](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [कोड 16K के लिए .NET में बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode का उपयोग करके](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET के साथ अजटेक बारकोड कैसे बनाएं](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

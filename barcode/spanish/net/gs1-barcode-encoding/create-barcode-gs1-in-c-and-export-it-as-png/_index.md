@@ -37,10 +37,6 @@ title: Crear código de barras GS1 en C# y exportarlo como PNG
 url: /es/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras GS1 en C# y exportarlo como PNG
 
 Si necesitas **crear código de barras GS1** en una aplicación .NET, esta guía te muestra exactamente cómo hacerlo. Verás una solución concisa que genera una imagen PNG de código de barras y exporta la imagen del código de barras al disco, todo con la clase `BarcodeGenerator` de Aspose.BarCode .
@@ -193,8 +189,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear imágenes de código de barras GS1 en C# – Cómo generar código de barras C# rápidamente](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Crear PNG de código de barras en C# – guía paso a paso](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Crear imagen de código de barras en C# – guía completa de programación](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

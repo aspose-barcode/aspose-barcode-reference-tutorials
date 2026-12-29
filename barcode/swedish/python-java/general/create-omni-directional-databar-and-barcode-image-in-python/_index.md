@@ -32,10 +32,6 @@ title: Skapa en omnidirektionell databar- och streckkodbild i Python
 url: /sv/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa omnidirektionell databar och streckkodbild i Python
 
 Om du behöver **skapa omnidirektionell databar** i ett Python‑projekt, visar den här guiden hur du gör det och även hur du **skapar streckkodbild i Python** med Aspose.BarCode‑biblioteket. Du får ett färdigt skript som genererar två PNG‑filer med olika bildförhållanden.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera streckkodbild – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Skapa DotCode streckkodbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hur man skapar streckkodbild och renderar den i Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Wie man ein Barcode‑PNG mit einem benutzerdefinierten Seitenverhältnis
 url: /de/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode-PNG mit einem benutzerdefinierten Seitenverhältnis in C# erstellt
 
 Wenn Sie in C# **Barcode-PNG erstellen** müssen, zeigt Ihnen dieser Leitfaden, **wie Sie das Seitenverhältnis** 15 für einen gestapelten DataBar omnidirektionalen Barcode festlegen. Wir gehen jede API‑Aufruf durch, erklären, warum das Seitenverhältnis wichtig ist, und geben Ihnen ein vollständiges, ausführbares Beispiel, das Sie in jedes .NET‑Projekt einbinden können.
@@ -178,8 +174,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Databar-PNG‑Bilder mit C# und Aspose.Barcode erstellt](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Wie man gestapelte Databar‑Barcodes in C# mit Aspose.Barcode erstellt](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Databar‑gestapeltes omnidirektionales Seitenverhältnis in .NET anpassen](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

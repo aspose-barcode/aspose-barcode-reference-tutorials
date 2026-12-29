@@ -34,10 +34,6 @@ title: 'Aspose जनरेट QR: Python में ECI के साथ मि�
 url: /hi/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR: ECI के साथ Python में मिश्रित‑भाषा QR कोड बनाएं
 
 यदि आपको **aspose generate qr** छवियों की आवश्यकता है जो एक से अधिक भाषा शामिल करती हैं, तो यह गाइड आपको दिखाएगा कि इसे Python की कुछ ही पंक्तियों में कैसे किया जाए। आप सीखेंगे कि ECI (Extended Channel Identifier) सेगमेंट कैसे जोड़ें, साधारण और एन्कोडेड टेक्स्ट को कैसे मिलाएँ, और अंत में स्ट्रिंग से QR बारकोड कैसे उत्पन्न करें जो अंग्रेज़ी और रूसी दोनों अक्षर दिखाए।
@@ -200,8 +196,3 @@ print(f"QR code saved to {output_file}")
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [use extcodetextbuilder aspose: Generate QR Codes with Mixed ECI Text](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

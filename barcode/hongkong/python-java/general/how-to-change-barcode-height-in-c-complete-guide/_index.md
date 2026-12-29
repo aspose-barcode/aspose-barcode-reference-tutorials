@@ -46,10 +46,6 @@ title: 如何在 C# 中更改條碼高度 – 完整指南
 url: /zh-hant/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中更改條碼高度 – 完整指南
 
 在需要條碼符合特定標籤或包裝設計時，如何在 C# 中更改條碼高度是一個常見的難題。在本教學中，我們將示範如何產生條碼、調整條碼高度，並將其儲存為 PNG 圖片——全部使用 **barcode generator C#** 函式庫。
@@ -226,8 +222,3 @@ namespace BarcodeHeightDemo
 - [如何變更邊框 – ITF-14 條碼邊框類型產生](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [如何產生條碼 – 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

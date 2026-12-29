@@ -35,10 +35,6 @@ title: C# में प्लैनेट बारकोड बनाएं –
 url: /hi/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Planet Barcode बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **planet barcode बनाना** पड़ा लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? इस ट्यूटोरियल में आप देखेंगे कि Aspose.Barcode लाइब्रेरी का उपयोग करके **planet barcode कैसे जेनरेट करें**, डिफ़ॉल्ट और कस्टम ऊँचाई विकल्पों के साथ।
@@ -207,8 +203,3 @@ static void VerifyBarcodes()
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode के साथ Compact PDF417 बारकोड कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

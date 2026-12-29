@@ -49,10 +49,6 @@ url: /el/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εικόνας barcode σε ροές στη Java με Aspose.BarCode
 
 Σε αυτό το tutorial θα μάθετε **πώς να δημιουργήσετε barcode java** και να αποθηκεύσετε την παραγόμενη εικόνα απευθείας σε ροή μνήμης. Η αποθήκευση σε ροή αποφεύγει προσωρινά αρχεία, μειώνει το κόστος I/O και διευκολύνει την ενσωμάτωση του barcode σε HTTP απαντήσεις, PDFs ή βάσεις δεδομένων. Το Aspose.BarCode για Java υποστηρίζει πάνω από 30 συμβολισμούς barcode και μπορεί να αποδώσει εικόνες έως 10 000 × 10 000 pixel, παρέχοντας την απόδοση και την ποιότητα που απαιτούνται για σενάρια υψηλού όγκου σε επιχειρήσεις.
@@ -173,11 +169,3 @@ generator.save(outStream, BarCodeImageFormat.JPEG);
 - [Java Generate Barcode Image and Save to Database](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Saving Barcode Images Different Formats](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to Generate Barcode Java and Print Barcode with Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

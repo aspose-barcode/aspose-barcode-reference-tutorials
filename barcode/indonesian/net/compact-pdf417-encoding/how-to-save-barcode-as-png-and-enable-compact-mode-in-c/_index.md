@@ -59,10 +59,6 @@ title: Cara menyimpan barcode sebagai PNG dan mengaktifkan mode kompak di C#
 url: /id/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan barcode sebagai PNG dan mengaktifkan mode kompak di C#
 
 Jika Anda perlu **cara menyimpan barcode** dalam format yang dapat digunakan di web atau cetakan, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar **cara mengaktifkan mode kompak**, **menyesuaikan kolom**, dan **menghasilkan barcode PDF417** dengan pustaka Aspose.BarCode untuk .NET.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara menyimpan barcode dan menghasilkan PDF417 dengan Aspose di C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Cara membuat barcode PDF417 di C# dengan mode kompak](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Cara membuat barcode PDF417 dan menyimpannya sebagai PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

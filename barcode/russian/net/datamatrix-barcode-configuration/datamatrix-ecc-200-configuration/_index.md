@@ -69,10 +69,6 @@ url: /ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код DataMatrix (ECC 200) с помощью Aspose.BarCode для .NET
 
 ## Введение
@@ -190,15 +186,8 @@ A: Абсолютно — разместите код генерации вну�
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как сгенерировать штрих‑коды DataMatrix ECC 000-140 с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Как считывать штрих‑коды DataMatrix с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Создать PNG‑штрих‑код — соотношение сторон DataMatrix — Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

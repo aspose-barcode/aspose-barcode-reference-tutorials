@@ -13,10 +13,6 @@ keywords:
 - create barcode image java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate Barcode in Java: Creating and Setting Size for Whole Picture
 
 In modern Java applications, **how to generate barcode java** is a frequent requirement—whether you need to tag products, track shipments, or embed data in a printable document. Aspose.BarCode for Java makes this task straightforward, offering a fluent API to **create barcode image java** and control every visual aspect. In this tutorial we’ll walk through a complete, end‑to‑end example that generates a PDF‑417 barcode, removes any surrounding padding, and saves the result as a PNG file.
@@ -174,10 +170,3 @@ A: Load the PNG with the `Image` class from Aspose.PDF and add it to a page; the
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

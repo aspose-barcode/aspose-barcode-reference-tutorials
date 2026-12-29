@@ -66,10 +66,6 @@ url: /nl/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DotCode genereren met Aspose.BarCode voor .NET
 
 ## Introductie
@@ -190,11 +186,3 @@ A5: Ja, je kunt een gratis proefversie downloaden op de [Aspose.BarCode free tri
 - [Hoe DotCode barcodes genereren – Configuratiegids](/barcode/net/dotcode-barcode-configuration/)
 - [DotCode barcode .NET (Auto-modus) maken met Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Hoe DataMatrix barcodes lezen met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: C#에서 바코드 생성 방법 – 완전한 프로그래밍 가이드
 url: /ko/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성하기 – 완전 프로그래밍 가이드
 
 암호 같은 라이브러리와 씨름하지 않고 C#에서 **바코드 생성 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 작은 재고 태그가 필요하든 세련된 티켓 QR이 필요하든, 프로그래밍으로 바코드를 만드는 것은 실제로 시간을 절약할 수 있습니다. 이 튜토리얼에서는 모든 단계를 살펴볼 것입니다—**크기 설정 방법**, 레이아웃 조정, 그리고 마지막으로 **PNG용 바코드 생성기** 이미지를 내보내는 방법.
@@ -276,8 +272,3 @@ class BatchGenerator
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [바코드 생성 방법 – Aspose.BarCode를 사용한 Code 39 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

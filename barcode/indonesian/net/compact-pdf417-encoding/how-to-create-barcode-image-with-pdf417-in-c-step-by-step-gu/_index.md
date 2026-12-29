@@ -52,10 +52,6 @@ title: Cara membuat gambar barcode dengan PDF417 di C# – panduan langkah demi 
 url: /id/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode dengan PDF417 di C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **membuat gambar barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat **cara menghasilkan barcode PDF417** dengan tata letak khusus dan menyimpannya sebagai file PNG. Anda akan melihat kode lengkap yang dapat dijalankan, memahami mengapa setiap pengaturan penting, dan mempelajari jebakan umum sehingga barcode Anda berfungsi dengan andal di produksi.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Cara membuat barcode micro pdf417 dan menghasilkan PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

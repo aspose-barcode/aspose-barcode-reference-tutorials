@@ -47,10 +47,6 @@ title: Hogyan készítsünk databar stacked vonalkódot C#-ban az Aspose.Barcode
 url: /hu/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre databar stacked vonalkódot C#-ban az Aspose.Barcode használatával
 
 Ha .NET alkalmazásban **databar stacked barcode létrehozása** szükséges, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Pontosan megmutatja, hogyan állíthatod be az oszlopok számát, módosíthatod a sorokat, és mentheted az eredményt PNG fájlként – mindezt az Aspose.Barcode for .NET könyvtárral.
@@ -243,8 +239,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Barcode Generator C# – DataBar Expanded Stacked képek létrehozása](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Aspose.BarCode Databar vonalkód generálása .NET API-val – sor és oszlop konfiguráció](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

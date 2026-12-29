@@ -52,10 +52,6 @@ url: /hu/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codablock F sorok és oszlopok konfigurálása az Aspose.BarCode .NET-hez
 
 Ebben a lépésről‑lépésre útmutatóban **create barcode image c#**-t hozunk létre a Codablock F sorok és oszlopok konfigurálásával az Aspose.BarCode for .NET segítségével. A Codablock F egy nagy sűrűségű 2D vonalkód, amely széles körben használatos **generate shipping label barcode** alkalmazásokban, például csomagkövetés, raktárkészlet és szállítmányi dokumentáció esetén. Végigvezetünk minden példán, elmagyarázzuk, miért fontos az egyes beállítás, és megmutatjuk, hogyan illesztheted a vonalkód méretét a címke specifikációihoz.
@@ -193,14 +189,8 @@ A: A hivatalos dokumentáció további mintákat és fejlett forgatókönyveket 
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan testre szabjuk a vonalkódot – Codablock F képarány testreszabása az Aspose.BarCode for .NET használatával](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Átfogó oktatóanyagok és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

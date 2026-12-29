@@ -56,10 +56,6 @@ title: Cara membuat gambar barcode dengan Aspose.Barcode di C#
 url: /id/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode dengan Aspose.Barcode di C#
 
 Jika Anda perlu **membuat gambar barcode** dalam aplikasi .NET, Aspose.Barcode membuatnya menjadi mudah. Tutorial ini menunjukkan cara **menghasilkan barcode PNG**, menyesuaikan dimensi barcode, dan **menyimpan barcode** dengan benar ke disk.
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Menghasilkan Gambar Barcode dengan Kustomisasi Ruang Tambahan menggunakan Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

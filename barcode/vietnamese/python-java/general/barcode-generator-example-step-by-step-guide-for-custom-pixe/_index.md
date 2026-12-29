@@ -77,10 +77,6 @@ title: Ví dụ trình tạo mã vạch – hướng dẫn từng bước cho k�
 url: /vi/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode generator example – hướng dẫn từng bước cho kích thước pixel tùy chỉnh
 
 Nếu bạn cần một **barcode generator example** cho phép kiểm soát từng pixel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách đặt độ rộng module, xác định chiều cao thanh cố định, và tạo cả mã vạch Planet và RM4SCC với kích thước dự đoán được.
@@ -285,8 +281,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Cách tạo mã vạch trong Java: Tạo và đặt kích thước cho toàn bộ hình ảnh](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Cách tạo mã vạch code128 trong Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

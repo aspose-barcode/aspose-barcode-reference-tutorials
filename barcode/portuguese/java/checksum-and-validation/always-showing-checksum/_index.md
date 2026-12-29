@@ -34,10 +34,6 @@ url: /pt/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar checksum de código de barras Java com Aspose.BarCode
 
 ## Introdução
@@ -151,15 +147,8 @@ A: Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/
 **Testado com:** Aspose.BarCode for Java latest version  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar código de barras code128 Java com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Como criar imagem de código de barras codabar com checksum em Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Como criar documento PDF Java com um código de barras usando Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

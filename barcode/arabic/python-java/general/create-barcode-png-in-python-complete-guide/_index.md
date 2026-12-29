@@ -34,10 +34,6 @@ title: إنشاء باركود PNG في بايثون – دليل شامل
 url: /ar/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة PNG للباركود في بايثون – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء صورة PNG للباركود** لكنك لم تكن متأكدًا من المكتبة أو الإعدادات التي يجب استخدامها؟ لست وحدك. في العديد من أنظمة المخزون أو نقاط البيع، الخطوة الأولى هي تحويل البيانات الخام إلى صورة PNG واضحة يحبها الماسحات الضوئية.  
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء باركود code128 في جافا وتحديد ارتفاع الخط](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [كيفية إنشاء باركود جافا: إنشاء صورة باركود دقيقة](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [إنشاء صورة PNG للباركود – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

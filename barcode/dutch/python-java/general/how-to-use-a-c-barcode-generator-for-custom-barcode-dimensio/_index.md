@@ -35,10 +35,6 @@ title: Hoe een C#-barcodegenerator te gebruiken voor aangepaste barcodeafmetinge
 url: /nl/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een C# barcode generator te gebruiken voor aangepaste barcode‑afmetingen
 
 Als je een **c# barcode generator** nodig hebt die je **change barcode size** on‑the‑fly kan **veranderen**, laat deze gids je precies zien hoe. We zullen een DataBar Expanded Stacked barcode genereren, de breedte en hoogte aanpassen door aangepaste kolommen en rijen in te stellen, en drie voorbeeldafbeeldingen opslaan.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe de barcode‑hoogte te genereren en aan te passen voor One‑Dimensional Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hoe de barcode‑grootte aan te passen – Codablock F aspect‑ratio met Aspose.BarCode voor .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Hoe een Aztec barcode te genereren met aangepaste aspect‑ratio met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

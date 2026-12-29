@@ -14,10 +14,6 @@ url: /hu/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvassa be a vonalkódot PDF-ből Java-ban
 
 ## Bevezetés
@@ -157,10 +153,3 @@ Gratulálunk! Megtanultad, hogyan **olvass be vonalkódot PDF‑ből Java-ban** 
 **Legutóbb frissítve:** 2026-04-08  
 **Tesztelve:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 產生條碼 C# – 建立 DataBar 條碼
 url: /zh-hant/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生條碼 C# – 建立 DataBar 條碼
 
 想要 **generate barcode C#** 而不必翻閱無盡的文件嗎？您來對地方了。在本指南中，我們將一步步說明如何建立 **DataBar 條碼**、調整其尺寸，最後 **匯出條碼影像**——只需幾行 C# 程式碼。
@@ -219,8 +215,3 @@ class Program
 - [產生條碼影像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [產生 DataMatrix 條碼 – Aspose.BarCode 專業指南](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

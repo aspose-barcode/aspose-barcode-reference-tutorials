@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egy-dimenziós Databar 2D komponens konfigurációja
 
 Ebben az útmutatóban **létrehozzuk az Aspose vonalkódgenerátort** egy Egy‑dimenziós Databar 2D komponenshez az Aspose.BarCode .NET könyvtár segítségével. Akár kiskereskedelmi címkéket, készletcímkéket vagy bármilyen olyan alkalmazást fejleszt, amelynek kompakt, nagy sűrűségű adatot kell tárolnia, ez a leírás minden lépést végigvezet – a projekt beállításától a kész PNG képek mentéséig.
@@ -140,10 +136,3 @@ A: Növelje az `XDimension` értékét, és biztosítsa a megfelelő kontrasztot
 **Utoljára frissítve:** 2026-02-28  
 **Tesztelve:** Aspose.BarCode 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

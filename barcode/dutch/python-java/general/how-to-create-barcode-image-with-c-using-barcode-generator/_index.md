@@ -35,10 +35,6 @@ title: Hoe een barcode-afbeelding te maken met C# met behulp van Barcode Generat
 url: /nl/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding maken met C# met Barcode Generator
 
 Als je een **barcode‑afbeelding** moet maken in een .NET‑applicatie, laat deze gids je precies zien hoe. Je ziet een compleet, uitvoerbaar voorbeeld dat de Barcode Generator C#‑bibliotheek gebruikt om een DataBar stacked omnidirectional barcode te genereren, de pixelgrootte in te stellen en de beeldverhouding te wijzigen.
@@ -184,8 +180,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode‑afbeelding te maken en de beeldverhouding aan te passen in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Hoe een barcode met aangepaste grootte te genereren en afbeelding op te slaan in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

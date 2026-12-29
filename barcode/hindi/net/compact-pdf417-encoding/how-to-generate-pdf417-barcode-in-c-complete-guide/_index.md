@@ -36,10 +36,6 @@ title: C# में PDF417 बारकोड कैसे जेनरेट �
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे जेनरेट करें – पूर्ण गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जेनरेट** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि बारकोड का आकार, कॉलम संख्या, और कॉम्पैक्ट मोड कैसे कॉन्फ़िगर करें, फिर परिणाम को उच्च‑गुणवत्ता वाली PNG फ़ाइल के रूप में सहेजें।
@@ -168,8 +164,3 @@ dotnet run
 - [C# में PDF417 बारकोड जेनरेट करें – कॉम्पैक्ट लेआउट के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [Aspose बारकोड उदाहरण: C# में मैक्रो PDF417 जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [C# में बारकोड सहेजना – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

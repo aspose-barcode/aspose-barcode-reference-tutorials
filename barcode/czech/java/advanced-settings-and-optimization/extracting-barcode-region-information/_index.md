@@ -53,10 +53,6 @@ url: /cs/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst čárový kód v Javě a extrahovat oblast z obrázků
 
 V moderních Java aplikacích je **čtení čárového kódu z obrázku** častým požadavkem — ať už vytváříte inventární systémy, validátory vstupenek nebo řešení zaměřená na mobilní zařízení. Aspose.BarCode pro Java usnadňuje tento úkol a umožňuje vám extrahovat přesné informace o oblasti čárového kódu pomocí několika řádků kódu. V tomto tutoriálu projdeme kompletním **příkladem čtečky čárových kódů v Javě**, ukážeme vám, jak **rozpoznat čárový kód na obrázku**, a vysvětlíme, proč je extrahování oblasti čárového kódu důležité pro následné zpracování.
@@ -182,10 +178,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

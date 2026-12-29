@@ -47,10 +47,6 @@ title: Hoe de barcode te schalen in C# met Aspose.BarCode – stap‑voor‑stap
 url: /nl/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode te schalen in C# met Aspose.BarCode – stapsgewijze handleiding
 
 Als je **een barcode verkleinen/vergroten** in een .NET‑applicatie, laat deze tutorial de exacte code zien die je kunt kopiëren‑plakken en vandaag nog kunt uitvoeren. Je leert hoe je **barcode C#** code genereert, de balkhoogte aanpast, en **barcode‑afbeeldingen** exporteert zonder je IDE te verlaten.
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode‑hoogte genereren en aanpassen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hoe een barcode genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hoe DataMatrix‑barcodes genereren met Aspose.BarCode voor .NET – stapsgewijze handleiding](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

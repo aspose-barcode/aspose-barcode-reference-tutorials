@@ -57,10 +57,6 @@ title: Aspose.BarCode का उपयोग करके टेक्स्ट 
 url: /hi/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode का उपयोग करके टेक्स्ट से बारकोड जेनरेट करें – C# गाइड
 
 Aspose.BarCode का उपयोग करके टेक्स्ट से बारकोड जेनरेट करना आश्चर्यजनक रूप से सरल है। इस ट्यूटोरियल में हम **बारकोड कैसे जेनरेट करें** को समझेंगे, कॉलम लेआउट को समायोजित करेंगे, और अंत में **बारकोड इमेज को** PNG फ़ाइल के रूप में **सेव करेंगे**। चाहे आप टिकटिंग सिस्टम, वेयरहाउस लेबल प्रिंटर बना रहे हों, या सिर्फ QR‑स्टाइल कोड्स के साथ प्रयोग कर रहे हों, नीचे दिए गए चरण आपको जल्दी ही वहां पहुंचा देंगे।
@@ -233,8 +229,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ Code 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [बारकोड इमेज जेनरेट करें – Aspose.BarCode के साथ Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

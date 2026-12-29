@@ -48,10 +48,6 @@ title: Maak een planetaire barcode in C# – Complete programmeergids
 url: /nl/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak planetair streepjescode in C# – Complete programmeergids
 
 Heb je ooit **planetair streepjescode** moeten **maken**, maar wist je niet welke eigenschappen je moest aanpassen? Je bent niet de enige; de Planet‑symbologie kan een beetje mysterieus aanvoelen totdat je het in actie ziet. In deze gids zullen we **planet barcode** objecten **genereren**, een **aangepaste streepjescodehoogte** aanpassen, en uiteindelijk **barcode‑afbeeldingsbestanden** **exporteren** die met elke postworkflow werken.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

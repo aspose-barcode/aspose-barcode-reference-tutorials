@@ -32,10 +32,6 @@ title: 如何將條碼儲存為圖像 – 完整 C# 指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存條碼 – 完整 C# 指南
 
 如果您需要在 .NET 應用程式中 **how to save barcode**，本教學將向您展示完整步驟。您將產生 MicroPDF417 條碼，調整其尺寸，選擇欄位數，最後將影像寫入磁碟為 PNG 檔案。完成本指南後，您將了解每個設定的原因，以及如何僅用幾行 C# 產生可投入生產的條碼影像。
@@ -227,10 +223,3 @@ A: 請檢查 X‑dimension 與欄位設定，確保對比度足夠，必要時�
 - [在 C 中建立條碼 PNG 的逐步指南](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [在 C 中產生 Micropdf417 條碼影像指南](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [調整條碼大小的 C 指南：產生 Pdf417 條碼](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

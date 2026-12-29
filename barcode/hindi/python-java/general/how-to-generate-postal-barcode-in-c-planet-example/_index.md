@@ -51,10 +51,6 @@ title: C# में पोस्टल बारकोड कैसे जेन
 url: /hi/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल बारकोड कैसे जेनरेट करें – प्लैनेट उदाहरण
 
 यदि आपको C# में पोस्टल बारकोड जेनरेट करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण समाधान के माध्यम से ले जाता है। आप एक व्यावहारिक प्लैनेट बारकोड उदाहरण देखेंगे जो एक संख्यात्मक स्ट्रिंग को एन्कोड करता है, आपको बारकोड की चौड़ाई सेट करने देता है, और भरे हुए तथा खाली बार दोनों की छवियों को सहेजता है।
@@ -238,8 +234,3 @@ namespace PostalBarcodeDemo
 - [भरे हुए और खाली बार के साथ प्लैनेट बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [C# में प्लैनेट बारकोड की चौड़ाई सेट करें और जेनरेट करें](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C# में पोस्टल बारकोड बनाएं – फुल जेनरेटर उदाहरण](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

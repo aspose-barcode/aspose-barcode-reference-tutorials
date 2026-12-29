@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์รหัสไปรษณีย์ใน C# ด้วยขนาดที่กำหนดเอง
 
 หากคุณต้องการสร้างรหัสบาร์รหัสไปรษณีย์ใน C# คู่มือนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เห็นวิธีควบคุมความสูงของบาร์ ปรับมิติ X ของบาร์โค้ด และเลือกรูปแบบภาพบาร์โค้ดที่เหมาะสม
@@ -231,8 +227,3 @@ class Program
 - [วิธีสร้างและปรับความสูงบาร์โค้ดสำหรับ One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [สร้างภาพบาร์โค้ด – Code 93 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Hogyan generáljunk egy Databar Expanded Stacked vonalkódot C#‑ban
 url: /hu/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk databar expanded stacked vonalkódot C#-ban
 
 Ha C#-ban szeretne **databar expanded stacked** vonalkódot generálni, ez az útmutató megmutatja, hogyan teheti meg. A databar expanded stacked szimbólum ideális nagy mennyiségű adat kompakt formában történő kódolásához, és néhány sor kóddal létrehozhatja a képet. Emellett megtanulja, hogyan **generáljon vonalkód képfájlokat** különböző formátumokban, és hogyan testreszabja a sorokat vagy oszlopokat a szkennelési környezethez.
@@ -297,7 +293,6 @@ namespace DatabarExpandedStackedDemo
 
 **Várható kimenet**
 
-
 ## Mi legyen a következő tanulnivaló?
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -305,8 +300,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Hogyan építsünk fel egy vonalkód generátor példát C#-ban DataBar Expanded Stacked használatával](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

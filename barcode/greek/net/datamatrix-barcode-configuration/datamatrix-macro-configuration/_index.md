@@ -76,10 +76,6 @@ url: /el/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε DataMatrix barcode με μακροχαρακτήρες στο .NET
 
 ## Εισαγωγή
@@ -207,10 +203,3 @@ A: Αν έχετε ερωτήσεις ή χρειάζεστε υποστήριξ
 - [Δημιουργία barcode aspose .net - Διαμόρφωση κειμένου κώδικα DataMatrix](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Διαμόρφωση Structured Append DataMatrix με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

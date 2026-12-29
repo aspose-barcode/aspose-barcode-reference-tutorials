@@ -60,10 +60,6 @@ title: 使用 Python 条码库显示产品名称 – 步骤指南
 url: /zh/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 条形码库显示产品名称 – 步骤指南
 
 是否曾经需要 **显示产品名称**，但不知从何入手？你并不孤单。在许多库存管理项目中，开发者首先会询问 *如何获取版本* 信息，以便记录或在 UI 中展示。本教程将手把手教你如何检索并 **显示产品名称**、**打印版本号**、以及 **显示发布日期**，只需几行 Python 代码。
@@ -222,8 +218,3 @@ Release date: 2024-03-15
 - [如何使用 Java 生成条形码 – 完整配置指南](/barcode/english/java/barcode-configuration/)
 - [如何在 Java 中使用 Aspose.BarCode 添加标题](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [如何使用 Aspose.BarCode 在 Java 中生成条形码图像](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

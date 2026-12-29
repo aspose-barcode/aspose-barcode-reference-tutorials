@@ -59,10 +59,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode
 
 맞춤형 DataMatrix 종횡비를 사용하여 **barcode PNG**를 생성하는 것은 특정 레이아웃 제약에 맞는 **barcode PNG** 파일을 만들어야 할 때 흔히 요구되는 작업입니다. 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 **barcode PNG** 파일을 **생성**하는 정확한 단계들을 안내하고, 종횡비를 조정하고 싶은 이유를 설명하며, 애플리케이션에 맞게 출력물을 미세 조정하는 방법을 보여드립니다.
@@ -176,14 +172,8 @@ Aspose.BarCode for .NET을 사용하면 DataMatrix 바코드의 **aspect ratio**
 **테스트 환경:** Aspose.BarCode 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [DataMatrix 바코드 생성 – Aspose.BarCode 전문가 가이드](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET으로 ASCII에서 DataMatrix 인코딩 마스터](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

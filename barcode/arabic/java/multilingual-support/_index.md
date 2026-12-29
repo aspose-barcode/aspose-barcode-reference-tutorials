@@ -13,10 +13,6 @@ url: /ar/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # باركود PDF417 متعدد اللغات Java
 
 ## مقدمة
@@ -85,10 +81,3 @@ A: نعم، Aspose.BarCode للـ Java يعمل على مشاريع Android Stud
 **آخر تحديث:** 2026-04-23  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

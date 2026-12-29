@@ -34,10 +34,6 @@ title: Tạo mã vạch hành tinh trong C# – hướng dẫn lập trình toà
 url: /vi/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Planet trong C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **tạo mã vạch planet** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Bạn cũng sẽ khám phá **cách đặt kích thước mã vạch** để các thanh hiển thị đúng chiều rộng bạn yêu cầu.
@@ -214,8 +210,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

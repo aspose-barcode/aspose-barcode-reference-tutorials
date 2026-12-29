@@ -65,10 +65,6 @@ title: C# में Aspose.Barcode का उपयोग करके बार
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Barcode का उपयोग करके बारकोड कैसे जेनरेट करें
 
 यदि आपको डेस्कटॉप या वेब एप्लिकेशन के लिए **how to generate barcode** की आवश्यकता है, तो Aspose.Barcode एक सरल API प्रदान करता है। यह ट्यूटोरियल आपको दिखाता है कि कैसे MicroPdf417 बारकोड जेनरेट करें, उसके आयामों को कस्टमाइज़ करें, और परिणाम को PNG फ़ाइल के रूप में सहेजें। आप यह भी देखेंगे कि कैसे **create barcode with Aspose** को IDE छोड़े बिना अन्य फ़ॉर्मेट्स के लिए उपयोग किया जा सकता है।
@@ -248,8 +244,3 @@ MicroPdf417 अधिकतम 1 KB डेटा स्टोर कर सक
 - [Aspose के साथ PDF417 बारकोड कैसे जेनरेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode के साथ C# में बारकोड इमेज कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

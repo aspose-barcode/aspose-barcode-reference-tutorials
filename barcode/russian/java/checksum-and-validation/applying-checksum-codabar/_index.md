@@ -15,10 +15,6 @@ url: /ru/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода Codabar в Java с контрольной суммой
 
 ## Введение
@@ -159,10 +155,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.BarCode for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

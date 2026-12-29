@@ -33,10 +33,6 @@ title: كيفية إنشاء رمز شريطي RM4SCC وتوليد رمز شري
 url: /ar/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي RM4SCC وتوليد رمز شريطي Planet في C#
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي RM4SCC** لتطبيقات البريد، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم أيضًا كيفية **توليد رمز شريطي Planet** بأطوال تلقائية وثابتة، بحيث يعمل نفس الكود مع أي رموز شريطية بريدية.
@@ -219,8 +215,3 @@ class Program
 - [إنشاء رمز شريطي RM4SCC في C# – دليل كامل لتعيين الارتفاع](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [مولد الرموز الشريطية C# – إنشاء مثال رمز شريطي Planet وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [توليد رمز شريطي بريدي في C# – دليل كامل مع رمز شريطي Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

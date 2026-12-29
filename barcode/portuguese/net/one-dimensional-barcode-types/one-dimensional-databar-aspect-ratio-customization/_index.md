@@ -11,10 +11,6 @@ url: /pt/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar a proporção de aspecto do databar stacked omnidirectional no .NET
 
 No mundo da codificação de barras, precisão e personalização são essenciais para alcançar os resultados desejados. Neste tutorial você aprenderá a **personalizar a proporção de aspecto do databar stacked omnidirectional** usando Aspose.BarCode para .NET. Vamos dividir o processo em etapas pequenas, explicar por que cada configuração é importante e mostrar exatamente como gerar as imagens finais. Então, vamos começar!
@@ -142,10 +138,3 @@ Para aprofundar, consulte a **[documentação completa](https://reference.aspose
 **Última atualização:** 2026-02-25  
 **Testado com:** Aspose.BarCode 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

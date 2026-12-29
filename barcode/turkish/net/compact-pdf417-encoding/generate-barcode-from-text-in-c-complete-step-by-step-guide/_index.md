@@ -35,10 +35,6 @@ title: C# ile barcode oluşturma – eksiksiz adım adım rehber
 url: /tr/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode c# oluşturma – adım adım tam kılavuz
 
 Eğer bir .NET uygulamasında **barcode c# oluşturmanız** gerekiyorsa, bu kılavuz sizi tüm süreç boyunca yönlendirecek. Bir barkod nasıl oluşturulur, özel karakterler nasıl yönetilir ve kutudan çıkar çıkmaz çalışan bir PDF417 barkod C# uygulamasının nasıl yapılacağını göreceksiniz.
@@ -292,10 +288,3 @@ C: Evet. `BarcodeGenerator.Image` özelliğini kullanarak bir logo görüntüsü
 - [Aspose Barcode ile Adım Adım PDF417 Barkod Oluşturma Rehberi](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Rehber](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET ile PNG Barkod Oluşturma: Tek Boyutlu Dolu Çubuklar](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

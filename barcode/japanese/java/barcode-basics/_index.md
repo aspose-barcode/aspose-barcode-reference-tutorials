@@ -64,10 +64,6 @@ url: /ja/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでバーコードを生成しPDFに追加する方法
 
 ## はじめに
@@ -195,10 +191,3 @@ Aspose.BarCode for Java を使用して Java アプリケーションにバー�
 - [Aspose.BarCode を使用した Java での PDF からのバーコード読み取り方法](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Aspose.BarCode を使用した Java でのバーコード生成 – シンボロジーの指定](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Javaでバーコードを生成する方法：全体画像のサイズ作成と設定](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

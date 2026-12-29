@@ -76,10 +76,6 @@ title: Đọc mã vạch từ hình ảnh – Ví dụ trình đọc mã vạch 
 url: /vi/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc mã vạch từ hình ảnh – ví dụ đọc mã vạch C#
 
 Bạn cần **đọc mã vạch từ hình ảnh** trong một ứng dụng C#? Bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua một *c# barcode reader example* hoàn chỉnh sử dụng thư viện Aspose.BarCode for .NET để giải mã một mã vạch Macro PDF417 và lấy ra mọi thông tin mở rộng mà tiêu chuẩn cung cấp.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

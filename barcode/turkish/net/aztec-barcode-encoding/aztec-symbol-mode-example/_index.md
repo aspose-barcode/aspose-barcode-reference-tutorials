@@ -38,10 +38,6 @@ url: /tr/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Sembol Modunu Aspose.BarCode for .NET ile Ustalıkla Kullanma
 
 Eğer **create aztec barcode .net** hızlı ve güvenilir bir şekilde oluşturmak istiyorsanız, Aspose.BarCode for .NET .NET Framework, .NET Core ve .NET 5/6+ üzerinde çalışan tam özellikli bir API sunar. Bu öğreticide dört Aztec Sembol Modunu—Auto, FullRange, Compact ve Rune—inceleyecek, bunlar arasında nasıl geçiş yapacağınızı ve sonucu bir görüntü olarak nasıl kaydedeceğinizi göstereceğiz. Sonunda, birkaç satır kodla herhangi bir .NET uygulamasına Aztec barkodları ekleyebileceksiniz.
@@ -172,15 +168,8 @@ Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyaç duyarsanız, Aspose
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.BarCode for .NET ile Aztec Kod Metni Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [barcode generator .net kullanarak Aztec Bayt Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,10 +11,6 @@ url: /es/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar la relación de aspecto omnidireccional apilada de databar en .NET
 
 En el mundo de la codificación de barras, la precisión y la personalización son clave para lograr los resultados deseados. En este tutorial aprenderá a **personalizar la relación de aspecto omnidireccional apilada de databar** usando Aspose.BarCode para .NET. Desglosaremos el proceso en pasos pequeños, explicaremos por qué cada configuración es importante y le mostraremos exactamente cómo generar las imágenes finales. ¡Así que, vamos a sumergirnos!
@@ -142,10 +138,3 @@ Para profundizar, consulte la **[documentación](https://reference.aspose.com/ba
 **Última actualización:** 2026-02-25  
 **Probado con:** Aspose.BarCode 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'Hướng dẫn tạo mã vạch: bắt mã không hợp lệ trong C#'
 url: /vi/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo mã vạch – bắt các mã không hợp lệ trong C#
 
 Nếu bạn đang tìm kiếm một **barcode generator tutorial** không chỉ tạo hình ảnh mã vạch mà còn bảo vệ ứng dụng của mình khỏi dữ liệu đầu vào không hợp lệ, bạn đã đến đúng nơi. Hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình: cài đặt thư viện, cấu hình kiểm tra, tạo hình ảnh, và xử lý ngoại lệ khi văn bản mã không hợp lệ.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch với tùy chỉnh khoảng trống bổ sung bằng Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

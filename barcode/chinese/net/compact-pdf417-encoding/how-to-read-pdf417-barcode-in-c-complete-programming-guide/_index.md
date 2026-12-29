@@ -56,10 +56,6 @@ title: 如何在 C# 中读取 PDF417 条码 – 完整编程指南
 url: /zh/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中读取 PDF417 条码 – 完整编程指南
 
 如果您需要**如何读取 pdf417 条码**，本指南将向您展示具体步骤。使用 Aspose.BarCode for .NET，您可以通过一次方法调用解码 PDF417 条码，且本指南会逐行讲解所有必需的代码。
@@ -238,8 +234,3 @@ using (BarCodeReader reader = new BarCodeReader(imagePath, DecodeType.AllSupport
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [How to read PDF417 barcode in C# – full barcode reader guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

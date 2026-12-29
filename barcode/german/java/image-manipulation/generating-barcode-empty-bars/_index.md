@@ -15,10 +15,6 @@ url: /de/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie einen Code128-Barcode mit leeren Balken in Java
 
 ## Einführung
@@ -145,10 +141,3 @@ A: Ja – instanziieren Sie innerhalb Ihrer Schleife einen neuen `BarcodeGenerat
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

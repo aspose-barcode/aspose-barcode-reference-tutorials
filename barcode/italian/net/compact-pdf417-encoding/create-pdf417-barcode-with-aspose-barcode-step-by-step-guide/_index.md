@@ -31,10 +31,6 @@ title: Crea codice a barre PDF417 con Aspose.BarCode – guida passo passo
 url: /it/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea codice a barre PDF417 con Aspose.BarCode – guida passo‑passo
 
 Se hai bisogno di **creare un codice a barre PDF417** in un'applicazione .NET, questa guida ti mostra come generare un codice a barre PDF417 con Aspose.BarCode. Vedrai un esempio completo, pronto per l'esecuzione, comprenderai perché ogni impostazione è importante e imparerai come adattare il codice a diversi scenari.
@@ -221,8 +217,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come generare un codice a barre PDF417 – Codifica PDF417 compatta](/barcode/english/net/compact-pdf417-encoding/)
 - [Come leggere un codice a barre da PDF in Java usando Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Hogyan mentse el a vonalkódot és generáljon PDF417-et az Aspose haszn�
 url: /hu/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot és generáljon PDF417-et az Aspose-szal C#-ban
 
 A Aspose.BarCode C#-ban történő használatával a vonalkód mentése gyakori igény, amikor adatot kell beágyazni egy képfájlba. Ez az útmutató végigvezet a PDF417 vonalkód macro‑metadata-val történő generálásának teljes folyamatán, és a végeredmény PNG képként való mentésén. A végére megtanulja, hogyan **generáljon PDF417-et**, hogyan **állítsa be a PDF417** opciókat, és ami a legfontosabb, hogyan **mentse el a vonalkód** fájlokat programozottan.
@@ -192,8 +188,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljon PDF417 vonalkódot az Aspose-szal – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hogyan generáljon PDF417 vonalkód képet C#-ban az Aspose-szal](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hogyan generáljon vonalkódot C#-ban az Aspose.BarCode-dal és adjon hozzá metaadatokat](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 建立條碼圖片
 url: /zh-hant/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 建立條碼影像
 
 如果您需要在 .NET 應用程式中 **建立條碼影像**，本指南將提供完整、可直接執行的解決方案。您將會看到如何 **產生條碼**、調整欄位數、變更列數，並將結果儲存為 PNG 檔案——全部使用 Aspose.BarCode 的 C# 函式庫。
@@ -221,8 +217,3 @@ Barcode image creation complete.
 - [如何使用 C# BarcodeGenerator 設定條碼欄位與列](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [如何產生條碼、設定自訂大小並在 C# 中儲存影像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [如何在 C# 中使用 Aspose.Barcode 建立條碼影像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

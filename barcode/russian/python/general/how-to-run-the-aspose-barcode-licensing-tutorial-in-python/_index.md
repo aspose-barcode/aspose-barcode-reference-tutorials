@@ -37,10 +37,6 @@ title: Как запустить учебник по лицензировани�
 url: /ru/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запустить учебник по лицензированию aspose.barcode в Python
 
 Если вы ищете **учебник по лицензированию aspose.barcode**, вы попали по адресу. Это руководство проведёт вас через загрузку и применение файла лицензии Aspose.BarCode, чтобы вы могли генерировать штрихкоды без ограничений оценки.
@@ -188,8 +184,3 @@ license_stream.close()
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: วิธีสร้างภาพบาร์โค้ดไปรษ�
 url: /th/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างบาร์โค้ดไปรษณีย์** ในโครงการ .NET คู่มือนี้จะแสดงวิธีแก้ปัญหาที่พร้อมใช้งานและทำงานได้ทันที คุณจะได้เห็นวิธีสร้างบาร์โค้ด Planet และ RM4SCC การสลับระหว่างบาร์ที่เต็มและบาร์ที่ว่างเปล่า และการบันทึกผลลัพธ์เป็นไฟล์ PNG — ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด C#  
@@ -249,8 +245,3 @@ class PostalBarcodeDemo
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

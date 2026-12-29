@@ -79,10 +79,6 @@ url: /pl/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy DotCode .NET – Structured Append z Aspose
 
 ## Wprowadzenie
@@ -245,11 +241,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [Utwórz kod kreskowy DotCode .NET (Tryb automatyczny) z Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Tryb kodowania DotCode (Bajty) z Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [Jak utworzyć rozszerzony kod tekstowy dotcode z Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

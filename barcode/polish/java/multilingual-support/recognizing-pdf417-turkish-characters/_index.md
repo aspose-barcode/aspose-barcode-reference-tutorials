@@ -15,10 +15,6 @@ url: /pl/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać kody kreskowe PDF417 z tureckimi znakami w Javie
 
 ## Wprowadzenie
@@ -123,10 +119,3 @@ Dzięki Aspose.BarCode for Java, **jak odczytać PDF417** kody kreskowe zawieraj
 **Ostatnia aktualizacja:** 2026-04-23  
 **Testowano z:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

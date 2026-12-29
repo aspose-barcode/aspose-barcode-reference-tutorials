@@ -14,10 +14,6 @@ url: /vi/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Mã Vạch Theo Thứ Tự Cụ Thể Bằng Java
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ Truy cập diễn đàn hỗ trợ [tại đây](https://forum.aspose.com/c/barc
 **Cập nhật lần cuối:** 2026-04-08  
 **Kiểm tra với:** Aspose.BarCode 24.10 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

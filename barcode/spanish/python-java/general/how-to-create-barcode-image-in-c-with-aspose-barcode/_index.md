@@ -34,10 +34,6 @@ title: Cómo crear una imagen de código de barras en C# con Aspose.BarCode
 url: /es/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen de código de barras en C# con Aspose.BarCode
 
 Si necesitas **crear una imagen de código de barras** en una aplicación .NET, esta guía te muestra una solución completa, lista‑para‑ejecutar. Verás cómo **generar un código de barras**, ajustar su número de columnas, cambiar el número de filas y guardar los resultados como archivos PNG, todo con la biblioteca Aspose.BarCode para C#.
@@ -226,8 +222,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer columnas y filas de código de barras con C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Cómo generar un código de barras con tamaño personalizado y guardar la imagen en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Cómo crear una imagen de código de barras con Aspose.Barcode en C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

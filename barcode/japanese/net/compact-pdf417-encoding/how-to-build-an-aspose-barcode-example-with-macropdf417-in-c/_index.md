@@ -33,10 +33,6 @@ title: C#でMacroPdf417を使用したAsposeバーコードのサンプルを作
 url: /ja/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で MacroPdf417 を使用した Aspose バーコード例の作成方法
 
 MacroPdf417 バーコードを作成し、埋め込まれたメタデータを読み取る **aspose barcode example** が必要な場合、このガイドでは完全なワークフローを示します。ジェネレータの設定方法、ファイルレベルの情報の埋め込み、画像の保存、そして `BarCodeReader` で同じデータをデコードする手順が分かります。
@@ -218,8 +214,3 @@ Step 2 で設定した値と一致すれば、**aspose barcode example** は�
 これで、MacroPdf417 バーコードを作成し、豊富な **barcode metadata** を埋め込み、画像を保存し、`BarCodeReader` でデータを読み戻す完全な **aspose barcode example** が完成しました。上記の手順に従えば、異なるファイル ID、タイムスタンプ、あるいは Aspose がサポートする他のバーコードタイプにもコードを簡単に適応できます。
 
 追加のメタデータフィールドを試したり、画像形式を変更したり、ジェネレータを大規模アプリケーションに統合したりしてみてください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

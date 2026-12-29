@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 GS1 MicroPDF417 创建条形码图像
 url: /zh/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 GS1 MicroPDF417 创建条形码图像
 
 如果您需要在 C# 中 **创建条形码图像**，本指南为您提供一个完整、可直接运行的解决方案。您将了解 **如何生成符合 GS1 标准的条形码** 数据，配置生成器，并导出高质量的 PNG 文件。
@@ -217,8 +213,3 @@ namespace BarcodeDemo
 - [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [如何在 C# 中使用 Aspose.BarCode 创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [如何在 C# 中创建 PDF417 条形码图像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Πώς να δημιουργήσετε έναν οδηγό δημιουρ
 url: /el/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα tutorial γεννήτριας barcode σε C# που δημιουργεί συμπαγείς PDF417 barcode
 
 Αν ψάχνετε για ένα **tutorial δημιουργίας barcode** που σας οδηγεί βήμα‑βήμα σε κάθε γραμμή κώδικα, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός σας δείχνει πώς να **generate PDF417 barcode** εικόνες, **δημιουργία συμπαγούς barcode** αρχεία, και παρουσιάζει τις βέλτιστες πρακτικές για σενάρια **c# generate pdf417**.
@@ -236,8 +232,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [Πώς να αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcode](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Πώς να δημιουργήσετε PDF417 barcode σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Δημιουργία PDF417 barcode με συμπαγείς ρυθμίσεις σε C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

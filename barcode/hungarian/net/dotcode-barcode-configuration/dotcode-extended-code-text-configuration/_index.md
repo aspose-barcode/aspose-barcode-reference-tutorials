@@ -50,10 +50,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre 2d mátrix vonalkódot az Aspose.BarCode for .NET segítségével
 
 ## Bevezetés
@@ -225,11 +221,3 @@ Ha további útmutatásra van szüksége vagy kérdései vannak, ne habozzon fel
 - [DotCode vonalkód létrehozása .NET (Auto mód) az Aspose.BarCode segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
 - [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET segítségével](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

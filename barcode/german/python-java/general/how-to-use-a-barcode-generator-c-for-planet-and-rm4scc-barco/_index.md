@@ -56,10 +56,6 @@ title: Wie man einen Barcode‑Generator in C# für Planet‑ und RM4SCC‑Barco
 url: /de/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Barcode‑Generator C# für Planet‑ und RM4SCC‑Barcodes verwendet
 
 Wenn Sie einen **barcode generator C#** benötigen, der Planet‑Barcode‑Bilder erzeugt und die genaue Balkenhöhe steuern lässt, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen sowohl automatische Größenanpassung als auch Techniken mit fester Höhe sowie die Begründung für jede Einstellung.
@@ -232,17 +228,10 @@ Als Nächstes können Sie weitere Funktionen von Aspose.BarCode erkunden, z. B
 
 Experimentieren Sie mit verschiedenen X‑Dimensionen, Farben und Ausgabeformaten, um den **barcode generator C#** exakt an die Anforderungen Ihres Projekts anzupassen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

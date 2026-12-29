@@ -57,10 +57,6 @@ url: /zh/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 定制 Code 16K 条形码纵横比
 
 创建条形码的编程过程可能让人望而生畏，但只要使用合适的 **barcode generator tutorial c#**，您就能在几分钟内上手并运行。本指南将教您如何 **create custom barcode .net** 解决方案，生成具有任意纵横比的 Code 16K 条形码。无论您是构建桌面库存系统还是基于 Web 的标签解决方案，下面的步骤都能让您全面控制宽高比例，确保扫描可靠且外观专业。
@@ -183,9 +179,3 @@ A5：是的，您可以从 [here](https://releases.aspose.com/) 下载功能完�
 - [如何使用 .NET 定制条形码 – Code 16K 编码](/barcode/net/code-16k-encoding/)
 - [如何使用 Aspose.BarCode for .NET 为 Code 16K 创建条形码安静区](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条形码](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

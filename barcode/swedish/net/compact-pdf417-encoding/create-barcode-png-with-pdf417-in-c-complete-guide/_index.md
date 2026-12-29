@@ -36,10 +36,6 @@ title: Skapa streckkod PNG med PDF417 i C# – komplett guide
 url: /sv/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod PNG med PDF417 i C# – komplett guide
 
 Om du behöver **skapa streckkod PNG** från C#‑kod visar den här guiden exakt hur du gör det. Vi går igenom hur du genererar en PDF417‑streckkod, ändrar rader och konfigurerar alla nyckelparametrar innan du sparar resultatet som en PNG‑bild.
@@ -223,17 +219,10 @@ Du har nu ett återanvändbart kodblock som du kan anpassa för olika data‑pay
 
 Lycka till med kodandet, och njut av att skapa skarpa streckkod PNG‑filer för alla applikationer!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man skapar PDF417‑streckkod och exporterar PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Hur man skapar streckkod PNG med anpassat bildförhållande i C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

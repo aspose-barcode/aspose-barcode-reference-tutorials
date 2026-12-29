@@ -50,10 +50,6 @@ title: How to generate DataMatrix barcode in Python with Aspose.BarCode
 url: /python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate DataMatrix barcode in Python with Aspose.BarCode
 
 If you need to **generate DataMatrix barcode** in Python while **encoding Russian text**, this guide shows you the exact steps. You’ll see a complete, runnable example that builds an extended codetext, configures the barcode, and saves the image in a single script.
@@ -234,17 +230,10 @@ Next, explore other barcode symbologies (PDF417, Aztec) or integrate the generat
 
 Happy coding, and enjoy the power of multilingual barcode generation!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

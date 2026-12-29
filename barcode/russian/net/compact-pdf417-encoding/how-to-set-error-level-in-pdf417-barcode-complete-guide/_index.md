@@ -55,10 +55,6 @@ title: Как установить уровень коррекции ошибо�
 url: /ru/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить уровень ошибки в штрих‑коде PDF417 – Полное руководство
 
 Когда‑нибудь задавались вопросом **как установить ошибку**, когда генерируете штрих‑код PDF417? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой, когда им нужен более надёжный штрих‑код для сканирования в тяжёлых условиях. Хорошая новость? Регулировать уровень коррекции ошибок проще простого с Aspose.BarCode, и вы также узнаете **как генерировать PDF417** со своим собственным пользовательским текстом.
@@ -177,8 +173,3 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 - [Как создать штрих‑код — Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Δημιουργία Planet Barcode σε C# – Πλήρης Οδηγός
 url: /el/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Planet Barcode σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε εικόνες planet barcode** αλλά δεν ήξερες ποιες ιδιότητες να ρυθμίσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν οι προεπιλεγμένες γεμιστές γραμμές δεν ανταποκρίνονται στις απαιτήσεις του προτύπου, ή όταν το πλάτος της γραμμής πρέπει να ταιριάζει με το DPI του εκτυπωτή.  
@@ -273,8 +269,3 @@ catch (Exception ex)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

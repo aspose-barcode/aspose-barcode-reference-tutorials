@@ -37,10 +37,6 @@ title: Comment créer un code‑barres avec du texte en utilisant le format Plan
 url: /fr/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres avec texte en utilisant le format Planet en Python
 
 Si vous devez **créer un code‑barres avec texte** pour un système de distribution du courrier, ce tutoriel vous montre exactement comment le faire. Vous verrez un exemple concis, de bout en bout, qui génère un code‑barres Planet, ajuste la résolution et enregistre le résultat sous forme d’image PNG.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code‑barres en Python – guide complet étape par étape](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Créer un code‑barres PNG en Python – guide étape par étape](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Comment créer un code‑barres Planet PNG avec Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

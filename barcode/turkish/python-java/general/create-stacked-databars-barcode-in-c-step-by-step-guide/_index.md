@@ -39,10 +39,6 @@ title: C#'ta katmanlı veri çubukları barkodu oluşturma – adım adım rehbe
 url: /tr/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yığılmış veri çubukları barkodu oluşturma – adım adım rehber
 
 Bir .NET projesinde **yığılmış veri çubukları barkodu oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. X‑boyutunu nasıl yapılandıracağınızı, en‑boy oranlarını nasıl değiştireceğinizi ve sonucu PNG dosyaları olarak nasıl kaydedeceğinizi—hepsini Aspose.BarCode kütüphanesiyle—göreceksiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta yığılmış databar barkodu oluşturma – adım adım rehber](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [C#'ta yığılmış çok yönlü databar barkodu – Tam Kılavuz](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C# ve Aspose.BarCode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

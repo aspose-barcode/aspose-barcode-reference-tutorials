@@ -47,10 +47,6 @@ title: สร้างอ็อบเจ็กต์แบบมีการว�
 url: /th/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Metered Object Aspose – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **create metered object aspose** ทำอย่างไรในโปรเจกต์ Python? บางทีคุณอาจกำลังทำต้นแบบสแกนเนอร์บาร์โค้ดและขั้นตอนการขอใบอนุญาตทำให้คุณติดขัด ข่าวดีคือการตั้งค่าเมตเดอร์ไลเซนส์นั้นไม่ยากเลยเมื่อคุณรู้วิธีเรียกที่ถูกต้อง ในบทเรียนนี้เราจะพาคุณผ่านโค้ดที่ต้องใช้เพื่อ **set public private keys**, อธิบายว่าทำไมแต่ละบรรทัดถึงสำคัญ, และแสดงวิธีตรวจสอบว่าไลเซนส์ทำงานแล้วหรือยัง
@@ -303,8 +299,3 @@ Happy coding, and may your barcode projects be ever error‑free!
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

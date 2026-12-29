@@ -55,10 +55,6 @@ title: Comment définir le niveau d’erreur dans le code‑barres PDF417 – Gu
 url: /fr/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le niveau d’erreur dans un code‑barres PDF417 – Guide complet
 
 Vous vous êtes déjà demandé **comment définir l’erreur** lors de la génération d’un code‑barres PDF417 ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu’ils ont besoin d’un code‑barres plus robuste pour la lecture dans des environnements difficiles. Bonne nouvelle : ajuster le niveau de correction d’erreur est un jeu d’enfant avec Aspose.BarCode, et vous apprendrez aussi **comment générer PDF417** avec votre propre texte personnalisé.
@@ -177,8 +173,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /tr/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET ile DataMatrix barkodları nasıl oluşturulur
 
 .NET uygulamalarınıza makine tarafından okunabilir semboller eklemenin güvenilir bir yoluna ihtiyacınız varsa, **DataMatrix barkodları nasıl oluşturulur** yaygın bir gereksinimdir. Aspose.BarCode for .NET, doğru DataMatrix sürümünü seçmekten hata düzeltme seviyelerini ince ayarlamaya kadar her adımı dış araçlar gerektirmeden yöneten tam yönetilen bir API sunar. Bu öğreticide, eksiksiz bir örnek üzerinden ilerleyecek, her ayarın neden önemli olduğunu açıklayacak ve sonucu PNG veya JPEG görüntüsü olarak nasıl kaydedeceğinizi göstereceğiz.
@@ -207,10 +203,3 @@ Herhangi bir sorunuz varsa veya yardıma ihtiyacınız olursa, [Aspose.BarCode f
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix ECC 000-140 Barkodları Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları Nasıl Okunur](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

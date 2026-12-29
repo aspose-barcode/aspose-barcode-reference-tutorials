@@ -50,10 +50,6 @@ title: C#에서 PDF417 바코드 만들기 – 완전한 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 완전 단계별 가이드
 
 PDF417 바코드를 **생성**해야 했지만 어떤 라이브러리나 설정을 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음 GS1‑Micro‑PDF417을 다룰 때 이 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 완벽하게 포맷된 바코드를 만들고, 외관을 조정하며, 이미지를 바로 디스크에 저장할 수 있다는 것입니다.
@@ -206,8 +202,3 @@ class Program
 - [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET을 이용한 ITF-14 바코드 Quiet Zone 설정 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

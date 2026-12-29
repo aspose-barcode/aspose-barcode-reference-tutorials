@@ -9,10 +9,6 @@ url: /pl/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kody kreskowe PDF417 (Kompaktowe kodowanie PDF417)
 
 ## Wprowadzenie
@@ -85,56 +81,39 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 ## Samouczki kodowania Compact PDF417
 ### [How to generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to create micro PDF417 barcode in C# and generate a barcode image](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
-
 
 ### [How to generate barcode using Aspose.Barcode in C#](./how-to-generate-barcode-using-aspose-barcode-in-c/)
 
-
 ### [How to create macro PDF417 barcode with Aspose.BarCode in C#](./how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/)
-
 
 ### [How to save barcode as PNG and enable compact mode in C#](./how-to-save-barcode-as-png-and-enable-compact-mode-in-c/)
 
-
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-
 
 ### [Jak utworzyć obraz kodu kreskowego PDF417 przy użyciu Aspose.BarCode w C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
-
 ### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik programistyczny](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
-
 
 ### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-complete-step-by-step-guide/)
 
-
 ### [Jak odczytać kod kreskowy PDF417 w C# – przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [Jak odczytać kod kreskowy PDF417 w C# – przykład czytnika kodów](./how-to-read-pdf417-barcode-in-c-example/)
-
 
 ### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-read-pdf417-barcode-in-c-complete-guide/)
 
-
 ### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-complete-step-by-step-guide/)
-
 
 ### [Jak odczytać kod kreskowy PDF417 w C# – przewodnik krok po kroku](./how-to-read-pdf417-barcode-in-c-step-by-step-guide/)
 
-
 ### [Jak odczytać kod kreskowy PDF417 w C# – przykład czytnika kodów](./how-to-read-pdf417-barcode-in-c-example/)
-
 
 ### [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-read-pdf417-barcode-in-c-complete-guide/)
 
 ### [Jak dekodować kody kreskowe PDF417 w C# – kompletny przewodnik](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
-
 ### [Read barcode from image C# – complete guide with Macro PDF417](./read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
 
 ### [How to create PDF417 barcode and save it as PNG in C#](./how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 
@@ -289,10 +268,3 @@ Poza podstawami, oto kilka praktycznych wskazówek, które usprawnią Twój prze
 ### [Jak wygenerować kod kreskowy PDF417 w C# przy użyciu Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
 ### [Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

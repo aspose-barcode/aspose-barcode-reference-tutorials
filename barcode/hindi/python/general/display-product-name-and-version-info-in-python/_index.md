@@ -34,10 +34,6 @@ title: Python में उत्पाद का नाम और संस्�
 url: /hi/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में उत्पाद नाम और संस्करण जानकारी प्रदर्शित करें
 
 यदि आपको लाइब्रेरी से **उत्पाद नाम** प्रदर्शित करना है, तो यह गाइड आपको ठीक-ठीक बताता है। आप **रिलीज़ डेट प्रिंट करना**, **संस्करण प्राप्त करना**, और **माइनर संस्करण दिखाना** संक्षिप्त Python कोड का उपयोग करके सीखेंगे।
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [Python barcode लाइब्रेरी का उपयोग करके उत्पाद नाम प्रदर्शित करें – चरण‑दर‑चरण गाइड](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Aspose.Barcode (Python) का संस्करण कैसे प्रिंट करें](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Python में Aspose.BarCode के साथ बारकोड कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

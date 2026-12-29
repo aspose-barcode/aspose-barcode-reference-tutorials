@@ -59,10 +59,6 @@ title: Exemplo de Gerador de Código de Barras em C# – Definir Colunas, Linhas
 url: /pt/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemplo de Gerador de Código de Barras em C# – Guia Completo
 
 Já se perguntou como criar um **exemplo de gerador de código de barras** em C# que permite ajustar colunas, linhas e, em seguida, exportar o resultado como imagem? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam de uma maneira rápida de gerar códigos DataBar Expanded Stacked com opções de layout personalizadas. Neste tutorial vamos resolver esse problema passo a passo, mostrando **como definir colunas**, **como definir linhas** e, finalmente, **exportar arquivos de imagem de código de barras** — tudo com código limpo e pronto para produção.
@@ -274,7 +270,6 @@ Tem perguntas sobre criar programas de imagem de código de barras em C#, ou pre
 
 ---
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -282,8 +277,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

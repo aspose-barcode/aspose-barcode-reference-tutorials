@@ -78,10 +78,6 @@ url: /ru/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # создать code128 штрих‑код java: установить единицу измерения размера изображения штрих‑кода
 
 ## Введение
@@ -206,14 +202,8 @@ A: Библиотека поддерживает десятки схем, вкл
 **Тестировано с:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать штрих‑код Java – Установить разрешение изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Как создать небольшие этикетки штрих‑кода в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Пользовательский размер штрих‑кода Java – Настроить точные размеры с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

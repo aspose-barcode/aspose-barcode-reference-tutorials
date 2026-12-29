@@ -37,10 +37,6 @@ url: /th/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด Aztec .net พร้อมการแก้ไขข้อผิดพลาด
 
 ในบทแนะนำแบบทีละขั้นตอนนี้ คุณจะได้เรียนรู้วิธี **สร้าง aztec barcode .net** ที่รวมระดับการแก้ไขข้อผิดพลาดต่าง ๆ โดยใช้ไลบรารี Aspose.BarCode สำหรับ .NET ไม่ว่าคุณจะต้องการบาร์โค้ดที่ทนทานสำหรับบรรจุภัณฑ์, การออกตั๋ว, หรือการสแกนบนมือถือ การควบคุมระดับข้อผิดพลาดจะช่วยให้คุณสมดุลระหว่างความจุข้อมูลและความทนทานต่อความเสียหาย เราจะเดินผ่านแต่ละตัวเลือกการกำหนดค่า แสดงโค้ดที่คุณต้องการอย่างแม่นยำ และอธิบายว่าทำไมแต่ละการตั้งค่าถึงสำคัญ
@@ -167,10 +163,3 @@ A: ใช่ อินสแตนซ์ของ `BarcodeGenerator` สาม�
 - [การเข้ารหัสข้อความโค้ด Aztec ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [การเชี่ยวชาญโหมดสัญลักษณ์ Aztec ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

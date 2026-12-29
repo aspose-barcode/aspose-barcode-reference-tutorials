@@ -66,10 +66,6 @@ url: /vi/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt chiều cao các thanh trong Java
 
 ## Giới thiệu
@@ -178,15 +174,8 @@ A: Truy cập diễn đàn Aspose.BarCode [Aspose.BarCode forum](https://forum.a
 **Đã kiểm tra với:** Aspose.BarCode for Java 24.12 (latest)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo mã vạch Java – Đặt độ phân giải ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Tạo mã vạch CODE_128 với đơn vị kích thước](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Tạo mã vạch Java - Đặt văn bản mã bằng Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

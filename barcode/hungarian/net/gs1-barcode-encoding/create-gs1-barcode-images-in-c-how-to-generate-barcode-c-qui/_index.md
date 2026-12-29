@@ -33,10 +33,6 @@ title: GS1 vonalkód képek létrehozása C#-ban – Hogyan generáljunk gyorsan
 url: /hu/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 vonalkód képek létrehozása C#-ban – Hogyan generáljunk vonalkódot C#-ban
 
 Valaha szükséged volt **gs1 barcode images** létrehozására egy csomagolási címkén, de nem tudtad, hol kezdjed? Nem vagy egyedül. Ebben az útmutatóban pontosan megmutatjuk, **how to generate barcode c#** kódot, amely percek alatt GS1‑MicroPDF417 képeket állít elő.
@@ -206,8 +202,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hogyan hozzunk létre vonalkód csendes zónát az ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

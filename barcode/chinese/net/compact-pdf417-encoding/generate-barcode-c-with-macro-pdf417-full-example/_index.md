@@ -44,10 +44,6 @@ title: 使用 Macro PDF417 生成 C# 条码 – 完整示例
 url: /zh/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Macro PDF417 生成条形码 C# – 完整示例
 
 如果您需要为 Macro PDF417 格式 **generate barcode C#**，本指南提供一个可直接运行的解决方案。您将看到如何 **how to generate pdf417**，嵌入自定义文本，以及在单个独立程序中 **generate barcode image file**。
@@ -242,8 +238,3 @@ Barcode saved to C:\Barcodes\ExtPDF417Meta.png
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [生成条形码图像 – 使用 Aspose.BarCode 的 Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条形码的高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

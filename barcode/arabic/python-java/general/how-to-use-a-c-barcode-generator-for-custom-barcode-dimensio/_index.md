@@ -34,10 +34,6 @@ title: كيفية استخدام مولد الباركود بلغة C# لأبع�
 url: /ar/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد باركود C# لأبعاد باركود مخصصة
 
 إذا كنت بحاجة إلى **مولد باركود c#** يتيح لك **تغيير حجم الباركود** في الوقت الفعلي، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سنقوم بإنشاء باركود DataBar Expanded Stacked، وضبط عرضه وارتفاعه عن طريق تعيين أعمدة وصفوف مخصصة، وحفظ ثلاث صور مثال.
@@ -252,8 +248,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء وضبط ارتفاع الباركود أحادي البعد Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية ضبط حجم الباركود – نسبة أبعاد Codablock F باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

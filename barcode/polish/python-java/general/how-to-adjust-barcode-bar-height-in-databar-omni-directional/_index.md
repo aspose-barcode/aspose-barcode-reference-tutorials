@@ -37,10 +37,6 @@ title: Jak dostosować wysokość paska kodu kreskowego w generatorze DataBar Om
 url: /pl/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dostosować wysokość pasków kodu kreskowego w generatorze DataBar Omni‑Directional
 
 Jeśli potrzebujesz **dostosować wysokość pasków kodu kreskowego** dla kodu DataBar Omni‑Directional, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, działający przykład w Pythonie, który zmienia wysokość pasków z 30 px na 60 px, zachowując jednocześnie X‑dimension i format obrazu.
@@ -205,8 +201,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak ustawić szerokość i dostosować wysokość dla kodu GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Tworzenie omni directional databar i obrazu kodu kreskowego w Pythonie](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – zmiana wysokości kodu](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

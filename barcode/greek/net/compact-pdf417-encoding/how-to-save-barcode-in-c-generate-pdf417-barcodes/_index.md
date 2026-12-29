@@ -56,10 +56,6 @@ title: Πώς να αποθηκεύσετε γραμμωτό κώδικα σε C
 url: /el/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε barcode** εικόνες απευθείας από την εφαρμογή σας C#; Ίσως να δημιουργείτε σύστημα έκδοσης εισιτηρίων, παρακολούθησης αποθεμάτων, ή απλώς χρειάζεστε έναν γρήγορο τρόπο ενσωμάτωσης δεδομένων σε εκτυπώσιμη μορφή. Σε κάθε περίπτωση, βρίσκεστε στο σωστό μέρος. Σε αυτόν τον οδηγό θα περάσουμε από τα ακριβή βήματα για να δημιουργήσετε ένα PDF417 barcode και να το αποθηκεύσετε ως αρχείο PNG—χωρίς μυστικές βιβλιοθήκες, χωρίς κρυφά κόλπα.
@@ -228,8 +224,3 @@ generator.Parameters.Pdf417.Truncate = true;
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Πώς να Δημιουργήσετε Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /zh/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中生成条形码并将其添加到 PDF
 
 ## 介绍
@@ -194,10 +190,3 @@ pdf.save("output.pdf");
 - [如何使用 Aspose.BarCode 在 Java 中从 PDF 读取条形码](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [使用 Aspose.BarCode 在 Java 中生成条形码 – 指定符号体系](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [如何在 Java 中生成条形码：创建并设置整幅图片的大小](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

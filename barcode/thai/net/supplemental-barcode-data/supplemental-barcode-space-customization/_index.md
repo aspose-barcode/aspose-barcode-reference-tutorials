@@ -9,10 +9,6 @@ url: /th/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดพร้อมการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode
 
 ในสภาพแวดล้อมการค้าปลีกและโลจิสติกส์ที่เคลื่อนที่อย่างรวดเร็วในวันนี้ การสามารถ **generate barcode image** ไฟล์ที่ตรงกับข้อกำหนดการจัดวางที่แม่นยำเป็นสิ่งสำคัญ ไม่ว่าคุณจะต้อง **create EAN13 barcode** ป้ายสำหรับสายผลิตภัณฑ์หรือปรับแต่งระยะห่างของข้อมูลเสริม Aspose.BarCode สำหรับ .NET ให้การควบคุมเต็มรูปแบบ ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด—ตั้งแต่การตั้งค่า generator ไปจนถึง **adjust barcode width** และสุดท้าย **save barcode PNG** ไฟล์—เพื่อให้คุณสร้างบาร์โค้ดที่ปรับแต่งได้อย่างสมบูรณ์ในไม่กี่นาที.
@@ -116,13 +112,6 @@ A: ใช่, Aspose.BarCode for .NET เหมาะสำหรับการ
 
 ## สรุป
 คุณตอนนี้มีคู่มือเชิงปฏิบัติครบถ้วนเพื่อ **generate barcode image** ไฟล์ด้วย X‑Dimension และ supplemental spacing ที่กำหนดเองโดยใช้ Aspose.BarCode for .NET การปรับความกว้างและพื้นที่เสริมทำให้คุณสามารถตอบสนองต่อความต้องการการติดป้ายได้เกือบทุกกรณี—ไม่ว่าจะต้อง **create EAN13 barcode**, **adjust barcode width**, หรือ **save barcode PNG** ไฟล์สำหรับเว็บหรือการพิมพ์ อย่าลังเลที่จะทดลองกับประเภทบาร์โค้ดและรูปแบบภาพอื่น ๆ เพื่อขยายพื้นฐานนี้.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

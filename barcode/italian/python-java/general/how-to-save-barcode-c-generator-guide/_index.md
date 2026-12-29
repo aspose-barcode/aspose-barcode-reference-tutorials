@@ -35,10 +35,6 @@ title: Come salvare il codice a barre – Guida al generatore C#
 url: /it/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare i codici a barre – Tutorial completo C#
 
 Ti sei mai chiesto **come salvare i codici a barre** direttamente dalla tua app C#? Non sei l'unico: gli sviluppatori hanno costantemente bisogno di un modo affidabile per generare un DataBar e poi esportare l'immagine del codice a barre per fatture, biglietti o etichette prodotto. In questa guida percorreremo una soluzione concisa, end‑to‑end, che utilizza la classe **BarcodeGenerator**, così potrai generare un DataBar, regolare il rapporto d'aspetto e infine esportare l'immagine del codice a barre con poche righe di codice.
@@ -241,8 +237,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

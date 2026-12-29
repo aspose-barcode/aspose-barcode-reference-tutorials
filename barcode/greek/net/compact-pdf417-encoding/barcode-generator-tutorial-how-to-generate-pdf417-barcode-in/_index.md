@@ -36,10 +36,6 @@ title: 'Οδηγός Δημιουργίας Barcode: Πώς να Δημιουρ�
 url: /el/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μάθημα Δημιουργίας Barcode – Δημιουργία PDF417 Barcode σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μια συμβολοσειρά ελληνικών γραμμάτων σε ένα σκανάρισμα PDF417 barcode; Σε αυτό το **μαθήματα δημιουργίας barcode** θα περάσουμε από όλα όσα χρειάζεστε, από την εγκατάσταση της βιβλιοθήκης μέχρι την αποθήκευση της εικόνας στο δίσκο. Στο τέλος θα έχετε ένα πλήρως λειτουργικό πρόγραμμα C# που **δημιουργεί PDF417 barcode** με σωστή κωδικοποίηση ECI.
@@ -205,8 +201,3 @@ namespace Pdf417Generator
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Κωδικοποίηση Byte Aztec χρησιμοποιώντας barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Πώς να Δημιουργήσετε Barcode – Ρύθμιση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

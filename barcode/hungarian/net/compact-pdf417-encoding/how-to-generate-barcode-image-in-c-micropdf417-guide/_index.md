@@ -50,10 +50,6 @@ title: Hogyan generáljunk vonalkód képet C#‑ban – MicroPdf417 útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képet C#‑ban – MicroPdf417 útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk vonalkód képet** C#‑ban anélkül, hogy végtelen dokumentációt kellene átböngészni? Nem vagy egyedül. Akár jegyrendszert, termékkatalógust építesz, vagy csak egy gyors QR‑stílusú kódra van szükséged, a vonalkódok létrehozásának elsajátítása időt és fejfájást takaríthat meg.
@@ -263,8 +259,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

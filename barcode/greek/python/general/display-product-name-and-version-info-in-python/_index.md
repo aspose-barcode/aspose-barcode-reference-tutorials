@@ -35,10 +35,6 @@ title: Εμφάνιση ονόματος προϊόντος και πληροφ�
 url: /el/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση ονόματος προϊόντος και πληροφοριών έκδοσης σε Python
 
 Αν χρειάζεστε να **εμφανίσετε το όνομα του προϊόντος** από μια βιβλιοθήκη, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης να **εκτυπώνετε την ημερομηνία κυκλοφορίας**, **πώς να λαμβάνετε την έκδοση**, και **να εμφανίζετε τη μικρή έκδοση** χρησιμοποιώντας σύντομο κώδικα Python.
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Πώς να δημιουργήσετε barcode με το Aspose.BarCode σε Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

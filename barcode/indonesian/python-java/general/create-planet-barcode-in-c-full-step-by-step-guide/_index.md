@@ -54,10 +54,6 @@ title: Buat Planet Barcode di C# – Panduan Langkah-demi-Langkah Lengkap
 url: /id/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Planet Barcode di C# – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah membutuhkan untuk **create planet barcode** gambar tetapi tidak yakin properti mana yang harus diubah? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika bar terisi default tidak sesuai dengan spesifikasi, atau ketika lebar bar harus cocok dengan DPI printer.  
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

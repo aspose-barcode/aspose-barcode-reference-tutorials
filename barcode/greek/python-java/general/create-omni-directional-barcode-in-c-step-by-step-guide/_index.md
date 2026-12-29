@@ -58,10 +58,6 @@ title: Δημιουργία πολυκατευθυντικού γραμμωτο�
 url: /el/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # δημιουργία omni-directional barcode σε C# – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε ένα barcode C# που συμμορφώνεται με τη συμβολική GS1 DataBar Omni‑Directional; Δεν είστε μόνοι. Σε αυτό το tutorial θα **δημιουργήσουμε omni-directional barcode** από το μηδέν, θα ρυθμίσουμε τη διάσταση X και θα παίξουμε με το ύψος των γραμμών — όλα χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode.
@@ -225,8 +221,3 @@ namespace OmniDirectionalDemo
 - [Πώς να Δημιουργήσετε Barcode – Ρύθμιση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Πώς να Δημιουργήσετε Quiet Zone για Barcode ITF-14 Χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Πώς να δημιουργήσετε quiet zone για Barcode Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

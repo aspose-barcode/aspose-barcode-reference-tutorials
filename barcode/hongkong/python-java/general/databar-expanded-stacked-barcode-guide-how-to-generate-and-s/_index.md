@@ -67,10 +67,6 @@ title: DataBar Expanded Stacked 條碼指南 – 如何在 C# 中產生與設定
 url: /zh-hant/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked 條碼 – 完整 C# 教學
 
 有沒有想過如何在不翻閱無盡 API 文件的情況下產生 **databar expanded stacked** 條碼？你並不是唯一有此疑問的人。無論你是要建構零售結帳系統或物流標籤印表機，精通此條碼類型都能為你節省數小時的反覆試驗。
@@ -279,8 +275,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

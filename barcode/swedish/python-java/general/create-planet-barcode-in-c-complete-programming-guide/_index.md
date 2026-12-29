@@ -35,10 +35,6 @@ title: Skapa planetstreckkod i C# – komplett programmeringsguide
 url: /sv/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa planet-streckkod i C# – komplett programmeringsguide
 
 Om du behöver **skapa planet-streckkod** i C#, visar den här guiden exakt hur du gör det. Du kommer också att upptäcka **hur du ställer in streckkodsdimensioner** så att staplarna renderas med exakt den bredd du kräver.
@@ -215,8 +211,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar tyst zon för streckkod för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man skapar tyst zon för streckkod för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hur man skapar Aztec‑streckkod med felkorrigering i .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

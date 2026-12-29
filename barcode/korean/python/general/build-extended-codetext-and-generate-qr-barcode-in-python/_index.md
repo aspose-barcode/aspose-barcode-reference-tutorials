@@ -31,10 +31,6 @@ title: Python에서 확장된 코드 텍스트를 만들고 QR 바코드 생성�
 url: /ko/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 확장 코드텍스트를 구축하고 QR 바코드 생성
 
 Python에서 **확장 코드텍스트를 구축**해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 또한 **ECI** 데이터를 추가하는 방법과 Aspose.BarCode 라이브러리를 사용하여 **Python 스타일로 QR 바코드 생성** 방법을 알 수 있습니다.
@@ -225,8 +221,3 @@ Unicode 세그먼트가 깨져 보인다면 스캐너가 ECI 26(UTF‑8)을 �
 - [Aspose.Barcode Python을 사용한 ECI 바코드 생성 방법](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode을 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Python에서 Aspose.BarCode를 사용한 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

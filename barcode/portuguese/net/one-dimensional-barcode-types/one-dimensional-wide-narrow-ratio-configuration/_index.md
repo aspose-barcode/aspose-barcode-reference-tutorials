@@ -10,10 +10,6 @@ url: /pt/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuração da Razão Larga‑Estreita Unidimensional
 
 Você está procurando **how to generate barcode** de forma fácil em suas aplicações .NET? Aspose.BarCode for .NET torna a geração de códigos de barras em projetos Visual Studio simples e poderosa. Neste tutorial, vamos percorrer a criação de códigos de barras unidimensionais com uma razão larga‑estreita personalizada, explicar por que a razão é importante e mostrar como ajustá‑la para diferentes ambientes de leitura.
@@ -147,10 +143,3 @@ A: Sim, a propriedade `WideNarrowRatio` se aplica a todas as simbologias 1D que 
 **Última atualização:** 2026-03-02  
 **Testado com:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

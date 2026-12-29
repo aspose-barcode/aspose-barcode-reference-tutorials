@@ -31,10 +31,6 @@ title: Tạo hình ảnh mã vạch bưu chính và đặt chiều cao mã vạc
 url: /vi/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch bưu chính và thiết lập chiều cao mã vạch trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch bưu chính** cho các ứng dụng gửi thư, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy một **ví dụ trình tạo mã vạch C#** tạo cả mã Planet và RM4SCC và học cách **thay đổi chiều cao mã vạch** mà không rời khỏi mã nguồn.
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

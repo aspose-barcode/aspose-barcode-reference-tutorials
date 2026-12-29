@@ -32,10 +32,6 @@ title: Hogyan menthetünk vonalkódot képként az Aspose.BarCode for .NET haszn
 url: /hu/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot képként az Aspose.BarCode for .NET használatával
 
 Ha szeretné megtudni, **hogyan mentse el a vonalkódot**, amelyet az Aspose.BarCode generál, ez az útmutató egy azonnal futtatható megoldást kínál. Megmutatjuk, hogyan **hozzon létre vonalkódot az Aspose-szal**, hogyan konfigurálja a MacroPdf417 beállításokat, és hogyan írja az eredményt PNG fájlba néhány C# sorral.
@@ -173,8 +169,6 @@ A kódrészlet futtatása kiírja az eredeti karakterláncot és a macro‑speci
 
 Az alábbiakban a teljes program látható, amely egyesíti az összes lépést. Másolja be egy új konzolos projektbe, és futtassa.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -182,8 +176,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljon Code 128 vonalkódot és mentse el a vonalkód képet az Aspose.BarCode segítségével](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Hogyan hozzon létre PDF417 vonalkódot és mentse PNG‑ként C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Hogyan készítsen vonalkód képet az Aspose.Barcode‑dal – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

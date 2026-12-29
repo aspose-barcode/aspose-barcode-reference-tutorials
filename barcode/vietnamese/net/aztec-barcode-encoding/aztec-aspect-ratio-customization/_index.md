@@ -56,10 +56,6 @@ url: /vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Aztec barcode với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo hình ảnh Aztec barcode** và tinh chỉnh tỷ lệ khung của chúng để phù hợp với yêu cầu thiết kế của ứng dụng .NET của bạn. Cho dù bạn cần một mã vạch vuông hoàn hảo cho thẻ hoặc một bố cục rộng hơn cho vé di động, Aspose.BarCode cho .NET giúp quá trình này trở nên đơn giản, đáng tin cậy và nhanh chóng.
@@ -205,15 +201,8 @@ A: Aspose.BarCode hỗ trợ đầy đủ Unicode. Ví dụ `"Åspóse.Barcóde�
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Mastering Aztec Symbol Mode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

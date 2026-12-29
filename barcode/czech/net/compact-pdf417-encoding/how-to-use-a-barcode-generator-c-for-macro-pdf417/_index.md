@@ -36,10 +36,6 @@ title: Jak použít generátor čárových kódů v C# pro Macro PDF417
 url: /cs/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít generátor čárových kódů C# pro Macro PDF417
 
 Pokud potřebujete **barcode generator C#**, který dokáže vytvořit symbol Macro PDF417 s metadaty na úrovni souboru, tento průvodce poskytuje kompletní, připravené řešení. Uvidíte, jak nastavit vzhled čárového kódu, vložit makro informace jako ID souboru a počet segmentů a nakonec výsledek uložit jako PNG obrázek.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

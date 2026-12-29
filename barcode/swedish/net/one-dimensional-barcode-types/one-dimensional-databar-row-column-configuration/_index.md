@@ -11,9 +11,7 @@ weight: 19
 
  formatting.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Generera Databar streckkod .NET – Rad‑ och kolumnkonfiguration
 
@@ -159,10 +157,3 @@ Utforska den omfattande dokumentationen [here](https://reference.aspose.com/barc
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

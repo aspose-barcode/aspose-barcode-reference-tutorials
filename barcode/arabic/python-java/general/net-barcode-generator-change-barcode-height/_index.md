@@ -57,10 +57,6 @@ title: .NET مولد الباركود – تغيير ارتفاع الباركو
 url: /ar/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – تغيير ارتفاع الباركود
 
 هل تساءلت يومًا **كيف تولد صور الباركود** دون الحاجة إلى التعامل مع عشرات الأدوات الخارجية؟ في عالم .NET هناك طريقة نظيفة بشكل مفاجئ للقيام بذلك، والقطعة الأساسية هي **.net barcode generator**. ببضع أسطر فقط من C# يمكنك إنشاء رمز GS1‑Databar Omni‑Directional، تعديل ارتفاع الخطوط، وحفظ النتيجة كملف PNG.
@@ -202,8 +198,3 @@ dotnet run
 - [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء نص شفرة موسعة لdotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [كيفية توليد باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

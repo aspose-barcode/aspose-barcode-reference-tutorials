@@ -10,10 +10,6 @@ url: /nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barcode Rustzone Configuratie
 
 ## Inleiding
@@ -139,10 +135,3 @@ Door de bovenstaande stappen te volgen, weet je nu hoe je **barcode rustzone**â€
 **Laatst bijgewerkt:** 2026-02-22  
 **Getest met:** Aspose.BarCode 24.12 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

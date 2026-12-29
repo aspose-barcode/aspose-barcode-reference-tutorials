@@ -60,10 +60,6 @@ title: 在 C# 中使用紧凑设置生成 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 生成紧凑设置的 PDF417 条码
 
 如果您需要在 .NET 应用程序中 **生成 PDF417 条码**，本指南将展示如何使用 Aspose.Barcode for .NET 实现。我们将逐步演示创建生成器、配置列数、X‑dimension（模块尺寸）以及启用紧凑模式，以便生成的符号尽可能小。
@@ -227,8 +223,3 @@ namespace Pdf417Demo
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Πώς να ορίσετε διαστάσεις για τους κωδι�
 url: /el/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε διαστάσεις για κωδικούς Mailmark σε C#
 
 Αν χρειάζεστε **πώς να ορίσετε διαστάσεις** για έναν κωδικό Mailmark σε C#, αυτός ο οδηγός δείχνει τα ακριβή βήματα. Θα δείτε πώς να ρυθμίσετε τη διάσταση X και το ύψος των γραμμών, και στη συνέχεια να αποθηκεύσετε τον κωδικό ως εικόνα PNG χωρίς επιπλέον εργαλεία.
@@ -181,8 +177,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

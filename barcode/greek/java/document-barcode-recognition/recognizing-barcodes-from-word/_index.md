@@ -16,10 +16,6 @@ url: /el/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναγνωρίσετε Γραμμωτό Κώδικα από Έγγραφα Word – Οδηγός Java
 
 ## Εισαγωγή
@@ -152,10 +148,3 @@ A: Ανατρέξτε στην ολοκληρωμένη τεκμηρίωση [he
 **Τελευταία Ενημέρωση:** 2026-04-12  
 **Δοκιμή με:** Aspose.BarCode 24.11 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

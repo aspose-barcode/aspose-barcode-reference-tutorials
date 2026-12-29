@@ -61,10 +61,6 @@ title: 'Databar الموسع المتراكم: توليد صورة البارك�
 url: /ar/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: إنشاء صورة رمز شريطي في C#
 
 إذا كنت بحاجة إلى إنشاء صورة رمز شريطي **databar expanded stacked** في C#، يوضح لك هذا الدليل بالضبط **كيفية إنشاء رمز شريطي** بصور مع تخطيطات مخصصة للأعمدة والصفوف. سترى كيفية ضبط الأعمدة، وكيفية ضبط الصفوف، وكيفية حفظ الصور الناتجة دون مغادرة بيئة التطوير المتكاملة.
@@ -230,8 +226,3 @@ namespace DatabarExpandedStackedDemo
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

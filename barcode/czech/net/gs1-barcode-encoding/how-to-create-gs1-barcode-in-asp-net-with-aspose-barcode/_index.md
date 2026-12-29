@@ -51,10 +51,6 @@ title: Jak vytvořit GS1 čárový kód v ASP.NET pomocí Aspose.BarCode
 url: /cs/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit GS1 čárový kód v ASP.NET s Aspose.BarCode
 
 Pokud potřebujete **jak vytvořit GS1 čárový kód** v aplikaci ASP.NET, tento průvodce vám ukáže přesné kroky. Uvidíte, jak vygenerovat čárový kód ze řetězce, nakonfigurovat jeho vizuální vzhled a uložit výsledek jako PNG obrázek.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód code 128 s GS1 pomocí Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak vytvořit ITF-14 čárový kód .NET – komplexní tutoriály Aspose.BarCode](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

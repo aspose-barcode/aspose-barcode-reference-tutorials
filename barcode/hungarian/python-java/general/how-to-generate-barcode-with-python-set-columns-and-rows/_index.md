@@ -55,10 +55,6 @@ title: Hogyan generáljunk vonalkódot Pythonban, beállítva oszlopokat és sor
 url: /hu/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot Pythonban, oszlopok és sorok beállítása
 
 Ha **hogyan generáljunk vonalkódot** egy Python alkalmazásban, ez az útmutató bemutatja a teljes munkafolyamatot. Megmutatjuk, hogyan állítható be az oszlopok száma, a sorok száma, és hogyan exportálható az eredmény PNG fájlként egy népszerű barcode‑generator könyvtár segítségével.
@@ -206,8 +202,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Hogyan mentsünk PNG-t egy vonalkód generátor példából Pythonban](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode‑dal – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

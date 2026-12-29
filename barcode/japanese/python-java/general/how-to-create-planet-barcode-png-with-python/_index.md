@@ -50,10 +50,6 @@ title: Pythonで惑星バーコードPNGを作成する方法
 url: /ja/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPlanetバーコードPNGを作成する方法
 
 PlanetバーコードPNGを**create planet barcode PNG**する必要がある場合、このチュートリアルではPythonを使用した完全な手順を案内します。また、**how to generate planet barcode**をステップバイステップで学び、外観を設定し、結果を高品質なPNG画像として保存します。
@@ -179,8 +175,3 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 - [PythonでバーコードPNGを作成 – 完全なAspose.Barcodeガイド](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [PythonでバーコードPNGを作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [filledとemptyバーでPlanetバーコードを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

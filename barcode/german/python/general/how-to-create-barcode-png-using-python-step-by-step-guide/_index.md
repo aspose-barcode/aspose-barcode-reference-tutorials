@@ -52,10 +52,6 @@ title: Wie man mit Python ein Barcode‑PNG erstellt – Schritt‑für‑Schrit
 url: /de/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode‑PNG mit Python erstellt – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Barcode‑PNG**‑Dateien aus beliebigen Zeichenketten erstellen müssen, bietet Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen genau, wie man einen Code 128‑Barcode erzeugt, Text in ein Barcode‑Bild umwandelt und das Ergebnis als PNG‑Datei speichert – alles mit wenigen Zeilen Python.
@@ -257,14 +253,8 @@ Experimentieren Sie gern mit Farbschemata, Größen und Batch‑Verarbeitung –
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

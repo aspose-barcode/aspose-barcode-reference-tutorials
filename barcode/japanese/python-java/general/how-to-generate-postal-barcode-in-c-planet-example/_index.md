@@ -48,10 +48,6 @@ title: C#で郵便バーコードを生成する方法 – planet の例
 url: /ja/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で郵便バーコード（Planet）を生成する方法
 
 C# で郵便バーコードを生成する必要がある場合、このガイドが完全なソリューションを示します。数値文字列をエンコードし、バーコードの幅を設定でき、塗りつぶしバーと空白バーの両方の画像を保存する実用的な Planet バーコード例をご覧いただけます。
@@ -235,8 +231,3 @@ namespace PostalBarcodeDemo
 - [塗りつぶしバーと空白バーの Planet バーコードの作成方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [C# で幅を設定し Planet バーコードを生成する方法](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C# で郵便バーコードを作成 – 完全ジェネレータ例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

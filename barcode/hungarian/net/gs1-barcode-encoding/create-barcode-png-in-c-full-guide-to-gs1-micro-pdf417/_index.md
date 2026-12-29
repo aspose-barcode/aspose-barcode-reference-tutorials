@@ -63,10 +63,6 @@ title: Barcode PNG létrehozása C#-ban – teljes útmutató a GS1 Micro PDF417
 url: /hu/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG létrehozása C#-ban – teljes útmutató a GS1 Micro PDF417-hez
 
 Ha .NET alkalmazásban **barcode PNG létrehozása**-t kell végrehajtanod, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan generálj PDF417 vonalkódot C#-ban, és megtekintheted a **barcode generator usage** mintákat, amelyek a gyártásban működnek.
@@ -233,8 +229,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan mentsünk PNG-t DataMatrix C40 használatával az Aspose.BarCode-dal](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

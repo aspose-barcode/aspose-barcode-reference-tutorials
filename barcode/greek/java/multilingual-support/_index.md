@@ -14,10 +14,6 @@ url: /el/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πολυγλωσσικός PDF417 Barcode Java
 
 ## Εισαγωγή
@@ -86,10 +82,3 @@ A: Ναι, το Aspose.BarCode για Java λειτουργεί σε έργα An
 **Τελευταία Ενημέρωση:** 2026-04-23  
 **Δοκιμή Με:** Aspose.BarCode for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

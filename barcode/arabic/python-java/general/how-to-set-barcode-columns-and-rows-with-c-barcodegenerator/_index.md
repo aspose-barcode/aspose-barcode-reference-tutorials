@@ -34,10 +34,6 @@ title: كيفية تعيين أعمدة وصفوف الباركود باستخد
 url: /ar/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين أعمدة الصفوف للباركود باستخدام C# BarcodeGenerator
 
 إذا كنت بحاجة إلى تعيين أعمدة الباركود في تطبيق C#، فإن هذا الدرس يوضح الخطوات الدقيقة المطلوبة. سترى كيفية تكوين كل من الأعمدة والصفوف لباركود DataBar Expanded Stacked، ثم حفظ النتيجة كصورة PNG.
@@ -183,8 +179,3 @@ class Program
 - [مثال مولد الباركود في C# – تعيين الأعمدة، الصفوف وتصدير الصورة](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [دليل باركود DataBar Expanded Stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [مثال مولد الباركود في C# – تعيين العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /hu/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre aztec barcode .net hibajavítással
 
 Ebben a lépésről‑lépésre útmutatóban megtanulja, hogyan **létrehozni aztec barcode .net** képeket, amelyek különböző hibajavítási szinteket tartalmaznak az Aspose.BarCode .NET könyvtár segítségével. Akár csomagoláshoz, jegykiállításhoz vagy mobil szkenneléshez van szüksége robusztus vonalkódra, a hibaszint szabályozása segít egyensúlyba hozni az adatkapacitást és a sérülés elleni ellenálló képességet. Végigvezetjük minden konfigurációs beállításon, megmutatjuk a pontos kódot, és elmagyarázzuk, miért fontos minden egyes beállítás.
@@ -180,10 +176,3 @@ Ha bármilyen nehézségbe ütközik, a közösség aktív a [Aspose.BarCode fó
 - [Aztec kód szövegkódolás Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec szimbólummód mesterfokon az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

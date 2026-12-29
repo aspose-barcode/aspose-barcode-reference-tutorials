@@ -47,10 +47,6 @@ title: Hasilkan barcode pdf417 di C# dengan kolom dan baris khusus
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode pdf417 di C# – panduan pemrograman lengkap
 
 Jika Anda perlu **generate pdf417 barcode** dalam aplikasi .NET, panduan ini menunjukkan cara melakukannya dengan beberapa baris kode. Anda akan melihat contoh praktis yang mengonfigurasi jumlah kolom dan baris, lalu menyimpan hasilnya sebagai gambar PNG. Pendekatan yang sama berlaku untuk teks apa pun yang ingin Anda enkode, sehingga Anda dapat menyesuaikannya untuk faktur, tiket, atau kartu identitas.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menghasilkan PDF417 barcode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

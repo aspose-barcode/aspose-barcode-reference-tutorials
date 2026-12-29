@@ -47,10 +47,6 @@ title: วิธีสร้างบาร์โค้ด Postal Planet ด้�
 url: /th/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์โค้ด Planet ไปรษณีย์ใน C#
 
 หากคุณต้องการ **สร้างรหัสบาร์โค้ด Planet ไปรษณีย์** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน **วิธีสร้างรหัสบาร์โค้ด Planet** โดยใช้ไลบรารี Aspose.BarCode คุณจะได้เห็นวิธีกำหนดค่า X‑dimension, สลับระหว่างบาร์ที่เต็มและบาร์ที่ว่าง, และบันทึกภาพเป็นรูปแบบ PNG  
@@ -246,8 +242,3 @@ planetEmpty.Parameters.Barcode.BackColor = System.Drawing.Color.LightGray;
 - [สร้างรหัสบาร์โค้ด Planet ว่าง, สร้างรหัสบาร์โค้ดไปรษณีย์ใน C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [วิธีตั้งความกว้างและสร้างรหัสบาร์โค้ด Planet ใน C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [สร้างรหัสบาร์โค้ดไปรษณีย์ใน C# – คู่มือฉบับสมบูรณ์กับรหัสบาร์โค้ด Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

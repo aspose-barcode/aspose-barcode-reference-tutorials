@@ -36,10 +36,6 @@ title: 바코드 생성기 예제 – C#에서 DataBar 이미지 만들기
 url: /ko/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 예제 – C#에서 DataBar 이미지 만들기
 
 실제 바코드를 출력하는 **barcode generator example**가 필요했던 적 있나요? 머리카락이 빠질 정도로 고민한 적이 있다면 혼자가 아닙니다. 대부분의 개발자는 특히 문서가 전문 용어로 가득 차 있을 때 DataBar Stacked Omni‑Directional 바코드의 **how to set dimensions**를 파악하는 데 벽에 부딪칩니다.
@@ -197,8 +193,3 @@ class Program
 - [바코드 생성 방법 - 1차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [바코드 이미지 C# 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

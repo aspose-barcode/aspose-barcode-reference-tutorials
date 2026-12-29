@@ -76,10 +76,6 @@ url: /pl/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy etykiety produktu z obramowaniem ITF-14 w .NET
 
 W tym samouczku dowiesz się, jak **utworzyć kod kreskowy etykiety produktu** poprzez dostosowanie obramowania kodu ITF‑14 przy użyciu Aspose.BarCode dla .NET. Przejdziemy przez ustawienie typu obramowania, dostosowanie jego grubości oraz zapisanie wyniku jako wysokiej jakości obrazu PNG — idealnego dla etykiet produktów, etykiet wysyłkowych lub dowolnego procesu zarządzania zapasami.
@@ -210,11 +206,3 @@ Aby uzyskać więcej szczegółów, zapoznaj się z oficjalną dokumentacją [
 - [Jak utworzyć kod kreskowy ITF-14 w .NET – kompleksowe samouczki Aspose.BarCode](/barcode/net/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Generowanie kodu kreskowego PNG przy użyciu Aspose.BarCode dla .NET: jednowymiarowe wypełnione kreski](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

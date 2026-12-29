@@ -35,10 +35,6 @@ title: QR 코드에 비 ASCII 문자를 인코딩하고 QR 코드 이미지를 �
 url: /ko/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR 코드에서 비 ASCII 문자 인코딩 및 QR 코드 이미지 저장
 
 QR 코드에서 **비 ASCII 문자 인코딩**이 필요하다면, 이 가이드는 정확히 어떻게 수행하고 **QR 코드 이미지 저장**을 디스크에 하는지 보여줍니다. 러시아어, 중국어, 이모지 데이터를 다루든, ExtCodetextBuilder를 사용하면 수동으로 바이트를 조작하지 않고도 일반 텍스트와 ECI‑인코딩 세그먼트를 혼합할 수 있습니다.
@@ -202,8 +198,3 @@ QR code saved to output/qr_extended.png
 - [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Python 바코드 라이브러리로 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

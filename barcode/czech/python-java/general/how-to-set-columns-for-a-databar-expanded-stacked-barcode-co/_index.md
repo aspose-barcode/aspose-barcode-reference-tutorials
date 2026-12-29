@@ -38,10 +38,6 @@ title: Jak nastavit sloupce pro čárový kód Databar Expanded Stacked – komp
 url: /cs/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit sloupce pro Databar Expanded Stacked čárový kód – kompletní průvodce v C#
 
 Pokud potřebujete **jak nastavit sloupce** pro Databar Expanded Stacked čárový kód, tento tutoriál vám ukáže přesné kroky. Ať už budujete systém označování v maloobchodě nebo logistickou aplikaci, řízení sloupců a řádků vám umožní jemně doladit velikost čárového kódu a spolehlivost skenování. Navíc uvidíte **jak generovat čárový kód** obrázky, upravíte počet řádků a správně **uložit soubor čárového kódu** na disk.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

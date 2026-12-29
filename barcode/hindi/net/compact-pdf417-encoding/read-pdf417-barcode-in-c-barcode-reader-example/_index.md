@@ -44,10 +44,6 @@ title: C# में console बारकोड स्कैनर बनाए�
 url: /hi/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कंसोल बारकोड स्कैनर बनाएं – PDF417 बारकोड पढ़ने का उदाहरण
 
 `BarCodeReader` Aspose.BarCode की कोर क्लास है जो इमेज से बारकोड डिकोड करती है और विस्तृत मेटाडेटा लौटाती है। यदि आपको इमेज से PDF417 बारकोड डेटा पढ़ना है, तो यह गाइड आपको **BarCodeReader** क्लास का उपयोग करके C# में इसे करने का तरीका दिखाती है। आप एक **create console barcode scanner** उदाहरण सीखेंगे जो macro PDF417 को भी संभालता है और एक ही इमेज में कई बारकोड पढ़ सकता है।
@@ -251,10 +247,3 @@ Aspose.BarCode **30+ बारकोड प्रकार** डिकोड क
 - [C में Pdf417 पढ़ने का तरीका – पूर्ण बारकोड रीडर उदाहरण](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [कई बारकोड पढ़ें C – Pdf417 के साथ पूर्ण गाइड](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [इमेज से बारकोड डिकोड करें – C बारकोड रीडर उदाहरण](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

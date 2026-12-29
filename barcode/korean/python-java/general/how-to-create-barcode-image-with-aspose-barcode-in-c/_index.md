@@ -54,10 +54,6 @@ title: C#에서 Aspose.Barcode를 사용하여 바코드 이미지 생성하는 
 url: /ko/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode를 사용하여 C#에서 바코드 이미지 생성하기
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면 Aspose.Barcode가 간단하게 해줍니다. 이 튜토리얼에서는 **바코드 PNG 생성**, 바코드 크기 맞춤 설정, 그리고 **바코드 저장**을 디스크에 올바르게 하는 방법을 보여줍니다.
@@ -264,8 +260,3 @@ catch (Exception ex)
 - [Aspose.BarCode를 사용한 보조 공간 맞춤화로 바코드 이미지 생성 방법](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET을 사용해 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

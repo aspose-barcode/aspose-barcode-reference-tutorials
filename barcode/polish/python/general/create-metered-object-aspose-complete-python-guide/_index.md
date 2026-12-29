@@ -48,10 +48,6 @@ title: Utwórz obiekt zliczany Aspose – Kompletny przewodnik Pythona
 url: /pl/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obiekt metrowany Aspose – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak **create metered object aspose** w projekcie Pythona? Być może prototypujesz skaner kodów kreskowych i krok licencjonowania ciągle Cię blokuje. Dobrą wiadomością jest to, że skonfigurowanie licencji metrowanej jest dość proste, gdy znasz właściwe wywołania. W tym tutorialu przejdziemy krok po kroku przez kod potrzebny do **set public private keys**, wyjaśnimy, dlaczego każda linijka ma znaczenie, i pokażemy, jak zweryfikować, że licencja jest aktywna.
@@ -304,8 +300,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz kod kreskowy Codabar z Aspose.Barcode – Generator i API czytnika](/barcode/english/)
 - [Generowanie kodu kreskowego w Javie – Ustaw tekst kodu przy użyciu Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generowanie kodu kreskowego w Javie – Ustaw rozdzielczość obrazu przy użyciu Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

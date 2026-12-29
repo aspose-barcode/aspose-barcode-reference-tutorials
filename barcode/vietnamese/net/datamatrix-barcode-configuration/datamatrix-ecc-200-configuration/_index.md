@@ -68,10 +68,6 @@ url: /vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -189,15 +185,8 @@ Nếu bạn gặp bất kỳ khó khăn nào, cộng đồng sẵn sàng hỗ tr
 **Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo mã vạch DataMatrix ECC 000-140 với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Cách đọc mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Tạo Barcode PNG – Tỷ lệ khung hình DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

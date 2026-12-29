@@ -37,10 +37,6 @@ title: Como usar um gerador de código de barras em C# para dimensões personali
 url: /pt/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar um gerador de código de barras C# para dimensões de código de barras personalizadas
 
 Se você precisa de um **c# barcode generator** que permita **alterar o tamanho do código de barras** em tempo real, este guia mostra exatamente como fazer. Vamos gerar um código de barras DataBar Expanded Stacked, ajustar sua largura e altura definindo colunas e linhas personalizadas, e salvar três imagens de exemplo.
@@ -255,8 +251,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

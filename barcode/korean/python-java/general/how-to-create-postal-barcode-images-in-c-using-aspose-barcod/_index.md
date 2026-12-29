@@ -57,10 +57,6 @@ title: Aspose.BarCode를 사용하여 C#에서 우편 바코드 이미지를 만
 url: /ko/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.BarCode를 사용하여 우편 바코드 이미지 생성 방법
 
 .NET 프로젝트에서 **우편 바코드** 이미지를 생성해야 한다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. Planet 및 RM4SCC 바코드를 생성하고, 채워진 바와 빈 바를 전환하며, 결과를 PNG 파일로 저장하는 방법을 몇 줄의 C# 코드만으로 확인할 수 있습니다.
@@ -249,8 +245,3 @@ class PostalBarcodeDemo
 - [채워진 바와 빈 바를 가진 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [RM4SCC 바코드 생성 및 C#에서 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [C#에서 우편 바코드 생성 – Planet 바코드 포함 완전 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

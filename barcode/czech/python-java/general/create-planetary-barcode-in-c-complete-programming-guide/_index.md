@@ -49,10 +49,6 @@ title: Vytvoření planetárního čárového kódu v C# – Kompletní programo
 url: /cs/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření planetárního čárového kódu v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit planetární čárový kód**, ale nebyli jste si jisti, které vlastnosti upravit? Nejste v tom sami; symbologie Planet může působit trochu tajemně, dokud ji nevidíte v akci. V tomto průvodci **vygenerujeme planetární čárové kódy**, upravíme **vlastní výšku čárového kódu** a nakonec **exportujeme soubory s obrázkem čárového kódu**, které fungují v jakémkoli poštovním workflow.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit čárový kód s vlastní výškou – Jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Vytvořit obrázek čárového kódu C# – Příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

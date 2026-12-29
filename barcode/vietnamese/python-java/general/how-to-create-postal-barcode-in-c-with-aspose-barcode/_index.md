@@ -57,10 +57,6 @@ title: Cách tạo mã vạch bưu chính trong C# với Aspose.Barcode
 url: /vi/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# với Aspose.Barcode
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C#. Bạn sẽ học **cách lưu mã vạch** thành các tệp, chuyển đổi giữa kiểu thanh đầy và thanh rỗng, và **tạo hình ảnh mã vạch Planet** bằng thư viện Aspose.Barcode.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch bưu chính trong C# bằng Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [Cách tạo mã vạch bưu chính trong C# – ví dụ planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh và đầu ra PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

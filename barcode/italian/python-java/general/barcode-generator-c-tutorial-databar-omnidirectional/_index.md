@@ -37,10 +37,6 @@ title: 'Generatore di codici a barre C# tutorial: DataBar omnidirezionale'
 url: /it/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial generatore di codici a barre C# – crea codici DataBar Omnidirectional
 
 Se stai cercando un **barcode generator C# tutorial**, sei nel posto giusto. Questa guida ti accompagna nella creazione di un codice DataBar Omnidirectional, nella configurazione della XDimension in pixel e nella regolazione dell'altezza delle barre per generare immagini PNG.
@@ -184,8 +180,3 @@ I seguenti tutorial trattano argomenti strettamente correlati che si basano sull
 - [Come impostare la larghezza e regolare l'altezza per un codice GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Come impostare l'altezza del codice a barre, generare un codice DataBar in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [Come creare un codice Databar omnidirezionale in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

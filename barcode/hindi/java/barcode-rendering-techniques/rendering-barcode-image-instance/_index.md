@@ -48,10 +48,6 @@ url: /hi/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.BarCode के साथ बारकोड इमेज कैसे रेंडर करें
 
 ## परिचय
@@ -161,11 +157,3 @@ A: हाँ, टेम्पररी लाइसेंस [temporary license 
 - [Java में बारकोड जेनरेट कैसे करें: Aspose.BarCode के साथ स्ट्रीम्स में सेव करें](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Java में बारकोड जेनरेट करें – Aspose.BarCode के साथ इमेज रिज़ॉल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Java में बारकोड इमेज कैसे बनाएं – Aspose के साथ बॉर्डर जोड़ें](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

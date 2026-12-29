@@ -35,10 +35,6 @@ title: Как создать пример генератора штрихкод�
 url: /ru/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрих‑кодов на C# – полное руководство по программированию
 
 Если вам нужен **пример генератора штрих‑кодов** для проекта .NET, это руководство покажет, как создать, настроить и сохранить штрих‑код DataBar Omni‑Directional с помощью C#. Вы узнаете, как изменить высоту, отрегулировать размеры штрих‑кода и вывести высококачественное PNG‑изображение — всё в одном исполняемом консольном приложении.
@@ -270,8 +266,3 @@ namespace BarcodeDemo
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

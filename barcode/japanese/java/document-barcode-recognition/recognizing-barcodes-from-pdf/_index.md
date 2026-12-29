@@ -13,10 +13,6 @@ url: /ja/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからバーコードを読み取る（Java）
 
 ## はじめに
@@ -161,10 +157,3 @@ Visit the Aspose.BarCode [forum](https://forum.aspose.com/c/barcode/13) for supp
 **最終更新日:** 2026-04-08  
 **テスト環境:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

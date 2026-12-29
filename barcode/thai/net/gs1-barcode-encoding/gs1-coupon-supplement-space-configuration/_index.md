@@ -81,10 +81,6 @@ url: /th/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าพื้นที่เสริมคูปอง GS1
 
 ในบทแนะนำนี้คุณจะ **สร้างพื้นที่กำหนดเองของบาร์โค้ด** สำหรับพื้นที่เสริมคูปอง GS1 โดยใช้ Aspose.BarCode for .NET การปรับพื้นที่เสริมเป็นสิ่งสำคัญเมื่อคุณต้องการ **เพิ่มความอ่านได้ของบาร์โค้ด** บนสแกนเนอร์ความละเอียดต่ำหรือปฏิบัติตามขอบเขตที่กำหนดโดยผู้ค้าปลีก เมื่อจบคู่มือคุณจะเข้าใจว่าทำไมพื้นที่เสริมจึงสำคัญ วิธีการตั้งค่าโดยโปรแกรม และวิธีการสร้างภาพด้วยค่าพิกเซลที่แตกต่างกัน
@@ -196,11 +192,3 @@ A: ได้, ขอใบอนุญาตทดลองจาก [Aspose tem
 
 - [สร้างบาร์โค้ด Databar ของ Aspose.BarCode ด้วย .NET API – การกำหนดแถวและคอลัมน์](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

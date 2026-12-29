@@ -54,10 +54,6 @@ title: Python ile gezegen barkod PNG'si nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile planet barkod PNG'si nasıl oluşturulur
 
 Eğer **planet barkod PNG'si oluşturmanız** gerekiyorsa, bu öğretici sizi sürecin tamamı boyunca yönlendirecek. Ayrıca **planet barkod nasıl oluşturulur** adım adım öğrenecek, görünümünü yapılandıracak ve sonucu yüksek‑kaliteli bir PNG görüntüsü olarak kaydedeceksiniz.
@@ -185,8 +181,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Python'da barkod png oluşturma – Tam Aspose.Barcode Rehberi](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Python'da barkod PNG oluşturma – adım adım rehber](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Dolu ve boş çubuklu planet barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /th/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่า Structured Append ของ DataMatrix ด้วย Aspose.BarCode สำหรับ .NET
 
 หากคุณเป็นนักพัฒนาที่กำลังมองหา **how to read datamatrix** ด้วย structured append ในแอปพลิเคชัน .NET ของคุณ Aspose.BarCode for .NET คือโซลูชันที่คุณควรเลือก ในคู่มือแบบขั้นตอนนี้ เราจะพาคุณผ่านการสร้างและการถอดรหัสบาร์โค้ด DataMatrix ที่ถูกแบ่งออกเป็นหลายสัญลักษณ์ เมื่อจบบทเรียนนี้คุณจะสามารถสร้าง ตั้งค่า และอ่านบาร์โค้ด DataMatrix structured append ด้วย Aspose.BarCode for .NET ได้อย่างมั่นใจ
@@ -156,8 +152,3 @@ A5: ใช่, Aspose.BarCode for .NET รองรับประเภทบ�
 - [การเขียนโปรแกรม DataMatrix Reader ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [สร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [การกำหนดค่า Macro ของ DataMatrix อย่างเต็มที่ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

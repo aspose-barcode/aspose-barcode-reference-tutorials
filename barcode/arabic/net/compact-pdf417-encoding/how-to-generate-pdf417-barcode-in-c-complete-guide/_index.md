@@ -34,10 +34,6 @@ title: كيفية إنشاء رمز شريطي PDF417 في C# – دليل كا�
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شيفرة PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء شيفرة PDF417** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية ضبط حجم الشيفرة، عدد الأعمدة، ووضع الضغط، ثم حفظ النتيجة كملف PNG عالي الجودة.
@@ -166,8 +162,3 @@ dotnet run
 - [إنشاء شيفرة PDF417 في C# – دليل كامل مع تخطيط مضغوط](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [مثال Aspose barcode: إنشاء Macro PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [كيفية حفظ الشيفرة في C# – إنشاء شيفرات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

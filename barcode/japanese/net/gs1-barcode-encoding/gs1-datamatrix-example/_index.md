@@ -8,10 +8,6 @@ url: /ja/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 DataMatrix の例
 
 .NET アプリケーションで **C# を使ってバーコード画像を作成する** 信頼性の高い方法をお探しなら、Aspose.BarCode for .NET がプロセスを簡素化します。この強力なライブラリは、GS1 DataMatrix を含む幅広いシンボル体系をサポートし、低レベルのバーコードの詳細ではなくビジネスロジックに集中できるクリーンな API を提供します。次の数分で、GS1 DataMatrix バーコードの生成、外観のカスタマイズ、画像ファイルとしての保存方法を示す、実践的なサンプルを詳しく解説します。
@@ -112,18 +108,15 @@ A: はい、`gen.Parameters.Barcode.ForeColor`と`gen.Parameters.Barcode.BackCol
 **Q: 生成したバーコードをPDFに直接埋め込むことはできますか？** 
 A: はい、可能です。バーコードを`System.Drawing.Image`として取得し、Aspose.PDFなどのPDFライブラリを使用してPDFに追加してください。
 
-
 **Q: サポートされている.NETバージョンは？** 
 A: Aspose.BarCode for .NETは、.NET Framework 4.5以降、.NET Core 3.1以降、.NET 5、.NET 6以降をサポートしています。
 
 **Q: 小さなラベルのスキャン精度を向上させるにはどうすればよいですか？** 
 A: X軸の寸法を大きくし、静止領域（`gen.Parameters.Barcode.Margin`）を追加し、バーコードと背景のコントラストを十分に確保してください。
 
-
 ## 結論
 
 このチュートリアルでは、Aspose.BarCode for .NETを使用してGS1 DataMatrixバーコードを生成する**C#によるバーコード画像の作成**方法について説明しました。わずか数行のコードで、小売ソリューション、医療システム、物流プラットフォームなど、あらゆるアプリケーションに高品質のバーコードを組み込むことができます。ライブラリをさらに詳しく調べて、その他のシンボル体系、高度なレンダリングオプション、統合シナリオをご確認ください。
-
 
 詳細情報および詳細なドキュメントについては、[Aspose.BarCode for .NET のドキュメント](https://reference.aspose.com/barcode/net/) を参照してください。
 
@@ -134,10 +127,3 @@ A: X軸の寸法を大きくし、静止領域（`gen.Parameters.Barcode.Margin`
 **作者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

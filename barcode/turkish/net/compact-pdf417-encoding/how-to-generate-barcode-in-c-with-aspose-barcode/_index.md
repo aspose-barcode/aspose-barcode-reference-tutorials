@@ -30,10 +30,6 @@ title: Aspose.BarCode ile C#'ta barkod nasıl oluşturulur
 url: /tr/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode Kullanarak Barkod Oluşturma
 
 Bir .NET projesinde **barkod nasıl oluşturulur** bilmeniz gerekiyorsa, bu öğretici Aspose.BarCode kütüphanesini kullanarak tüm süreci adım adım gösterir. Ayrıca **barkod boyutunu ayarlamayı** öğrenecek ve görüntünün UI'nuz ya da baskı gereksinimlerinizle uyumlu olmasını sağlayacaksınız.
@@ -157,8 +153,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile Aspose Kullanarak PDF417 Barkod Görüntüsü Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose ile PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [C# ile Barkod Oluşturma – Tam Aspose.BarCode Kılavuzu](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe barcode‑eigenschappen instellen met de C# Barcode Generator
 url: /nl/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑eigenschappen in te stellen met de C# Barcode Generator
 
 Hoe barcode‑eigenschappen in te stellen is essentieel wanneer je nauwkeurige controle nodig hebt over de visuele stijl van een barcode. Deze gids laat zien hoe je een Planet‑barcode genereert, de module‑breedte van de barcode aanpast en de barcode‑afbeelding opslaat met de C# Barcode Generator.
@@ -180,8 +176,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode op te slaan in C# – PDF417‑barcodes genereren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator Tutorial: Hoe PDF417‑barcode te genereren in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Hoe foutniveau in PDF417‑barcode in te stellen – Complete gids](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

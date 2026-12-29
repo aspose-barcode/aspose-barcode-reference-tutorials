@@ -37,10 +37,6 @@ title: Cách điều chỉnh chiều cao thanh mã vạch trong trình tạo Dat
 url: /vi/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điều chỉnh chiều cao thanh mã vạch trong trình tạo DataBar Omni‑Directional
 
 Nếu bạn cần **điều chỉnh chiều cao thanh mã vạch** cho mã DataBar Omni‑Directional, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ Python đầy đủ, có thể chạy được, thay đổi chiều cao thanh từ 30 px lên 60 px trong khi giữ nguyên kích thước X‑dimension và định dạng ảnh.
@@ -205,8 +201,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

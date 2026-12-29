@@ -35,10 +35,6 @@ title: كيفية إنشاء باركود Postal Planet في C# – دليل خ�
 url: /ar/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي كوكب البريد في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صور رمز شريطي كوكب البريد** في تطبيق .NET، يوضح لك هذا الدرس حلاً جاهزًا للتنفيذ. سواءً كنت تبني نظامًا لطباعة ملصقات البريد أو أداة للتحقق من العناوين، سترى بالضبط كيفية توليد كل من إصدارات الشرائط المملوءة والشرائط الفارغة باستخدام فئة Aspose.Barcode `BarcodeGenerator`.
@@ -179,8 +175,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [إنشاء صورة رمز شريطي Planet في C# – كيفية توليد رمز شريطي بريدي](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [مولد رمز شريطي C# – مثال إنشاء رمز شريطي Planet وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [إنشاء رمز شريطي Planet في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

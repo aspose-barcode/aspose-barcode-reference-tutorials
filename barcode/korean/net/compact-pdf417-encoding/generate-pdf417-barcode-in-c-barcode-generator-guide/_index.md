@@ -31,10 +31,6 @@ title: C#에서 PDF417 바코드 생성 – 바코드 생성 가이드
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 바코드 생성기 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드**를 생성해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. Aspose.BarCode 라이브러리를 사용하면 바이너리 데이터를 인코딩하고, PDF417 인코더를 바이너리 모드로 전환하며, 몇 줄의 C# 코드만으로 고해상도 PNG 이미지를 출력할 수 있습니다.
@@ -94,8 +90,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## Step 4: 바코드 생성기 초기화 및 PDF417을 바이너리 모드로 구성
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 설명합니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -103,8 +97,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 바코드 생성 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET을 사용한 사용자 지정 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

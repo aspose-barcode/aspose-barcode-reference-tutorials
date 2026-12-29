@@ -34,10 +34,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C
 url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα barcode PDF417** σε μια εφαρμογή .NET, βρίσκεστε στο σωστό μέρος. Είτε εκτυπώνετε ετικέτες boarding‑pass, κωδικοποιείτε δεδομένα αποθέματος, είτε δημιουργείτε σύστημα κινητών εισιτηρίων, το PDF417 παρέχει υψηλής χωρητικότητας, δισδιάστατα barcodes. Αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε την εικόνα με το Aspose.BarCode και πώς να ορίσετε τις στήλες ώστε το barcode να παραμείνει όσο το δυνατόν πιο συμπαγές.
@@ -220,11 +216,6 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 **Δοκιμάστηκε με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -234,11 +225,3 @@ dotnet add package Aspose.BarCode
 - [Δημιουργία Pdf417 Barcode With Aspose – Πλήρης Οδηγός](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Δημιουργία Pdf417 Barcode In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: How to generate barcode with a Planet barcode in Python
 url: /python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate barcode with a Planet barcode in Python
 
 If you need to know **how to generate barcode** in Python, this guide walks you through the entire process. We'll also show you how to **create planet barcode** with customizable dimensions and empty bars, then save the result as a PNG image.
@@ -231,17 +227,10 @@ You can now extend this foundation to:
 
 Happy coding, and may your scans always be spot‑on!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

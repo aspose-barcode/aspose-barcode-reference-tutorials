@@ -56,10 +56,6 @@ title: Jak uložit obrázky čárových kódů v C# – kompletní průvodce
 url: /cs/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit obrázky čárových kódů v C# – kompletní průvodce
 
 Pokud potřebujete **jak uložit čárový kód** obrázky v .NET aplikaci, tento tutoriál vám ukáže připravené řešení. Naučíte se generovat PDF417 čárové kódy, použít emulaci Code 128 a zapsat vzniklé PNG soubory na disk.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /el/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την αναγνωσιμότητα των barcode με προσαρμοσμένες διαστάσεις σε Java
 
 ## Εισαγωγή
@@ -242,10 +238,3 @@ A: Απόλυτα. Χρησιμοποιήστε `BarCodeImageFormat.Png` και 
 - [Ρύθμιση ανάλυσης εικόνας Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Ρύθμιση μονάδας μεγέθους εικόνας Barcode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Διαμόρφωση προσαρμοσμένου μεγέθους Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

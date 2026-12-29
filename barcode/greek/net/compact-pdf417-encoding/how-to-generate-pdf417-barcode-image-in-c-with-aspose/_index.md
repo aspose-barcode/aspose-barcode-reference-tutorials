@@ -39,10 +39,6 @@ title: Πώς να χρησιμοποιήσετε το barcode generator aspose 
 url: /el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το barcode generator aspose για το PDF417 barcode σε C#
 
 Η δημιουργία μιας εικόνας barcode PDF417 σε C# μπορεί να μοιάζει με λαβύρινθο, ειδικά όταν πρέπει να ενσωματώσετε μεταδεδομένα MacroPDF417 για παρακολούθηση επιπέδου επιχείρησης. Σε αυτόν τον οδηγό θα μάθετε πώς να χρησιμοποιήσετε το **barcode generator aspose** για να δημιουργήσετε ένα υψηλής πυκνότητας barcode PDF417, να διαμορφώσετε τα πλούσια πεδία μεταδεδομένων του και να εξάγετε το αποτέλεσμα ως ένα καθαρό αρχείο PNG που σαρώνεται αξιόπιστα σε οποιαδήποτε συσκευή.
@@ -206,10 +202,3 @@ A: Ναι, μπορείτε να κωδικοποιήσετε συμβολοσε
 - [Παράδειγμα Aspose Barcode Δημιουργία Macro Pdf417 σε C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Δημιουργία Pdf417 Barcode με Aspose – Πλήρης Οδηγός](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Δημιουργία Pdf417 Barcode σε C – Οδηγός βήμα-βήμα](/barcode/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

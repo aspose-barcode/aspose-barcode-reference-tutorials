@@ -34,10 +34,6 @@ title: 바코드 생성기 튜토리얼 – 플래닛 PNG 바코드 만들기
 url: /ko/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성 튜토리얼 – Planet PNG 바코드 만들기
 
 바코드 생성 튜토리얼을 찾고 있다면, 이 가이드는 Planet (POSTNET) 바코드를 생성하고, 바코드 크기를 변경하며, Python을 사용해 PNG 이미지로 저장하는 방법을 정확히 보여줍니다. 메일 라벨이나 재고 추적을 위한 바코드가 필요하든, 몇 단계만으로 완전하고 실행 가능한 예제를 얻을 수 있습니다.
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [Python으로 Planet 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python에서 Planet 바코드 생성 전체 바코드 생성 튜토리얼](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Python 바코드 생성 예제에서 PNG 저장 방법](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

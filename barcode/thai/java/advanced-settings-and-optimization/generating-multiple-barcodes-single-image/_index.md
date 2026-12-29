@@ -55,10 +55,6 @@ url: /th/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง QR code java – สร้างบาร์โค้ดหลายรายการบนภาพเดียว
 
 ## บทนำ
@@ -243,10 +239,3 @@ A: ตรวจสอบว่าการคำนวณ `offset` และข�
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

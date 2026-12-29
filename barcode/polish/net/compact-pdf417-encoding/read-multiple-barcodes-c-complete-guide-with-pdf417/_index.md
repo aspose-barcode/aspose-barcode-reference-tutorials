@@ -61,10 +61,6 @@ title: Jak dekodować PDF417 i odczytywać wiele kodów kreskowych w C#
 url: /pl/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekodować PDF417 i odczytywać wiele kodów kreskowych w C#
 
 Zastanawiałeś się kiedyś, jak **read multiple barcodes C#** z jednego obrazu? Może masz paczkę etykiet wysyłkowych, kolaż biletów lub dokument PDF417, który zawiera kilka kodów w jednym zdjęciu. W mojej codziennej pracy natknąłem się dokładnie na taki problem — dopóki nie odkryłem `BarCodeReader` z Aspose.BarCode. Ten samouczek pokaże Ci, jak dekodować każdy kod kreskowy na obrazie, określić, czy każdy PDF417 jest w trybie kompaktowym (skróconym) i obsłużyć wyniki w przejrzysty sposób.
@@ -267,10 +263,3 @@ A: Jeden plik licencji może być używany na wielu serwerach, pod warunkiem że
 **Ostatnia aktualizacja:** 2026-10-04  
 **Testowano z:** Aspose.BarCode 23.9 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

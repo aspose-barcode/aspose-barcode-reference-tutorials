@@ -61,10 +61,6 @@ title: Jak wygenerować kod kreskowy z ECI przy użyciu Aspose.Barcode w Pythoni
 url: /pl/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy z ECI przy użyciu Aspose.Barcode w Pythonie
 
 Jeśli potrzebujesz wiedzieć **jak generować kod kreskowy**, który zawiera zarówno zwykłe znaki, jak i dane zakodowane przy użyciu ECI, ten przewodnik pokazuje cały proces. Zobaczysz dokładnie **jak dodać eci** sekcje, dostosujesz rozmiar i zapiszesz obraz na dysku przy użyciu jednego, uruchamialnego skryptu.
@@ -245,17 +241,10 @@ os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak wygenerować obraz kodu kreskowego z dostosowaniem dodatkowej przestrzeni przy użyciu Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Jak wygenerować kod DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

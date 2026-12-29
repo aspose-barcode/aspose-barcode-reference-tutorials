@@ -31,10 +31,6 @@ title: 如何在 C# 中生成条形码 – 使用 DataBar Expanded 创建条形�
 url: /zh/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成条形码 – 使用 DataBar Expanded 创建条形码图像 C#
 
 在需要将机器可读数据嵌入应用程序时，生成条形码是常见需求。本文档展示了如何使用 Aspose.BarCode 库在 C# 中创建条形码图像、禁用 2‑D 复合组件，并将结果保存为 PNG 文件。
@@ -231,8 +227,3 @@ Barcode images generated successfully.
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

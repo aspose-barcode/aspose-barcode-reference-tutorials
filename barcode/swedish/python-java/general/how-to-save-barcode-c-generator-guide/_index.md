@@ -35,10 +35,6 @@ title: Hur man sparar streckkod – C#‑generatorguide
 url: /sv/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkod – Komplett C#‑handledning
 
 Har du någonsin undrat **hur man sparar streckkod**‑filer direkt från din C#‑app? Du är inte ensam—utvecklare behöver ständigt ett pålitligt sätt att generera en DataBar och sedan exportera den streckkodsbilden för fakturor, biljetter eller produktetiketter. I den här guiden går vi igenom en kort, end‑to‑end‑lösning som använder **BarcodeGenerator**‑klassen, så att du kan generera en DataBar, justera bildförhållandet och slutligen exportera streckkodsbilden med bara några rader kod.
@@ -241,8 +237,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

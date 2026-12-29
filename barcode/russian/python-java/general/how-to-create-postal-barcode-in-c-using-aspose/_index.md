@@ -35,10 +35,6 @@ title: Как создать почтовый штрих‑код в C# с по�
 url: /ru/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый штрих‑код в C# с использованием Aspose
 
 Если вам нужно **создать почтовый штрих‑код** для процесса рассылки, это руководство покажет вам точные шаги. Вы увидите, как настроить объект генератора штрих‑кода в C#, отрегулировать размеры и создать PNG‑изображение, соответствующее почтовым стандартам.
@@ -159,8 +155,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

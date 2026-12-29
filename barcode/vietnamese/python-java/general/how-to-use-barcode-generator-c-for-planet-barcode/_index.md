@@ -33,10 +33,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho mã vạch Planet
 url: /vi/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng barcode generator C# cho mã vạch Planet
 
 Nếu bạn cần một **barcode generator C#** có thể tạo mã vạch Planet, hướng dẫn này sẽ cung cấp cho bạn giải pháp hoàn chỉnh. Bạn sẽ học **cách tạo dữ liệu barcode**, tùy chỉnh giao diện, và **xuất hình ảnh barcode** dưới dạng file PNG chỉ với vài dòng code.
@@ -182,17 +178,10 @@ Những mở rộng này sẽ giúp bạn hiểu sâu hơn về tự động ho�
 
 **Tóm tắt:** Tutorial này đã trình bày quy trình **barcode generator C#** hoàn chỉnh — tạo mã vạch Planet, tùy chỉnh giao diện, và **xuất hình ảnh barcode** dưới dạng PNG. Bạn có thể áp dụng cùng một mẫu cho các ký hiệu, định dạng ảnh và đích xuất khác. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

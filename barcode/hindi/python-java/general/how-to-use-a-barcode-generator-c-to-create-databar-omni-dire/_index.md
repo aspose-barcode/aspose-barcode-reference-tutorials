@@ -35,10 +35,6 @@ title: डेटाबार ओम्नी‑डायरेक्शनल �
 url: /hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड कैसे बनाएं
 
 यदि आपको एक **barcode generator C#** चाहिए जो उच्च‑गुणवत्ता वाले PNG इमेज बना सके, तो यह गाइड आपकी मदद करेगा। आप सीखेंगे कि कैसे बारकोड PNG फ़ाइलें जनरेट करें, DataBar Omni‑directional बारकोड बनाएं, और अपने IDE से बाहर निकले बिना बारकोड की ऊँचाई समायोजित करें।
@@ -197,8 +193,3 @@ foreach (var gtin in gtins)
 - [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode .NET API का उपयोग करके वन-डायमेंशनल डेटाबार 2D बारकोड जनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण-दर-चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

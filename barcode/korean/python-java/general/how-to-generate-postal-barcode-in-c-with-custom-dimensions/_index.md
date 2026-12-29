@@ -33,10 +33,6 @@ title: C#에서 사용자 지정 크기로 우편 바코드 생성하는 방법
 url: /ko/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 치수로 우편 바코드 생성하는 방법
 
 C#에서 우편 바코드를 생성해야 하는 경우, 이 가이드는 전체 워크플로를 보여줍니다. 바 높이를 제어하고, 바코드 X 차원을 조정하며, 적절한 바코드 이미지 형식을 선택하는 방법을 확인할 수 있습니다.
@@ -233,8 +229,3 @@ class Program
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

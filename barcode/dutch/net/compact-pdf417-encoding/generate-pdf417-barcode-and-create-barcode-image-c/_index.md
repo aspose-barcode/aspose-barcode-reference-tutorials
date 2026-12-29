@@ -31,10 +31,6 @@ title: Genereer PDF417‑barcode en maak barcode‑afbeelding C#
 url: /nl/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417‑streepjescode genereren en barcode‑afbeelding maken C#
 
 Als je **PDF417‑streepjescode** moet genereren in een .NET‑applicatie, laat deze tutorial je precies zien hoe je dat doet. Je ziet een volledig, uitvoerbaar voorbeeld dat een barcode maakt, de lay‑out aanpast en het resultaat opslaat als een PNG‑afbeelding.
@@ -189,17 +185,10 @@ Je weet nu hoe je **PDF417‑streepjescode** kunt **genereren in C#** en **barco
 - Leer hoe je PDF417‑streepjescodes leest met Aspose.BarCode’s `BarCodeReader`.  
 - Integreer de gegenereerde PNG in ASP.NET Core MVC‑views voor dynamische barcode‑rendering.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

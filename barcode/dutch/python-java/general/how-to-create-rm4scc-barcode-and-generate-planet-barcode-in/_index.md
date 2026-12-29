@@ -34,10 +34,6 @@ title: Hoe maak je een RM4SCC‑barcode en genereer je een planet‑barcode in C
 url: /nl/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een RM4SCC-barcode en genereer je een planet-barcode in C#
 
 Als je een **RM4SCC-barcode** moet maken voor posttoepassingen, laat deze gids je de exacte stappen zien. Je leert ook hoe je een **planet-barcode** kunt **genereren** met zowel automatische als vaste hoogtes, zodat dezelfde code werkt voor elke post‑symbologie.
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak RM4SCC-barcode in C# – Volledige gids voor het instellen van de hoogte](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Barcodegenerator C# – maak Planet-barcode en RM4SCC-voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Genereer postale barcode in C# – Complete gids met Planet-barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

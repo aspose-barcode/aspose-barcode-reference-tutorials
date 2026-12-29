@@ -33,10 +33,6 @@ title: 'Barcode‑Generator‑Tutorial: Ungültige Codes in C# abfangen'
 url: /de/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-Generator-Tutorial – Ungültige Codes in C# abfangen
 
 Wenn Sie nach einem **Barcode-Generator-Tutorial** suchen, das nicht nur ein Barcode‑Bild erstellt, sondern Ihre Anwendung auch vor fehlerhaften Eingaben schützt, sind Sie hier genau richtig. Dieser Leitfaden führt Sie durch den gesamten Arbeitsablauf: Installation der Bibliothek, Konfiguration der Validierung, Generierung des Bildes und Behandlung der Ausnahme, wenn der Code‑Text ungültig ist.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode‑Bild mit zusätzlicher Raum‑Anpassung mit Aspose.BarCode erzeugt](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

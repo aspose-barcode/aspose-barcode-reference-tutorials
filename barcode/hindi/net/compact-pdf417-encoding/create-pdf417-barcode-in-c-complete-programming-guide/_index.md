@@ -53,10 +53,6 @@ title: C# में PDF417 बारकोड बनाएं – पूर्�
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF417 Barcode in C# – Complete Programming Guide
 
 क्या आपने कभी सोचा है कि **PDF417 बारकोड** को .NET प्रोजेक्ट में बिना अनगिनत फ़ोरम थ्रेड्स के खोजे कैसे **बनाया** जाए? आप अकेले नहीं हैं। चाहे आप टिकटिंग सिस्टम, बोर्डिंग‑पास प्रिंटर, या सुरक्षित आईडी कार्ड बना रहे हों, PDF417 बारकोड बहुत सारा डेटा एक कॉम्पैक्ट, स्कैन करने योग्य इमेज में समा सकता है।
@@ -221,8 +217,3 @@ namespace Pdf417Demo
 - [बारकोड कैसे बनाएं – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

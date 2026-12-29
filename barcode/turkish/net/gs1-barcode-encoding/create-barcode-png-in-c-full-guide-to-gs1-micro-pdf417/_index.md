@@ -63,10 +63,6 @@ title: C#'ta barkod PNG oluşturma – GS1 Micro PDF417 tam rehberi
 url: /tr/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barcode PNG Oluşturma – GS1 Micro PDF417 Tam Kılavuzu
 
 .NET uygulamasında **barcode PNG oluştur**manız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. C#'ta bir PDF417 barkodu oluşturmayı öğrenecek ve üretimde çalışan **barcode generator usage** desenlerini göreceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode ile DataMatrix C40 kullanarak PNG Kaydetme](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Konfigürasyonu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

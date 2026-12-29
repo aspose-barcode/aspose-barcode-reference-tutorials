@@ -69,10 +69,6 @@ title: Crea immagine del codice a barre Planet in C# – Come generare il codice
 url: /it/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un'immagine di barcode Planet in C# – Come generare un barcode postale
 
 Ti è mai capitato di dover **creare un'immagine di barcode Planet** in un progetto .NET ma non sapevi da dove cominciare? Non sei l'unico. In questa guida ti mostreremo **come generare un barcode postale** usando Aspose.BarCode, e poi ti mostreremo **come salvare l'immagine del barcode** su disco come file PNG.  
@@ -283,8 +279,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare PNG usando DataMatrix C40 con Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Come creare la zona silenziosa del barcode per Code 16K usando Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Generare immagine di barcode – Code 93 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

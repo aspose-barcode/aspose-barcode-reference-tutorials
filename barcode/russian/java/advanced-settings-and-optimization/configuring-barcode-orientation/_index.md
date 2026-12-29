@@ -56,10 +56,6 @@ title: Как обнаружить ориентацию barcode в Java с Aspos
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как определить ориентацию штрихкода в Java с Aspose.BarCode
 
 ## Введение
@@ -193,10 +189,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Чтение штрихкода из изображения – мастерство извлечения области штрихкода в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Чтение штрихкода Java: высокопроизводительный считыватель штрихкодов для ускоренной обработки изображений](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Как читать 1D штрихкоды в Java с помощью Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

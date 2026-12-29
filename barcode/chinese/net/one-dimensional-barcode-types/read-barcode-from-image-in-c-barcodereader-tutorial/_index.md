@@ -33,10 +33,6 @@ title: 在 C# 中从图像读取条形码 – BarCodeReader 教程
 url: /zh/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像读取条码 – BarCodeReader 教程
 
 如果您需要在 .NET 应用程序中 **从图像读取条码**，本指南将向您展示如何使用 `BarCodeReader` 类完成此操作。您还将了解如何 **在 C# 中读取多个条码**、解码 PDF417 符号，以及获取一个完整的 **C# BarCodeReader 示例**，可以直接复制到您的项目中。
@@ -242,7 +238,6 @@ PDF417 text: 0987654321
 * 尝试使用 `ReaderParameters` 对象来调节检测速度和准确度。  
 * 将条码读取与图像预处理库结合使用（
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整的可运行代码示例，并配有逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -250,8 +245,3 @@ PDF417 text: 0987654321
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีตั้งค่าคุณสมบัติบาร์�
 url: /th/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าคุณสมบัติของบาร์โค้ดด้วย C# Barcode Generator
 
 การตั้งค่าคุณสมบัติของบาร์โค้ดเป็นสิ่งสำคัญเมื่อคุณต้องการควบคุมสไตล์การแสดงผลของบาร์โค้ดอย่างแม่นยำ คู่มือนี้จะแสดงวิธีสร้างบาร์โค้ดประเภท Planet ปรับความกว้างของโมดูลบาร์โค้ด และบันทึกภาพบาร์โค้ดโดยใช้ C# Barcode Generator.
@@ -176,8 +172,3 @@ class Program
 - [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [บทเรียน Barcode Generator: วิธีสร้างบาร์โค้ด PDF417 ใน C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [วิธีตั้งค่าระดับข้อผิดพลาดในบาร์โค้ด PDF417 – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

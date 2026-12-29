@@ -69,10 +69,6 @@ title: Jak uložit čárový kód v C# – kompletní průvodce generátorem č�
 url: /cs/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód v C# – kompletní průvodce generátorem čárových kódů
 
 Ukládání obrázků čárových kódů v C# je běžný požadavek, když potřebujete vložit poštovní čárové kódy do faktur, přepravních štítků nebo inventárních značek. Tento průvodce vás provede praktickým **c# barcode generator** pracovním postupem, od vytvoření Planet čárového kódu až po export jak vyplněných, tak prázdných PNG souborů.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

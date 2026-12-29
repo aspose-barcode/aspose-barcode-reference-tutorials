@@ -51,10 +51,6 @@ url: /pt/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler código de barras java e extrair a região de imagens
 
 Em aplicações Java modernas, **ler um código de barras a partir de uma imagem** é uma necessidade frequente—seja ao construir sistemas de inventário, validadores de ingressos ou soluções mobile‑first. Aspose.BarCode for Java torna essa tarefa simples, permitindo extrair informações precisas da região do código de barras com apenas algumas linhas de código. Neste tutorial percorreremos um **exemplo completo de leitor de código de barras java**, mostraremos como **reconhecer código de barras em imagem**, e explicaremos por que extrair a região do código de barras é importante para o processamento subsequente.
@@ -180,10 +176,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

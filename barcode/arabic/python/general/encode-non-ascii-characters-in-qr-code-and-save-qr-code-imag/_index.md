@@ -35,10 +35,6 @@ title: ترميز الأحرف غير ASCII في رمز QR وحفظ صورة ا�
 url: /ar/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترميز الأحرف غير ASCII في رمز QR وحفظ صورة رمز QR
 
 إذا كنت بحاجة إلى **ترميز الأحرف غير ASCII** في رمز QR، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك ثم **حفظ صورة رمز QR** على القرص. سواء كنت تتعامل مع بيانات روسية أو صينية أو إيموجي، يتيح لك ExtCodetextBuilder خلط النص العادي والقطاعات المشفرة بـ ECI دون الحاجة إلى تعديل البايتات يدويًا.
@@ -202,8 +198,3 @@ QR code saved to output/qr_extended.png
 - [كيفية توليد صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [توليد باركود Code128 باستخدام Aspose.Barcode Python – دليل كامل](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [عرض اسم المنتج باستخدام مكتبة الباركود Python – دليل خطوة بخطوة](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

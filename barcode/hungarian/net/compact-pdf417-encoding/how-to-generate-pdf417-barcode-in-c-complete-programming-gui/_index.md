@@ -56,10 +56,6 @@ title: PDF417 vonalkód generálása C#-ban – teljes programozási útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#-ban – teljes programozási útmutató
 
 Ha **PDF417 vonalkódot** kell generálnod egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan teheted meg. Egy teljes, futtatható példát láthatsz, amely PDF417 vonalkódot hoz létre, beállítja a méreteit, és PNG képként menti el.
@@ -242,8 +238,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban és állítsuk be a vonalkód méretét](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban a Barcode Generator használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

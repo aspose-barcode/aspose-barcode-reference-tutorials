@@ -32,10 +32,6 @@ title: 條碼產生器教學：製作與自訂條碼
 url: /zh-hant/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條碼產生器教學：建立與自訂條碼
 
 如果您需要 **barcode generator tutorial**，本指南將帶您完整了解如何從文字建立條碼、客製化外觀，並匯出為影像。無論您是建立運送標籤系統或產品庫存工具，都能看到如何在幾行程式碼內自訂條碼尺寸、顏色與檔案格式。
@@ -184,8 +180,3 @@ class Program
 - [學習如何在 Java 中使用 Aspose.BarCode 產生與定位條碼文字 – 客製化文字與樣式](/barcode/english/java/text-and-styling/)
 - [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [如何在 Java 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

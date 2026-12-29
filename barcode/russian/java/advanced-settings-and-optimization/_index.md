@@ -52,10 +52,6 @@ url: /ru/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение читаемости штрих‑кода с помощью пользовательских размеров в Java
 
 ## Введение
@@ -241,10 +237,3 @@ Measure barcode readability with a quality percentage metric.
 - [Установка разрешения изображения штрих‑кода](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Установка единицы измерения размера изображения штрих‑кода](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Настройка пользовательского размера штрих‑кода](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

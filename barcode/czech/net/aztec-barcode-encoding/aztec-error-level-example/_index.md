@@ -37,10 +37,6 @@ url: /cs/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit aztec barcode .net s korekcí chyb
 
 V tomto krok‑za‑krokem tutoriálu se naučíte, jak **create aztec barcode .net** obrázky, které obsahují různé úrovně korekce chyb pomocí knihovny Aspose.BarCode pro .NET. Ať už potřebujete robustní čárový kód pro balení, vstupenky nebo mobilní skenování, řízení úrovně chyb vám pomáhá vyvážit kapacitu dat a odolnost vůči poškození. Provedeme vás každou konfigurační možností, ukážeme vám přesný kód, který potřebujete, a vysvětlíme, proč je každé nastavení důležité.
@@ -182,11 +178,3 @@ Pokud narazíte na jakékoli potíže, komunita je aktivní na [fóru Aspose.Bar
 - [Kódování textu Aztec kódu pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Ovládání režimu symbolu Aztec pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

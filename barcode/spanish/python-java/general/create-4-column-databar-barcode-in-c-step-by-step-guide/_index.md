@@ -51,10 +51,6 @@ title: Crear código de barras databar de 4 columnas en C# – guía paso a paso
 url: /es/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras databar de 4 columnas en C# – guía paso a paso
 
 Si necesitas **crear un código de barras databar de 4 columnas** en C#, este tutorial te muestra exactamente cómo hacerlo. Recorreremos la generación de un código de barras DataBar Expanded Stacked, la configuración de cuatro columnas y el guardado del resultado como una imagen PNG.
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Crear imagen de código de barras c# – Configurar filas y columnas de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

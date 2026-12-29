@@ -64,10 +64,6 @@ title: كيفية تعيين الترخيص في Aspose.BarCode للبايثون
 url: /ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الترخيص في Aspose.BarCode للبايثون – دليل كامل
 
 هل تساءلت يومًا **كيفية ضبط الترخيص** لـ Aspose.BarCode عندما تكتب كودًا في Python .NET؟ لست وحدك—فالعديد من المطورين يواجهون مشكلة في اللحظة التي يحاولون فيها تشغيل أول سكريبت لتوليد الباركود لأن المكتبة ترفض العمل بدون ترخيص صالح.  
@@ -223,8 +219,6 @@ else:
 
 بجمع كل شيء معًا، إليك سكريبت واحد يمكنك تشغيله فورًا. يقوم بتثبيت الحزمة (إذا لزم الأمر)، يطبق الترخيص، يتحقق منه، وأخيرًا ينشئ صورة QR بسيطة.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -232,8 +226,3 @@ else:
 - [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [توليد باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [إنشاء باركود باستخدام Aspose - ضبط أبعاد X و Y في Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

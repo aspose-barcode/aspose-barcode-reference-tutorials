@@ -31,10 +31,6 @@ title: バーコードジェネレーター C# – バーコード画像を生�
 url: /ja/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – バーコード画像の生成
 
 DataBar Expanded Stacked 用のバーコード画像を生成できる barcode generator C# が必要な場合、このガイドでは全工程を解説します。列と行の設定方法、PNG への保存方法、他のシンボロジーへのコード適用方法を学べます。
@@ -211,8 +207,3 @@ barcode generator C# でバーコード画像を生成できるようになっ�
 - [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

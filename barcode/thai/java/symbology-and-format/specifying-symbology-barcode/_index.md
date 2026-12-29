@@ -39,10 +39,6 @@ url: /th/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดสัญลักษณ์สำหรับบาร์โค้ดใน Java
 
 ## บทนำ
@@ -136,14 +132,7 @@ A: เยี่ยมชม [Aspose.BarCode forum](https://forum.aspose.com/c/ba
 **ทดสอบด้วย:** Aspose.BarCode Java 24.12 (latest)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 - [วิธีสร้างบาร์โค้ดใน Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [สร้างบาร์โค้ด Java - ตั้งค่าข้อความโค้ดโดยใช้ Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

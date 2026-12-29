@@ -32,10 +32,6 @@ title: 条形码生成器教程：创建和自定义条形码
 url: /zh/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器教程：创建和自定义条形码
 
 如果您需要 **条形码生成器教程**，本指南将带您完整了解如何从文本生成条形码、定制外观并导出为图像。无论您是在构建运输标签系统还是产品库存工具，都能看到如何仅用几行代码自定义条形码的尺寸、颜色和文件格式。
@@ -179,7 +175,6 @@ class Program
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式，每个资源都提供了完整的可运行代码示例和逐步解释。
@@ -187,8 +182,3 @@ class Program
 - [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/english/java/text-and-styling/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 C# 中產生郵政條碼 – planet 範例
 url: /zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生郵政條碼 – Planet 範例
 
 如果您需要在 C# 中產生郵政條碼，本指南將一步步帶您完成完整解決方案。您將看到一個實用的 Planet 條碼範例，能編碼數字字串、設定條碼寬度，並儲存實心與空心條紋圖像。
@@ -235,8 +231,3 @@ namespace PostalBarcodeDemo
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

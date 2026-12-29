@@ -34,10 +34,6 @@ title: Как задать высоту штрихкода и сгенериро
 url: /ru/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить высоту штрихкода, сгенерировать DataBar штрихкод в C#
 
 Если вам нужно **как установить высоту штрихкода** программно, это руководство покажет точные шаги. Вы узнаете, как сгенерировать DataBar Omni‑directional штрихкод, отрегулировать его высоту и сохранить обе версии в виде PNG‑файлов.
@@ -202,8 +198,3 @@ class Program
 - [Как генерировать и регулировать высоту штрихкода для односторонних Databar с помощью Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Как создать PNG‑изображения Databar с C# и Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Как генерировать штрихкод, задавать пользовательский размер и сохранять изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ar/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح الباركود الضبابي عن طريق ضبط DPI في جافا
 
 ## مقدمة
@@ -205,10 +201,3 @@ bb.save(dataDir + "barcode-image-resolution.jpg");
 - [كيفية إنشاء باركود Aspose Java - ضبط جودة الصورة](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [حجم باركود مخصص جافا – إعدادات متقدمة وتحسين](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

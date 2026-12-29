@@ -13,10 +13,6 @@ url: /ko/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 이미지 회전
 
 ## 소개
@@ -130,10 +126,3 @@ A: 아니요. Aspose.BarCode는 회전 중에도 바코드 데이터 무결성�
 **마지막 업데이트:** 2026-05-04  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

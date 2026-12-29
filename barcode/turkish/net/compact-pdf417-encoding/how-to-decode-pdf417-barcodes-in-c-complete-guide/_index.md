@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: C#'ta PDF417 barkodlarını nasıl çözeriz – tam rehber
 url: /tr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C#'ta PDF417 barkodlarını nasıl çözümleyebilirsiniz – eksiksiz rehber
 
@@ -254,8 +250,3 @@ Yalnızca tek bir barkod türünü algılamanız gerektiğinde, `DecodeType.Macr
 `ReadBarCodes()` yöntemi bir `BarCodeResultCollection` döndürür. Görüntü sadece bir PDF417 sembolü içeriyor olsa bile koleksiyon hâlâ çalışır; bu da ek koşullara ihtiyaç duymadan her zaman **read multiple barcodes** yapacak kod yazabileceğiniz anlamına gelir. Farklı sembolojileri birleştiren görüntülerde (ör. PDF417 + QR) aynı döngü her birini ortaya çıkarır ve `result.CodeTypeName` ile filtreleyebilirsiniz.
 
 ### Example filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

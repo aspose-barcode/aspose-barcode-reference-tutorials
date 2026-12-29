@@ -53,10 +53,6 @@ title: 塗りつぶしと空白のバーで惑星バーコードを作成する�
 url: /ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フィルドバーとエンプティバーでプラネットバーコードを作成する方法
 
 C#で **planet barcode** 画像を作成する必要がある場合、このガイドではフィルドバーとエンプティバーの両方のバージョンを生成する方法を正確に示します。バー幅（X‑dimension）の設定方法、`FilledBars` プロパティの切り替え、結果を PNG ファイルとして保存する方法を、すべて Aspose.Barcode ライブラリを使用して解説します。
@@ -236,8 +232,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

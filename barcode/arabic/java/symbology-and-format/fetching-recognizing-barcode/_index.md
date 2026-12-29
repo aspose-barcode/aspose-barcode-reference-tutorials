@@ -15,10 +15,6 @@ url: /ar/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة الباركود Java – جلب وتعرف على الباركود
 
 ## مقدمة
@@ -148,10 +144,3 @@ System.out.println(ex.getMessage());
 **آخر تحديث:** 2026-04-29  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

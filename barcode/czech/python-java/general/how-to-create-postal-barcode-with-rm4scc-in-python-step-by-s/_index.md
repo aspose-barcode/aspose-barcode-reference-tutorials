@@ -34,10 +34,6 @@ title: Jak vytvořit poštovní čárový kód RM4SCC v Pythonu – krok za krok
 url: /cs/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit poštovní čárový kód s RM4SCC v Pythonu – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit poštovní čárový kód** pro poštovní systém, tento průvodce vám přesně ukáže, jak v Pythonu vygenerovat čárový kód RM4SCC. Uvidíte, jak nastavit X‑dimenzi, nastavit vlastní výšku čáry a uložit výsledek jako PNG obrázek – vše v jediném, samostatném skriptu.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

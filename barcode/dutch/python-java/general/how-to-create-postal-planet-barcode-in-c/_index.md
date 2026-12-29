@@ -48,10 +48,6 @@ title: Hoe maak je een Postal Planet‑barcode in C#
 url: /nl/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een postal planet barcode in C#
 
 Als je een **postal planet barcode** moet maken in een .NET‑applicatie, laat deze gids je precies zien **hoe je een planet barcode genereert** met behulp van de Aspose.BarCode‑bibliotheek. Je ziet hoe je de X‑dimension configureert, schakelt tussen gevulde en lege staven, en de afbeeldingen opslaat in PNG‑formaat.
@@ -245,8 +241,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een lege planet barcode, genereer postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Hoe breedte instellen en een Planet barcode genereren in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Genereer Postal Barcode in C# – Complete gids met Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

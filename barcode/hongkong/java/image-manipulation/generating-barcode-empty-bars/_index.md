@@ -13,10 +13,6 @@ url: /zh-hant/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立帶空白條的 Code128 條碼
 
 ## 簡介
@@ -148,10 +144,3 @@ A: 是 – 在迴圈內實例化新的 `BarcodeGenerator`，或使用相同實�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

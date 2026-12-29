@@ -12,9 +12,7 @@ weight: 19
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Generáljon Databar vonalkódot .NET – Sor és oszlop konfiguráció
 
@@ -160,10 +158,3 @@ Fedezze fel a részletes dokumentációt [here](https://reference.aspose.com/bar
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

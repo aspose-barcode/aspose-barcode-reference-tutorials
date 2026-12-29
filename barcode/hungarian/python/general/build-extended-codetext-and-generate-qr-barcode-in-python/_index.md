@@ -33,10 +33,6 @@ title: Kiterjesztett kódszöveg létrehozása és QR-kód generálása Pythonba
 url: /hu/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiterjesztett kódszöveg létrehozása és QR vonalkód generálása Pythonban
 
 Ha Pythonban **kiterjesztett kódszöveget** kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan. Emellett megtudod, **hogyan adhatunk hozzá ECI** adatot, és **hogyan generálhatunk QR vonalkódot Python** stílusban az Aspose.BarCode könyvtár segítségével.
@@ -227,8 +223,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

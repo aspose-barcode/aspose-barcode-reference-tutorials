@@ -34,10 +34,6 @@ title: Jak vytvořit příklad čárového kódu Aspose s MacroPdf417 v C#
 url: /cs/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit příklad Aspose barcode s MacroPdf417 v C#
 
 Pokud potřebujete **aspose barcode example**, který vytvoří kód MacroPdf417 a přečte jeho vložená metadata, tento průvodce vám ukáže kompletní postup. Uvidíte, jak nakonfigurovat generátor, vložit informace na úrovni souboru, uložit obrázek a poté dekódovat stejná data pomocí `BarCodeReader`.
@@ -217,8 +213,3 @@ Tyto navazující témata přirozeně rozšiřují **aspose barcode example** a 
 Nyní máte plně funkční **aspose barcode example**, který vytváří kód MacroPdf417, vkládá bohatá **barcode metadata**, ukládá obrázek a čte data zpět pomocí `BarCodeReader`. Dodržením výše uvedených kroků můžete kód přizpůsobit různým ID souborů, časovým razítkům nebo dokonce jiným typům kódů podporovaným společností Aspose.
 
 Neváhejte experimentovat s dalšími poli metadat, změnit formát obrázku nebo integrovat generátor do větší aplikace. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

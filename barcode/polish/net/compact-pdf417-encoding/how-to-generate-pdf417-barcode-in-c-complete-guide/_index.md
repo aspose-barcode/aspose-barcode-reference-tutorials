@@ -36,10 +36,6 @@ title: Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **wygenerować kod kreskowy PDF417** w aplikacji .NET, ten tutorial pokaże Ci gotowe rozwiązanie. Zobaczysz, jak skonfigurować rozmiar kodu, liczbę kolumn oraz tryb kompaktowy, a następnie zapisać wynik jako wysokiej jakości plik PNG.
@@ -161,17 +157,10 @@ Teraz wiesz, jak **generate PDF417 barcode** w C# przy użyciu Aspose.BarCode, j
 
 Następnie wypróbuj zaawansowane ustawienia **pdf417 barcode generator C#**, takie jak korekcja błędów i dostosowanie kolorów, lub zintegrować kod kreskowy z raportem PDF przy użyciu Aspose.PDF. Eksperymentuj z różnymi wartościami `XDimension` i liczbą kolumn, aby znaleźć optymalny kompromis między rozmiarem a niezawodnością skanowania w Twoim konkretnym przypadku. Powodzenia w kodowaniu!
 
-
 ## Co warto się nauczyć dalej?
-
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Generuj kod kreskowy PDF417 w C# – kompletny przewodnik z układem kompaktowym](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [Przykład Aspose barcode: generuj Macro PDF417 w C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Jak zapisać kod kreskowy w C# – generuj kody PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

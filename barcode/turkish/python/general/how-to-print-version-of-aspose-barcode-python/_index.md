@@ -46,10 +46,6 @@ title: Aspose.Barcode (Python) Sürümünü Nasıl Yazdırılır
 url: /tr/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode (Python) Sürümünü Yazdırma
 
 Aspose.Barcode kütüphanesinin **sürümünü nasıl yazdıracağınızı** hata ayıklarken veya bir CI boru hattı kurarken hiç merak ettiniz mi? Bu küçük bir adım, ama atlanması sunucudaki kütüphane yerel kopyanızdan farklı olduğunda gizemli hatalara yol açabilir. Bu rehberde **sürüm bilgisini nasıl alacağınızı** adım adım inceleyecek ve hatta barkod üretmeye başlamadan önce **sürüm uyumluluğunu nasıl kontrol edeceğinizi** ele alacağız.
@@ -251,8 +247,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
 - [.NET için Aspose.BarCode ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)
 - [.NET için Aspose.BarCode kullanarak özel en‑boy oranı ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

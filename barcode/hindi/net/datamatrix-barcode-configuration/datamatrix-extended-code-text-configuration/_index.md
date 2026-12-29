@@ -72,10 +72,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode का उपयोग करके .NET में DataMatrix कोड टेक्स्ट कैसे बनाएं
 
 आधुनिक .NET अनुप्रयोगों में बारकोड को एकीकृत करना अब कोई विशेष कार्य नहीं रहा—यह इन्वेंटरी, लॉजिस्टिक्स और मोबाइल स्कैनिंग समाधान के लिए एक मुख्य आवश्यकता है। इस गाइड में आप **Aspose.BarCode का उपयोग कैसे करें** सीखेंगे ताकि DataMatrix बारकोड को विस्तारित कोड टेक्स्ट के साथ कॉन्फ़िगर किया जा सके, इमेज जेनरेट की जा सके, और प्रोग्रामेटिक रूप से सत्यापित किया जा सके। आप देखेंगे कि यह तरीका इन्वेंटरी के लिए बारकोड बनाने में क्यों आदर्श है और यह .NET Core या .NET 6 प्रोजेक्ट्स में कैसे फिट बैठता है।
@@ -207,11 +203,3 @@ A5: आधिकारिक Aspose.BarCode फ़ोरम मदद पान�
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड जेनरेट करने की स्टेप‑बाय‑स्टेप गाइड](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET (C#) के साथ ASCII मोड में DataMatrix बारकोड जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET का उपयोग करके टेक्स्ट एन्कोडिंग के साथ Aztec बारकोड जेनरेट करें](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

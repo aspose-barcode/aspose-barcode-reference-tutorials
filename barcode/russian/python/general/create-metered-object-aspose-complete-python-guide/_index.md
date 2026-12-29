@@ -48,10 +48,6 @@ title: Создание метрированного объекта Aspose – �
 url: /ru/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Metered Object Aspose – Полное руководство на Python
 
 Когда‑нибудь задавались вопросом, как **create metered object aspose** в проекте на Python? Возможно, вы прототипируете сканер штрих‑кодов, и шаг лицензирования постоянно вызывает проблемы. Хорошая новость в том, что настройка metered‑лицензии довольно проста, как только вы знаете нужные вызовы. В этом руководстве мы пройдемся по точному коду, который вам нужен для **set public private keys**, объясним, почему каждая строка важна, и покажем, как проверить, что лицензия активна.
@@ -287,8 +283,3 @@ python aspose_metered_demo.py
 - [Создать штрих‑код Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/english/)
 - [Генерация штрих‑кода Java - Установка текста кода с помощью Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

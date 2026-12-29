@@ -58,10 +58,6 @@ url: /hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspise.BarCode for .NET használatával
 
 ## Bevezetés
@@ -188,15 +184,8 @@ Most már megtanultad, **hogyan kell vonalkódot létrehozni** képeket az Aspos
 **Tesztelve ezzel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Átfogó útmutatók és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
 - [Aztec kód szövegkódolás az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

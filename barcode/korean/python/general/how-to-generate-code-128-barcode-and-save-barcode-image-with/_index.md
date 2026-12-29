@@ -34,10 +34,6 @@ title: Aspose.BarCode를 사용하여 Code 128 바코드를 생성하고 바�
 url: /ko/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code 128 바코드 생성 및 Aspose.BarCode으로 바코드 이미지 저장 방법
 
 Python 프로젝트에서 **Code 128 바코드 생성** 및 **바코드 이미지 저장**이 필요하다면, 이 튜토리얼에서 정확한 단계들을 보여줍니다. Aspose.BarCode의 `ExtCodetextBuilder`를 사용하면 일반 텍스트와 유니코드 세그먼트를 하나의 페이로드에 삽입하고, 결과를 PNG 파일로 렌더링할 수 있습니다.
@@ -164,8 +160,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Python에서 바코드 생성 방법 – 완전 단계별 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

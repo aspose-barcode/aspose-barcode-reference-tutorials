@@ -67,10 +67,6 @@ title: Cách xây dựng hướng dẫn tạo trình tạo mã vạch bằng C# 
 url: /vi/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xây dựng hướng dẫn tạo barcode generator trong C# tạo ra mã PDF417 dạng compact
 
 Nếu bạn đang tìm kiếm một **barcode generator tutorial** hướng dẫn chi tiết từng dòng mã, bạn đã đến đúng nơi. Hướng dẫn này chỉ cho bạn cách **generate PDF417 barcode** dưới dạng hình ảnh, **create compact barcode** dưới dạng tệp, và trình bày các thực hành tốt nhất cho các kịch bản **c# generate pdf417**.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách lưu Barcode trong C# – Tạo mã PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Cách tạo barcode PDF417 trong C# với kích thước tùy chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Tạo barcode PDF417 với cài đặt compact trong C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

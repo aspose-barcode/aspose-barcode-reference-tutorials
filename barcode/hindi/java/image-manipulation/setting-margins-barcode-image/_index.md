@@ -14,10 +14,6 @@ url: /hi/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड मार्जिन सेट करें जावा
 
 ## परिचय
@@ -136,10 +132,3 @@ A: You can purchase the full version of Aspose.BarCode for Java from the [purcha
 **अंतिम अपडेट:** 2026-04-23  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

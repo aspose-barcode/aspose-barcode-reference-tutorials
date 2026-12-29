@@ -59,10 +59,6 @@ title: C#でDataBar Stackedを使用してバーコードサイズを変更す�
 url: /ja/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でDataBar Stackedを使用してバーコードサイズを変更する方法
 
 .NET アプリケーションで **バーコードサイズの変更方法** が必要な場合、本ガイドでは DataBar Stacked Omni‑Directional バーコードジェネレータを使用した正確な手順を示します。X ディメンション（ピクセル）を制御し、バーコードのアスペクト比を調整し、結果を PNG ファイルとして保存する方法が分かります。
@@ -200,8 +196,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [バーコードサイズの調整方法 – Codablock F アスペクト比（Aspose.BarCode for .NET）](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

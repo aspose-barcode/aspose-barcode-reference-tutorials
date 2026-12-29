@@ -9,10 +9,6 @@ url: /vi/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch EAN-2 với Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -104,10 +100,3 @@ A: Kiểm tra xem `SupplementSpace` có ít nhất 2 đơn vị X‑Dimension v�
 **Cập nhật lần cuối:** 2026-03-07  
 **Đã kiểm tra với:** Aspose.BarCode for .NET 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

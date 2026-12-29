@@ -50,10 +50,6 @@ title: ExtCodetextBuilder를 사용해 Python에서 확장 코드 텍스트를 �
 url: /ko/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 ExtCodetextBuilder로 확장된 코드텍스트 생성 방법
 
 바코드 또는 데이터‑매트릭스 애플리케이션을 위해 **확장된 코드텍스트를 생성**해야 한다면, 이 가이드는 Python에서 정확히 어떻게 하는지 보여줍니다. 일반 텍스트를 결합하고, Unicode 문자를 위한 ECI(Extended Channel Interpretation) 섹션을 추가하며, 인코딩에 바로 사용할 수 있는 단일, 올바르게 포맷된 문자열을 얻는 방법을 확인할 수 있습니다.
@@ -271,8 +267,3 @@ def test_extended_codetext():
 3. 최종 문자열을 가져와 바코드 생성기에 전달한다.
 
 위 패턴을 따르면 ASCII와 Unicode 데이터를 자유롭게 혼합하고, 흔한 인코딩 오류를 피하며, 다양한 스캐너에서 동작하는 바코드‑준비 문자열을 만들 수 있습니다. 다양한 ECI를 실험하고, 빌더를 데이터 파이프라인에 통합해 보세요. 이제 모든 확장‑코드텍스트 요구 사항에 대한 견고한 기반을 갖추게 되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

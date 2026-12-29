@@ -43,10 +43,6 @@ title: Cách sử dụng trình tạo mã vạch C# để tạo mã vạch Plane
 url: /vi/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng trình tạo mã vạch C# để tạo mã vạch Planet
 
 Nếu bạn cần một **c# barcode generator** có thể tạo mã vạch Planet, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, điều chỉnh độ phân giải, hiển thị các thanh trống và lưu kết quả dưới dạng ảnh PNG.
@@ -169,17 +165,10 @@ Từ đây, bạn có thể thử nghiệm tạo hàng loạt, các định dạ
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to use barcode generator C# for Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

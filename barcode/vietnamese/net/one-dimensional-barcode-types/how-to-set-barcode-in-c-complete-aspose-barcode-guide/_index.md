@@ -32,10 +32,6 @@ title: Cách thiết lập mã vạch trong C# – hướng dẫn đầy đủ A
 url: /vi/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập mã vạch trong C# – hướng dẫn đầy đủ Aspose.BarCode
 
 Nếu bạn cần **cách thiết lập mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn các bước chính xác bằng cách sử dụng Aspose.BarCode. Bạn sẽ thấy cách thay đổi ký tự macro, điều chỉnh các tham số trực quan, và **tạo file ảnh mã vạch C#** có thể lưu trực tiếp vào đĩa.
@@ -154,8 +150,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cách tạo dotcode với văn bản mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cách đặt viền cho tùy chỉnh mã vạch ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

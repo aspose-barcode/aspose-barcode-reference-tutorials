@@ -17,9 +17,7 @@ Also translate "Last Updated", "Tested With", "Author".
 
 Ok.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # إنشاء صورة الباركود – رمز أحادي البعد Code 93 باستخدام Aspose.BarCode
 
@@ -137,10 +135,3 @@ catch (Exception e)
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

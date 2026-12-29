@@ -44,10 +44,6 @@ title: C# में कस्टम लेआउट के साथ PDF417 ब�
 url: /hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम लेआउट के साथ PDF417 बारकोड कैसे बनाएं
 
 यदि आपको टिकटिंग सिस्टम, इन्वेंटरी टैग, या मोबाइल‑ऐप स्कैन के लिए **PDF417 बारकोड बनाना** है, तो यह ट्यूटोरियल पूरी प्रक्रिया दिखाता है। आप देखेंगे कि PDF417 को जल्दी से कैसे जेनरेट करें और कॉलम व रो जैसी सेटिंग्स को कैसे कस्टमाइज़ करें, ताकि बारकोड आपके डिज़ाइन प्रतिबंधों में फिट हो सके।
@@ -249,8 +245,3 @@ Pdf417Helper.CreatePdf417(
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate barcode and customize PDF417 barcode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [How to create PDF417 barcode and export PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

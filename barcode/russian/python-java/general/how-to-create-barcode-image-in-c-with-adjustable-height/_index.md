@@ -51,10 +51,6 @@ title: Как создать изображение штрихкода в C# с 
 url: /ru/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода в C# с регулируемой высотой
 
 Если вам нужно создать изображение штрих‑кода в C# для системы точек продаж или учёта запасов, это руководство покажет полный рабочий процесс. Вы увидите, как задать параметры штрих‑кода, изменить его высоту и сгенерировать PNG‑файлы штрих‑кода, соответствующие визуальным требованиям.
@@ -218,8 +214,3 @@ class Program
 - [Создание изображений GS1 штрих‑кода в C# – Как быстро генерировать штрих‑код в C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Как генерировать и регулировать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Как создать изображение штрих‑кода в C# – Руководство по MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

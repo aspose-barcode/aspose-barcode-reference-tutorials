@@ -32,10 +32,6 @@ title: Pythonのバーコードジェネレーター例からPNGを保存する�
 url: /ja/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python のバーコードジェネレータ例から PNG を保存する方法
 
 バーコードジェネレータ例から **PNG を保存する方法** が必要な場合、このガイドでは具体的な手順を示します。スタックされた Omni‑directional DataBar の生成、アスペクト比の調整、そしてバーコード画像を PNG ファイルとしてエクスポートする方法を学びます。
@@ -190,8 +186,3 @@ else:
 - [C# の Barcode Generator でバーコード画像を保存する方法 – ステップバイステップガイド](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [C# でカスタムアスペクト比のバーコード PNG を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

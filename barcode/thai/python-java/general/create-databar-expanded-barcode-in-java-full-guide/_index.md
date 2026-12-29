@@ -32,10 +32,6 @@ title: สร้างบาร์โค้ด Databar Expanded ใน Java – 
 url: /th/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Databar Expanded ใน Java – คู่มือเต็ม
 
 หากคุณต้องการ **สร้างบาร์โค้ด databar expanded** ใน Java คู่มือนี้จะแสดงให้คุณเห็น **วิธีสร้างภาพ databar** ด้วยไลบรารี Aspose.BarCode คุณจะได้เรียนรู้วิธีกำหนด **แถวของตัวสร้างบาร์โค้ด** และ **ส่งออกไฟล์ภาพบาร์โค้ด** ในรูปแบบ PNG
@@ -169,8 +165,3 @@ Databar Expanded ให้คุณควบคุมจำนวนคอลั
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

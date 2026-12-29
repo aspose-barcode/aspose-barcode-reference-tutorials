@@ -35,10 +35,6 @@ title: Hogyan készítsünk PDF417 vonalkódot, és állítsuk be a méretét C#
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre PDF417 vonalkódot és állíthatjuk be a méretét C#-ban
 
 Ha **PDF417 vonalkódot** kell létrehoznod C#-ban, ez az útmutató megmutatja, hogyan generálhatod a vonalkódot, hogyan szabályozhatod a méreteit, és hogyan mentheted el az eredményt képfájlként. Legyen szó jegyrendszerről, logisztikai címkéről vagy biztonságos azonosítóról, a PDF417 formátum elsajátítása lehetővé teszi, hogy nagy mennyiségű adatot kódolj egy kompakt vizuális formában.
@@ -229,7 +225,6 @@ A program három PNG fájlt hoz létre egy `Barcodes` mappán belül:
 
 Nyiss meg bármelyik képet egy képnéző programmal; a jellegzetes rétegezett megjelenést látnod kell.
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -237,8 +232,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

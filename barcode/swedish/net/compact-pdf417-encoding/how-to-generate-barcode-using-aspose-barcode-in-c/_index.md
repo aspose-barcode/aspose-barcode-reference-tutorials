@@ -64,10 +64,6 @@ title: Hur man genererar streckkod med Aspose.Barcode i C#
 url: /sv/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod med Aspose.Barcode i C#
 
 Om du behöver **how to generate barcode** för en skrivbords- eller webbapplikation, erbjuder Aspose.Barcode ett enkelt API. Denna handledning visar exakt hur du genererar en MicroPdf417-streckkod, anpassar dess dimensioner och sparar resultatet som en PNG-fil. Du kommer också att se hur du **create barcode with Aspose** för andra format utan att lämna IDE:n.
@@ -247,8 +243,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

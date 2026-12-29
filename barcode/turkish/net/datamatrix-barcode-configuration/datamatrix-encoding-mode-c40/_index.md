@@ -59,10 +59,6 @@ url: /tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET ile Master DataMatrix Kodlama Modu (C40)
 
 ## Giriş
@@ -176,14 +172,8 @@ Bu **adım‑adım barkod** rehberini izleyerek, artık **datamatrix nasıl olu�
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.BarCode for .NET ile Byte'larda DataMatrix Kodlaması](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Aspose.BarCode for .NET ile ASCII'de Master DataMatrix Kodlaması](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

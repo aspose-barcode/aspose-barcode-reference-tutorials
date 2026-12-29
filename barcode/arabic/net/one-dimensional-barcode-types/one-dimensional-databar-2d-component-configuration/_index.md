@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين مكوّن Databar ثنائي الأبعاد أحادي البُعد
 
 في هذا البرنامج التعليمي ستقوم **بإنشاء مولّد باركود Aspose** لمكوّن Databar ثنائي الأبعاد أحادي البُعد باستخدام مكتبة Aspose.BarCode .NET. سواءً كنت تبني ملصقات تجزئة، بطاقات جرد، أو أي تطبيق يحتاج إلى بيانات مدمجة وعالية الكثافة، يرشّحك هذا الدليل عبر كل خطوة—من إعداد المشروع إلى حفظ الصور النهائية بصيغة PNG.
@@ -139,10 +135,3 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.BarCode 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

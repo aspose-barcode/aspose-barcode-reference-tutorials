@@ -10,10 +10,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednorozměrná konfigurace Code 128 – čárový kód s kontrolním součtem
 
 Pokud jste .NET vývojář a hledáte výkonný nástroj pro generování **čárového kódu s kontrolním součtem**, Aspose.BarCode pro .NET je vaše řešení. Tento průvodce vás provede tvorbou jednorozměrných čárových kódů Code 128, vysvětlí, proč je kontrolní součet důležitý, a ukáže, jak stejný přístup zapadá do projektů **barcode generation .NET Core** a **inventory barcode .NET**. Ať už budujete systém řízení skladu nebo jednoduchý tiskárnu štítků, uvidíte, jak snadno lze přidat spolehlivé, standardy‑vyhovující čárové kódy do vaší aplikace.
@@ -138,10 +134,3 @@ A: Pomoc a sdílení zkušeností najdete na fóru Aspose.BarCode pro .NET [zde]
 **Poslední aktualizace:** 2026-02-25  
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

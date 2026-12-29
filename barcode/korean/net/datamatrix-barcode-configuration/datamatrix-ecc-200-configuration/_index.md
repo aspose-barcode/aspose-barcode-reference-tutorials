@@ -67,10 +67,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 (ECC 200) 생성 방법
 
 ## 소개
@@ -187,15 +183,8 @@ A: 물론입니다 – 생성 코드를 루프 안에 넣고 각 반복마다 �
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.BarCode for .NET을 사용하여 DataMatrix ECC 000-140 바코드 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 읽는 방법](/barcode/net/datamatrix-barcode-reading/)
 - [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

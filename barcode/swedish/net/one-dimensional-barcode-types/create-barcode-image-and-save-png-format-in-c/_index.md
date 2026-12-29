@@ -33,10 +33,6 @@ title: Skapa en streckkodsbild och spara i PNG‑format i C#
 url: /sv/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild och spara i PNG-format i C#
 
 Om du behöver **skapa streckkodbild** i en .NET-applikation visar den här guiden hur du genererar en Macro PDF417-streckkod och **sparar bilden i PNG-format** med Aspose.BarCode. Du får ett komplett, körbart exempel och en förklaring av varje inställning så att du kan anpassa koden efter dina egna krav.
@@ -204,8 +200,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkodbild med Aspose.Barcode i C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg‑guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

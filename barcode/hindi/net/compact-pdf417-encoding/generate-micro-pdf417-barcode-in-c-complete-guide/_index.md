@@ -68,10 +68,6 @@ title: C# में माइक्रो PDF417 बारकोड जेनर
 url: /hi/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में माइक्रो PDF417 बारकोड जेनरेट करें – पूर्ण गाइड
 
 क्या आप कभी सोचते रहे हैं कि **माइक्रो pdf417 बारकोड** को सीधे अपने C# एप्लिकेशन से कैसे जेनरेट किया जाए? आप अकेले नहीं हैं। चाहे आप इन्वेंट्री टैग कर रहे हों, छोटे URL एन्कोड कर रहे हों, या कस्टम स्कैनिंग समाधान बना रहे हों, इस छोटे लेकिन शक्तिशाली 2‑D कोड में महारत हासिल करने से आपको बहुत सारी परेशानी बच सकती है।
@@ -257,8 +253,3 @@ namespace MicroPdf417Demo
 - [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode बारकोड इमेज बनाएं – रो और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DataMatrix बारकोड जेनरेट करें – प्रो गाइड Aspose.BarCode के साथ](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

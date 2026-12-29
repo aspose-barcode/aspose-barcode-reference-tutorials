@@ -35,10 +35,6 @@ title: Barcode‑bild PNG i C# generera streckkoder, ändra höjd
 url: /sv/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑bild PNG i C# – generera streckkoder, ändra höjd
 
 Om du behöver en **barcode image PNG** i C#, guidar den här handledningen dig genom hela processen. Du kommer att lära dig hur du genererar poststreckkoder, skapar en Planet‑streckkod och ändrar streckkodens höjd utan att lämna din IDE.
@@ -170,7 +166,6 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -178,8 +173,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkod med anpassad höjd – En-dimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Skapa streckkod bild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

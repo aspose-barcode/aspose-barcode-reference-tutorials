@@ -63,10 +63,6 @@ title: C#でデータバー拡張スタック型バーコードを生成する�
 url: /ja/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でdatabar expanded stackedバーコードを生成する方法
 
 C#で**databar expanded stacked**バーコードを生成する必要がある場合、このガイドで方法を示します。databar expanded stackedシンボルは大量のデータをコンパクトにエンコードするのに最適で、数行のコードだけで画像を作成できます。また、**generate barcode image**ファイルをさまざまな形式で生成し、スキャン環境に合わせて行や列をカスタマイズする方法も学べます。
@@ -300,8 +296,3 @@ namespace DatabarExpandedStackedDemo
 - [Databar Expanded Stacked バーコードの列設定方法 – 完全な C# ガイド](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [DataBar Expanded Stacked を使用した C# のバーコードジェネレータ例の作成方法](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

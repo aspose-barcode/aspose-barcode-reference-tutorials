@@ -47,10 +47,6 @@ title: C#'ta mikro PDF417 barkod nasıl oluşturulur – adım adım rehber
 url: /tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta micro PDF417 barkod nasıl oluşturulur – adım adım rehber
 
 Biletleme sistemi, envanter etiketi veya mobil tarama için **micro PDF417 barkod oluşturmanız** gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. Barkod PNG'si üreten tam C# programını görecek, barkod boyutlarını nasıl ayarlayacağınızı öğrenecek ve her yapılandırma seçeneğini anlayacaksınız.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Compact PDF417 ile Barkod Oluşturma – Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

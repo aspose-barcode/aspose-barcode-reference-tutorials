@@ -9,9 +9,7 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
- produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ produce final content.
 
 # สร้างบาร์โค้ด Databar .NET – การกำหนดแถวและคอลัมน์
 
@@ -157,10 +155,3 @@ Aspose.BarCode for .NET ช่วยให้นักพัฒนาสร้�
 **อัปเดตล่าสุด:** 2026-02-28  
 **ทดสอบกับ:** Aspose.BarCode 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

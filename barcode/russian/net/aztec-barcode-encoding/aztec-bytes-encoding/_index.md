@@ -60,10 +60,6 @@ url: /ru/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как кодировать байты Aztec с помощью Barcode Generator .NET
 
 В этом подробном руководстве вы узнаете **как кодировать Aztec** штрихкоды с помощью **barcode generator .NET**, поставляемого Aspose.BarCode. Мы рассмотрим всё: от установки библиотеки и импорта пространств имён до преобразования массива байтов в строку в C#, генерации 2‑D Aztec штрихкода, сохранения изображения и, наконец, чтения Aztec штрихкода для проверки результата. К концу вы сможете внедрить любой двоичный полезный груз — файлы, хэши или зашифрованные данные — непосредственно в символ Aztec.
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Кодирование текста Aztec с помощью Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Как сгенерировать Aztec штрихкод с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как создать Aztec штрихкод с коррекцией ошибок в .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: खाली ग्रह बारकोड बनाएं, C# मे�
 url: /hi/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खाली प्लैनेट बारकोड बनाएं, C# में पोस्टल बारकोड जनरेट करें
 
 यदि आपको मेलिंग सिस्टम के लिए **खाली प्लैनेट बारकोड** बनाने की आवश्यकता है, तो यह गाइड Aspose.BarCode for .NET के साथ इसे कैसे करें, बिल्कुल दिखाता है। आप **पोस्टल बारकोड** छवियां जैसे Planet और RM4SCC बनाना, बार की चौड़ाई को अनुकूलित करना, और filled‑bars विकल्प को नियंत्रित करना भी सीखेंगे।
@@ -137,8 +133,3 @@ RM4SCC नया USPS बारकोड है जो Planet के समा�
 - [C# के साथ प्लैनेट बारकोड PNG कैसे बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [C# में पोस्टल बारकोड जनरेट करें – प्लैनेट बारकोड के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [C# में Aspose.BarCode के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

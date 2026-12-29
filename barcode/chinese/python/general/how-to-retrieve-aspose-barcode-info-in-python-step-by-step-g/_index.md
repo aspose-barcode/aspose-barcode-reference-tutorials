@@ -33,10 +33,6 @@ title: 如何在 Python 中检索 Aspose.Barcode 信息 – 步骤指南
 url: /zh/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中检索 Aspose.Barcode 信息 – 完整指南
 
 如果您需要在 Python 中检索 Aspose.Barcode 信息，本文将准确展示如何操作。指南结束时，您将在控制台看到产品名称、程序集版本、文件版本、主次版本号以及发布日期。
@@ -165,8 +161,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [如何在 Python 中使用 Aspose.Barcode 打印库版本](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [如何在 Python 中显示条码库信息](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

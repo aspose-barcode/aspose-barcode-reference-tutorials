@@ -35,10 +35,6 @@ title: Đọc mã vạch từ hình ảnh trong C# – Hướng dẫn BarCodeRea
 url: /vi/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc mã vạch từ hình ảnh trong C# – Hướng dẫn BarCodeReader
 
 Nếu bạn cần **đọc mã vạch từ hình ảnh** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng lớp `BarCodeReader`. Bạn cũng sẽ thấy cách **đọc nhiều mã vạch C#**, giải mã ký hiệu PDF417, và có được một **ví dụ C# BarCodeReader** hoàn chỉnh mà bạn có thể sao chép vào dự án của mình.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Đọc mã DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Đọc mã vạch từ hình ảnh – Thành thạo việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

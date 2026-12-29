@@ -33,10 +33,6 @@ title: Cách tạo mã vạch từ chuỗi trong Python bằng Aspose
 url: /vi/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch từ chuỗi trong Python bằng Aspose
 
 Nếu bạn cần **tạo mã vạch từ chuỗi** một cách nhanh chóng, Aspose.Barcode cho Python giúp thực hiện dễ dàng. Trong hướng dẫn này, bạn sẽ thấy **cách tạo ảnh mã vạch**, điều chỉnh kích thước X‑dimension, và lưu kết quả dưới dạng tệp PNG—tất cả chỉ với vài dòng code.
@@ -210,14 +206,8 @@ Tiếp theo, khám phá các symbology khác (`EncodeTypes.Code128`, `EncodeType
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm code mẫu hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

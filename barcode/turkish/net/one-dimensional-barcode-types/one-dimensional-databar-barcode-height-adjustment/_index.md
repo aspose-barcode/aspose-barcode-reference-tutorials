@@ -11,10 +11,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tek Boyutlu Databar için Barkod Yüksekliğini Nasıl Ayarlarsınız
 
 Otomatik etiketlemede **barkodu nasıl ayarlarsınız** boyutları, başarılı bir tarama ile başarısız bir tarama arasındaki farkı oluşturabilir. Aspose.BarCode for .NET ile her öğe üzerinde piksel‑tam kontrol elde edersiniz; buna çubuk yüksekliği de dahildir. Bu öğreticide, Tek‑Boyutlu Databar için barkod yüksekliğini (piksel cinsinden) değiştirmek için gereken adımları adım adım gösteriyoruz, böylece çıktıyı paketleme, baskı veya UI gereksinimlerinize göre özelleştirebilirsiniz. Hadi başlayalım!
@@ -131,10 +127,3 @@ Farklı yüksekliklerle denemeler yapın, diğer barkod türleriyle birleştirin
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

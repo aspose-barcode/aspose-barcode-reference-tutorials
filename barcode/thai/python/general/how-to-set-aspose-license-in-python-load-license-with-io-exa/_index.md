@@ -49,10 +49,6 @@ title: วิธีตั้งค่าไลเซนส์ Aspose ใน Pyth
 url: /th/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าใบอนุญาต Aspose ใน Python – โหลดใบอนุญาตด้วย io ตัวอย่าง
 
 หากคุณต้องการ **วิธีตั้งค่าใบอนุญาต Aspose** สำหรับไลบรารี Aspose.BarCode ใน Python บทเรียนนี้จะให้วิธีแก้ไขที่พร้อมใช้งาน คุณจะได้เห็นวิธีตั้งค่าใบอนุญาต Aspose และ **โหลดใบอนุญาตด้วย io** เมื่อไฟล์ใบอนุญาตถูกฝังไว้ ดาวน์โหลด หรือได้รับเป็นสตรีมใด ๆ
@@ -211,8 +207,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

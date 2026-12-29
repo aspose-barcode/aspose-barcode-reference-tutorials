@@ -32,10 +32,6 @@ title: 如何使用 Aspose 条形码生成器 C# 生成 MacroPdf417 条码
 url: /zh/net/compact-pdf417-encoding/how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Barcode Generator C# 生成 MacroPdf417 条码
 
 如果您需要在 C# 中创建 MacroPdf417 条码，**Aspose Barcode Generator C#** 提供了简洁的 API，能够同时处理条码图像和所需的宏元数据。本教程将一步步演示如何添加宏信息并生成 PDF417 条码图像。
@@ -203,7 +199,6 @@ namespace MacroPdf417Demo
 
 *祝编码愉快！如果本指南对您有帮助，请与团队分享或在 GitHub 上给 Aspose.BarCode 项目加星。*
 
-
 ## 接下来应该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索项目中的其他实现方式。
@@ -211,8 +206,3 @@ namespace MacroPdf417Demo
 - [如何使用 Aspose.BarCode 在 C# 中创建宏 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [如何使用条码生成器在 C# 中生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
 - [Aspose 条码示例：在 C# 中生成 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

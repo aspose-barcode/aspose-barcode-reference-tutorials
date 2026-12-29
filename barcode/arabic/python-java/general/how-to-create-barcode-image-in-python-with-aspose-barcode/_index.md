@@ -52,10 +52,6 @@ title: كيفية إنشاء صورة باركود في بايثون باستخ�
 url: /ar/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة الباركود في بايثون باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بايثون** في مشاريعك، يوضح لك هذا الدرس كيفية توليد باركود باستخدام Aspose.BarCode. ستحصل على مثال كامل قابل للتنفيذ ينتج ملف PNG من نوع Databar Omni‑directional.
@@ -223,8 +219,3 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 - [كيفية إنشاء صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية توليد باركود DataMatrix في بايثون باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [توليد باركود Code128 باستخدام Aspose.Barcode بايثون – دليل كامل](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /ar/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الرموز للباركود في Java
 
 ## مقدمة
@@ -157,14 +153,8 @@ generator.save(dataDir + "Code39Standard.jpg");
 **تم الاختبار مع:** Aspose.BarCode Java 24.12 (latest)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء باركود في Java: إنشاء صورة باركود دقيقة](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [إنشاء باركود Java - تعيين نص الكود باستخدام Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [إنشاء باركود Java – تعيين دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

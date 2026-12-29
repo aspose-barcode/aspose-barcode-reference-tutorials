@@ -56,10 +56,6 @@ title: Hoe barcode op te slaan in C# – PDF417-barcodes genereren
 url: /nl/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Barcode Opslaan in C# – PDF417 Barcodes Genereren
 
 Heb je je ooit afgevraagd **hoe je een barcode** direct vanuit je C#‑applicatie kunt opslaan? Misschien bouw je een ticketsysteem, een voorraadvolgsysteem, of heb je gewoon een snelle manier nodig om gegevens in een afdrukbaar formaat te embedden. Hoe dan ook, je bent op de juiste plek. In deze gids lopen we stap voor stap door hoe je een PDF417‑barcode genereert en opslaat als een PNG‑bestand—geen mysterieuze bibliotheken, geen verborgen trucjes.
@@ -228,8 +224,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Barcode Maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hoe PNG Opslaan met DataMatrix C40 via Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hoe Barcode Genereren - Eén‑Dimensionale Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

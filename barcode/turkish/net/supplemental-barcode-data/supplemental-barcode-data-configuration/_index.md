@@ -9,10 +9,6 @@ url: /tr/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EAN-13 Barkodunu Ek Veri ile Oluşturma – Aspose.BarCode for .NET
 
 Bu uygulamalı öğreticide **EAN-13 barkod** oluşturacaksınız ve bu barkod, ek EAN‑2 veya EAN‑5 verilerini içerecek; ayrıca sadece birkaç C# satırıyla **barcode PNG** dosyaları nasıl **oluşturulur** göreceksiniz. Perakende ödeme sistemi, lojistik uygulaması ya da basit bir envanter aracı geliştiriyor olun, ek bilgi ekleme yeteneği barkodlarınızı çok daha kullanışlı hâle getirir.
@@ -150,10 +146,3 @@ Daha derin bir keşif için tam referans kılavuzuna göz atın: **[Aspose.BarCo
 **Son Güncelleme:** 2026-03-07  
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

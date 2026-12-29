@@ -48,10 +48,6 @@ title: كيفية تغيير ارتفاع الباركود في C# – دليل 
 url: /ar/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير ارتفاع الباركود في C# – دليل كامل
 
 كيفية تغيير ارتفاع الباركود في C# هي عقبة شائعة عندما تحتاج إلى باركود يتناسب مع ملصق أو تصميم عبوة محدد. في هذا الدرس سنستعرض إنشاء باركود، تعديل ارتفاع الخطوط، وحفظه كصورة PNG — كل ذلك باستخدام مكتبة **barcode generator C#**.
@@ -228,8 +224,3 @@ namespace BarcodeHeightDemo
 - [كيفية تغيير الحدود – إنشاء نوع حد باركود ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

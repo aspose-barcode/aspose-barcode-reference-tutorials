@@ -36,10 +36,6 @@ title: Buat Planet Barcode di C# – Panduan Langkah demi Langkah
 url: /id/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Planet Barcode di C# – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat planet barcode** tetapi tidak yakin harus mulai dari mana? Dalam tutorial ini Anda akan melihat secara tepat **cara menghasilkan planet barcode** menggunakan pustaka Aspose.Barcode, dengan opsi tinggi default dan kustom.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghasilkan Aztec barcode dengan rasio aspek kustom menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

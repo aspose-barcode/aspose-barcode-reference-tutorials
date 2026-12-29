@@ -36,10 +36,6 @@ title: Jak generować kod kreskowy w C# – Kompletny przewodnik Aspose.BarCode
 url: /pl/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy w C# – Kompletny przewodnik Aspose.BarCode
 
 Zastanawiałeś się kiedyś **jak generować kod kreskowy** w aplikacji .NET bez walki z niskopoziomowym kodem obrazu? Nie jesteś jedyny. W wielu projektach korporacyjnych musimy **tworzyć kod kreskowy przy użyciu Aspose** dla faktur, etykiet wysyłkowych lub śledzenia zapasów, a biblioteka czyni to zaskakująco proste.
@@ -250,8 +246,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak dostosować kod kreskowy – współczynnik proporcji Codablock F przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

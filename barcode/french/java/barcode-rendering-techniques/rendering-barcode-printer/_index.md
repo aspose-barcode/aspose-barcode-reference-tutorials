@@ -14,10 +14,6 @@ url: /fr/java/barcode-rendering-techniques/rendering-barcode-printer/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres Java et imprimer le code-barres avec Aspose
 
 ## Introduction
@@ -166,10 +162,3 @@ Vous avez maintenant appris comment **générer un code-barres java**, le rendre
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.BarCode 24.12 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

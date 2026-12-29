@@ -33,10 +33,6 @@ title: Hur man ställer in streckkod – komplett C#‑guide
 url: /sv/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in streckkod – komplett C#-guide
 
 Om du letar efter **how to set barcode**‑parametrar i ett .NET‑projekt, visar den här handledningen de exakta stegen du behöver. Du kommer att lära dig **how to generate barcode**‑bilder, skapa en Databar‑streckkod och kontrollera stapelhöjden pixel för pixel — allt med ren, produktionsklar C#‑kod.
@@ -228,8 +224,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Como preencher código de barras em C# usando Aspose.BarCode – guia pas
 url: /pt/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como preencher código de barras em C# usando Aspose.BarCode
 
 Se você precisa **preencher código de barras** em uma aplicação .NET, este tutorial mostra o processo completo. Você irá gerar um código de barras postal Planet com barras sólidas e, em seguida, criar uma versão de barras vazias do mesmo código, tudo com uma única alteração de linha de código.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar código de barras planet vazio, gerar código de barras postal em C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Como criar código de barras planet com barras preenchidas e vazias](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Como gerar código de barras postal em C# com Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

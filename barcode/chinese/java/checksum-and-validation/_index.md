@@ -50,10 +50,6 @@ url: /zh/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 校验和与验证
 
 在现代 Java 应用程序中，**生成 codabar 条形码** 并确保校验和有效对于数据完整性和可靠扫描至关重要。本教程由 Aspose.BarCode for Java 提供支持，向您展示如何创建 Codabar 条形码、显示其校验和并验证结果，从而使您的软件保持稳健、安全且可投入生产。
@@ -145,10 +141,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

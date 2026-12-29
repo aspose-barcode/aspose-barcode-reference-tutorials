@@ -10,10 +10,6 @@ url: /pl/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy EAN-13 z danymi uzupełniającymi – Aspose.BarCode dla .NET
 
 W tym praktycznym samouczku **utworzysz kod kreskowy EAN-13** zawierający dodatkowe dane EAN‑2 lub EAN‑5 oraz zobaczysz, jak **generować pliki PNG kodu kreskowego** przy użyciu kilku linii C#. Niezależnie od tego, czy tworzysz system kasowy dla handlu detalicznego, aplikację logistyczną, czy prostą aplikację inwentaryzacyjną, możliwość dodania informacji uzupełniających sprawia, że Twoje kody kreskowe są znacznie bardziej użyteczne.
@@ -151,10 +147,3 @@ Aby zgłębić temat, zapoznaj się z pełnym przewodnikiem referencyjnym: **[do
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowano z:** Aspose.BarCode 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

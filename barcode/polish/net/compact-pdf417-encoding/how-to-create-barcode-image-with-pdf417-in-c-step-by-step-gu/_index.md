@@ -53,10 +53,6 @@ title: Jak stworzyć obraz kodu kreskowego PDF417 w C# – przewodnik krok po kr
 url: /pl/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego PDF417 w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie **jak wygenerować kod kreskowy PDF417** z niestandardowym układem i zapisać go jako plik PNG. Zobaczysz kompletny, działający kod, zrozumiesz, dlaczego każde ustawienie ma znaczenie, oraz poznasz typowe pułapki, aby Twój kod kreskowy działał niezawodnie w produkcji.
@@ -238,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak utworzyć obraz kodu kreskowego PDF417 w C# – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Jak utworzyć obraz kodu kreskowego PDF417 w C# z opcjami Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Jak utworzyć mikro kod PDF417 i wygenerować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

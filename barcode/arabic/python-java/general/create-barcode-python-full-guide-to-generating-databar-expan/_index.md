@@ -58,10 +58,6 @@ title: إنشاء باركود بايثون – دليل كامل لتوليد D
 url: /ar/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Python – الدليل الكامل لتوليد Databar Expanded Stacked
 
 هل احتجت إلى **إنشاء باركود Python** لكن لم تكن متأكدًا أي مكتبة تختار أو كيف يعمل الـ API؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة دمج الرموز القابلة للقراءة آليًا في تطبيقاتهم.  
@@ -277,7 +273,6 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 
 الآن لديك أساس قوي لت **إنشاء باركود Python**
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -285,8 +280,3 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

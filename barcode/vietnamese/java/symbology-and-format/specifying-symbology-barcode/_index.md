@@ -40,10 +40,6 @@ url: /vi/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định Ký hiệu cho Mã vạch trong Java
 
 ## Giới thiệu
@@ -148,15 +144,8 @@ A: Truy cập [diễn đàn Aspose.BarCode](https://forum.aspose.com/c/barcode/1
 **Kiểm tra với:** Aspose.BarCode Java 24.12 (mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo mã vạch trong Java: Tạo hình ảnh mã vạch chính xác](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Tạo mã vạch Java - Đặt văn bản mã bằng Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

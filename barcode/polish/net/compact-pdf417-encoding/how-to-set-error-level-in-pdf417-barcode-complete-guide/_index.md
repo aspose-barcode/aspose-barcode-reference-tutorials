@@ -55,10 +55,6 @@ title: Jak ustawić poziom korekcji błędów w kodzie kreskowym PDF417 – komp
 url: /pl/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić poziom błędu w kodzie kreskowym PDF417 – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak ustawić błąd** podczas generowania kodu kreskowego PDF417? Nie jesteś sam — większość programistów napotyka ten problem, gdy potrzebują bardziej wytrzymałego kodu do skanowania w trudnych warunkach. Dobra wiadomość? Dostosowanie poziomu korekcji błędów jest proste dzięki Aspose.BarCode, a także dowiesz się **jak generować PDF417** z własnym niestandardowym tekstem.
@@ -181,8 +177,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak stworzyć kod Aztec z korekcją błędów w .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Jak generować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

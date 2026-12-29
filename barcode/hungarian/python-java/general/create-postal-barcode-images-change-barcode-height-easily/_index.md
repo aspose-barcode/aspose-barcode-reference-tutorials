@@ -30,10 +30,6 @@ title: Postai vonalkód képek létrehozása – A vonalkód magasságának kön
 url: /hu/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postal vonalkód képek létrehozása – A vonal magasságának egyszerű módosítása
 
 Valaha is **postal vonalkód képeket** kellett létrehoznod, de nem tudtad, hogyan szabályozd a vonalak magasságát? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával a Planet vagy RM4SCC vonalkódok használatakor. A jó hír, hogy a magasságot csak néhány tulajdonság módosításával állíthatod be – nincs szükség elavult dokumentáció átböngészésére.
@@ -209,7 +205,6 @@ Mi a következő lépés? Kísérletezz más formátumokkal, például `EncodeTy
 
 Ha bármilyen furcsaságba ütköztél, vagy ötleteid vannak a kiterjesztésekhez, nyugodtan hagyj megjegyzést. Boldog kódolást, és hogy a vonalkódjaid mindig az első próbálkozásra szkenneli le őket!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.
@@ -217,8 +212,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /zh/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 DotCode 条形码 .NET – 结构化追加模式 使用 Aspose
 
 ## 介绍
@@ -247,11 +243,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [创建 DotCode 条形码 .NET（自动模式）使用 Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [DotCode 编码模式（字节）使用 Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [如何使用 Aspose.BarCode for .NET 创建 dotcode 扩展代码文本](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: วิธีอ่าน PDF417 ด้วย C# – ตัวอย่า
 url: /th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน PDF417 ใน C# – ตัวอย่างเครื่องอ่านบาร์โค้ดเต็มรูปแบบ
 
 เคยสงสัย **วิธีอ่าน PDF417** ในโปรเจกต์ .NET โดยไม่ต้องค้นหาเอกสารยาว ๆ ไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสแกนใบขับขี่, บัตรขึ้นเครื่อง, หรือแท็กสินค้าตามสั่ง การดึงข้อมูลเหล่านั้นอย่างเชื่อถือได้เป็นความต้องการจริงในโลกธุรกิจ  
@@ -274,8 +270,3 @@ Happy coding, and may your scans always be clean!
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

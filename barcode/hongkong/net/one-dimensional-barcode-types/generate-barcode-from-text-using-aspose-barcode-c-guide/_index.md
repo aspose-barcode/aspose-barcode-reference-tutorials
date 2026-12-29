@@ -54,10 +54,6 @@ title: 使用 Aspose.BarCode 從文字產生條碼 – C# 指南
 url: /zh-hant/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 從文字產生條碼 – C# 指南
 
 使用 Aspose.BarCode 從文字產生條碼出乎意料地簡單。在本教學中，我們將逐步說明 **如何產生條碼**、調整欄位佈局，最後 **將條碼影像儲存** 為 PNG 檔案。無論您是要建立票務系統、倉庫標籤印表機，或只是試驗 QR 風格的碼，以下步驟都能讓您快速達成目標。
@@ -230,8 +226,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [產生條碼影像 – Code 93 與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [如何產生 DataMatrix 條碼（ECC 200）與 Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

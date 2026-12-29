@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε pdf417 – πλήρης οδηγό
 url: /el/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε pdf417 – πλήρης οδηγός C#
 
 Αν χρειάζεστε **generate pdf417** για ένα σύμβολο MacroPdf417, αυτό το tutorial σας καθοδηγεί μέσα από όλη τη διαδικασία. Θα δείτε πώς να ρυθμίσετε τις επιλογές που αφορούν το macro, να ενσωματώσετε προσαρμοσμένο κείμενο Unicode και να αποθηκεύσετε τον barcode ως εικόνα PNG. Στο τέλος του οδηγού θα έχετε ένα έτοιμο σε χρήση απόσπασμα C# που μπορεί να ενσωματωθεί σε οποιοδήποτε έργο .NET, είτε πρόκειται για εφαρμογή κονσόλας, υπηρεσία Windows ή μικρο‑υπηρεσία βασισμένη στο cloud.
@@ -292,8 +288,3 @@ A: Χρησιμοποιήστε το Aspose.PDF για να εισάγετε τ�
 - [Create Macro Pdf417 Barcode With Aspose Barcode C](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Read Barcode From Image C Complete Guide With Macro Pdf417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

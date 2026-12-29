@@ -31,10 +31,6 @@ title: 如何在 C# 中保存条形码图像并设置宽高比
 url: /zh/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存条形码图像并设置宽高比
 
 如果你想了解 **如何在 C# 中保存条形码** 图像，本指南将为你展示完整步骤。我们还会介绍 **如何为 DataBar Stacked Omnidirectional 条形码设置宽高比**，帮助你控制生成符号的视觉密度。教程结束后，你将在指定文件夹中得到两个 PNG 文件——每个文件的宽高比不同。
@@ -209,8 +205,3 @@ class Program
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

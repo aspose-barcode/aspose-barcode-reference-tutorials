@@ -10,12 +10,6 @@ url: /hu/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódokat (Compact PDF417 kódolás)
 
 ## Bevezetés
@@ -85,19 +79,15 @@ Az alapok mellett itt van néhány gyakorlati tipp a munkafolyamat egyszerűsít
 ## Compact PDF417 kódolási útmutatók
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
 
 ### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [Hogyan hozzunk létre vonalkód képet PDF417 használatával az Aspose.BarCode segítségével C#‑ban](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
-
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
-
 
 ### [How to create PDF417 barcode in C# with a barcode generator](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
 
@@ -108,7 +98,6 @@ Az alapok mellett itt van néhány gyakorlati tipp a munkafolyamat egyszerűsít
 ### [Hogyan hozzunk létre micro PDF417 vonalkódot C#‑ban és generáljunk vonalkód képet](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
 ### [How to generate micro PDF417 barcode in C#](./how-to-generate-micro-pdf417-barcode-in-c/)
-
 
 ### [How to decode PDF417 barcodes in C# and read barcode image C#](./how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 
@@ -358,13 +347,6 @@ A: Nem szükséges külső betűtípus; a könyvtár minden megjelenítést bels
 
 ### [PDF417 generátorral PNG vonalkód létrehozása C#‑ban](./create-barcode-png-in-c-using-a-pdf417-generator/)
 ### [PDF417 vonalkód generálása Aspose Barcode Generatorrel – C# útmutató](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ### [c# vonalkód olvasó útmutató – Macro PDF417 vonalkódok lépésről‑lépésre olvasása](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 

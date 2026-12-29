@@ -56,10 +56,6 @@ title: 'ตัวสร้างบาร์โค้ด C#: สร้างบ�
 url: /th/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวสร้างบาร์โค้ด C#: สร้างบาร์โค้ด DataBar แบบกำหนดเอง
 
 หากคุณต้องการ **c# barcode generator** ที่สามารถสร้างสัญลักษณ์ DataBar Expanded Stacked ได้ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่า如何สร้างภาพบาร์โค้ดด้วยแถวและคอลัมน์ที่กำหนดเอง คุณจะได้เรียนรู้การกำหนดค่าพารามิเตอร์ databar, ปรับขนาดบาร์โค้ด, และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -235,7 +231,6 @@ class Program
 
 ---
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -243,8 +238,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

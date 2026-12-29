@@ -79,10 +79,6 @@ url: /cs/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dotcode čárového kódu .NET – strukturované připojení s Aspose
 
 ## Úvod
@@ -244,10 +240,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [Vytvořit DotCode čárový kód .NET (Auto Mode) s Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [DotCode kódovací režim (Bytes) s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [Jak vytvořit rozšířený kód textu dotcode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

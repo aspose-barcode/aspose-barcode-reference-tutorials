@@ -51,10 +51,6 @@ url: /ja/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.BarCodeを使用してバーコードを迅速にデコードする方法
 
 ## はじめに
@@ -175,10 +171,3 @@ A: はい。[Aspose releases page](https://releases.aspose.com/) からトライ
 - [Javaでバーコードを読む: 高速画像処理のための高性能バーコードリーダー](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [画像からバーコードを読む – Aspose.BarCode を使用した Java でのバーコード領域抽出のマスター](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – バーコード認識精度をパーセンテージで取得](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

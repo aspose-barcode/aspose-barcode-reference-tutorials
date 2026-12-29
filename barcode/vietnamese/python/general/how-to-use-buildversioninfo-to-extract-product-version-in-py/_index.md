@@ -33,10 +33,6 @@ title: Cách sử dụng BuildVersionInfo để trích xuất phiên bản sản
 url: /vi/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng BuildVersionInfo để trích xuất phiên bản sản phẩm trong Python
 
 Nếu bạn cần **sử dụng BuildVersionInfo** để đọc siêu dữ liệu của Aspose.BarCode, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Khi kết thúc bài học, bạn sẽ có thể **trích xuất thông tin phiên bản sản phẩm**, phiên bản assembly, phiên bản file và ngày phát hành chỉ với vài dòng mã.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

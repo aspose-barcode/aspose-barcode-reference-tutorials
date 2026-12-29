@@ -32,10 +32,6 @@ title: C#'ta DataBar Stacked Omnidirectional ile barkod resmi nasıl oluşturulu
 url: /tr/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile DataBar yığılmış çok yönlü barkod resmi nasıl oluşturulur
 
 Bir .NET uygulamasında **create barcode image** oluşturmanız gerekiyorsa, bu öğretici size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. **Barcode Generator C#** API'sini kullanarak yığılmış çok yönlü DataBar üretmenin tam olarak nasıl yapılacağını göreceksiniz; bu, *how to generate databar* sorgusu tarafından kapsanan formattır.
@@ -200,8 +196,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C# ile bir barkod jeneratörü kullanarak DataBar barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [C# ile bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C#’ta databar yığılmış barkod oluşturma – adım adım kılavuz](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

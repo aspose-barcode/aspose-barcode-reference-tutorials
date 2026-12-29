@@ -9,10 +9,6 @@ url: /vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu Hình Vùng Yên Lặng (Quiet Zone) cho Mã Vạch ITF-14
 
 ## Giới thiệu
@@ -138,10 +134,3 @@ Sau khi thực hiện các bước trên, bạn đã biết cách **tạo cài �
 **Cập nhật lần cuối:** 2026-02-22  
 **Đã kiểm tra với:** Aspose.BarCode 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

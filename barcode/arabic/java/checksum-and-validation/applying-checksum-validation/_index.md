@@ -13,10 +13,6 @@ url: /ar/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التحقق من المجموع الاختباري Java
 
 إنشاء رموز شريطية موثوقة هو مطلب أساسي لأي نظام يتبادل البيانات عبر الرموز البصرية. في هذا البرنامج التعليمي ستقوم **بتطبيق التحقق من المجموع الاختباري java** باستخدام Aspose.BarCode، مما يضمن التحقق من دقة كل قيمة مُسحوبة قبل معالجتها.
@@ -114,10 +110,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.BarCode 24.12 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

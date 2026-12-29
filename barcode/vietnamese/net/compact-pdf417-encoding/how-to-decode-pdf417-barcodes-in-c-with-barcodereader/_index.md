@@ -58,10 +58,6 @@ title: Cách giải mã mã vạch PDF417 trong C# bằng BarCodeReader
 url: /vi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giải mã mã vạch PDF417 trong C# với BarCodeReader
 
 Nếu bạn cần **cách giải mã PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình. Bạn cũng sẽ khám phá **cách đọc dữ liệu PDF417** như file MacroPdf417 và các định danh segment, tất cả chỉ với vài dòng C#.
@@ -224,8 +220,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

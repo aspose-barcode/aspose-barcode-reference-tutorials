@@ -56,10 +56,6 @@ title: Hogyan mentse el a vonalkódot C#-ban – PDF417 vonalkódok generálása
 url: /hu/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot C#‑ban – PDF417 vonalkódok generálása
 
 Gondolkodtál már azon, **hogyan mentse el a vonalkód** képeket közvetlenül a C# alkalmazásodból? Lehet, hogy jegyrendszert, készletkövetőt építesz, vagy csak gyors megoldásra van szükséged adatok nyomtatható formátumba ágyazásához. Bármelyik esetben a megfelelő helyen jársz. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan generálj PDF417 vonalkódot, és hogyan tárold PNG fájlként – semmi titokzatos könyvtár, semmi rejtett trükk.
@@ -228,8 +224,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan mentsünk PNG‑t DataMatrix C40‑val az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

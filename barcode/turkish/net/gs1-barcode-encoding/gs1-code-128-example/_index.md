@@ -84,10 +84,6 @@ url: /tr/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 ile Aspose.BarCode kullanarak code 128 barkod nasıl oluşturulur
 
 Bu öğreticide, .NET için Aspose.BarCode kütüphanesini kullanarak GS1 standardına uygun **code 128 barkod** oluşturmayı öğreneceksiniz. Envanter, nakliye veya satış noktası için bir barkoda ihtiyacınız olsun, bu kılavuz geliştirme ortamının kurulmasından son görüntünün kaydedilmesine kadar her adımı size gösterir—böylece dakikalar içinde güvenilir barkodlar üretmeye başlayabilirsiniz.
@@ -200,10 +196,3 @@ A: Aspose, kalıcı, abonelik ve bulut‑tabanlı lisans modelleri sunar. Değer
 
 - [ITF-14 Barkod Oluşturma .NET – Kapsamlı Aspose.BarCode Öğreticileri](/barcode/net/)
 - [Aspose.BarCode .NET API Kullanarak Tek Boyutlu Databar 2D Barkodlar Oluşturma](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

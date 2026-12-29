@@ -17,9 +17,7 @@ Check for any missed items: code block placeholders remain.
 
 Make sure to keep markdown formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # 일차원 Databar 2D 구성 요소 설정
 
@@ -147,10 +145,3 @@ A: `XDimension` 값을 증가시키고 바코드와 배경 사이에 충분한 �
 **마지막 업데이트:** 2026-02-28  
 **테스트 환경:** Aspose.BarCode 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

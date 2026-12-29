@@ -67,10 +67,6 @@ url: /fr/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code‑barres Java – Créer un code‑barres Australia Post en Java
 
 ## Introduction
@@ -195,11 +191,3 @@ Vous avez maintenant maîtrisé **how to generate barcode java** avec Aspose.Bar
 - [Comment générer un code‑barres Java – Guide complet de configuration](/barcode/java/barcode-configuration/)
 - [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Générer un code‑barres Java – Définir la résolution d'image avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

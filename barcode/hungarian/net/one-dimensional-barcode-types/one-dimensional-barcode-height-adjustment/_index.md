@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi magasságú vonalkód létrehozása – egydimenziós vonalkódok
 
 Amikor **egyedi magasságú vonalkódot** kell létrehoznod egy .NET alkalmazásban, az Aspose.BarCode for .NET teljes irányítást biztosít az egydimenziós vonalkódok megjelenése felett. Legyen szó készletcímkék, értékesítési nyugták vagy szállítási címkék készítéséről, a vonalkód magasságának finomhangolása biztosítja az optimális beolvasási teljesítményt és a professzionális megjelenést. Ebben a lépésről‑lépésre útmutatóban végigvezetünk mindenen, ami a vonalkód magasságának beállításához szükséges az Aspose.BarCode for .NET használatával.
@@ -118,10 +114,3 @@ Ha bármilyen nehézségbe ütközöl vagy további kérdésed van, nyugodtan fo
 **Utolsó frissítés:** 2026-02-22  
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Δημιουργία γραμμωτού κώδικα PDF417 σε C# – �
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Barcode PDF417 σε C# – Οδηγός Γεννήτριας Barcode
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε barcode PDF417** σε μια εφαρμογή C# αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν ασχολούνται για πρώτη φορά με δισδιάστατα barcodes. Τα καλά νέα; Με την ενσωματωμένη **γεννήτρια barcode PDF417 για C#** μπορείτε να δημιουργήσετε ένα πλήρως εξοπλισμένο barcode με λίγες μόνο γραμμές κώδικα.
@@ -259,8 +255,3 @@ class Program
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε εκτεταμένο codetext dotcode με Aspose.BarCode για .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Δημιουργία εικόνας barcode c# – Διαμόρφωση Γραμμών & Στηλών Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

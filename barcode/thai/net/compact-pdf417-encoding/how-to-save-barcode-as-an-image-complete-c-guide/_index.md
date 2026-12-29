@@ -34,10 +34,6 @@ title: วิธีบันทึกบาร์โค้ดเป็นภา�
 url: /th/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ด – คู่มือ C# ฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีบันทึกบาร์โค้ด** ในแอปพลิเคชัน .NET นี้ จะสอนขั้นตอนที่แน่นอน คุณจะสร้างบาร์โค้ด MicroPDF417 ปรับขนาด เลือกจำนวนคอลัมน์ และสุดท้ายบันทึกรูปภาพลงดิสก์เป็นไฟล์ PNG เมื่ออ่านคู่มือจนจบ คุณจะเข้าใจว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไรและจะสร้างภาพบาร์โค้ดพร้อมใช้งานในผลิตภัณฑ์ได้ด้วยไม่กี่บรรทัดของ C#.
@@ -220,7 +216,6 @@ A: ตรวจสอบค่า X‑dimension และจำนวนคอ�
 
 ---
 
-
 **อัปเดตล่าสุด:** 2026-10-09  
 **ทดสอบด้วย:** Aspose.BarCode 24.10 for .NET  
 **ผู้เขียน:** Aspose
@@ -230,11 +225,3 @@ A: ตรวจสอบค่า X‑dimension และจำนวนคอ�
 - [สร้าง Barcode PNG ใน C ขั้นตอนโดยขั้นตอน](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [วิธีสร้างภาพบาร์โค้ดใน C คู่มือ Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [ปรับขนาดบาร์โค้ด C คู่มือการสร้างบาร์โค้ด Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

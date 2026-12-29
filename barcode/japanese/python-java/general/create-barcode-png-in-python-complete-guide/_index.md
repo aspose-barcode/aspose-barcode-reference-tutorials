@@ -32,10 +32,6 @@ title: PythonでバーコードPNGを作成する – 完全ガイド
 url: /ja/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでバーコードPNGを作成 – 完全ガイド
 
 生データをスキャナーが好む鮮明なPNG画像に変換する方法が分からず、**バーコードPNGを作成**したいと思ったことはありませんか？ あなたは一人ではありません。多くの在庫管理やレジシステムでは、最初のステップは生データをスキャナーが好む鮮明なPNG画像に変換することです。  
@@ -191,8 +187,3 @@ Python で **バーコードPNG** を作成する全プロセスを解説し、*
 - [Javaでcode128バーコードを作成し、バー高さを設定する方法](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [バーコードPNG作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

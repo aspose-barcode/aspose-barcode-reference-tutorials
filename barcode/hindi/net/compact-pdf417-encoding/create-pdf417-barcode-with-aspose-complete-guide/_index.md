@@ -31,10 +31,6 @@ title: Aspose के साथ PDF417 बारकोड बनाएं – प
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ PDF417 बारकोड बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **PDF417 बारकोड बनाना** पड़ा है लेकिन आप यह नहीं जानते थे कि कौन सी लाइब्रेरी मैक्रो मेटाडेटा को बिना झंझट के संभाल सके? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम आपको **PDF417 बारकोड कैसे जेनरेट करें** दिखाएंगे, Aspose.BarCode लाइब्रेरी का उपयोग करके, सभी मैक्रो फ़ील्ड सेट करेंगे, और परिणाम को PNG के रूप में सहेजेंगे—सिर्फ कुछ ही C# लाइनों में।
@@ -223,8 +219,3 @@ Aspose `MacroPdf417` को सक्षम करने पर डेटा क
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode का उपयोग करके कॉम्पैक्ट PDF417 बारकोड कैसे बनाएं](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

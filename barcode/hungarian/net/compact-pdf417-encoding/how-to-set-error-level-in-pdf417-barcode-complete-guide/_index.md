@@ -55,10 +55,6 @@ title: Hogyan állítsuk be a hibaszintet a PDF417 vonalkódban – Teljes útmu
 url: /hu/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód hibaszint beállítása – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan állítsd be a hibát**, amikor PDF417 vonalkódot generálsz? Nem vagy egyedül – a legtöbb fejlesztő ebbe a problémába ütközik, amikor egy robusztusabb vonalkódra van szükség a nehéz környezetben történő beolvasáshoz. A jó hír? Az error‑correction szint beállítása gyerekjáték az Aspose.BarCode-dal, és emellett megtanulod, **hogyan generálj PDF417‑et** a saját egyedi szövegeddel is.
@@ -181,8 +177,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑vel](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

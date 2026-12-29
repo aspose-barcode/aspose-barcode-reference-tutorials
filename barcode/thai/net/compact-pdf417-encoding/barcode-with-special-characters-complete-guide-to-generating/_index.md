@@ -62,10 +62,6 @@ title: บาร์โค้ดที่มีอักขระพิเศษ 
 url: /th/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บาร์โค้ดที่มีอักขระพิเศษ – คู่มือฉบับสมบูรณ์สำหรับการสร้าง PDF417 ด้วย Aspose
 
 เคยสงสัยไหมว่าจะแนบ **บาร์โค้ดที่มีอักขระพิเศษ** ซึ่งรวมถึงสำเนียง สัญลักษณ์ หรือแม้กระทั่งเครื่องหมายลิขสิทธิ์? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อข้อมูลของพวกเขามีอักขระเช่น “Å”, “é”, หรือ “©”, และตัวอย่างมาตรฐานมักไม่แสดงวิธีจัดการกับมัน ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างที่เป็นรูปธรรมซึ่งไม่เพียงแก้ปัญหานั้น แต่ยังแสดง **วิธีสร้าง PDF417** บาร์โค้ดโดยใช้ไลบรารี Aspose.BarCode
@@ -241,8 +237,3 @@ namespace BarcodeSpecialCharsDemo
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [การจดจำบาร์โค้ด PDF417 ที่มีอักขระจีนใน Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [การจดจำบาร์โค้ด PDF417 ที่มีอักขระตุรกีใน Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

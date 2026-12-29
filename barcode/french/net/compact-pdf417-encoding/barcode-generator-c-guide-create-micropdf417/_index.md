@@ -36,10 +36,6 @@ title: 'Guide du générateur de codes-barres C# : créer MicroPdf417'
 url: /fr/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide du générateur de codes-barres C# : créer MicroPdf417
 
 Si vous avez besoin d’un **générateur de codes-barres C#** pour votre projet .NET, ce tutoriel vous montre comment créer un code‑barres MicroPdf417 à partir de zéro. Vous apprendrez **comment générer un code‑barres**, modifier les dimensions, définir le nombre de colonnes et **personnaliser la taille du code‑barres** en toute simplicité.
@@ -202,16 +198,9 @@ Copiez le code dans un nouveau projet console, restaurez les packages NuGet, pui
 | **Mes données contiennent des emojis—seront‑ils encodés ?** | MicroPdf417 prend en charge UTF‑8, donc la plupart des emojis s’encodent correctement. En cas d’erreur, vérifiez que la chaîne est correctement normalisée (`System.Text.Encoding.UTF8`). |
 | **Comment générer d’autres symbologies ?** | Changez `EncodeTypes.MicroPdf417` par n’importe quelle autre valeur de `EncodeTypes` (
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

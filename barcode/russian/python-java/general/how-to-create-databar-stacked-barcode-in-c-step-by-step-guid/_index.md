@@ -37,10 +37,6 @@ title: Как создать штрих‑код Databar Stacked в C# – по
 url: /ru/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать databar stacked barcode в C# – пошаговое руководство
 
 Если вам нужно **create databar stacked barcode** в .NET приложении, это руководство покажет вам точно как. Вы увидите, как настроить X‑dimension, изменить соотношение сторон и сохранить штрих‑код в виде PNG‑файлов.
@@ -214,8 +210,3 @@ namespace BarcodeDemo
 - [Как создать изображения databar PNG с C# и Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Как задать столбцы для Databar Expanded Stacked barcode – полное руководство на C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional barcode в C# – Полное руководство](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

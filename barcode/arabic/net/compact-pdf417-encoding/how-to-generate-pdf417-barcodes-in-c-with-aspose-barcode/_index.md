@@ -88,10 +88,6 @@ title: كيفية إنشاء رموز PDF417 الشريطية في C# باستخ
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode
 
 إذا كنت تحتاج إلى **كيفية إنشاء pdf417** في مشروع .NET، فإن هذا الدرس يوضح سير العمل الكامل. ستتعرف على كيفية إنشاء باركود Macro PDF417، ضبط إعداداته بدقة، وتصدير النتيجة كصورة PNG—كل ذلك باستخدام Aspose.BarCode for .NET.
@@ -242,7 +238,6 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 
 برمجة سعيدة!
 
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -250,8 +245,3 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 - [إنشاء باركود مع نص – دليل كامل لـ PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [ضبط حجم الباركود – دليل C# لإنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

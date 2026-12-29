@@ -44,10 +44,6 @@ title: Console barcode scanner létrehozása C#‑ban – PDF417 barcode olvasá
 url: /hu/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konzolos vonalkódolvasó létrehozása C#‑ban – PDF417 vonalkód olvasási példa
 
 `BarCodeReader` is Aspose.BarCode's core class that decodes barcodes from images and returns detailed metadata. If you need to read PDF417 barcode data from an image, this guide shows you how to do it with the **BarCodeReader** class in C#. You’ll learn a **konzolos vonalkódolvasó létrehozása** example that also handles macro PDF417 and can read multiple barcodes in a single image.
@@ -254,10 +250,3 @@ A: Engedélyezd a hibajavítási opciókat, például `reader.RecognitionOptions
 - [Hogyan olvassuk be a Pdf417-et C‑ben – Teljes vonalkódolvasó példa](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Több vonalkód olvasása C – Teljes útmutató Pdf417‑tel](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Vonalkód dekódolása képből C‑os vonalkódolvasó példával](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

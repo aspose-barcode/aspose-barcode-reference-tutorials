@@ -37,10 +37,6 @@ title: DataBar Omni‑Directional jeneratöründe barkod çubuğu yüksekliğini
 url: /tr/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar Omni‑Directional jeneratöründe barkod çubuk yüksekliğini ayarlama
 
 DataBar Omni‑Directional barkod için **barkod çubuk yüksekliğini ayarlamanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. X‑dimension ve görüntü formatını aynı tutarken çubuk yüksekliğini 30 px'den 60 px'e değiştiren tam, çalıştırılabilir bir Python örneği göreceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

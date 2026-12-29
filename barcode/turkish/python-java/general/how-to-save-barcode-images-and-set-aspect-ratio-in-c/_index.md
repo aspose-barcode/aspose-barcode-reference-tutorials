@@ -34,10 +34,6 @@ title: C#'ta barkod görüntülerini kaydetme ve en‑boy oranını ayarlama
 url: /tr/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod görüntülerini kaydetme ve en‑boy oranını ayarlama
 
 C#'ta **barkod görüntülerini nasıl kaydedeceğinizi** öğrenmeniz gerekiyorsa, bu rehber size tam adımları gösterir. Ayrıca DataBar Stacked Omnidirectional barkodları için **en‑boy oranını nasıl ayarlayacağınızı** ele alacağız, böylece oluşturulan sembollerin görsel yoğunluğunu kontrol edebilirsiniz. Eğitim sonunda, seçtiğiniz bir klasöre kaydedilmiş iki PNG dosyanız olacak — her biri farklı bir en‑boy oranına sahip.
@@ -212,8 +208,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [C#'ta DataBar Stacked Omni‑Directional ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [C#'ta BarcodeGenerator API kullanarak barkod görüntülerini kaydetme](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

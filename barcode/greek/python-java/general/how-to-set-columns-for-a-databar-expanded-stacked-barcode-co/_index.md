@@ -38,10 +38,6 @@ title: Πώς να ορίσετε στήλες για ένα barcode Databar Exp
 url: /el/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#
 
 Αν χρειάζεστε **πώς να ορίσετε στήλες** για ένα Databar Expanded Stacked barcode, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Είτε δημιουργείτε σύστημα ετικετών λιανικής είτε εφαρμογή logistics, ο έλεγχος των στηλών και των γραμμών σας επιτρέπει να ρυθμίσετε το μέγεθος του barcode και την αξιοπιστία σάρωσης. Επιπλέον, θα δείτε **πώς να δημιουργήσετε εικόνες barcode**, πώς να προσαρμόσετε τον αριθμό των γραμμών και πώς να **αποθηκεύσετε το barcode σε αρχείο** στο δίσκο.
@@ -217,8 +213,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

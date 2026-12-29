@@ -53,10 +53,6 @@ url: /de/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So beheben Sie unscharfe Barcodes durch Einstellung der DPI in Java
 
 ## Einführung
@@ -207,10 +203,3 @@ Durch Befolgen dieser Schritte wissen Sie jetzt **wie Sie unscharfe Barcodes** b
 - [Wie man Barcode mit Aspose Java erstellt – Bildqualität anpassen](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Wie man Code128‑Barcode‑Bilder in Java mit Aspose.BarCode erstellt](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Benutzerdefinierte Barcode‑Größe Java – Erweiterte Einstellungen und Optimierung](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

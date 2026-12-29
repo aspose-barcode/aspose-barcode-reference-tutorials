@@ -61,10 +61,6 @@ title: Cómo guardar el código de barras como PNG y habilitar el modo compacto 
 url: /es/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar código de barras como PNG y habilitar el modo compacto en C#
 
 Si necesitas **how to save barcode** en un formato que pueda usarse en la web o en impresión, esta guía te muestra los pasos exactos. También aprenderás cómo **enable compact mode**, **adjust columns**, y **generate PDF417 barcode** con la biblioteca Aspose.BarCode para .NET.
@@ -228,8 +224,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar código de barras y generar PDF417 con Aspose en C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Cómo crear código de barras PDF417 en C# con modo compacto](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Cómo crear código de barras PDF417 y guardarlo como PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

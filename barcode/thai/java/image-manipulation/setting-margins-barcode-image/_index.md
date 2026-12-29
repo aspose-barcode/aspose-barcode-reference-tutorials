@@ -13,10 +13,6 @@ url: /th/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าขอบ Barcode Java
 
 ## บทนำ
@@ -135,10 +131,3 @@ A: คุณสามารถซื้อเวอร์ชันเต็ม�
 **อัปเดตล่าสุด:** 2026-04-23  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

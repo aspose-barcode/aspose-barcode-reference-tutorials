@@ -55,10 +55,6 @@ title: Dolu ve boş çubuklarla gezegen barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet barkodunu dolu ve boş çubuklarla nasıl oluşturulur
 
 C#'ta **planet barkodu** görüntüleri oluşturmanız gerekiyorsa, bu kılavuz dolu‑çubuk ve boş‑çubuk sürümlerini nasıl oluşturacağınızı tam olarak gösterir. Çubuk genişliğini (X‑dimension) nasıl ayarlayacağınızı, `FilledBars` özelliğini nasıl değiştireceğinizi ve sonuçları PNG dosyaları olarak nasıl kaydedeceğinizi—tüm bunları Aspose.Barcode kütüphanesi ile göreceksiniz.
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Planet Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [C#'ta planet barkodu oluşturma – tam programlama kılavuzu](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [C# Barkod Üreteci – Planet barkodu ve RM4SCC örneği](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

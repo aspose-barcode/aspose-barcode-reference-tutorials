@@ -14,10 +14,6 @@ url: /hu/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többnyelvű PDF417 vonalkód Java
 
 ## Bevezetés
@@ -86,10 +82,3 @@ A: Igen, az Aspose.BarCode for Java működik Android Studio projektekben, legal
 **Legutóbb frissítve:** 2026-04-23  
 **Tesztelve ezzel:** Aspose.BarCode for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

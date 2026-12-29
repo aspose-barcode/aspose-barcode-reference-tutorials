@@ -59,10 +59,6 @@ url: /ar/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص نسب أبعاد الباركود Code 16K باستخدام Aspose.BarCode لـ .NET
 
 إنشاء الباركود برمجيًا قد يبدو صعبًا، لكن مع دليل **barcode generator tutorial c#** المناسب ستتمكن من البدء في دقائق. في هذا الدليل ستتعلم كيفية **create custom barcode .net** حلول تُولّد باركودات Code 16K بأي نسبة أبعاد تحتاجها. سواءً كنت تبني نظام جرد مكتبي أو حل تسمية ويب، فإن الخطوات أدناه تمنحك التحكم الكامل في علاقات العرض إلى الارتفاع، مما يضمن مسحًا موثوقًا ومظهرًا احترافيًا.
@@ -189,9 +185,3 @@ gen.Save($"{path}Code16KAspectRatio20.png", BarCodeImageFormat.Png);
 - [How to Customize Barcode – Code 16K Encoding with .NET](/barcode/net/code-16k-encoding/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

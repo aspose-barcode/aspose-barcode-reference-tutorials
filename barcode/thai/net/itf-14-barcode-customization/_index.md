@@ -13,9 +13,7 @@ weight: 24
 
 Be careful to keep markdown formatting exactly.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # การปรับแต่งบาร์โค้ด ITF-14
 
@@ -98,10 +96,3 @@ A: คุณลักษณะทั้งหมดพร้อมใช้ง�
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.BarCode for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

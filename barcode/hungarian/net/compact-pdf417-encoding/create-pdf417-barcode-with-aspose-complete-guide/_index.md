@@ -32,10 +32,6 @@ title: PDF417 vonalkód létrehozása Aspose-szal – Teljes útmutató
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása Aspose-szal – Teljes útmutató
 
 Valaha is szükséged volt **PDF417 vonalkód** létrehozására, de nem tudtad, melyik könyvtár kezeli a makró metaadatokat fejfájás nélkül? Nem vagy egyedül. Ebben az útmutatóban megmutatjuk, **hogyan generáljunk PDF417 vonalkódot** az Aspose.BarCode könyvtárral, beállítjuk az összes makró mezőt, és PNG‑ként mentjük el – mindezt néhány C# sorban.
@@ -219,17 +215,10 @@ Készen állsz a következő lépésre? Próbálj meg szegmensre bontott vonalk�
 
 Boldog kódolást, és legyenek a szkenneléseid mindig hibamentesek!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket próbálhass ki a saját projektjeidben.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

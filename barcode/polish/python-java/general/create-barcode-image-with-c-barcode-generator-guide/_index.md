@@ -38,10 +38,6 @@ title: Tworzenie obrazu kodu kreskowego przy użyciu generatora kodów kreskowyc
 url: /pl/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz kodu kreskowego przy użyciu generatora kodów kreskowych C# – przewodnik
 
 Jeśli potrzebujesz szybko **utworzyć obraz kodu kreskowego**, ten przewodnik pokaże Ci, jak zrobić to za pomocą generatora kodów kreskowych C#. Nauczysz się generować wiele kodów kreskowych, zmieniać współczynnik proporcji i zapisywać każdy obraz jako plik PNG.
@@ -219,8 +215,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy PNG – Współczynnik proporcji DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [samouczek generatora kodów kreskowych c# – Dostosuj współczynniki proporcji kodu 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一维宽窄比配置
 
 您是否希望在 .NET 应用程序中轻松 **how to generate barcode**？Aspose.BarCode for .NET 让条形码生成的 Visual Studio 项目变得简单而强大。在本教程中，我们将演示如何创建具有自定义宽窄比的一维条形码，解释该比例为何重要，并展示如何针对不同的扫描环境进行调整。
@@ -147,10 +143,3 @@ A: 可以，`WideNarrowRatio` 属性适用于所有支持宽窄元素的 1D 符�
 **最后更新：** 2026-03-02  
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

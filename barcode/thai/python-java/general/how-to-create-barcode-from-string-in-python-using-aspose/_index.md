@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ดจากสตริ�
 url: /th/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดจากสตริงใน Python ด้วย Aspose
 
 หากคุณต้องการ **สร้างบาร์โค้ดจากสตริง** อย่างรวดเร็ว Aspose.Barcode for Python ทำให้ขั้นตอนนี้ง่ายดาย ในคู่มือนี้คุณจะได้เห็น **วิธีสร้างภาพบาร์โค้ด** ปรับค่า X‑dimension และบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -215,8 +211,3 @@ if __name__ == "__main__":
 - [วิธีสร้างบาร์โค้ดใน Python – คู่มือขั้นตอนเต็มรูปแบบ](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [สร้างบาร์โค้ด PNG ใน Python – คู่มือ Aspose.Barcode ฉบับเต็ม](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [วิธีสร้างบาร์โค้ดด้วย ECI โดยใช้ Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

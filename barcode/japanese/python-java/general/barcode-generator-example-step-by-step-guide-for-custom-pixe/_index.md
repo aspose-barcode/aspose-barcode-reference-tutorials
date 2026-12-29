@@ -75,10 +75,6 @@ title: バーコード生成例 – カスタムピクセルサイズのステ�
 url: /ja/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレータ例 – カスタムピクセルサイズのステップバイステップガイド
 
 すべてのピクセルを制御できる **barcode generator example** が必要な場合、このガイドではその手順を正確に示します。モジュール幅の設定、固定バー高さの定義、そして Planet と RM4SCC のバーコードを予測可能なサイズで生成する方法を学びます。
@@ -285,8 +281,3 @@ namespace BarcodeDemo
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

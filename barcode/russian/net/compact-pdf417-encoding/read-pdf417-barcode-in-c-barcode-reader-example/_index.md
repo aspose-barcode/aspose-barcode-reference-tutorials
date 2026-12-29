@@ -44,10 +44,6 @@ title: Создать console сканер штрих‑кодов на C# – �
 url: /ru/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать консольный сканер штрихкодов на C# – пример чтения штрихкода PDF417
 
 `BarCodeReader` является ядром класса Aspose.BarCode, который декодирует штрихкоды из изображений и возвращает подробные метаданные. Если вам нужно прочитать данные штрихкода PDF417 из изображения, это руководство покажет, как сделать это с помощью класса **BarCodeReader** на C#. Вы изучите пример **create console barcode scanner**, который также обрабатывает macro PDF417 и может считывать несколько штрихкодов на одном изображении.
@@ -256,11 +252,3 @@ A: Включите опции коррекции ошибок, такие ка�
 - [Как читать Pdf417 на C# – полный пример считывателя штрихкодов](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Чтение нескольких штрихкодов C# – полное руководство с Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Декодирование штрихкода из изображения с примером C# считывателя](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

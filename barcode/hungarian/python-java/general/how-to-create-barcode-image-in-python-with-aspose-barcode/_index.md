@@ -52,10 +52,6 @@ title: Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode segít
 url: /hu/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode segítségével
 
 Ha **Pythonban vonalkód képet kell létrehoznod** projektekhez, ez a tutorial megmutatja, hogyan generálj vonalkódot az Aspose.BarCode segítségével. Egy teljes, futtatható példát kapsz, amely egy Databar Omni‑directional PNG fájlt állít elő.
@@ -223,8 +219,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk QR Code képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Hogyan generáljunk DataMatrix vonalkódot Pythonban az Aspose.BarCode segítségével](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [Code128 vonalkód generálása Aspose.Barcode Python‑nal – Teljes útmutató](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

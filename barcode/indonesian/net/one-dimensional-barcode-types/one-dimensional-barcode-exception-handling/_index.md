@@ -9,10 +9,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan barcode 1d – Penanganan Pengecualian dengan Aspose.BarCode untuk .NET
 
 Barcode adalah kuda kerja diam-diam dalam ritel, logistik, dan banyak industri lainnya. Ketika Anda **menghasilkan barcode 1d** gambar dari aplikasi .NET, Anda menginginkan prosesnya dapat diandalkan, terutama ketika pengguna memberikan data yang tidak terduga. Tutorial ini menunjukkan kepada Anda, langkah demi langkah, cara menggunakan Aspose.BarCode untuk .NET untuk menghasilkan gambar barcode 1d sambil menangani kesalahan dengan elegan—sehingga aplikasi Anda tetap kuat dalam proyek Visual Studio.
@@ -134,10 +130,3 @@ Jika Anda memiliki pertanyaan atau bantuan, Anda dapat mengunjungi forum dukunga
 **Terakhir Diperbarui:** 22-02-2026
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET
 **Penulis:** Berasumsi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

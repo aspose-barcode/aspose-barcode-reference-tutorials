@@ -53,10 +53,6 @@ title: Vytvořte PDF417 čárový kód v C# – Kompletní programovací průvod
 url: /cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu PDF417 v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit PDF417 čárový kód** v .NET projektu, aniž byste museli prohledávat nekonečné vlákna na fórech? Nejste v tom sami. Ať už vytváříte systém pro prodej vstupenek, tiskárnu palubních lístků nebo bezpečnou identifikační kartu, čárový kód PDF417 může uložit spoustu dat do kompaktního, skenovatelného obrázku.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode (hindsky)](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak použít Aspose.BarCode k vytvoření kompaktního PDF417 čárového kódu](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

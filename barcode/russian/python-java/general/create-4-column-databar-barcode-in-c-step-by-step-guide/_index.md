@@ -50,10 +50,6 @@ title: Создание 4‑колоночного штрих‑кода Databar
 url: /ru/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание 4‑колоночного штрих‑кода DataBar в C# – пошаговое руководство
 
 Если вам нужно **создать 4‑колоночный штрих‑код DataBar** в C#, этот учебник покажет вам, как это сделать. Мы пройдем процесс генерации штрих‑кода DataBar Expanded Stacked, настройки четырёх колонок и сохранения результата в виде PNG‑изображения.
@@ -232,8 +228,3 @@ class FullExample
 - [Создать изображение штрих‑кода DotCode – строки и колонки (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Создать изображение штрих‑кода c# – Настройка строк и колонок Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Как создать расширенный код текста dotcode с Aspose.BarCode для .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Utwórz obrazy kodów pocztowych – łatwo zmień wysokość kodu kresko
 url: /pl/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazów kodów pocztowych – łatwa zmiana wysokości kodu kreskowego
 
 Czy kiedykolwiek potrzebowałeś **tworzyć obrazy kodów pocztowych**, ale nie wiedziałeś, jak kontrolować wysokość pasków? Nie jesteś sam; wielu programistów napotyka ten problem przy pracy z kodami Planet lub RM4SCC. Dobrą wiadomością jest to, że możesz dostosować wysokość za pomocą kilku zmian właściwości — bez konieczności przeszukiwania niejasnej dokumentacji.
@@ -215,8 +211,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy o niestandardowej wysokości – kody jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

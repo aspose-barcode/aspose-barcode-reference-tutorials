@@ -56,10 +56,6 @@ url: /ja/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用した Codablock F のアスペクト比のカスタマイズ
 
 ## はじめに
@@ -175,10 +171,3 @@ A: 公式の Aspose.BarCode ドキュメントには、サイズ、カラー、�
 - [Aspose.BarCode を使用したバーコードのカスタマイズ - Codablock F エンコーディング](/barcode/net/codablock-f-encoding/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET を使用した DotCode のアスペクト比カスタマイズ](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

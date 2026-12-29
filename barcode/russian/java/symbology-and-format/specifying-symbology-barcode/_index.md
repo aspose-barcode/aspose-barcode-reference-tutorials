@@ -40,10 +40,6 @@ url: /ru/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание символьного набора для штрихкода в Java
 
 ## Введение
@@ -158,15 +154,8 @@ A: Посетите [форум Aspose.BarCode](https://forum.aspose.com/c/barco
 **Тестировано с:** Aspose.BarCode Java 24.12 (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Как сгенерировать штрихкод в Java: создать точное изображение штрихкода](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Генерация штрихкода Java — установить текст кода с помощью Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Генерация штрихкода Java — установить разрешение изображения с помощью Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

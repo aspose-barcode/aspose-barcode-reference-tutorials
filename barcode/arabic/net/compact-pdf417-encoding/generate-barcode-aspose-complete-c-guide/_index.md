@@ -34,10 +34,6 @@ title: كيفية إنشاء pdf417 – دليل C# كامل
 url: /ar/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء pdf417 – دليل C# كامل
 
 إذا كنت بحاجة إلى **إنشاء pdf417** لرمز MacroPdf417، فإن هذا الدليل سيرشدك خلال العملية بأكملها. ستتعرف على كيفية تكوين الخيارات الخاصة بالماكرو، وإدراج نص Unicode مخصص، وحفظ الباركود كصورة PNG. في نهاية الدليل ستحصل على مقتطف C# جاهز للاستخدام يمكن إدراجه في أي مشروع .NET، سواء كان تطبيقًا سطريًا، أو خدمة Windows، أو خدمة سحابية دقيقة.
@@ -290,8 +286,3 @@ Barcode saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [إنشاء باركود Macro Pdf417 باستخدام Aspose Barcode C](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [ضبط حجم الباركود C دليل لإنشاء باركود Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [قراءة باركود من صورة C دليل كامل مع Macro Pdf417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

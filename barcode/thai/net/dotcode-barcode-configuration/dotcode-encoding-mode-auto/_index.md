@@ -56,10 +56,6 @@ url: /th/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด DotCode .NET (โหมดอัตโนมัติ) ด้วย Aspose.BarCode
 
 เมื่อพูดถึงการสร้างบาร์โค้ดใน .NET, Aspose.BarCode for .NET โดดเด่นในฐานะเครื่องมือที่หลากหลายและทรงพลังที่ช่วยให้คุณ **create dotcode barcode .net** อย่างรวดเร็วและเชื่อถือได้ ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น บทเรียนนี้จะพาคุณผ่านโหมดการเข้ารหัสอัตโนมัติขั้นตอนต่อขั้นตอน เพื่อให้คุณสามารถสร้างสัญลักษณ์ DotCode คุณภาพสูงได้โดยไม่ยุ่งยาก
@@ -171,15 +167,9 @@ A: เยี่ยมชมฟอรั่ม Aspose.BarCode [here](https://foru
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ปรับอัตราส่วนภาพ DotCode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [การเริ่มต้น DotCode Reader ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

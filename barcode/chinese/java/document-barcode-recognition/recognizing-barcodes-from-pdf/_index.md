@@ -13,10 +13,6 @@ url: /zh/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中读取条形码（Java）
 
 ## 介绍
@@ -156,10 +152,3 @@ Aspose.BarCode 支持多种条形码类型。请参阅文档获取完整列表�
 **最后更新:** 2026-04-08  
 **测试环境:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

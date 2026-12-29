@@ -16,10 +16,6 @@ url: /de/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Data Matrix Barcode mit der Java Barcode-Bibliothek und legen Sie die Position des Code-Textes fest
 
 ## Einleitung
@@ -142,10 +138,3 @@ Sie haben nun gelernt, wie man in Java mit einer **java barcode library** einen 
 **Zuletzt aktualisiert:** 2026-05-04  
 **Getestet mit:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

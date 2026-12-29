@@ -52,10 +52,6 @@ title: إنشاء باركود PDF417 في C# – دليل برمجي شامل
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي PDF417 في C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **إنشاء رمز شريطي PDF417** في مشروع .NET دون البحث عبر سلاسل لا نهائية من المنتديات؟ لست وحدك. سواء كنت تبني نظام حجز تذاكر، أو طابعة بطاقات صعود الطائرة، أو بطاقة هوية آمنة، يمكن لرمز PDF417 الشريطي أن يضم الكثير من البيانات في صورة مدمجة قابلة للمسح.
@@ -216,8 +212,3 @@ namespace Pdf417Demo
 - [كيفية إنشاء رمز شريطي – PDF417 مدمج مع Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء الباركود – PDF417 مدمج مع Aspose.BarCode](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية استخدام Aspose.BarCode لإنشاء PDF417 مدمج](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

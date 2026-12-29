@@ -32,10 +32,6 @@ title: C#에서 마이크로 PDF417 바코드를 생성하고 PNG를 만드는 �
 url: /ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마이크로 PDF417 바코드를 생성하고 PNG로 저장하는 방법
 
 티켓 시스템, 재고 라벨, 모바일 앱 등에 **마이크로 PDF417 바코드**를 만들어야 할 때, 이 가이드는 C#을 사용해 **바코드 PNG를 생성하는 방법**을 정확히 보여줍니다. 완전한 실행 가능한 프로그램, 각 설정 옵션에 대한 설명, 일반적인 에지 케이스 처리 팁을 제공합니다.
@@ -172,8 +168,3 @@ dotnet run
 * **Aspose.BarCode를 사용한 QR 코드 생성** – 유사한 워크플로우, 다른 심볼리티  
 * **HTML 이메일에 바코드 PNG 삽입** – 이미지를 base64‑인코딩해 `<img src="data:image/png;base64,…">` 형태로 삽입  
 * **바코드 PDF 생성** – PNG와 PDF 라이브러리를 결합해 사용
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: C#'ta BarCodeReader ile PDF417 barkodlarını nasıl çözeriz
 url: /tr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile BarCodeReader Kullanarak PDF417 Barkodlarını Nasıl Çözebilirsiniz
 
 Bir .NET uygulamasında **PDF417 barkodlarını nasıl çözeceğinizi** öğrenmeniz gerekiyorsa, bu kılavuz size tüm süreci adım adım gösterir. Ayrıca **PDF417 verilerini nasıl okuyacağınızı** keşfedecek, örneğin MacroPdf417 dosya ve segment tanımlayıcıları gibi, sadece birkaç C# satırıyla.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C# ile PDF417 Okuma – Tam Adım‑Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [C# ile PDF417 Okuma – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [PDF417 Barkod Oluşturma – Tam Programlama Kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

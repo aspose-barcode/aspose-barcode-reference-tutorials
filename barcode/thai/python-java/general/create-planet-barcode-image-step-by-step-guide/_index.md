@@ -77,10 +77,6 @@ title: สร้างภาพบาร์โค้ดของดาวเค�
 url: /th/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพ planet barcode – คำแนะนำเต็ม C#
 
 เคยสงสัย **วิธีการสร้าง planet barcode** สำหรับระบบส่งจดหมายหรือแอปโลจิสติกส์หรือไม่? คุณไม่ใช่คนแรกที่สับสนกับเรื่องนี้ ในบทแนะนำนี้เราจะพาคุณผ่านทุกอย่างที่คุณต้องการเพื่อ **สร้างไฟล์ภาพ planet barcode** ตั้งแต่พื้นฐานของคลาส `BarcodeGenerator` ไปจนถึงการปรับค่า X‑dimension และการสลับบาร์ที่เติมเต็มเป็นบาร์ว่าง
@@ -305,8 +301,3 @@ namespace PlanetBarcodeDemo
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [สร้างภาพบาร์โค้ด C# – ตั้งค่า Codablock F แถวและคอลัมน์](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

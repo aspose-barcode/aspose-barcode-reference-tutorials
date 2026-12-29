@@ -58,10 +58,6 @@ title: Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről lép�
 url: /hu/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **postai vonalkód kép** létrehozására C#‑ban, de nem tudtad, mely tulajdonságokat kell módosítani? Nem vagy egyedül. Akár postacímke‑rendszert építesz, akár csak a postai szimbólumokkal kísérletezel, a megfelelő API‑hívások elsajátítása egyszerűvé teszi a feladatot.
@@ -240,8 +236,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk vonalkódot – Egy‑dimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑tel](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

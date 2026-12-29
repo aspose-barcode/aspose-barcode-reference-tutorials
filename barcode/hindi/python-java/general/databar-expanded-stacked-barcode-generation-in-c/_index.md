@@ -36,10 +36,6 @@ title: C# में डेटाबार विस्तारित स्ट�
 url: /hi/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Databar Expanded Stacked बारकोड जेनरेशन
 
 यदि आपको C# में **Databar Expanded Stacked** बारकोड जेनरेट करना है, तो यह गाइड आपको बिल्कुल **बारकोड कैसे बनाएं** छवियों को कस्टम पंक्तियों और स्तंभों के साथ दिखाता है। आप देखेंगे **पंक्तियों को कैसे सेट करें**, स्तंभ कैसे सेट करें, और Aspose.BarCode `BarcodeGenerator` क्लास का उपयोग करके **बारकोड छवि** फ़ाइलें **कैसे जेनरेट करें**।
@@ -191,8 +187,3 @@ using (var generator = new BarcodeGenerator(...))
 - [Databar Expanded Stacked बारकोड के लिए कॉलम कैसे सेट करें – पूर्ण C# गाइड](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [C# में DataBar Stacked के साथ बारकोड आकार कैसे बदलें](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: C# में बारकोड छवि जेनरेट करें](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /zh/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode API 生成 Java 条形码
 
 在本综合指南中，您将学习如何使用 Aspose.BarCode 生成 Java 条形码，这是市场上功能最丰富的 Java 条形码库。无论您是构建桌面标签打印机、基于 Web 的库存系统，还是自动化批处理流水线，下面的步骤都能让您全面控制符号集选择、视觉尺寸以及诸如补丁码等高级选项。教程结束时，您将能够创建符合行业规范且可大规模运行的高质量条形码。
@@ -163,10 +159,3 @@ A: 在典型使用场景下，生成 300 × 150 px 的 Code128 条码在�
 - [如何在 Java 中创建 code128 条码并设置条码高度](/barcode/java/barcode-configuration/setting-bars-height/)
 - [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 尺寸](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何使用 Aspose.BarCode 在 Java 中生成条码图像](/barcode/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

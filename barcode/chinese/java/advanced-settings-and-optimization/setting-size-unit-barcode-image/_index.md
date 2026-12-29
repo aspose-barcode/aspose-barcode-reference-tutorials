@@ -72,10 +72,6 @@ url: /zh/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 code128 条形码 Java：设置条形码图像的尺寸单位
 
 ## 介绍
@@ -206,15 +202,8 @@ bb.save(dataDir + "barcode-size-unit.jpg");
 **测试环境：** Aspose.BarCode for Java 24.12（撰写时最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [生成条形码 Java – 使用 Aspose.BarCode 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 创建小尺寸条形码标签](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [自定义条形码尺寸 Java - 使用 Aspose.BarCode 配置精确尺寸](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

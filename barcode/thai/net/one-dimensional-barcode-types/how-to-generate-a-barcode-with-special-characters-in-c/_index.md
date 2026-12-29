@@ -53,10 +53,6 @@ title: วิธีสร้างบาร์โค้ดที่มีอั�
 url: /th/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดที่มีอักขระพิเศษใน C#
 
 หากคุณต้องการสร้างบาร์โค้ดที่มีอักขระพิเศษใน C# คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะเข้ารหัสตัวอักษรที่มีสำเนียงเช่น **Å** หรือสัญลักษณ์เช่น **©** ขั้นตอนด้านล่างจะช่วยให้คุณสร้างบาร์โค้ด MacroPdf417 ที่คงอักขระทั้งหมดไว้ตามที่คุณพิมพ์
@@ -226,8 +222,3 @@ namespace BarcodeSpecialCharsDemo
 - [บาร์โค้ดที่มีอักขระพิเศษ – คู่มือครบถ้วนสำหรับการสร้าง PDF417 ด้วย](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Как создать микро‑PDF417 штрих‑код и прео
 url: /ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать micro PDF417 barcode и конвертировать его в PNG на C#
 
 Если вам нужно **create micro PDF417 barcode** в приложении .NET, этот учебник покажет вам точно как. Вы увидите полностью готовый, исполняемый пример, который генерирует как стандартный Micro PDF417 barcode, так и версию, соответствующую GS1, а затем **convert barcode to PNG** для дальнейшего использования, например, печати или отображения в вебе.
@@ -191,8 +187,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как создать micro pdf417 barcode в C# и сохранить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Создать barcode PNG в C# – полное руководство по GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Генерировать Micro PDF417 Barcode в C# – Полное руководство](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

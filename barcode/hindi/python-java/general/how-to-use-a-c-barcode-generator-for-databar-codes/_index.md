@@ -52,10 +52,6 @@ title: DataBar कोड के लिए C# बारकोड जेनरे�
 url: /hi/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar कोड के लिए C# बारकोड जेनरेटर का उपयोग कैसे करें
 
 यदि आपको एक **c# barcode generator** चाहिए जो DataBar stacked Omni‑Directional प्रतीक बना सके, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान देता है। आप देखेंगे कि कैसे बारकोड छवियों को जनरेट करें, X‑dimension को नियंत्रित करें, और IDE छोड़े बिना aspect ratio बदलें।
@@ -264,8 +260,3 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम aspect ratio के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के साथ Codablock F Aspect Ratio को कैसे एडजस्ट करें – बारकोड साइज](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

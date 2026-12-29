@@ -35,10 +35,6 @@ title: كيفية ضبط الأبعاد لباركودات Mailmark في C#
 url: /ar/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الأبعاد لباركود Mailmark في C#
 
 إذا كنت بحاجة إلى **كيفية ضبط الأبعاد** لباركود Mailmark في C#، فإن هذا الدليل يوضح الخطوات الدقيقة. سترى كيفية تكوين X‑dimension وارتفاع الشريط، ثم حفظ الباركود كصورة PNG دون أدوات إضافية.
@@ -178,8 +174,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [كيفية ضبط الحد لباركود ITF-14 (تخصيص)](/barcode/english/net/itf-14-barcode-customization/)
 - [كيفية تكوين باركودات Patch Code باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/patch-code-configuration/)
 - [كيفية إنشاء باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

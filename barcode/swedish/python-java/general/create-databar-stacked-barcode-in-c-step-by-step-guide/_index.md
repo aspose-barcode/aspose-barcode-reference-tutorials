@@ -36,10 +36,6 @@ title: Skapa staplad databar‑streckkod i C# – steg‑för‑steg‑guide
 url: /sv/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa databar staplad streckkod i C# – steg‑för‑steg‑guide
 
 Om du behöver **create databar stacked barcode** bilder i C#, visar den här guiden exakt hur du gör det med Aspose.BarCode‑biblioteket. Du kommer att lära dig att ställa in X‑dimensionen, ändra streckkodens bildförhållande och spara resultatet som PNG‑filer – allt i några korta steg.
@@ -186,8 +182,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

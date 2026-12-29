@@ -35,10 +35,6 @@ title: Jak uložit čárový kód jako obrázek – kompletní průvodce C#
 url: /cs/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód – kompletní průvodce C#
 
 Pokud potřebujete **how to save barcode** v .NET aplikaci, tento tutoriál vám ukáže přesné kroky. Vygenerujete čárový kód MicroPDF417, upravíte jeho rozměry, vyberete počet sloupců a nakonec zapíšete obrázek na disk jako soubor PNG. Na konci průvodce pochopíte, proč je každé nastavení důležité a jak vytvořit produkčně připravený obrázek čárového kódu během několika řádků C#.
@@ -230,10 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit PNG čárového kódu v C krok za krokem](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Jak generovat obrázek čárového kódu v C Micropdf417 průvodce](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Upravit velikost čárového kódu v C průvodce pro generování Pdf417 čárových kódů](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: วิธีสร้างบาร์โค้ด micro PDF417 ใน C
 url: /th/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด micro PDF417 ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างบาร์โค้ด micro PDF417** สำหรับระบบตั๋ว, ป้ายสินค้าคงคลัง, หรือการสแกนบนมือถือ, บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นโปรแกรม C# ฉบับเต็มที่สร้างไฟล์ PNG ของบาร์โค้ด, เรียนรู้วิธีตั้งค่าขนาดบาร์โค้ด, และทำความเข้าใจแต่ละตัวเลือกการกำหนดค่า
@@ -205,8 +201,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

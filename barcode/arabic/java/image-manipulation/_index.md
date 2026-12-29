@@ -13,10 +13,6 @@ url: /ar/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة حد إلى صور الباركود في جافا
 
 ## مقدمة
@@ -89,10 +85,3 @@ weight: 27
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

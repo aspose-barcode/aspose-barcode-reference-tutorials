@@ -8,9 +8,7 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-
 weight: 17
 ---
 
-.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+.
 
 # 如何調整一維 Databar 條碼的高度
 
@@ -127,10 +125,3 @@ Aspose.BarCode for .NET 提供多種儲存格式選項，包含 PNG、JPEG、SVG
 **最後更新：** 2026-02-28  
 **測試版本：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

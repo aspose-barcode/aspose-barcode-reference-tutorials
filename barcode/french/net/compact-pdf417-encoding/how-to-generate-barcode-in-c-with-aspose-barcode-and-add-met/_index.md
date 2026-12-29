@@ -79,10 +79,6 @@ title: Comment générer un code‑barres en C# avec Aspose.BarCode et ajouter d
 url: /fr/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres en C# avec Aspose.BarCode et ajouter des métadonnées
 
 Si vous devez **générer un code-barres en C#** pour un système logistique ou de gestion d'inventaire, ce guide vous présente une solution complète, prête pour la production. Vous verrez comment créer un code-barres Macro PDF417, y joindre des métadonnées riches, et définir un horodatage précis — le tout avec la bibliothèque Aspose.BarCode.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code-barres en C# – Guide complet Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [Comment générer un code-barres PDF417 – Guide complet de programmation](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Comment enregistrer un code-barres en C# – Générer des codes-barres PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

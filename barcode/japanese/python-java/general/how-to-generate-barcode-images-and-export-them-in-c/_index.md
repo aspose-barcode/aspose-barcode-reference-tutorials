@@ -28,10 +28,6 @@ title: C#でバーコード画像を生成し、エクスポートする方法
 url: /ja/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード画像を生成しエクスポートする方法
 
 .NET アプリケーションで **バーコードを生成する方法** の画像が必要な場合、本ガイドでは Planet と RM4SCC バーコードの作成手順と、**バーコードをエクスポートする方法** を PNG ファイルとして保存する手順を正確に示します。すぐに実行できるコードサンプル、各設定の説明、一般的な落とし穴に対するヒントが得られます。
@@ -195,8 +191,3 @@ foreach (var value in values)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
 - [C# で GS1 バーコード画像を作成する – バーコード C# を迅速に生成する方法](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

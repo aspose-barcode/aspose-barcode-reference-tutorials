@@ -63,10 +63,6 @@ title: Python'da bir barkod kütüphanesinden bilgi nasıl görüntülenir
 url: /tr/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da bir barkod kütüphanesinden bilgi nasıl görüntülenir
 
 Eğer bir barkod kütüphanesinden **bilgi nasıl görüntülenir** sorusuna yanıt arıyorsanız, bu kılavuz ürün adını, sürüm numaralarını, derleme sürümünü ve yayın tarihini nasıl alıp yazdıracağınızı tam olarak gösterir. Çözüm standart `barcode` paketini kullanır ve sadece birkaç satır kod gerektirir, böylece herhangi bir betiğe anında ekleyebilirsiniz.
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

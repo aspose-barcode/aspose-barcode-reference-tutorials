@@ -34,10 +34,6 @@ title: Criar imagem de código de barras postal em C# – guia passo a passo
 url: /pt/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem de código de barras postal em C# – guia passo a passo
 
 Se você precisa **criar imagem de código de barras postal** em C#, este guia mostra exatamente como fazer. Vamos abordar **como gerar código de barras postal**, **como definir dimensões do código de barras** e como **gerar código de barras Planet** para padrões postais comuns.
@@ -200,8 +196,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como gerar código de barras – Tipos de códigos de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
 - [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Como gerar código de barras java – Código de barras Australia Post com Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ url: /hu/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Magas teljesítményű mód engedélyezése a vonalkódok gyors olvasásához Java-ban
 
 A modern Java alkalmazásokban **engedélyezze a nagy teljesítményű módot**, ha gyorsan és megbízhatóan kell vonalkódokat olvasni, különösen nagy áteresztőképességű szkennelő állomásokon vagy nagy képkészletek feldolgozásakor. Az Aspose.BarCode for Java egy **magas teljesítményű vonalkódolvasót** biztosít, amely lehetővé teszi az optimalizált konfigurációra váltást, a minőségi beállítások finomhangolását, és a felismerési pontosság csúcsra emelését. Ez az útmutató lépésről lépésre végigvezeti Önt, elmagyarázza, miért fontos a sebességnövekedés, és bemutatja, hogyan lehet a gyakori felismerési problémákat megoldani.
@@ -217,10 +213,3 @@ A: Látogassa meg a hivatalos [Aspose.BarCode fórumot](https://forum.aspose.com
 - [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – A vonalkód felismerési minőség százalékban](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Vonalkód generálása Java – Képfelbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

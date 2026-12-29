@@ -35,10 +35,6 @@ title: कस्टम बारकोड आयामों के लिए C#
 url: /hi/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम बारकोड आयामों के लिए C# बारकोड जेनरेटर का उपयोग कैसे करें
 
 यदि आपको एक **c# barcode generator** चाहिए जो आपको **बारकोड आकार बदलने** की अनुमति देता है, तो यह गाइड आपको बिल्कुल दिखाएगा कि कैसे। हम DataBar Expanded Stacked बारकोड बनाएँगे, कस्टम कॉलम और रो सेट करके उसकी चौड़ाई और ऊँचाई समायोजित करेंगे, और तीन उदाहरण छवियों को सहेजेंगे।
@@ -253,8 +249,3 @@ Running the program produces four PNG files:
 - [एक-आयामी डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [बारकोड आकार कैसे समायोजित करें – Codablock F पहलू अनुपात Aspose.BarCode for .NET के साथ](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम पहलू अनुपात के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

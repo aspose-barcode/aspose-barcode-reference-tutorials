@@ -32,10 +32,6 @@ title: Python में विस्तारित कोडटेक्स्�
 url: /hi/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में विस्तारित कोडटेक्स्ट बनाएं और QR बारकोड जनरेट करें
 
 यदि आपको Python में **विस्तारित कोडटेक्स्ट** बनाना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप **ECI** डेटा जोड़ने और Aspose.BarCode लाइब्रेरी का उपयोग करके **Python शैली में QR बारकोड जनरेट करने** के बारे में भी जानेंगे।
@@ -226,8 +222,3 @@ ABC123Привет
 - [Aspose.Barcode Python का उपयोग करके ECI के साथ बारकोड कैसे जनरेट करें](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode के साथ Python में QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Python में Aspose.BarCode के साथ बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

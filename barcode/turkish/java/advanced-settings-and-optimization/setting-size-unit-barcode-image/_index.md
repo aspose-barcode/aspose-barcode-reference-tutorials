@@ -76,10 +76,6 @@ url: /tr/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # code128 barkod oluştur java: Barkod Görüntüsü için Boyut Birimini Ayarla
 
 ## Giriş
@@ -208,15 +204,8 @@ C: Kütüphane CODE_128, QR_CODE, UPC_A, DataMatrix, PDF417 ve daha fazlası dah
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.12 (yazım anındaki en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Barkod Oluştur – Aspose.BarCode ile Görüntü Çözünürlüğünü Ayarla](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode ile Java'da küçük barkod etiketleri nasıl oluşturulur](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Java Özel Barkod Boyutu - Aspose.BarCode ile Tam Boyutları Yapılandırma](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

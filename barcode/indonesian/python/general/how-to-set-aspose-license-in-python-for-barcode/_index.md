@@ -58,10 +58,6 @@ title: Cara mengatur lisensi Aspose di Python untuk barcode
 url: /id/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lisensi Aspose di Python untuk barcode
 
 Jika Anda bertanya-tanya **cara mengatur lisensi Aspose** dalam proyek Python, Anda berada di tempat yang tepat. Tutorial ini menunjukkan langkah‑langkah tepat untuk memuat lisensi Aspose.BarCode dari file atau stream sehingga perpustakaan berfungsi tanpa batasan evaluasi. Pada akhir panduan, Anda akan dapat menghasilkan barcode dengan percaya diri, baik menjalankan kode secara lokal maupun di dalam layanan web.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

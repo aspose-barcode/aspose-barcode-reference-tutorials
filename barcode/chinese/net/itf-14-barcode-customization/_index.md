@@ -8,10 +8,6 @@ url: /zh/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 条形码自定义
 
 如果您正在寻找关于 **如何设置边框** 的 ITF-14 条形码以及微调其他视觉方面的完整指南，您来对地方了。在本文中，我们将演示如何使用 Aspose.BarCode for .NET 自定义边框厚度、选择不同的边框类型以及配置空白区。无论您是条形码生成新手还是经验丰富的专业人士，这些一步步的教程都能简化流程并帮助您的包装脱颖而出。
@@ -93,10 +89,3 @@ A: 所有功能在 Aspose.BarCode for .NET 24.x 及更高版本中均可使用�
 **最后更新：** 2026-02-20  
 **测试环境：** Aspose.BarCode for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

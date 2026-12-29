@@ -31,10 +31,6 @@ title: Как генерировать изображения штрихкодо
 url: /ru/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать изображения штрих‑кодов с пользовательским размером в C#
 
 Если вам нужно **как генерировать штрих‑код** для почтовой автоматизации, учёта запасов или билетов на мероприятия, это руководство покажет готовое решение, которое можно сразу запустить в C#. Вы также узнаете, **как изменить размер штрих‑кода** и **экспортировать изображение штрих‑кода** в формате PNG, не покидая IDE.
@@ -188,8 +184,3 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

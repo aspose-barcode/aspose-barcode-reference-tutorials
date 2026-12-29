@@ -66,10 +66,6 @@ url: /ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود – كوبون GS1 UPC‑A Databar
 
 ## مقدمة
@@ -192,11 +188,3 @@ Aspose.BarCode for .NET يبسط عملية **إنشاء باركود .net**، �
 - [إنشاء باركود من سلسلة – كوبون GS1 UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [كيفية إنشاء وضبط ارتفاع الباركود لتقنية One-Dimensional Databar باستخدام Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

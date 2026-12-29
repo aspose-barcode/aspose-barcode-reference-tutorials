@@ -14,9 +14,7 @@ weight: 19
 
 Make sure to keep markdown formatting.
 
-Now craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final answer.
 
 # Создание Databar barcode .NET – конфигурация строк и столбцов
 
@@ -162,10 +160,3 @@ Aspose.BarCode for .NET даёт разработчикам возможност
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.BarCode 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

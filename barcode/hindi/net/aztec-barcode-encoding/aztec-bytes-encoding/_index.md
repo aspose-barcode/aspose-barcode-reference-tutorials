@@ -60,10 +60,6 @@ url: /hi/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec बाइट्स को Barcode Generator .NET का उपयोग करके एन्कोड कैसे करें
 
 इस व्यापक ट्यूटोरियल में आप **Aztec** बारकोड को **barcode generator .NET** द्वारा प्रदान किए गए Aspose.BarCode के साथ एन्कोड करना सीखेंगे। हम लाइब्रेरी को इंस्टॉल करने और नेमस्पेस इम्पोर्ट करने से लेकर C# में बाइट एरे को स्ट्रिंग में बदलने, 2‑D Aztec बारकोड जेनरेट करने, इमेज सेव करने, और अंत में परिणाम को सत्यापित करने के लिए Aztec बारकोड पढ़ने तक सब कुछ कवर करेंगे। अंत तक आप किसी भी बाइनरी पेलोड—फ़ाइलें, हैश, या एन्क्रिप्टेड डेटा—को सीधे Aztec सिम्बल में एम्बेड कर पाएँगे।
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aspose.BarCode for .NET के साथ Aztec कोड टेक्स्ट एन्कोडिंग](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम आस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [.NET में एरर करेक्शन के साथ Aztec बारकोड कैसे बनाएं](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

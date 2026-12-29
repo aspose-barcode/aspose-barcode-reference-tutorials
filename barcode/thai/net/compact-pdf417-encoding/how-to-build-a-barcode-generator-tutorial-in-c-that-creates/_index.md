@@ -67,10 +67,6 @@ title: วิธีสร้างบทแนะนำการสร้าง�
 url: /th/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบทแนะนำการสร้างบาร์โค้ดใน C# ที่สร้างบาร์โค้ด PDF417 แบบกะทัดรัด
 
 หากคุณกำลังมองหา **barcode generator tutorial** ที่พาคุณผ่านทุกบรรทัดของโค้ด คุณมาถูกที่แล้ว คู่มือนี้จะแสดงวิธี **generate PDF417 barcode** เป็นภาพ, **create compact barcode** ไฟล์, และสาธิตแนวปฏิบัติที่ดีที่สุดสำหรับสถานการณ์ **c# generate pdf417**  
@@ -233,8 +229,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [สร้างบาร์โค้ด PDF417 ด้วยการตั้งค่ากะทัดรัดใน C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik programis
 url: /pl/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **how to read pdf417 barcode** z obrazu, ten przewodnik pokaże Ci dokładne kroki. Korzystając z Aspose.BarCode dla .NET możesz zdekodować kod PDF417 w jednym wywołaniu metody, a przewodnik przeprowadzi Cię przez każdy wymagany wiersz kodu.
@@ -241,8 +237,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak odczytać makro PDF417 barcode w C# z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [Jak odczytać kod PDF417 w C# – pełny przewodnik po czytniku kodów](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 - [Jak utworzyć kod PDF417 przy użyciu Aspose – kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

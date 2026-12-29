@@ -15,10 +15,6 @@ url: /tr/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Kenar Boşluklarını Ayarla Java
 
 ## Giriş
@@ -137,10 +133,3 @@ C: [Satın alma sayfasından](https://purchase.aspose.com/buy) tam sürümü tem
 **Son Güncelleme:** 2026-04-23  
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

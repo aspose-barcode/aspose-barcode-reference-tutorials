@@ -50,10 +50,6 @@ title: Cara Membuat Gambar Barcode di C# – Panduan MicroPdf417
 url: /id/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Gambar Barcode di C# – Panduan MicroPdf417
 
 Pernah bertanya-tanya **bagaimana cara membuat gambar barcode** di C# tanpa harus mencari melalui dokumentasi yang tak berujung? Anda bukan satu-satunya. Baik Anda sedang membangun sistem tiket, katalog produk, atau hanya membutuhkan kode bergaya QR cepat, menguasai pembuatan barcode dapat menghemat waktu dan mengurangi sakit kepala.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menghasilkan Barcode - Tipe Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

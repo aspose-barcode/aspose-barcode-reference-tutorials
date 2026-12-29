@@ -61,10 +61,6 @@ title: 在 C# 中创建 PDF417 条码元数据 – 完整分步指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF417 条形码元数据 – 完整分步指南
 
 是否曾需要在 C# 中**创建 PDF417 条形码元数据**但不确定该调整哪些属性？你并非唯一——当规范要求文件 ID、段计数或自定义时间戳等时，开发者常常碰壁。  
@@ -282,10 +278,3 @@ A: Aspose.BarCode 在单个 Macro PDF417 流中可处理最高 10 MB 的原始
 - [使用 Aspose Barcode 的 PDF417 条形码创建分步指南](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode 示例：在 C# 中生成 Macro Pdf417](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

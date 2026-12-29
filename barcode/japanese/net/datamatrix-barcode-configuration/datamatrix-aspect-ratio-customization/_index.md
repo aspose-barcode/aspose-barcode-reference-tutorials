@@ -58,10 +58,6 @@ url: /ja/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode
 
 カスタム DataMatrix アスペクト比で **barcode PNG** を生成することは、特定のレイアウト制約に合わせた **barcode PNG** ファイルを作成する必要がある場合によくある要件です。このチュートリアルでは、Aspose.BarCode for .NET を使用して **barcode PNG** ファイルを **create barcode PNG** する正確な手順を説明し、アスペクト比を調整したい理由を解説し、アプリケーション向けに出力を微調整する方法を示します。
@@ -175,14 +171,8 @@ DataMatrix バーコードの **aspect ratio** をカスタマイズし、**barc
 **テスト環境:** Aspose.BarCode 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [DataMatrix バーコードの生成 – Aspose.BarCode プロガイド](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET で ASCII における DataMatrix エンコーディングをマスターする](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

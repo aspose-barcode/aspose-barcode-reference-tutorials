@@ -57,10 +57,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 的主 DataMatrix 編碼模式 (C40)
 
 ## 介紹
@@ -174,15 +170,8 @@ A: 您可在[Aspose 論壇](https://forum.aspose.com/c/barcode/13)找到社群�
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.BarCode for .NET 的 DataMatrix 位元組編碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [使用 Aspose.BarCode for .NET 的主 DataMatrix ASCII 編碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

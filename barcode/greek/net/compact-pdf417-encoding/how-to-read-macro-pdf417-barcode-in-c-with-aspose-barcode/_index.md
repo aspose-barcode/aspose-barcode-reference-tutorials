@@ -60,10 +60,6 @@ title: Πώς να διαβάσετε το macro PDF417 γραμμωτό κώδ�
 url: /el/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε macro PDF417 barcode σε C# με Aspose.BarCode
 
 Αν χρειάζεστε **να διαβάσετε macro PDF417 barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **διαβάζετε barcodes from image C#** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode, να εξάγετε κάθε εκτεταμένο πεδίο Macro PDF417 και να διαχειριστείτε κοινές περιπτώσεις άκρων.
@@ -227,8 +223,3 @@ Finished reading macro PDF417 barcode.
 - [Ανάγνωση barcode από εικόνα C# – πλήρης οδηγός με Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Πώς να δημιουργήσετε macro PDF417 barcode σε C# χρησιμοποιώντας το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Πώς να διαβάσετε PDF417 barcode σε C# με το Aspose – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

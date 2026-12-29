@@ -51,10 +51,6 @@ title: Как создать GS1‑штрихкод в ASP.NET с помощью
 url: /ru/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать GS1 barcode в ASP.NET с Aspose.BarCode
 
 Если вам нужно **how to create GS1 barcode** в приложении ASP.NET, это руководство покажет точные шаги. Вы увидите, как сгенерировать штрих‑код из строки, настроить визуальный вид и сохранить результат в виде PNG‑изображения.
@@ -235,8 +231,3 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 - [Как создать штрих‑код Code 128 с GS1 с помощью Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Как создать Quiet Zone для штрих‑кода ITF-14 с использованием Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Как создать штрих‑код ITF-14 .NET – комплексные руководства Aspose.BarCode](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Vytvořte obrázek čárového kódu v C# pomocí BarCodeGenerator
 url: /cs/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu v C# pomocí BarCodeGenerator
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, tento průvodce vám přesně ukáže, jak to provést pomocí třídy `BarCodeGenerator`. Ať už budujete maloobchodní POS systém nebo nástroj pro sledování zásob, naučíte se generovat symboly DataBar, řídit velikost obrázku čárového kódu a vytvořit několik čárových kódů v jednom běhu.
@@ -218,8 +214,6 @@ Pokud výška neodpovídá nastavené hodnotě, zkontrolujte:
 
 Níže je kompletní program, který zahrnuje všechny kroky od inicializace po ověření. Zkopírujte kód do nového konzolového projektu a spusťte jej.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -227,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

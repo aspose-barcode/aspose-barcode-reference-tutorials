@@ -57,10 +57,6 @@ url: /ko/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET에서 시작/정지 문자와 함께 Codabar 바코드 생성
 
 ## 소개
@@ -209,11 +205,3 @@ A: [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13
 - [Codabar 시작/정지 문자 및 체크섬](/barcode/net/codabar-encoding-and-checksum/)
 - [Aspose.BarCode for .NET을 사용하여 Codabar 바코드에 체크섬 추가하기](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET의 포괄적인 튜토리얼 및 예제](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

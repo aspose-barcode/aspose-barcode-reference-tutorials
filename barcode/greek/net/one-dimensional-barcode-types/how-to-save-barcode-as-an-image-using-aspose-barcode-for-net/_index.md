@@ -32,10 +32,6 @@ title: Πώς να αποθηκεύσετε τον γραμμωτό κώδικα
 url: /el/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save barcode as an image using Aspose.BarCode for .NET
 
 Αν χρειάζεστε να μάθετε **πώς να αποθηκεύσετε ένα barcode** που δημιουργείται από το Aspose.BarCode, αυτός ο οδηγός παρέχει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **δημιουργήσετε barcode με το Aspose**, να διαμορφώσετε τις επιλογές MacroPdf417 και να γράψετε το αποτέλεσμα σε αρχείο PNG με λίγες μόνο γραμμές C#.
@@ -218,7 +214,6 @@ class Program
                 Console.WriteLine($"File ID: {reader.Get
 ```
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -226,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Πώς να δημιουργήσετε barcode Code 128 και να αποθηκεύσετε την εικόνα barcode με το Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Πώς να δημιουργήσετε barcode PDF417 και να το αποθηκεύσετε ως PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.Barcode – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh-hant/net/supplemental-barcode-data/supplemental-barcode-space-customiza
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 產生帶有補充空間自訂的條碼圖像
 
 在當今快速變化的零售與物流環境中，能夠 **產生條碼圖像** 檔案並符合精確的版面需求是必不可少的。無論您是需要 **建立 EAN13 條碼** 標籤給產品系列，或是微調補充資料的視覺間距，Aspose.BarCode for .NET 都能提供完整的控制。本教學將逐步說明整個流程——從設定產生器到 **調整條碼寬度**，最後 **儲存條碼 PNG** 檔案——讓您在數分鐘內產出完美客製化的條碼。
@@ -116,13 +112,6 @@ A: 可以，Aspose.BarCode for .NET 同時適用於個人與商業用途。購�
 
 ## 結論
 現在您已掌握使用 Aspose.BarCode for .NET 以自訂 X‑Dimension 與補充空間產生 **條碼圖像** 檔案的完整實作步驟。透過調整寬度與補充空間，您可以滿足幾乎所有的標籤需求——無論是 **建立 EAN13 條碼**、**調整條碼寬度**，或是 **儲存條碼 PNG** 供網路或列印使用。歡迎自行嘗試其他條碼類型與圖像格式，進一步擴充此基礎。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

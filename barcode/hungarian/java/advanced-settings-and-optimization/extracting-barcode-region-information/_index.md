@@ -53,10 +53,6 @@ url: /hu/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk be vonalkódot Java-ban és nyerjük ki a régiót képekből
 
 A modern Java alkalmazásokban a **vonalkód képből történő olvasása** gyakori követelmény—legyen szó készletkezelő rendszerek, jegyellenőrzők vagy mobil‑első megoldások fejlesztéséről. Az Aspose.BarCode for Java egyszerűvé teszi ezt a feladatot, lehetővé téve a pontos vonalkód régióinformációk kinyerését néhány kódsorral. Ebben az útmutatóban végigvezetünk egy teljes **java barcode reader example** példán, megmutatjuk, hogyan **recognize barcode in image**, és elmagyarázzuk, miért fontos a vonalkód régió kinyerése a további feldolgozáshoz.
@@ -182,10 +178,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

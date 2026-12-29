@@ -66,10 +66,6 @@ title: C# में प्लैनेट बारकोड इमेज बन
 url: /hi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Planet बारकोड इमेज बनाएं – पोस्टल बारकोड कैसे जेनरेट करें
 
 क्या आपको कभी **create planet barcode image** .NET प्रोजेक्ट में बनाना पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। इस गाइड में हम **how to generate postal barcode** को Aspose.BarCode का उपयोग करके दिखाएंगे, और फिर **how to save barcode image** को डिस्क पर PNG फ़ाइल के रूप में सेव करना दिखाएंगे।  
@@ -282,8 +278,3 @@ A: बिल्कुल। `generator.Parameters.Barcode.BarColor = Color.Blue;
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: إنشاء باركود PDF417 بإعدادات مدمجة في C#
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة PDF417 مع إعدادات مدمجة في C#
 
 إذا كنت بحاجة إلى **إنشاء شيفرة PDF417** في تطبيق .NET، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Barcode for .NET. سنستعرض إنشاء المُولّد، ضبط الأعمدة، البُعد X، وتفعيل الوضع المدمج بحيث يكون الرمز الناتج أصغر ما يمكن.
@@ -227,8 +223,3 @@ namespace Pdf417Demo
 - [كيفية إنشاء شيفرة PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء شيفرة – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء شيفرة PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

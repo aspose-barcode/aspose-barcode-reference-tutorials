@@ -91,10 +91,6 @@ title: 如何在 C# 中使用条形码生成器的 QR 字节
 url: /zh/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 barcode generator QR bytes
 
 如果您需要在 QR 条码中处理原始字节数据，**barcode generator QR bytes** 方法允许您精确编码您提供的内容。本教程将指导您如何从字节数组创建 QR 码，并在 C# 中**自定义 QR 码大小**。
@@ -242,8 +238,3 @@ namespace QrBytesExample
 - [如何使用 Barcode Generator .NET 编码 Aztec 字节](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [如何在 C# 中使用 Aspose 条码生成自定义条码大小](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [条码生成器教程：创建和自定义条码](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: BarCodeGenerator를 사용해 C#에서 바코드 이미지 만들기
 url: /ko/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 BarCodeGenerator를 사용하여 바코드 이미지 만들기
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면, 이 가이드는 `BarCodeGenerator` 클래스를 사용하여 정확히 수행하는 방법을 보여줍니다. 소매 POS 시스템이나 재고 추적 도구를 구축하든, DataBar 심볼을 생성하고, 바코드 이미지 크기를 제어하며, 한 번에 여러 바코드를 생성하는 방법을 배울 수 있습니다.
@@ -216,8 +212,6 @@ If the height does not reflect the value you set, check:
 
 아래는 초기화부터 검증까지 모든 단계를 포함한 완전한 프로그램입니다. 코드를 새 콘솔 프로젝트에 복사하고 실행하세요.
 
-
-
 ## 다음에 배워야 할 내용
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -225,8 +219,3 @@ If the height does not reflect the value you set, check:
 - [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET을 사용하여 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

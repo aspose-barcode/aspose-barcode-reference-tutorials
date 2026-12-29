@@ -43,10 +43,6 @@ title: 如何使用 Aspose 创建 PDF417 条形码 – 完整的逐步指南
 url: /zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南
 
 是否曾想过 **如何使用 Aspose 创建 PDF417** 条形码，却在零散的文档中苦苦寻找？你并不孤单。许多开发者在需要将丰富的元数据嵌入到 Macro PDF417 符号时会卡住，最终写出一堆试错代码，却始终无法正常工作。
@@ -254,8 +250,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

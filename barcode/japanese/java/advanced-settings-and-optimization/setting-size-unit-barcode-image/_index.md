@@ -73,10 +73,6 @@ url: /ja/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コード128バーコード Java の作成: バーコード画像のサイズ単位を設定
 
 ## はじめに
@@ -206,15 +202,8 @@ A: ライブラリは多数のシンボロジーをサポートしており、CO
 **テスト環境:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java でバーコードを生成 – Aspose.BarCode で画像解像度を設定](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode を使用して Java で小さなバーコードラベルを作成する方法](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Java のカスタムバーコードサイズ – Aspose.BarCode で正確な寸法を設定](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

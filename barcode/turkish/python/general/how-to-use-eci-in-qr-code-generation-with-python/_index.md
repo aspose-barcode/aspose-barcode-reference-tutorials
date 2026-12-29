@@ -35,10 +35,6 @@ title: Python ile QR kod oluştururken ECI nasıl kullanılır
 url: /tr/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile QR kod oluştururken ECI nasıl kullanılır
 
 QR kodları oluştururken **ECI nasıl kullanılır**'a ihtiyacınız varsa, bu rehber tam adımları gösterir. Metinden QR nasıl oluşturulur, builder nasıl temizlenir ve sonunda QR resmi nasıl kaydedilir—hepsini birkaç Python satırıyla göreceksiniz.
@@ -244,14 +240,8 @@ Kodlamaktan keyif alın ve çok dilli QR kodlar oluşturmanın tadını çıkar�
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Barcode Python ile ECI kullanarak barkod oluşturma](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode ile Python'da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Python'da barkod oluşturma – tam adım adım rehber](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

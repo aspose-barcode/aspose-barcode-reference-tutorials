@@ -53,10 +53,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ITF-14 vonalkódot .NET – Átfogó Aspose.BarCode oktatóanyagok
 
 Ebben az útmutatóban megtudja, hogyan **hozzon létre ITF-14 vonalkódot .NET** projekteket az Aspose.BarCode for .NET használatával. Akár csomagolási megoldást, raktárkezelő rendszert vagy bármilyen alkalmazást épít, amely megbízható 14‑jegyű GTIN‑14 vonalkódokra van szüksége, végigvezetjük a lényeges koncepciókon, testreszabási lehetőségeken és a legjobb gyakorlatok tippein. Áttekintést kap arról, miért az ITF‑14 az iparági szabvány a szállítókonténerekhez, és hogyan teszi egyszerűvé az Aspose.BarCode a megvalósítást.
@@ -172,15 +168,8 @@ A: Teljes mértékben. Állítsa be a `ImageResolution.DpiX` és `DpiY` értéke
 **Tesztelve ezzel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [ITF-14 vonalkód szegély típus generálás](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Code 16K vonalkód arányok testreszabása az Aspose.BarCode for .NET segítségével](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi aránnyal az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

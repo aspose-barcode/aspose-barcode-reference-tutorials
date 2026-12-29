@@ -58,10 +58,6 @@ title: 如何在 C# 中解碼 PDF417 並讀取多個條碼
 url: /zh-hant/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何解碼 PDF417 並在 C# 中讀取多個條碼
 
 有沒有想過如何從單張圖片中 **在 C# 讀取多個條碼**？也許你有一批運送標籤、票據拼貼，或是將多個碼壓縮在同一張圖片中的 PDF417 文件。在我的日常工作中，我正好碰到這樣的情況——直到我發現了 Aspose.BarCode 的 `BarCodeReader`。本教學將帶你一步步解碼圖片中的每個條碼，判斷每個 PDF417 是否處於緊湊（截斷）模式，並乾淨地處理結果。
@@ -263,10 +259,3 @@ A: 只要同時執行的實例數未超過購買的授權座位數量，一份�
 **最後更新：** 2026-10-04  
 **測試環境：** Aspose.BarCode 23.9 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /hi/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जनरेट करें
 
 यदि आपको अपने .NET अनुप्रयोगों में मशीन‑रीडेबल प्रतीकों को एम्बेड करने का एक विश्वसनीय तरीका चाहिए, तो **DataMatrix बारकोड कैसे जनरेट करें** एक सामान्य आवश्यकता है। Aspose.BarCode for .NET एक पूरी तरह से प्रबंधित API प्रदान करता है जो हर चरण को संभालता है—सही DataMatrix संस्करण चुनने से लेकर त्रुटि‑सुधार स्तरों को फाइन‑ट्यून करने तक—बिना किसी बाहरी टूल की आवश्यकता के। इस ट्यूटोरियल में हम एक पूर्ण उदाहरण के माध्यम से चलेंगे, समझाएंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है, और दिखाएंगे कि परिणाम को PNG या JPEG इमेज के रूप में कैसे सहेजें।
@@ -194,11 +190,3 @@ generator.Save($"{path}DataMatrixRows29Columns29Ecc140.png", BarCodeImageFormat.
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix ECC 000-140 बारकोड कैसे जनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

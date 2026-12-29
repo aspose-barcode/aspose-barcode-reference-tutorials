@@ -30,10 +30,6 @@ title: C#에서 바코드 이미지를 생성하고 내보내는 방법
 url: /ko/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 생성 및 내보내기 방법
 
 If you need to **how to generate barcode** images in a .NET application, this guide shows you the exact steps to create Planet and RM4SCC barcodes and then **how to export barcode** files as PNG files. You’ll get a ready‑to‑run code sample, a description of each setting, and tips for common pitfalls.
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode를 사용한 .NET용 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
 - [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 C# 생성](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [C#에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

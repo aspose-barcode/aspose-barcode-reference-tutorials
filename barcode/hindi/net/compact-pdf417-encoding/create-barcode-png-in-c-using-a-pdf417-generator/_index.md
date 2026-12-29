@@ -59,10 +59,6 @@ title: C# में PDF417 जेनरेटर का उपयोग कर�
 url: /hi/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 जेनरेटर का उपयोग करके बारकोड PNG बनाएं
 
 यदि आपको C# कोड से **बारकोड PNG बनाएं** फ़ाइलें बनानी हैं, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि PDF417 बारकोड कैसे जेनरेट करें और उसे PNG इमेज के रूप में सहेजें। चाहे आप टिकटिंग सिस्टम, वेयरहाउस लेबल प्रिंटर, या मोबाइल स्कैनिंग ऐप बना रहे हों, आपको एक तैयार‑से‑चलाने वाला उदाहरण मिलेगा जो एक साफ़ बारकोड PNG उत्पन्न करता है।
@@ -232,8 +228,3 @@ foreach (var val in values)
 - [C# में PDF417 बारकोड कैसे बनाएं और इसे PNG के रूप में सहेजें](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [C# में PDF417 बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# में माइक्रो PDF417 बारकोड कैसे बनाएं और इसे PNG के रूप में सहेजें](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

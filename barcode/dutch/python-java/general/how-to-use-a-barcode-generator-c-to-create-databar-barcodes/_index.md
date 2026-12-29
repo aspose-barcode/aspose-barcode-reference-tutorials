@@ -33,10 +33,6 @@ title: Hoe een barcodegenerator in C# te gebruiken om DataBar-barcodes te maken
 url: /nl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken
 
 Als je een **barcode generator C#** nodig hebt voor het maken van barcodes van hoge kwaliteit, laat deze gids je zien hoe je **barcode PNG**‑bestanden kunt **genereren** en **DataBar‑barcodes** kunt maken met aangepaste rijen en kolommen. Of je nu een retail‑inventarisatiesysteem of een ticketingsplatform bouwt, de onderstaande stappen laten je een DataBar Expanded Stacked‑barcode produceren in één zelf‑containend voorbeeld.
@@ -190,7 +186,6 @@ Vervolgens kun je verkennen:
 
 Voel je vrij om te experimenteren met verschillende gegevensreeksen, afmetingen en afbeeldingsformaten (bijv. JPEG, BMP). Hetzelfde patroon geldt, waardoor de **barcode generator C#** een veelzijdig hulpmiddel is in de toolbox van elke .NET‑ontwikkelaar. Veel plezier met coderen!
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -198,8 +193,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

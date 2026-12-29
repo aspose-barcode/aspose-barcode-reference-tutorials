@@ -35,10 +35,6 @@ title: C# barkod oluşturucu ile barkod görüntüsü oluşturma – rehber
 url: /tr/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barcode generator ile barkod görüntüsü oluşturma – rehber
 
 Eğer **barkod görüntüsü oluştur** istiyorsanız, bu rehber C# barcode generator ile bunu nasıl yapacağınızı gösterir. Birden fazla barkod oluşturmayı, en‑boy oranını değiştirmeyi ve her görüntüyü PNG dosyası olarak kaydetmeyi öğreneceksiniz.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator öğreticisi c# – Aspose.BarCode for .NET ile Code 16K Barkod En‑Boy Oranlarını Özelleştirme](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak wygenerować kod kreskowy ze specjalnymi znakami w C#
 url: /pl/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy ze znakami specjalnymi w C#
 
 Jeśli potrzebujesz wygenerować kod kreskowy ze znakami specjalnymi w C#, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy kodujesz litery z akcentami, takie jak **Å**, czy symbole, takie jak **©**, poniższe kroki pozwolą Ci stworzyć kod MacroPdf417, który zachowa każdy znak dokładnie tak, jak go wpisałeś.
@@ -229,8 +225,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Kod kreskowy ze znakami specjalnymi – Kompletny przewodnik po generowaniu PDF417 przy użyciu](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Jak wygenerować obraz kodu kreskowego przy użyciu Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Jak wygenerować obraz kodu PDF417 w C# z użyciem Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

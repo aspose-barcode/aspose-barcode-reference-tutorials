@@ -8,10 +8,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configur
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 單維 Code 39 設定
 
 ## 介紹
@@ -122,10 +118,3 @@ A: 可以將條碼儲存至 `MemoryStream`，再將位元組陣列直接回傳�
 **最後更新日期：** 2026-02-25  
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

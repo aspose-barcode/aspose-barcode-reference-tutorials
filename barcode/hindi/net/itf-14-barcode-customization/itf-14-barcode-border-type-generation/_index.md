@@ -63,10 +63,6 @@ url: /hi/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बॉर्डर कैसे बदलें – ITF-14 बारकोड बॉर्डर प्रकार जनरेशन
 
 इस ट्यूटोरियल में आप **बॉर्डर कैसे बदलें** को Aspose.BarCode for .NET के साथ ITF‑14 बारकोड के लिए खोजेंगे। चाहे आप पैकेजिंग‑लेबलिंग सिस्टम बना रहे हों या विशिष्ट प्रिंटिंग मानकों को पूरा करना हो, बॉर्डर प्रकार को नियंत्रित करना आवश्यक है। हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से चलेंगे जो **C# का उपयोग करके बारकोड जनरेशन** दिखाता है, ताकि आप ITF‑14 बारकोड ठीक उसी तरह जनरेट कर सकें जैसा आपको चाहिए।
@@ -189,10 +185,3 @@ ITF‑14 बारकोड मुख्यतः रिटेल उद्य�
 - [Aspose.BarCode .NET के साथ ITF-14 के लिए बारकोड बॉर्डर कस्टमाइज़ करें](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

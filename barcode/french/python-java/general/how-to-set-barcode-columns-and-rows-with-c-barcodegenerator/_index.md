@@ -37,10 +37,6 @@ title: Comment définir les colonnes et les lignes du code‑barres avec C# Barc
 url: /fr/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir les colonnes et les lignes d'un code‑barres avec C# BarcodeGenerator
 
 Si vous devez définir les colonnes d'un code‑barres dans une application C#, ce tutoriel montre les étapes exactes requises. Vous verrez comment configurer à la fois les colonnes et les lignes pour un code‑barres DataBar Expanded Stacked, puis enregistrer le résultat sous forme d'image PNG.
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Exemple de générateur de code‑barres en C# – Définir les colonnes, les lignes et exporter l'image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Guide du code‑barres DataBar Expanded Stacked – comment le générer et le dimensionner en C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

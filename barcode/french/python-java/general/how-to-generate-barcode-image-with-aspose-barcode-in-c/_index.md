@@ -38,10 +38,6 @@ title: Comment générer une image de code-barres avec Aspose.BarCode en C#
 url: /fr/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer une image de code‑barres avec Aspose.BarCode en C#
 
 Si vous avez besoin de **comment générer une image de code‑barres** pour un système de vente au détail ou de logistique, ce guide vous accompagne à travers une solution complète, prête pour la production. Vous verrez comment créer un code‑barres DataBar Expanded qui respecte les normes GS1, comment activer ou désactiver la validation GS1, et comment gérer les erreurs d’encodage de manière élégante.
@@ -261,8 +257,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer et ajuster la hauteur du code‑barres pour Databar unidimensionnel avec Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Comment générer des codes‑barres DataMatrix avec Aspose.BarCode pour .NET – Guide étape par étape](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

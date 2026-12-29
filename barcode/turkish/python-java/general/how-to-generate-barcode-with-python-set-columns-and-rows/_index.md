@@ -55,10 +55,6 @@ title: Python ile barkod nasıl oluşturulur, sütun ve satırları ayarlama
 url: /tr/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile barkod oluşturma, sütun ve satır ayarlama
 
 Eğer bir Python uygulamasında **barkod oluşturma** ihtiyacınız varsa, bu kılavuz size tam iş akışını gösterir. Sütunları nasıl ayarlayacağınızı, satırları nasıl ayarlayacağınızı ve sonucu popüler bir barkod‑üretici kütüphane kullanarak PNG dosyası olarak nasıl dışa aktaracağınızı göreceksiniz.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Python'da Aspose.BarCode kullanarak barkod görüntüleri oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Python'da bir barkod üreteci örneğinden PNG kaydetme](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Python'da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

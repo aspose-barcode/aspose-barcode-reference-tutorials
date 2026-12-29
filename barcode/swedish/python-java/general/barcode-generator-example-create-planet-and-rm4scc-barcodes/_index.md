@@ -50,10 +50,6 @@ title: Exempel på streckkodsgenerator – skapa Planet- och RM4SCC-streckkoder 
 url: /sv/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exempel på streckkodsgenerator – skapa Planet- och RM4SCC-streckkoder med anpassad höjd
 
 Om du letar efter ett **barcode generator example**, ger den här guiden dig en komplett, färdig‑att‑köra lösning. Du kommer att se **how to create planet barcode**‑bilder, lära dig **how to set barcode height**, och förstå de små skillnaderna mellan automatisk och manuell storleksinställning.
@@ -227,8 +223,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar PNG från ett barcode generator example i Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Hur man skapar planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hur man använder en C# barcode generator för att skapa en Planet‑streckkod](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

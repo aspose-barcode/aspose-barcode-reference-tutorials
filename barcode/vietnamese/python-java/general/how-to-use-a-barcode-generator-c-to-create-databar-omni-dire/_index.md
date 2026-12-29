@@ -34,10 +34,6 @@ title: Cách sử dụng trình tạo mã vạch C# để tạo mã DataBar đa 
 url: /vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng barcode generator C# để tạo DataBar Omni‑directional barcodes
 
 Nếu bạn cần một **barcode generator C#** có thể tạo ra các hình ảnh PNG chất lượng cao, hướng dẫn này sẽ đáp ứng nhu cầu của bạn. Bạn sẽ học cách tạo các tệp PNG mã vạch, tạo mã vạch DataBar Omni‑directional và điều chỉnh chiều cao mã vạch mà không rời khỏi IDE của mình.
@@ -196,8 +192,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo và Điều Chỉnh Chiều Cao Mã Vạch cho One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Tạo Mã Vạch One-Dimensional Databar 2D Bằng Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Cách Tạo Mã Vạch DataMatrix Bằng Aspose.BarCode cho .NET – Hướng Dẫn Từng Bước](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

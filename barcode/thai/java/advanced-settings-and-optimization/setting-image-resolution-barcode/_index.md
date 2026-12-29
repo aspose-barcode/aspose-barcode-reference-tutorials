@@ -51,10 +51,6 @@ url: /th/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้บาร์โค้ดเบลอโดยตั้งค่า DPI ใน Java
 
 ## บทนำ
@@ -200,10 +196,3 @@ A: รักษา DPI ที่ 200 หรือสูงกว่าแล�
 - [วิธีสร้างบาร์โค้ด Aspose Java - ปรับคุณภาพภาพ](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [วิธีสร้างภาพบาร์โค้ด code128 ใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [ขนาดบาร์โค้ดกำหนดเอง Java – การตั้งค่าขั้นสูงและการเพิ่มประสิทธิภาพ](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

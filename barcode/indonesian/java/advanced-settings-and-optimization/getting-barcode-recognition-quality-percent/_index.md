@@ -50,10 +50,6 @@ url: /id/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil persentase kualitas barcode menggunakan Aspose.Barcode Java
 
 ## Pendahuluan
@@ -206,10 +202,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

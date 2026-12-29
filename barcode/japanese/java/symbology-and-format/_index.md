@@ -15,10 +15,6 @@ url: /ja/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QRコード作成 Java – シンボロジーとフォーマット
 
 ## はじめに
@@ -118,10 +114,3 @@ A: もちろんです。PDF の各ページを順に走査し、任意のペー�
 **最終更新日:** 2026-04-29  
 **テスト環境:** Aspose.BarCode for Java 24.12  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

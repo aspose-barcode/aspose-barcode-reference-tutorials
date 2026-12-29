@@ -83,10 +83,6 @@ url: /hi/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 कूपन सप्लीमेंट स्पेस कॉन्फ़िगरेशन
 
 इस ट्यूटोरियल में आप Aspose.BarCode for .NET का उपयोग करके GS1 कूपन सप्लीमेंट स्पेस के लिए **बारकोड कस्टम स्पेस** बनाएँगे। सप्लीमेंट स्पेस को समायोजित करना आवश्यक है जब आपको कम‑रिज़ॉल्यूशन स्कैनरों पर **बारकोड पठनीयता बढ़ाने** की आवश्यकता हो या रिटेलर‑निर्धारित मार्जिन का पालन करना हो। इस गाइड के अंत तक आप समझेंगे कि सप्लीमेंट स्पेस क्यों महत्वपूर्ण है, इसे प्रोग्रामेटिक रूप से कैसे सेट करें, और विभिन्न पिक्सेल मानों के साथ इमेज कैसे जनरेट करें।
@@ -201,11 +197,3 @@ A: हाँ, [Aspose temporary license website](https://purchase.aspose.com/tem
 
 - [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

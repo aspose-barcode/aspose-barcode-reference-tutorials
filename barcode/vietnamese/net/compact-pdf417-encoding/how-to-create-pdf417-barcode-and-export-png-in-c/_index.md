@@ -34,10 +34,6 @@ title: Cách tạo mã vạch PDF417 và xuất PNG trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch PDF417 và xuất PNG trong C#
 
 Nếu bạn cần **tạo mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách tạo hình ảnh mã vạch, điều chỉnh kích thước và lưu nó dưới dạng tệp PNG. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được sử dụng thư viện Aspose.BarCode, để bạn có thể sao chép mã trực tiếp vào dự án của mình.
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Cách lưu mã vạch trong C# – Tạo mã vạch PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

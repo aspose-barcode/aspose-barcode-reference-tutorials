@@ -63,10 +63,6 @@ title: Jak zobrazit informace z knihovny čárových kódů v Pythonu
 url: /cs/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zobrazit informace z knihovny barcode v Pythonu
 
 Pokud potřebujete **zobrazit informace** z knihovny barcode, tento návod vám přesně ukáže, jak získat a vypsat název produktu, čísla verzí, verzi sestavení a datum vydání. Řešení funguje se standardním balíčkem `barcode` a vyžaduje jen několik řádků kódu, takže jej můžete okamžitě přidat do libovolného skriptu.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [zobrazit název produktu pomocí Python barcode library – krok za krokem](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Jak generovat QR kód v Pythonu s Aspose.Barcode – kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Jak generovat čárový kód v C# – kompletní Aspose.Barcode průvodce](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

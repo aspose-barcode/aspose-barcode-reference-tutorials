@@ -16,10 +16,6 @@ url: /it/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea QR Code Java – Simbologia e Formato
 
 ## Introduzione
@@ -119,10 +115,3 @@ Genera e salva barcode senza sforzo in Java con Aspose.BarCode. Integra senza pr
 **Ultimo Aggiornamento:** 2026-04-29  
 **Testato Con:** Aspose.BarCode for Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

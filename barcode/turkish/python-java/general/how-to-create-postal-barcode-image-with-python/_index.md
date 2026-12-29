@@ -53,10 +53,6 @@ title: Python ile posta barkodu resmi nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile posta barkod görüntüsü nasıl oluşturulur
 
 Bir posta sistemi için **posta barkod görüntüsü oluşturmanız** gerekiyorsa, bu rehber sizi tüm süreç boyunca yönlendirecek. **Veriyle barkod oluşturma**, görsel parametreleri ayarlama ve sonunda yüksek kaliteli bir PNG dosyası kaydetme adımlarını göreceksiniz.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Python ile planet barkodu PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

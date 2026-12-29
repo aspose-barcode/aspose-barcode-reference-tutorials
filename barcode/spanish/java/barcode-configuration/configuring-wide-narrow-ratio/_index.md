@@ -74,10 +74,6 @@ url: /es/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mejorar la legibilidad del código de barras con la relación ancho‑estrecho de CODE_128
 
 ## Introducción
@@ -190,15 +186,8 @@ A: Visite el foro de la comunidad de Aspose.BarCode en [Aspose.BarCode community
 **Probado con:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Generar código de barras Java – Establecer resolución de imagen con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Detectar orientación del código de barras en Java con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Cómo crear imágenes de código de barras code128 en Java con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ title: Skapa streckkod PNG i C# – steg‑för‑steg guide
 url: /sv/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod PNG i C# – steg‑för‑steg guide
 
 Om du behöver **skapa streckkod PNG** i C#, visar den här handledningen exakt hur du gör. Du kommer att generera en staplad omnidirektionell DataBar‑streckkod, spara den som en PNG‑fil och lära dig **hur du ändrar bildförhållandet** för att passa olika skanningsmiljöer.
@@ -207,8 +203,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man anpassar streckkod – Codablock F bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

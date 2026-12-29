@@ -48,10 +48,6 @@ title: Hogyan nyomtassuk az Aspose.Barcode (Python) verzióját.
 url: /hu/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyomtassuk ki az Aspose.Barcode (Python) verzióját
 
 Valaha is elgondolkodtál azon, **hogyan nyomtassuk ki a verziót** az Aspose.Barcode könyvtárból, miközben hibakeresést végzel vagy CI csővezetéket állítasz be? Ez egy apró lépés, de ha kihagyod, rejtélyes hibákhoz vezethet, amikor a szerveren lévő könyvtár eltér a helyi példánytól. Ebben az útmutatóban végigvezetünk a **hogyan szerezzük meg a verziót** információt, és még a **hogyan ellenőrizzük a verziót** kompatibilitást is lefedjük, mielőtt elkezdenél vonalkódot generálni.
@@ -245,8 +241,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-reading/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

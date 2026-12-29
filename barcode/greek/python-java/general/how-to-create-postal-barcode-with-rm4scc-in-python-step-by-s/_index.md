@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό γραμμ�
 url: /el/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode με RM4SCC σε Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε ταχυδρομικό barcode** για σύστημα αποστολών, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα barcode RM4SCC σε Python. Θα δείτε πώς να ρυθμίσετε τη διάσταση X, να ορίσετε προσαρμοσμένο ύψος γραμμής και να αποθηκεύσετε το αποτέλεσμα ως εικόνα PNG — όλα με ένα ενιαίο, αυτόνομο script.
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

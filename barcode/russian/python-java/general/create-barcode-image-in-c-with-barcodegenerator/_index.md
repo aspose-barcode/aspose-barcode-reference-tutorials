@@ -52,10 +52,6 @@ title: Создать изображение штрихкода в C# с пом�
 url: /ru/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода в C# с помощью BarCodeGenerator
 
 Если вам нужно **создать изображение штрих‑кода** в приложении .NET, это руководство покажет, как сделать это с помощью класса `BarCodeGenerator`. Независимо от того, разрабатываете ли вы POS‑систему для розничной торговли или инструмент учёта запасов, вы научитесь генерировать символы DataBar, управлять размером изображения штрих‑кода и создавать несколько штрих‑кодов за один запуск.
@@ -220,8 +216,6 @@ foreach (var file in files)
 
 Ниже представлена полная программа, включающая все шаги от инициализации до проверки. Скопируйте код в новый консольный проект и запустите его.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -229,8 +223,3 @@ foreach (var file in files)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

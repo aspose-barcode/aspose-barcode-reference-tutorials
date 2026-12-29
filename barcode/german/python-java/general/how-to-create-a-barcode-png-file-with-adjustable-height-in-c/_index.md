@@ -47,10 +47,6 @@ title: Wie man eine Barcode‑PNG‑Datei mit einstellbarer Höhe in C# erstellt
 url: /de/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Barcode‑PNG‑Datei mit einstellbarer Höhe in C# erstellt
 
 Wenn Sie eine **Barcode‑PNG‑Datei** in C# erstellen müssen, zeigt Ihnen diese Anleitung genau, wie es geht. Sie sehen ein vollständiges, ausführbares Beispiel, das **wie man Barcode‑Bilder generiert** und **wie man die Barcode‑Höhe** für verschiedene Anwendungsfälle anpasst.
@@ -214,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

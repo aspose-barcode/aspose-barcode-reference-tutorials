@@ -34,10 +34,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF417 barcode σε C# με Barcode Generator
 
 Αν χρειάζεστε **να δημιουργήσετε PDF417 barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας παρουσιάζει μια έτοιμη προς εκτέλεση λύση. Χρησιμοποιώντας τη βιβλιοθήκη **barcode generator C# PDF417** μπορείτε να ελέγξετε τις διαστάσεις, τις στήλες, τις γραμμές και τη μορφή εικόνας με λίγες μόνο γραμμές κώδικα.
@@ -196,8 +192,3 @@ namespace Pdf417Demo
 - [Πώς να δημιουργήσετε PDF417 Barcode – Συμπαγής PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να δημιουργήσετε Barcode – Συμπαγής PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Προσθήκη barcode σε PDF χρησιμοποιώντας Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

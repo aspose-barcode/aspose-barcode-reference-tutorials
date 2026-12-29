@@ -51,10 +51,6 @@ title: Cara menghasilkan gambar barcode di C# dengan Aspose.BarCode
 url: /id/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode di C# dengan Aspose.BarCode
 
 Jika Anda perlu **cara menghasilkan barcode** gambar dari sebuah string dalam aplikasi .NET, panduan ini menyediakan solusi lengkap yang siap dijalankan. Anda akan melihat cara menghasilkan barcode standar Planet dan RM4SCC, menyesuaikan lebar bar untuk keterbacaan, dan **membuat barcode kosong** varian di mana bar tidak terisi. Kode ini bekerja dengan Aspose.BarCode for .NET versi terbaru (v.24.10) dan berjalan pada .NET 6 atau lebih baru.
@@ -292,8 +288,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat gambar barcode pos di C# menggunakan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Cara menghasilkan gambar barcode dengan Aspose.BarCode di C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

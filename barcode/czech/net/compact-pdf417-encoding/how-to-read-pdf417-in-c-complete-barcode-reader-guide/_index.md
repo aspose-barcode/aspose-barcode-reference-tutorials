@@ -49,10 +49,6 @@ title: Jak číst PDF417 v C# – kompletní průvodce čtečkou čárových kó
 url: /cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst PDF417 v C# – kompletní průvodce čtečkou čárových kódů
 
 Pokud potřebujete **jak číst PDF417** v .NET aplikaci, tento průvodce vám poskytne připravené řešení. Uvidíte, jak načíst PNG s čárovým kódem, zpracovat několik čárových kódů ve stejném obrázku a získat rozšířená pole PDF417, která mnoho skenerů skrývá.
@@ -195,8 +191,6 @@ public class Pdf417Metadata
 
 Naplnění modelu:
 
-
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -204,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

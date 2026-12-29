@@ -62,10 +62,6 @@ title: Tạo mã vạch PNG trong Python – hướng dẫn từng bước
 url: /vi/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo barcode PNG trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **tạo barcode PNG** từ ứng dụng Python của mình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn **cách tạo hình ảnh barcode** bằng Aspose.BarCode và cụ thể là **tạo barcode planet** với kích thước tùy chỉnh.
@@ -252,8 +248,3 @@ Chạy script này sẽ tạo ra một **Planet barcode PNG** sắc nét mà b�
 Bằng cách nắm vững các bước trên, bạn giờ đã biết **cách tạo hình ảnh barcode** một cách lập trình và có thể mở rộng mẫu này cho bất kỳ tiêu chuẩn barcode nào được Aspose.BarCode hỗ trợ.
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

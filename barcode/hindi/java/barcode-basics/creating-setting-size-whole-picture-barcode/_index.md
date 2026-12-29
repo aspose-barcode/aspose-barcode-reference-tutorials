@@ -7,10 +7,6 @@ weight: 11
 url: /hi/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड के साथ संपूर्ण चित्र के लिए आकार बनाना और सेट करना
 
 ## परिचय
@@ -118,9 +114,3 @@ ImageIO.write(img, "png", outputfile);
 ### Q5: क्या अस्थायी लाइसेंस का कोई विकल्प है?
 
  A5: हाँ, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

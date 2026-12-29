@@ -37,10 +37,6 @@ title: Wie man einen C#‑Barcode‑Generator für benutzerdefinierte Barcode‑
 url: /de/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen C# Barcode‑Generator für benutzerdefinierte Barcode‑Abmessungen verwendet
 
 Wenn Sie einen **c# barcode generator** benötigen, der Ihnen das **Ändern der Barcode‑Größe** on‑the‑fly ermöglicht, zeigt Ihnen diese Anleitung genau, wie das geht. Wir erzeugen einen DataBar Expanded Stacked‑Barcode, passen seine Breite und Höhe an, indem wir benutzerdefinierte Spalten und Zeilen festlegen, und speichern drei Beispiel‑Bilder.
@@ -248,17 +244,10 @@ Experimentieren Sie gern mit anderen Symboliken (`EncodeTypes.QR`, `EncodeTypes.
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

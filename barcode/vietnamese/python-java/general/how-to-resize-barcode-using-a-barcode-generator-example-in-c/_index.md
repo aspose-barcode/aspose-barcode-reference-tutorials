@@ -45,10 +45,6 @@ title: Cách thay đổi kích thước mã vạch bằng ví dụ trình tạo 
 url: /vi/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước mã vạch bằng ví dụ tạo mã vạch trong C#
 
 Nếu bạn cần **cách thay đổi kích thước mã vạch** trong một dự án .NET, hướng dẫn này sẽ trình bày giải pháp đầy đủ. Bạn sẽ thấy một **ví dụ tạo mã vạch C#** ngắn gọn, thay đổi chiều cao thanh từ 30 px lên 60 px và lưu mỗi phiên bản dưới dạng tệp PNG.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Ví dụ tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Cách thay đổi kích thước mã vạch trong C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Cách lưu ảnh mã vạch với Barcode Generator C# – hướng dẫn chi tiết](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

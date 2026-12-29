@@ -51,10 +51,6 @@ url: /ru/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода Code128 в Java – Установка текста кода с помощью Aspose.BarCode
 
 В этом руководстве вы узнаете, как **создать штрих‑код Code128 в Java** с использованием библиотеки Aspose.BarCode Java. Независимо от того, разрабатываете ли вы систему учёта, решение для отслеживания документов или любое приложение, которому нужны штрих‑коды, мы проведём вас через каждый шаг — от создания штрих‑кода **Code128** до настройки текста кода и точной настройки ширины полосы. К концу у вас будет готовое изображение, которое можно вставить в любое место.
@@ -153,18 +149,11 @@ Aspose.BarCode for Java предлагает обширный набор фун�
 **Тестировано с:** Aspose.BarCode 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание Data Matrix штрих‑кода и установка положения текста кода в Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Как установить цвет текста штрих‑кода в Java с Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

@@ -52,10 +52,6 @@ title: Hur du använder en C#‑streckkodsgenerator för DataBar‑koder
 url: /sv/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du använder en C#-streckkodsgenerator för DataBar-koder
 
 Om du behöver en **c# barcode generator** som kan producera DataBar staplade Omni‑Directional‑symboler, ger den här guiden dig en komplett, färdig‑att‑köra lösning. Du kommer att se hur du genererar streckkods‑bilder, styr X‑dimensionen och ändrar bildförhållandet utan att lämna IDE:n.
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man justerar streckkodsstorlek – Codablock F bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

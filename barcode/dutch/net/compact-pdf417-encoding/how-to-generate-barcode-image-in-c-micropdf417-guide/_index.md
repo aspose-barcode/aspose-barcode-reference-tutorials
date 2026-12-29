@@ -50,10 +50,6 @@ title: Hoe een barcode‑afbeelding te genereren in C# – MicroPdf417‑gids
 url: /nl/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode-afbeelding te genereren in C# – MicroPdf417-gids
 
 Heb je je ooit afgevraagd **hoe je een barcode-afbeelding kunt genereren** in C# zonder eindeloos door documentatie te zoeken? Je bent niet de enige. Of je nu een ticketsysteem, een productcatalogus bouwt, of gewoon een snelle QR‑achtige code nodig hebt, het beheersen van barcode‑creatie kan je tijd en hoofdpijn besparen.
@@ -263,8 +259,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

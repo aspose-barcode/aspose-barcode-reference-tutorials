@@ -35,10 +35,6 @@ title: Как создать изображение штрихкода в C# с 
 url: /ru/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода в C# с GS1 MicroPDF417
 
 Если вам нужно **создать изображение штрихкода** в C#, это руководство покажет вам полное, готовое к запуску решение. Вы увидите **как сгенерировать штрихкод** данные, соответствующие стандарту GS1, настроите генератор и экспортируете PNG‑файл высокого качества.
@@ -220,8 +216,3 @@ namespace BarcodeDemo
 - [Как создать изображение штрихкода с Aspose.Barcode в C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Как создать почтовый штрихкод в C# с использованием Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Как создать изображение штрихкода PDF417 в C# — полное руководство](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

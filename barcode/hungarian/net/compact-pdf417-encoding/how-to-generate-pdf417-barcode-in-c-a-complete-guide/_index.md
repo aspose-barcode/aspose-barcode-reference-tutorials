@@ -35,10 +35,6 @@ title: PDF417 vonalkód generálása C#‑ban – egy teljes útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#‑ban – egy teljes útmutató
 
 Ha **PDF417 vonalkódot** kell generálnod mobiljegyhez, személyi igazolványhoz vagy készletcímkéhez, ez a bemutató pontosan megmutatja, hogyan kell ezt megtenni. Megmutatjuk, hogyan generálj egy vonalkód‑képet, csökkentsd a méretét, és állítsd be a pontos vonalkód‑dimenziókat néhány C#‑kódsorral.
@@ -224,8 +220,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Cara menghasilkan gambar barcode dengan Aspose.BarCode di C#
 url: /id/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode dengan Aspose.BarCode di C#
 
 Jika Anda perlu **cara menghasilkan gambar barcode** untuk sistem ritel atau logistik, panduan ini akan membawa Anda melalui solusi lengkap yang siap produksi. Anda akan melihat cara membuat barcode DataBar Expanded yang mematuhi standar GS1, cara mengaktifkan dan menonaktifkan validasi GS1, serta cara menangani kesalahan encoding dengan elegan.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode One-Dimensional Databar menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cara Menghasilkan Barcode DataMatrix Menggunakan Aspose.BarCode untuk .NET – Panduan Langkah demi Langkah](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

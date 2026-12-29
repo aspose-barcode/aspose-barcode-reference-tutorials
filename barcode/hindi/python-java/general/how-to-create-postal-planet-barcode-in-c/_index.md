@@ -48,10 +48,6 @@ title: C# में पोस्टल प्लैनेट बारकोड 
 url: /hi/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल प्लैनेट बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **पोस्टल प्लैनेट बारकोड बनाना** है, तो यह गाइड आपको Aspose.BarCode लाइब्रेरी का उपयोग करके **प्लैनेट बारकोड कैसे जेनरेट करें** दिखाएगा। आप देखेंगे कि X‑डायमेंशन कैसे सेट करें, भरें हुए और खाली बार के बीच कैसे स्विच करें, और PNG फॉर्मेट में इमेज कैसे सेव करें।
@@ -247,8 +243,3 @@ Planet बारकोड केवल न्यूमेरिक इनपु�
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

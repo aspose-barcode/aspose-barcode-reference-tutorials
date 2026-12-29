@@ -31,10 +31,6 @@ title: Buat kode batang pos di Python – panduan langkah demi langkah
 url: /id/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode pos dalam Python – panduan langkah demi langkah
 
 Jika Anda perlu **membuat barcode pos** untuk aplikasi pengiriman, panduan ini menunjukkan secara tepat cara melakukannya dengan Python. Anda akan melihat contoh singkat yang dapat dijalankan yang mengubah string sederhana menjadi gambar PNG berkualitas tinggi menggunakan simbol RM4SCC.  
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

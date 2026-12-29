@@ -36,10 +36,6 @@ title: Как сгенерировать штрих‑код PDF417 в C# с н�
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код PDF417 в C# с настройками Macro‑PDF417
 
 Если вам нужно **как сгенерировать PDF417 штрих‑код** для документооборота, это руководство покажет точные шаги. Вы увидите, как настроить параметры Macro‑PDF417, задать размеры штрих‑кода и экспортировать результат в виде PNG‑изображения — всё в одной исполняемой программе на C#.
@@ -207,8 +203,3 @@ namespace Pdf417MacroDemo
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

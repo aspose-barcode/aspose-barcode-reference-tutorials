@@ -45,10 +45,6 @@ url: /id/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Structured Append DataMatrix dengan Aspose.BarCode untuk .NET
 
 Jika Anda seorang pengembang yang mencari **how to read datamatrix** menggunakan structured append dalam aplikasi .NET Anda, Aspose.BarCode untuk .NET adalah solusi utama Anda. Dalam panduan langkah demi langkah ini, kami akan membahas cara membuat dan mendekode barcode DataMatrix yang terbagi menjadi beberapa simbol. Pada akhir tutorial ini Anda akan merasa nyaman membuat, mengkonfigurasi, dan membaca barcode DataMatrix structured append dengan Aspose.BarCode untuk .NET.
@@ -162,9 +158,3 @@ A5: Ya, Aspose.BarCode untuk .NET mendukung berbagai tipe barcode, termasuk QR c
 - [Pemrograman Pembaca DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Hasilkan Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Konfigurasi Makro DataMatrix Master dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -20,10 +20,6 @@ Make sure to keep bullet points, code block placeholders.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del Componente 2D Databar Unidimensional
 
 En este tutorial **creará un generador de códigos de barras Aspose** para un componente 2D Databar Unidimensional usando la biblioteca Aspose.BarCode .NET. Ya sea que esté creando etiquetas de venta al por menor, etiquetas de inventario o cualquier aplicación que necesite datos compactos y de alta densidad, esta guía lo acompañará paso a paso, desde la configuración del proyecto hasta el guardado de las imágenes PNG finales.
@@ -150,10 +146,3 @@ R: Aumente el valor de `XDimension` y asegúrese de que haya suficiente contrast
 **Última actualización:** 2026-02-28  
 **Probado con:** Aspose.BarCode 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

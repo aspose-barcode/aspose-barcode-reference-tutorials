@@ -38,10 +38,6 @@ title: Hướng dẫn cấp phép mã vạch Aspose – cài đặt và xác min
 url: /vi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn cấp phép Aspose barcode – cài đặt và xác minh giấy phép của bạn trong Python
 
 Nếu bạn cần một **aspose barcode licensing tutorial**, hướng dẫn này sẽ chỉ cho bạn cách tải giấy phép từ tệp và, tùy chọn, từ một luồng. Việc cấp phép đúng cách ngăn chặn watermark “Trial version” và kích hoạt tất cả các tính năng mã vạch.
@@ -194,8 +190,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

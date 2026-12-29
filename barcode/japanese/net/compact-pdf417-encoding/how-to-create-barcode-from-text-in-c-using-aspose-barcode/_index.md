@@ -33,10 +33,6 @@ title: Aspose.BarCode を使用して C# でテキストからバーコードを
 url: /ja/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode を使用してテキストからバーコードを作成する方法
 
 .NET アプリケーションで **テキストからバーコードを作成** する必要がある場合、このガイドはすぐに実行できるソリューションを提供します。**PDF417 バーコード** 画像の生成方法、モジュール幅、列数の制御、そして IDE を離れずにコンパクトモードを有効にする方法が分かります。
@@ -213,8 +209,3 @@ namespace Pdf417Demo
 - [C# で PDF417 バーコードを生成 – PDF417 バーコード C# を作成](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [C# で Aspose.BarCode を使用して PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

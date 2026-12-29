@@ -10,10 +10,6 @@ url: /de/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ein-Dimensionale Code 39‑Konfiguration
 
 ## Einführung
@@ -124,10 +120,3 @@ Durch Befolgen dieser einfachen Schritte können Sie **Barcodes generieren** �
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.BarCode 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Créer une image de databar et de code‑barres omnidirectionnelle en Pyt
 url: /fr/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un databar omnidirectionnel et une image de code-barres en Python
 
 Si vous devez **créer un databar omnidirectionnel** dans un projet Python, ce guide vous montre comment le faire ainsi que comment **créer une image de code-barres en Python** en utilisant la bibliothèque Aspose.BarCode. Vous obtiendrez un script prêt à l'exécution qui génère deux fichiers PNG avec des rapports d'aspect différents.
@@ -211,8 +207,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Générer une image de code-barres – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Créer une image de code-barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Comment créer une image de code-barres et l'afficher en Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: วิธีบันทึกบาร์โค้ดเป็น PNG �
 url: /th/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดเป็น PNG และเปิดใช้งานโหมดคอมแพคท์ใน C#
 
 หากคุณต้องการ **วิธีบันทึกบาร์โค้ด** ในรูปแบบที่สามารถใช้บนเว็บหรือในการพิมพ์ คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ คุณจะได้เรียนรู้วิธี **เปิดใช้งานโหมดคอมแพคท์**, **ปรับคอลัมน์**, และ **สร้างบาร์โค้ด PDF417** ด้วยไลบรารี Aspose.BarCode สำหรับ .NET
@@ -224,8 +220,3 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 - [วิธีบันทึกบาร์โค้ดและสร้าง PDF417 ด้วย Aspose ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยโหมดคอมแพคท์](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [วิธีสร้างบาร์โค้ด PDF417 และบันทึกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

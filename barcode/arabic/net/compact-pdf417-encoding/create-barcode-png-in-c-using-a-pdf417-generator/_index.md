@@ -58,10 +58,6 @@ title: إنشاء صورة باركود PNG في C# باستخدام مولد PD
 url: /ar/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود PNG في C# باستخدام مولد PDF417
 
 إذا كنت بحاجة إلى **إنشاء باركود PNG** من كود C#، يوضح لك هذا الدليل بالضبط كيفية إنشاء باركود PDF417 وحفظه كصورة PNG. سواءً كنت تبني نظام تذاكر، أو طابعة ملصقات للمستودعات، أو تطبيق مسح ضوئي للهواتف المحمولة، ستحصل على مثال جاهز للتنفيذ ينتج باركود PNG نظيف.
@@ -231,8 +227,3 @@ foreach (var val in values)
 - [كيفية إنشاء باركود PDF417 في C# وحفظه كـ PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [كيفية إنشاء باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [كيفية إنشاء باركود micro pdf417 في C# وحفظه كـ PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

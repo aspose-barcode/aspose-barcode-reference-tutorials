@@ -35,10 +35,6 @@ title: Генерация штрих‑кода PDF417 и создание PNG�
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF417 штрих‑кода и PNG‑изображения штрих‑кода в C#
 
 Если вам нужно **создать PDF417 штрих‑код** для посадочного талона, билета или бирки инвентаря, это руководство покажет, как сделать это в C#. В первых нескольких строках вы увидите полностью готовый, исполняемый пример, который создает PDF417 штрих‑код и сохраняет его как PNG‑изображение. Вы также узнаете **как создать PDF417** с пользовательским макетом, чтобы штрих‑код соответствовал требуемому размеру.
@@ -237,8 +233,3 @@ generator.Parameters.Barcode.ShowCodeText = true;
 - [Как создать PDF417 штрих‑код с помощью Aspose – Полное руководство](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Создать PDF417 штрих‑код с пользовательским макетом в C# с использованием Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Как создать PDF417 штрих‑код в C# – компактный пример](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

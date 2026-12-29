@@ -61,10 +61,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中创建条形码
 url: /zh/python-java/general/how-to-create-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中创建条形码  
 
 如果您需要快速 **create barcode c#** 项目，Aspose.BarCode 提供了一个流畅的 API 来处理繁重的工作。在本教程中，您将看到完整的 **barcode generator example**，学习 **how to adjust bar height**，并将结果导出为 PNG 文件。  
@@ -265,8 +261,3 @@ catch (ArgumentException ex)
 - [如何使用 Aspose.BarCode for .NET 为一维 Databar 生成并调整条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
 - [如何在 C# 中创建可调高度的条码 PNG 文件](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
 - [如何在 C# 中生成条码 – 完整 Aspose.BarCode 指南](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

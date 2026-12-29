@@ -36,10 +36,6 @@ title: 'Учебник по генерации штрихкодов: отлав�
 url: /ru/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по генерации штрих‑кодов – обработка недействительных кодов в C#
 
 Если вы ищете **руководство по генерации штрих‑кодов**, которое не только создает изображение штрих‑кода, но и защищает ваше приложение от неверных входных данных, вы попали по адресу. Это руководство проведет вас через весь процесс: установка библиотеки, настройка проверки, генерация изображения и обработка исключения, когда текст кода недействителен.
@@ -248,8 +244,3 @@ namespace BarcodeDemo
 - [Как сгенерировать изображение штрих‑кода с настройкой дополнительного пространства с помощью Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode for .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

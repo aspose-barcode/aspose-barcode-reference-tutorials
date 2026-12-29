@@ -30,10 +30,6 @@ title: PDF417 बारकोड कैसे बनाएं – पूर्�
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड कैसे जनरेट करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **PDF417 कैसे जनरेट करें** बारकोड जो Unicode अक्षरों को सही ढंग से संभालते हैं? आप अकेले नहीं हैं। कई इन्वेंटरी, टिकटिंग, या दस्तावेज़‑ट्रैकिंग सिस्टम में आपको एक Macro PDF417 बारकोड चाहिए जो **barcode UTF8 encoding** का सम्मान करता हो, अन्यथा विशेष अक्षर बेतुके बन जाते हैं।
@@ -197,8 +193,3 @@ dotnet run
 - [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix बारकोड (ECC 200) कैसे जनरेट करें Aspose.BarCode for .NET के साथ](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

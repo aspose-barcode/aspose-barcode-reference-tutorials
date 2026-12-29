@@ -31,10 +31,6 @@ title: 如何在 C# 中使用 BarcodeGenerator 创建行星条码图像
 url: /zh/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 BarcodeGenerator 在 C# 中创建 Planet 条形码图像
 
 如果您需要在 .NET 应用程序中**创建 planet 条形码**图像，本教程将向您展示完整步骤。您将学习如何生成实心和空白的 Planet 条形码，调整条宽，并将结果导出为 PNG 文件——全部使用 Aspose.BarCode for .NET 库。
@@ -210,8 +206,3 @@ class PlanetBarcodeDemo
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ We must keep the shortcodes at bottom unchanged.
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 バーコード カスタマイズ
 
 ITF-14 バーコードの**ボーダー設定方法**やその他の視覚的要素の微調整に関する包括的なガイドをお探しなら、ここが最適です。本記事では、ボーダーの厚さのカスタマイズ、異なるボーダータイプの選択、そして Aspose.BarCode for .NET を使用したクワイエットゾーンの設定方法を解説します。バーコード生成が初めての方でも、経験豊富なプロでも、ステップバイステップのチュートリアルでプロセスを簡素化し、パッケージングを際立たせることができます。
@@ -105,10 +101,3 @@ A: すべての機能は Aspose.BarCode for .NET 24.x 以降で利用可能で�
 **最終更新日:** 2026-02-20  
 **テスト環境:** Aspose.BarCode for .NET 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

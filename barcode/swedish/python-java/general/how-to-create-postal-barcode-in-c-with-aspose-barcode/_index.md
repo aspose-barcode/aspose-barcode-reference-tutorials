@@ -57,10 +57,6 @@ title: Hur man skapar poststreckkod i C# med Aspose.Barcode
 url: /sv/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar poststreckkod i C# med Aspose.Barcode
 
 Om du behöver **skapa poststreckkod** för ett postningssystem, visar den här guiden exakt hur du gör det i C#. Du kommer att lära dig **hur du sparar barcode**‑filer, växla mellan fyllda och tomma staplar, och **generera Planet barcode**‑bilder med Aspose.Barcode‑biblioteket.
@@ -231,8 +227,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar poststreckkod i C# med Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [Hur man genererar poststreckkod i C# – planet‑exempel](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [Hur man skapar poststreckkod i C# med anpassad storlek och PNG‑utdata](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

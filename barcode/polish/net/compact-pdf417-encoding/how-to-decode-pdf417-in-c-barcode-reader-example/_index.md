@@ -33,10 +33,6 @@ title: Jak dekodować PDF417 w C# – przykład czytnika kodów kreskowych
 url: /pl/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekodować PDF417 w C# – przykład czytnika kodów kreskowych
 
 Jeśli potrzebujesz **jak dekodować PDF417** w aplikacji .NET, ten tutorial dostarcza kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak odczytać obraz kodu kreskowego w C# przy użyciu biblioteki Aspose.BarCode, pobrać rozszerzone informacje makro PDF417 oraz wyświetlić każde istotne pole.
@@ -251,8 +247,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Read PDF417 barcode in C# – barcode reader example](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

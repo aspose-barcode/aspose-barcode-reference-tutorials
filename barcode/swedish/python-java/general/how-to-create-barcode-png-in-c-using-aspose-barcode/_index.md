@@ -44,10 +44,6 @@ title: Hur man skapar streckkod PNG i C# med Aspose.Barcode
 url: /sv/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar barcode PNG i C# med Aspose.Barcode
 
 Om du behöver **skapa barcode PNG**-filer från C#-kod visar den här guiden exakt hur du gör det. Oavsett om du bygger ett system för postetiketter eller en point‑of‑sale‑app, kommer du att lära dig ett komplett **barcode generator‑exempel** som genererar en Planet‑streckkod, låter dig **anpassa barcode storlek**, och sparar resultatet som en PNG‑bild.
@@ -229,8 +225,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar barcode PNG i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [Hur man skapar barcode PNG med ett anpassat bildförhållande i C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Hur man använder en C# barcode‑generator för att skapa en Planet‑streckkod](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Crear código de barras PNG en Python – guía paso a paso
 url: /es/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras PNG en Python – guía paso a paso
 
 Si necesitas **crear archivos PNG de códigos de barras** desde tu aplicación Python, este tutorial te muestra exactamente cómo. Recorreremos **cómo generar una imagen de código de barras** usando Aspose.BarCode y específicamente **generar un código de barras Planet** con dimensiones personalizadas.
@@ -256,8 +252,3 @@ Al dominar los pasos anteriores, ahora sabes **cómo generar una imagen de códi
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

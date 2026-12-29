@@ -61,10 +61,6 @@ title: สร้างบาร์โค้ด PDF417 ด้วย C# – คู
 url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด PDF417 ด้วย C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **generate PDF417 barcode** ในแอป .NET แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องพิมพ์บอร์ดดิ้ง‑พาส, เครื่องสแกนคลังสินค้า, หรือแค่ทดลองกับบาร์โค้ด 2‑D การทำให้ PDF417 ทำงานได้ง่ายกว่าที่คิด
@@ -259,8 +255,3 @@ Aspose.BarCode ทำงานในโหมดประเมินผล แ�
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส Compact PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

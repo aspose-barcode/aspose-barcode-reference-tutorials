@@ -34,10 +34,6 @@ title: Vytvořte obrázek poštovního čárového kódu a vygenerujte planetár
 url: /cs/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku poštovního čárového kódu a generování planet barcode
 
 Vytvořte obrázek poštovního čárového kódu v C# pomocí knihovny Aspose.BarCode. Pokud potřebujete generovat planet barcode nebo čárové kódy RM4SCC pro poštovní aplikace, tento tutoriál poskytuje kompletní, připravené řešení.
@@ -167,8 +163,6 @@ Pokud některý obrázek vypadá poškozeně, zkontrolujte následující:
 
 Zkopírujte níže uvedený kód do nového C# konzolového projektu. Kompiluje se s .NET 6.0 a automaticky vytvoří všechny čtyři obrázky čárových kódů.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -176,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek poštovního čárového kódu s vlastní výškou v C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Jak vytvořit RM4SCC čárový kód a generovat planet barcode v C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Vytvoření obrázku poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

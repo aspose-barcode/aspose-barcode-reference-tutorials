@@ -53,10 +53,6 @@ title: Pythonでバーコードを生成し、列と行を設定する方法
 url: /ja/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでバーコードを生成し、列と行を設定する方法
 
 If you need to **バーコードの生成方法** in a Python application, this guide shows you the complete workflow. You’ll see how to set columns, how to set rows, and how to export the result as a PNG file using a popular barcode‑generator library.
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode を使用して Python でバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Python のバーコードジェネレーター例から PNG を保存する方法](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Aspose.Barcode を使用して Python で QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

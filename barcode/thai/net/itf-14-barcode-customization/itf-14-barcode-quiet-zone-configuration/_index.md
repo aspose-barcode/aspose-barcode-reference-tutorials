@@ -9,10 +9,6 @@ url: /th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่า Quiet Zone ของบาร์โค้ด ITF-14
 
 ## บทนำ
@@ -136,10 +132,3 @@ Aspose.BarCode for .NET มีรุ่นทดลองฟรี, แต่ส
 **อัปเดตล่าสุด:** 2026-02-22  
 **ทดสอบด้วย:** Aspose.BarCode 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

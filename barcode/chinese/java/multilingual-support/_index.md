@@ -12,10 +12,6 @@ url: /zh/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多语言 PDF417 条形码 Java
 
 ## 介绍
@@ -84,10 +80,3 @@ A: 是的，Aspose.BarCode for Java 可在 Android Studio 项目中使用，最�
 **最后更新：** 2026-04-23  
 **测试环境：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

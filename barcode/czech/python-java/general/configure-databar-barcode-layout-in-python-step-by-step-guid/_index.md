@@ -65,10 +65,6 @@ title: Nastavte rozložení čárového kódu Databar v Pythonu – krok za krok
 url: /cs/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení rozložení čárového kódu Databar v Pythonu – krok za krokem
 
 Pokud potřebujete **nastavit rozložení čárového kódu Databar v Pythonu**, tento průvodce vás provede celým procesem. Uvidíte, jak nastavit počet sloupců nebo řádků pro čárový kód Databar Expanded Stacked a jak uložit výsledný obrázek jediným voláním knihovny pro generování čárových kódů.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit obrázek čárového kódu DotCode – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vytvořit obrázek čárového kódu c# – nastavit řádky a sloupce Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Jednorozměrné nastavení výšky čárového kódu Databar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

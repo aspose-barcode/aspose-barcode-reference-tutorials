@@ -35,10 +35,6 @@ title: ปรับขนาดบาร์โค้ด – คู่มือ C
 url: /th/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดบาร์โค้ด – การสอน C# เต็มรูปแบบสำหรับสร้างบาร์โค้ด PDF417
 
 เคยลอง **ปรับขนาดบาร์โค้ด** แล้วได้ภาพเบลอหรืออ่านไม่ออกหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นระบบตั๋ว, เครื่องพิมพ์ป้ายคลังสินค้า, หรือแอปมือถือ—การได้มิติที่ถูกต้องสำหรับบาร์โค้ด PDF417 สามารถทำให้ประสบการณ์ผู้ใช้ดีหรือแย่ได้
@@ -221,8 +217,3 @@ namespace BarcodeDemo
 - [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

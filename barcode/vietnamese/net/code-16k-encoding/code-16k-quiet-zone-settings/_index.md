@@ -36,10 +36,6 @@ url: /vi/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo vùng yên tĩnh barcode .NET cho Code 16K bằng Aspose.BarCode
 
 ## Giới thiệu
@@ -165,15 +161,8 @@ Nếu bạn gặp bất kỳ khó khăn nào, cộng đồng Aspose.BarCode sẵ
 **Đã kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tùy chỉnh Barcode – Mã hóa Code 16K với .NET](/barcode/net/code-16k-encoding/)
 - [hướng dẫn tạo barcode c# – Tùy chỉnh tỷ lệ khía cạnh Code 16K với Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hướng dẫn và ví dụ toàn diện về Aspose.BarCode cho .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

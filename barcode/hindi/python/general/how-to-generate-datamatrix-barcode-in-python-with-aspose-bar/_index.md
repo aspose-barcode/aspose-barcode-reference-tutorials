@@ -50,10 +50,6 @@ title: Python में Aspose.BarCode के साथ DataMatrix बारक�
 url: /hi/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.BarCode के साथ DataMatrix बारकोड कैसे जेनरेट करें
 
 यदि आपको **Python में DataMatrix बारकोड** जेनरेट करना है और **रूसी टेक्स्ट** एन्कोड करना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो विस्तारित कोडटेक्स्ट बनाता है, बारकोड को कॉन्फ़िगर करता है, और एक ही स्क्रिप्ट में इमेज को सेव करता है।
@@ -241,8 +237,3 @@ Happy coding, and enjoy the power of multilingual barcode generation!
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET (C#) में ASCII मोड के साथ DataMatrix बारकोड जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET में DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

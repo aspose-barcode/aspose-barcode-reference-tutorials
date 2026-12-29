@@ -32,10 +32,6 @@ title: إنشاء صورة باركود لرموز الكوكب في جافا
 url: /ar/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود لرمز Planet في Java
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** لرمز Planet، فإن هذا الدليل يشرح لك العملية بالكامل. سواءً كنت تبني نظام أتمتة بريدية أو حل تتبع مخصص، ستتعلم كيف **تنشئ باركود Planet** بأبعاد **باركود مخصصة** وخطوط (أشرطة) فارغة.
@@ -190,7 +186,6 @@ public class PlanetBarcodeDemo {
 
 برمجة سعيدة!
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -198,8 +193,3 @@ public class PlanetBarcodeDemo {
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

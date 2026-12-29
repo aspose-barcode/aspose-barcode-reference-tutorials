@@ -30,10 +30,6 @@ title: डाक बारकोड छवियाँ बनाएं – ब�
 url: /hi/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डाक बारकोड छवियों को बनाएं – बारकोड की ऊँचाई आसानी से बदलें
 
 क्या आपको कभी **डाक बारकोड छवियां बनाना** पड़ी हैं लेकिन बार की ऊँचाई को नियंत्रित करने का तरीका नहीं पता था? आप अकेले नहीं हैं; कई डेवलपर्स को Planet या RM4SCC बारकोड के साथ काम करते समय यही समस्या आती है। अच्छी बात यह है कि आप केवल कुछ प्रॉपर्टी बदलावों से ऊँचाई को समायोजित कर सकते हैं—बिना किसी अस्पष्ट दस्तावेज़ में गहराई तक खोजे।
@@ -214,8 +210,3 @@ class Program
 - [बारकोड कस्टम ऊँचाई बनाएं – एक-आयामी बारकोड्स](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET का उपयोग करके Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

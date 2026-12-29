@@ -52,10 +52,6 @@ title: Créer un code‑barres GS1 en C# – Guide complet étape par étape
 url: /fr/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code‑barres GS1 en C# – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **create GS1 barcode** avec C# sans perdre la tête ? Vous n’êtes pas le seul. Que vous construisiez un système de scan d’entrepôt ou que vous deviez intégrer des données produit dans une application mobile, maîtriser la création d’un code‑barres GS1 est une compétence solide pour tout développeur .NET.
@@ -248,17 +244,10 @@ Si vous rencontrez des difficultés, n’hésitez pas à laisser un commentaire�
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

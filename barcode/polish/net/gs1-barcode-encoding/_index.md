@@ -7,12 +7,7 @@ weight: 23
 url: /pl/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kodowanie kodów kreskowych GS1
-
 
 ## Wstęp
 dzisiejszym dynamicznym świecie biznesu i handlu potrzeba wydajnego i dokładnego kodowania kodów kreskowych jest ważniejsza niż kiedykolwiek. Kody kreskowe GS1 stanowią standard identyfikacji i identyfikowalności produktów, a opanowanie ich tworzenia to cenna umiejętność. Jeśli chcesz zagłębić się w świat kodów kreskowych GS1, jesteś we właściwym miejscu.
@@ -72,10 +67,3 @@ Dowiedz się, jak w C# szybko wygenerować obraz kodu kreskowego GS1 MicroPDF417
 Dowiedz się, jak w C# wygenerować kod kreskowy GS1 i zapisać go jako plik PNG przy użyciu Aspose.BarCode dla .NET.
 ### [Jak utworzyć kod kreskowy GS1 w ASP.NET przy użyciu Aspose.BarCode](./how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/)
 Dowiedz się, jak generować kody kreskowe GS1 w aplikacji ASP.NET przy pomocy Aspose.BarCode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

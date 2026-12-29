@@ -48,10 +48,6 @@ title: สร้างภาพบาร์โค้ดใน C# ด้วย As
 url: /th/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีทำอย่างละเอียด ไม่ว่าคุณจะกำลังสร้างระบบจัดการสินค้าปลีกหรือพอร์ทัลติดตามโลจิสติกส์ คุณจะได้เห็นขั้นตอนครบถ้วนสำหรับการสร้างบาร์โค้ด Databar Omnidirectional ปรับขนาดและบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -218,8 +214,3 @@ namespace BarcodeDemo
 - [สร้างภาพบาร์โค้ด – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

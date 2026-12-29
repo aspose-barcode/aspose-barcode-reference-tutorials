@@ -10,10 +10,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание одномерного Databar с кодированием GS1 с помощью Aspose.BarCode
 
 В этом руководстве вы **создадите одномерные databar** штрихкоды, соответствующие стандарту GS1, используя библиотеку Aspose.BarCode для .NET. Независимо от того, нужна ли вам строгая проверка GS1 или более гибкий штрихкод, мы пройдем каждый шаг — от установки библиотеки до обработки исключений кодирования — чтобы вы могли генерировать надёжные штрихкоды в своих приложениях.
@@ -129,10 +125,3 @@ catch (Exception e)
 **Последнее обновление:** 2026-03-07  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

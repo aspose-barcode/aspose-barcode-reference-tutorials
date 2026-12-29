@@ -34,10 +34,6 @@ title: Vytvořte všesměrový databar a obrázek čárového kódu v Pythonu
 url: /cs/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření omni‑directional databar a obrázku čárového kódu v Pythonu
 
 Pokud potřebujete **vytvořit omni directional databar** v Python projektu, tento návod vám ukáže, jak na to, a také jak **vytvořit obrázek čárového kódu v Pythonu** pomocí knihovny Aspose.BarCode. Získáte připravený skript, který vygeneruje dva PNG soubory s různými poměry stran.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to create barcode image and render it in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

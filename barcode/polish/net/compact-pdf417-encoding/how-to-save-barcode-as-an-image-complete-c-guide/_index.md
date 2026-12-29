@@ -36,10 +36,6 @@ title: Jak zapisać kod kreskowy jako obraz – kompletny przewodnik C#
 url: /pl/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać kod kreskowy – kompletny przewodnik C#
 
 Jeśli potrzebujesz **jak zapisać kod kreskowy** w aplikacji .NET, ten samouczek pokaże Ci dokładne kroki. Wygenerujesz kod MicroPDF417, dostosujesz jego wymiary, wybierzesz liczbę kolumn, a na końcu zapiszesz obraz na dysku jako plik PNG. Po zakończeniu przewodnika zrozumiesz, dlaczego każde ustawienie ma znaczenie i jak w kilku linijkach C# stworzyć gotowy do produkcji obraz kodu kreskowego.
@@ -222,7 +218,6 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 ---
 
-
 **Last Updated:** 2026-10-09  
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose
@@ -232,11 +227,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy PNG w C – przewodnik krok po kroku](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Jak wygenerować obraz kodu kreskowego w C – przewodnik Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Dostosuj rozmiar kodu kreskowego w C – przewodnik generowania kodów Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 如何讀取組件並使用 Aspose.Barcode 檢查建置
 url: /zh-hant/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何讀取 Assembly 並檢查 Aspose.Barcode 的建置
 
 如果您需要 **如何讀取 Assembly** 資訊，本文提供完整解決方案。您還會學會 **如何取得版本** 細節以及 **如何檢查建置** 日期，全部只需幾行 Python 程式碼。
@@ -244,7 +240,6 @@ Release date: 2023-11-15
 
 祝開發順利！
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南的技巧密切相關，能幫助您進一步掌握 API 功能並在專案中嘗試其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
@@ -252,8 +247,3 @@ Release date: 2023-11-15
 - [如何列印 Aspose.Barcode 版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [如何在 Aspose.Barcode for Python 中設定授權 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [如何在 Python 中使用 Aspose.Barcode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

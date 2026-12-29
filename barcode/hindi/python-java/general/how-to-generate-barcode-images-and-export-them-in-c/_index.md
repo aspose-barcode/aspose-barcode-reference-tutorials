@@ -31,10 +31,6 @@ title: C# में बारकोड छवियों को कैसे �
 url: /hi/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेजेज़ जनरेट करना और एक्सपोर्ट करना कैसे करें
 
 यदि आपको एक .NET एप्लिकेशन में **बारकोड कैसे जनरेट करें** इमेजेज़ की आवश्यकता है, तो यह गाइड आपको Planet और RM4SCC बारकोड बनाने और फिर **बारकोड को एक्सपोर्ट** करने के लिए PNG फाइलें बनाने के सटीक चरण दिखाता है। आपको एक तैयार‑चलाने‑योग्य कोड सैंपल, प्रत्येक सेटिंग का विवरण, और सामान्य समस्याओं के लिए टिप्स मिलेंगे।
@@ -198,8 +194,3 @@ foreach (var value in values)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [how to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

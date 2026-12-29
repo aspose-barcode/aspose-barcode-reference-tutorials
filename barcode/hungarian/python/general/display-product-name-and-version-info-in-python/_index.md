@@ -35,10 +35,6 @@ title: Termék neve és verzióinformáció megjelenítése Pythonban
 url: /hu/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Termék nevének és verzióinformációk megjelenítése Pythonban
 
 Ha a könyvtárból **a termék nevét** szeretné megjeleníteni, ez az útmutató pontosan megmutatja, hogyan teheti. Emellett megtanulja, hogyan **nyomtassa ki a kiadás dátumát**, **hogyan szerezze meg a verziót**, és **hogyan jelenítse meg a kisebb verziót** tömör Python kóddal.
@@ -239,7 +235,6 @@ Nyugodtan kísérletezzen különböző kimeneti formátumokkal, vagy bővítse 
 
 ![Terminal output showing product name and version details](image.png "Terminal output")
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -247,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [termék nevének megjelenítése Python barcode könyvtárral – lépésről‑lépésre útmutató](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Hogyan nyomtassuk ki az Aspose.Barcode verzióját (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hogyan generáljunk vonalkódot Aspose.BarCode segítségével Pythonban](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#에서 GS1 바코드 이미지 만들기 – 바코드를 빠르게 C#�
 url: /ko/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GS1 바코드 이미지 만들기 – 바코드 C# 생성 방법
 
 포장 라벨용 **create gs1 barcode images**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 몇 분 만에 GS1‑MicroPDF417 이미지를 생성하는 **how to generate barcode c#** 코드를 정확히 확인할 수 있습니다.
@@ -206,8 +202,3 @@ foreach (var line in lines)
 - [Aspose.BarCode for .NET를 사용하여 Code 16K 바코드 퀴엇 존 만들기](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET를 사용하여 ITF-14 바코드 퀴엇 존 만들기](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode와 함께 바코드 생성 – Code 39 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

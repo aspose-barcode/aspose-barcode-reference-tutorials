@@ -32,10 +32,6 @@ title: كيفية ضبط العرض وإنشاء باركود Planet في C#
 url: /ar/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط العرض وإنشاء باركود Planet في C#
 
 إذا كنت بحاجة إلى **كيفية ضبط العرض** لباركود Planet، فإن هذا الدليل يوضح العملية بالكامل. ستشاهد أيضًا **كيفية إنشاء أشرطة فارغة**، **كيفية ملء الأشرطة**، والخطوات الدقيقة **لإنشاء باركود Planet** باستخدام Aspose.BarCode لـ .NET.
@@ -182,8 +178,3 @@ Both barcodes generated successfully.
 - [إنشاء صورة باركود Planet في C# – كيفية إنشاء باركود بريدي](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [كيفية إنشاء باركود Code128 بأشرطة فارغة في Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

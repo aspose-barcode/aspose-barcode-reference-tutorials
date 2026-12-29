@@ -33,10 +33,6 @@ title: C# में PDF417 बारकोड को डिकोड करन�
 url: /hi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे डिकोड करें – पूर्ण गाइड
 
 यदि आपको .NET प्रोजेक्ट में **how to decode pdf417** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप देखेंगे कि एक ही इमेज से कई बारकोड कैसे पढ़ें और बारकोड डेटा को स्पष्ट कंसोल आउटपुट में कैसे प्रदर्शित करें। अंत तक आपके पास एक तैयार‑चलाने योग्य C# प्रोग्राम होगा जो Macro PDF417 डिकोडिंग को बिना किसी कमी के संभालता है।
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

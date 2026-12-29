@@ -51,10 +51,6 @@ title: C#에서 우편 바코드 생성 – Planet Barcode와 함께하는 완�
 url: /ko/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 생성 – Planet Barcode와 함께하는 완전 가이드
 
 .NET 프로젝트에서 **우편 바코드 생성**이 필요했지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 메일링 솔루션을 구축할 때, 특히 우편 서비스가 특정 **Planet** 심볼을 요구할 때 이 문제에 부딪힙니다.  
@@ -244,8 +240,3 @@ From here you might explore:
 - [Java에서 바코드 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [바코드 이미지 생성 – Aspose.BarCode와 함께하는 Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [바코드 생성 방법 – Aspose.BarCode와 함께하는 Code 39 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

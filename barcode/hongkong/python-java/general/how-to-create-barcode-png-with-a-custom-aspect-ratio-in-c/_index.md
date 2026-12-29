@@ -29,10 +29,6 @@ title: 如何在 C# 中使用自訂長寬比建立條碼 PNG
 url: /zh-hant/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自訂長寬比建立條碼 PNG
 
 如果您需要在 C# 中 **建立條碼 PNG**，本指南將向您展示如何將堆疊式 DataBar 全方向條碼的 **長寬比設定為 15**。我們會逐步說明每個 API 呼叫，解釋長寬比為何重要，並提供一個完整、可執行的範例，您可以直接放入任何 .NET 專案中。
@@ -172,8 +168,3 @@ class Program
 - [如何使用 C# 與 Aspose.Barcode 建立 databar PNG 影像](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [如何在 C# 中使用 Aspose.Barcode 建立堆疊式 databar 條碼](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [在 .NET 中自訂堆疊式全方向 databar 長寬比](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

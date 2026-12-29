@@ -36,10 +36,6 @@ title: Comment créer un exemple de générateur de code-barres en C# avec la sy
 url: /fr/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de générateur de code‑barres en C# – générer un code‑barres Planet et créer une image de code‑barres
 
 Si vous avez besoin d’un **exemple de générateur de code‑barres** en C#, ce guide vous montre exactement comment générer un code‑barres Planet et créer une image de code‑barres c# en quelques lignes de code seulement. Vous verrez une solution complète, prête à l’emploi, que vous pouvez intégrer dans n’importe quel projet .NET.
@@ -208,17 +204,10 @@ Cet **exemple de générateur de code‑barres** montre comment **générer un c
 
 Ensuite, vous pourrez explorer d’autres symbologies telles que QR, Code128 ou DataMatrix — chacune suit le même schéma de création d’un `BarcodeGenerator`, de configuration des paramètres et d’appel à `Save`. Les mêmes principes s’appliquent, ce qui facilite l’extension de vos capacités de génération de codes‑barres à un large éventail de scénarios métier. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

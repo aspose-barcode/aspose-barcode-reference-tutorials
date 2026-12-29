@@ -32,10 +32,6 @@ title: 在 C# 中建立條碼圖像並儲存為 PNG 格式
 url: /zh-hant/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立條碼圖像並儲存為 PNG 格式
 
 如果您需要在 .NET 應用程式中**建立條碼圖像**，本指南將示範如何使用 Aspose.BarCode 產生 Macro PDF417 條碼並**儲存為 PNG 格式**。您將獲得完整、可執行的範例，以及每個設定的說明，讓您能將程式碼套用到自己的需求。
@@ -203,8 +199,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [如何在 C# 中使用 Aspose.Barcode 建立條碼圖像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [如何使用 C# 與 Aspose.BarCode 從圖像讀取條碼 – 步驟說明指南](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

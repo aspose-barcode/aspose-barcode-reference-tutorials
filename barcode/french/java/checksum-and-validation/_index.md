@@ -54,10 +54,6 @@ url: /fr/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Somme de contrôle et validation
 
 Dans les applications Java modernes, **générer un code-barres codabar** tout en garantissant que la somme de contrôle est valide est essentiel pour l'intégrité des données et une numérisation fiable. Ce tutoriel, propulsé par Aspose.BarCode for Java, vous montre comment créer un code-barres Codabar, afficher sa somme de contrôle et valider le résultat afin que votre logiciel reste robuste, sécurisé et prêt pour la production.
@@ -138,27 +134,14 @@ A : Tout IDE qui prend en charge Java 8 ou version ultérieure—IntelliJ ID
 **Testé avec :** Aspose.BarCode for Java 24.11  
 **Auteur :** Aspose  
 
-
-
 ## Tutoriels associés
 
 [Comment créer une image de code‑barres Codabar avec somme de contrôle en Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
 [Comment créer un code‑barres avec somme de contrôle en Java](/barcode/java/checksum-and-validation/always-showing-checksum/)  
 [Générer un code‑barres Java – Tutoriels complets d’Aspose.BarCode](/barcode/java/)
 
-
-
-
-
 ```java
 BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#");
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

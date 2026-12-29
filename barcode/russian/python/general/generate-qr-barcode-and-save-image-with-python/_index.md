@@ -35,10 +35,6 @@ title: Создать QR‑код и сохранить изображение �
 url: /ru/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация QR‑штрихкода и сохранение изображения с помощью Python
 
 Если вам нужно **генерировать QR‑штрихкод** в приложении на Python, это руководство покажет, как сделать это с помощью библиотеки Aspose.Barcode. Вы также узнаете правильный способ **сохранения изображения штрихкода** в локальную папку, как получить сведения о версии библиотеки и как работать с расширенными сегментами codetext.
@@ -216,17 +212,10 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 
 Экспериментируйте с различными полезными нагрузками, уровнями коррекции ошибок и форматами изображений. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

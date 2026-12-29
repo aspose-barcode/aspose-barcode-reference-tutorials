@@ -51,10 +51,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中创建 ITF-14 条形码 – Aspose.BarCode 综合教程
 
 在本指南中，您将了解如何使用 Aspose.BarCode for .NET **create ITF-14 barcode .NET** 项目。无论您是在构建包装解决方案、仓库管理系统，还是任何需要可靠的 14 位 GTIN‑14 条形码的应用程序，我们都会带您逐步了解关键概念、定制选项和最佳实践技巧。您将清晰了解为何 ITF‑14 是运输容器的行业标准，以及 Aspose.BarCode 如何简化实现过程。
@@ -172,15 +168,8 @@ A: 当然。将 `ImageResolution.DpiX` 和 `DpiY` 设置为 300 或更高，以�
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [ITF-14 条形码边框类型生成](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – 使用 Aspose.BarCode for .NET 定制 Code 16K 条形码宽高比](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

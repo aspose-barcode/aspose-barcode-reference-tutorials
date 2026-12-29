@@ -37,10 +37,6 @@ url: /ar/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تكوين رموز DotCode الشريطية – كيفية الإنشاء
 
 ## مقدمة
@@ -149,8 +145,3 @@ Aspose.BarCode يدعم **أكثر من 20** نوعًا من الباركود ث
 - [تخصيص نسبة أبعاد DotCode مع Aspose.BarCode لـ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [تكوين نص الكود الموسع لـ DotCode مع Aspose.BarCode لـ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [وضع الترميز Auto لـ DotCode في Aspose.BarCode لـ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

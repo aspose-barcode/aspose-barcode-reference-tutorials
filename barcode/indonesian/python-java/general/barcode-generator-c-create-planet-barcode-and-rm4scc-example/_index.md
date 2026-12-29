@@ -30,10 +30,6 @@ title: Generator barcode C# – contoh pembuatan barcode Planet dan RM4SCC
 url: /id/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generator barcode C# – contoh pembuatan barcode Planet dan RM4SCC
 
 Jika Anda membutuhkan **barcode generator C#** yang dapat menghasilkan simbol khusus pos, panduan ini menunjukkan secara tepat cara **membuat barcode Planet** dengan Aspose.BarCode. Anda akan melihat cara mengkonfigurasi X‑dimension, menghasilkan barcode RM4SCC yang cocok, dan menyimpan keduanya sebagai file PNG—semua dalam beberapa langkah singkat.
@@ -203,8 +199,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Cara Menyimpan PNG menggunakan DataMatrix C40 dengan Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [tutorial generator barcode c# – Kustomisasi Rasio Aspek Barcode Code 16K dengan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

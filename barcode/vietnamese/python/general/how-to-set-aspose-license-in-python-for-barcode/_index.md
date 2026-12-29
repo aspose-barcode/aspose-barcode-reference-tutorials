@@ -59,10 +59,6 @@ title: Cách thiết lập giấy phép Aspose trong Python cho mã vạch
 url: /vi/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép Aspose trong Python cho mã vạch
 
 Nếu bạn đang tự hỏi **cách thiết lập giấy phép Aspose** trong một dự án Python, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn các bước chính xác để tải giấy phép Aspose.BarCode từ tệp hoặc luồng để thư viện hoạt động mà không bị giới hạn đánh giá. Khi kết thúc hướng dẫn, bạn sẽ có thể tạo mã vạch một cách tự tin, dù bạn chạy mã cục bộ hay trong một dịch vụ web.
@@ -227,8 +223,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Hướng dẫn cấp phép Aspose barcode – thiết lập và xác minh giấy phép của bạn trong Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Cách thiết lập giấy phép Aspose trong Python – tải giấy phép bằng ví dụ io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [Cách tạo hình ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

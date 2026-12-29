@@ -79,10 +79,6 @@ title: Barcode‑Generator‑Beispiel – Schritt‑für‑Schritt‑Anleitung f
 url: /de/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Generator‑Beispiel – Schritt‑für‑Schritt‑Anleitung für benutzerdefinierte Pixelgrößen
 
 Wenn Sie ein **barcode generator example** benötigen, das Ihnen die Kontrolle über jedes Pixel gibt, zeigt Ihnen diese Anleitung genau, wie das funktioniert. Sie lernen, die Modulbreite festzulegen, eine feste Balkenhöhe zu definieren und sowohl Planet‑ als auch RM4SCC‑Barcodes mit vorhersehbaren Abmessungen zu erzeugen.
@@ -284,14 +280,8 @@ Führen Sie das Programm mit `dotnet run` aus. Nach der Ausführung finden Sie d
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

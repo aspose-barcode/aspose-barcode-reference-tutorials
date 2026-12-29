@@ -30,10 +30,6 @@ title: PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi
 url: /tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi
 
 PDF417 barkodlarını **Unicode karakterlerini doğru şekilde işleyerek** nasıl oluşturacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok envanter, biletleme veya belge‑takip sisteminde **barcode UTF8 encoding**’i destekleyen bir Macro PDF417 barkodu gerekir, aksi takdirde özel karakterler anlamsız hâle gelir.
@@ -199,8 +195,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

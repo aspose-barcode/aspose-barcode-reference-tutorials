@@ -57,10 +57,6 @@ title: Wie man einen PDF417‑Barcode in C# mit Aspose.BarCode generiert
 url: /de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417‑Barcode in C# mit Aspose.BarCode generiert
 
 Wenn Sie in einer .NET‑Anwendung **einen PDF417‑Barcode generieren** müssen, zeigt Ihnen diese Anleitung eine kompakte, durchgängige Lösung. Sie sehen, wie Sie den Barcode erstellen, seine Größe feinjustieren und das Ergebnis in eine PNG‑Datei schreiben – alles mit der Aspose.BarCode‑Bibliothek.
@@ -225,8 +221,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcode in C# mit Aspose.BarCode BarcodeGenerator generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 - [Wie man PDF417‑Barcode generiert und als PNG rendert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [Wie man PDF417‑Barcode in C# generiert und die Barcode‑Größe festlegt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C# में कस्टम अनुपात के साथ बा�
 url: /hi/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम एस्पेक्ट रेशियो के साथ बारकोड PNG कैसे बनाएं
 
 यदि आपको C# में **create barcode PNG** बनाना है, तो यह गाइड आपको **how to set aspect ratio** 15 को सेट करने का तरीका दिखाता है एक स्टैक्ड DataBar ओम्निडायरेक्शनल बारकोड के लिए। हम प्रत्येक API कॉल को समझेंगे, बताएँगे कि एस्पेक्ट रेशियो क्यों महत्वपूर्ण है, और आपको एक पूर्ण, चलाने योग्य उदाहरण देंगे जिसे आप किसी भी .NET प्रोजेक्ट में डाल सकते हैं।
@@ -174,8 +170,3 @@ class Program
 - [C# और Aspose.Barcode के साथ databar PNG इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [C# में Aspose.Barcode के साथ databar stacked barcode कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [.NET में databar stacked omnidirectional Aspect Ratio को कस्टमाइज़ करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

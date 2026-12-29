@@ -20,10 +20,6 @@ All other shortcodes remain.
 
 Let's produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One-Dimensional Code 128 Configuration – barcode with checksum
 
 यदि आप .NET डेवलपर हैं और **barcode with checksum** उत्पन्न करने के लिए एक शक्तिशाली टूल की तलाश में हैं, तो Aspose.BarCode for .NET आपका समाधान है। यह गाइड आपको एक‑आयामी Code 128 बारकोड बनाने की प्रक्रिया दिखाता है, समझाता है कि चेकसम क्यों महत्वपूर्ण है, और यह बताता है कि यही तरीका **barcode generation .NET Core** प्रोजेक्ट्स और **inventory barcode .NET** परिदृश्यों में कैसे फिट बैठता है। चाहे आप वेयरहाउस मैनेजमेंट सिस्टम बना रहे हों या साधारण लेबल प्रिंटर, आप देखेंगे कि अपने एप्लिकेशन में विश्वसनीय, मानक‑अनुपालन बारकोड जोड़ना कितना आसान है।
@@ -148,10 +144,3 @@ A: You can seek help and share your experiences on the Aspose.BarCode for .NET f
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

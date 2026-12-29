@@ -63,10 +63,6 @@ title: Crear código de barras postal en C# – Ejemplo completo del generador
 url: /es/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras postal en C# – Ejemplo completo de generador
 
 ¿Alguna vez te has preguntado cómo **crear código de barras postal** en un proyecto .NET sin buscar interminables documentos? No estás solo. Ya sea que estés construyendo un sistema de etiquetas de envío o automatizando el franqueo masivo, generar un PNG limpio del código de barras es una habilidad imprescindible. En este tutorial recorreremos un **ejemplo de generador de códigos de barras** que muestra exactamente cómo **exportar imagen de código de barras** en **formato PNG de código de barras**.
@@ -265,17 +261,10 @@ Cada una de estas extensiones sigue el mismo patrón demostrado en este **ejempl
 
 You
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Cómo crear texto de código extendido dotcode con Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cómo crear código de barras Aztec con corrección de errores en .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

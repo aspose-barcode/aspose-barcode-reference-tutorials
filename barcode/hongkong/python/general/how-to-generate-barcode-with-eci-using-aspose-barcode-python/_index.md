@@ -56,10 +56,6 @@ title: 使用 Aspose.Barcode Python 生成帶 ECI 的條碼
 url: /zh-hant/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Barcode Python 產生含 ECI 的條碼
 
 如果您想了解 **如何產生條碼**，且條碼同時包含普通字元與 ECI 編碼資料，本指南將完整說明整個流程。您將會看到 **如何加入 eci** 區段、調整尺寸，並以單一可執行腳本將影像寫入磁碟的步驟。
@@ -240,7 +236,6 @@ os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
 ```
 
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -248,8 +243,3 @@ output_path = os.path.join(output_dir, "extended
 - [如何使用 Aspose.BarCode 產生帶有補充空間自訂的條碼影像](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [如何在 Java 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/java/barcode-rendering-techniques/)
 - [如何在 .NET 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

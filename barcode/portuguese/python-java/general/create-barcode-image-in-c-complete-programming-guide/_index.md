@@ -65,10 +65,6 @@ title: Criar imagem de código de barras em C# – guia completo de programaçã
 url: /pt/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem de código de barras em C# – guia completo de programação
 
 Se você precisa **criar imagem de código de barras** em uma aplicação .NET, este guia mostra exatamente **como gerar código de barras** usando a biblioteca Aspose.BarCode. Você verá como controlar os **pixels de altura do código de barras**, salvar a imagem e produzir **múltiplos códigos de barras** sem duplicar código.
@@ -298,8 +294,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar código de barras com altura personalizada – códigos de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Criar imagem de código de barras C# – Exemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /zh/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Barcode Java 检索条形码质量百分比
 
 ## 简介
@@ -173,8 +169,6 @@ Aspose.Barcode 支持广泛的条形码符号，包括 1‑D（Code‑39、Code�
 **测试环境：** Aspose.Barcode Java 24.11  
 **作者：** Aspose  
 
-
-
 ## 相关教程
 
 - [从图像读取条形码 – 掌握 Java 中的条形码区域提取 (Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
@@ -206,10 +200,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

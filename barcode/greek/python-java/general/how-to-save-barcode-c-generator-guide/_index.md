@@ -35,10 +35,6 @@ title: Πώς να αποθηκεύσετε το γραμμωτό κώδικα �
 url: /el/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Barcode – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε barcode** αρχεία απευθείας από την εφαρμογή σας C#; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς έναν αξιόπιστο τρόπο για να δημιουργήσουν ένα DataBar και στη συνέχεια να εξάγουν την εικόνα του barcode για τιμολόγια, εισιτήρια ή ετικέτες προϊόντων. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από μια σύντομη, ολοκληρωμένη λύση που χρησιμοποιεί την κλάση **BarcodeGenerator**, ώστε να μπορείτε να δημιουργήσετε ένα DataBar, να ρυθμίσετε το aspect ratio και τέλος να εξάγετε την εικόνα του barcode με λίγες μόνο γραμμές κώδικα.
@@ -241,8 +237,3 @@ namespace BarcodeDemo
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

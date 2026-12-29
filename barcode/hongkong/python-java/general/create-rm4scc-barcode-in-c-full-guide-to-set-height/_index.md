@@ -29,10 +29,6 @@ title: 在 C# 中建立 RM4SCC 條碼 – 完整高度設定指南
 url: /zh-hant/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 RM4SCC 條碼 – 完整設定高度指南
 
 是否曾經需要在 .NET 應用程式中 **create RM4SCC barcode**，卻不確定如何控制其尺寸？您並不孤單。無論是建置郵件系統或物流儀表板，正確的條碼高度往往是掃描成功與失敗的關鍵。
@@ -263,8 +259,3 @@ dotnet run
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

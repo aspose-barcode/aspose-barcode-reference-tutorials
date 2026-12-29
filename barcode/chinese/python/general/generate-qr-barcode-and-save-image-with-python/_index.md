@@ -32,10 +32,6 @@ title: 使用 Python 生成二维码并保存图像
 url: /zh/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 生成 QR 条码并保存图像
 
 如果您需要在 Python 应用程序中 **生成 QR 条码**，本指南将展示如何使用 Aspose.Barcode 库实现。您还将学习如何正确 **保存条码图像** 到本地文件夹、获取库版本信息以及处理扩展的 codetext 段。
@@ -213,7 +209,6 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 
 欢迎尝试不同的数据负载、错误纠正级别和图像格式。祝编码愉快！
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -221,8 +216,3 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

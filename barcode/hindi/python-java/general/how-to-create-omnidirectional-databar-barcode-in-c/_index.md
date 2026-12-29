@@ -52,10 +52,6 @@ title: C# में ओम्निडायरेक्शनल डेटा�
 url: /hi/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में omnidirectional Databar बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **create omnidirectional Databar barcode** बनाना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि DataBar stacked omnidirectional बारकोड को कैसे initialise करें, उसका X‑dimension कॉन्फ़िगर करें, aspect ratio बदलें, और Aspose.BarCode के साथ PNG इमेजेज़ जेनरेट करें।
@@ -187,8 +183,3 @@ foreach (var ratio in ratios)
 - [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C# में databar stacked omnidirectional बारकोड – पूर्ण गाइड](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C# में बारकोड कैसे जेनरेट करें – DataBar Expanded के साथ बारकोड इमेज बनाएं](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /vi/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch DataMatrix với Aspose.BarCode cho .NET
 
 Nếu bạn cần một cách đáng tin cậy để nhúng các ký hiệu có thể đọc được bằng máy trong các ứng dụng .NET của mình, **cách tạo mã vạch DataMatrix** là một yêu cầu phổ biến. Aspose.BarCode cho .NET cung cấp một API được quản lý hoàn toàn, xử lý mọi bước—từ việc chọn phiên bản DataMatrix phù hợp đến tinh chỉnh mức độ sửa lỗi—mà không cần công cụ bên ngoài. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, giải thích lý do mỗi cài đặt quan trọng, và chỉ cho bạn cách lưu kết quả dưới dạng ảnh PNG hoặc JPEG.
@@ -208,10 +204,3 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, đừng ng�
 - [Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cách tạo mã vạch DataMatrix ECC 000-140 với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Cách đọc mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

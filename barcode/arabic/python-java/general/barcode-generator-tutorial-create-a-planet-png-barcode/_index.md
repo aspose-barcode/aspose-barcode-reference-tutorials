@@ -34,10 +34,6 @@ title: دليل مولد الباركود – إنشاء باركود Planet ب�
 url: /ar/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل مولد الباركود – إنشاء باركود Planet بصيغة PNG
 
 إذا كنت تبحث عن **دليل مولد الباركود**، فإن هذا الشرح يوضح لك بالضبط كيفية إنشاء باركود Planet (POSTNET)، وتغيير حجم الباركود، وحفظه كصورة PNG باستخدام Python. سواء كنت تحتاج إلى باركود لملصقات البريد أو لتتبع المخزون، ستحصل على مثال كامل قابل للتنفيذ في بضع خطوات فقط.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

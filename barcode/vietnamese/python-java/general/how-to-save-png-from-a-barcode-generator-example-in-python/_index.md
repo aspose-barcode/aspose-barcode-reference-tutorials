@@ -34,10 +34,6 @@ title: Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python
 url: /vi/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python
 
 Nếu bạn cần **cách lưu PNG** từ một ví dụ trình tạo mã vạch, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách tạo một DataBar Omni‑directional dạng chồng, điều chỉnh tỷ lệ khung hình, và xuất hình ảnh mã vạch dưới dạng tệp PNG.
@@ -192,8 +188,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu hình ảnh mã vạch với Barcode Generator C# – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Cách tạo PNG mã vạch với tỷ lệ khung hình tùy chỉnh trong C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

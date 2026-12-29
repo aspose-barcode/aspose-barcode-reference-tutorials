@@ -44,10 +44,6 @@ title: Barcode maken met data in C# – Stapsgewijze gids
 url: /nl/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak barcode met gegevens in C# – Complete programmeerhandleiding
 
 Heb je ooit **barcode met gegevens maken** nodig gehad in een .NET-app maar wist je niet welke API‑aanroepen je moet gebruiken? Je bent niet de enige. Of je nu voorraad labelt, tickets afdrukt, of informatie in een mobiele scan embedt, het beheersen van barcode‑creatie is een handige vaardigheid voor elke C#‑ontwikkelaar.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Barcode PNG maken – DataMatrix beeldverhouding – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

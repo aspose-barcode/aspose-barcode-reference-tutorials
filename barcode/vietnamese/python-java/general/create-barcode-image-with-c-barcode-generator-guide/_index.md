@@ -35,10 +35,6 @@ title: Tạo hình ảnh mã vạch bằng trình tạo mã vạch C# – hướ
 url: /vi/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch với trình tạo mã vạch C# – hướng dẫn
 
 Nếu bạn cần **tạo hình ảnh mã vạch** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng một trình tạo mã vạch C#. Bạn sẽ học cách tạo nhiều mã vạch, thay đổi tỷ lệ khung hình và lưu mỗi hình ảnh dưới dạng tệp PNG.
@@ -216,8 +212,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

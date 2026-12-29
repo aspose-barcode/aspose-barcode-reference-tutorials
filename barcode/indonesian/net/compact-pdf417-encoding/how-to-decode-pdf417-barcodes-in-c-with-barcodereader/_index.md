@@ -59,10 +59,6 @@ title: Cara mendekode barcode PDF417 di C# dengan BarCodeReader
 url: /id/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendekode barcode PDF417 di C# dengan BarCodeReader
 
 Jika Anda perlu **cara mendekode PDF417** barcode dalam aplikasi .NET, panduan ini akan memandu Anda melalui seluruh proses. Anda juga akan menemukan **cara membaca PDF417** data seperti file MacroPdf417 dan pengidentifikasi segmen, semuanya dengan beberapa baris C#.
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membaca PDF417 di C# – Panduan Langkah-demi-Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Cara Membaca PDF417 di C# – Contoh Lengkap Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Cara Membuat Barcode PDF417 – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Создать изображение штрихкода для симв�
 url: /ru/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрихкода для символьной системы Planet на Java
 
 Если вам нужно **создать изображение штрихкода** для символьной системы Planet, это руководство проведёт вас через весь процесс. Независимо от того, разрабатываете ли вы систему автоматизации почтовых операций или кастомное решение для отслеживания, вы узнаете, как **создать штрихкод Planet** с **пользовательскими размерами штрихкода** и контурными (пустыми) полосами.
@@ -197,8 +193,3 @@ public class PlanetBarcodeDemo {
 - [Как создать штрихкод Planet с заполненными и пустыми полосами](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Создание изображения штрихкода Planet – пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Как генерировать штрихкод на Java: создать точное изображение штрихкода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

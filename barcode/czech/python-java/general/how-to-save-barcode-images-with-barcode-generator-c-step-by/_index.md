@@ -63,10 +63,6 @@ title: Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – 
 url: /cs/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem průvodce
 
 Pokud potřebujete **how to save barcode** soubory z .NET aplikace, tento průvodce vám ukáže přesný kód, který můžete zkopírovat‑vložit. Ať už budujete poštovní systém, pokladnu v maloobchodě nebo logistický dashboard, uvidíte, jak generovat planetární a RM4SCC poštovní čárové kódy a uložit je jako PNG soubory na disk.
@@ -263,8 +259,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak utworzyć kod kreskowy Postal Planet w C#
 url: /pl/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy Planet dla poczty w C#
 
 Jeśli potrzebujesz **utworzyć kod kreskowy Planet dla poczty** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie **jak wygenerować kod kreskowy Planet** przy użyciu biblioteki Aspose.BarCode. Zobaczysz, jak skonfigurować wymiar X, przełączać się między wypełnionymi a pustymi paskami oraz zapisywać obrazy w formacie PNG.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz pusty kod kreskowy Planet, wygeneruj kod pocztowy w C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generowanie kodu pocztowego w C# – Kompletny przewodnik z kodem Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

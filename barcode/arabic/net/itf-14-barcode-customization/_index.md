@@ -11,9 +11,7 @@ weight: 24
 
 , bullet lists, bold, etc.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # تخصيص الباركود ITF-14
 
@@ -93,10 +91,3 @@ Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.BarCode for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

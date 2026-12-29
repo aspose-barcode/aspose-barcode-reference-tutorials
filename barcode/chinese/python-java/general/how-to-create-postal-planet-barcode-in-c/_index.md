@@ -45,10 +45,6 @@ title: 如何在 C# 中创建邮政星球条码
 url: /zh/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建邮政 Planet 条形码
 
 如果您需要在 .NET 应用程序中 **创建邮政 Planet 条形码**，本指南将向您展示如何使用 Aspose.BarCode 库 **生成 Planet 条形码**。您将看到如何配置 X 维度、在实心条和空心条之间切换，以及将图像保存为 PNG 格式。
@@ -244,8 +240,3 @@ Planet 条形码仅接受数字输入。提供字母或符号会触发 `BarcodeE
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

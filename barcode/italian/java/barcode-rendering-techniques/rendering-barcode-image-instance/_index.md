@@ -48,10 +48,6 @@ url: /it/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un'immagine di codice a barre in Java con Aspose.BarCode
 
 ## Introduzione
@@ -159,11 +155,3 @@ A: Sì, una licenza temporanea può essere ottenuta sulla [temporary license pag
 - [Come generare barcode Java: salvare su stream con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Genera barcode Java – imposta la risoluzione dell'immagine con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Come creare un'immagine di barcode Java – aggiungi bordo con Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan mentse el a vonalkód képeket és állítsa be a képarányt C#-b
 url: /hu/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk vonalkód képeket és állíthatunk be képarányt C#-ban
 
 Ha szeretné megtudni, **hogyan menthetünk vonalkód** képeket C#-ban, ez az útmutató pontos lépéseket mutat. Emellett bemutatjuk, **hogyan állítható be a képarány** a DataBar Stacked Omnidirectional vonalkódoknál, így szabályozhatja a generált szimbólumok vizuális sűrűségét. A tutorial végére két PNG fájlja lesz—mindegyik más képaránnyal—amelyet a saját választott mappájába ment.
@@ -205,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk vonalkód képet C#-ban DataBar Stacked Omni‑Directional használatával](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Hogyan menthetünk vonalkód képeket C#-ban a BarcodeGenerator API használatával](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

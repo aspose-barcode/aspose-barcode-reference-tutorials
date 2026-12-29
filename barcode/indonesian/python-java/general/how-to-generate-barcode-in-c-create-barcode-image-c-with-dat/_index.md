@@ -35,10 +35,6 @@ title: Cara menghasilkan barcode di C# – buat gambar barcode C# dengan DataBar
 url: /id/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode di C# – membuat gambar barcode c# dengan DataBar Expanded
 
 Menghasilkan barcode di C# adalah kebutuhan yang sering muncul ketika Anda perlu menyematkan data yang dapat dibaca mesin ke dalam aplikasi Anda. Panduan ini menunjukkan cara membuat gambar barcode c# menggunakan pustaka Aspose.BarCode, menonaktifkan komponen komposit 2‑D, dan menyimpan hasilnya sebagai file PNG.
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 - [Cara Menghasilkan Barcode DataMatrix Menggunakan Aspose.BarCode untuk .NET – Panduan Langkah‑per‑Langkah](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk Databar Satu Dimensi menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

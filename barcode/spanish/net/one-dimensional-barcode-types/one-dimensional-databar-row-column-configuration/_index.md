@@ -18,9 +18,7 @@ Also need to translate "## Additional FAQs (No new links)" maybe keep same but t
 
 Now ensure all markdown formatting preserved.
 
-Let's assemble final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble final content.
 
 # Generar código de barras Databar .NET – Configuración de filas y columnas
 
@@ -165,10 +163,3 @@ Explore la documentación extensa [aquí](https://reference.aspose.com/barcode/n
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

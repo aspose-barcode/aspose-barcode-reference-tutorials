@@ -50,10 +50,6 @@ title: 如何使用 Python 產生 Planet 條碼 PNG
 url: /zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 建立 planet barcode PNG
 
 如果您需要 **建立 planet barcode PNG**，本教學將逐步說明使用 Python 完成整個流程。您亦會學習 **如何產生 planet barcode** 的步驟、設定外觀，並將結果儲存為高品質的 PNG 圖片。
@@ -179,8 +175,3 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 - [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [在 Python 中建立條碼 PNG – 步驟說明指南](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [如何使用填充與空白條紋建立 planet barcode](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Tạo mã vạch PNG trong C# – hướng dẫn từng bước
 url: /vi/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo file PNG mã vạch trong C# – hướng dẫn chi tiết
 
 Nếu bạn cần **tạo file PNG mã vạch** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ tạo một mã DataBar đa hướng xếp chồng, lưu nó dưới dạng file PNG, và học **cách thay đổi tỷ lệ khung hình** để phù hợp với các môi trường quét khác nhau.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

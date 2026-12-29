@@ -54,10 +54,6 @@ title: Cara membuat barcode planet dengan batang terisi dan kosong
 url: /id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode planet dengan batang terisi dan kosong
 
 Jika Anda perlu **membuat gambar barcode planet** di C#, panduan ini menunjukkan cara menghasilkan versi batang‑terisi dan batang‑kosong. Anda akan melihat cara mengatur lebar batang (dimensi‑X), mengubah properti `FilledBars`, dan menyimpan hasilnya sebagai file PNG—semua dengan menggunakan pustaka Aspose.Barcode.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

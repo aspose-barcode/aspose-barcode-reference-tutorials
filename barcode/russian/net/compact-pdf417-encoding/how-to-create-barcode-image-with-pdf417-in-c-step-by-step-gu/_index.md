@@ -54,10 +54,6 @@ title: Как создать изображение штрихкода PDF417 н
 url: /ru/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода PDF417 в C# – пошаговое руководство
 
 Если вам нужно **создать изображение штрих‑кода** в .NET‑приложении, это руководство покажет, **как сгенерировать штрих‑код PDF417** с пользовательским макетом и сохранить его в файл PNG. Вы увидите полностью готовый, исполняемый код, поймёте, почему важна каждая настройка, и узнаете о типичных подводных камнях, чтобы ваш штрих‑код надёжно работал в продакшене.
@@ -239,8 +235,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [Как создать изображение штрих‑кода PDF417 в C# – полное руководство](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Как создать изображение штрих‑кода PDF417 в C# с опциями Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Как создать микро‑PDF417 штрих‑код и сгенерировать PNG в C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

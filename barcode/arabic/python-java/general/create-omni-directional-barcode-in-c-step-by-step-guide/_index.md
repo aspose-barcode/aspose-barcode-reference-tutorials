@@ -56,10 +56,6 @@ title: إنشاء باركود متعدد الاتجاهات في C# – دلي�
 url: /ar/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود متعدد الاتجاهات في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا كيف تولد باركود C# يتوافق مع رموز GS1 DataBar Omni‑Directional؟ لست وحدك. في هذا الدرس سنقوم **بإنشاء صور باركود متعدد الاتجاهات** من الصفر، تعديل البُعد X، واللعب بارتفاع الخطوط—كل ذلك باستخدام مكتبة Aspose.BarCode.
@@ -223,8 +219,3 @@ namespace OmniDirectionalDemo
 - [كيفية توليد باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [كيفية إنشاء منطقة هادئة للباركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

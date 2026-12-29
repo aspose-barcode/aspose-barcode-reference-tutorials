@@ -51,10 +51,6 @@ title: Jak vytvořit všesměrový Databar čárový kód v C#
 url: /cs/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit omnidirekcionální Databar čárový kód v C#
 
 Pokud potřebujete **vytvořit omnidirekcionální Databar čárový kód** v aplikaci .NET, tento návod vám ukáže přesné kroky. Uvidíte, jak inicializovat DataBar stacked omnidirectional čárový kód, nastavit jeho X‑dimenzi, změnit poměr stran a vygenerovat PNG obrázky pomocí Aspose.BarCode.
@@ -181,17 +177,10 @@ Dále prozkoumejte související témata, jako je **generate barcode image** pro
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [How to generate barcode in C# – create barcode image c# with DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

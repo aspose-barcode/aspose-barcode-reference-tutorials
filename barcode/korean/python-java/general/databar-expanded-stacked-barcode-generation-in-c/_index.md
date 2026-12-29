@@ -34,10 +34,6 @@ title: C#에서 Databar Expanded Stacked 바코드 생성
 url: /ko/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Databar Expanded Stacked 바코드 생성
 
 C#에서 **Databar Expanded Stacked** 바코드를 생성해야 한다면, 이 가이드는 사용자 정의 행과 열을 사용하여 **바코드 생성 방법**을 정확히 보여줍니다. **행 설정 방법**, 열 설정 방법, 그리고 Aspose.BarCode `BarcodeGenerator` 클래스를 사용하여 **바코드 이미지** 파일을 **생성하는 방법**을 확인할 수 있습니다.
@@ -189,8 +185,3 @@ using (var generator = new BarcodeGenerator(...))
 - [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [DataBar Stacked을 사용한 C# 바코드 크기 변경 방법](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: C#에서 바코드 이미지 생성](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

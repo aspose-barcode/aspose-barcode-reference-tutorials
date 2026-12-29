@@ -9,10 +9,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení poměru stran databar stacked omnidirectional v .NET
 
 Ve světě čárových kódů jsou přesnost a přizpůsobení klíčové pro dosažení požadovaných výsledků. V tomto tutoriálu se naučíte, jak **přizpůsobit poměr stran databar stacked omnidirectional** pomocí Aspose.BarCode pro .NET. Rozložíme proces na malé kroky, vysvětlíme, proč každé nastavení má význam, a ukážeme vám přesně, jak vygenerovat finální obrázky. Tak pojďme na to!
@@ -140,10 +136,3 @@ Pro podrobnější informace si prohlédněte kompletní **[dokumentaci](https:/
 **Poslední aktualizace:** 2026-02-25  
 **Testováno s:** Aspose.BarCode 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

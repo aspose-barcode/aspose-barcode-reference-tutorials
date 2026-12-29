@@ -34,10 +34,6 @@ title: How to Generate Barcode in C# – Complete Aspose.BarCode Guide
 url: /python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate Barcode in C# – Complete Aspose.BarCode Guide
 
 Ever wondered **how to generate barcode** in a .NET app without wrestling with low‑level image code? You're not the only one. In many enterprise projects we need to **create barcode with Aspose** for invoices, shipping labels, or inventory tracking, and the library makes it surprisingly painless.
@@ -241,17 +237,10 @@ Now you can **create barcode with Aspose** for invoices, shipping labels, or inv
 
 Got questions or want to see a specific barcode style? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

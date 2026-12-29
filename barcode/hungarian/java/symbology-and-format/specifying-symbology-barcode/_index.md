@@ -40,10 +40,6 @@ url: /hu/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A vonalkód szimbólumának meghatározása Java-ban
 
 ## Bevezetés
@@ -158,14 +154,8 @@ A: Látogasd meg az [Aspose.BarCode fórumot](https://forum.aspose.com/c/barcode
 **Tesztelve ezzel:** Aspose.BarCode Java 24.12 (latest)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Vonalkód generálása Java-ban – Kódszöveg beállítása az Aspose.BarCode használatával](/barcode/java/text-and-styling/setting-code-text/)
 - [Vonalkód generálása Java-ban – Képfelbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

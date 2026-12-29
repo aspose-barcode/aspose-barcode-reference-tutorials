@@ -31,10 +31,6 @@ title: 如何使用条形码生成器在 C# 中创建条形码图像
 url: /zh/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Barcode Generator 在 C# 中创建条形码图像
 
 如果您需要在 .NET 应用程序中**创建条形码图像**，本指南将准确展示如何操作。您将看到一个完整、可运行的示例，使用 Barcode Generator C# 库生成 DataBar 堆叠全向条码，设置像素大小，并更改宽高比。
@@ -182,8 +178,3 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 - [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [如何在 C# 中生成自定义尺寸的条形码并保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

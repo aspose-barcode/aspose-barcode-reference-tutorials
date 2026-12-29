@@ -49,10 +49,6 @@ title: كيفية إنشاء صورة الباركود في C# – دليل Micr
 url: /ar/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة الباركود في C# – دليل MicroPdf417
 
 هل تساءلت يومًا **كيفية إنشاء صورة باركود** في C# دون البحث في مستندات لا تنتهي؟ لست وحدك. سواءً كنت تبني نظام تذاكر، كتالوج منتجات، أو فقط تحتاج إلى رمز سريع على نمط QR، فإن إتقان إنشاء الباركود يمكن أن يوفر لك الوقت والجهد.
@@ -246,8 +242,3 @@ generator.CodeText = "https://example.com";
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

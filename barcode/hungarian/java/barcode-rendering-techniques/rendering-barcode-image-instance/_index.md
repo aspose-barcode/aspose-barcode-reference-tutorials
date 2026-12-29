@@ -48,10 +48,6 @@ url: /hu/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan jelenítsünk meg vonalkód képet Java-ban az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -159,11 +155,3 @@ V: Igen, ideiglenes licencet szerezhet a [temporary license page](https://purcha
 - [Hogyan generáljunk vonalkódot Java-ban: mentés adatfolyamokba az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Vonalkód generálása Java-ban – Kép felbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hogyan hozzunk létre vonalkód képet Java-ban – Keret hozzáadása az Aspose segítségével](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /th/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด DotCode – คู่มือการกำหนดค่า
 
 ## บทนำ
@@ -149,8 +145,3 @@ A: สูงสุด **1 200** ตัวเลขหรือ **800** ตั�
 - [ปรับอัตราส่วนภาพ DotCode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [การกำหนดค่าข้อความโค้ดขยายของ DotCode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [โหมดการเข้ารหัส DotCode (Auto) ใน Aspose.BarCode สำหรับ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

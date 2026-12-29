@@ -9,10 +9,6 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कोड 93 के एक‑आयामी बारकोड इमेज जेनरेट करें – Aspose.BarCode
 
 ## परिचय
@@ -129,10 +125,3 @@ A: आप सपोर्ट और चर्चा के लिए कम्�
 **अंतिम अपडेट:** 2026-02-25  
 **परीक्षण किया गया:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

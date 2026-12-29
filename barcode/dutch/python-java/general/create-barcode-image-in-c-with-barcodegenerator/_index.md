@@ -52,10 +52,6 @@ title: Barcode-afbeelding maken in C# met BarCodeGenerator
 url: /nl/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-afbeelding maken in C# met BarCodeGenerator
 
 Als je een **barcode-afbeelding** moet maken in een .NET‑applicatie, laat deze gids je precies zien hoe je dat doet met de `BarCodeGenerator`‑klasse. Of je nu een retail‑POS‑systeem of een voorraad‑volgtool bouwt, je leert DataBar‑symbolen genereren, de grootte van de barcode‑afbeelding regelen en meerdere barcodes in één keer produceren.
@@ -218,8 +214,6 @@ Als de hoogte niet overeenkomt met de ingestelde waarde, controleer dan:
 
 Hieronder staat het volledige programma dat alle stappen van initialisatie tot verificatie bevat. Kopieer de code naar een nieuw console‑project en voer het uit.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -227,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Barcode‑afbeelding genereren – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hoe een Barcode Quiet Zone te maken voor ITF‑14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

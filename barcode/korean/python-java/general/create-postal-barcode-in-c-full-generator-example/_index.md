@@ -61,10 +61,6 @@ title: C#로 우편 바코드 만들기 – 전체 생성기 예제
 url: /ko/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 생성 – 전체 생성기 예제
 
 끝없는 문서를 뒤져보지 않고 .NET 프로젝트에서 **우편 바코드 생성** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 메일 라벨 시스템을 구축하거나 대량 우편을 자동화하든, 깔끔한 바코드 PNG를 생성하는 것은 필수 기술입니다. 이 튜토리얼에서는 **바코드 생성기 예제**를 전체적으로 살펴보며 **바코드 이미지 내보내기** 파일을 **바코드 PNG 형식**으로 만드는 방법을 정확히 보여드립니다.
@@ -268,8 +264,3 @@ class Program
 - [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Aspose.BarCode for .NET으로 dotcode 확장 코드텍스트 생성 방법](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

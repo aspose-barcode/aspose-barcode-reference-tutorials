@@ -15,10 +15,6 @@ url: /tr/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Barkodları Belirli Sırada Okuma
 
 ## Giriş
@@ -162,10 +158,3 @@ Destek forumunu [burada](https://forum.aspose.com/c/barcode/13) ziyaret edin.
 **Son Güncelleme:** 2026-04-08  
 **Test Edilen Sürüm:** Aspose.BarCode 24.10 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

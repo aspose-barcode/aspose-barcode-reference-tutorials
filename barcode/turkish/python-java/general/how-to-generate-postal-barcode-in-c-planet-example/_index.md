@@ -52,10 +52,6 @@ title: C#'ta posta barkodu nasıl oluşturulur – planet örneği
 url: /tr/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta posta barkodu nasıl oluşturulur – planet örneği
 
 C#'ta posta barkodu oluşturmanız gerekiyorsa, bu kılavuz sizi eksiksiz bir çözüm üzerinden yönlendirecek. Sayısal bir dizeyi kodlayan, barkod genişliğini ayarlamanıza izin veren ve dolu ve boş çubuk görüntülerini kaydeden pratik bir planet barkodu örneği göreceksiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Dolu ve boş çubuklarla planet barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

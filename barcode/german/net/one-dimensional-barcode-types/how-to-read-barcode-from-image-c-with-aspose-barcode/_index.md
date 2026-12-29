@@ -35,10 +35,6 @@ title: Wie man einen Barcode aus einem Bild in C# mit Aspose.BarCode liest
 url: /de/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode aus Bild C# mit Aspose.BarCode liest
 
 Wenn Sie **Barcode aus Bild C#** lesen müssen, zeigt Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie lernen, wie Sie eine PNG‑Datei laden, den Aspose.BarCode `BarCodeReader` aufrufen und die Macro‑PDF417‑Metadaten extrahieren, auf die viele Versand‑ und Inventursysteme angewiesen sind.
@@ -209,17 +205,10 @@ Sie wissen jetzt, wie Sie **Barcode aus Bild C#** mit Aspose.BarCode lesen, den 
 
 Als Nächstes können Sie verwandte Themen wie **C# barcode decoding** für QR‑Codes, DataMatrix oder Code128 erkunden, indem Sie die `DecodeType`‑Aufzählung ändern. Sie können diese Logik auch in ASP.NET Core‑APIs integrieren, um On‑the‑Fly‑Barcode‑Scanning‑Dienste für mobile Apps oder Webportale bereitzustellen. Viel Spaß beim Coden!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

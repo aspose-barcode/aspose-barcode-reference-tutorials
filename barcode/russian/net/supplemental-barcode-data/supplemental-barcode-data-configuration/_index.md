@@ -9,10 +9,6 @@ url: /ru/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода EAN-13 с дополнительными данными – Aspose.BarCode for .NET
 
 В этом практическом руководстве вы **создадите штрих‑код EAN-13**, который включает дополнительные данные EAN‑2 или EAN‑5, и увидите, как **генерировать PNG‑файлы штрих‑кода** всего несколькими строками C#. Независимо от того, разрабатываете ли вы систему кассового обслуживания, логистическое приложение или простой инструмент учёта запасов, возможность добавлять дополнительные сведения делает ваши штрих‑коды гораздо более полезными.
@@ -155,10 +151,3 @@ gen.Save($"{path}SupplementEAN5.png", BarCodeImageFormat.Png);
 **Последнее обновление:** 2026-03-07  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

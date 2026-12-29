@@ -63,10 +63,6 @@ title: Criar código de barras postal em C# – Exemplo completo de gerador
 url: /pt/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Código de Barras Postal em C# – Exemplo Completo de Gerador
 
 Já se perguntou como **criar código de barras postal** em um projeto .NET sem vasculhar documentos intermináveis? Você não está sozinho. Seja construindo um sistema de etiquetas de envio ou automatizando postagem em massa, gerar um PNG de código de barras limpo é uma habilidade indispensável. Neste tutorial, vamos percorrer um **exemplo de gerador de código de barras** completo que mostra exatamente como **exportar imagens de código de barras** em **formato PNG de código de barras**.
@@ -270,8 +266,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar imagem de código de barras C# – Exemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Como criar texto de código estendido para dotcode com Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Como criar código de barras Aztec com correção de erro em .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

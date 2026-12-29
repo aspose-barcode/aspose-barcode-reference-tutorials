@@ -61,10 +61,6 @@ title: Créer un code-barres Python – Guide complet pour générer le Databar 
 url: /fr/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code-barres Python – Guide complet pour générer Databar Expanded Stacked
 
 Vous avez déjà eu besoin de **create barcode python** mais vous n'étiez pas sûr de la bibliothèque à choisir ou du fonctionnement de l'API ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois d'intégrer des symboles lisibles par machine dans leurs applications.  
@@ -262,7 +258,6 @@ Chacun de ces sujets introduit naturellement nos mots‑clés secondaires comme 
 
 Vous avez maintenant une base solide pour **create barcode python**
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -270,8 +265,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment générer un code‑barres java : Créer une image de code‑barres exacte](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Comment créer un code‑barres code128 Java et définir la hauteur des barres](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

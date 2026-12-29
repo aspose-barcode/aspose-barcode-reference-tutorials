@@ -60,10 +60,6 @@ title: Hogyan lehet dekódolni a PDF417 vonalkódokat C#‑ban a BarCodeReader�
 url: /hu/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan dekódoljuk a PDF417 vonalkódokat C#-ban a BarCodeReader segítségével
 
 Ha szüksége van arra, hogy **hogyan dekódoljuk a PDF417** vonalkódokat egy .NET alkalmazásban, ez az útmutató végigvezeti a teljes folyamaton. Emellett megtudja, **hogyan olvassuk a PDF417** adatokat, például a MacroPdf417 fájl- és szegmensazonosítókat, mindezt néhány C# sorral.
@@ -224,8 +220,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

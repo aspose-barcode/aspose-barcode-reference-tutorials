@@ -34,10 +34,6 @@ url: /zh/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 为 Code 16K 创建 .NET 条形码静区
 
 ## 介绍
@@ -163,15 +159,8 @@ gen.Save($"{path}Code16KQuietZoneL20R20.png", BarCodeImageFormat.Png);
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何自定义条形码 – 使用 .NET 编码 Code 16K](/barcode/net/code-16k-encoding/)
 - [C# 条形码生成器教程 – 使用 Aspose.BarCode for .NET 自定义 Code 16K 条形码宽高比](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET 的综合教程和示例](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

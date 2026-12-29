@@ -9,10 +9,6 @@ url: /ko/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 유니코드 바코드 인식
 
 ## 소개
@@ -162,10 +158,3 @@ A: 지원합니다. PDF 파일 경로를 `BarCodeReader`에 전달하면 라이�
 **최종 업데이트:** 2025-12-21  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

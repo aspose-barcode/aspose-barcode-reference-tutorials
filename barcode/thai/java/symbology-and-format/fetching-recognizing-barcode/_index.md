@@ -14,10 +14,6 @@ url: /th/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่าน Barcode Java – ดึงและจดจำบาร์โค้ด
 
 ## บทนำ
@@ -147,10 +143,3 @@ A: คุณสามารถรับไลเซนส์ชั่วคร�
 **อัปเดตล่าสุด:** 2026-04-29  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

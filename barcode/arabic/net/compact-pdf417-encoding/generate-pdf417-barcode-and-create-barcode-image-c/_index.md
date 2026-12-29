@@ -31,10 +31,6 @@ title: إنشاء رمز شريطي PDF417 وإنشاء صورة الرمز ال
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود PDF417 وإنشاء صورة باركود C#
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في تطبيق .NET، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ ينشئ باركودًا، يخصص تخطيطه، ويحفظ النتيجة كصورة PNG.
@@ -196,8 +192,3 @@ namespace Pdf417Demo
 - [كيفية حفظ الباركود وإنشاء PDF417 باستخدام Aspose في C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية إنشاء باركود PDF417 في C# بأبعاد مخصصة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

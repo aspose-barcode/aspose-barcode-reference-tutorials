@@ -50,10 +50,6 @@ url: /ko/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 정의 치수로 바코드 가독성 향상
 
 ## 소개
@@ -239,10 +235,3 @@ A: 물론입니다. `BarCodeImageFormat.Png`를 사용하고 `setBackgroundColor
 - [바코드 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [바코드 이미지 크기 단위 설정](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [바코드 사용자 정의 크기 구성](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: สร้างบาร์โค้ดจากสตริงใน Pyt
 url: /th/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดจากสตริงใน Python ด้วย Aspose.BarCode
 
 หากคุณต้องการ **create barcode from string** ใน Python, คู่มือนี้จะแสดงขั้นตอนที่แม่นยำด้วย Aspose.BarCode คุณจะได้เรียนรู้วิธี **generate Code 128 barcode**, ปรับลักษณะของมัน, และ **save barcode PNG** ลงดิสก์ โซลูชันนี้ทำงานบนแพลตฟอร์มใดก็ได้ที่รองรับ Python 3.9+ และต้องการเพียงไม่กี่บรรทัดของโค้ด
@@ -217,8 +213,3 @@ Barcode saved to output/barcode.png
 - [วิธีสร้าง Code 128 barcode และบันทึกภาพบาร์โค้ดด้วย Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [วิธีสร้าง QR Code Image ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [สร้าง barcode png ใน Python – คู่มือ Aspose.Barcode เต็ม](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Tạo Mã Vạch Hành Tinh trong C# – Hướng Dẫn Chi Tiết Từng
 url: /vi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Planet Barcode trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo planet barcode** nhưng không chắc thuộc tính nào cần điều chỉnh? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi các thanh đã được điền mặc định không đáp ứng yêu cầu của tiêu chuẩn, hoặc khi độ rộng của thanh phải khớp với DPI của máy in.  
@@ -266,14 +262,8 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham k
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

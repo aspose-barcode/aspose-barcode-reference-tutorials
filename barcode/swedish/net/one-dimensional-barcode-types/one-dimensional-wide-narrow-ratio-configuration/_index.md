@@ -10,10 +10,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # En‑dimensionell bred‑smal förhållandekonfiguration
 
 Letar du efter **hur man genererar streckkod** utan ansträngning i dina .NET‑applikationer? Aspose.BarCode for .NET gör streckkodsgenerering i Visual Studio‑projekt enkel och kraftfull. I den här handledningen går vi igenom hur man skapar en‑dimensionella streckkoder med ett anpassat bred‑smalt‑förhållande, förklarar varför förhållandet är viktigt och visar hur du kan justera det för olika skanningsmiljöer.
@@ -149,10 +145,3 @@ A: Ja, egenskapen `WideNarrowRatio` gäller för alla 1D‑symboler som stödjer
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

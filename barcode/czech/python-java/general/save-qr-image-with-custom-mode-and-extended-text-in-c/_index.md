@@ -62,10 +62,6 @@ title: Uložit QR obrázek s vlastním režimem a rozšířeným textem v C#
 url: /cs/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení QR obrázku s vlastním režimem a rozšířeným textem v C#
 
 Pokud potřebujete **uložit QR obrázek** a zároveň mít kontrolu nad režimem kódování, tento návod vám přesně ukáže, jak na to. Naučíte se, jak nastavit QR režim, přizpůsobit vzhled čárového kódu a vytvořit rozšířený QR kód, který kombinuje několik znakových sad – včetně textu v UTF‑8.
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit čárový kód jako obrázek – kompletní průvodce pro C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – kompletní návod](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

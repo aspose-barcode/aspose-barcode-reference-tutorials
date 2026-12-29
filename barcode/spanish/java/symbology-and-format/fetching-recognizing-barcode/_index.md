@@ -17,10 +17,6 @@ url: /es/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer códigos de barras Java – Obtener y reconocer códigos de barras
 
 ## Introducción
@@ -150,10 +146,3 @@ System.out.println(ex.getMessage());
 **Última actualización:** 2026-04-29  
 **Probado con:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

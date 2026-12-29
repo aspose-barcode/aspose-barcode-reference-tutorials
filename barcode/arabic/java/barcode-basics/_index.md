@@ -64,10 +64,6 @@ url: /ar/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود وإضافته إلى PDF في Java
 
 ## مقدمة
@@ -197,11 +193,3 @@ pdf.save("output.pdf");
 - [كيفية قراءة الباركود من PDF في Java باستخدام Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [إنشاء باركود في Java باستخدام Aspose.BarCode – تحديد النوع الرمزي](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [كيفية إنشاء باركود في Java: إنشاء وتحديد حجم الصورة الكاملة](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /id/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan kode batang DataMatrix dengan Aspose.BarCode untuk .NET
 
 Jika Anda memerlukan cara yang dapat diandalkan untuk menyematkan simbol yang dapat dibaca mesin dalam aplikasi .NET Anda, **cara menghasilkan DataMatrix** adalah kebutuhan yang umum. Aspose.BarCode untuk .NET menawarkan API yang sepenuhnya dikelola yang menangani setiap langkah—dari memilih versi DataMatrix yang tepat hingga menyempurnakan tingkat koreksi kesalahan—tanpa memerlukan alat eksternal. Dalam tutorial ini kami akan membahas contoh lengkap, menjelaskan mengapa setiap pengaturan penting, dan menunjukkan cara menyimpan hasilnya sebagai gambar PNG atau JPEG.
@@ -208,11 +204,3 @@ Jika Anda memiliki pertanyaan atau membutuhkan bantuan, jangan ragu mengunjungi 
 - [Cara Menghasilkan Kode Batang DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cara Menghasilkan Kode Batang DataMatrix ECC 000-140 dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Cara Membaca Kode Batang DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

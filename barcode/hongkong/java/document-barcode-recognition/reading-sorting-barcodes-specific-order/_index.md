@@ -13,12 +13,7 @@ url: /zh-hant/java/document-barcode-recognition/reading-sorting-barcodes-specifi
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 以特定順序讀取條碼
-
 
 ## 介紹
 
@@ -162,10 +157,3 @@ for (FoundBarCodes barcode : found) {
 **最後更新：** 2026-04-08  
 **測試環境：** Aspose.BarCode 24.10 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

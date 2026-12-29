@@ -59,10 +59,6 @@ url: /el/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κύρια λειτουργία κωδικοποίησης DataMatrix (C40) με Aspose.BarCode για .NET
 
 ## Εισαγωγή
@@ -176,14 +172,8 @@ A: Μπορείτε να βρείτε μια υποστηρικτική κοιν
 **Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κωδικοποίηση DataMatrix σε Bytes με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Κύρια κωδικοποίηση DataMatrix σε ASCII με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

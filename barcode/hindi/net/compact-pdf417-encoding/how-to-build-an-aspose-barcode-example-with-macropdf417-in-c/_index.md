@@ -35,10 +35,6 @@ title: C# में MacroPdf417 के साथ Aspose बारकोड उ�
 url: /hi/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में MacroPdf417 के साथ Aspose बारकोड उदाहरण कैसे बनाएं
 
 यदि आपको एक **aspose barcode example** चाहिए जो MacroPdf417 बारकोड बनाता है और उसके एम्बेडेड मेटाडेटा को पढ़ता है, तो यह गाइड आपको पूरा वर्कफ़्लो दिखाता है। आप देखेंगे कि जेनरेटर को कैसे कॉन्फ़िगर करें, फ़ाइल‑स्तर की जानकारी एम्बेड करें, इमेज सहेजें, और फिर वही डेटा `BarCodeReader` के साथ डिकोड करें।
@@ -220,8 +216,3 @@ Terminator: Set
 अब आपके पास एक पूरी तरह कार्यशील **aspose barcode example** है जो MacroPdf417 बारकोड बनाता है, समृद्ध **बारकोड मेटाडेटा** एम्बेड करता है, इमेज सहेजता है, और `BarCodeReader` के साथ डेटा को वापस पढ़ता है। ऊपर दिए गए चरणों का पालन करके आप कोड को विभिन्न फ़ाइल IDs, टाइमस्टैम्प, या यहाँ तक कि Aspose द्वारा समर्थित अन्य बारकोड प्रकारों के लिए अनुकूलित कर सकते हैं।
 
 अतिरिक्त मेटाडेटा फ़ील्ड्स के साथ प्रयोग करने, इमेज फ़ॉर्मेट बदलने, या जेनरेटर को बड़े एप्लिकेशन में इंटीग्रेट करने में संकोच न करें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

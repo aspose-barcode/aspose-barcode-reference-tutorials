@@ -64,10 +64,6 @@ title: Python barkod kütüphanesini kullanarak ürün adını göster – adım
 url: /tr/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python barkod kütüphanesi ile ürün adını görüntüleme – adım adım rehber
 
 Bir barkod kütüphanesinden **display product name** görüntülemeniz gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok envanter‑yönetimi projesinde geliştiricilerin ilk sorduğu şey *how to get version* detaylarıdır, böylece bunları bir UI’da kaydedebilir veya gösterebilirler. Bu öğreticide, sadece birkaç Python satırıyla **display product name**, **print version number**, ve **show release date** nasıl alınacağını tam olarak gösteriyoruz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile Barkod Oluşturma – Tam Konfigürasyon Rehberi](/barcode/english/java/barcode-configuration/)
 - [Aspose.BarCode Kullanarak Java'da Barkoda Alt Yazı Ekleme](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

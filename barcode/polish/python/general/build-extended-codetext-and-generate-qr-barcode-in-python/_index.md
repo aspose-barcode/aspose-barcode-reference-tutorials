@@ -33,10 +33,6 @@ title: Zbuduj rozszerzony tekst kodu i wygeneruj kod QR w Pythonie
 url: /pl/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie rozszerzonego kodu tekstowego i generowanie kodu QR w Pythonie
 
 Jeśli potrzebujesz **zbudować rozszerzony kod tekstowy** w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Odkryjesz także **jak dodać dane ECI** oraz **generować kod QR w Pythonie** przy użyciu biblioteki Aspose.BarCode.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy z ECI przy użyciu Aspose.Barcode w Pythonie](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Jak generować kod kreskowy z Aspose.BarCode w Pythonie](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

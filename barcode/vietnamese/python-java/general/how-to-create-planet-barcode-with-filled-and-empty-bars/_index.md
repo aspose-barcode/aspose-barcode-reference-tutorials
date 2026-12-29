@@ -54,10 +54,6 @@ title: Cách tạo mã vạch hành tinh với các thanh đầy và trống
 url: /vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch planet với các thanh đầy và trống
 
 Nếu bạn cần **tạo mã vạch planet** dưới dạng hình ảnh trong C#, hướng dẫn này sẽ chỉ cho bạn cách tạo cả phiên bản thanh đầy và thanh trống. Bạn sẽ thấy cách đặt độ rộng của thanh (X‑dimension), bật/tắt thuộc tính `FilledBars`, và lưu kết quả dưới dạng tệp PNG—tất cả đều sử dụng thư viện Aspose.Barcode.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Tạo mã vạch planet trong C# – hướng dẫn lập trình đầy đủ](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Trình tạo mã vạch C# – tạo mã vạch Planet và ví dụ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

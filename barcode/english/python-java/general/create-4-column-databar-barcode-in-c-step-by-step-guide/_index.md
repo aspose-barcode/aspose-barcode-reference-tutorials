@@ -50,10 +50,6 @@ title: Create 4‑column databar barcode in C# – step‑by‑step guide
 url: /python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create 4‑column databar barcode in C# – step‑by‑step guide
 
 If you need to **create 4‑column databar barcode** in C#, this tutorial shows you exactly how. We'll walk through generating a DataBar Expanded Stacked barcode, configuring four columns, and saving the result as a PNG image.
@@ -227,17 +223,10 @@ You now know how to **create 4‑column databar barcode** in C# using Aspose.Bar
 
 Feel free to adapt the code for ASP.NET Core, Windows Forms, or Xamarin projects—Aspose.BarCode works across all .NET platforms. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

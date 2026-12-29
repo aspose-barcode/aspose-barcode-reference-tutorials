@@ -86,10 +86,6 @@ url: /hu/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre GS1 használatával Code 128 vonalkódot az Aspose.BarCode segítségével
 
 Ebben az útmutatóban megtanulja, hogyan **hozzon létre Code 128 vonalkódot**, amely megfelel a GS1 szabványnak az Aspose.BarCode .NET könyvtár használatával. Akár készletkezeléshez, szállításhoz vagy értékesítési ponthoz van szüksége vonalkódra, ez az útmutató minden lépésen végigvezet – a fejlesztői környezet beállításától a végső kép mentéséig –, hogy percek alatt megbízható vonalkódokat generálhasson.
@@ -204,10 +200,3 @@ A: Az Aspose örökös, előfizetéses és felhőalapú licencmodelleket kínál
 
 - [Hogyan hozzunk létre ITF-14 vonalkódot .NET – Átfogó Aspose.BarCode útmutatók](/barcode/net/)
 - [Egy-dimenziós Databar 2D vonalkódok generálása az Aspose.BarCode .NET API használatával](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

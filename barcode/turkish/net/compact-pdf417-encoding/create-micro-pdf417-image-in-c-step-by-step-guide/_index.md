@@ -34,10 +34,6 @@ title: C#'te mikro PDF417 görüntüsü oluşturma – adım adım rehber
 url: /tr/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta micro PDF417 görüntüsü oluşturma – adım adım rehber
 
 Bir .NET uygulamasında **micro PDF417 görüntüsü oluştur**manız gerekiyorsa, bu öğreticide bunu birkaç C# satırıyla nasıl yapacağınızı gösteriyoruz. PDF417 barcode C# oluşturmak için tam kodu ve boyut, sütun sayısı ve dosya formatını nasıl ayarlayacağınızı göreceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 Barkodları Oluşturma – Compact PDF417 Kodlama](/barcode/english/net/compact-pdf417-encoding/)
 - [Barkod Görüntüsü Oluşturma C# – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

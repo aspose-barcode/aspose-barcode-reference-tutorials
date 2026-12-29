@@ -54,10 +54,6 @@ title: Tạo mã vạch PDF417 trong C# – hướng dẫn chi tiết từng bư
 url: /vi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch PDF417 trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch PDF417 và cách lưu ảnh mã vạch dưới dạng tệp PNG. Bạn sẽ có được một hình ảnh gọn gàng, hoạt động tốt cho việc quét trên thiết bị di động, hệ thống bán vé hoặc máy in nhãn.
@@ -220,10 +216,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

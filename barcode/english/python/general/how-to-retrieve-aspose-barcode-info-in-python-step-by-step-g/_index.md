@@ -37,10 +37,6 @@ title: How to retrieve Aspose.Barcode info in Python – step‑by‑step guide
 url: /python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Aspose.Barcode info in Python – complete guide
 
 If you need to retrieve Aspose.Barcode info in Python, this article shows you exactly how to do it. By the end of the guide you will see the product name, assembly version, file version, major and minor numbers, and the release date printed to the console.
@@ -162,17 +158,10 @@ You now know how to retrieve Aspose.Barcode info in Python, display all relevant
 
 Next, explore related topics such as **generating barcodes with Aspose.Barcode**, **reading barcode images**, and **customizing symbology options**. All of these tasks rely on the same library, so the version information you just learned to extract will help you keep your implementations stable across updates.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

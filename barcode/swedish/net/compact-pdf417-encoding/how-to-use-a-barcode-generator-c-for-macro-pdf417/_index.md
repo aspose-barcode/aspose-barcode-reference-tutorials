@@ -35,10 +35,6 @@ title: Hur man använder en streckkodsgenerator i C# för Macro PDF417
 url: /sv/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du en barcode‑generator C# för Macro PDF417
 
 Om du behöver en **barcode generator C#** som kan skapa en Macro PDF417‑symbol med metadata på filnivå, ger den här guiden en komplett, färdig‑att‑köra‑lösning. Du får se hur du konfigurerar streckkodens utseende, bäddar in makroinformation såsom fil‑ID och segmentantal, och slutligen sparar resultatet som en PNG‑bild.
@@ -212,17 +208,10 @@ När programmet körs skapas en fil med namnet **MacroPdf417.png** i projektets 
 
 * **Cachea generatorn** –
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Skapa Codabar‑streckkod med Aspose.Barcode – Generator & Reader API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

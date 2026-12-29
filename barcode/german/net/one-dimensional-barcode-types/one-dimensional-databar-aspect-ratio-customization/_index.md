@@ -10,10 +10,6 @@ url: /de/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen des gestapelten omnidirektionalen Databar‑Seitenverhältnisses in .NET
 
 In der Welt des Barcodings sind Präzision und Anpassbarkeit entscheidend, um die gewünschten Ergebnisse zu erzielen. In diesem Tutorial lernen Sie, wie Sie das **gestapelte omnidirektionale Databar‑Seitenverhältnis** mit Aspose.BarCode für .NET **anpassen**. Wir zerlegen den Vorgang in leicht verständliche Schritte, erklären, warum jede Einstellung wichtig ist, und zeigen Ihnen exakt, wie Sie die endgültigen Bilder erzeugen. Also, los geht's!
@@ -141,10 +137,3 @@ Für weiterführende Informationen schauen Sie sich die vollständige **[Dokumen
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.BarCode 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

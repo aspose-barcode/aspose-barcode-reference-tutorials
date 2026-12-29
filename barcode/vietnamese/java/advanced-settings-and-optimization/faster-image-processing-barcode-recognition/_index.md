@@ -84,10 +84,6 @@ url: /vi/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt chế độ hiệu suất cao để đọc mã vạch nhanh trong Java
 
 Trong các ứng dụng Java hiện đại, **bật chế độ hiệu suất cao** khi bạn cần đọc mã vạch nhanh và đáng tin cậy, đặc biệt trên các trạm quét có lưu lượng cao hoặc khi xử lý các lô ảnh lớn. Aspose.BarCode for Java cung cấp một **đầu đọc mã vạch hiệu suất cao** cho phép bạn chuyển sang cấu hình tối ưu, tinh chỉnh các cài đặt chất lượng và duy trì độ chính xác nhận dạng ở mức tối đa. Hướng dẫn này sẽ đưa bạn qua các bước cụ thể, giải thích lý do tăng tốc quan trọng và chỉ ra cách khắc phục các vấn đề phát hiện thường gặp.
@@ -217,10 +213,3 @@ A: Truy cập diễn đàn chính thức của [Aspose.BarCode](https://forum.as
 - [Đọc mã vạch từ ảnh – Thành thạo trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Đánh giá chất lượng nhận dạng mã vạch theo phần trăm](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Tạo mã vạch Java – Đặt độ phân giải ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

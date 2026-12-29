@@ -45,10 +45,6 @@ url: /cs/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace strukturovaného připojení DataMatrix s Aspose.BarCode pro .NET
 
 Pokud jste vývojář, který hledá **how to read datamatrix** pomocí strukturovaného připojení ve svých .NET aplikacích, Aspose.BarCode pro .NET je vaše řešení. V tomto krok‑za‑krokem průvodci vás provedeme generováním a dekódováním DataMatrix čárových kódů, které jsou rozděleny do více symbolů. Na konci tohoto tutoriálu budete pohodlně vytvářet, konfigurovat a číst DataMatrix strukturované připojení čárové kódy s Aspose.BarCode pro .NET.
@@ -170,8 +166,3 @@ A5: Ano, Aspose.BarCode pro .NET podporuje širokou škálu typů čárových k�
 - [Programování čtečky DataMatrix s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Generování DataMatrix čárových kódů s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Mistrovská konfigurace DataMatrix makra s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

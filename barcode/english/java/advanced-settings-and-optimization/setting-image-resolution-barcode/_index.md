@@ -51,10 +51,6 @@ url: /java/advanced-settings-and-optimization/setting-image-resolution-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to fix blurry barcode by setting DPI in Java
 
 ## Introduction
@@ -200,17 +196,8 @@ By following these steps you now know **how to fix blurry barcode** when you **g
 **Tested With:** Aspose.BarCode for Java 24.10  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Custom Barcode Size Java – Advanced Settings and Optimization](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

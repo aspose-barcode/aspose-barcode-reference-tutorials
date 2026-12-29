@@ -63,10 +63,6 @@ title: إنشاء بيانات تعريف الباركود PDF417 في C# – د
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء بيانات تعريف الباركود PDF417 في C# – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء بيانات تعريف الباركود PDF417** في C# لكن لم تكن متأكدًا من الخصائص التي يجب تعديلها؟ أنت لست الوحيد—غالبًا ما يواجه المطورون صعوبة عندما تتطلب المواصفات أشياء مثل معرفات الملفات، عدد القطاعات، أو طوابع زمنية مخصصة.  
@@ -288,10 +284,3 @@ class Program
 - [إنشاء باركود Pdf417 باستخدام Aspose Barcode دليل خطوة بخطوة](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [مثال Aspose Barcode لإنشاء Macro Pdf417 في C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [كيفية إنشاء صورة باركود Pdf417 في C باستخدام Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

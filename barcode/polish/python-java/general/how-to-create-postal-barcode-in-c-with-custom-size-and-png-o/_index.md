@@ -48,10 +48,6 @@ title: Jak utworzyć kod kreskowy pocztowy w C# o niestandardowym rozmiarze i wy
 url: /pl/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy pocztowy w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć kod kreskowy pocztowy** dla systemu pocztowego, ten samouczek pokaże Ci kompletny proces w C#. Zobaczysz, jak używać biblioteki generatora kodów kreskowych w C#, dostosować rozmiar modułu dla **kodu kreskowego o niestandardowym rozmiarze**, oraz wyeksportować wynik jako plik **barcode image PNG**.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć obraz kodu kreskowego pocztowego w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Utwórz kod kreskowy pocztowy w C# – pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Jak generować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

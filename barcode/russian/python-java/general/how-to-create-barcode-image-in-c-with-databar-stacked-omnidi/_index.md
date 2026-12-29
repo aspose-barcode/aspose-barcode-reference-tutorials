@@ -33,10 +33,6 @@ title: Как создать изображение штрихкода в C# с 
 url: /ru/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода в C# с DataBar stacked omnidirectional
 
 Если вам нужно **создать изображение штрих‑кода** в приложении .NET, этот учебник покажет вам полное, готовое к запуску решение. Вы увидите, как использовать API **Barcode Generator C#** для создания stacked omnidirectional DataBar, который является форматом, рассматриваемым в запросе *how to generate databar*.
@@ -201,8 +197,3 @@ namespace BarcodeDemo
 - [Как использовать генератор штрих‑кодов C# для создания DataBar штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [Как создать stacked DataBar штрих‑код в C# – пошаговое руководство](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

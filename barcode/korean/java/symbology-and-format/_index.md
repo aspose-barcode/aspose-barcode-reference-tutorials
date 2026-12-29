@@ -15,10 +15,6 @@ url: /ko/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR 코드 Java 생성 – 심볼로지 및 포맷
 
 ## 소개
@@ -117,10 +113,3 @@ Aspose.BarCode와 함께 Java에서 바코드를 손쉽게 생성하고 저장�
 **마지막 업데이트:** 2026-04-29  
 **테스트 환경:** Aspose.BarCode for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Python’da posta barkodu oluşturma – adım adım rehber
 url: /tr/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da posta barkodu oluşturma – adım adım rehber
 
 E‑posta uygulamaları için **posta barkodu oluşturmanız** gerektiğinde, bu rehber Python ile bunu nasıl yapacağınızı tam olarak gösterir. RM4SCC sembolojisini kullanarak basit bir dizeyi yüksek kaliteli bir PNG görüntüsüne dönüştüren kısa, çalıştırılabilir bir örnek göreceksiniz.  
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Python’da Aspose.BarCode ile posta barkodu oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Python’da Aspose kullanarak dizeden barkod oluşturma](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [Python’da Aspose.BarCode ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

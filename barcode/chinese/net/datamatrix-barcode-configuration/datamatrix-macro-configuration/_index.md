@@ -73,10 +73,6 @@ url: /zh/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用宏字符创建 DataMatrix 条码
 
 ## 介绍
@@ -203,11 +199,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, "ASPO
 - [创建条码 Aspose .NET - 配置 DataMatrix 代码文本](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码（ECC 200）](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix 结构化追加配置（使用 Aspose.BarCode for .NET）](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

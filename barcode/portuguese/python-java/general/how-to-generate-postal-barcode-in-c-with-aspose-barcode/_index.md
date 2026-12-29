@@ -46,10 +46,6 @@ title: Como gerar código de barras postal em C# com Aspose.BarCode
 url: /pt/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar código de barras postal em C# com Aspose.BarCode
 
 Se você precisa **gerar código de barras postal** para aplicações de envio, este guia mostra exatamente como gerar o código de barras usando a biblioteca Aspose.BarCode. Você verá um exemplo completo e executável que cria tanto um código de barras Planet (altura calculada automaticamente) quanto um código de barras RM4SCC com altura de barra explícita.
@@ -204,8 +200,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

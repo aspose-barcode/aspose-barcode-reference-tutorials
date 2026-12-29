@@ -10,10 +10,6 @@ url: /hu/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EAN-2 vonalkód létrehozása az Aspose.BarCode for .NET segítségével
 
 ## Bevezetés
@@ -107,10 +103,3 @@ A: Ellenőrizd, hogy a `SupplementSpace` legalább 2 X‑Dimension egység leg
 **Utoljára frissítve:** 2026-03-07  
 **Tesztelve a következővel:** Aspose.BarCode for .NET 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

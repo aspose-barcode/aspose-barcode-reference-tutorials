@@ -54,10 +54,6 @@ title: C# バーコードジェネレーター：カスタム DataBar バーコ�
 url: /ja/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# バーコードジェネレーター: カスタム DataBar バーコードを作成
 
 If you need a **c# barcode generator** that can produce DataBar Expanded Stacked symbols, this guide shows you exactly how to generate barcode images with custom rows and columns. You’ll learn to configure databar parameters, adjust barcode size, and save the result as PNG files.
@@ -240,8 +236,3 @@ Open the images to confirm that the barcode dimensions match the configured para
 - [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode .NET API を使用して一次元 Databar 2D バーコードを生成する](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Aspose.BarCode Databar バーコードを .NET API で生成 – 行と列の構成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

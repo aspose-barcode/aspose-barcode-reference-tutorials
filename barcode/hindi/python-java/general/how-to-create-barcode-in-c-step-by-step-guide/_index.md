@@ -36,10 +36,6 @@ title: C# में बारकोड कैसे बनाएं – चर�
 url: /hi/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **how to create barcode** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक संक्षिप्त, प्रोडक्शन‑रेडी समाधान दिखाता है। आप सीखेंगे कि **generate barcode C#** कोड कैसे बनाएं, **custom barcode height** को कॉन्फ़िगर करें, और **change barcode height** को डायनामिक रूप से अपने IDE से बाहर निकले बिना बदलें।
@@ -178,8 +174,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [समायोज्य ऊँचाई के साथ C# में बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [C# में बारकोड ऊँचाई कैसे बदलें – पूर्ण गाइड](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C# में PDF417 बारकोड कैसे बनाएं बारकोड जेनरेटर के साथ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

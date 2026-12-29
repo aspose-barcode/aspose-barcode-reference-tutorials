@@ -46,10 +46,6 @@ title: Cómo usar BarCodeReader en C# para leer códigos de barras de imágenes
 url: /es/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar BarCodeReader en C# para leer códigos de barras a partir de imágenes
 
 Si necesitas **cómo usar BarCodeReader** para una lectura rápida de códigos de barras, esta guía te muestra exactamente eso. Ya sea que estés construyendo un sistema de punto de venta o automatizando la captura de documentos, aprenderás a leer códigos de barras de imágenes en proyectos C# con solo unas pocas líneas de código.
@@ -247,8 +243,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [tutorial de lector de códigos de barras en c# – leer códigos de barras Macro PDF417 paso a paso usando GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Cómo usar un generador de códigos de barras C# para Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Leer código de barras desde una imagen C# – guía completa con Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

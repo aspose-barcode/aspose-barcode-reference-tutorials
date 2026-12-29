@@ -54,10 +54,6 @@ title: Planet 및 RM4SCC 바코드를 위한 C# 바코드 생성기 사용 방�
 url: /ko/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet 및 RM4SCC 바코드용 C# 바코드 생성기 사용 방법
 
 정확한 바 높이를 제어하면서 Planet 바코드 이미지를 생성할 수 있는 **barcode generator C#**가 필요하다면, 이 튜토리얼이 단계별로 알려드립니다. 자동 크기 조정 방식과 고정 높이 방식 모두를 확인하고, 각 설정 뒤에 있는 이유도 설명합니다.
@@ -237,8 +233,3 @@ foreach (var val in values)
 - [C#에서 Planet 바코드의 너비를 설정하고 생성하는 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Barcode Generator C#로 바코드 이미지를 저장하는 방법 – 단계별 가이드](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

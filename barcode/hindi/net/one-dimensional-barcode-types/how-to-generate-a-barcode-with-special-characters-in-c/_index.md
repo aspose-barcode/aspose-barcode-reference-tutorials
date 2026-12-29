@@ -54,10 +54,6 @@ title: C# में विशेष अक्षरों के साथ ब�
 url: /hi/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में विशेष अक्षरों के साथ बारकोड कैसे जनरेट करें
 
 यदि आपको C# में विशेष अक्षरों के साथ बारकोड जनरेट करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। चाहे आप **Å** जैसे उच्चारण वाले अक्षर या **©** जैसे प्रतीक एन्कोड कर रहे हों, नीचे दिए गए चरण आपको एक MacroPdf417 बारकोड बनाने की अनुमति देते हैं जो प्रत्येक अक्षर को ठीक उसी तरह रखता है जैसा आपने टाइप किया था।
@@ -227,8 +223,3 @@ namespace BarcodeSpecialCharsDemo
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

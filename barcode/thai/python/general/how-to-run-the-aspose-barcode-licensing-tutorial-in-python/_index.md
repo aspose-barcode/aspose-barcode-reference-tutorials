@@ -35,10 +35,6 @@ title: วิธีรันบทแนะนำการให้ลิขส�
 url: /th/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรันบทแนะนำการให้สิทธิ์ aspose.barcode ใน Python
 
 หากคุณกำลังมองหา **aspose.barcode licensing tutorial** คุณมาถูกที่แล้ว คู่มือนี้จะพาคุณผ่านการโหลดและใช้ไฟล์ใบอนุญาต Aspose.BarCode เพื่อให้คุณเริ่มสร้างบาร์โค้ดโดยไม่มีข้อจำกัดการประเมินผล
@@ -184,8 +180,3 @@ license_stream.close()
 - [วิธีใช้ใบอนุญาตใน Aspose.BarCode สำหรับ Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [วิธีพิมพ์เวอร์ชันของไลบรารีใน Python ด้วย Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

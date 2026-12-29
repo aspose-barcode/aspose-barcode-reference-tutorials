@@ -44,10 +44,6 @@ title: كيفية إنشاء رمز شريطي PDF417 بتصميم مخصص في
 url: /ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 بتخطيط مخصص في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود pdf417** لنظام التذاكر أو بطاقة الجرد أو مسح تطبيق الجوال، فإن هذا الدليل يوضح العملية بالكامل. ستتعرف على كيفية توليد PDF417 بسرعة وكيفية تخصيص إعدادات PDF417 مثل الأعمدة والصفوف، بحيث يتناسب الباركود مع قيود التصميم الخاصة بك.
@@ -249,8 +245,3 @@ Pdf417Helper.CreatePdf417(
 - [كيفية توليد باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [كيفية توليد باركود وتخصيص باركود PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [كيفية إنشاء باركود PDF417 وتصدير PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

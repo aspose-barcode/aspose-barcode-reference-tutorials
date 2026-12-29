@@ -10,10 +10,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man justerar streckkodshöjd för en One-Dimensional Databar
 
 I den automatiserade märkningens värld kan **hur man justerar streckkod**-dimensioner göra skillnaden mellan en lyckad skanning och en misslyckad. Med Aspose.BarCode för .NET får du pixelperfekt kontroll över varje element, inklusive stapelhöjden. Denna handledning guidar dig genom de exakta stegen för att ändra streckkodshöjden (i pixlar) för en One‑Dimensional Databar, så att du kan anpassa resultatet efter ditt förpacknings‑, utskrifts‑ eller UI‑behov. Låt oss börja!
@@ -127,10 +123,3 @@ Känn dig fri att experimentera med olika höjder, kombinera dem med andra strec
 **Senast uppdaterad:** 2026-02-28  
 **Testad med:** Aspose.BarCode 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

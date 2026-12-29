@@ -67,10 +67,6 @@ title: Hur man sparar streckkod och genererar PDF417 med Aspose i C#
 url: /sv/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkod och genererar PDF417 med Aspose i C#
 
 Att spara streckkod med Aspose.BarCode i C# är ett vanligt behov när du behöver bädda in data i en bildfil. Denna guide går igenom hela processen för att generera en PDF417‑streckkod med makro‑metadata och spara resultatet som en PNG‑bild. I slutet kommer du att veta **hur man genererar PDF417**, **hur man ställer in PDF417**‑alternativ, och, viktigast av allt, **hur man sparar streckkod**‑filer programatiskt.
@@ -190,8 +186,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417‑streckkod med Aspose – komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hur man genererar PDF417‑streckkodbild i C# med Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hur man genererar streckkod i C# med Aspose.BarCode och lägger till metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีตั้งค่าคอลัมน์และแถว�
 url: /th/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าคอลัมน์และแถวของบาร์โค้ดด้วย C# BarcodeGenerator
 
 หากคุณต้องการตั้งค่าคอลัมน์ของบาร์โค้ดในแอปพลิเคชัน C# บทแนะนำนี้จะแสดงขั้นตอนที่ต้องทำอย่างละเอียด คุณจะได้เห็นวิธีกำหนดทั้งคอลัมน์และแถวสำหรับบาร์โค้ด DataBar Expanded Stacked แล้วบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -185,8 +181,3 @@ class Program
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

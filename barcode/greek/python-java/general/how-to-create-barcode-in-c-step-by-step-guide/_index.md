@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα σε
 url: /el/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να δημιουργήσετε barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας παρουσιάζει μια σύντομη, έτοιμη για παραγωγή λύση. Θα μάθετε πώς να **δημιουργήσετε barcode C#** κώδικα, να ρυθμίσετε ένα **προσαρμοσμένο ύψος barcode**, και να **αλλάξετε το ύψος barcode** δυναμικά χωρίς να φύγετε από το IDE σας.
@@ -179,8 +175,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [Πώς να δημιουργήσετε εικόνα barcode σε C# με ρυθμιζόμενο ύψος](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Πώς να Αλλάξετε το Ύψος Barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Πώς να δημιουργήσετε barcode PDF417 σε C# με έναν barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

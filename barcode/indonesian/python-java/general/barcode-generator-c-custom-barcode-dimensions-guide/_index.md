@@ -52,10 +52,6 @@ title: Generator barcode C# – Panduan dimensi barcode khusus
 url: /id/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generator barcode c# – Panduan dimensi barcode khusus
 
 Pernah bertanya-tanya bagaimana cara membuat **barcode generator c#** menghasilkan ukuran yang tepat sesuai kebutuhan? Anda tidak sendirian. Baik Anda mencetak label produk di lantai pabrik maupun menghasilkan tag gaya QR untuk sistem inventaris, mendapatkan dimensi yang tepat sangat penting.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Buat Tinggi Barcode Kustom – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Penyesuaian Tinggi Barcode Databar Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [tutorial generator barcode c# – Kustomisasi Rasio Aspek Barcode Code 16K dengan Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

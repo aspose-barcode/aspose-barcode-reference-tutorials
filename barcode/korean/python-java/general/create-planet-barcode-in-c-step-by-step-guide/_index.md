@@ -35,10 +35,6 @@ title: C#로 플래닛 바코드 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Planet Barcode 생성 – 단계별 가이드
 
 Planet 바코드를 **생성**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 이 튜토리얼에서는 Aspose.Barcode 라이브러리를 사용하여 기본 및 사용자 지정 높이 옵션으로 **planet barcode를 생성하는 방법**을 정확히 보여드립니다.
@@ -211,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode for .NET를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

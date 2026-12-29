@@ -78,10 +78,6 @@ title: Aspose.BarCode를 사용하여 C#에서 바코드를 생성하고 메타�
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode를 사용하여 바코드 생성 및 메타데이터 추가 방법
 
 물류 또는 재고 시스템을 위해 **C#에서 바코드 생성**이 필요하다면, 이 가이드는 완전하고 프로덕션 수준의 솔루션을 보여줍니다. Macro PDF417 바코드를 생성하고, 풍부한 메타데이터를 첨부하며, 정확한 타임스탬프를 설정하는 방법을 Aspose.BarCode 라이브러리를 사용해 확인할 수 있습니다.
@@ -266,8 +262,3 @@ A: Aspose.BarCode does not expose arbitrary user fields for Macro PDF417. If you
 - [C#에서 바코드 생성 방법 – 완전한 Aspose.BarCode 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

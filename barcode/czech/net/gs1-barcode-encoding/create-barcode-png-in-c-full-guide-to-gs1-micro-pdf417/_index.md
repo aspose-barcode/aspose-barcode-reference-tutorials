@@ -63,10 +63,6 @@ title: Vytvořte PNG čárový kód v C# – kompletní průvodce GS1 Micro PDF4
 url: /cs/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření barcode PNG v C# – kompletní průvodce GS1 Micro PDF417
 
 Pokud potřebujete **create barcode PNG** v .NET aplikaci, tento průvodce vám přesně ukáže, jak na to. Naučíte se generovat PDF417 čárový kód v C# a seznámíte se s **barcode generator usage** vzory, které fungují v produkci.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Compact PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generovat čárový kód – Code 39 konfigurace s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

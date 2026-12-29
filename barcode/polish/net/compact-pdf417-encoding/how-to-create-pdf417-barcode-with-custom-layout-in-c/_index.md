@@ -47,10 +47,6 @@ title: Jak utworzyć kod kreskowy PDF417 z niestandardowym układem w C#
 url: /pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy PDF417 z niestandardowym układem w C#
 
 Jeśli potrzebujesz **create pdf417 barcode** dla systemu biletowego, etykiety inwentaryzacyjnej lub skanowania w aplikacji mobilnej, ten tutorial pokazuje kompletny proces. Zobaczysz, jak szybko wygenerować PDF417 oraz jak dostosować ustawienia PDF417, takie jak kolumny i wiersze, aby kod kreskowy pasował do Twoich ograniczeń projektowych.
@@ -251,8 +247,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wygenerować kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Jak wygenerować kod kreskowy i dostosować kod kreskowy PDF417 w C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Jak utworzyć kod kreskowy PDF417 i wyeksportować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Come generare un codice a barre in C# – creare un'immagine di codice a 
 url: /it/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre in C# – creare un'immagine di codice a barre c# con DataBar Expanded
 
 Generare un codice a barre in C# è una necessità frequente quando è necessario incorporare dati leggibili da macchine nelle proprie applicazioni. Questa guida mostra come creare un'immagine di codice a barre c# utilizzando la libreria Aspose.BarCode, disabilitare il componente composito 2‑D e salvare il risultato come file PNG.
@@ -234,8 +230,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare codici a barre DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

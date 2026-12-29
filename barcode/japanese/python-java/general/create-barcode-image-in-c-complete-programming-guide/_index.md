@@ -61,10 +61,6 @@ title: C#でバーコード画像を作成する – 完全プログラミング
 url: /ja/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード画像を作成 – 完全プログラミングガイド
 
 .NET アプリケーションで **バーコード画像を作成** する必要がある場合、このガイドでは Aspose.BarCode ライブラリを使用して **バーコードを生成する方法** を正確に示します。**バーコードの高さ（ピクセル）** の制御方法、画像の保存方法、コードを重複させずに **複数のバーコード** を作成する方法が分かります。
@@ -292,8 +288,3 @@ class Program
 - [バーコードのカスタム高さ作成 – 1 次元バーコード](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [C# でバーコード画像作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode バーコード画像作成 – 行と列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

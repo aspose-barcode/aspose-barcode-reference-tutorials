@@ -30,10 +30,6 @@ title: C#에서 PDF417 바코드 만드는 방법 – 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 pdf417 바코드 생성 방법 – 단계별 가이드
 
 .NET 애플리케이션에서 **pdf417 바코드 생성**이 필요하다면, 이 튜토리얼에서 정확한 방법을 보여드립니다. Aspose.BarCode 라이브러리를 사용하여 C#에서 pdf417 바코드 이미지를 생성하는 방법을 확인하고, 바로 사용할 수 있는 PNG 파일을 얻을 수 있습니다.
@@ -190,8 +186,3 @@ PNG를 생성한 뒤 PDF 라이브러리(예: iText7 또는 Aspose.PDF)로 로�
 - [C#에서 PDF417 바코드 메타데이터 생성 – 완전한 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [C#에서 PDF417 읽는 방법 – 완전한 바코드 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [C#에서 PDF417 바코드 생성 – 완전한 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

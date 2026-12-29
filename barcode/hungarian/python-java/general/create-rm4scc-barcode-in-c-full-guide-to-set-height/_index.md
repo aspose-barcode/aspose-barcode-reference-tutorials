@@ -32,10 +32,6 @@ title: RM4SCC vonalkód létrehozása C#‑ban – Teljes útmutató a magasság
 url: /hu/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RM4SCC vonalkód létrehozása C#-ban – Teljes útmutató a magasság beállításához
 
 Valaha is szükséged volt **RM4SCC vonalkód** létrehozására egy .NET alkalmazásban, de nem tudtad, hogyan szabályozd a méretét? Nem vagy egyedül. Akár egy levelezési rendszert, akár egy logisztikai irányítópultot építesz, a megfelelő vonalkódmagasság lehet a különbség egy működő és egy sikertelen beolvasás között.
@@ -250,8 +246,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan hozzunk létre csendes zónát az ITF-14 vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan hozzunk létre csendes zónát a Code 16K vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

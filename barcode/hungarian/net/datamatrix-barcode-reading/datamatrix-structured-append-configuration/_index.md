@@ -46,10 +46,6 @@ url: /hu/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix strukturált hozzáfűzés konfigurációja az Aspose.BarCode for .NET használatával
 
 Ha fejlesztő vagy, és **hogyan olvassuk a datamatrixot** használod strukturált hozzáfűzéssel .NET alkalmazásaidban, az Aspose.BarCode for .NET a megfelelő megoldás. Ebben a lépésről‑lépésre útmutatóban végigvezetünk a DataMatrix vonalkódok generálásán és dekódolásán, amelyek több szimbólumra vannak felosztva. A tutorial végére magabiztosan tudsz DataMatrix strukturált hozzáfűzési vonalkódokat létrehozni, konfigurálni és olvasni az Aspose.BarCode for .NET segítségével.
@@ -166,8 +162,3 @@ A5: Igen, az Aspose.BarCode for .NET számos vonalkód típust támogat, beleér
 - [DataMatrix olvasó programozás az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [DataMatrix vonalkódok generálása az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [DataMatrix makró konfiguráció mestersége az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

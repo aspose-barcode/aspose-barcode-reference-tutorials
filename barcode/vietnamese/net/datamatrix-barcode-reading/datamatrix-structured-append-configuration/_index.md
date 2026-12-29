@@ -45,10 +45,6 @@ url: /vi/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Structured Append cho DataMatrix với Aspose.BarCode cho .NET
 
 Nếu bạn là nhà phát triển đang tìm kiếm **cách đọc datamatrix** bằng structured append trong các ứng dụng .NET của mình, Aspose.BarCode cho .NET là giải pháp hàng đầu. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn cách tạo và giải mã các mã vạch DataMatrix được chia thành nhiều ký hiệu. Khi kết thúc tutorial này, bạn sẽ tự tin trong việc tạo, cấu hình và đọc các mã vạch DataMatrix structured append với Aspose.BarCode cho .NET.
@@ -158,9 +154,3 @@ A5: Có, Aspose.BarCode cho .NET hỗ trợ nhiều loại mã vạch, bao gồm
 - [Lập trình đọc DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Tạo mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Cấu hình Macro DataMatrix nâng cao với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

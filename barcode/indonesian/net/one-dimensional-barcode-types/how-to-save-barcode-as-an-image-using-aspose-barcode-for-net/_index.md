@@ -30,10 +30,6 @@ title: Cara menyimpan barcode sebagai gambar menggunakan Aspose.BarCode untuk .N
 url: /id/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan barcode sebagai gambar menggunakan Aspose.BarCode untuk .NET
 
 Jika Anda perlu mengetahui **cara menyimpan barcode** yang dihasilkan oleh Aspose.BarCode, panduan ini menyediakan solusi siap‑jalankan. Anda akan melihat cara **membuat barcode dengan Aspose**, mengonfigurasi opsi MacroPdf417, dan menulis hasilnya ke file PNG dalam beberapa baris C#.
@@ -171,8 +167,6 @@ Menjalankan potongan kode ini mencetak string asli dan bidang makro‑spesifik, 
 
 Berikut adalah program lengkap yang menggabungkan semua langkah. Salin ke proyek konsol baru dan jalankan.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -180,8 +174,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

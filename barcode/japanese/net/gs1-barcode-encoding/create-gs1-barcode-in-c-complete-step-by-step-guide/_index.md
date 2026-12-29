@@ -49,10 +49,6 @@ title: C#でGS1バーコードを作成する – 完全ステップバイステ
 url: /ja/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で GS1 バーコードを作成する – 完全ステップバイステップガイド
 
 C# で **GS1 バーコードを作成** したいけど、どうすればいいか分からずに悩んでいませんか？ あなた一人ではありません。倉庫のスキャンシステムを構築する場合でも、モバイルアプリに商品データを埋め込む場合でも、GS1 バーコードの作成をマスターすることは、.NET 開発者にとって重要なスキルです。
@@ -252,8 +248,3 @@ GS1 バーコード画像の作成に慣れたら、以下のテーマも検討�
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

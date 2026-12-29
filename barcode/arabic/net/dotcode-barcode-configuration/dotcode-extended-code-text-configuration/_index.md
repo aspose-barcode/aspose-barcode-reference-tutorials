@@ -48,10 +48,6 @@ url: /ar/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود مصفوفة 2d عبر Aspose.BarCode لـ .NET
 
 ## مقدمة
@@ -221,11 +217,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DotCode, codetext
 - [إنشاء باركود DotCode .NET (الوضع التلقائي) باستخدام Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [كيفية توليد باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء باركود Aztec باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

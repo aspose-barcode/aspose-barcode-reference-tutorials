@@ -37,10 +37,6 @@ title: Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode – krok 
 url: /cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode – krok za krokem
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** programově, tento tutoriál vám přesně ukáže, jak na to. Naučíte se **změnit velikost čárového kódu**, nastavit **šířku modulu čárového kódu** a **vytvořit poštovní čárový kód**, který splňuje poštovní standardy.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

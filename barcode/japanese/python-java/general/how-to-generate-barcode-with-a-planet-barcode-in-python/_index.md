@@ -57,10 +57,6 @@ title: PythonでPlanetバーコードを使用してバーコードを生成す�
 url: /ja/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPlanetバーコードを生成する方法
 
 Pythonで**バーコードの生成方法**を知りたい場合、このガイドではプロセス全体を順を追って説明します。また、**Planetバーコード**をカスタマイズ可能なサイズと空白バーで作成し、結果をPNG画像として保存する方法も示します。
@@ -234,8 +230,3 @@ PNG を保存した後、任意の無料バーコードスキャナーアプリ�
 - [PythonでPlanetバーコードPNGを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [PythonでPlanetフォーマットを使用してテキスト付きバーコードを作成する方法](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [塗りつぶしバーと空白バーを持つPlanetバーコードの作成方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

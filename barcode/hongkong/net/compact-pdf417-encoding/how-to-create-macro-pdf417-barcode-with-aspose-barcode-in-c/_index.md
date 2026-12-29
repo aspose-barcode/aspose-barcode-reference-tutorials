@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 建立宏式 PDF417 條碼
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 建立 macro PDF417 條碼
 
 如果您需要在 .NET 應用程式中 **建立 macro PDF417 條碼**，本教學將示範完整步驟。您將看到如何設定 macro 專屬的中繼資料、調整視覺設定，並將結果儲存為 PNG 檔案。
@@ -260,8 +256,3 @@ CCITT‑16 檢查碼（`MacroPdf417Checksum`）提供額外的錯誤檢測層級
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

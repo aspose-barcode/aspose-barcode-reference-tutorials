@@ -34,10 +34,6 @@ title: Crea immagine di codice a barre postale e genera codice a barre planetari
 url: /it/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea immagine di codice a barre postale e genera codice a barre planet
 
 Crea un'immagine di codice a barre postale in C# utilizzando la libreria Aspose.BarCode. Se hai bisogno di generare codici a barre planet o RM4SCC per applicazioni di spedizione, questo tutorial fornisce una soluzione completa, pronta all'uso.
@@ -167,8 +163,6 @@ Se qualche immagine appare distorta, controlla quanto segue:
 
 Copia il codice qui sotto in un nuovo progetto console C#. Compila con .NET 6.0 e produce automaticamente tutte e quattro le immagini dei codici a barre.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -176,8 +170,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

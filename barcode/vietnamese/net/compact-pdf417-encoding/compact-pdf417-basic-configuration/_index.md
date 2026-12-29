@@ -57,10 +57,6 @@ url: /vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch – Compact PDF417 với Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -192,15 +188,8 @@ Bạn đã học được **cách tạo mã vạch** bằng Aspose.BarCode cho .
 **Kiểm thử với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Hướng dẫn và ví dụ toàn diện về Aspose.BarCode cho .NET](/barcode/net/)
 - [Mã hoá Văn bản Aztec Code với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

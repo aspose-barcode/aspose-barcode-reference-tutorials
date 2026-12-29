@@ -36,10 +36,6 @@ title: Hogyan állítsuk be a vonalkód tulajdonságait a C# vonalkódgenerátor
 url: /hu/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód tulajdonságait a C# Barcode Generator segítségével
 
 A vonalkód tulajdonságainak beállítása akkor lényeges, amikor pontosan szeretnénk szabályozni a vonalkód vizuális stílusát. Ez az útmutató megmutatja, hogyan generáljunk Planet vonalkódot, állítsuk be a modul szélességét, és mentsük el a vonalkód képet a C# Barcode Generator használatával.
@@ -180,8 +176,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator Tutorial: How to Generate PDF417 Barcode in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

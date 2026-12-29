@@ -53,10 +53,6 @@ url: /el/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άθροισμα ελέγχου και επικύρωση
 
 Σε σύγχρονες εφαρμογές Java, η **δημιουργία ενός κωδικού γραμμής codabar** ενώ εξασφαλίζεται ότι το άθροισμα ελέγχου είναι έγκυρο είναι απαραίτητη για την ακεραιότητα των δεδομένων και την αξιόπιστη σάρωση. Αυτό το μάθημα, υποστηριζόμενο από το Aspose.BarCode για Java, σας δείχνει πώς να δημιουργήσετε έναν κωδικό γραμμής Codabar, να εμφανίσετε το άθροισμα ελέγχου του και να επικυρώσετε το αποτέλεσμα ώστε το λογισμικό σας να παραμένει ισχυρό, ασφαλές και έτοιμο για παραγωγή.
@@ -139,27 +135,14 @@ A: Οποιοδήποτε IDE που υποστηρίζει Java 8 ή μετα
 **Δοκιμάστηκε με:** Aspose.BarCode for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-
-
 ## Σχετικά μαθήματα
 
 [How to create Codabar barcode image with checksum in Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
 [How to create barcode with checksum in Java](/barcode/java/checksum-and-validation/always-showing-checksum/)  
 [Generate Barcode Java – Comprehensive Aspose.BarCode Tutorials](/barcode/java/)
 
-
-
-
-
 ```java
 BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#");
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

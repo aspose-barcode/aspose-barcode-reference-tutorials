@@ -14,10 +14,6 @@ url: /hi/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कोड128 बारकोड को खाली बार के साथ जावा में बनाना
 
 ## परिचय
@@ -142,10 +138,3 @@ generator.save(dataDir + "barcodeWithEmptyBars.png", BarCodeImageFormat.PNG);
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

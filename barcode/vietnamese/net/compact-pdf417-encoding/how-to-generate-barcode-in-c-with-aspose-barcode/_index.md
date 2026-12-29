@@ -30,10 +30,6 @@ title: Cách tạo mã vạch trong C# với Aspose.BarCode
 url: /vi/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch trong C# với Aspose.BarCode
 
 Nếu bạn cần biết **cách tạo mã vạch** trong một dự án .NET, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng thư viện Aspose.BarCode. Bạn cũng sẽ học cách **đặt kích thước mã vạch** để hình ảnh phù hợp với giao diện người dùng hoặc yêu cầu in ấn của bạn.
@@ -157,8 +153,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Cách tạo mã vạch trong C# – Hướng dẫn đầy đủ Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

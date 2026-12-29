@@ -76,10 +76,6 @@ url: /nl/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak productlabelbarcode met ITF-14 rand in .NET
 
 In deze tutorial leer je hoe je **productlabelbarcode maken** door de rand van een ITF‑14 barcode aan te passen met Aspose.BarCode voor .NET. We lopen door het instellen van het randtype, het aanpassen van de dikte, en het opslaan van het resultaat als een hoogwaardige PNG-afbeelding—perfect voor productlabels, verzendetiketten, of elke voorraadbeheersworkflow.
@@ -210,10 +206,3 @@ Voor meer details, bekijk de officiële documentatie [Aspose.BarCode for .NET 
 - [Hoe ITF-14 Barcode .NET maken – Uitgebreide Aspose.BarCode Tutorials](/barcode/net/)
 - [Hoe Barcode Quiet Zone voor ITF-14 maken met Aspose.BarCode voor .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Genereer PNG Barcode met Aspose.BarCode voor .NET: Eén-dimensionale gevulde balken](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: كيفية عرض المعلومات من مكتبة الباركود ف�
 url: /ar/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض المعلومات من مكتبة الباركود في بايثون
 
 إذا كنت بحاجة إلى **how to display info** من مكتبة الباركود، فإن هذا الدليل يوضح لك بالضبط كيفية استرجاع وطباعة اسم المنتج، أرقام الإصدارات، نسخة التجميع، وتاريخ الإصدار. الحل يعمل مع حزمة `barcode` القياسية ويتطلب فقط بضع أسطر من الشيفرة، بحيث يمكنك إضافته إلى أي سكريبت فورًا.
@@ -250,8 +246,3 @@ print("Python:", sys.version.split()[0])
 - [عرض اسم المنتج باستخدام مكتبة الباركود في بايثون – دليل خطوة بخطوة](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية إنشاء باركود في C# – دليل Aspose.Barcode الكامل](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

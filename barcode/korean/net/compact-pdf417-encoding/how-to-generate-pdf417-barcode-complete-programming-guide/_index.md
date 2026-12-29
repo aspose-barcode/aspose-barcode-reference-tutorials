@@ -30,10 +30,6 @@ title: PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 바코드 생성 방법 – 완전 프로그래밍 가이드
 
 Ever wondered **how to generate PDF417** barcodes that correctly handle Unicode characters? You're not alone. In many inventory, ticketing, or document‑tracking systems you’ll need a Macro PDF417 barcode that respects **barcode UTF8 encoding**, otherwise special characters turn into gibberish.
@@ -197,8 +193,3 @@ dotnet run
 - [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
 - [바코드 만들기 – Aspose.BarCode와 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix 바코드 (ECC 200) 생성 방법 – Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

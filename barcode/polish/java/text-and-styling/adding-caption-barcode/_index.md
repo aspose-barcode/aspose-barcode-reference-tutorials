@@ -15,10 +15,6 @@ url: /pl/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać podpis do kodu kreskowego w Javie przy użyciu Aspose.Barcode Java
 
 ## Wprowadzenie
@@ -140,10 +136,3 @@ Forum społeczności Aspose.BarCode to doskonałe miejsce wsparcia i dyskusji. O
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

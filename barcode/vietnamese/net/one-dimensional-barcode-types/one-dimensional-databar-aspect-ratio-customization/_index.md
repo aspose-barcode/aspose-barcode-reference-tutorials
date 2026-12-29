@@ -10,10 +10,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh tỷ lệ khung hình databar stacked omnidirectional trong .NET
 
 Trong thế giới mã vạch, độ chính xác và khả năng tùy chỉnh là chìa khóa để đạt được kết quả mong muốn. Trong hướng dẫn này, bạn sẽ học cách **tùy chỉnh tỷ lệ khung hình databar stacked omnidirectional** bằng cách sử dụng Aspose.BarCode cho .NET. Chúng tôi sẽ chia quá trình thành các bước nhỏ, giải thích lý do mỗi cài đặt quan trọng, và chỉ cho bạn cách tạo ra các hình ảnh cuối cùng. Vậy, hãy bắt đầu!
@@ -141,10 +137,3 @@ Bạn đã nắm vững cách **tùy chỉnh tỷ lệ khung hình databar stack
 **Cập nhật lần cuối:** 2026-02-25  
 **Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

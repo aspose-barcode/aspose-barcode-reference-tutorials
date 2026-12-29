@@ -34,10 +34,6 @@ title: Crear código de barras postal con ancho y altura personalizados en C#
 url: /es/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras postal con ancho y altura personalizados en C#
 
 Si necesitas **crear códigos de barras postales** en C#, esta guía te muestra cómo generar códigos de barras Planet y RM4SCC con dimensiones exactas. Al final de las dos primeras frases sabrás las llamadas exactas a la API para **establecer el ancho** y **cambiar la altura del código de barras**, de modo que puedas producir códigos escaneables que cumplan con las especificaciones de los servicios postales.
@@ -201,8 +197,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear imagen de código de barras postal en C# – Guía completa paso a paso](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Crear código de barras postal en C# – Ejemplo completo del generador](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Ejemplo de generador de códigos de barras en C# – establecer ancho y altura](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

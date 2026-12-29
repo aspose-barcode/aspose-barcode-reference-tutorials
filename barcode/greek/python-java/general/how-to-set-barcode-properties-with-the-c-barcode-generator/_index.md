@@ -36,10 +36,6 @@ title: Πώς να ορίσετε τις ιδιότητες του barcode με 
 url: /el/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τις ιδιότητες του barcode με το C# Barcode Generator
 
 Η ρύθμιση των ιδιοτήτων του barcode είναι ουσιώδης όταν χρειάζεστε ακριβή έλεγχο του οπτικού στυλ ενός barcode. Αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε ένα Planet barcode, να προσαρμόσετε το πλάτος του μονάδας του barcode και να αποθηκεύσετε την εικόνα του barcode χρησιμοποιώντας το C# Barcode Generator.
@@ -178,8 +174,3 @@ class Program
 - [Πώς να Αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator Tutorial: Πώς να Δημιουργήσετε PDF417 Barcode σε C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Πώς να Ορίσετε Επίπεδο Σφάλματος σε PDF417 Barcode – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

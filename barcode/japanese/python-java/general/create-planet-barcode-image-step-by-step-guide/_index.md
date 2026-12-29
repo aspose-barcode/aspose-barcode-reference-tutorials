@@ -75,10 +75,6 @@ title: 惑星バーコード画像の作成 – ステップバイステップ�
 url: /ja/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet バーコード画像の作成 – 完全 C# チュートリアル
 
 メールシステムや物流アプリで **planet バーコードを生成する方法** を考えたことはありませんか？ あなただけが頭を抱えているわけではありません。このチュートリアルでは、`BarcodeGenerator` クラスの基本から X‑dimension の調整、塗りつぶしバーから空白バーへの切り替えまで、 **planet バーコード画像** を作成するために必要なすべてを解説します。
@@ -303,8 +299,3 @@ namespace PlanetBarcodeDemo
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

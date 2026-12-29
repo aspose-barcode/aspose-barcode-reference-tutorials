@@ -9,10 +9,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkodbild – Endimensionell Code 93 med Aspose.BarCode
 
 ## Introduktion
@@ -129,10 +125,3 @@ A: Du kan hitta ett community‑forum för support och diskussioner på [Aspose.
 **Senast uppdaterad:** 2026-02-25  
 **Testat med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

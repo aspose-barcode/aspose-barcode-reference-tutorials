@@ -54,10 +54,6 @@ title: Δημιουργία Barcode PDF417 σε C# – Πλήρης Οδηγός
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF417 Barcode σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **create PDF417 barcode** σε ένα έργο .NET χωρίς να ψάχνετε σε ατελείωτες συζητήσεις φόρουμ; Δεν είστε ο μόνος. Είτε δημιουργείτε σύστημα έκδοσης εισιτηρίων, εκτυπωτή boarding‑pass ή ασφαλή κάρτα ταυτότητας, ένα PDF417 barcode μπορεί να συμπιέσει πολλά δεδομένα σε μια συμπαγή, αναγνώσιμη εικόνα.
@@ -222,8 +218,3 @@ namespace Pdf417Demo
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να χρησιμοποιήσετε Aspose.BarCode για δημιουργία Compact PDF417 barcode](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

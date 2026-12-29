@@ -47,10 +47,6 @@ title: C# में Aspose.BarCode के साथ पोस्टल बार
 url: /hi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ पोस्टल बारकोड कैसे जेनरेट करें
 
 यदि आपको मेलिंग एप्लिकेशन के लिए **पोस्टल बारकोड जेनरेट** करने की आवश्यकता है, तो यह गाइड आपको Aspose.BarCode लाइब्रेरी का उपयोग करके बारकोड कैसे जेनरेट करें, यह बिल्कुल दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक Planet बारकोड (ऊँचाई स्वतः गणना) और एक RM4SCC बारकोड को स्पष्ट बार ऊँचाई के साथ बनाता है।
@@ -205,8 +201,3 @@ class Program
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

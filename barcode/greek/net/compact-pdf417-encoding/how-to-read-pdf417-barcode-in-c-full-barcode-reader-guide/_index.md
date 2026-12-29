@@ -56,10 +56,6 @@ title: Πώς να διαβάσετε τον κωδικό PDF417 σε C# – π�
 url: /el/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε το barcode PDF417 σε C# – πλήρης οδηγός ανάγνωσης barcode
 
 Αν χρειάζεστε **πώς να διαβάσετε το barcode PDF417** σε μια εφαρμογή .NET, αυτός ο οδηγός σας παρουσιάζει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **διαβάσετε barcode από εικόνα C#** χρησιμοποιώντας μια δημοφιλής βιβλιοθήκη barcode και να λάβετε κάθε χαρακτηριστικό Macro PDF417 χωρίς επιπλέον εργαλεία.
@@ -247,8 +243,3 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 - [Πώς να διαβάσετε PDF417 σε C# – πλήρης οδηγός ανάγνωσης barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Πώς να αποκωδικοποιήσετε PDF417 σε C# με παράδειγμα αναγνώστη barcode](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

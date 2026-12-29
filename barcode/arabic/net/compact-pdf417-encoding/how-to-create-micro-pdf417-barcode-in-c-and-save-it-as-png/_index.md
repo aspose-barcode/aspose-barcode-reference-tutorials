@@ -34,10 +34,6 @@ title: كيفية إنشاء باركود micro PDF417 في C# وحفظه كمل
 url: /ar/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود micro pdf417 في C# وحفظه كملف PNG
 
 إذا كنت بحاجة إلى **إنشاء باركود micro pdf417** لملصق أو تذكرة أو مسح عبر الهاتف المحمول، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في C#. ستتعلم أيضًا **كيفية إنشاء ملفات باركود png** التي يمكن تضمينها في صفحات الويب أو طباعتها مباشرةً من تطبيقك.
@@ -211,8 +207,3 @@ class Program
 - [إنشاء باركود PNG في C# – دليل كامل لـ GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [كيفية إنشاء باركود micro pdf417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

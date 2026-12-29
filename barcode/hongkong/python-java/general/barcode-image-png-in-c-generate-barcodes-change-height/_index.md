@@ -33,10 +33,6 @@ title: C# 產生條碼 PNG 圖像，變更高度
 url: /zh-hant/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的條碼 PNG 圖像 – 產生條碼，變更高度
 
 如果您需要在 C# 中的 **barcode image PNG**，本指南將帶您完成完整的流程。您將學習如何產生郵政條碼、建立 Planet 條碼，並在不離開 IDE 的情況下變更條碼高度。
@@ -168,7 +164,6 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南密切相關的主題，進一步延伸所示技巧。每個資源皆提供完整可執行的程式碼範例，並以步驟說明協助您精通其他 API 功能，或在自己的專案中探索替代實作方式。
@@ -176,8 +171,3 @@ class Program
 - [建立條碼自訂高度 – 一維條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

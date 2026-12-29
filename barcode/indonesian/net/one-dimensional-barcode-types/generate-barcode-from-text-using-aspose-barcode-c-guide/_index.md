@@ -58,10 +58,6 @@ title: Buat kode batang dari teks menggunakan Aspose.BarCode – Panduan C#
 url: /id/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan barcode dari teks menggunakan Aspose.BarCode – Panduan C#
 
 Menghasilkan barcode dari teks menggunakan Aspose.BarCode ternyata sangat mudah. Pada tutorial ini kita akan membahas **cara menghasilkan barcode**, menyesuaikan tata letak kolom, dan akhirnya **menyimpan gambar barcode** sebagai file PNG. Baik Anda sedang membangun sistem tiket, printer label gudang, atau sekadar bereksperimen dengan kode bergaya QR, langkah‑langkah di bawah ini akan membawa Anda ke sana dengan cepat.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

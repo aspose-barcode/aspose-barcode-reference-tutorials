@@ -58,10 +58,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मुख्य DataMatrix एन्कोडिंग मोड (C40) Aspose.BarCode for .NET
 
 ## परिचय
@@ -175,14 +171,8 @@ A: आप [Aspose फ़ोरम](https://forum.aspose.com/c/barcode/13) पर
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.BarCode for .NET के साथ बाइट्स में DataMatrix एन्कोडिंग](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Aspose.BarCode for .NET के साथ ASCII में मुख्य DataMatrix एन्कोडिंग](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

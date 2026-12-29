@@ -71,10 +71,6 @@ url: /vi/java/barcode-rendering-techniques/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã QR java và các mã vạch khác với Aspose.BarCode
 
 Trong hướng dẫn này, bạn sẽ học cách **generate QR code java** và nhiều hình ảnh mã vạch khác bằng cách sử dụng Aspose.BarCode, một thư viện thuần Java hỗ trợ hơn 50 ký hiệu. Cho dù bạn cần vẽ trực tiếp lên canvas, lưu file PNG/JPEG, in trực tiếp từ Java, hoặc truyền luồng hình ảnh từ servlet, tutorial này bao phủ mọi kỹ thuật render chính và giải thích tại sao thư viện này là lựa chọn hàng đầu cho các dự án quản lý tồn kho, bán vé và lập hoá đơn.
@@ -188,10 +184,3 @@ A: Thư viện hoạt động với Java 8 đến Java 17.
 - [Aspose Barcode Java: Tạo Đối tượng Đồ họa Mã Vạch](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)
 - [Cách Tạo Ảnh Mã Vạch Java – Thêm Viền với Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
 - [Generate Barcode Java – Đặt Độ Phân Giải Ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية إنشاء صورة باركود باستخدام C# ومول�
 url: /ar/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود باستخدام C# ومولد الباركود
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، فإن هذا الدليل يوضح لك ذلك خطوة بخطوة. سترى مثالًا كاملاً وقابلًا للتنفيذ يستخدم مكتبة Barcode Generator C# لتوليد باركود DataBar مكدس متعدد الاتجاهات، وتحديد حجم البكسل، وتغيير نسبة العرض إلى الارتفاع.
@@ -184,8 +180,3 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 - [كيفية إنشاء صورة باركود وضبط نسبة العرض إلى الارتفاع في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur ukuran barcode khusus java dengan Aspose.BarCode
 
 ## Pendahuluan
@@ -211,11 +207,3 @@ Dengan mengikuti tujuh langkah sederhana ini Anda dapat mengontrol lebar dan tin
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to Generate Barcode in Java: Creating and Setting Size for Whole Picture](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create small barcode labels in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

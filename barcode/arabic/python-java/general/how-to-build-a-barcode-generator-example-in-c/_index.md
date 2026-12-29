@@ -33,10 +33,6 @@ title: كيفية بناء مثال مولد باركود بلغة C#
 url: /ar/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود في C# – دليل برمجة كامل
 
 إذا كنت تحتاج إلى **مثال مولد باركود** لمشروع .NET، يوضح لك هذا الدليل بالضبط كيفية إنشاء وتكوين وحفظ باركود DataBar Omni‑Directional باستخدام C#. ستتعلم كيفية تغيير الارتفاع، ضبط أبعاد الباركود، وإنتاج صورة PNG عالية الجودة—كل ذلك في تطبيق وحدة تحكم واحد يمكن تشغيله.
@@ -268,8 +264,3 @@ namespace BarcodeDemo
 - [مثال مولد باركود – إنشاء صورة DataBar في C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

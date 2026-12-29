@@ -34,10 +34,6 @@ title: إنشاء صورة باركود PNG باستخدام PDF417 في C# – 
 url: /ar/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود PNG باستخدام PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء باركود PNG** من كود C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سنستعرض عملية إنشاء باركود PDF417، وتغيير الصفوف، وتكوين جميع المعلمات الرئيسية قبل حفظ النتيجة كصورة PNG.
@@ -228,8 +224,3 @@ generator.Save("barcode.jpg", BarCodeImageFormat.Jpeg);
 - [كيفية إنشاء باركود PDF417 وتصدير PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [كيفية إنشاء باركود PNG بنسبة أبعاد مخصصة في C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

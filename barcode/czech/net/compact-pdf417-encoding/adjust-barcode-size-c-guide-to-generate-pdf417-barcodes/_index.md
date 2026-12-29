@@ -37,10 +37,6 @@ title: Upravit velikost čárového kódu – C# průvodce generováním PDF417 
 url: /cs/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # upravit velikost čárového kódu – Kompletní C# tutoriál pro generování PDF417 čárových kódů
 
 Už jste někdy zkusili **upravit velikost čárového kódu** a skončili s rozmazanými nebo nečitelními obrázky? Nejste v tom sami. V mnoha projektech—ať už jde o systém vstupenek, tiskárnu štítků ve skladu nebo mobilní aplikaci—získání správných rozměrů pro PDF417 čárový kód může rozhodnout o úspěchu uživatelského zážitku.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak generovat čárový kód – Konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

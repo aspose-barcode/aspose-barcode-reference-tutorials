@@ -14,10 +14,6 @@ url: /vi/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã vạch Code128 với Các Thanh Trống trong Java
 
 ## Giới thiệu
@@ -144,10 +140,3 @@ A: Có – khởi tạo một `BarcodeGenerator` mới trong vòng lặp của b
 **Cập nhật lần cuối:** 2026-04-12  
 **Đã kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /pt/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Colorir Imagens de Código de Barras em Java com Aspose.BarCode
 
 ## Introdução
@@ -166,10 +162,3 @@ Seguindo os passos acima, você agora tem uma base sólida para **como colorir c
 **Última atualização:** 2026-04-12  
 **Testado com:** Aspose.BarCode 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

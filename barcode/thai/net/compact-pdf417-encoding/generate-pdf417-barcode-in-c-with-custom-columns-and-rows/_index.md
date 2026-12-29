@@ -47,10 +47,6 @@ title: สร้างบาร์โค้ด pdf417 ใน C# ด้วยค�
 url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด pdf417 ใน C# – คู่มือการเขียนโปรแกรมแบบสมบูรณ์
 
 หากคุณต้องการ **generate pdf417 barcode** ในแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงวิธีทำด้วยไม่กี่บรรทัดของโค้ด คุณจะได้เห็นตัวอย่างเชิงปฏิบัติที่กำหนดจำนวนคอลัมน์และแถว แล้วบันทึกผลลัพธ์เป็นไฟล์ภาพ PNG วิธีเดียวกันนี้ใช้ได้กับข้อความใด ๆ ที่คุณต้องการเข้ารหัส ดังนั้นคุณสามารถปรับใช้กับใบแจ้งหนี้, ตั๋ว, หรือบัตรประจำตัวได้
@@ -219,8 +215,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [วิธีการ generate PDF417 barcode ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [วิธีการ Save Barcode ใน C# – สร้าง PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [วิธีการ Generate PDF417 Barcode – คู่มือการเขียนโปรแกรมแบบสมบูรณ์](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

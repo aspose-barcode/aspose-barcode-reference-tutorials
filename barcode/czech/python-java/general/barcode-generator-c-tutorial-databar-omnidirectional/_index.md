@@ -36,10 +36,6 @@ title: 'Generátor čárových kódů C#: DataBar omnidirekcionální'
 url: /cs/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generátor čárových kódů C# – vytvoření DataBar Omnidirectional čárových kódů
 
 Pokud hledáte **barcode generator C# tutorial**, jste na správném místě. Tento průvodce vás provede vytvořením DataBar Omnidirectional čárového kódu, nastavením XDimension v pixelech a úpravou výšky čáry pro vytvoření PNG obrázků.
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

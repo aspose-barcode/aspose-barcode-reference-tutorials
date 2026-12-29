@@ -32,10 +32,6 @@ title: C#에서 바코드 설정 방법 – 완전한 Aspose.BarCode 가이드
 url: /ko/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 설정하기 – 완전한 Aspose.BarCode 가이드
 
 .NET 애플리케이션에서 **how to set barcode**가 필요하다면, 이 튜토리얼은 Aspose.BarCode를 사용한 정확한 단계들을 보여줍니다. 매크로 문자를 변경하고, 시각 매개변수를 조정하며, 디스크에 직접 저장할 수 있는 **create barcode image C#** 파일을 만드는 방법을 확인할 수 있습니다.
@@ -154,8 +150,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [Aspose.BarCode for .NET를 사용하여 Code 16K용 바코드 조용 영역 만들기](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET를 사용하여 dotcode 확장 코드텍스트 만들기](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

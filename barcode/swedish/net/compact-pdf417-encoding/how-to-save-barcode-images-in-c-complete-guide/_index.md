@@ -55,10 +55,6 @@ title: Hur man sparar streckkodsbilder i C# – komplett guide
 url: /sv/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkodsbilder i C# – komplett guide
 
 Om du behöver **hur man sparar streckkod** bilder i en .NET-applikation, visar den här handledningen en färdig‑att‑köra lösning. Du kommer att lära dig hur du genererar PDF417‑streckkoder, tillämpar Code 128‑emulering och skriver de resulterande PNG‑filerna till disk.
@@ -226,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hur man genererar streckkod – Endimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

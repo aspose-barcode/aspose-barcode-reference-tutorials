@@ -56,10 +56,6 @@ title: C# में बारकोड छवियों को कैसे �
 url: /hi/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेज कैसे सेव करें – पूर्ण गाइड
 
 यदि आपको एक .NET एप्लिकेशन में **बारकोड इमेज कैसे सेव करें** की आवश्यकता है, तो यह ट्यूटोरियल एक तैयार‑से‑चलाने वाला समाधान दिखाता है। आप सीखेंगे कि PDF417 बारकोड कैसे जेनरेट करें, Code 128 इम्यूलेशन कैसे लागू करें, और परिणामी PNG फ़ाइलों को डिस्क पर कैसे लिखें।
@@ -229,8 +225,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

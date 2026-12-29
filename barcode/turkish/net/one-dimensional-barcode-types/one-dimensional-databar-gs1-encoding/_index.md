@@ -11,10 +11,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode ile Tek Boyutlu Databar GS1 Kodlaması Oluşturma
 
 Bu öğreticide, .NET için Aspose.BarCode kütüphanesini kullanarak GS1 standardına uygun **tek boyutlu databar** barkodları oluşturacaksınız. Katı GS1 doğrulaması mı yoksa daha esnek bir barkod mu ihtiyacınız var, kütüphaneyi kurmaktan kodlama istisnalarını ele almaya kadar her adımı birlikte inceleyeceğiz; böylece kendi uygulamalarınızda güvenilir barkodlar üretebileceksiniz.
@@ -130,10 +126,3 @@ Aspose web sitesindeki [satın alma sayfasını](https://purchase.aspose.com/buy
 **Son Güncelleme:** 2026-03-07  
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

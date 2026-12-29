@@ -65,10 +65,6 @@ title: C#でコンパクトなPDF417バーコードを作成するバーコー�
 url: /ja/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でコンパクトなPDF417バーコードを生成するバーコードジェネレータチュートリアルの作り方
 
 If you’re looking for a **barcode generator tutorial** that walks you through every line of code, you’ve come to the right place. This guide shows you how to **generate PDF417 barcode** images, **create compact barcode** files, and demonstrates the best practice for **c# generate pdf417** scenarios.
@@ -241,8 +237,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [カスタム寸法で C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [C# でコンパクト設定の PDF417 バーコードを生成する](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

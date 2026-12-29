@@ -64,10 +64,6 @@ url: /ru/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Позиционирование текста штрихкода Java – Настройка текста и стиля
 
 Добро пожаловать в наше подробное руководство по **position barcode text java** с использованием библиотеки Aspose.BarCode. Независимо от того, создаёте ли вы систему розничных касс, приложение для отслеживания склада или любое решение, печатающее штрихкоды, вы узнаете, как управлять точным расположением, цветом, шрифтом и подписью человекочитаемого текста, сопровождающего ваши символы штрихкода.
@@ -168,11 +164,3 @@ A: Бесплатная пробная лицензия подходит для 
 - [Создать Data Matrix штрихкод и установить расположение текста кода в Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Как установить цвет текста штрихкода в Java с Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Как добавить подпись к штрихкоду в Java с использованием Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak utworzyć mikro kod kreskowy PDF417 i przekonwertować go na PNG w C#
 url: /pl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć mikro PDF417 kod kreskowy i przekonwertować go na PNG w C#
 
 Jeśli potrzebujesz **utworzyć mikro PDF417 kod kreskowy** w aplikacji .NET, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, działający przykład, który generuje zarówno standardowy kod Micro PDF417, jak i wersję zgodną z GS1, a następnie **konwertuje kod kreskowy na PNG** do dalszego użycia, takiego jak drukowanie lub wyświetlanie w sieci.
@@ -189,8 +185,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć mikro pdf417 kod kreskowy w C# i zapisać go jako PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Utwórz PNG kodu kreskowego w C# – pełny przewodnik po GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Generuj Micro PDF417 kod kreskowy w C# – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

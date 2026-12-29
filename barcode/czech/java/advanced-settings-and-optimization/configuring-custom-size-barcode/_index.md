@@ -51,10 +51,6 @@ url: /cs/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit vlastní velikost čárového kódu v Javě s Aspose.BarCode
 
 ## Úvod
@@ -210,11 +206,3 @@ Dodržením těchto sedmi jednoduchých kroků můžete řídit přesnou šířk
 - [Vytvořit čárový kód s Aspose – nastavit rozměry X a Y v Javě](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Jak generovat čárový kód v Javě: vytvoření a nastavení velikosti celého obrázku](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Jak vytvořit malé štítky čárových kódů v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

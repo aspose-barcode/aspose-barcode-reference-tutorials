@@ -34,10 +34,6 @@ title: C# ile BarcodeGenerator kullanarak gezegen barkod görüntüleri nasıl o
 url: /tr/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile BarcodeGenerator Kullanarak Gezegen Barkod Görüntüleri Nasıl Oluşturulur
 
 Bir .NET uygulamasında **planet barkod** görüntüleri oluşturmanız gerekiyorsa, bu öğretici size tam adımları gösterir. Dolu ve boş bir Planet barkodu nasıl oluşturacağınızı, çubuk genişliğini nasıl ayarlayacağınızı ve sonuçları PNG dosyaları olarak nasıl dışa aktaracağınızı—hepsi Aspose.BarCode for .NET kütüphanesi ile öğreneceksiniz.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Planet Barkod Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – Planet barkod ve RM4SCC örneği oluşturma](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C#'ta Posta Barkodu Oluşturma – Planet Barkodlu Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

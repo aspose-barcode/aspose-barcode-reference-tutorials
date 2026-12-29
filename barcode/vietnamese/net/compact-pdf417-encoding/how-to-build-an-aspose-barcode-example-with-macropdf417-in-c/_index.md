@@ -34,10 +34,6 @@ title: Cách tạo ví dụ mã vạch Aspose với MacroPdf417 trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xây dựng ví dụ Aspose barcode với MacroPdf417 trong C#
 
 Nếu bạn cần một **aspose barcode example** tạo mã vạch MacroPdf417 và đọc siêu dữ liệu được nhúng, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh. Bạn sẽ thấy cách cấu hình trình tạo, nhúng thông tin ở mức tệp, lưu ảnh và sau đó giải mã cùng dữ liệu bằng `BarCodeReader`.
@@ -219,8 +215,3 @@ Những chủ đề tiếp theo này mở rộng tự nhiên **aspose barcode ex
 Bạn đã có một **aspose barcode example** hoàn chỉnh, tạo mã vạch MacroPdf417, nhúng siêu dữ liệu phong phú, lưu ảnh và đọc lại dữ liệu bằng `BarCodeReader`. Bằng cách làm theo các bước trên, bạn có thể điều chỉnh mã cho các ID tệp, dấu thời gian khác nhau, hoặc thậm chí các loại mã vạch khác mà Aspose hỗ trợ.
 
 Hãy thoải mái thử nghiệm thêm các trường siêu dữ liệu, thay đổi định dạng ảnh, hoặc tích hợp trình tạo vào ứng dụng lớn hơn. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

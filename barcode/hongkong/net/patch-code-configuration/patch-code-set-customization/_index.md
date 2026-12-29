@@ -8,10 +8,6 @@ url: /zh-hant/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立多個條碼 – Patch Code 集合自訂
 
 在本教學中，您將 **建立多個條碼**，使用 Aspose.BarCode for .NET，重點放在 Patch Code 系列。無論是建置文件管理系統或是需要為資產貼標籤，同時產生多張條碼影像都能節省時間並降低錯誤。我們將說明前置需求、匯入必要的命名空間，並示範一步一步的範例，讓您 **自訂 Patch 條碼** 的內容並 **將條碼 PNG** 檔案儲存至磁碟。
@@ -155,10 +151,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

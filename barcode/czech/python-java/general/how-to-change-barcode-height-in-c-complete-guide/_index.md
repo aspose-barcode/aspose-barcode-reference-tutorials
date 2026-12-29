@@ -50,10 +50,6 @@ title: Jak změnit výšku čárového kódu v C# – Kompletní průvodce
 url: /cs/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit výšku čárového kódu v C# – Kompletní průvodce
 
 Změna výšky čárového kódu v C# je častou překážkou, když potřebujete čárový kód, který zapadne na konkrétní štítek nebo balení. V tomto tutoriálu vás provedeme generováním čárového kódu, úpravou výšky čáry a uložením jako PNG obrázku – vše pomocí knihovny **barcode generator C#**.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak změnit okraj – Generování typu okraje ITF-14 čárového kódu](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

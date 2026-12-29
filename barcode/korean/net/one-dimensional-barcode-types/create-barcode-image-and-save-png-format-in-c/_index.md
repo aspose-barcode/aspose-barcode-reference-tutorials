@@ -32,10 +32,6 @@ title: C#에서 바코드 이미지를 생성하고 PNG 형식으로 저장
 url: /ko/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 생성 및 PNG 형식으로 저장하기
 
 .NET 애플리케이션에서 **바코드 이미지를 생성**해야 하는 경우, 이 가이드는 Aspose.BarCode를 사용하여 Macro PDF417 바코드를 생성하고 **PNG 형식으로 이미지 저장**하는 방법을 보여줍니다. 완전한 실행 가능한 예제와 각 설정에 대한 설명을 제공하므로 코드를 필요에 맞게 조정할 수 있습니다.
@@ -203,8 +199,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [Aspose.Barcode를 사용해 C#에서 바코드 이미지 생성하기](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Macro PDF417 옵션을 사용해 C#에서 PDF417 바코드 이미지 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [C#와 Aspose.BarCode를 이용해 이미지에서 바코드 읽기 – 단계별 가이드](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

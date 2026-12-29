@@ -53,10 +53,6 @@ title: Jak uložit čárový kód a nastavit rozměry pomocí generátoru Planet
 url: /cs/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód a nastavit rozměry pomocí generátoru Planet
 
 **How to save barcode** je běžný úkol, kdykoli programově generujete čárové kódy. V tomto tutoriálu se naučíte **jak nastavit rozměry** a **vytvořit obrázky Planet čárového kódu** pomocí Aspose.BarCode Python API a poté je uložit jako PNG soubory na disk.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Jak vytvořit PNG Planet čárového kódu v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: How to create micro PDF417 barcode and convert it to PNG in C#
 url: /net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create micro PDF417 barcode and convert it to PNG in C#
 
 If you need to **create micro PDF417 barcode** in a .NET application, this tutorial shows you exactly how. You’ll see a complete, runnable example that generates both a standard Micro PDF417 barcode and a GS1‑compliant version, then **convert barcode to PNG** for downstream use such as printing or web display.
@@ -183,17 +179,10 @@ You now know how to **create micro PDF417 barcode** in C# and **convert barcode 
 
 *Next steps*: explore other symbologies supported by Aspose.BarCode (e.g., QR, DataMatrix), experiment with different `XDimension` values for high‑resolution printing, or integrate the generated PNGs into a web API that serves barcodes on demand.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create micro pdf417 barcode in C# and save it as PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Generate Micro PDF417 Barcode in C# – Complete Guide](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

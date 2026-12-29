@@ -30,10 +30,6 @@ title: Posta Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca De
 url: /tr/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posta Barkod Görüntüleri Oluşturun – Barkod Yüksekliğini Kolayca Değiştirin
 
 Posta barkod görüntüleri **oluşturmanız** gerektiğinde ama çubuk yüksekliğini nasıl kontrol edeceğinizden emin olmadığınız oldu mu? Yalnız değilsiniz; birçok geliştirici Planet veya RM4SCC barkodlarıyla çalışırken bu sorunu yaşar. İyi haber şu ki, sadece birkaç özellik değişikliğiyle yüksekliği ayarlayabilirsiniz—karmaşık belgeler arasında kaybolmanıza gerek yok.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

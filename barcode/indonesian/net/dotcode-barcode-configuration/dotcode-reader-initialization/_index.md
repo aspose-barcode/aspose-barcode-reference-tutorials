@@ -66,10 +66,6 @@ url: /id/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan DotCode dengan Aspose.BarCode untuk .NET
 
 ## Pendahuluan
@@ -188,11 +184,3 @@ A5: Ya, Anda dapat mengunduh versi percobaan gratis di [halaman percobaan gratis
 - [Cara Menghasilkan Barcode DotCode – Panduan Konfigurasi](/barcode/net/dotcode-barcode-configuration/)
 - [Buat Barcode DotCode .NET (Mode Otomatis) dengan Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

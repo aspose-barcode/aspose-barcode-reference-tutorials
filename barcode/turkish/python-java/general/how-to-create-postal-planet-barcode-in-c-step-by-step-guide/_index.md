@@ -34,10 +34,6 @@ title: C#'ta postal planet barkodu nasıl oluşturulur – adım adım rehber
 url: /tr/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta posta gezegeni barkodu oluşturma – adım adım rehber
 
 Bir .NET uygulamasında **postal planet barkodu** görüntüleri oluşturmanız gerekiyorsa, bu öğretici hazır‑çalıştır çözümünü gösterir. Bir posta etiketi sistemi ya da adres doğrulama aracı oluşturuyor olun, Aspose.Barcode `BarcodeGenerator` sınıfı ile doldurulmuş‑çubuklar ve boş‑çubuklar varyantlarını nasıl üreteceğinizi tam olarak göreceksiniz.
@@ -176,8 +172,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Oluşturulur](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barkod üreteci C# – Planet barkodu ve RM4SCC örneği](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C#'ta Planet Barkodu Oluşturma – Tam Adım Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

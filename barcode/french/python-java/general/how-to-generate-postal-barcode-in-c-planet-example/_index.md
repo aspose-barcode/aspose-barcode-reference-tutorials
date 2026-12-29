@@ -52,10 +52,6 @@ title: Comment générer un code‑barres postal en C# – exemple de planète
 url: /fr/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres postal en C# – exemple Planet
 
 Si vous devez générer un code-barres postal en C#, ce guide vous accompagne à travers une solution complète. Vous verrez un exemple pratique de code-barres Planet qui encode une chaîne numérique, vous permet de définir la largeur du code-barres et enregistre à la fois les images de barres remplies et vides.
@@ -230,7 +226,6 @@ namespace PostalBarcodeDemo
 3. Localisez `PostalPlanetFilledBars.png` et `PostalPlanetEmptyBars.png` dans le dossier `bin/Debug/net6.0`.  
 4. Ouvrez chaque image ; vous devriez voir une série de barres verticales représentant la chaîne numérique
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -238,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un code-barres planet avec des barres remplies et vides](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Comment définir la largeur et générer un code-barres Planet en C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Créer un code-barres postal en C# – Exemple complet du générateur](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

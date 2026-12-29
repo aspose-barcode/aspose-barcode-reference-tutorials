@@ -12,10 +12,6 @@ url: /ja/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでバーコード画像に枠線を追加する方法
 
 ## はじめに
@@ -87,10 +83,3 @@ A: Aspose.BarCode は回転した静止画像を生成できますが、アニ�
 **最終更新日:** 2026-04-12  
 **テスト環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

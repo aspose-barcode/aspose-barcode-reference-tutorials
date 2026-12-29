@@ -45,10 +45,6 @@ title: Jak použít BarCodeReader v C# k načtení čárových kódů z obrázk�
 url: /cs/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat BarCodeReader v C# pro čtení čárových kódů z obrázků
 
 Pokud potřebujete **jak používat BarCodeReader** pro rychlé skenování čárových kódů, tento průvodce vám přesně ukáže, jak na to. Ať už vytváříte systém pokladny nebo automatizujete zpracování dokumentů, naučíte se číst čárové kódy z obrázků v C# projektech pomocí několika řádků kódu.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [c# tutorial čtečky čárových kódů – čtení Macro PDF417 kódů krok za krokem pomocí GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Jak použít generátor čárových kódů C# pro Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Čtení čárového kódu z obrázku C# – kompletní průvodce s Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

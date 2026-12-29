@@ -34,10 +34,6 @@ title: Jak vytvořit mikro PDF417 čárový kód v C# a vygenerovat obrázek č�
 url: /cs/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit mikro PDF417 čárový kód v C# a vygenerovat obrázek čárového kódu
 
 Pokud potřebujete **vytvořit mikro PDF417 čárový kód** v .NET aplikaci, tento návod vám přesně ukáže, jak to provést a jak **vytvořit obrázek čárového kódu v C#** soubory, které lze použít ve zprávách, štítcích nebo mobilních aplikacích. Uvidíte kompletní, připravený‑k‑spuštění příklad, pochopíte, proč má každé nastavení význam, a naučíte se přizpůsobit kód pro různé požadavky.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit mikro PDF417 čárový kód a převést jej na PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [Vytvořit PNG čárového kódu v C# – kompletní průvodce GS1 mikro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Jak vytvořit mikro PDF417 čárový kód v C# – krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

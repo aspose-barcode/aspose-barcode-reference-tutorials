@@ -49,10 +49,6 @@ title: C#'de Aspose.BarCode kullanarak barkodu doldurma – adım adım rehber
 url: /tr/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aspose.BarCode Kullanarak Barkod Nasıl Doldurulur
 
 Bir .NET uygulamasında **how to fill barcode**'a ihtiyacınız varsa, bu öğretici tam süreci gösterir. Katı çubuklu bir postal Planet barkodu oluşturacak, ardından aynı barkodun boş çubuklu bir versiyonunu tek bir kod satırı değişikliğiyle oluşturacaksınız.
@@ -205,7 +201,6 @@ Buradan, insan tarafından okunabilir metin ekleme, renkleri değiştirme veya b
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -213,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Boş planet barkodu oluşturma, C#'ta postal barkod üretme](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Dolu ve boş çubuklu planet barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Aspose.BarCode ile C#'ta postal barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

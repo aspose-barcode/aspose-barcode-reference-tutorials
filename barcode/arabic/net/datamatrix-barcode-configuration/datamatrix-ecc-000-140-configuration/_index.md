@@ -51,10 +51,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود داتامتركس aspose مع Aspose.BarCode
 
 في برامج سلاسل الإمداد الحديثة، غالبًا ما تحتاج إلى **إنشاء باركود داتامتركس aspose** بسرعة وبشكل موثوق. يوضح هذا الدليل كيفية إنشاء رمز DataMatrix ECC 000‑140 باستخدام Aspose.BarCode for .NET، وهي مكتبة تتولى التعامل مع الترميز، وتصحيح الأخطاء، وتوليد الصورة. بنهاية الدليل ستحصل على مقطع C# جاهز للاستخدام يمكن إدراجه في أي مشروع لإدارة المخزون على .NET.
@@ -169,11 +165,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, "Åsp
 - [كيفية توليد باركودات DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [إتقان ترميز DataMatrix في ASCII باستخدام Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

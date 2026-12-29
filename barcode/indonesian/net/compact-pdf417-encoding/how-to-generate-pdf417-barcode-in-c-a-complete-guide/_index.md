@@ -35,10 +35,6 @@ title: Cara menghasilkan barcode PDF417 di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode PDF417 di C# – panduan lengkap
 
 Jika Anda perlu **menghasilkan barcode PDF417** untuk tiket seluler, kartu identitas, atau label inventaris, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara menghasilkan gambar barcode, memperkecil ukurannya, dan mengatur dimensi barcode secara tepat dengan hanya beberapa baris kode C#.
@@ -217,17 +213,10 @@ Setiap ekstensi ini dibangun di atas konsep yang dibahas dalam panduan ini dan m
 
 Anda kini memiliki metode lengkap dan siap produksi untuk **menghasilkan barcode PDF417** di C#. Dengan mengonfigurasi dimensi modul, jumlah kolom, dan mode kompak Anda mengontrol **cara mengatur ukuran barcode** dan **cara memperkecil ukuran barcode**, sementara pemanggilan `Save` menunjukkan **cara menghasilkan gambar barcode** dalam format PNG. Bereksperimenlah dengan berbagai pengaturan, integrasikan kode ke dalam layanan Anda, dan nikmati pembuatan barcode yang handal tanpa alat eksternal.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

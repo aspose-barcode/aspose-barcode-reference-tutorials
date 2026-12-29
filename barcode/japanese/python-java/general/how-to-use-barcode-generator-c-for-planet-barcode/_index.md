@@ -32,10 +32,6 @@ title: Planetバーコード用C#バーコードジェネレーターの使い�
 url: /ja/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planetバーコード用のC#バーコードジェネレータの使い方
 
 Planetバーコードを生成できる **barcode generator C#** が必要な方へ。本ガイドでは、**バーコードの生成方法**、外観のカスタマイズ、そして **バーコード画像のエクスポート** を数行のコードで PNG ファイルとして保存する方法を完全に解説します。
@@ -188,8 +184,3 @@ PNG ファイルを開くと、設定通り空白のバーだけで構成され�
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

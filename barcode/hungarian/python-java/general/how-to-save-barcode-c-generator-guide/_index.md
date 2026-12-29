@@ -36,10 +36,6 @@ title: Hogyan mentse el a vonalkódot – C# generátor útmutató
 url: /hu/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot – Teljes C# útmutató
 
 Gondolkodott már azon, **hogyan mentse el a vonalkód** fájlokat közvetlenül a C# alkalmazásából? Nem csak Ön gondolkodik így – a fejlesztőknek folyamatosan szükségük van egy megbízható módra, hogy DataBar‑t generáljanak, majd exportálják a vonalkód képet számlákhoz, jegyekhez vagy termékcímkékhez. Ebben az útmutatóban egy tömör, vég‑től‑végig megoldást mutatunk be, amely a **BarcodeGenerator** osztályt használja, így néhány sor kóddal generálhat DataBar‑t, állíthatja a képarányt, és végül exportálhatja a vonalkód képet.
@@ -242,8 +238,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

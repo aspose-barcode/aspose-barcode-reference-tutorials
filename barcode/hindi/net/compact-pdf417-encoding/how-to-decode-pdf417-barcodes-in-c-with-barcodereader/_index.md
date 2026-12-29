@@ -59,10 +59,6 @@ title: C# में BarCodeReader के साथ PDF417 बारकोड क
 url: /hi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में BarCodeReader के साथ PDF417 बारकोड कैसे डिकोड करें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 को डिकोड करने का तरीका** चाहिए, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप **PDF417 को पढ़ने का तरीका** भी जानेंगे, जैसे MacroPdf417 फ़ाइल और सेगमेंट पहचानकर्ता, सब कुछ कुछ ही पंक्तियों के C# कोड से।
@@ -223,8 +219,3 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 - [C# में PDF417 पढ़ने का तरीका – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [C# में PDF417 पढ़ने का तरीका – पूर्ण बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [PDF417 बारकोड जेनरेट करने का तरीका – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

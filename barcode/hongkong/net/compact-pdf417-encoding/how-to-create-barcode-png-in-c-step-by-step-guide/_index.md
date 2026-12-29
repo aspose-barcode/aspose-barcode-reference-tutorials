@@ -53,10 +53,6 @@ title: 如何在 C# 中建立條碼 PNG – 逐步指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立條碼 PNG – 步驟指南
 
 如果您需要 **建立條碼 PNG** 檔案（透過 C# 程式碼），本教學只需幾行程式碼即可提供完整解決方案。您將會看到如何設定欄位、調整模組大小，並將緊湊的 PDF417 條碼儲存為 PNG 影像——全部以單一、易讀的範例示範。
@@ -277,8 +273,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

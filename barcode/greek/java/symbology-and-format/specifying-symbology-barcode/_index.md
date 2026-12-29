@@ -40,10 +40,6 @@ url: /el/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός Συμβολισμού για Barcode σε Java
 
 ## Εισαγωγή
@@ -158,15 +154,8 @@ generator.save(dataDir + "Code39Standard.jpg");
 **Δοκιμασμένο με:** Aspose.BarCode Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε Barcode σε Java: Δημιουργία ακριβούς εικόνας Barcode](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Δημιουργία Barcode Java - Ορισμός κειμένου κώδικα με Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

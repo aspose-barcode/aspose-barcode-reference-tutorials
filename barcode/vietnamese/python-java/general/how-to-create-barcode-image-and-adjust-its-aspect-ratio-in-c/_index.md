@@ -62,10 +62,6 @@ title: Cách tạo ảnh mã vạch và điều chỉnh tỷ lệ khung hình tr
 url: /vi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch** một cách lập trình, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy chính xác **cách điều chỉnh tỷ lệ khung hình** cho mã vạch DataBar stacked omni‑directional, một yêu cầu thường xuất hiện trong các ứng dụng bán lẻ và logistics.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch databar stacked trong C# với Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Cách Điều Chỉnh Kích Thước Mã Vạch – Tỷ Lệ Khung Hình Codablock F với Aspose.BarCode cho .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

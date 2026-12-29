@@ -64,10 +64,6 @@ title: Vytvoření metadat čárového kódu PDF417 v C# – Kompletní průvodc
 url: /cs/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření metadat čárového kódu PDF417 v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit metadata čárového kódu PDF417** v C#, ale nebyli jste si jisti, které vlastnosti nastavit? Nejste v tom sami — vývojáři často narazí na problém, když specifikace vyžaduje například ID souboru, počet segmentů nebo vlastní časová razítka.
@@ -288,10 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

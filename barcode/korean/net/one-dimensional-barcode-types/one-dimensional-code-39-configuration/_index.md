@@ -11,9 +11,7 @@ weight: 11
 
  preserve all.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # 일차원 Code 39 구성
 
@@ -125,10 +123,3 @@ A: `MemoryStream`에 저장한 뒤 바이트 배열을 직접 클라이언트에
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

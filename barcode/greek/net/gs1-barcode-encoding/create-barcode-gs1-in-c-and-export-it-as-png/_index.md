@@ -37,10 +37,6 @@ title: Δημιουργία γραμμωτού κώδικα GS1 σε C# και �
 url: /el/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode GS1 σε C# και εξαγωγή του ως PNG
 
 Αν χρειάζεστε **δημιουργήσετε barcode GS1** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε μια σύντομη λύση που δημιουργεί μια εικόνα barcode PNG και εξάγει την εικόνα barcode στο δίσκο, όλα με την κλάση Aspose.BarCode `BarcodeGenerator`.
@@ -191,8 +187,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 - [Δημιουργία εικόνων GS1 Barcode σε C# – Πώς να δημιουργήσετε Barcode C# γρήγορα](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Δημιουργία barcode PNG σε C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Δημιουργία εικόνας barcode σε C# – πλήρης οδηγός προγραμματισμού](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

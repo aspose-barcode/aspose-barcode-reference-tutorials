@@ -16,10 +16,6 @@ url: /hi/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जावा पढ़ें – बारकोड प्राप्त करें और पहचानें
 
 ## परिचय
@@ -149,10 +145,3 @@ A: आप मूल्यांकन के उद्देश्य से ए
 **अंतिम अद्यतन:** 2026-04-29  
 **के साथ परीक्षण किया:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

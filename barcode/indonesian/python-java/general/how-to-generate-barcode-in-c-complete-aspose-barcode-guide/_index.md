@@ -36,10 +36,6 @@ title: Cara Membuat Barcode di C# – Panduan Lengkap Aspose.BarCode
 url: /id/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode di C# – Panduan Lengkap Aspose.BarCode
 
 Pernah bertanya-tanya **bagaimana cara menghasilkan barcode** dalam aplikasi .NET tanpa berurusan dengan kode gambar tingkat‑rendah? Anda tidak sendirian. Dalam banyak proyek perusahaan kami perlu **membuat barcode dengan Aspose** untuk faktur, label pengiriman, atau pelacakan inventaris, dan perpustakaan ini membuatnya terasa sangat mudah.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menyesuaikan Barcode - Rasio Aspek Codablock F dengan Aspose.BarCode untuk .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

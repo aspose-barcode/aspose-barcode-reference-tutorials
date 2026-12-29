@@ -60,10 +60,6 @@ title: Hur man genererar en streckkod med en Planet‑streckkod i Python
 url: /sv/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod med en Planet‑streckkod i Python
 
 Om du behöver veta **how to generate barcode** i Python, guidar den här guiden dig genom hela processen. Vi visar också hur du **create planet barcode** med anpassningsbara dimensioner och tomma staplar, och sedan sparar resultatet som en PNG‑bild.
@@ -237,8 +233,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar Planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hur man skapar streckkod med text med Planet‑formatet i Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [Hur man skapar Planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

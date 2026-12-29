@@ -33,10 +33,6 @@ title: C# Barcode‑Reader‑Tutorial – Schritt für Schritt Macro‑PDF417‑
 url: /de/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# barcode reader tutorial – Macro PDF417 Barcodes Schritt für Schritt lesen
 
 Wenn Sie ein **c# barcode reader tutorial** benötigen, das tatsächlich Macro PDF417‑Symbole dekodiert, sind Sie hier richtig. Dieser Leitfaden führt Sie durch das Erstellen einer `BarCodeReader`‑Instanz, das Extrahieren jedes Macro PDF417‑Feldes und das Behandeln von Randfällen, denen Sie in realen Scan‑Projekten begegnen.
@@ -187,8 +183,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417 in C# liest – Komplettes Barcode‑Reader‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Wie man einen Macro PDF417 Barcode in C# mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Wie man einen PDF417 Barcode in C# mit Macro‑PDF417‑Einstellungen erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

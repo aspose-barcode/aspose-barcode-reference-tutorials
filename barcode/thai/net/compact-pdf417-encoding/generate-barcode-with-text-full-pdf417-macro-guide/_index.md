@@ -30,10 +30,6 @@ title: สร้างบาร์โค้ดด้วยข้อความ 
 url: /th/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดพร้อมข้อความ – คู่มือเต็ม PDF417 Macro
 
 เคยสงสัยไหมว่า **วิธีสร้าง PDF417** บาร์โค้ดที่สามารถฝังข้อความกำหนดเองได้? ในบทแนะนำนี้คุณจะได้เห็นอย่างชัดเจนว่า **วิธีสร้างบาร์โค้ดพร้อมข้อความ** ด้วย Aspose.BarCode for .NET และเราจะอธิบายการตั้งค่าทั้งหมดที่คุณต้องการสำหรับสัญลักษณ์ Macro PDF417 ไม่มีเนื้อหาเกินความจำเป็น เพียงตัวอย่างที่ทำงานได้เต็มรูปแบบที่คุณสามารถนำไปใช้ในโครงการของคุณได้ทันที
@@ -234,8 +230,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส PDF417 แบบกะทัดรัด](/barcode/english/net/compact-pdf417-encoding/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดหนึ่งมิติ](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: C#'ta PDF417 Barkod Oluştur – PDF417 Barkodu C# ile Oluştur
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 Barkod Oluşturma – Tam Programlama Rehberi
 
 Hiç C# uygulamasında **PDF417 barkod oluşturma**'yı sonsuz forum dizileri arasında aramadan merak ettiniz mi? Tek başınıza değilsiniz. İster bir biletleme sistemi, güvenli bir kimlik kartı oluşturuyor olun, ister sadece veriyi yazdırılabilir bir formatta gömmek için hızlı bir yol ihtiyacınız olsun, PDF417 formatını ustalaşmak saatlerce deneme‑yanılma süresinden tasarruf etmenizi sağlar.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Kaydetme işleminden sonra, PNG’yi herhangi bir görüntü görüntüleyici ile açabilirsiniz. Barkodun istenen veriyi kodladığını iki kez kontrol etmek için Aspose’un `BarCodeReader`'ını kullanın:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -218,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

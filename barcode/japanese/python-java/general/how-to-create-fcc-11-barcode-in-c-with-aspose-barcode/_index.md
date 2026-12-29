@@ -53,10 +53,6 @@ title: C# と Aspose.BarCode を使用して FCC 11 バーコードを作成す�
 url: /ja/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode で FCC 11 バーコードを作成する方法
 
 .NET アプリケーションで **FCC 11 バーコードを作成** する必要がある場合、このガイドでは必要なコードを正確に示します。バーコードのサイズ設定、適切なエンコーディングテーブルの選択、結果を PNG ファイルとして保存する方法が分かります。
@@ -222,8 +218,6 @@ Australia Post は 3 つのエンコーディングテーブルを定義して�
 
 以下は新しいコンソールプロジェクト（`dotnet new console`）にコピーして、変更なしで実行できる自己完結型プログラムです。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -231,8 +225,3 @@ Australia Post は 3 つのエンコーディングテーブルを定義して�
 - [Java でバーコードを生成する方法 – Aspose を使用した Australia Post バーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Aspose.BarCode を使用した 1 次元 Databar GS1 エンコーディングの作成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Aspose.BarCode を使用した .NET の Code 16K 用バーコードクワイエットゾーンの作成](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

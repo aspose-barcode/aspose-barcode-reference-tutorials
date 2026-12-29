@@ -69,10 +69,6 @@ title: PDF417-barcode maken in C# – Gids voor barcodegenerator
 url: /nl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-barcode maken in C# – Barcode Generator‑gids
 
 Heb je ooit een **PDF417‑barcode** moeten **maken** in een C#‑applicatie, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst twee‑dimensionale barcodes aanpakken. Het goede nieuws? Met de ingebouwde **C# PDF417 barcode generator** kun je in slechts een handvol regels een volledig functionele barcode genereren.
@@ -259,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hoe dotcode‑uitgebreide codetext te maken met Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Barcode‑afbeelding maken c# – Codablock F‑rijen & kolommen configureren](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

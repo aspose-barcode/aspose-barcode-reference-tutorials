@@ -69,10 +69,6 @@ url: /vi/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hoá GS1 Coupon UPC-A Code 128
 
 ## Giới thiệu
@@ -229,11 +225,3 @@ A: Đặt `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` và �
 - [Tạo mã vạch Aztec với mã hoá văn bản bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cách tạo mã vạch DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/net/datamatrix-barcode-configuration/)
 - [Tạo mã vạch Databar 2D một chiều bằng Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

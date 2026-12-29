@@ -47,10 +47,6 @@ title: Vytvoření měřeného objektu Aspose – kompletní průvodce v Pythonu
 url: /cs/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření měřeného objektu Aspose – Kompletní průvodce pro Python
 
 Už jste se někdy zamýšleli, jak **vytvořit měřený objekt aspose** v projektu Python? Možná prototypujete skener čárových kódů a krok s licencí vás neustále zdržuje. Dobrou zprávou je, že nastavení měřené licence je poměrně jednoduché, jakmile znáte správné volání. V tomto tutoriálu projdeme přesně kód, který potřebujete k **nastavení veřejných a soukromých klíčů**, vysvětlíme, proč je každý řádek důležitý, a ukážeme vám, jak ověřit, že licence je aktivní.
@@ -301,8 +297,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte čárový kód Codabar s Aspose.Barcode – Generátor a čtečka API](/barcode/english/)
 - [Generování čárového kódu v Javě – Nastavení textu kódu pomocí Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generování čárového kódu v Javě – Nastavení rozlišení obrazu s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

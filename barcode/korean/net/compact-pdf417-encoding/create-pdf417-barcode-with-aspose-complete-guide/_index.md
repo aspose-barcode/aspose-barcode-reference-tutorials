@@ -31,10 +31,6 @@ title: Aspose로 PDF417 바코드 만들기 – 완전 가이드
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 PDF417 바코드 만들기 – 완전 가이드
 
 Ever needed to **create PDF417 barcode** but weren't sure which library would handle the macro metadata without a headache? You're not alone. In this tutorial we’ll show you **how to generate PDF417 barcode** using the Aspose.BarCode library, set all the macro fields, and save the result as a PNG—all in a handful of lines of C#.
@@ -223,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [바코드 만들기 – Aspose.BarCode로 Compact PDF417]( /barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
 - [바코드 만들기 – Aspose.BarCode와 함께 Compact PDF417 (스페인어)]( /barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
 - [Aspose.BarCode를 사용하여 Compact PDF417 바코드 만들기]( /barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

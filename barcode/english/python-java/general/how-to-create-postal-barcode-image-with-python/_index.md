@@ -51,10 +51,6 @@ title: How to create postal barcode image with Python
 url: /python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create postal barcode image with Python
 
 If you need to **create postal barcode image** for a mailing system, this guide walks you through the entire process. You’ll see how to **create barcode with data**, adjust visual parameters, and finally save a high‑quality PNG file.
@@ -213,17 +209,10 @@ You now know how to **create postal barcode image** in Python, from initializing
 
 Next, you might explore **generate planet barcode** for bulk address lists, integrate the script into a Flask API, or experiment with other symbologies such as **QR** or **Code128** using the same Aspose.BarCode library. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

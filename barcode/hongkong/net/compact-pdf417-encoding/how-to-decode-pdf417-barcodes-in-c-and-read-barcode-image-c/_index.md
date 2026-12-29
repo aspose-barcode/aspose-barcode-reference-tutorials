@@ -51,10 +51,6 @@ title: 如何在 C# 中解碼 PDF417 條碼並讀取條碼圖像
 url: /zh-hant/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中解碼 PDF417 條碼並讀取條碼圖像 C#
 
 如果您需要在 .NET 應用程式中 **how to decode pdf417**，本指南提供即用的解決方案。您將會看到如何使用 Aspose.BarCode 函式庫 **read barcode image c#**，提取 macro‑PDF417 欄位，並在主控台中顯示它們。
@@ -227,8 +223,3 @@ namespace Pdf417Decoder
 - [How to decode PDF417 in C# with a barcode reader example](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [How to read barcode from image c# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

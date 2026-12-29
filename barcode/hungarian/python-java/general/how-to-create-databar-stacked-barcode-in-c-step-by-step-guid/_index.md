@@ -36,10 +36,6 @@ title: Hogyan készítsünk databar rétegezett vonalkódot C#-ban – lépésr�
 url: /hu/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk databar stacked vonalkódot C#‑ban – lépésről‑lépésre útmutató
 
 Ha **databar stacked vonalkódot** kell létrehoznod egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan állítsd be az X‑dimenziót, módosítsd a képarányt, és mentsd a vonalkódot PNG fájlokként.
@@ -213,8 +209,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a be
 - [Hogyan készítsünk databar PNG képeket C#‑ban és az Aspose.BarCode‑dal](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional vonalkód C#‑ban – teljes útmutató](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

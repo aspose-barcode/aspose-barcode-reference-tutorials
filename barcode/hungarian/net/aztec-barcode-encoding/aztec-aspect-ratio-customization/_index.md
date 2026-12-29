@@ -57,10 +57,6 @@ url: /hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával
 
 Ebben az útmutatóban megtanulja, hogyan **generáljon Aztec vonalkód** képeket, és finomhangolja azok képarányát, hogy megfeleljen .NET alkalmazása tervezési követelményeinek. Akár tökéletesen négyzet alakú vonalkódra van szüksége jelvényhez, akár szélesebb elrendezésre mobiljegyhez, az Aspose.BarCode for .NET egyszerű, megbízható és gyors megoldást nyújt.
@@ -182,15 +178,8 @@ A: Az Aspose.BarCode teljes mértékben támogatja az Unicode-ot. A `"Åspóse.B
 **Tesztelt verzió:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Aztec kód szövegkódolása az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Aztec szimbólummód elsajátítása az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

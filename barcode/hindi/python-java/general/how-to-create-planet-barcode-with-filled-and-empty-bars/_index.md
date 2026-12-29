@@ -54,10 +54,6 @@ title: भरे और खाली बार के साथ ग्रह ब
 url: /hi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भरे और खाली बार वाले प्लैनेट बारकोड कैसे बनाएं
 
 यदि आपको C# में **planet barcode** छवियां बनानी हैं, तो यह गाइड आपको दिखाएगा कि कैसे भरे‑बार और खाली‑बार दोनों संस्करण उत्पन्न किए जाएँ। आप देखेंगे कि बार की चौड़ाई (X‑dimension) कैसे सेट करें, `FilledBars` प्रॉपर्टी को कैसे टॉगल करें, और परिणामों को PNG फ़ाइलों के रूप में कैसे सहेजें—सभी Aspose.Barcode लाइब्रेरी के साथ।
@@ -235,8 +231,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [C# में Planet Barcode बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [C# में planet barcode बनाएं – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – Planet barcode और RM4SCC उदाहरण बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

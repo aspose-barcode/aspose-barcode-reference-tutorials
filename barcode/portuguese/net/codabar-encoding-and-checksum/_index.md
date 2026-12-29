@@ -61,10 +61,6 @@ url: /pt/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Imagem de Código de Barras Codabar – Início/Parada & Checksum
 
 Se você é um desenvolvedor .NET que precisa **criar imagem de código de barras codabar** que escaneie de forma confiável em bibliotecas, bancos de sangue ou logística, você está no lugar certo. Este tutorial explica por que os símbolos de início/parada são obrigatórios, como o Aspose.BarCode para .NET torna o manuseio de checksum simples e quais configurações de boas práticas mantêm seus códigos de barras em conformidade com os padrões da indústria.
@@ -156,10 +152,3 @@ A: A biblioteca funciona com .NET Framework 4.6+, .NET Core 3.1+, e .NET�
 - [Gerar Código de Barras Codabar com Caracteres de Início/Parada no Aspose.BarCode para .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Como Adicionar Checksum a Códigos de Barras Codabar Usando Aspose.BarCode para .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Tutoriais e Exemplos Abrangentes do Aspose.BarCode para .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

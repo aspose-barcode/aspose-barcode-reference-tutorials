@@ -35,10 +35,6 @@ title: C# में छवि से बारकोड पढ़ें – BarC
 url: /hi/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से बारकोड पढ़ें – BarCodeReader ट्यूटोरियल
 
 यदि आपको .NET एप्लिकेशन में **इमेज से बारकोड पढ़ना** है, तो यह गाइड आपको `BarCodeReader` क्लास के साथ यह कैसे करना है, बिल्कुल दिखाएगा। आप यह भी देखेंगे कि **C# में कई बारकोड कैसे पढ़ें**, PDF417 सिंबल को डिकोड करें, और एक पूरा **C# BarCodeReader उदाहरण** प्राप्त करें जिसे आप अपने प्रोजेक्ट में कॉपी कर सकते हैं।
@@ -249,8 +245,3 @@ PDF417 text: 0987654321
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/english/net/datamatrix-barcode-reading/)
 - [DataMatrix बारकोड C# पढ़ें – DataMatrix मोड (ऑटो) जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [इमेज से बारकोड पढ़ें – Java में Aspose.BarCode के साथ बारकोड रीजन एक्सट्रैक्शन में महारत हासिल करें](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

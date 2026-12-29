@@ -34,10 +34,6 @@ title: Πώς να ορίσετε γραμμωτό κώδικα σε C# – πλ
 url: /el/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε barcode σε C# – πλήρης οδηγός Aspose.BarCode
 
 Αν χρειάζεστε **πώς να ορίσετε barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει τα ακριβή βήματα χρησιμοποιώντας το Aspose.BarCode. Θα δείτε πώς να αλλάξετε χαρακτήρες macro, να ρυθμίσετε οπτικές παραμέτρους και **να δημιουργήσετε εικόνα barcode C#** που μπορεί να αποθηκευτεί απευθείας στο δίσκο.
@@ -156,8 +152,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

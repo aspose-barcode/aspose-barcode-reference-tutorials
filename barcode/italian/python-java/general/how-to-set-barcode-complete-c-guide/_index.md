@@ -34,10 +34,6 @@ title: Come impostare il codice a barre – guida completa C#
 url: /it/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il codice a barre – guida completa C#
 
 Se stai cercando **come impostare il codice a barre** nei parametri di un progetto .NET, questo tutorial mostra i passaggi esatti di cui hai bisogno. Imparerai **come generare codici a barre** immagini, creare un codice a barre Databar e controllare l’altezza delle barre pixel per pixel, il tutto con codice C# pulito e pronto per la produzione.
@@ -229,8 +225,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Come generare un codice a barre – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

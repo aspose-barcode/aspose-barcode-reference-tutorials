@@ -14,10 +14,6 @@ url: /el/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Επικύρωσης Checksum Java
 
 Η δημιουργία αξιόπιστων γραμμωτών κωδίκων είναι βασική απαίτηση για κάθε σύστημα που ανταλλάσσει δεδομένα μέσω οπτικών κωδίκων. Σε αυτό το tutorial θα **apply checksum validation java** με το Aspose.BarCode, διασφαλίζοντας ότι κάθε σκαναρισμένη τιμή επαληθεύεται για ακρίβεια πριν υποβληθεί σε επεξεργασία.
@@ -115,10 +111,3 @@ A: Ανατρέξτε στην επίσημη [documentation](https://reference.
 **Τελευταία ενημέρωση:** 2026-04-08  
 **Δοκιμή με:** Aspose.BarCode 24.12 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: C# में कस्टम आयामों के साथ PDF417 �
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम डाइमेंशन के साथ PDF417 बारकोड कैसे जनरेट करें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जनरेट** करना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा जो करने की जरूरत है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो PNG इमेज बनाता है और आपको बारकोड के आकार को नियंत्रित करने की सुविधा देता है।
@@ -232,8 +228,3 @@ barcodeGenerator.Save("Pdf417Layout.png", BarCodeImageFormat.Png, 300);
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Generate PDF417 Barcode in C# – Complete Guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

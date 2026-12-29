@@ -62,10 +62,6 @@ title: 行と列に対してC#のバーコードジェネレーターを使用�
 url: /ja/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行と列のための C# バーコードジェネレータの使用方法
 
 Databar Expanded Stacked バーコードの視覚的レイアウトを制御できる **barcode generator C#** が必要な場合、このチュートリアルでは完全な実行可能なソリューションを提供します。**行の設定方法** と **列の設定方法** を学び、生成された画像が要求通りの正確なデザインになるようにします。
@@ -239,8 +235,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [Databar Expanded Stacked バーコードの列設定方法 – 完全な C# ガイド](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

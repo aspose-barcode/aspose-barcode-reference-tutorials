@@ -57,10 +57,6 @@ title: tworzenie wszechkierunkowego kodu kreskowego w C# – przewodnik krok po 
 url: /pl/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create omni-directional barcode w C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak wygenerować kod kreskowy w C#, który spełnia specyfikację symbologii GS1 DataBar Omni‑Directional? Nie jesteś sam. W tym samouczku **utworzymy obrazy kodu kreskowego omni‑directional** od podstaw, dostosujemy wymiar X oraz wysokość pasków — wszystko przy użyciu biblioteki Aspose.BarCode.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak utworzyć strefę ciszy (quiet zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak utworzyć strefę ciszy (quiet zone) dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /vi/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thư viện Đọc Mã Vạch Java: Phát hiện Hướng Mã Vạch với Aspose.BarCode
 
 ## Giới thiệu
@@ -179,11 +175,3 @@ A5: Khám phá [tài liệu Aspose.BarCode](https://reference.aspose.com/barcode
 - [Đọc Mã Vạch từ Hình Ảnh – Thành thạo Trích xuất Vùng Mã Vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Đọc Mã Vạch Java: Trình Đọc Mã Vạch Hiệu Suất Cao cho Xử lý Hình Ảnh Nhanh Hơn](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Cách đọc mã vạch 1D trong Java bằng Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

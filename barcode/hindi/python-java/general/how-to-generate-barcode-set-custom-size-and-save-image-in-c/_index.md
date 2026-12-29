@@ -34,10 +34,6 @@ title: C# में बारकोड सेट को कस्टम आक�
 url: /hi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड सेट कस्टम साइज कैसे जेनरेट करें और इमेज सहेजें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड जेनरेट करने का तरीका** चाहिए, तो यह ट्यूटोरियल आपको एक पूर्ण समाधान दिखाता है। आप देखेंगे कि कैसे **कस्टम बारकोड साइज** को समायोजित किया जाए और **बारकोड इमेज** फ़ाइलों को कुछ ही C# कोड लाइनों से सहेजा जाए।
@@ -199,8 +195,3 @@ Saved DatabarAspectRatio15.jpg
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जेनरेट करें – चरण‑बद्ध गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose के साथ PDF417 बारकोड कैसे जेनरेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

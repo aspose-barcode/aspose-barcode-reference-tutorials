@@ -7,12 +7,7 @@ weight: 23
 url: /ar/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترميز الباركود GS1
-
 
 ## مقدمة
 في عالم الأعمال والتجارة الذي يسير بخطى سريعة اليوم، أصبحت الحاجة إلى تشفير الباركود الفعال والدقيق أكثر أهمية من أي وقت مضى. تعد الرموز الشريطية GS1 هي المعيار لتحديد المنتج وإمكانية تتبعه، ويعد إتقان إنشائها مهارة قيمة. إذا كنت تتطلع إلى التعمق في عالم الباركود GS1، فأنت في المكان الصحيح.
@@ -68,10 +63,3 @@ GS1 Code 128 هو رمز باركود مستخدم على نطاق واسع وم
 ### [إنشاء باركود GS1 في C# – تصديره كـ PNG](./create-barcode-gs1-in-c-and-export-it-as-png/)
 ### [كيفية إنشاء باركود GS1 في ASP.NET باستخدام Aspose.BarCode](./how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/)
 ### [كيفية إنشاء صورة باركود في C# باستخدام GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

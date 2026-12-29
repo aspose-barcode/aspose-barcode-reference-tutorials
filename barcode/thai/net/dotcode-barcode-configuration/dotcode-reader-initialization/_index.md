@@ -64,10 +64,6 @@ url: /th/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง DotCode ด้วย Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -184,10 +180,3 @@ A5: ใช่, คุณสามารถดาวน์โหลดเวอ�
 - [วิธีสร้างบาร์โค้ด DotCode – คู่มือการกำหนดค่า](/barcode/net/dotcode-barcode-configuration/)
 - [สร้างบาร์โค้ด DotCode .NET (โหมดอัตโนมัติ) ด้วย Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

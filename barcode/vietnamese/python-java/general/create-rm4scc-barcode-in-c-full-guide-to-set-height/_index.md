@@ -31,10 +31,6 @@ title: Tạo mã vạch RM4SCC trong C# – Hướng dẫn đầy đủ để th
 url: /vi/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã vạch RM4SCC trong C# – Hướng dẫn đầy đủ để Đặt chiều cao
 
 Bạn đã bao giờ cần **create RM4SCC barcode** trong một ứng dụng .NET nhưng không chắc cách kiểm soát kích thước của nó? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống gửi thư hay bảng điều khiển logistics, việc có chiều cao mã vạch đúng có thể là sự khác biệt giữa một lần quét thành công và một lần quét thất bại.
@@ -283,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo vùng yên tĩnh cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

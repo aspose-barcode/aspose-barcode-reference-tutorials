@@ -34,10 +34,6 @@ title: Cara membuat kode batang RM4SCC dan menghasilkan kode batang planet di C#
 url: /id/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat kode batang RM4SCC dan menghasilkan kode batang planet dalam C#
 
 Jika Anda perlu **membuat kode batang RM4SCC** untuk aplikasi pos, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar cara **menghasilkan kode batang planet** dengan tinggi otomatis maupun tetap, sehingga kode yang sama dapat bekerja untuk semua simbol pos.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat Kode Batang RM4SCC dalam C# – Panduan Lengkap untuk Mengatur Tinggi](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Generator Kode Batang C# – contoh membuat kode batang Planet dan RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Hasilkan Kode Batang Pos dalam C# – Panduan Lengkap dengan Kode Batang Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

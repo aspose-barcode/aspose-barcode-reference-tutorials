@@ -71,10 +71,6 @@ url: /el/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Patch Barcode Java με Aspose.BarCode
 
 ## Εισαγωγή
@@ -228,11 +224,3 @@ A: Η τεκμηρίωση είναι διαθέσιμη στη [Aspose.BarCode 
 - [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Δημιουργία Barcode Java – Ορισμός Ανάλυσης Εικόνας με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Πώς να δημιουργήσετε εικόνες code128 barcode σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

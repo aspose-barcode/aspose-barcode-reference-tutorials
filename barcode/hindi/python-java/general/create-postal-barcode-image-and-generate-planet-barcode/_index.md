@@ -34,10 +34,6 @@ title: डाक बारकोड छवि बनाएं और ग्र�
 url: /hi/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टल बारकोड इमेज बनाएं और प्लैनेट बारकोड जेनरेट करें
 
 C# में Aspose.BarCode लाइब्रेरी का उपयोग करके पोस्टल बारकोड इमेज बनाएं। यदि आपको मेलिंग एप्लिकेशन के लिए प्लैनेट बारकोड या RM4SCC बारकोड जेनरेट करने की आवश्यकता है, तो यह ट्यूटोरियल एक पूर्ण, तैयार‑से‑चलाने वाला समाधान प्रदान करता है।
@@ -167,8 +163,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 नीचे दिया गया कोड एक नई C# कंसोल प्रोजेक्ट में कॉपी करें। यह .NET 6.0 के साथ कम्पाइल होता है और सभी चार बारकोड इमेज़ स्वचालित रूप से बनाता है।
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
@@ -176,8 +170,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

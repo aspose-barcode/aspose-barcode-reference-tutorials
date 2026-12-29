@@ -51,10 +51,6 @@ title: 如何在 C# 中生成包含特殊字符的条形码
 url: /zh/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成包含特殊字符的条形码
 
 如果您需要在 C# 中生成包含特殊字符的条形码，本指南提供了一个完整、可直接运行的解决方案。无论是编码像 **Å** 这样的带重音字母，还是 **©** 之类的符号，下面的步骤都能帮助您创建一个 MacroPdf417 条形码，确保每个字符都与您输入的完全一致。
@@ -224,8 +220,3 @@ namespace BarcodeSpecialCharsDemo
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

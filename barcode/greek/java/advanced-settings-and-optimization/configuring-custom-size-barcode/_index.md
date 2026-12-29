@@ -50,10 +50,6 @@ url: /el/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε προσαρμοσμένο μέγεθος barcode java με το Aspose.BarCode
 
 ## Εισαγωγή
@@ -211,11 +207,3 @@ A: Ναι, το API επεξεργάζεται χιλιάδες barcodes ανά 
 - [Δημιουργία Barcode με Aspose - Ορισμός διαστάσεων X & Y σε Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Πώς να δημιουργήσετε Barcode σε Java: Δημιουργία και ορισμός μεγέθους για ολόκληρη την εικόνα](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Πώς να δημιουργήσετε μικρές ετικέτες barcode σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

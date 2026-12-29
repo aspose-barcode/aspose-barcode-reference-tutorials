@@ -60,10 +60,6 @@ url: /cs/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kódovat bajty Aztec pomocí generátoru čárových kódů .NET
 
 V tomto komplexním tutoriálu se naučíte **jak kódovat Aztec** čárové kódy pomocí **generátoru čárových kódů .NET**, který poskytuje Aspose.BarCode. Pokryjeme vše od instalace knihovny a importu jmenných prostorů po převod pole bajtů na řetězec v C#, generování 2‑D Aztec čárového kódu, uložení obrázku a nakonec čtení Aztec čárového kódu pro ověření výsledku. Na konci budete schopni vložit jakýkoli binární payload—soubory, hash hodnoty nebo šifrovaná data—přímo do Aztec symbolu.
@@ -197,10 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Kódování textu Aztec kódu s Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak vygenerovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

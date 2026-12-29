@@ -53,10 +53,6 @@ url: /nl/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe onscherpe barcode te verhelpen door DPI in Java in te stellen
 
 ## Inleiding
@@ -205,10 +201,3 @@ Door deze stappen te volgen weet je nu **hoe je onscherpe barcode** kunt verhelp
 - [Hoe barcode maken Aspose Java - Afbeeldingskwaliteit aanpassen](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hoe code128 barcode‑afbeeldingen maken in Java met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Aangepaste barcode‑grootte Java – Geavanceerde instellingen en optimalisatie](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Tutorial completo de geração de código de barras para criar um código
 url: /pt/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial completo de gerador de código de barras para criar um código Planet em Python
 
 Se você precisa de um **tutorial de gerador de código de barras** que o guie na criação de um código Planet, este guia fornece uma solução pronta‑para‑executar. Você aprenderá a criar um código Planet, definir a largura das barras, configurar barras vazias e salvar o resultado como imagem PNG — tudo em poucos passos concisos.
@@ -198,8 +194,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

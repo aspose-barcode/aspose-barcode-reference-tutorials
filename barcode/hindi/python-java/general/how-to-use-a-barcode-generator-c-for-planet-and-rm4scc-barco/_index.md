@@ -55,10 +55,6 @@ title: प्लैनेट और RM4SCC बारकोड के लिए C
 url: /hi/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet और RM4SCC बारकोड के लिए C# बारकोड जेनरेटर का उपयोग कैसे करें
 
 यदि आपको एक **barcode generator C#** चाहिए जो आपको Planet बारकोड छवियां बनाने और सटीक बार ऊँचाई को नियंत्रित करने देता है, तो यह ट्यूटोरियल आपको बिल्कुल कैसे करना है दिखाएगा। आप स्वचालित आकार निर्धारण और निश्चित‑ऊँचाई तकनीकों दोनों को देखेंगे, साथ ही प्रत्येक सेटिंग के पीछे का तर्क।
@@ -238,8 +234,3 @@ foreach (var val in values)
 - [C# में Planet बारकोड के लिए चौड़ाई सेट करना और जेनरेट करना](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करना](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [बारकोड इमेजेज को बारकोड जेनरेटर C# के साथ सहेजना – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

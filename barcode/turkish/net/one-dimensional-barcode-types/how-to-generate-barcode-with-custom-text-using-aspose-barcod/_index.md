@@ -61,10 +61,6 @@ title: Aspose.BarCode for .NET kullanarak özel metinle barkod nasıl oluşturul
 url: /tr/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET kullanarak özel metinle barkod oluşturma
 
 Özel metinle barkod oluşturma, tanımlayıcıları, zaman damgalarını veya diğer meta verileri doğrudan görsel bir koda yerleştirmeniz gerektiğinde sık karşılaşılan bir gereksinimdir. Bu öğreticide, .NET için **Aspose.BarCode** kütüphanesini kullanarak özel metin ve tam bir meta veri seti taşıyan bir Macro PDF417 barkodu nasıl oluşturacağınızı gösteriyoruz.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose ile PDF417 Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Aspose.BarCode ile Metinden Barkod Oluşturma – C# Kılavuzu](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Aspose.BarCode kullanarak .NET'te DataMatrix kod metni oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

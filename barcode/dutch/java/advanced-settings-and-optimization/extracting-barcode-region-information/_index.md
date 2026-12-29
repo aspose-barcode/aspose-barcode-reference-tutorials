@@ -53,10 +53,6 @@ url: /nl/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode java lezen en regio uit afbeeldingen extraheren
 
 In moderne Java‑applicaties is **het lezen van een barcode uit een afbeelding** een veelvoorkomende eis—of je nu voorraadbeheersystemen, ticketvalidatie of mobile‑first oplossingen bouwt. Aspose.BarCode for Java maakt deze taak eenvoudig, waardoor je met slechts een paar regels code precieze barcode‑regiogegevens kunt extraheren. In deze tutorial lopen we een volledig **java barcode lezer voorbeeld** door, laten we zien hoe je **barcode in afbeelding herkent**, en leggen we uit waarom het extraheren van de barcode‑regio belangrijk is voor verdere verwerking.
@@ -182,10 +178,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

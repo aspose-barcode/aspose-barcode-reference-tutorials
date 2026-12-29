@@ -74,10 +74,6 @@ url: /sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa DotCode streckkod rader & kolumner med Aspose.BarCode
 
 ## Introduktion
@@ -184,12 +180,6 @@ Om du stöter på problem eller vill gå djupare, kolla in de officiella resurse
 **Testad med:** Aspose.BarCode för .NET 24.11 (senaste vid skrivande)  
 **Författare:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -228,11 +218,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Skapa DotCode‑streckkod .NET (Auto‑läge) med Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Hur man skapar DotCode‑utökad kodtext med Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Skapa DotCode‑streckkod .NET – Structured Append med Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何使用 Aspose.BarCode 生成 Code 128 條碼並保存條碼圖像
 url: /zh-hant/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 產生 Code 128 條碼並儲存條碼圖像
 
 如果你需要在 Python 專案中 **產生 Code 128 條碼** 並 **儲存條碼圖像**，本教學會示範完整步驟。使用 Aspose.BarCode 的 `ExtCodetextBuilder`，你可以在單一載荷中嵌入純文字與 Unicode 片段，然後將結果渲染為 PNG 檔案。
@@ -163,8 +159,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [使用 Aspose.Barcode Python 產生 Code128 條碼 – 完整指南](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [如何在 Python 中產生條碼 – 完整逐步指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [使用 Aspose.Barcode 在 Python 中產生 QR Code 圖像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

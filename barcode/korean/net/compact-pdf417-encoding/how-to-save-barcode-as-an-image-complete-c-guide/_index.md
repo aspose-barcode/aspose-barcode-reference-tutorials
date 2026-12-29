@@ -33,10 +33,6 @@ title: 바코드를 이미지로 저장하는 방법 – 완전한 C# 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 저장 방법 – 완전한 C# 가이드
 
 .NET 애플리케이션에서 **how to save barcode**가 필요하다면, 이 튜토리얼은 정확한 단계를 보여줍니다. MicroPDF417 바코드를 생성하고, 차원을 조정하고, 열 수를 선택한 다음, 최종적으로 이미지를 PNG 파일로 디스크에 저장합니다. 가이드를 끝낼 때마다 각 설정이 왜 중요한지와 몇 줄의 C# 코드만으로 생산 준비가 된 바코드 이미지를 만드는 방법을 이해하게 됩니다.
@@ -213,7 +209,6 @@ A: X‑dimension 및 열 설정을 확인하고, 충분한 대비를 확보한 �
 
 ---
 
-
 **마지막 업데이트:** 2026-10-09  
 **테스트 환경:** Aspose.BarCode 24.10 for .NET  
 **작성자:** Aspose
@@ -223,11 +218,3 @@ A: X‑dimension 및 열 설정을 확인하고, 충분한 대비를 확보한 �
 - [C에서 바코드 PNG 생성 단계별 가이드](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [C Micropdf417 가이드에서 바코드 이미지 생성 방법](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Pdf417 바코드 생성을 위한 C 바코드 크기 조정 가이드](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

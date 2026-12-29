@@ -74,10 +74,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 매크로 문자로 DataMatrix 바코드 생성 방법
 
 ## 소개
@@ -204,11 +200,3 @@ A: 질문이나 지원이 필요하면 [the support forum](https://forum.aspose.
 - [바코드 생성 Aspose .NET - DataMatrix 코드 텍스트 구성](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET을 사용한 DataMatrix 구조적 추가 구성](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

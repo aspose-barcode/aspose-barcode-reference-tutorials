@@ -40,10 +40,6 @@ url: /cs/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu Codabar s kontrolním součtem (Aspose.BarCode .NET)
 
 Codabar je široce používaná lineární symbologie čárových kódů, využívaná v logistice, knihovnách a zdravotnictví. **Generování čárového kódu Codabar s kontrolním součtem** dramaticky zlepšuje integritu dat tím, že zachytí chyby při přepisu dříve, než způsobí problémy. V tomto tutoriálu se naučíte, jak přidat kontrolní součet při *generování čárového kódu Codabar* pomocí Aspose.BarCode pro .NET, a uvidíte oba režimy kontrolních součtů Mod10 a Mod16 v akci.
@@ -142,8 +138,6 @@ Pokud narazíte na jakékoli potíže, komunita Aspose.BarCode je připravena po
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -178,8 +172,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Generování čárového kódu Codabar se start/stop znaky v Aspose.BarCode pro .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
 - [Generování DataMatrix čárového kódu – profesionální průvodce s Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

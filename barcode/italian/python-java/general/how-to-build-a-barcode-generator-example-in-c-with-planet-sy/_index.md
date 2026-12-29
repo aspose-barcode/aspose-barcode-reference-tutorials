@@ -36,10 +36,6 @@ title: Come creare un esempio di generatore di codici a barre in C# con la simbo
 url: /it/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esempio di generatore di codici a barre in C# – genera codice a barre Planet e crea immagine del codice a barre
 
 Se hai bisogno di un **esempio di generatore di codici a barre** in C#, questa guida ti mostra esattamente come generare un codice a barre Planet e creare un'immagine del codice a barre c# in poche righe di codice. Vedrai una soluzione completa, pronta‑all‑uso, che puoi inserire in qualsiasi progetto .NET.
@@ -215,8 +211,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [crea immagine codice a barre Planet – Guida passo‑a‑passo](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Generatore di codici a barre C# – crea codice a barre Planet e esempio RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Crea immagine di codice a barre C# con esempio di generatore di codici a barre](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

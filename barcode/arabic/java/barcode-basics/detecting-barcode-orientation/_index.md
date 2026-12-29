@@ -58,10 +58,6 @@ url: /ar/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مكتبة قارئ الباركود لجافا: اكتشاف اتجاه الباركود باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -179,10 +175,3 @@ A5: استكشف [توثيق Aspose.BarCode](https://reference.aspose.com/barcod
 - [قراءة الباركود من الصورة – إتقان استخراج منطقة الباركود في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [قراءة الباركود Java: قارئ باركود عالي الأداء لمعالجة الصور بشكل أسرع](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [كيفية قراءة الباركودات أحادية البعد في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

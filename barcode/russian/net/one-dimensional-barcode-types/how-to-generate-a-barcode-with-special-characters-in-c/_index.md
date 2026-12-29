@@ -54,10 +54,6 @@ title: Как сгенерировать штрих‑код со специал
 url: /ru/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код со специальными символами в C#
 
 Если вам нужно сгенерировать штрих‑код со специальными символами в C#, это руководство предоставляет полное готовое к запуску решение. Независимо от того, кодируете ли вы буквы с диакритическими знаками, такие как **Å**, или символы, например **©**, приведённые ниже шаги позволят создать штрих‑код MacroPdf417, который сохраняет каждый символ точно так, как вы его ввели.
@@ -178,8 +174,6 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 
 Скопируйте полную программу ниже в новый консольный проект и запустите её. Дополнительная настройка не требуется, кроме пакета NuGet.
 
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -187,8 +181,3 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

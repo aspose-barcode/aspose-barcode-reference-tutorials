@@ -34,10 +34,6 @@ title: 'Návod na generátor čárových kódů: zachyťte neplatné kódy v C#'
 url: /cs/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na generátor čárových kódů – zachycení neplatných kódů v C#
 
 Pokud hledáte **barcode generator tutorial**, který nejen vytváří obrázek čárového kódu, ale také chrání vaši aplikaci před špatným vstupem, jste na správném místě. Tento průvodce vás provede kompletním pracovním postupem: instalací knihovny, nastavením validace, generováním obrázku a zpracováním výjimky, když je text kódu neplatný.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

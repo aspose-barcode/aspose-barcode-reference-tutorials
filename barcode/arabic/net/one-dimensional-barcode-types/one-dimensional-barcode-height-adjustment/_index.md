@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ارتفاع مخصص للباركود – الباركود أحادي الأبعاد
 
 عند الحاجة إلى **إنشاء ارتفاع مخصص للباركود** في تطبيق .NET، يوفر Aspose.BarCode for .NET تحكمًا كاملاً في المظهر البصري للباركودات أحادية الأبعاد. سواءً كنت تبني ملصقات المخزون، أو إيصالات نقاط البيع، أو بطاقات الشحن، فإن القدرة على ضبط ارتفاع الباركود بدقة تضمن أداءً مثاليًا للمسح ومظهرًا مصقولًا. في هذا الدليل خطوة بخطوة سنستعرض كل ما تحتاج معرفته لتعديل ارتفاع باركود أحادي الأبعاد باستخدام Aspose.BarCode for .NET.
@@ -117,10 +113,3 @@ gen.Save($"{path}BarHeight80Code128.png", BarCodeImageFormat.Png);
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

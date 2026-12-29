@@ -36,10 +36,6 @@ title: Wie man einen Macro-PDF417-Barcode in C# mit Aspose.BarCode erstellt
 url: /de/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie einen Macro PDF417 Barcode in C# mit Aspose.BarCode
 
 Wenn Sie in einer .NET‑Anwendung **einen Macro PDF417 Barcode erstellen** müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie das visuelle Erscheinungsbild konfigurieren, das PDF417‑Layout festlegen und Macro‑PDF417‑Metadaten einbetten, sodass der Barcode in mehrere Dateien aufgeteilt werden kann.
@@ -205,17 +201,10 @@ namespace MacroPdf417Demo
 
 Sie wissen jetzt, wie Sie **einen Macro PDF417 Barcode** in C# mit Aspose.BarCode erstellen, die **Barcode‑X‑Dimension** steuern, das **PDF417‑Spaltenlayout** konfigurieren und die notwendigen **Macro PDF417‑Dateisegmentierungs‑Metadaten** einbetten. Das vollständige Beispiel demonstriert einen produktionsreifen Ansatz, den Sie an Ihre Bedürfnisse anpassen können.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Barcode mit Text generieren – Vollständiger PDF417 Macro Leitfaden](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [PDF417 Barcode‑Metadaten in C# erstellen – Komplett‑Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

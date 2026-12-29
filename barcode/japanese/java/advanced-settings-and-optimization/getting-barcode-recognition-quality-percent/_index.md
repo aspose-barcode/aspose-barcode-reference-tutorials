@@ -48,10 +48,6 @@ url: /ja/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode Java を使用してバーコード品質パーセンテージを取得する
 
 ## はじめに
@@ -175,18 +171,11 @@ A5: はい、公式ドキュメントに包括的なコードサンプルが提�
 **テスト環境:** Aspose.Barcode Java 24.11  
 **作者:** Aspose  
 
-
-
 ## 関連チュートリアル
 
 - [画像からバーコードを読み取る – Aspose.BarCode を使用した Java のバーコード領域抽出のマスター](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java でのバーコード向き検出 – Aspose.BarCode を使用](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Aspose.BarCode を使用して Java で 1D バーコードを読み取る方法](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-
-
-
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -213,10 +202,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

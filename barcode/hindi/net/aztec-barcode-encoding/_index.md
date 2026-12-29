@@ -62,10 +62,6 @@ url: /hi/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एज़टेक बारकोड एन्कोडिंग
 
 क्या आप एज़टेक बारकोड एन्कोडिंग की दुनिया में डुबकी लगाने और Aspose.BarCode for .NET के साथ **create Aztec barcode** छवियाँ बनाने के लिए तैयार हैं? यह लाइब्रेरी आपको आकार, एरर करेक्शन और डेटा प्रतिनिधित्व पर पूर्ण नियंत्रण देती है, जिससे यह मोबाइल टिकटिंग से लेकर इन्वेंटरी ट्रैकिंग तक सभी चीज़ों के लिए आदर्श बन जाता है।
@@ -167,15 +163,8 @@ Aspose.BarCode for .NET में एज़टेक सिम्बॉल म�
 **परीक्षित संस्करण:** Aspose.BarCode 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम अनुपात के साथ एज़टेक बारकोड कैसे जनरेट करें](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [बारकोड जनरेटर .net का उपयोग करके एज़टेक बाइट्स एन्कोडिंग](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose.BarCode for .NET में एज़टेक बारकोड को एरर करेक्शन के साथ कैसे बनाएं](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

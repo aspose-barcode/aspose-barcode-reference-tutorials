@@ -35,10 +35,6 @@ title: Ανάγνωση barcode από εικόνα σε C# – Οδηγός Bar
 url: /el/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση barcode από εικόνα σε C# – tutorial BarCodeReader
 
 Αν χρειάζεστε **ανάγνωση barcode από εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με την κλάση `BarCodeReader`. Θα δείτε επίσης πώς να **διαβάσετε πολλαπλά barcodes C#**, να αποκωδικοποιήσετε ένα σύμβολο PDF417 και να αποκτήσετε ένα πλήρες **παράδειγμα C# BarCodeReader** που μπορείτε να αντιγράψετε στο έργο σας.
@@ -251,8 +247,3 @@ PDF417 text: 0987654321
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

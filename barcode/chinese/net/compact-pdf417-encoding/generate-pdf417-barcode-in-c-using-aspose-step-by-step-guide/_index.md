@@ -33,10 +33,6 @@ title: 使用 Aspose 在 C# 中生成 PDF417 条码 – 步骤指南
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 C# 中生成 PDF417 条形码 – 步骤指南
 
 如果您需要在 .NET 应用程序中**生成 PDF417 条形码**，本指南将手把手教您实现。您将看到一个完整的、可直接运行的示例，使用 Aspose.BarCode for .NET 创建基本、紧凑、Micro、GS1‑Micro 和 Macro PDF417 条形码。
@@ -301,8 +297,3 @@ class Program
 - [如何生成 PDF417 条形码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

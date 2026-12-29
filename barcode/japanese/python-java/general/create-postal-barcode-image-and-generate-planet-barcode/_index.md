@@ -32,10 +32,6 @@ title: 郵便バーコード画像を作成し、プラネットバーコード�
 url: /ja/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 郵便バーコード画像を作成し、Planet バーコードを生成する
 
 C# で Aspose.BarCode ライブラリを使用して郵便バーコード画像を作成します。メールアプリケーション向けに Planet バーコードまたは RM4SCC バーコードを生成する必要がある場合、このチュートリアルは完全な、すぐに実行できるソリューションを提供します。
@@ -165,8 +161,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 以下のコードを新しい C# コンソール プロジェクトにコピーしてください。 .NET 6.0 でコンパイルでき、4 つのバーコード画像が自動的に生成されます。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -174,8 +168,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [C# でカスタム高さの郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [C# で RM4SCC バーコードを作成し、Planet バーコードを生成する方法](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [C# で郵便バーコード画像を作成する – ステップバイステップガイド](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

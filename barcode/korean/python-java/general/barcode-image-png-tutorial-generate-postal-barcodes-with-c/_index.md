@@ -33,10 +33,6 @@ title: 바코드 이미지 PNG 튜토리얼 – C#로 우편 바코드 생성
 url: /ko/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode image png 튜토리얼 – C#로 우편 바코드 생성
 
 숫자 문자열을 C#를 사용해 선명한 **barcode image png** 로 변환하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 배송 라벨 시스템을 구축하든 우편 코드를 빠르게 시각화하든, barcode image png를 만드는 기술은 유용합니다. 이 가이드에서는 픽셀 크기 설정부터 Planet 바코드와 RM4SCC 바코드 생성까지 전체 과정을 단계별로 안내하므로 몇 분 안에 우편 바코드 이미지를 생성할 수 있습니다.
@@ -257,8 +253,3 @@ catch (Exception ex)
 - [Barcode PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET을 사용해 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [barcode image C# 만들기 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

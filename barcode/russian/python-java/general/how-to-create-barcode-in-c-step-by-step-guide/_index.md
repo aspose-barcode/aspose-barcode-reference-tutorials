@@ -37,10 +37,6 @@ title: Как создать штрих‑код в C# – пошаговое р
 url: /ru/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код в C# – пошаговое руководство
 
 Если вам нужно **как создать штрих‑код** в .NET‑приложении, этот учебник покажет вам лаконичное, готовое к продакшену решение. Вы узнаете, как **генерировать штрих‑код C#** код, настроить **пользовательскую высоту штрих‑кода**, и **изменить высоту штрих‑кода** динамически, не покидая IDE.
@@ -179,8 +175,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Как изменить высоту штрих‑кода в C# – полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Как создать штрих‑код PDF417 в C# с генератором штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ GS1 DataMatrix
 
 Nếu bạn đang tìm kiếm một cách đáng tin cậy để **tạo ảnh mã vạch C#** trong các ứng dụng .NET của mình, Aspose.BarCode for .NET giúp quá trình trở nên đơn giản. Thư viện mạnh mẽ này hỗ trợ nhiều loại symbology, bao gồm GS1 DataMatrix, và cung cấp một API sạch sẽ cho phép bạn tập trung vào logic nghiệp vụ thay vì các chi tiết mã vạch mức thấp. Trong vài phút tới, chúng tôi sẽ hướng dẫn một ví dụ đầy đủ, thực hành cho thấy cách tạo mã vạch GS1 DataMatrix, tùy chỉnh giao diện và lưu nó dưới dạng tệp ảnh.
@@ -133,10 +129,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách **tạo ảnh mã v
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

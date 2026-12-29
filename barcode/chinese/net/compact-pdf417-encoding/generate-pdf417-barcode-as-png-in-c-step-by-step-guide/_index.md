@@ -32,10 +32,6 @@ title: 在 C# 中生成 PDF417 条码为 PNG – 步骤指南
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中生成 PDF417 条码为 PNG – 步骤指南
 
 如果您需要在 .NET 应用程序中 **生成 PDF417 条码**，本指南将准确展示如何创建条码并将其保存为 PNG 图像。您将学习如何配置条码布局、设置列数和行数，以及生成可用于库存、票务或移动扫描场景的文件。
@@ -180,8 +176,3 @@ class Program
 - [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [如何在 C# 中生成 PDF417 条码并设置条码大小](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [如何使用 Aspose 生成 PDF417 条码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

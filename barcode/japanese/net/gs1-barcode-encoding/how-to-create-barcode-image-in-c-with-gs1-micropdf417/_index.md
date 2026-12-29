@@ -33,10 +33,6 @@ title: C#でGS1 MicroPDF417を使用してバーコード画像を作成する�
 url: /ja/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でGS1 MicroPDF417のバーコード画像を作成する方法
 
 C#で**バーコード画像を作成**する必要がある場合、このガイドでは完全な、すぐに実行できるソリューションを示します。**バーコードを生成**する方法を、GS1標準に従ったデータの生成、ジェネレータの設定、そして高品質なPNGファイルのエクスポートまで確認できます。
@@ -218,8 +214,3 @@ namespace BarcodeDemo
 - [C#でAspose.Barcodeを使用してバーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [C#でAspose.BarCodeを使用して郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [C#でPDF417バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

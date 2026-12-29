@@ -50,10 +50,6 @@ title: Jak nastavit licenci Aspose v Pythonu – načíst licenci pomocí přík
 url: /cs/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci Aspose v Pythonu – příklad načtení licence pomocí io
 
 Pokud potřebujete **jak nastavit licenci Aspose** pro knihovnu Aspose.BarCode v Pythonu, tento tutoriál vám poskytne připravené řešení. Uvidíte, jak nastavit licenci Aspose a **načíst licenci pomocí io**, když je licenční soubor vložený, stažený nebo jinak dodávaný jako proud.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Tutoriál licencování Aspose barcode – nastavení a ověření licence v Pythonu](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Jak použít licenci v Aspose.BarCode pro Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [Jak generovat čárový kód s Aspose.BarCode v Pythonu](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

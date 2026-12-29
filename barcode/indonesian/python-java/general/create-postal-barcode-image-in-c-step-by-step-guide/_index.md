@@ -33,10 +33,6 @@ title: Buat gambar kode batang pos di C# – panduan langkah demi langkah
 url: /id/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode pos di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat gambar barcode pos** di C#, panduan ini menunjukkan cara melakukannya secara tepat. Kami akan membahas **cara menghasilkan barcode pos**, **cara mengatur dimensi barcode**, dan cara **menghasilkan barcode planet** untuk standar pos yang umum.
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

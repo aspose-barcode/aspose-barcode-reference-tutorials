@@ -52,10 +52,6 @@ url: /nl/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter de leesbaarheid van barcodes met aangepaste afmetingen in Java
 
 ## Inleiding
@@ -241,10 +237,3 @@ A: Absoluut. Gebruik `BarCodeImageFormat.Png` en stel de achtergrondkleur in op 
 - [Beeldresolutie instellen Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Grootheidseenheid instellen Barcode Image](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Aangepaste grootte configureren Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

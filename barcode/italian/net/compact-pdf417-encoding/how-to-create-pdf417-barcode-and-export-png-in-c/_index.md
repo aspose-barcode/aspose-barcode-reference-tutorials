@@ -35,10 +35,6 @@ title: Come creare un codice a barre PDF417 ed esportare PNG in C#
 url: /it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF417 barcode ed esportare PNG in C#
 
 Se hai bisogno di **create PDF417 barcode** in un'applicazione .NET, questa guida ti mostra come generare un'immagine di codice a barre, regolare le sue dimensioni e salvarla come file PNG. Vedrai un esempio completo e eseguibile che utilizza la libreria Aspose.BarCode, così potrai copiare il codice direttamente nel tuo progetto.
@@ -200,8 +196,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare l'immagine del codice a barre PDF417 in C# con Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Come creare PDF417 Barcode con Aspose – Guida completa passo‑passo](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

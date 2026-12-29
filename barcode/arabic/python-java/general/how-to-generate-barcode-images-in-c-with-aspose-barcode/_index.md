@@ -50,10 +50,6 @@ title: كيفية إنشاء صور الباركود في C# باستخدام As
 url: /ar/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صور الباركود في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **how to generate barcode** من سلسلة في تطبيق .NET، فإن هذا الدليل يوفر حلاً كاملاً وجاهزًا للتنفيذ. سترى كيفية إنشاء باركودات Planet و RM4SCC القياسية، وضبط عرض الخطوط لسهولة القراءة، و**create empty barcode** حيث تكون الخطوط غير مملوءة. يعمل الكود مع أحدث نسخة من Aspose.BarCode لـ .NET (الإصدار 24.10) ويعمل على .NET 6 أو أحدث.
@@ -291,8 +287,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [كيفية إنشاء باركود بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [كيفية إنشاء صورة باركود باستخدام Aspose.BarCode في C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

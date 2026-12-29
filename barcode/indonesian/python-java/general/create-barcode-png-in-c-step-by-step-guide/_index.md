@@ -53,10 +53,6 @@ title: Buat barcode PNG di C# – panduan langkah demi langkah
 url: /id/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat barcode PNG di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat barcode PNG** di C#, tutorial ini menunjukkan secara tepat caranya. Anda akan menghasilkan barcode DataBar omnidirectional bertumpuk, menyimpannya sebagai file PNG, dan mempelajari **cara mengubah rasio aspek** untuk menyesuaikan dengan berbagai lingkungan pemindaian.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menyesuaikan Barcode - Rasio Aspek Codablock F dengan Aspose.BarCode untuk .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

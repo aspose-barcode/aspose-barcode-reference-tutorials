@@ -68,10 +68,6 @@ url: /hu/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan testreszabjuk a vonalkód méreteit Java-ban az Aspose segítségével
 
 Amikor **vonalkódot kell létrehozni az Aspose-szal** címkék, jegyek vagy készletcímkék számára, a vonalak pontos méretének szabályozása elengedhetetlen. Ebben az oktatóanyagban megtanulja, **hogyan testreszabja a vonalkód** méreteit – mind az X‑dimenziót (szűk vonal szélessége), mind a Y‑dimenziót (teljes vonalmagasság) – az Aspose.BarCode Java API használatával. A végére képes lesz **testreszabni a vonalkódot**, **vonalkód képet generálni Java-ban**, és magabiztosan **vonalkódot létrehozni az Aspose-szal** bármely Java projektben.
@@ -218,11 +214,3 @@ Az X és Y dimenziók kezelése az Aspose.BarCode for Java-val egyszerű. Az X�
 - [Egyedi vonalkód méret Java - Pontos dimenziók konfigurálása az Aspose.BarCode-dal](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Hogyan hozzunk létre kis vonalkód címkéket Java-ban az Aspose.BarCode-dal](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Vonalkód margók beállítása Java – Vonalkód kép távolságának szabályozása az Aspose-szal](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: PDF417 vonalkód generálása és vonalkód PNG létrehozása C#-ban
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása és barcode PNG létrehozása C#-ban
 
 Ha **PDF417 vonalkódot** kell generálnod egy beszállókártyához, jegyhez vagy készletcímkéhez, ez az útmutató pontosan megmutatja, hogyan teheted ezt C#-ban. Az első néhány sorban egy teljes, futtatható példát látsz, amely PDF417 vonalkódot hoz létre, és PNG képként menti el. Emellett megtanulod, **hogyan hozhatsz létre PDF417‑t** egy egyedi elrendezéssel, hogy a vonalkód pontosan a kívánt méretbe illeszkedjen.
@@ -230,17 +226,10 @@ A szöveg automatikusan megjelenik a kép mentésekor.
 
 Most már tudod, hogyan **generálj PDF417 vonalkódot** C#‑ban, és hogyan **hozz létre barcode PNG** fájlokat egyedi elrendezéssel. A teljes példa lefedi az inicializálást, az elrendezés beállítását, a hibajavítás finomhangolását, a képfelbontást és a fájl mentését. Opcionális szekciók
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
 - [Hogyan generáljunk PDF417 vonalkódot Aspose‑szal – Teljes útmutató](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [PDF417 vonalkód létrehozása egyedi elrendezéssel C#‑ban az Aspose.BarCode használatával](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban – kompakt példa](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

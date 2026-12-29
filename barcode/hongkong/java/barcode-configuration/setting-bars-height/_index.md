@@ -64,10 +64,6 @@ url: /zh-hant/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定條碼高度於 Java
 
 ## 介紹
@@ -174,15 +170,8 @@ A: 請造訪 Aspose.BarCode 論壇 [Aspose.BarCode forum](https://forum.aspose.c
 **測試環境：** Aspose.BarCode for Java 24.12（最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java：以尺寸單位建立 CODE_128 條碼](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [產生條碼 Java – 使用 Aspose.BarCode 設定條碼文字](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

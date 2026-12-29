@@ -35,10 +35,6 @@ title: Wie man einen PDF417-Barcode erstellt und seine Größe in C# festlegt
 url: /de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen PDF417-Barcode erstellt und seine Größe in C# festlegt
 
 Wenn Sie einen **PDF417-Barcode** in C# erstellen müssen, zeigt Ihnen diese Anleitung, wie Sie den Barcode generieren, seine Abmessungen steuern und das Ergebnis als Bilddatei speichern. Egal, ob Sie ein Ticketingsystem, ein Logistiketikett oder ein sicheres Berechtigungsnachweis erstellen, das Beherrschen des PDF417-Formats ermöglicht es Ihnen, große Datenmengen in einer kompakten visuellen Form zu codieren.
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Wie man Fehlerlevel im PDF417-Barcode festlegt – Vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [PDF417-Barcode-Metadaten in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#에서 PDF417 바코드 생성 방법 – 완벽 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 방법 – 완전 가이드
 
 모바일 티켓, 신분증 또는 재고 라벨을 위해 **PDF417 바코드 생성**이 필요하다면, 이 튜토리얼에서 정확한 방법을 알려드립니다. 몇 줄의 C# 코드만으로 바코드 이미지를 생성하고, 크기를 줄이며, 정확한 바코드 치수를 설정하는 방법을 확인할 수 있습니다.
@@ -222,8 +218,3 @@ class Program
 - [C#에서 PDF417 바코드 생성 및 바코드 크기 설정 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [C#에서 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

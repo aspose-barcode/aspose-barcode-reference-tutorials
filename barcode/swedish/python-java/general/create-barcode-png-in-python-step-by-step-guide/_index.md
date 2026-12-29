@@ -62,10 +62,6 @@ title: Skapa streckkod PNG i Python – steg‑för‑steg guide
 url: /sv/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa barcode PNG i Python – steg‑för‑steg guide
 
 Om du behöver **skapa barcode PNG**‑filer från ditt Python‑program visar den här handledningen exakt hur. Vi går igenom **hur man genererar barcode image** med Aspose.BarCode och specifikt **generera planet barcode** med anpassade dimensioner.
@@ -254,8 +250,3 @@ Genom att behärska stegen ovan vet du nu **hur man genererar barcode image** pr
 ---
 
 ### 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

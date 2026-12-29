@@ -34,10 +34,6 @@ title: Hogyan generáljunk PDF417 vonalkódot C#‑ban a Barcode Generator segí
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#-ban a Barcode Generator segítségével
 
 Ha **PDF417 vonalkódot** kell generálnod egy .NET alkalmazásban, ez az útmutató egy kész‑a‑futásra megoldást mutat. A **barcode generator C# PDF417** könyvtár segítségével néhány sor kóddal szabályozhatod a méreteket, oszlopok és sorok számát, valamint a képformátumot.
@@ -189,7 +185,6 @@ Bármelyik képet megnyithatod egy szabványos megjelenítővel, hogy ellenőriz
 
 Most már tudod, hogyan **generálj PDF417 vonalkódot** C#‑ban a **barcode generator C# PDF417** könyvtár segítségével. Az útmutató bemutatta a felbontás beállítását, a dimenziók szabályozását és
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az itt bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -197,8 +192,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Vonalkód hozzáadása PDF‑hez az Aspose‑szal](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

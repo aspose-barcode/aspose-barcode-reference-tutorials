@@ -53,10 +53,6 @@ title: C# में प्लैनेट बारकोड बनाएं –
 url: /hi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Planet बारकोड बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create planet barcode** छवियां बनानी पड़ी हैं लेकिन आप नहीं जानते थे कि कौन सी प्रॉपर्टी बदलनी है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब डिफ़ॉल्ट भराव वाले बार स्पेसिफिकेशन के अनुसार नहीं होते, या जब बार की चौड़ाई प्रिंटर के DPI से मेल खानी चाहिए।  
@@ -272,8 +268,3 @@ catch (Exception ex)
 - [Aspose के साथ बारकोड बनाएं - जावा में X & Y डाइमेंशन सेट करें](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [जावा में Aspose.BarCode के साथ code128 बारकोड इमेज कैसे बनाएं](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [जावा में code128 बारकोड बनाएं और बार की ऊँचाई सेट करें](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Δημιουργία εικόνας databar και barcode με πολύ�
 url: /el/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία omni directional databar και εικόνας barcode σε Python
 
 Αν χρειάζεστε **create omni directional databar** σε ένα έργο Python, αυτός ο οδηγός σας δείχνει πώς να το κάνετε και επίσης πώς να **create barcode image python** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα λάβετε ένα έτοιμο‑για‑εκτέλεση script που παράγει δύο αρχεία PNG με διαφορετικές αναλογίες διαστάσεων.
@@ -211,8 +207,3 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 - [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Πώς να δημιουργήσετε εικόνα barcode και να την αποδώσετε σε Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

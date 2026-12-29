@@ -50,10 +50,6 @@ url: /cs/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit 2D maticový čárový kód pomocí Aspose.BarCode pro .NET
 
 ## Úvod
@@ -225,11 +221,3 @@ Pokud potřebujete další pomoc nebo máte otázky, neváhejte navštívit [dok
 - [Vytvořit DotCode čárový kód .NET (Auto režim) s Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem](/barcode/net/datamatrix-barcode-configuration/)
 - [Jak vytvořit Aztec čárový kód s Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

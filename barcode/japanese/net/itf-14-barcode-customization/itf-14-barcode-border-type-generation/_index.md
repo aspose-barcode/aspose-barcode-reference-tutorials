@@ -61,10 +61,6 @@ url: /ja/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ボーダーの変更方法 – ITF-14 バーコード ボーダータイプ生成
 
 このチュートリアルでは、Aspose.BarCode for .NET を使用して ITF‑14 バーコードの **ボーダーの変更方法** を学びます。パッケージラベリングシステムを構築している場合や、特定の印刷基準を満たす必要がある場合など、ボーダータイプの制御は重要です。**C# を使用したバーコード生成** を示す完全な実行可能サンプルを順に解説しますので、必要な通りに ITF‑14 バーコードを生成できます。
@@ -206,10 +202,3 @@ Aspose.BarCode の使用方法に関する詳細情報とサンプルは、ド�
 - [Aspose.BarCode .NET で ITF-14 のバーコードボーダーをカスタマイズ](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [ITF-14 バーコードカスタマイズのボーダー設定方法](/barcode/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET を使用して ITF-14 のクワイエットゾーンを作成する方法](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

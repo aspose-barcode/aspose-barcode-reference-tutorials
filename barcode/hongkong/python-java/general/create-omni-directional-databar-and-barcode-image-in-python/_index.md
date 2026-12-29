@@ -30,10 +30,6 @@ title: 在 Python 中產生全向 DataBar 與條碼圖像
 url: /zh-hant/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立全向 DataBar 與條碼圖像
 
 如果您需要在 Python 專案中 **建立全向 DataBar**，本指南將示範如何操作，同時說明如何使用 Aspose.BarCode 函式庫 **建立條碼圖像（Python）**。您將獲得一個可直接執行的腳本，產生兩個具有不同長寬比的 PNG 檔案。
@@ -210,8 +206,3 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 - [產生條碼圖像 – GS1 Coupon UPC-A DataBar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [建立 DotCode 條碼圖像 – 行與列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [如何在 Java 中建立條碼圖像並渲染](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

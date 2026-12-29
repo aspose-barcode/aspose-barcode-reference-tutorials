@@ -15,10 +15,6 @@ url: /vi/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Mã Vạch PDF417 Có Ký Tự Tiếng Thổ Nhĩ Kỳ trong Java
 
 ## Giới thiệu
@@ -121,10 +117,3 @@ Với Aspose.BarCode cho Java, **cách đọc PDF417** các mã vạch chứa k�
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

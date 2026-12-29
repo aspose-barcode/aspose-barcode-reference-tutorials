@@ -64,10 +64,6 @@ url: /it/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo del barcode posizionato Java – Personalizza testo e stile
 
 Benvenuti alla nostra guida completa su **position barcode text java** utilizzando la libreria Aspose.BarCode. Che tu stia creando un sistema di cassa al dettaglio, un'app di tracciamento per magazzino o qualsiasi soluzione che stampi barcode, imparerai a controllare la posizione esatta, il colore, il carattere e la didascalia del testo leggibile dall'uomo che accompagna i simboli del tuo barcode.
@@ -168,11 +164,3 @@ Genera barcode senza sforzo in Java con Aspose.BarCode. Segui la nostra guida pa
 - [Creare barcode Data Matrix e impostare la posizione del testo del codice in Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Come impostare il colore del testo del barcode in Java con Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Come aggiungere una didascalia al barcode in Java usando Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

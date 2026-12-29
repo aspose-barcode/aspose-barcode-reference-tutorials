@@ -34,10 +34,6 @@ title: How to create barcode image in C# with Aspose.BarCode
 url: /cs/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v C# s Aspose.BarCode
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, tento návod vám ukáže kompletní, připravené řešení. Uvidíte, jak **generovat čárový kód**, upravit počet sloupců, změnit počet řádků a uložit výsledky jako PNG soubory – vše pomocí knihovny Aspose.BarCode pro C#.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit sloupce a řádky čárového kódu s C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Jak generovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#で幅と高さをカスタマイズした郵便バーコードを作�
 url: /ja/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でカスタム幅と高さの郵便バーコードを作成する
 
 C#で **postal barcode**（郵便バーコード）画像を作成する必要がある場合、本ガイドでは Planet と RM4SCC バーコードを正確なサイズで生成する方法を示します。最初の 2 文を読めば、**set width** と **change barcode height** を行う正確な API 呼び出しが分かり、郵便サービスの仕様に合致したスキャン可能なバーコードを作成できます。
@@ -198,8 +194,3 @@ Both postal barcodes have been saved.
 - [C# で郵便バーコード画像を作成する – 完全ステップバイステップガイド](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [C# で郵便バーコードを作成する – フルジェネレータ例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [C# のバーコードジェネレータ例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

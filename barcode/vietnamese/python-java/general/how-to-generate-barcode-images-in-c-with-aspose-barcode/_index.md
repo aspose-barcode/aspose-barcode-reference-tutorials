@@ -51,10 +51,6 @@ title: Cách tạo hình ảnh mã vạch trong C# với Aspose.BarCode
 url: /vi/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch trong C# với Aspose.BarCode
 
 Nếu bạn cần **cách tạo mã vạch** từ một chuỗi trong ứng dụng .NET, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách tạo các mã vạch Planet và RM4SCC tiêu chuẩn, điều chỉnh độ rộng thanh để dễ đọc, và **tạo mã vạch trống** (empty barcode) nơi các thanh không được tô màu. Mã hoạt động với phiên bản mới nhất của Aspose.BarCode cho .NET (v.24.10) và chạy trên .NET 6 hoặc cao hơn.
@@ -294,8 +290,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

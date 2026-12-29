@@ -47,10 +47,6 @@ title: C#でPDF417を読み取る方法 – 完全なバーコードリーダー
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 を読み取る方法 – 完全なバーコードリーダーガイド
 
 .NET アプリケーションで **PDF417 の読み取り方法** が必要な場合、このガイドはすぐに実行できるソリューションを提供します。バーコード PNG の読み取り方法、同じ画像内の複数のバーコードの処理方法、そして多くのスキャナーが隠す拡張 PDF417 フィールドの取得方法を紹介します。
@@ -193,8 +189,6 @@ public class Pdf417Metadata
 
 モデルにデータを設定します:
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -202,8 +196,3 @@ public class Pdf417Metadata
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/english/net/datamatrix-barcode-reading/)
 - [Aspose.BarCode でコンパクト PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix バーコードを C# で読み取る – DataMatrix モード（自動）を生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 自定义尺寸提升条码可读性
 
 ## 介绍
@@ -230,10 +226,3 @@ A: 当然支持。使用 `BarCodeImageFormat.Png` 并通过 `setBackgroundColor(
 - [设置条码图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [设置条码图像尺寸单位](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [配置条码自定义尺寸](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

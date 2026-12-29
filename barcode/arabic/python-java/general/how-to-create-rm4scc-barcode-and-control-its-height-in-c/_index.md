@@ -58,10 +58,6 @@ title: كيفية إنشاء باركود rm4scc والتحكم في ارتفا�
 url: /ar/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي rm4scc والتحكم في ارتفاعه في C#
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي rm4scc** لنظام البريد، فإن هذا الدليل يوضح لك بالضبط كيفية إنشاء رموز شريطية بريدية وتعيين ارتفاع شريط دقيق. سترى كلًا من النهج الافتراضي (بحجم تلقائي) وتقنية الارتفاع الصريح، بحيث يمكنك اختيار الطريقة التي تتوافق مع متطلبات التصميم الخاصة بك.
@@ -250,8 +246,3 @@ namespace PostalBarcodeDemo
 - [كيفية إنشاء رمز شريطي بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [كيفية إنشاء رمز شريطي Planet بصيغة PNG باستخدام C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [كيفية تعيين العرض وإنشاء رمز شريطي Planet في C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

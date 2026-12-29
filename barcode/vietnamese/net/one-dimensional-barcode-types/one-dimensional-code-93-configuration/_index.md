@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch – Mã một chiều Code 93 với Aspose.BarCode
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ catch (Exception e)
 **Cập nhật lần cuối:** 2026-02-25  
 **Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

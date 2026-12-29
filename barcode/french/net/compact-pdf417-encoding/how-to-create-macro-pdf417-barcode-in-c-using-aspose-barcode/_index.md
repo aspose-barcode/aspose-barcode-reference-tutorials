@@ -37,10 +37,6 @@ title: Comment créer un code‑barres macro PDF417 en C# avec Aspose.BarCode
 url: /fr/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres macro PDF417 en C# avec Aspose.BarCode
 
 Si vous devez **créer un code‑barres macro PDF417** dans une application .NET, ce guide vous montre les étapes exactes. Vous verrez comment configurer l’apparence visuelle, définir la mise en page PDF417 et intégrer les métadonnées macro‑PDF417 afin que le code‑barres puisse être découpé en plusieurs fichiers.
@@ -208,14 +204,8 @@ Vous savez maintenant comment **créer un code‑barres macro PDF417** en C# ave
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Générer un code‑barres avec texte – Guide complet PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Créer des métadonnées de code‑barres PDF417 en C# – Guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Vytvořte konzolovou čtečku čárových kódů v C# – příklad čten
 url: /cs/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte konzolový čtečku čárových kódů v C# – příklad čtení PDF417 čárového kódu
 
 `BarCodeReader` je jádrová třída Aspose.BarCode, která dekóduje čárové kódy z obrázků a vrací podrobná metadata. Pokud potřebujete číst data PDF417 čárového kódu z obrázku, tento průvodce vám ukáže, jak to provést pomocí třídy **BarCodeReader** v C#. Naučíte se příklad **vytvoření konzolové čtečky čárových kódů**, který také zvládá macro PDF417 a může číst více čárových kódů v jednom obrázku.
@@ -255,11 +251,3 @@ A: Povolte možnosti korekce chyb, například `reader.RecognitionOptions.Correc
 - [Jak číst Pdf417 v C – kompletní příklad čtečky čárových kódů](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Číst více čárových kódů v C – kompletní průvodce s Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Dekódovat čárový kód z obrázku s příkladem C čtečky čárových kódů](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

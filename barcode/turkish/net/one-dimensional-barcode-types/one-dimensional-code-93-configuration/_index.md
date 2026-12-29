@@ -9,10 +9,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod görüntüsü oluşturma – Tek Boyutlu Code 93 Aspose.BarCode ile
 
 ## Giriş
@@ -129,10 +125,3 @@ C: Destek ve tartışmalar için topluluk forumunu [Aspose.BarCode for .NET Dest
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Sürüm:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

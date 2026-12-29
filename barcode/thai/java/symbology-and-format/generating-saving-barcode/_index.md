@@ -13,10 +13,6 @@ url: /th/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java สร้างภาพบาร์โค้ด
 
 ## บทนำ
@@ -148,10 +144,3 @@ A: เยี่ยมชมฟอรั่มสนับสนุนได้�
 **อัปเดตล่าสุด:** 2026-05-04  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.10  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

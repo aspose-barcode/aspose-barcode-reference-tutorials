@@ -35,10 +35,6 @@ title: Barcode lezen uit afbeelding C# – volledige gids met Macro PDF417
 url: /nl/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees barcode van afbeelding C# – volledige gids met Macro PDF417
 
 Als je een **barcode van afbeelding C#** moet lezen, laat deze tutorial je een kant‑klaar werkende oplossing zien. Met behulp van de Aspose.BarCode for .NET bibliotheek decodeer je een Macro PDF417 barcode, haal je de basisgegevens eruit, en haal je elke uitgebreide eigenschap op die het formaat biedt.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Barcode lezen van afbeelding in C# – BarCodeReader tutorial](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
 - [Hoe PDF417 barcode afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

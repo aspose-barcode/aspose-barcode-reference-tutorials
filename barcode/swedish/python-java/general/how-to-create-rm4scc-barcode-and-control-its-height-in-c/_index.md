@@ -58,10 +58,6 @@ title: Hur du skapar rm4scc-streckkod och styr dess höjd i C#
 url: /sv/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar rm4scc‑streckkod och styr dess höjd i C#
 
 Om du behöver **skapa rm4scc‑streckkod** för ett postningssystem visar den här guiden exakt hur du genererar poststreckkoder och anger en exakt stapelhöjd. Du får se både standardmetoden (automatisk storlek) och tekniken med explicit höjd, så att du kan välja den metod som passar dina designkrav.
@@ -250,8 +246,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man genererar poststreckkod i C# med anpassade dimensioner](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Hur man skapar planet‑streckkod PNG med C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Hur man ställer in bredd och genererar en Planet‑streckkod i C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

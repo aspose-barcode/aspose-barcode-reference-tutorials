@@ -36,10 +36,6 @@ url: /ru/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка качества изображения штрих‑кода в Java с Aspose.BarCode
 
 ## Быстрые ответы
@@ -156,10 +152,3 @@ A: Используйте `bb.getParameters().getImage().setBackgroundColor(Colo
 - [Генерация штрих‑кода в Java – Установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Высокопроизводительный считыватель штрих‑кодов: ускоренная обработка изображений для распознавания штрих‑кодов в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Как генерировать штрих‑код в Java: создание точного изображения штрих‑кода](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

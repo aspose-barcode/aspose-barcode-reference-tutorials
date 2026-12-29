@@ -37,10 +37,6 @@ title: Δημιουργία στοίβακτου barcode Databar σε C# – β�
 url: /el/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία databar stacked barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **create databar stacked barcode** εικόνες σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα μάθετε να ορίζετε τη διάσταση X, να αλλάζετε την αναλογία διαστάσεων του barcode και να αποθηκεύετε το αποτέλεσμα ως αρχεία PNG — όλα σε λίγα σύντομα βήματα.
@@ -185,8 +181,3 @@ class Program
 
 - [Ρύθμιση ύψους One-Dimensional Databar Barcode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

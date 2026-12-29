@@ -64,10 +64,6 @@ url: /ja/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用した DotCode の生成方法
 
 ## はじめに
@@ -184,10 +180,3 @@ A5: はい、購入前に Aspose.BarCode for .NET の機能をテストするた
 - [DotCode バーコード生成方法 – 設定ガイド](/barcode/net/dotcode-barcode-configuration/)
 - [Aspose.BarCode を使用した DotCode バーコード作成 .NET（自動モード）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

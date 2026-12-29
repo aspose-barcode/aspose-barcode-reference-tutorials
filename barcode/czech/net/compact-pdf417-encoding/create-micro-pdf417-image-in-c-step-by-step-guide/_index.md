@@ -34,10 +34,6 @@ title: Vytvořte mikro PDF417 obrázek v C# – krok za krokem průvodce
 url: /cs/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření micro PDF417 obrázku v C# – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit micro PDF417 obrázek** v .NET aplikaci, tento tutoriál vám ukáže, jak to provést pomocí několika řádků C#. Uvidíte přesný kód pro generování PDF417 čárového kódu v C# a jak upravit velikost, počet sloupců a formát souboru.
@@ -215,8 +211,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Vytvořit obrázek čárového kódu C# – Příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

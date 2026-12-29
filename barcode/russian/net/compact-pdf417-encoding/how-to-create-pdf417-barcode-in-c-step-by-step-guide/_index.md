@@ -32,10 +32,6 @@ title: Как создать штрих‑код pdf417 в C# – пошагов
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код pdf417 в C# – пошаговое руководство
 
 Если вам нужно **создать штрих‑код pdf417** в приложении .NET, это руководство покажет, как это сделать. Вы увидите, как генерировать изображения штрих‑кода pdf417 в C# с помощью библиотеки Aspose.BarCode, и получите готовый PNG‑файл.
@@ -192,8 +188,3 @@ namespace Pdf417Demo
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Create PDF417 Barcode in C# – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

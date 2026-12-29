@@ -78,10 +78,6 @@ title: Créer une image de code‑barres planétaire – Guide étape par étape
 url: /fr/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # créer une image de code-barres planet – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **comment générer un code-barres planet** pour un système de messagerie ou une application logistique ? Vous n'êtes pas le premier à vous creuser la tête à ce sujet. Dans ce tutoriel, nous passerons en revue tout ce dont vous avez besoin pour **créer des images de code-barres planet**, des bases de la classe `BarcodeGenerator` à l'ajustement de la X‑dimension et au remplacement des barres pleines par des barres vides.
@@ -306,8 +302,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une image de code-barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Créer une image de code-barres C# – Exemple GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Créer une image de code-barres c# – Configurer les lignes & colonnes de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

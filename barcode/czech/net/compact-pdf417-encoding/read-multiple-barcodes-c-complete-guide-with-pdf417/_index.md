@@ -61,10 +61,6 @@ title: Jak dekódovat PDF417 a číst více čárových kódů v C#
 url: /cs/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekódovat PDF417 a číst více čárových kódů v C#
 
 Už jste se někdy zamýšleli, jak **číst více čárových kódů C#** z jediného obrázku? Možná máte hromadu přepravních štítků, koláž vstupenek nebo dokument PDF417, který v jednom obrázku obsahuje několik kódů. V mé každodenní práci jsem narazil právě na tuto překážku — dokud jsem neobjevil `BarCodeReader` od Aspose.BarCode. Tento tutoriál vás provede dekódováním každého čárového kódu na obrázku, určením, zda je PDF417 v kompaktním (zkráceném) režimu, a čistým zpracováním výsledků.
@@ -265,10 +261,3 @@ A: Jediný licenční soubor může být použit na více serverech, pokud celko
 **Poslední aktualizace:** 2026-10-04  
 **Testováno s:** Aspose.BarCode 23.9 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

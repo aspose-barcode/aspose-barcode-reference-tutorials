@@ -67,10 +67,6 @@ title: Jak uložit čárový kód a generovat PDF417 pomocí Aspose v C#
 url: /cs/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód a generovat PDF417 pomocí Aspose v C#
 
 Ukládání čárového kódu pomocí Aspose.BarCode v C# je běžná potřeba, když potřebujete vložit data do souboru s obrázkem. Tento průvodce vás provede kompletním procesem generování čárového kódu PDF417 s makro‑metadata a uložením výsledku jako PNG obrázku. Na konci budete vědět **jak generovat PDF417**, **jak nastavit PDF417** možnosti a, co je nejdůležitější, **jak uložit čárový kód** programově.
@@ -190,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak generovat PDF417 čárový kód jako obrázek v C# s Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Jak generovat čárový kód v C# s Aspose.BarCode a přidat metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

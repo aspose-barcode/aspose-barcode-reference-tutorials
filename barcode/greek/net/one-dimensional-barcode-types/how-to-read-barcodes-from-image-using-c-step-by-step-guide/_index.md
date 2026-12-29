@@ -55,10 +55,6 @@ title: Πώς να διαβάσετε γραμμικούς κώδικες από
 url: /el/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε γραμμωτούς κώδικες από εικόνα χρησιμοποιώντας C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **διαβάσετε γραμμωτούς κώδικες από εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Στο τέλος του tutorial θα έχετε ένα πλήρες, εκτελέσιμο πρόγραμμα που εξάγει τόσο τα βασικά δεδομένα του γραμμωτού κώδικα όσο και τα συγκεκριμένα πεδία Macro PDF417.
@@ -267,8 +263,3 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 - [Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# και να διαβάσετε εικόνα γραμμωτού κώδικα C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Πώς να διαβάσετε γραμμωτό κώδικα από εικόνα c# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
 - [Διαβάστε γραμμωτό κώδικα από εικόνα C# – πλήρης οδηγός με Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

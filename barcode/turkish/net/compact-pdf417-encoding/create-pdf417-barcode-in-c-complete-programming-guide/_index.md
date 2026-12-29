@@ -54,10 +54,6 @@ title: C#'te PDF417 Barkod Oluşturma – Tam Programlama Rehberi
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 Barkod Oluşturma – Tam Programlama Rehberi
 
 Hiç **PDF417 barkod oluşturma** işlemini .NET projesinde sonsuz forum dizilerini araştırmadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Biletleme sistemi, biniş kartı yazıcı ya da güvenli bir kimlik kartı geliştiriyor olun, PDF417 barkod çok fazla veriyi kompakt ve taranabilir bir görüntüye sığdırabilir.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

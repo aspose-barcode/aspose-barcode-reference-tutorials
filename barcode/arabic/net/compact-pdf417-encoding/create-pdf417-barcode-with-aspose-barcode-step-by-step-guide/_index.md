@@ -31,10 +31,6 @@ title: إنشاء رمز شريطي PDF417 باستخدام Aspose.BarCode – �
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي PDF417 باستخدام Aspose.BarCode – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي PDF417** في تطبيق .NET، يوضح لك هذا الدليل كيفية توليد رمز شريطي PDF417 باستخدام Aspose.BarCode. ستشاهد مثالًا كاملاً جاهزًا للتنفيذ، وتفهم لماذا كل إعداد مهم، وتتعلم كيفية تعديل الشيفرة لتناسب سيناريوهات مختلفة.
@@ -221,8 +217,3 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 - [كيفية إنشاء رمز شريطي – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية توليد رمز شريطي PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية قراءة رمز شريطي من PDF في Java باستخدام Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

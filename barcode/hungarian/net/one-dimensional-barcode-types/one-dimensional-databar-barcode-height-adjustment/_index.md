@@ -11,10 +11,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód magasságát egy dimenziós Databar esetén
 
 Az automatizált címkézés világában a **hogyan állítsuk be a vonalkódot** méretei dönthetnek egy sikeres és egy sikertelen beolvasás között. Az Aspose.BarCode for .NET segítségével pixel‑pontos irányítást kap minden elem felett, beleértve a vonalak magasságát is. Ez a bemutató pontos lépéseken keresztül vezet végig, hogyan változtassuk meg a vonalkód magasságát (pixelben) egy egy‑dimenziós Databar esetén, hogy a kimenetet a csomagolás, nyomtatás vagy UI igényeihez igazíthassa. Kezdjünk is!
@@ -131,10 +127,3 @@ Kísérletezzen különböző magasságokkal, kombinálja őket más vonalkódt�
 **Utolsó frissítés:** 2026-02-28  
 **Tesztelt verzió:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

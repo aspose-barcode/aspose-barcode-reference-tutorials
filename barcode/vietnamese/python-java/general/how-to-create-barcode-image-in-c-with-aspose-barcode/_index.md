@@ -33,10 +33,6 @@ title: Cách tạo hình ảnh mã vạch trong C# bằng Aspose.BarCode
 url: /vi/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ảnh mã vạch trong C# với Aspose.BarCode
 
 Nếu bạn cần **tạo ảnh mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ thấy cách **tạo mã vạch**, điều chỉnh số cột, thay đổi số hàng, và lưu kết quả dưới dạng file PNG — tất cả đều sử dụng thư viện Aspose.BarCode cho C#.
@@ -225,8 +221,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

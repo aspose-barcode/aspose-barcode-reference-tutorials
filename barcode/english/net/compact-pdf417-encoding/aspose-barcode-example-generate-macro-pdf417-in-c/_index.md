@@ -35,10 +35,6 @@ title: How to create PDF417 barcode in C# with Aspose.BarCode
 url: /net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode in C# with Aspose.BarCode
 
 If you need to **create PDF417 barcode C#** quickly and reliably, this tutorial walks you through the complete process using Aspose.BarCode. You’ll see every required setting, from basic dimensions to the full set of Macro PDF417 metadata fields, and you’ll finish with a PNG image ready for downstream processing.
@@ -244,11 +240,6 @@ The following tutorials cover closely related topics that build on the technique
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-10-09  
@@ -260,11 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Barcode Generator Tutorial How To Generate Pdf417 Barcode In](/barcode/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

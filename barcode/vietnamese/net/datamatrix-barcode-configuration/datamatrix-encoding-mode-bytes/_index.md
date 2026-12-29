@@ -61,10 +61,6 @@ url: /vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch DataMatrix ở Chế Độ Bytes với Aspose.BarCode cho .NET
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo mã vạch DataMatrix** bằng chế độ mã hoá Bytes và sau đó **đọc lại mã vạch DataMatrix** bằng Aspose.BarCode cho .NET. Dù bạn đang xây dựng hệ thống quản lý kho hay ứng dụng bán vé di động, hướng dẫn mã vạch chi tiết dưới đây sẽ cho bạn thấy cách cấu hình các thiết lập của trình tạo mã vạch, tạo ra hình ảnh chất lượng cao và giải mã lại—tất cả chỉ trong vài dòng C#.
@@ -203,11 +199,3 @@ A: Có, bạn có thể nhận giấy phép tạm thời cho Aspose.BarCode cho 
 - [Thành thạo mã hoá DataMatrix ở chế độ ASCII với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Đọc mã vạch DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

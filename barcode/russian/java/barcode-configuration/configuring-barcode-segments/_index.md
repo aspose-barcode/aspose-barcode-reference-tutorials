@@ -68,10 +68,6 @@ url: /ru/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка штрих‑кода с сегментами в Java
 
 В современном быстро‑движущемся цифровом мире вопрос **how to generate segmented barcode java** эффективно является распространённым для Java‑разработчиков. Aspose.BarCode for Java упрощает эту задачу, позволяя создавать сложные штрих‑коды с сегментированными данными всего в несколько строк кода. Этот учебник проведёт вас через весь процесс — от настройки окружения до сохранения конечного изображения — чтобы вы могли уверенно добавить функциональность штрих‑кода в любое Java‑приложение.
@@ -186,15 +182,8 @@ generator.save(dataDir + "6segments.png");
 **Тестировано с:** Aspose.BarCode Java 24.11 (latest at time of writing)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [Как создать штрих‑код Java – Полное руководство по конфигурации](/barcode/java/barcode-configuration/)
 - [Создание штрих‑кода Java: Сохранение в потоки с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java barcode library – Добавление штрих‑кода в PDF с помощью Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

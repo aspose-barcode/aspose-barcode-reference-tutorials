@@ -31,10 +31,6 @@ title: Cara membuat PNG barcode dengan rasio aspek khusus di C#
 url: /id/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode PNG dengan rasio aspek khusus di C#
 
 Jika Anda perlu **membuat barcode PNG** di C#, panduan ini menunjukkan **cara mengatur rasio aspek** 15 untuk barcode DataBar omnidirectional yang ditumpuk. Kami akan membahas setiap panggilan API, menjelaskan mengapa rasio aspek penting, dan memberi Anda contoh lengkap yang dapat dijalankan dan langsung dimasukkan ke proyek .NET apa pun.
@@ -176,8 +172,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Leer código de barras de una imagen en C# – tutorial de BarCodeReader
 url: /es/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer código de barras desde una imagen en C# – tutorial de BarCodeReader
 
 Si necesitas **leer código de barras desde una imagen** en una aplicación .NET, esta guía te muestra exactamente cómo hacerlo con la clase `BarCodeReader`. También verás cómo **leer varios códigos de barras C#**, decodificar un símbolo PDF417 y obtener un **ejemplo completo de C# BarCodeReader** que puedes copiar en tu proyecto.
@@ -249,8 +245,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo leer códigos de barras DataMatrix con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Leer código de barras desde una imagen – Dominio de la extracción de región de código de barras en Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

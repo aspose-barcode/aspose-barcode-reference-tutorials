@@ -65,10 +65,6 @@ title: Aspose.BarCode for Python'da Lisansı Nasıl Ayarlarsınız – Tam Rehbe
 url: /tr/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for Python'da Lisans Nasıl Ayarlanır – Tam Kılavuz
 
 Aspose.BarCode için Python .NET'te kod yazarken **lisansın nasıl ayarlanacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, ilk barkod oluşturma betiğini çalıştırmaya çalıştığında geçerli bir lisans olmadan kütüphanenin çalışmayı reddetmesi nedeniyle takılıp kalıyor.  
@@ -224,8 +220,6 @@ Bu yaklaşım, diskte bir dosya istemediğiniz Docker konteynerleri veya CI boru
 
 Her şeyi bir araya getirerek, hemen çalıştırabileceğiniz tek bir betik burada. Gerekirse paketi kurar, lisansı uygular, doğrular ve sonunda basit bir QR kod resmi oluşturur.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -233,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.BarCode ile Java'da Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/java/barcode-rendering-techniques/)
 - [Java'da Barkod Oluştur - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Aspose ile Barkod Oluştur - Java'da X & Y Boyutlarını Ayarlama](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

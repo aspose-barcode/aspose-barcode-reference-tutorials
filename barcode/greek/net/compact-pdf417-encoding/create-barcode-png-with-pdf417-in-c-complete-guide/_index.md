@@ -36,10 +36,6 @@ title: Δημιουργία PNG barcode με PDF417 σε C# – πλήρης ο�
 url: /el/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode PNG με PDF417 σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε να **create barcode PNG** από κώδικα C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα περάσουμε από τη δημιουργία ενός barcode PDF417, την αλλαγή των σειρών και τη διαμόρφωση όλων των βασικών παραμέτρων πριν αποθηκεύσουμε το αποτέλεσμα ως εικόνα PNG.
@@ -230,8 +226,3 @@ generator.Save("barcode.jpg", BarCodeImageFormat.Jpeg);
 - [Πώς να δημιουργήσετε barcode PDF417 και να εξάγετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Πώς να generate PDF417 barcodes σε C# με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Πώς να δημιουργήσετε barcode PNG με προσαρμοσμένη αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

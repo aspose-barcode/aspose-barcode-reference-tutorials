@@ -70,10 +70,6 @@ title: Cách truy cập lớp BuildVersionInfo trong Aspose.Barcode cho Python
 url: /vi/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách truy cập lớp BuildVersionInfo trong Aspose.Barcode cho Python
 
 Nếu bạn cần **truy cập lớp BuildVersionInfo** trong SDK Aspose.Barcode cho Python, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Biết tên sản phẩm chính xác, số phiên bản và ngày phát hành giúp bạn xác minh rằng bản dựng thư viện đúng đã được triển khai, điều này rất quan trọng cho việc khắc phục sự cố và tuân thủ.
@@ -245,8 +241,3 @@ Mỗi chủ đề này đều dựa trên khả năng **lấy thông tin phiên 
 Bạn đã biết cách **truy cập lớp BuildVersionInfo** trong SDK Aspose.Barcode cho Python, lấy tên sản phẩm, phiên bản chính/phụ và ngày phát hành, đồng thời xử lý các trường hợp đặc biệt thường gặp. Việc đưa siêu dữ liệu này vào log hoặc thành phần UI sẽ giúp bạn chắc chắn rằng bản dựng SDK đúng đang được sử dụng, điều này rất quan trọng cho việc gỡ lỗi, tuân thủ và kiểm thử tự động.
 
 Hãy tự do điều chỉnh ví dụ cho pipeline CI của mình, thêm các kiểm tra phiên bản phức tạp hơn, hoặc kết hợp đầu ra với các tính năng khác của Aspose.Barcode. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

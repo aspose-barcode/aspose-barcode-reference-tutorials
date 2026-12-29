@@ -29,10 +29,6 @@ title: 如何在 C# 中使用 DataBar Expanded Stacked 建立條碼產生器範�
 url: /zh-hant/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條碼產生器範例 – 使用 C# 建立 DataBar Expanded Stacked 條碼
 
 如果您需要一個可在 .NET 專案中使用的 **barcode generator example**，本指南將完整示範如何使用 Aspose.BarCode 函式庫在 C# 中產生條碼。您將看到如何為 DataBar Expanded Stacked 條碼設定欄位式佈局與列式佈局，並取得可直接執行的程式碼產生 PNG 影像。  
@@ -217,8 +213,3 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 - [C# 條碼產生器範例 – 設定欄、列與匯出影像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

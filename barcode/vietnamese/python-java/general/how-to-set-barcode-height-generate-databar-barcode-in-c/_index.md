@@ -33,10 +33,6 @@ title: Cách đặt chiều cao mã vạch, tạo mã DataBar trong C#
 url: /vi/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt chiều cao mã vạch, tạo mã DataBar trong C#
 
 Nếu bạn cần **cách đặt mã vạch** dimensions programmatically, this guide shows you the exact steps. You’ll learn how to generate a DataBar Omni‑directional barcode, adjust its height, and save both versions as PNG files.
@@ -199,8 +195,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cách tạo và điều chỉnh chiều cao mã vạch cho Databar một chiều bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cách tạo hình ảnh PNG Databar với C# và Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

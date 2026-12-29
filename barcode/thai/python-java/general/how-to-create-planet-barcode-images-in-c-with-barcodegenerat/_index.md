@@ -33,10 +33,6 @@ title: วิธีสร้างภาพบาร์โค้ดดาวเ�
 url: /th/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ด Planet ใน C# ด้วย BarcodeGenerator
 
 หากคุณต้องการ **สร้างบาร์โค้ด Planet** ในแอปพลิเคชัน .NET นี้, บทเรียนนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้วิธีสร้างบาร์โค้ด Planet ทั้งแบบเต็มและแบบว่าง, ปรับความกว้างของบาร์, และส่งออกผลลัพธ์เป็นไฟล์ PNG — ทั้งหมดด้วยไลบรารี Aspose.BarCode for .NET
@@ -210,8 +206,3 @@ class PlanetBarcodeDemo
 - [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [สร้าง Postal Barcode ใน C# – คู่มือครบถ้วนพร้อม Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

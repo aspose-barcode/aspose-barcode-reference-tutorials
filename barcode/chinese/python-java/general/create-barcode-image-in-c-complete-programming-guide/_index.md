@@ -61,10 +61,6 @@ title: 在 C# 中创建条形码图像——完整编程指南
 url: /zh/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建条形码图像 – 完整编程指南
 
 如果您需要在 .NET 应用程序中**创建条形码图像**，本指南将向您展示如何使用 Aspose.BarCode 库**生成条形码**。您将了解如何控制**条形码高度像素**、保存图像以及在不重复代码的情况下**生成多个条形码**。
@@ -292,8 +288,3 @@ class Program
 - [创建条形码自定义高度 – 一维条形码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

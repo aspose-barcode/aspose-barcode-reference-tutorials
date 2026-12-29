@@ -34,10 +34,6 @@ title: Tạo mã vạch PNG trong Python – Hướng dẫn đầy đủ
 url: /vi/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo barcode PNG trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **create barcode PNG** nhưng không chắc thư viện hoặc cài đặt nào nên dùng? Bạn không phải là người duy nhất. Trong nhiều hệ thống quản lý kho hoặc thanh toán, bước đầu tiên là chuyển dữ liệu thô thành một hình ảnh PNG sắc nét mà máy quét yêu thích.  
@@ -193,8 +189,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo barcode code128 Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cách tạo barcode java: Tạo hình ảnh barcode chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

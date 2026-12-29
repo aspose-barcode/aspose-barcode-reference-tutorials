@@ -37,10 +37,6 @@ title: 'Vonalkód generátor C# oktatóanyag: DataBar omnidirekcionális'
 url: /hu/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generátor C# oktató – DataBar Omnidirectional vonalkódok létrehozása
 
 Ha **barcode generator C# tutorial**-t keresel, a megfelelő helyen jársz. Ez az útmutató végigvezet a DataBar Omnidirectional vonalkód létrehozásán, a XDimension pixelben történő beállításán, valamint a vonalmagasság módosításán PNG képek előállításához.
@@ -186,8 +182,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

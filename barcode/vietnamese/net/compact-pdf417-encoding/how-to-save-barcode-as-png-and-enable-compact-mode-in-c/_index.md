@@ -59,10 +59,6 @@ title: Cách lưu mã vạch dưới dạng PNG và bật chế độ gọn tron
 url: /vi/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch dưới dạng PNG và bật chế độ gọn trong C#
 
 Nếu bạn cần **cách lưu mã vạch** ở định dạng có thể sử dụng trên web hoặc in ấn, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ học cách **bật chế độ gọn**, **điều chỉnh cột**, và **tạo mã vạch PDF417** bằng thư viện Aspose.BarCode cho .NET.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu mã vạch và tạo PDF417 với Aspose trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Cách tạo mã vạch PDF417 trong C# với chế độ gọn](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Cách tạo mã vạch PDF417 và lưu dưới dạng PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /vi/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Mã Hóa Byte Aztec Sử Dụng Trình Tạo Mã Vạch .NET
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách mã hóa Aztec** bằng **trình tạo mã vạch .NET** do Aspose.BarCode cung cấp. Chúng tôi sẽ bao phủ mọi thứ từ cài đặt thư viện và nhập không gian tên đến chuyển đổi mảng byte thành chuỗi trong C#, tạo mã vạch Aztec 2‑D, lưu hình ảnh, và cuối cùng đọc mã vạch Aztec để xác minh kết quả. Khi hoàn thành, bạn sẽ có thể nhúng bất kỳ tải trọng nhị phân nào—tệp, hàm băm, hoặc dữ liệu được mã hóa—trực tiếp vào một ký hiệu Aztec.
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Mã Hóa Văn Bản Mã Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo mã vạch Aztec với sửa lỗi trong .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

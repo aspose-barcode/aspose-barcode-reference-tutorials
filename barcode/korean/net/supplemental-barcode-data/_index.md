@@ -9,10 +9,6 @@ url: /ko/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET으로 EAN-2 바코드 만들기
 
 ## 소개
@@ -106,10 +102,3 @@ A: `SupplementSpace`가 최소 2 X‑Dimension 단위인지, Quiet Zone이 스
 **마지막 업데이트:** 2026-03-07  
 **테스트 환경:** Aspose.BarCode for .NET 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

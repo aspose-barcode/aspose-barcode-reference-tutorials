@@ -43,10 +43,6 @@ title: สร้างบาร์โค้ดด้วยข้อมูลใ�
 url: /th/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดด้วยข้อมูลใน C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **สร้างบาร์โค้ดด้วยข้อมูล** ในแอป .NET แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำการติดแท็กสินค้าคงคลัง, พิมพ์ตั๋ว, หรือฝังข้อมูลในการสแกนบนมือถือ การเชี่ยวชาญการสร้างบาร์โค้ดเป็นทักษะที่มีประโยชน์สำหรับนักพัฒนา C# ทุกคน
@@ -218,8 +214,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

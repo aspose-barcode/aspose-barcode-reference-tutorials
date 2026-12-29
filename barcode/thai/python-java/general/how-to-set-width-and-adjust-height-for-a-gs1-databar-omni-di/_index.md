@@ -59,10 +59,6 @@ title: วิธีตั้งความกว้างและปรับ�
 url: /th/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความกว้างและปรับความสูงสำหรับบาร์โค้ด GS1 DataBar Omni‑Directional ใน C#
 
 การตั้งความกว้างของบาร์โค้ด GS1 DataBar Omni‑Directional เป็นงานที่พบบ่อยเมื่อคุณต้องการขนาดที่แม่นยำสำหรับอุปกรณ์สแกน ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีเปลี่ยนความสูง** เพื่อให้บาร์โค้ดพอดีกับเลย์เอาต์ของคุณอย่างสมบูรณ์ คู่มือจะพาคุณผ่านกระบวนการทั้งหมด ตั้งแต่การตั้งค่าโปรเจกต์จนถึงตัวอย่างโค้ดที่สามารถรันได้เต็มรูปแบบ
@@ -242,8 +238,3 @@ namespace BarcodeDemo
 - [วิธีเปลี่ยนความสูงของบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [วิธีใช้ตัวสร้างบาร์โค้ด C# เพื่อสร้างบาร์โค้ด DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

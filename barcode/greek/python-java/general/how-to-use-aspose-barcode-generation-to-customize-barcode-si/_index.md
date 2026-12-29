@@ -36,10 +36,6 @@ title: Πώς να χρησιμοποιήσετε τη δημιουργία barc
 url: /el/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε τη δημιουργία barcode Aspose για προσαρμογή του μεγέθους barcode σε C#
 
 Αν χρειάζεται να εκτελέσετε τη δημιουργία barcode Aspose και να ελέγξετε το ακριβές μέγεθος του αποτελέσματος, αυτός ο οδηγός σας δείχνει τη διαδικασία από την αρχή μέχρι το τέλος. Θα δείτε πώς να ορίσετε το πλάτος του μονάδας (module width), να αλλάξετε το ύψος των γραμμών (bar height) και να αποθηκεύσετε το αποτέλεσμα ως εικόνα PNG—όλα σε λίγα σύντομα βήματα.
@@ -172,8 +168,3 @@ namespace BarcodeDemo
 - [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

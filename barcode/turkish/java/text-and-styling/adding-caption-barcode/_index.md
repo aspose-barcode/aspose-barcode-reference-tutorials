@@ -15,10 +15,6 @@ url: /tr/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Barcode Java Kullanarak Barkod'a Başlık Nasıl Eklenir
 
 ## Giriş
@@ -140,10 +136,3 @@ Aspose.BarCode topluluk forumu destek ve tartışma için mükemmel bir yerdir. 
 **Son Güncelleme:** 2026-05-04  
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

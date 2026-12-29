@@ -8,10 +8,6 @@ url: /zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 DataMatrix 範例
 
 如果您正在尋找在 .NET 應用程式中**建立條碼影像 C#**的可靠方法，Aspose.BarCode for .NET 讓此過程變得簡單。這個功能強大的函式庫支援廣泛的條碼類型，包括 GS1 DataMatrix，並提供簡潔的 API，讓您專注於業務邏輯，而不必處理低階條碼細節。在接下來的幾分鐘內，我們將逐步示範完整的實作範例，說明如何產生 GS1 DataMatrix 條碼、客製化外觀，並將其儲存為影像檔案。
@@ -129,10 +125,3 @@ A: 提升 X‑dimension、加入靜區 (`gen.Parameters.Barcode.Margin`)，並�
 **最後更新：** 2026-02-22  
 **測試環境：** Aspose.BarCode for .NET（最新版本）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 使用 C# 创建 PDF417 条码 – 完整编程指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF417 条码 – 完整编程指南
 
 是否曾经想过在 .NET 项目中 **创建 PDF417 条码**，却要在无尽的论坛帖子中苦苦寻找答案？你并不孤单。无论是构建票务系统、登机牌打印机，还是安全身份证，PDF417 条码都能将大量数据压缩到紧凑且可扫描的图像中。
@@ -210,7 +206,6 @@ namespace Pdf417Demo
 
 动手试一试，调整列数、尝试不同颜色，让条码为你的数据密集型应用分担重任。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -218,8 +213,3 @@ namespace Pdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

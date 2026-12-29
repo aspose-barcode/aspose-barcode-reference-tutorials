@@ -57,10 +57,6 @@ title: Vonalkód-generátor példa C#-ban – Oszlopok, sorok beállítása és 
 url: /hu/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód Generátor Példa C#‑ban – Teljes Bemutató
 
 Gondolkodtál már azon, hogyan lehet **barcode generator example**-t létrehozni C#‑ban, amely lehetővé teszi az oszlopok, sorok finomhangolását, majd az eredmény képként való exportálását? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors megoldásra van szüksége DataBar Expanded Stacked vonalkódok egyedi elrendezési beállításokkal történő generálásához. Ebben az oktatóanyagról lépésről‑lépésre megoldjuk ezt a problémát, megmutatva, **how to set columns**, **how to set rows**, és végül **export barcode image** fájlokat – mindezt tiszta, production‑ready kóddal.
@@ -261,8 +257,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

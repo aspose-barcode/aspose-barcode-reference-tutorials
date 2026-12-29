@@ -16,10 +16,6 @@ url: /ru/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение штрихкодов Java – Получение и распознавание штрихкодов
 
 ## Введение
@@ -149,10 +145,3 @@ A: Вы можете получить временную лицензию **[з�
 **Последнее обновление:** 2026-04-29  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

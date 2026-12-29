@@ -15,10 +15,6 @@ url: /th/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน Java – เพิ่มขอบด้วย Aspose
 
 การสร้างภาพบาร์โค้ดใน Java เป็นความต้องการทั่วไปและนักพัฒนาหลายคนสงสัย **วิธีเพิ่มขอบ** เพื่อทำให้บาร์โค้ดโดดเด่นบนเอกสารที่พิมพ์หรือหน้าจอ ในคู่มือนี้คุณจะ **สร้างภาพบาร์โค้ด java** และเรียนรู้วิธี **generate barcode with border** ด้วยไลบรารี Aspose.BarCode ซึ่งให้คุณควบคุมสไตล์ ความกว้าง สีและระยะขอบได้เต็มที่
@@ -174,10 +170,3 @@ A: มี, คุณสามารถสำรวจคุณสมบัติ
 **อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบกับ:** Aspose.BarCode 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

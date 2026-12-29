@@ -10,10 +10,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل ارتفاع الباركود للباركود أحادي البعد Databar
 
 في عالم وضع العلامات الآلية، **كيفية تعديل أبعاد الباركود** يمكن أن تكون الفارق بين عملية مسح ناجحة وأخرى فاشلة. مع Aspose.BarCode for .NET تحصل على تحكم دقيق بالبكسل في كل عنصر، بما في ذلك ارتفاع الخطوط. يوضح هذا الدرس الخطوات الدقيقة لتغيير ارتفاع الباركود (بالبكسل) لباركود أحادي البعد Databar، حتى تتمكن من تعديل النتيجة لتناسب عبوتك أو طباعةك أو متطلبات واجهة المستخدم. لنبدأ!
@@ -130,10 +126,3 @@ gen.Save($"{path}DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

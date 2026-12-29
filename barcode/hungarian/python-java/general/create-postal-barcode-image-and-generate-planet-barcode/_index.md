@@ -34,10 +34,6 @@ title: Postai vonalkód kép létrehozása és bolygó vonalkód generálása
 url: /hu/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód kép létrehozása és planet vonalkód generálása
 
 Postai vonalkód képet hozunk létre C#-ban az Aspose.BarCode könyvtár segítségével. Ha planet vonalkódot vagy RM4SCC vonalkódokat kell generálnia levelezési alkalmazásokhoz, ez a bemutató egy teljes, azonnal futtatható megoldást nyújt.
@@ -167,8 +163,6 @@ Ha bármelyik kép torzultnak tűnik, ellenőrizze a következőket:
 
 Másolja az alábbi kódot egy új C# konzolprojektbe. .NET 6.0-val fordítható, és automatikusan előállítja mind a négy vonalkód képet.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -176,8 +170,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre postai vonalkód képet egyedi magasságokkal C#-ban](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Hogyan hozzunk létre RM4SCC vonalkódot és generáljunk planet vonalkódot C#-ban](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Postai vonalkód kép létrehozása C#-ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

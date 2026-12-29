@@ -35,10 +35,6 @@ title: Как сохранить штрих‑код — руководство 
 url: /ru/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код – Полный C#‑урок
 
 Когда‑нибудь задавались вопросом **как сохранить штрих‑код** напрямую из вашего C#‑приложения? Вы не одиноки — разработчикам постоянно нужен надёжный способ генерировать DataBar и затем экспортировать изображение штрих‑кода для счетов, билетов или этикеток. В этом руководстве мы пройдёмся по лаконичному, сквозному решению, использующему класс **BarcodeGenerator**, чтобы вы могли создать DataBar, настроить соотношение сторон и, наконец, экспортировать изображение штрих‑кода всего в несколько строк кода.
@@ -241,8 +237,3 @@ namespace BarcodeDemo
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

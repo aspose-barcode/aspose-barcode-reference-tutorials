@@ -66,10 +66,6 @@ title: วิธีบันทึกบาร์โค้ดและสร้�
 url: /th/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดและสร้าง PDF417 ด้วย Aspose ใน C#
 
 การบันทึกบาร์โค้ดโดยใช้ Aspose.BarCode ใน C# เป็นความต้องการทั่วไปเมื่อคุณต้องการฝังข้อมูลในไฟล์รูปภาพ คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมดของการสร้างบาร์โค้ด PDF417 พร้อมเมตาดาต้าแบบแมโครและบันทึกผลลัพธ์เป็นภาพ PNG เมื่อเสร็จคุณจะรู้ **วิธีสร้าง PDF417**, **วิธีตั้งค่า PDF417** และที่สำคัญที่สุด **วิธีบันทึกไฟล์บาร์โค้ด** อย่างโปรแกรม
@@ -189,8 +185,3 @@ Aspose.BarCode เปิดเผยพารามิเตอร์เฉพ�
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode และเพิ่มเมตาดาต้า](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

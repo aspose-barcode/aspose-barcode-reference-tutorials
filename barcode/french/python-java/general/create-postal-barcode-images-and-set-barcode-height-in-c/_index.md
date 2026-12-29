@@ -35,10 +35,6 @@ title: Créer des images de code‑barres postal et définir la hauteur du code�
 url: /fr/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des images de code-barres postaux et définir la hauteur du code-barres en C#
 
 Si vous devez **créer des images de code-barres postaux** pour des applications d'envoi, ce guide vous présente une solution complète, prête à l'emploi. Vous verrez un **exemple de générateur de code-barres C#** qui produit à la fois les codes-barres Planet et RM4SCC et apprenez comment **modifier la hauteur du code-barres** sans quitter le code.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un code‑barres postal en C# – Exemple complet de générateur](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – modifier la hauteur du code‑barres](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Créer une hauteur personnalisée de code‑barres – Codes‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Barkod Üreticisi C# – DataBar Expanded Stacked Görselleri Oluştur
 url: /tr/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Üreticisi C# – DataBar Expanded Stacked Tam Kılavuzu
 
 Hiç **barcode generator c#**'ı kullanarak saniyeler içinde net, taranabilir görüntüler üretmenin nasıl olduğunu merak ettiniz mi? Belki boş bir projeye bakıyorsunuz, sütunların ya da satırların nereye gideceğinden emin değilsiniz ya da *barkod görüntüsü oluştur* dosyalarını baş ağrısı olmadan nasıl oluşturacağınızı bilmiyorsunuz. Merak etmeyin, doğru yerdesiniz. Bu öğreticide küçük bir konsol uygulaması kuracağız, bir DataBar Expanded Stacked barkodu oluşturacağız, düzenini ayarlayacağız ve sonucu PNG olarak kaydedeceğiz—hepsini **barcode generator c#** kütüphanesiyle.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Barkod görüntüsü oluştur c# – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

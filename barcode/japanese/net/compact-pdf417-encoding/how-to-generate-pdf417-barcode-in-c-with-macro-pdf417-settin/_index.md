@@ -33,10 +33,6 @@ title: C#でMacro‑PDF417設定を使用してPDF417バーコードを生成す
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Macro‑PDF417 設定を使用して PDF417 バーコードを生成する方法
 
 ドキュメントワークフローで **PDF417 バーコードの生成方法** が必要な場合、本ガイドでは正確な手順を示します。Macro‑PDF417 パラメータの設定方法、バーコードのサイズ指定、結果を PNG 画像としてエクスポートする方法を、単一の実行可能な C# プログラムで解説します。
@@ -204,8 +200,3 @@ namespace Pdf417MacroDemo
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

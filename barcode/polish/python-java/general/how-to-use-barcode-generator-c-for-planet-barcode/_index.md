@@ -33,10 +33,6 @@ title: Jak używać generatora kodów kreskowych C# dla kodu Planet
 url: /pl/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych C# dla kodu Planet
 
 Jeśli potrzebujesz **generatora kodów kreskowych C#**, który potrafi wygenerować kod Planet, ten przewodnik dostarczy Ci kompletne rozwiązanie. Dowiesz się, **jak generować dane kodu kreskowego**, jak dostosować jego wygląd oraz **jak wyeksportować obraz kodu kreskowego** jako plik PNG przy użyciu kilku linijek kodu.
@@ -182,17 +178,10 @@ Te rozszerzenia pogłębią Twoją wiedzę o automatyzacji kodów kreskowych w .
 
 **Podsumowanie:** Ten tutorial przedstawił kompletny **workflow generatora kodów kreskowych C#** — tworzenie kodu Planet, dostosowywanie jego wyglądu oraz **eksportowanie obrazu kodu kreskowego** jako PNG. Ten sam schemat możesz zastosować do innych symbologii, formatów obrazu i miejsc docelowych. Powodzenia w kodowaniu!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki zaprezentowane w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Generator kodów kreskowych C# – generowanie obrazu kodu](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Tworzenie obrazu kodu Planet w C# – Jak wygenerować kod pocztowy](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

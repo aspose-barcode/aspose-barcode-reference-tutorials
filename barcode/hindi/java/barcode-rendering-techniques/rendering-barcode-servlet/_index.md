@@ -76,10 +76,6 @@ url: /hi/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में सर्वलेट को बारकोड रेंडर करना
 
 ## परिचय
@@ -238,10 +234,3 @@ public class RenderBarcodeToServlet extends HttpServlet {
 - [Aspose के साथ जावा में बारकोड जनरेट करना और प्रिंट करना](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [बारकोड रेंडरिंग तकनीकें](/barcode/java/barcode-rendering-techniques/)
 - [Aspose.BarCode for Java के साथ Code128 बारकोड जनरेट करें और कोड टेक्स्ट सेट करें](/barcode/java/text-and-styling/setting-code-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

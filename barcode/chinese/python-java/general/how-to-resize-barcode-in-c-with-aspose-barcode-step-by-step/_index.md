@@ -44,10 +44,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 调整条形码大小 – 步骤指
 url: /zh/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 调整条形码大小 – 步骤指南
 
 如果您需要在 .NET 应用程序中 **如何调整条形码大小**，本教程提供了可以直接复制粘贴并立即运行的完整代码。您将学习如何 **生成条形码 C#** 代码、调整条码高度，以及 **导出条形码图像** 文件，而无需离开 IDE。
@@ -247,8 +243,3 @@ Saved 60‑pixel barcode.
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 如何打印 Aspose.Barcode（Python）版本
 url: /zh/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中打印 Aspose.Barcode 的版本
 
 是否曾好奇在调试或设置 CI 流水线时 **如何打印版本** 的 Aspose.Barcode 库？这一步虽小，却可能导致服务器上的库与本地副本不一致时出现神秘的错误。在本指南中，我们将演示 **如何获取版本** 信息，甚至涵盖 **如何检查版本** 兼容性，以便在生成条码之前做好准备。
@@ -249,8 +245,3 @@ else:
 - [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
 - [如何在 .NET 中使用 Aspose.BarCode 读取 DataMatrix 条码](/barcode/english/net/datamatrix-barcode-reading/)
 - [如何在 .NET 中使用 Aspose.BarCode 生成自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

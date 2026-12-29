@@ -78,10 +78,6 @@ title: bolygó vonalkód kép létrehozása – Lépésről‑lépésre útmutat
 url: /hu/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # planet vonalkód kép létrehozása – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk planet vonalkódot** egy levelezési rendszerhez vagy logisztikai alkalmazáshoz? Nem vagy egyedül ezzel a kérdéssel. Ebben az útmutatóban végigvezetünk mindenen, ami a **planet vonalkód kép** fájlok létrehozásához szükséges, a `BarcodeGenerator` osztály alapjaitól kezdve az X‑dimenzió finomhangolásáig és a kitöltött sávok üres sávokra cseréléséig.
@@ -306,8 +302,3 @@ Az alábbi útmutatók szorosan kapcsolódnak a bemutatott technikákhoz, és to
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

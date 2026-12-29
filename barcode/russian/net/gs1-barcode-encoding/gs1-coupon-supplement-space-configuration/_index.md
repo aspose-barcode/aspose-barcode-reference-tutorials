@@ -84,10 +84,6 @@ url: /ru/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация пространства дополнения купона GS1
 
 В этом руководстве вы **создадите пользовательское пространство штрих‑кода** для пространства дополнения купона GS1, используя Aspose.BarCode for .NET. Регулировка пространства дополнения необходима, когда нужно **повысить читаемость штрих‑кода** на сканерах низкого разрешения или соответствовать требованиям розничных маржей. К концу этого руководства вы поймёте, почему пространство дополнения важно, как задать его программно и как генерировать изображения с разными значениями пикселей.
@@ -199,11 +195,3 @@ A: Да, запросите пробную лицензию на сайте [Asp
 
 - [Создание штрих‑кода Databar Aspose.BarCode с помощью .NET API – конфигурация строк и столбцов](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode for .NET – пошаговое руководство](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

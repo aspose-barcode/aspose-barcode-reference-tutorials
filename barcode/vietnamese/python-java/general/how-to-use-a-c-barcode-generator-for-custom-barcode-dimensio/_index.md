@@ -35,10 +35,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho kích thước mã vạc
 url: /vi/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng trình tạo mã vạch C# cho kích thước mã vạch tùy chỉnh
 
 Nếu bạn cần một **c# barcode generator** cho phép **thay đổi kích thước mã vạch** ngay lập tức, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng ta sẽ tạo một mã vạch DataBar Expanded Stacked, điều chỉnh chiều rộng và chiều cao bằng cách đặt các cột và hàng tùy chỉnh, và lưu ba hình ảnh mẫu.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cách điều chỉnh kích thước mã vạch – Tỷ lệ khung hình Codablock F với Aspose.BarCode cho .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

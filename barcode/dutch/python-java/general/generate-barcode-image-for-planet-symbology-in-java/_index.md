@@ -33,10 +33,6 @@ title: Genereer barcode‑afbeelding voor Planet‑symbologie in Java
 url: /nl/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑afbeelding genereren voor Planet‑symbologie in Java
 
 Als je een **barcode‑afbeelding** voor de Planet‑symbologie moet **genereren**, leidt deze gids je door het volledige proces. Of je nu een postautomatiseringssysteem of een aangepaste traceeroplossing bouwt, je leert hoe je een **planet‑barcode** maakt met **aangepaste barcode‑afmetingen** en omtrek‑ (lege) strepen.
@@ -196,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een planet‑barcode met gevulde en lege strepen](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [planet‑barcode afbeelding maken – Stapsgewijze gids](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Hoe barcode genereren in Java: Een exacte barcode‑afbeelding maken](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

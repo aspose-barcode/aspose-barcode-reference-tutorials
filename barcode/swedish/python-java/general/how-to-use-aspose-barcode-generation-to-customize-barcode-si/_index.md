@@ -36,10 +36,6 @@ title: Hur du använder Aspose streckkodsgenerering för att anpassa streckkoden
 url: /sv/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du använder Aspose barcode generation för att anpassa streckkodsstorlek i C#
 
 Om du behöver utföra Aspose barcode generation och kontrollera den exakta storleken på resultatet, visar den här guiden hela processen. Du kommer att se hur du ställer in modulbredden, ändrar stapelhöjden och sparar resultatet som en PNG‑bild – allt i några korta steg.
@@ -170,8 +166,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur du anpassar streckkodsdimensioner i Java med Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hur du ställer in anpassad streckkodsstorlek i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Ställ in streckkodsmarginaler i Java – Justera streckkodsbildens avstånd med Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

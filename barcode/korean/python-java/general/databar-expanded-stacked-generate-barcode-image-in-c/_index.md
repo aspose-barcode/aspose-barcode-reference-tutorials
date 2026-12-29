@@ -61,10 +61,6 @@ title: 'Databar 확장 스택형: C#로 바코드 이미지 생성'
 url: /ko/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: C#에서 바코드 이미지 생성
 
 C#에서 **databar expanded stacked** 바코드 이미지를 생성해야 한다면, 이 가이드는 **바코드 생성 방법**을 정확히 보여줍니다. 사용자 지정 열 및 행 레이아웃으로 바코드 이미지를 생성하는 방법을 확인할 수 있습니다. 열 설정, 행 설정, 그리고 IDE를 떠나지 않고 결과 이미지를 저장하는 방법을 배울 수 있습니다.
@@ -230,8 +226,3 @@ namespace DatabarExpandedStackedDemo
 - [바코드 이미지 생성 – GS1 쿠폰 UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

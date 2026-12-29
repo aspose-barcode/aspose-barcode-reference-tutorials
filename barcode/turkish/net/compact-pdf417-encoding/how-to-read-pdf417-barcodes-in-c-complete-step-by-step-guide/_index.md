@@ -61,10 +61,6 @@ title: C#'ta PDF417 barkodlarını nasıl okuyabilirsiniz – tam adım adım re
 url: /tr/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 barkodlarını okuma – adım adım tam kılavuz
 
 Bir .NET uygulamasında **how to read pdf417** ihtiyacınız varsa, bu kılavuz tam olarak ihtiyacınız olan kodu ve mantığı gösterir. İlk iki cümle sonunda popüler `BarCodeReader` sınıfını kullanarak C#’ta barkod görüntüsünü nasıl okuyacağınızı öğrenecek ve Macro PDF417 meta verilerinin her bir parçasını çıkaran çalıştırmaya hazır bir örnek elde edeceksiniz.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

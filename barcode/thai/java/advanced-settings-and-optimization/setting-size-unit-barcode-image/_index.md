@@ -76,10 +76,6 @@ url: /th/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง code128 barcode java: ตั้งหน่วยขนาดสำหรับภาพ Barcode
 
 ## บทนำ
@@ -211,15 +207,8 @@ A: ไลบรารีนี้รองรับหลายสิบสั�
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Barcode Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [วิธีสร้างป้าย barcode ขนาดเล็กใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [กำหนดขนาด Barcode แบบกำหนดเองใน Java - ตั้งค่ามิติที่แม่นยำด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

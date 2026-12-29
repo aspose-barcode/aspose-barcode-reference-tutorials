@@ -30,10 +30,6 @@ title: Skapa streckkodbild i C# med exempel på streckkodsgenerator
 url: /sv/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild C# med exempel på streckkodsgenerator
 
 Om du behöver **create barcode image C#** för produktmärkning, lagerhantering eller mobilskanning, visar den här guiden en komplett lösning. Du kommer att se ett **barcode generator example C#** som konfigurerar modulbredd, stapelhöjd och sparar PNG-filer på bara några kodrader.
@@ -193,8 +189,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Barcode Generator Example i C# – Ställ in kolumner, rader och exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Skapa streckkodbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Barcode Generator Example – Bygg DataBar‑bild i C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

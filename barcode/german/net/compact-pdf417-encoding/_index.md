@@ -54,10 +54,6 @@ url: /de/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417-Barcode generiert – Kompakte PDF417-Codierung
 
 ## Einführung
@@ -138,7 +134,6 @@ Die hohe Datendichte und robuste Fehlerkorrektur von Compact PDF417 machen ihn f
 
 ## Compact PDF417 Codierungs‑Tutorials
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
-
 
 ### [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
@@ -347,9 +342,3 @@ Erfahren Sie, wie Sie mit Aspose.BarCode in C# einen Micro PDF417 Barcode erzeug
 ### [Wie man ein Barcode‑Bild mit PDF417 unter Verwendung von Aspose.BarCode in C# erstellt](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 Erfahren Sie, wie Sie mit Aspose.BarCode ein PDF417‑Barcode‑Bild in C# erzeugen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

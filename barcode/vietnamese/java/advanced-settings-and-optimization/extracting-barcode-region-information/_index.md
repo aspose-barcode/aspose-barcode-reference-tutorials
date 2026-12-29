@@ -53,10 +53,6 @@ url: /vi/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch java và trích xuất vùng từ hình ảnh
 
 Trong các ứng dụng Java hiện đại, **việc đọc mã vạch từ một hình ảnh** là một yêu cầu phổ biến—bất kể bạn đang xây dựng hệ thống quản lý tồn kho, máy kiểm tra vé, hay các giải pháp mobile‑first. Aspose.BarCode for Java giúp thực hiện nhiệm vụ này một cách đơn giản, cho phép bạn trích xuất thông tin vùng mã vạch một cách chính xác chỉ với vài dòng code. Trong hướng dẫn này, chúng tôi sẽ đi qua một **ví dụ đọc mã vạch java đầy đủ**, chỉ cho bạn cách **nhận dạng mã vạch trong hình ảnh**, và giải thích tại sao việc trích xuất vùng mã vạch lại quan trọng cho các quy trình xử lý tiếp theo.
@@ -182,10 +178,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

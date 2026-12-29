@@ -56,10 +56,6 @@ title: Como salvar código de barras em C# – Gerar códigos de barras PDF417
 url: /pt/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Código de Barras em C# – Gerar Códigos PDF417
 
 Já se perguntou **como salvar código de barras** como imagens diretamente da sua aplicação C#? Talvez você esteja construindo um sistema de bilhetagem, um rastreador de inventário ou apenas precise de uma forma rápida de incorporar dados em um formato imprimível. Seja como for, você chegou ao lugar certo. Neste guia vamos percorrer passo a passo como gerar um código de barras PDF417 e persistir como um arquivo PNG — sem bibliotecas misteriosas, sem truques ocultos.
@@ -228,8 +224,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Criar Código de Barras – PDF417 Compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Como Salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

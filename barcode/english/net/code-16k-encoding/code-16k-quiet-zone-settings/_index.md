@@ -34,10 +34,6 @@ schemas:
     answer: Yes, you can access a free trial of Aspose.BarCode for .NET [here](https://releases.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode
 
 ## Introduction
@@ -163,15 +159,8 @@ If you encounter any challenges, the Aspose.BarCode community is ready to help �
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Customize Barcode – Code 16K Encoding with .NET](/barcode/net/code-16k-encoding/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

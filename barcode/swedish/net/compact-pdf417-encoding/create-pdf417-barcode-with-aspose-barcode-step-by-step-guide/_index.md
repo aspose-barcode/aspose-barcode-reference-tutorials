@@ -31,10 +31,6 @@ title: Skapa PDF417-streckkod med Aspose.BarCode – steg‑för‑steg‑guide
 url: /sv/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF417-streckkod med Aspose.BarCode – steg‑för‑steg‑guide
 
 Om du behöver **skapa PDF417-streckkod** i en .NET‑applikation visar den här guiden hur du genererar PDF417-streckkod med Aspose.BarCode. Du får se ett komplett, färdigt‑att‑köra‑exempel, förstå varför varje inställning är viktig, och lära dig hur du anpassar koden för olika scenarier.
@@ -221,8 +217,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man genererar PDF417‑streckkod – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

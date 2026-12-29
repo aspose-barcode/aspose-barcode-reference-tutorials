@@ -55,10 +55,6 @@ url: /hu/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java vonalkód generálása – vonalkód hozzáadása PDF-hez az Aspose segítségével
 
 ## Bevezetés
@@ -192,10 +188,3 @@ Most már tudod, **how to generate barcode Java**-t, és hogyan ágyazd be PDF d
 - [Vonalkód hozzáadása PDF-hez – Vonalkód alapok](/barcode/java/barcode-basics/)
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/java/barcode-rendering-techniques/)
 - [Java vonalkód generálása: mentés adatfolyamokba az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

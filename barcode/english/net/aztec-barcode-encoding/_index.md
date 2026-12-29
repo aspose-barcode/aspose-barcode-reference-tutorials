@@ -61,10 +61,6 @@ schemas:
       is required for production deployments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Barcode Encoding
 
 Are you ready to dive into the world of Aztec Barcode Encoding and learn how to **create Aztec barcode** images with Aspose.BarCode for .NET? This library gives you full control over size, error correction, and data representation, making it ideal for everything from mobile ticketing to inventory tracking.
@@ -166,15 +162,8 @@ A: A free evaluation license is available for testing; a commercial license is r
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

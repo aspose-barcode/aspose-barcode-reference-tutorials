@@ -56,10 +56,6 @@ title: Vytvořte všesměrový čárový kód v C# – průvodce krok za krokem
 url: /cs/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vytvořte omni‑directional čárový kód v C# – krok za krokem průvodce
 
 Už jste se někdy zamýšleli, jak v C# vygenerovat čárový kód, který splňuje symbologii GS1 DataBar Omni‑Directional? Nejste sami. V tomto tutoriálu **vytvoříme omni‑directional čárový kód** od nuly, upravíme X‑dimenzi a pohráváme si s výškou čáry — vše pomocí knihovny Aspose.BarCode.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Как создать штрих‑код FCC 11 в C# с помощь�
 url: /ru/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрихкод FCC 11 в C# с Aspose.BarCode
 
 Если вам нужно **создать штрихкод FCC 11** в .NET‑приложении, это руководство покажет точный код, который требуется. Вы увидите, как настроить размеры штрихкода, выбрать правильную таблицу кодирования и сохранить результат в виде PNG‑файла.
@@ -223,8 +219,6 @@ Australia Post определяет три таблицы кодирования
 
 Ниже представлена автономная программа, которую можно скопировать в новый консольный проект (`dotnet new console`) и выполнить без изменений.
 
-
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -232,8 +226,3 @@ Australia Post определяет три таблицы кодирования
 - [Как генерировать штрихкод java – штрихкод Australia Post с Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Создание одноразмерного Databar GS1 Encoding с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Как создать тихую зону штрихкода .NET для Code 16K с помощью Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

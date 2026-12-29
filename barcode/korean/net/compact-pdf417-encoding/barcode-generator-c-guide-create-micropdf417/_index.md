@@ -34,10 +34,6 @@ title: '바코드 생성기 C# 가이드: MicroPdf417 만들기'
 url: /ko/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# 가이드: MicroPdf417 만들기
 
 .NET 프로젝트에 **barcode generator C#**이 필요하다면, 이 튜토리얼은 처음부터 MicroPdf417 바코드를 만드는 과정을 단계별로 안내합니다. **바코드 생성 방법**, 치수 변경, 열 설정, 그리고 **바코드 크기 맞춤**을 손쉽게 배울 수 있습니다.
@@ -202,13 +198,7 @@ namespace MicroPdf417Demo
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

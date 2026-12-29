@@ -53,10 +53,6 @@ title: Menghasilkan Barcode Pos di C# – Panduan Lengkap dengan Planet Barcode
 url: /id/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Planet Barcode
 
 Pernah membutuhkan untuk **generate postal barcode** dalam proyek .NET tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat membangun solusi pengiriman, terutama ketika layanan pos menuntut simbol **Planet** tertentu.  
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghasilkan barcode java – Barcode Australia Post dengan Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Hasilkan gambar barcode – Code 93 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

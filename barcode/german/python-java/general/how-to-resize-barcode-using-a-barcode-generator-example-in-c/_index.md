@@ -45,10 +45,6 @@ title: Wie man einen Barcode mit einem Barcode‑Generator‑Beispiel in C# skal
 url: /de/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode mit einem Barcode‑Generator‑Beispiel in C# skaliert
 
 Wenn Sie **wie man Barcode**‑Bilder in einem .NET‑Projekt skalieren müssen, zeigt diese Anleitung die komplette Lösung. Sie sehen ein kompaktes **barcode generator example C#**, das die Balkenhöhe von 30 px auf 60 px ändert und jede Version als PNG‑Datei speichert.
@@ -239,14 +235,8 @@ Dieses Muster skaliert gut für die Batch‑Verarbeitung von Produktkatalogen.
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellenőrzőösszeg és validálás
 
 A modern Java alkalmazásokban a **codabar vonalkód generálása**, miközben biztosítjuk, hogy az ellenőrzőösszeg érvényes, elengedhetetlen az adat integritás és a megbízható beolvasás érdekében. Ez a tutorial, az Aspose.BarCode for Java által támogatott, megmutatja, hogyan hozhat létre egy Codabar vonalkódot, jelenítheti meg annak ellenőrzőösszegét, és validálhatja az eredményt, hogy szoftvere robusztus, biztonságos és termelésre kész maradjon.
@@ -148,10 +144,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak vytvořit PNG čárový kód v C# – krok za krokem průvodce
 url: /cs/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit barcode PNG v C# – krok za krokem
 
 Pokud potřebujete **vytvořit barcode PNG** soubory z C# kódu, tento tutoriál vám ukáže kompletní řešení během několika řádků. Uvidíte, jak nastavit sloupce, upravit velikost modulu a uložit kompaktní PDF417 čárový kód jako PNG obrázek – vše v jednom snadno čitelném příkladu.
@@ -279,8 +275,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit PDF417 čárový kód a uložit jej jako PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Jak vytvořit PDF417 čárový kód a nastavit jeho velikost v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Jak vytvořit PDF417 čárový kód v C# s kompaktním režimem](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

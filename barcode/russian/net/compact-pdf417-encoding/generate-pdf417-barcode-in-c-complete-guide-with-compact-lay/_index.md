@@ -53,10 +53,6 @@ title: Генерация штрихкода PDF417 в C# – полное ру
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация PDF417 barcode в C# – полное руководство
 
 Если вам нужно **generate PDF417 barcode** в приложении .NET, этот учебник покажет, как это сделать. Вы увидите лаконичный, готовый к продакшну пример, который создает компактный PDF417 штрих‑код, настраивает X‑dimension и сохраняет результат в виде PNG‑изображения.
@@ -244,8 +240,3 @@ generator = new BarcodeGenerator(EncodeTypes.Pdf417, base64);
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как сгенерировать изображение штрих‑кода с настройкой дополнительного пространства с помощью Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

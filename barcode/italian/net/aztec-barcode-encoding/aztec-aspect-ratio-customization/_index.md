@@ -57,10 +57,6 @@ url: /it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET
 
 ## Risposte rapide
@@ -204,15 +200,8 @@ A: Aspose.BarCode supporta pienamente Unicode. Il campione `"Åspóse.Barcóde©
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Codifica del testo del codice Aztec con Aspose.BarCode per .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Come creare un codice a barre Aztec con correzione degli errori in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Padroneggiare la modalità simbolo Aztec con Aspose.BarCode per .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

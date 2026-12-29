@@ -51,10 +51,6 @@ url: /vi/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khắc phục mã vạch mờ bằng cách đặt DPI trong Java
 
 ## Giới thiệu
@@ -205,10 +201,3 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách khắc p
 - [Cách tạo mã vạch Aspose Java - Điều chỉnh chất lượng hình ảnh](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cách tạo hình ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Kích thước mã vạch tùy chỉnh Java – Cài đặt nâng cao và tối ưu hóa](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

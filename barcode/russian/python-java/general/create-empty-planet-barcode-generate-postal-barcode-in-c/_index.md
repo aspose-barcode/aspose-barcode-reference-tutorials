@@ -35,10 +35,6 @@ title: Создать пустой планетарный штрих‑код, �
 url: /ru/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой Planet штрих‑код, сгенерировать почтовый штрих‑код в C#
 
 Если вам нужно **создать пустой Planet штрих‑код** для почтовой системы, это руководство покажет, как сделать это с помощью Aspose.BarCode для .NET. Вы также узнаете **как генерировать почтовый штрих‑код** в виде изображений, таких как Planet и RM4SCC, настроить ширину полос и управлять параметром заполненных‑полос.
@@ -138,8 +134,3 @@ RM4SCC — более новый штрих‑код USPS, который код
 - [Как создать Planet штрих‑код PNG с C# – пошаговое руководство](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Создание почтового штрих‑кода в C# – полное руководство с Planet штрих‑кодом](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Как сгенерировать почтовый штрих‑код в C# с Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man genererar PDF417‑streckkod i C# med Barcode Generator
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du PDF417‑streckkod i C# med Barcode Generator
 
 Om du behöver **generera PDF417‑streckkod** i en .NET‑applikation, visar den här guiden en färdig‑att‑köra lösning. Med **barcode generator C# PDF417**‑biblioteket kan du styra dimensioner, kolumner, rader och bildformat med bara några rader kod.
@@ -194,8 +190,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

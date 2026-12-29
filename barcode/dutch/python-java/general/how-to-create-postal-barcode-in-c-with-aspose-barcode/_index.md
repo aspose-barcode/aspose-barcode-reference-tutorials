@@ -58,10 +58,6 @@ title: Hoe maak je een postbarcode in C# met Aspose.Barcode
 url: /nl/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een postbarcode in C# met Aspose.Barcode
 
 Als je een **postbarcode moet maken** voor een mailsysteem, laat deze gids je precies zien hoe je dat doet in C#. Je leert **hoe je barcode‑bestanden opslaat**, schakelt tussen gevulde en lege balkstijlen, en **Planet‑barcode‑afbeeldingen genereert** met de Aspose.Barcode‑bibliotheek.
@@ -227,17 +223,10 @@ Door met deze variaties te experimenteren, beheer je **hoe je barcode‑c# gener
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe maak je een postbarcode in C# met Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [Hoe genereer je een postbarcode in C# – planet‑voorbeeld](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [Hoe maak je een postbarcode in C# met aangepaste grootte en PNG‑output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: C#에서 DataBar Stacked을 사용하여 바코드 크기 변경 방법
 url: /ko/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DataBar Stacked를 사용하여 바코드 크기 변경하는 방법
 
 .NET 애플리케이션에서 **how to change barcode size**가 필요하다면, 이 가이드는 DataBar Stacked Omni‑Directional 바코드 생성기를 사용한 정확한 단계를 보여줍니다. X‑dimension을 픽셀 단위로 제어하고, 바코드 종횡비를 조정하며, 결과를 PNG 파일로 저장하는 방법을 확인할 수 있습니다.
@@ -204,8 +200,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [바코드 크기 조정 방법 – Codablock F 종횡비 조정 with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [맞춤 종횡비를 사용한 Aztec 바코드 생성 방법 with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [One-Dimensional Databar의 바코드 높이 생성 및 조정 방법 with Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cómo crear un código de barras rm4scc y controlar su altura en C#
 url: /es/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un código de barras rm4scc y controlar su altura en C#
 
 Si necesita **create rm4scc barcode** para un sistema de correo, esta guía le muestra exactamente cómo generar códigos de barras postales y establecer una altura de barra precisa. Verá tanto el enfoque predeterminado (tamaño automático) como la técnica de altura explícita, para que pueda elegir el método que coincida con los requisitos de su diseño.
@@ -252,8 +248,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar código de barras postal en C# con dimensiones personalizadas](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Cómo crear código de barras Planet PNG con C# – guía paso a paso](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Cómo establecer ancho y generar un código de barras Planet en C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

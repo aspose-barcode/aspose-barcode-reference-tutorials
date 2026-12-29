@@ -36,10 +36,6 @@ title: Générateur de codes-barres C# – Créer des images DataBar Expanded St
 url: /fr/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# – Guide complet sur DataBar Expanded Stacked
 
 Vous vous êtes déjà demandé comment utiliser **barcode generator c#** pour générer des images nettes et lisibles en quelques secondes ? Peut‑être avez‑vous fixé un projet vierge, sans savoir où placer les colonnes ou les rangées, ou comment réellement *generate barcode image* sans prise de tête. Eh bien, vous êtes au bon endroit. Dans ce tutoriel, nous allons créer une petite application console, créer un code‑barres DataBar Expanded Stacked, ajuster sa mise en page, et enregistrer le résultat au format PNG — le tout avec la bibliothèque **barcode generator c#**.
@@ -247,8 +243,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une image de code‑barres DotCode – rangées & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Créer une image de code‑barres c# – Configurer les rangées & colonnes de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Générer une image de code‑barres – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

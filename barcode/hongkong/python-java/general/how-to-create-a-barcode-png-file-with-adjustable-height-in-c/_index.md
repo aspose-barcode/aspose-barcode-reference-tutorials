@@ -43,10 +43,6 @@ title: 如何在 C# 中建立可調整高度的條碼 PNG 檔案
 url: /zh-hant/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立可調整高度的條碼 PNG 檔案
 
 如果你需要在 C# 中建立 **barcode PNG file**，本指南將一步步說明。你將看到完整、可執行的範例，示範 **how to generate barcode** 圖片以及如何 **adjust barcode height** 以因應不同使用情境。
@@ -208,8 +204,3 @@ A: 使用 `generator.Parameters.Image.BackgroundColor = Color.White;`（或任�
 - [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

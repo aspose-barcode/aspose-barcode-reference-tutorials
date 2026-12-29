@@ -33,10 +33,6 @@ title: C# 바코드 생성기 예제 – 너비와 높이 설정
 url: /ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성기 예제 – 너비와 높이 설정
 
 C#에서 **barcode generator example**이 필요하다면, 이 가이드는 X‑dimension 너비를 설정하는 방법, 바 높이를 변경하는 방법, 그리고 바코드 이미지 파일을 생성하는 방법을 보여줍니다. 서로 다른 높이를 가진 두 개의 PNG 파일을 생성하는 완전한 실행 가능한 프로그램을 확인할 수 있습니다.
@@ -215,8 +211,3 @@ class Program
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/english/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET을 사용한 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

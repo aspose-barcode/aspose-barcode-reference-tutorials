@@ -50,10 +50,6 @@ title: Aspose.Barcode Python के साथ Code128 बारकोड बन�
 url: /hi/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode Python के साथ Code128 बारकोड जनरेट करें – पूर्ण गाइड
 
 क्या आपको कभी Python प्रोजेक्ट में **Code128 बारकोड जनरेट करें** की ज़रूरत पड़ी लेकिन non‑ASCII कैरेक्टर्स को एम्बेड करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को जब वे एक ही बारकोड में संख्यात्मक डेटा को Unicode टेक्स्ट (विशेषकर रूसी या चीनी) के साथ मिलाते हैं तो समस्या आती है। अच्छी खबर? Aspose.Barcode for Python इसे आसान बनाता है, और *ECI के साथ बारकोड* के सही उपयोग से आप सभी स्कैनरों के लिए इसे पठनीय रख सकते हैं।
@@ -292,8 +288,3 @@ Code128 अधिकतम 2 023 कैरेक्टर्स एन्क�
 - [Java में Aspose.BarCode के साथ code128 बारकोड इमेज कैसे बनाएं](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: आकार इकाई के साथ CODE_128 बारकोड बनाएं](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Aspose.BarCode के साथ Barcode – Code 39 कॉन्फ़िगरेशन कैसे जनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

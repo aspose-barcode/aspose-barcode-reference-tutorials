@@ -30,10 +30,6 @@ title: Aspose.BarCode を使用して C# でバーコードパラメータを設
 url: /ja/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.BarCode を使用してバーコードパラメータを設定する方法
 
 C# プロジェクトで **how to set barcode** オプションを設定する必要がある場合、このガイドでは全工程を示します。バーコードの作成方法、X‑ディメンションの設定、列数の選択、そして結果を PNG ファイルとして保存する方法を、単一の実行可能なサンプルで学べます。
@@ -189,7 +185,6 @@ C# で **how to set barcode** のサイズ、列数、出力形式を設定す�
 
 さまざまな X‑ディメンション、列数、データペイロードで実験してみてください。バーコード生成は強力なツールです。基本的な **how to set barcode** ワークフローをマスターすれば、ビジネス要件に合わせて自由に拡張できます。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
@@ -197,8 +192,3 @@ C# で **how to set barcode** のサイズ、列数、出力形式を設定す�
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

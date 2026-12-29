@@ -48,10 +48,6 @@ url: /ja/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタムバーコードサイズを設定する方法（Aspose.BarCode）
 
 ## はじめに
@@ -209,11 +205,3 @@ A: はい、API は標準的なサーバーハードウェア上で分単位で�
 - [Java で Aspose を使用してバーコードを作成 - X と Y の寸法を設定](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Java でバーコードを生成する方法：全体画像のサイズ作成と設定](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Aspose.BarCode を使用して Java で小さなバーコードラベルを作成する方法](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

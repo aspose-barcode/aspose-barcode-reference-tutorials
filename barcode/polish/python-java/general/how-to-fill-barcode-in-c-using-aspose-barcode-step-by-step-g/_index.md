@@ -50,10 +50,6 @@ title: Jak wypełnić kod kreskowy w C# przy użyciu Aspose.BarCode – przewodn
 url: /pl/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wypełnić kod kreskowy w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **jak wypełnić kod kreskowy** w aplikacji .NET, ten tutorial pokazuje kompletny proces. Wygenerujesz pocztowy kod kreskowy Planet z pełnymi paskami, a następnie utworzysz wersję tego samego kodu z pustymi paskami, wszystko przy zmianie jednej linii kodu.
@@ -213,8 +209,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz pusty kod kreskowy planet, wygeneruj pocztowy kod kreskowy w C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Jak stworzyć kod kreskowy planet z pełnymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Jak wygenerować pocztowy kod kreskowy w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

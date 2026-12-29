@@ -34,10 +34,6 @@ title: vonalkód kép PNG útmutató – postai vonalkódok generálása C#‑ba
 url: /hu/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode image png tutorial – postai vonalkódok generálása C#-ban
 
 Elgondolkodtál már azon, hogyan lehet egy számokból álló karakterláncot egy éles **barcode image png**-vé alakítani C#-ban? Nem vagy egyedül. Akár szállítási címke rendszert építesz, akár csak gyors módra van szükséged a postai kódok megjelenítéséhez, a barcode image png létrehozása hasznos képesség. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a pixelméret beállításától a Planet vonalkód és az RM4SCC vonalkód létrehozásáig – hogy percek alatt postai vonalkód képeket generálhass.
@@ -258,8 +254,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Vonalkód PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode .NET-hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

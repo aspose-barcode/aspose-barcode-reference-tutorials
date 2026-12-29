@@ -33,10 +33,6 @@ title: 'บทเรียนการสร้างบาร์โค้ด: �
 url: /th/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสอนสร้าง Barcode – จับโค้ดที่ไม่ถูกต้องใน C#
 
 ถ้าคุณกำลังมองหา **barcode generator tutorial** ที่ไม่เพียงแค่สร้างภาพบาร์โค้ด แต่ยังปกป้องแอปพลิเคชันของคุณจากข้อมูลที่ไม่ถูกต้อง คุณมาถูกที่แล้ว คู่มือนี้จะพาคุณผ่านขั้นตอนทั้งหมด: การติดตั้งไลบรารี, การกำหนดค่าการตรวจสอบ, การสร้างภาพ, และการจัดการข้อยกเว้นเมื่อข้อความโค้ดไม่ถูกต้อง
@@ -245,8 +241,3 @@ namespace BarcodeDemo
 - [วิธีสร้างภาพ Barcode พร้อมการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [วิธีสร้าง DataMatrix Barcodes ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้าง Aztec barcode ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

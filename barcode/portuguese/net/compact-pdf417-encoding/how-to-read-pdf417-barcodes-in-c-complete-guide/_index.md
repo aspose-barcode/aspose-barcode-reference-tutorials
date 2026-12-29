@@ -33,10 +33,6 @@ title: Como ler códigos de barras PDF417 em C# – guia completo
 url: /pt/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler códigos de barras PDF417 em C# – guia completo
 
 Se você precisa **como ler PDF417** barras em uma aplicação .NET, este tutorial oferece uma solução pronta‑para‑executar. Você aprenderá a ler vários códigos de barras a partir de uma única imagem, extrair o conjunto completo de dados MacroPdf417 e exibi-lo no console. A abordagem funciona com a biblioteca Aspose.BarCode for .NET e requer apenas algumas linhas de código.
@@ -225,8 +221,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como gerar código de barras PDF417 – Codificação Compacta PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Como ler códigos de barras PDF417 com caracteres turcos em Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Como usar Aspose para código de barras PDF417 (Chinês) em Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

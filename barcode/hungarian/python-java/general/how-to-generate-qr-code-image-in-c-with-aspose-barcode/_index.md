@@ -33,10 +33,6 @@ title: QR-kód kép generálása C#-ban az Aspose.BarCode segítségével
 url: /hu/python-java/general/how-to-generate-qr-code-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR kód kép generálása C#-ban az Aspose.BarCode segítségével
 
 Ha **QR kód képet** kell generálnod egy webportálhoz, mobilalkalmazáshoz vagy nyomtatott jelvényhez, ez a bemutató pontosan megmutatja, hogyan teheted ezt C#-ban. Megmutatjuk, hogyan konfigurálhatod a QR vonalkód beállításait, hagyhatod, hogy a könyvtár a legoptimálisabb verziót válassza, és végül **exportálhatod a QR‑t** magas minőségű PNG fájlként.
@@ -176,7 +172,6 @@ Ezután próbálj meg egy egyedi logót hozzáadni vagy SVG‑ként exportálni,
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -184,8 +179,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

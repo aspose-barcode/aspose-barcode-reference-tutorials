@@ -36,10 +36,6 @@ title: Jak generować kod kreskowy w C# – tworzenie obrazu kodu kreskowego w C
 url: /pl/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy w C# – tworzenie obrazu kodu kreskowego c# z DataBar Expanded
 
 Generowanie kodu kreskowego w C# jest częstym wymaganiem, gdy trzeba osadzić dane odczytywane maszynowo w aplikacjach. Ten przewodnik pokazuje, jak stworzyć obraz kodu kreskowego c# przy użyciu biblioteki Aspose.BarCode, wyłączyć komponent 2‑D composite i zapisać wynik jako pliki PNG.
@@ -236,8 +232,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: .net streckkodsgenerator – ändra streckkodshöjd
 url: /sv/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net streckkodsgenerator – ändra streckkodshöjd
 
 Har du någonsin undrat **hur man genererar streckkod**‑bilder utan att jonglera med dussintals tredjepartsverktyg? I .NET‑världen finns ett förvånansvärt enkelt sätt att göra det, och nyckelkomponenten är **.net barcode generator**. Med bara några rader C# kan du skapa en GS1‑Databar Omni‑Directional‑symbol, justera stapelhöjden och spara resultatet som en PNG‑fil.
@@ -203,8 +199,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man skapar dotcode med utökad kodtext med Aspose.BarCode för .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

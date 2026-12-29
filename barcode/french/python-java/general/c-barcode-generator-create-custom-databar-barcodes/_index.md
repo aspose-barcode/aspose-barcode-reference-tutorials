@@ -59,10 +59,6 @@ title: 'Générateur de codes-barres C# : créer des codes-barres DataBar pers
 url: /fr/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générateur de codes-barres C# : créer des codes-barres DataBar personnalisés
 
 Si vous avez besoin d’un **c# barcode generator** capable de produire des symboles DataBar Expanded Stacked, ce guide vous montre exactement comment générer des images de codes-barres avec des lignes et des colonnes personnalisées. Vous apprendrez à configurer les paramètres databar, ajuster la taille du code-barres et enregistrer le résultat au format PNG.
@@ -238,7 +234,6 @@ Ensuite, explorez des sujets connexes comme **comment générer des PDF de code-
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -246,8 +241,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer et ajuster la hauteur du code-barres pour Databar unidimensionnel avec Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Générer des codes-barres Databar 2D unidimensionnels en utilisant l’API Aspose.BarCode .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Générer un code-barres Aspose.BarCode Databar avec l’API .NET – Configuration des lignes et colonnes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

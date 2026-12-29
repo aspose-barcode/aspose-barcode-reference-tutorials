@@ -46,10 +46,6 @@ title: Hur man skapar en streckkod PNG‑fil med justerbar höjd i C#
 url: /sv/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en streckkod PNG-fil med justerbar höjd i C#
 
 Om du behöver skapa en **barcode PNG file** i C#, visar den här guiden exakt hur du gör. Du får se ett komplett, körbart exempel som demonstrerar **how to generate barcode**‑bilder och hur du **adjust barcode height** för olika användningsfall.
@@ -213,8 +209,3 @@ De följande tutorialerna behandlar närliggande ämnen som bygger vidare på te
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

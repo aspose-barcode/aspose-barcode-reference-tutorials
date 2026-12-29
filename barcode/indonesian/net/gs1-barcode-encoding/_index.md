@@ -7,12 +7,7 @@ weight: 23
 url: /id/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengkodean Kode Batang GS1
-
 
 ## Perkenalan
 Dalam dunia bisnis dan perdagangan yang serba cepat saat ini, kebutuhan akan pengkodean barcode yang efisien dan akurat menjadi lebih penting dari sebelumnya. Kode batang GS1 adalah standar untuk identifikasi dan ketertelusuran produk, dan menguasai pembuatannya adalah keterampilan yang berharga. Jika Anda ingin mempelajari dunia barcode GS1, Anda berada di tempat yang tepat.
@@ -71,10 +66,3 @@ Pelajari cara membuat kode batang GS1 di C# dan mengekspornya sebagai file PNG m
 Pelajari cara membuat barcode GS1 dalam aplikasi ASP.NET menggunakan Aspose.BarCode.
 ### [Cara membuat gambar barcode di C# dengan GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Pelajari cara cepat menghasilkan gambar barcode GS1 MicroPDF417 menggunakan C# dengan Aspose.BarCode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Como salvar código de barras em C# – guia completo de geração de có
 url: /pt/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar código de barras em C# – guia completo do gerador de códigos de barras
 
 Salvar imagens de código de barras em C# é uma necessidade comum quando você precisa incorporar códigos de barras postais em faturas, etiquetas de envio ou etiquetas de inventário. Este guia orienta você através de um fluxo de trabalho prático de **c# barcode generator**, desde a criação de um código de barras Planet até a exportação de arquivos PNG com barras preenchidas e vazias.
@@ -257,8 +253,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Como gerar códigos de barras DataMatrix (ECC 200) com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

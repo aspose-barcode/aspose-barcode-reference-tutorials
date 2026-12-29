@@ -53,10 +53,6 @@ title: Come creare un codice a barre Databar omnidirezionale in C#
 url: /it/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre Databar omnidirezionale in C#
 
 Se hai bisogno di **creare un codice a barre Databar omnidirezionale** in un'applicazione .NET, questa guida ti mostra i passaggi esatti. Vedrai come inizializzare un codice a barre DataBar stacked omnidirectional, configurare la sua X‑dimension, modificare il rapporto d'aspetto e generare immagini PNG con Aspose.BarCode.
@@ -186,8 +182,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come usare un generatore di codici a barre C# per creare codici a barre DataBar omnidirezionali](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional barcode in C# – Guida completa](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Come generare un codice a barre in C# – creare immagine di codice a barre c# con DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

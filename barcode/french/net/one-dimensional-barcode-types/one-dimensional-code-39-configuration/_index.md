@@ -10,9 +10,7 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ final answer.
 
 # Configuration du Code 39 unidimensionnel
 
@@ -127,10 +125,3 @@ En suivant ces étapes simples, vous pouvez **générer des images de code‑bar
 **Dernière mise à jour :** 2026-02-25  
 **Testé avec :** Aspose.BarCode 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

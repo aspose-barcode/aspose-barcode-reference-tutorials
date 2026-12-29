@@ -74,10 +74,6 @@ url: /tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode ile dotcode barkod satırları ve sütunları oluşturma
 
 ## Giriş
@@ -184,12 +180,6 @@ Eğer herhangi bir zorlukla karşılaşırsanız veya daha derine inmek istersen
 **Test edildi:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -228,11 +218,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode ile DotCode Barkod .NET (Otomatik Mod) Oluşturma](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni oluşturma](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose ile DotCode Barkod .NET – Structured Append](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

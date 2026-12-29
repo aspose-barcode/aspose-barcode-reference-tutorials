@@ -50,10 +50,6 @@ url: /ko/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code128 바코드 Java 생성 – Aspose.BarCode를 사용하여 코드 텍스트 설정
 
 이 튜토리얼에서는 Aspose.BarCode Java 라이브러리를 사용하여 **Code128 바코드 Java**를 **생성**하는 방법을 배웁니다. 재고 관리 시스템, 문서 추적 솔루션 또는 바코드가 필요한 모든 애플리케이션을 구축하든, **Code128** 바코드 인스턴스화부터 코드 텍스트 커스터마이징 및 바 너비 미세 조정까지 모든 단계를 안내합니다. 최종적으로 필요에 따라 삽입할 수 있는 사용 준비가 된 이미지를 얻게 됩니다.
@@ -154,18 +150,11 @@ Aspose.BarCode for Java는 플랫폼 전반에 걸친 바코드 생성을 단순
 **테스트 환경:** Aspose.BarCode 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 데이터 매트릭스 바코드 생성 및 코드 텍스트 위치 설정](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Aspose.BarCode를 사용한 Java에서 바코드 텍스트 색상 설정 방법](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

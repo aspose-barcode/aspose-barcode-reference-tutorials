@@ -84,10 +84,6 @@ url: /ru/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код code 128 с GS1, используя Aspose.BarCode
 
 В этом учебнике вы узнаете, как **создать штрих‑код code 128**, соответствующий стандарту GS1, используя библиотеку Aspose.BarCode для .NET. Независимо от того, нужен ли вам штрих‑код для инвентаризации, доставки или точки продаж, это руководство проведёт вас через каждый шаг — от настройки среды разработки до сохранения окончательного изображения — чтобы вы могли начать генерировать надёжные штрих‑коды за считанные минуты.
@@ -200,10 +196,3 @@ A: Aspose предлагает бессрочные, подписные и об�
 
 - [Как создать штрих‑код ITF-14 .NET – Полные руководства Aspose.BarCode Tutorials](/barcode/net/)
 - [Генерация одноразмерных Databar 2D штрих‑кодов с использованием Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

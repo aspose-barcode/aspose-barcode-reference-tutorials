@@ -46,10 +46,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 με προσαρμοσμένη διάταξη σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε γραμμωτό κώδικα pdf417** για σύστημα έκδοσης εισιτηρίων, ετικέτα αποθέματος ή σάρωση από κινητή εφαρμογή, αυτό το tutorial δείχνει τη πλήρη διαδικασία. Θα δείτε πώς να δημιουργήσετε PDF417 γρήγορα και πώς να προσαρμόσετε τις ρυθμίσεις PDF417 όπως στήλες και γραμμές, ώστε ο κώδικας να ταιριάζει στους περιορισμούς του σχεδίου σας.
@@ -251,8 +247,3 @@ Pdf417Helper.CreatePdf417(
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα και να προσαρμόσετε τον PDF417 γραμμωτό κώδικα σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να εξάγετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

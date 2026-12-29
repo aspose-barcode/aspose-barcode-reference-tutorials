@@ -60,10 +60,6 @@ url: /zh-hant/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Barcode Generator .NET 編碼 Aztec 位元組
 
 在本完整教學中，您將學習 **如何編碼 Aztec** 條碼，使用 Aspose.BarCode 提供的 **barcode generator .NET**。我們將涵蓋從安裝函式庫與匯入命名空間，到在 C# 中將位元組陣列轉換為字串、產生 2‑D Aztec 條碼、儲存影像，最後讀取 Aztec 條碼以驗證結果的全部步驟。完成後，您即可將任何二進位負載——檔案、雜湊或加密資料——直接嵌入 Aztec 符號中。
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aztec 代碼文字編碼（使用 Aspose.BarCode for .NET）](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

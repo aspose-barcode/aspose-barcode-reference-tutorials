@@ -74,10 +74,6 @@ url: /ko/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 테두리가 있는 제품 라벨 바코드 만들기 (.NET)
 
 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 ITF‑14 바코드의 테두리를 맞춤 설정함으로써 **제품 라벨 바코드 만들기** 방법을 배웁니다. 테두리 유형 설정, 두께 조정, 고품질 PNG 이미지로 저장하는 과정을 단계별로 안내합니다—제품 라벨, 배송 태그 또는 재고 관리 워크플로에 최적입니다.
@@ -208,11 +204,3 @@ A: 체험 라이선스를 요청하세요 [임시 라이선스 요청](https:/
 - [ITF-14 바코드 .NET 만들기 – 포괄적인 Aspose.BarCode 튜토리얼](/barcode/net/)
 - [Aspose.BarCode for .NET을 사용한 ITF-14 바코드 Quiet Zone 만들기](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET으로 PNG 바코드 생성: 1차원 채워진 바](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

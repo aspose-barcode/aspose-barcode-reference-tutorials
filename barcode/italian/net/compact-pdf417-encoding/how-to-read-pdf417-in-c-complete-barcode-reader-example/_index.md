@@ -57,10 +57,6 @@ title: Come leggere PDF417 in C# – Esempio completo di lettore di codici a bar
 url: /it/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere PDF417 in C# – Esempio completo di lettura di codici a barre
 
 Ti sei mai chiesto **come leggere PDF417** in un progetto .NET senza dover setacciare una miriade di documenti? Non sei l'unico. Che tu stia scansionando patenti di guida, carte d'imbarco o etichette di inventario personalizzate, estrarre quei dati in modo affidabile è una necessità reale.  
@@ -276,8 +272,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come leggere i codici DataMatrix con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come creare la zona silenziosa del codice a barre per Code 16K usando Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

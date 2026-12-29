@@ -50,10 +50,6 @@ url: /hi/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कस्टम बारकोड आकार कैसे सेट करें Aspose.BarCode के साथ
 
 ## परिचय
@@ -209,11 +205,3 @@ generator.save(dataDir + "barcode-custom-size.jpg");
 - [Aspose के साथ बारकोड बनाएं - जावा में X & Y डायमेंशन सेट करें](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [जावा में बारकोड कैसे जेनरेट करें: पूरी इमेज का आकार बनाना और सेट करना](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Aspose.BarCode के साथ जावा में छोटे बारकोड लेबल कैसे बनाएं](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

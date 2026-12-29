@@ -35,10 +35,6 @@ title: Πώς να χρησιμοποιήσετε το BuildVersionInfo για �
 url: /el/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το BuildVersionInfo για την εξαγωγή της έκδοσης προϊόντος σε Python
 
 Αν χρειάζεται να **χρησιμοποιήσετε το BuildVersionInfo** για να διαβάσετε τα μεταδεδομένα του Aspose.BarCode, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Στο τέλος του tutorial θα μπορείτε να **εξάγετε πληροφορίες έκδοσης προϊόντος**, έκδοση συναρμολόγησης, έκδοση αρχείου και ημερομηνία κυκλοφορίας με λίγες μόνο γραμμές κώδικα.
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 - [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Πώς να Ορίσετε Άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Δημιουργία barcode png σε Python – Πλήρης Οδηγός Aspose.BarCode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

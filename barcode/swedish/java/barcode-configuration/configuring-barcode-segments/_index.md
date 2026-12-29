@@ -68,10 +68,6 @@ url: /sv/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera streckkod med segment i Java
 
 I dagens snabbrörliga digitala värld är **how to generate segmented barcode java** effektivt en vanlig fråga för Java‑utvecklare. Aspose.BarCode for Java gör denna uppgift enkel och låter dig skapa sofistikerade streckkoder med segmenterad data på bara några kodrader. Denna handledning guidar dig genom hela processen — från att sätta upp miljön till att spara den slutliga bilden — så att du tryggt kan lägga till streckkodsfunktionalitet i vilken Java‑applikation som helst.
@@ -186,15 +182,8 @@ A: Ja, utforska funktionerna i Aspose.BarCode genom att gå till [free trial](ht
 **Testad med:** Aspose.BarCode Java 24.11 (latest at time of writing)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man genererar streckkod Java – Komplett konfigurationsguide](/barcode/java/barcode-configuration/)
 - [Generera streckkod Java: Spara till strömmar med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java barcode library – Lägg till streckkod i PDF med Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

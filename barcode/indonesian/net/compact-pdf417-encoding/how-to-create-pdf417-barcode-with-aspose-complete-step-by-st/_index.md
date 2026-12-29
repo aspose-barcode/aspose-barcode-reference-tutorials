@@ -46,10 +46,6 @@ title: Cara Membuat Barcode PDF417 dengan Aspose – Panduan Lengkap Langkah dem
 url: /id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode PDF417 dengan Aspose – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara membuat barcode PDF417** dengan Aspose tanpa harus mencari-cari dokumentasi yang tersebar? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus menyematkan metadata kaya ke dalam simbol Macro PDF417 dan berakhir menulis kode coba‑dan‑gagal yang tidak pernah berhasil.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

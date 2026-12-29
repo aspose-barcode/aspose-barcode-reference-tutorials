@@ -10,10 +10,6 @@ url: /hu/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 vonalkód testreszabása
 
 Ha átfogó útmutatót keres **arról, hogyan állítsa be a keretet** az ITF-14 vonalkódokhoz, és finomhangolja a többi vizuális elemet, jó helyen jár. Ebben a cikkben végigvezetjük a keret vastagságának testreszabásán, a különböző kerettípusok kiválasztásán és a csendes zóna konfigurálásán az Aspose.BarCode for .NET használatával. Akár újonc a vonalkódgenerálásban, akár tapasztalt szakember, ezek a lépésről‑lépésre útmutatók egyszerűsítik a folyamatot és segítenek, hogy a csomagolása kitűnjön.
@@ -95,10 +91,3 @@ A: Minden funkció elérhető az Aspose.BarCode for .NET 24.x és újabb verzió
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.BarCode for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

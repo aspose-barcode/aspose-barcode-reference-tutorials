@@ -33,10 +33,6 @@ title: Jak ustawić parametry kodu kreskowego w C# przy użyciu Aspose.BarCode
 url: /pl/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić parametry kodu kreskowego w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **jak ustawić kod kreskowy** w projekcie C#, ten przewodnik pokazuje kompletny proces. Dowiesz się, jak utworzyć kod kreskowy, skonfigurować wymiar X, wybrać liczbę kolumn i zapisać wynik jako plik PNG — wszystko w jednym, gotowym do uruchomienia przykładzie.
@@ -192,17 +188,10 @@ Teraz wiesz, **jak ustawić wymiary kodu kreskowego**, liczbę kolumn i format w
 
 Śmiało eksperymentuj z różnymi wymiarami X, liczbą kolumn i ładunkami danych. Generowanie kodów kreskowych to potężne narzędzie — po opanowaniu podstawowego **jak ustawić kod kreskowy** workflow, rozszerzanie go na dowolne wymagania biznesowe staje się proste. Powodzenia w kodowaniu!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak utworzyć strefę cichą (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak utworzyć kod Aztec przy użyciu Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

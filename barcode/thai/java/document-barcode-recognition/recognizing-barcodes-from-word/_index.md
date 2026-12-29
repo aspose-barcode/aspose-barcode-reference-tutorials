@@ -15,10 +15,6 @@ url: /th/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำบาร์โค้ดจากเอกสาร Word – คู่มือ Java
 
 ## บทนำ
@@ -151,10 +147,3 @@ for (Shape shape : shapes) {
 **อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบกับ:** Aspose.BarCode 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

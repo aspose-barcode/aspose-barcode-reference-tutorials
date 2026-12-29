@@ -32,10 +32,6 @@ title: วิธีถอดรหัส PDF417 ด้วย C# พร้อม�
 url: /th/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการถอดรหัส PDF417 ใน C# ด้วยตัวอย่างเครื่องอ่านบาร์โค้ด
 
 หากคุณต้องการถอดรหัส PDF417 ใน C# คู่มือนี้จะแสดงวิธีการถอดรหัส PDF417 จากไฟล์รูปภาพอย่างละเอียด คุณจะได้เรียนรู้การอ่านบาร์โค้ดจากรูปภาพ การเข้าถึงฟิลด์ Macro PDF417 ที่ขยายออกไป และการผสานโซลูชันนี้เข้าไปในโครงการ .NET ใด ๆ
@@ -230,8 +226,3 @@ Decoding complete.
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Read barcode from image – C# barcode reader example](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

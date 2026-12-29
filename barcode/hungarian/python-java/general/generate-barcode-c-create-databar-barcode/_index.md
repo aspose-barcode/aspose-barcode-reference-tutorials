@@ -51,10 +51,6 @@ title: Vonalkód generálása C# – DataBar vonalkód létrehozása
 url: /hu/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generálása C# – DataBar vonalkód létrehozása
 
 Szeretne **vonalkód generálása C#**-t anélkül, hogy végtelen dokumentációban merülne el? Jó helyen jár. Ebben az útmutatóban végigvezetjük a **DataBar vonalkód** létrehozását, a méretek finomhangolását, és végül a **vonalkód kép exportálását**—mindössze néhány C# sorral.
@@ -220,8 +216,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

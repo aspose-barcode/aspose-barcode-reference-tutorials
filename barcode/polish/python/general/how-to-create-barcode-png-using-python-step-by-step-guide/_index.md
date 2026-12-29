@@ -52,10 +52,6 @@ title: Jak stworzyć plik PNG z kodem kreskowym w Pythonie – przewodnik krok p
 url: /pl/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik PNG z kodem kreskowym w Pythonie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć plik PNG z kodem kreskowym** z dowolnych ciągów znaków, ten tutorial dostarcza gotowe rozwiązanie. Zobaczysz dokładnie, jak wygenerować kod kreskowy Code 128, przekształcić tekst w obraz kodu kreskowego i zapisać wynik jako plik PNG — wszystko przy użyciu kilku linii Pythona.
@@ -255,17 +251,10 @@ Teraz wiesz, jak **utworzyć plik PNG z kodem kreskowym** w Pythonie, od instala
 
 Śmiało eksperymentuj z schematami kolorów, rozmiarami i przetwarzaniem wsadowym — Twój nowy proces tworzenia kodów kreskowych jest gotowy do produkcji. Miłego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry
 url: /cs/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat poštovní čárový kód v C# s vlastními rozměry
 
 Pokud potřebujete v C# generovat poštovní čárový kód, tento průvodce vám ukáže kompletní workflow. Uvidíte, jak ovládat výšku čáry, upravit X‑rozměr čárového kódu a vybrat vhodný formát obrázku čárového kódu.
@@ -232,8 +228,3 @@ Dále prozkoumejte pokročilé funkce, jako je přidání lidsky čitelného tex
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

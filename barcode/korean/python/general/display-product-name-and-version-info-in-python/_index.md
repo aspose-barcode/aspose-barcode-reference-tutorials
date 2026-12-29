@@ -33,10 +33,6 @@ title: Python에서 제품 이름 및 버전 정보 표시
 url: /ko/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 제품 이름 및 버전 정보 표시
 
 라이브러리에서 **제품 이름을 표시**해야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. 또한 **릴리스 날짜를 출력**, **버전을 가져오는 방법**, 그리고 **마이너 버전을 표시**하는 간결한 Python 코드를 배울 수 있습니다.
@@ -244,8 +240,3 @@ barcode 라이브러리가 설치된 시스템에서 이 스크립트를 실행�
 - [Python barcode 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Aspose.Barcode (Python) 버전 출력 방법](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

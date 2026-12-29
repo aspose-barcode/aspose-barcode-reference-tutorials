@@ -8,10 +8,6 @@ url: /net/compact-pdf417-encoding/
 date: 2026-01-09
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate PDF417 Barcodes (Compact PDF417 Encoding)
 
 ## Introduction
@@ -268,10 +264,3 @@ Detailed guide on saving barcode images in C# using Aspose.BarCode, covering for
 ### [Decode barcode from image c# – complete guide with Macro PDF417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 Step‑by‑step guide to reading barcodes from images in C# using Macro PDF417 with Aspose.BarCode – full guide.
 ### [Read multiple barcodes C# – complete guide with pDF417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

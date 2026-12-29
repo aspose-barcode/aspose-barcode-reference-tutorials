@@ -61,10 +61,6 @@ url: /ko/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용한 텍스트 인코딩 Aztec 바코드 생성
 
 ## 소개
@@ -185,11 +181,3 @@ A: [here](https://releases.aspose.com/)에서 체험판을 다운로드하세요
 - [Aspose.BarCode for .NET을 사용한 맞춤 종횡비 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [barcode generator .net를 사용한 Aztec 바이트 인코딩](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose.BarCode for .NET을 사용한 Aztec 심볼 모드 마스터링](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

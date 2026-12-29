@@ -53,10 +53,6 @@ title: Πώς να δημιουργήσετε πολυκατευθυντικό D
 url: /el/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πολυκατευθυντικό Databar barcode σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε πολυκατευθυντικό Databar barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να αρχικοποιήσετε ένα DataBar stacked πολυκατευθυντικό barcode, να ρυθμίσετε τη διάσταση X, να αλλάξετε την αναλογία διαστάσεων και να δημιουργήσετε εικόνες PNG με το Aspose.BarCode.
@@ -184,8 +180,3 @@ foreach (var ratio in ratios)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [How to generate barcode in C# – create barcode image c# with DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

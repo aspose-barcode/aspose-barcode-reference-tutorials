@@ -75,10 +75,6 @@ url: /sv/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar DataMatrix-streckkod med makrotecken i .NET
 
 ## Introduktion
@@ -205,11 +201,3 @@ A: Om du har frågor eller behöver support kan du besöka Aspose.BarCode för .
 - [Skapa streckkod Aspose .NET - Konfigurera DataMatrix-kodtext](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Hur man genererar DataMatrix-streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix Structured Append-konfiguration med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

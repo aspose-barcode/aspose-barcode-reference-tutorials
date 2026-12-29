@@ -37,10 +37,6 @@ title: Hoe de afmetingen voor Mailmark-barcode in C# instellen
 url: /nl/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe dimensies instellen voor Mailmark barcodes in C#
 
 Als je **hoe je dimensies instelt** voor een Mailmark barcode in C# moet doen, laat deze gids de exacte stappen zien. Je ziet hoe je de X‑dimension en balkhoogte configureert, en vervolgens de barcode opslaat als een PNG‑afbeelding zonder extra gereedschap.
@@ -180,8 +176,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe rand instellen voor ITF-14 barcode‑aanpassing](/barcode/english/net/itf-14-barcode-customization/)
 - [Hoe Patch Code barcodes configureren met Aspose.BarCode voor .NET](/barcode/english/net/patch-code-configuration/)
 - [Hoe DataMatrix barcodes genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

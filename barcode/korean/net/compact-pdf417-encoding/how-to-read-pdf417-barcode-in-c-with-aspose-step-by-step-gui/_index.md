@@ -74,10 +74,6 @@ title: Aspose를 사용한 C#에서 PDF417 바코드 읽는 방법 – 단계별
 url: /ko/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose를 사용하여 PDF417 바코드 읽는 방법 – 단계별 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드 읽는 방법**이 필요하다면, 이 가이드는 Aspose.BarCode 라이브러리를 사용하여 C#에서 PDF417 바코드를 정확히 읽는 방법을 보여줍니다. 스캔된 문서, 모바일 캡처, 또는 배치로 가져온 이미지 등을 처리하든, 아래 코드는 바코드를 디코딩하고 필요할 수 있는 모든 Macro PDF417 속성을 추출합니다.
@@ -305,8 +301,3 @@ A: `MacroPdf417Checksum` 필드에는 원시 CRC‑16 값이 들어 있습니다
 - [C#에서 PDF417 읽는 방법 – 완전한 바코드 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Aspose.BarCode를 사용하여 C#에서 매크로 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [이미지에서 바코드 읽기 C# – 매크로 PDF417 포함 완전 가이드](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

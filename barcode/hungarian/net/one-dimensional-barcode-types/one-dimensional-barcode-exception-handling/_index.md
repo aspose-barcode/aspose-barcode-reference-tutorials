@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 1d vonalkód generálása – Kivételkezelés az Aspose.BarCode for .NET segítségével
 
 A vonalkódok a kiskereskedelem, logisztika és számos más iparág csendes munkatársai. Amikor **1d vonalkód** képeket generálsz egy .NET alkalmazásból, a folyamatnak megbízhatónak kell lennie, különösen akkor, ha a felhasználók váratlan adatokat adnak meg. Ez a bemutató lépésről lépésre megmutatja, hogyan használhatod az Aspose.BarCode for .NET-et 1d vonalkód képek generálására, miközben elegánsan kezeled a hibákat – így az alkalmazásod stabil marad a Visual Studio projektekben.
@@ -136,10 +132,3 @@ Ha kérdésed van vagy segítségre van szükséged, felkeresheted az Aspose.Bar
 **Utolsó frissítés:** 2026-02-22  
 **Tesztelve ezzel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

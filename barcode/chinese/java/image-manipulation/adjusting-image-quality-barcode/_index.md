@@ -35,10 +35,6 @@ url: /zh/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.BarCode 调整条形码图像质量
 
 ## 快速答案
@@ -157,11 +153,3 @@ A: 在保存之前使用 `bb.getParameters().getImage().setBackgroundColor(Color
 - [使用 Aspose.BarCode 在 Java 中生成条形码 – 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [高性能条形码读取器：使用 Aspose.BarCode 在 Java 中加速图像处理以进行条形码识别](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [如何在 Java 中生成条形码：创建精确的条形码图像](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Οδηγός για το επεκταμένο στοίβαγμα γραμ
 url: /el/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Πλήρης Οδηγός C# 
 
 Αναρωτηθήκατε ποτέ πώς να δημιουργήσετε έναν **databar expanded stacked** barcode χωρίς να σκάβετε μέσα σε ατελείωτη τεκμηρίωση API; Δεν είστε οι μόνοι. Είτε χτίζετε ένα σύστημα ταμείου λιανικής είτε έναν εκτυπωτή ετικετών λογιστικής, η εξοικείωση με αυτόν τον τύπο barcode μπορεί να σας εξοικονομήσει ώρες δοκιμών‑και‑σφαλμάτων.
@@ -296,8 +292,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [Δημιουργία εικόνας barcode – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Πώς να Δημιουργήσετε Barcode Java – Πλήρης Οδηγός Διαμόρφωσης](/barcode/english/java/barcode-configuration/)
 - [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

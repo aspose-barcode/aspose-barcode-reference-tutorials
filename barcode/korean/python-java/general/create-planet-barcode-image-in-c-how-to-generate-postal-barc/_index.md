@@ -65,10 +65,6 @@ title: C#에서 플래닛 바코드 이미지 만들기 – 우편 바코드 생
 url: /ko/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법
 
 .NET 프로젝트에서 **planet 바코드 이미지 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 Aspose.BarCode를 사용하여 **우편 바코드 생성 방법**을 단계별로 안내하고, **바코드 이미지를** PNG 파일로 디스크에 저장하는 방법을 보여드립니다.  
@@ -281,8 +277,3 @@ A: Absolutely. Use `generator.Parameters.Barcode.BarColor = Color.Blue;` before 
 - [Aspose.BarCode를 사용한 DataMatrix C40으로 PNG 저장 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET을 사용한 Code 16K 바코드 조용 영역 만들기](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode를 사용한 Code 93 바코드 이미지 생성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: كيفية إنشاء رمز شريطي بريدي في C# بحجم مخ�
 url: /ar/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لنظام المراسلات، فإن هذا الدليل يوضح لك العملية الكاملة في C#. ستتعرف على كيفية استخدام مكتبة مولد الباركود C#، وضبط حجم الوحدة للحصول على **باركود بحجم مخصص**، وتصدير النتيجة كملف **صورة باركود PNG**.
@@ -207,8 +203,3 @@ class Program
 - [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [إنشاء باركود بريدي في C# – مثال كامل للمولد](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [كيفية توليد باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

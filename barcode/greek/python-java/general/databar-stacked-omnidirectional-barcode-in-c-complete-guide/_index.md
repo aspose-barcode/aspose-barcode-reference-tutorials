@@ -51,10 +51,6 @@ title: Στοιβαγμένος πολυκατευθυντικός κωδικό�
 url: /el/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional barcode σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να ορίσετε το λόγο διαστάσεων όταν δημιουργείτε **databar stacked omnidirectional barcode** σε C#; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες προσπαθώντας να ρυθμίσουν ακριβώς αυτά τα barcode για ετικέτες λιανικής ή logistics, και η τεκμηρίωση μπορεί να φαίνεται ελαφρά.
@@ -234,8 +230,3 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

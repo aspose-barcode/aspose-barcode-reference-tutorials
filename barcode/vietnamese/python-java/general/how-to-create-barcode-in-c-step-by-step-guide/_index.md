@@ -37,10 +37,6 @@ title: Cách tạo mã vạch trong C# – hướng dẫn từng bước
 url: /vi/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **cách tạo mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp ngắn gọn, sẵn sàng cho môi trường sản xuất. Bạn sẽ học cách **tạo mã vạch C#** code, cấu hình **chiều cao mã vạch tùy chỉnh**, và **thay đổi chiều cao mã vạch** một cách động mà không rời khỏi IDE của mình.
@@ -179,8 +175,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo hình ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Cách tạo mã vạch PDF417 trong C# với barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

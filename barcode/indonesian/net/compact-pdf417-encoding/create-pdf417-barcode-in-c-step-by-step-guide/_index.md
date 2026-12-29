@@ -54,10 +54,6 @@ title: Buat kode batang PDF417 di C# – panduan langkah demi langkah
 url: /id/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat kode batang PDF417 di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat kode batang PDF417** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara menghasilkan kode batang PDF417 dan cara menyimpan gambar kode batang sebagai file PNG. Anda akan mendapatkan gambar kompak yang bekerja dengan baik untuk pemindaian seluler, sistem tiket, atau printer label.
@@ -220,10 +216,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

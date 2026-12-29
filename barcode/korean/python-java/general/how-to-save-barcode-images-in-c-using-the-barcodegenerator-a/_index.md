@@ -55,10 +55,6 @@ title: BarcodeGenerator API를 사용하여 C#에서 바코드 이미지를 저�
 url: /ko/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 BarcodeGenerator API를 사용하여 바코드 이미지 저장하기
 
 .NET 애플리케이션에서 **바코드 저장 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. DataBar Stacked Omnidirectional 바코드를 생성하고, 종횡비를 조정한 뒤 두 개의 PNG 파일을 저장하는 **바코드 생성기 예제**를 전체적으로 확인할 수 있습니다.
@@ -238,16 +234,9 @@ Aspose.BarCode는 크로스‑플랫폼입니다. .NET 런타임만 있으면 Li
 
 즐거운 코딩 되시고, 애플리케이션이 즉시 스캔 가능한 바코드를 제공하도록 하세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

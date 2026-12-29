@@ -48,10 +48,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/configuring-custom-size-ba
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.BarCode 設定自訂條碼尺寸
 
 ## 介紹
@@ -207,11 +203,3 @@ A: 可以，該 API 在標準伺服器硬體上每分鐘可處理數千個條碼
 - [使用 Aspose 建立條碼 - 在 Java 中設定 X 與 Y 尺寸](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何在 Java 中產生條碼：建立與設定整體圖片尺寸](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [如何使用 Aspose.BarCode 在 Java 中建立小尺寸條碼標籤](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

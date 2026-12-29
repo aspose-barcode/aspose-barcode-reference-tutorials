@@ -30,10 +30,6 @@ title: 텍스트와 함께 바코드 생성 – 전체 PDF417 매크로 가이�
 url: /ko/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트가 포함된 바코드 생성 – 전체 PDF417 매크로 가이드
 
 맞춤 텍스트를 포함하는 **PDF417** 바코드를 생성하는 방법이 궁금하셨나요? 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 **텍스트가 포함된 바코드 생성** 방법을 정확히 보여드리며, 매크로 PDF417 심볼에 필요한 모든 설정을 단계별로 안내합니다. 불필요한 내용 없이 바로 프로젝트에 적용할 수 있는 완전한 실행 예제를 제공합니다.
@@ -232,8 +228,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

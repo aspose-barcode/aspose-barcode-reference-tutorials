@@ -32,10 +32,6 @@ title: كيفية إنشاء باركود PDF417 في C# وتحديد حجم ا�
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي PDF417 في C# وتحديد حجم الرمز الشريطي
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي PDF417** في تطبيق .NET، فإن هذا الدليل يشرح لك العملية بالكامل. سترى بالضبط **كيفية إنشاء PDF417** باستخدام Aspose.BarCode، وضبط **حجم الرمز الشريطي**، وإنتاج صورة PNG مضغوطة يمكن تضمينها في التقارير أو التطبيقات المحمولة.
@@ -193,8 +189,3 @@ namespace Pdf417Demo
 - [كيفية إنشاء رمز شريطي PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء رمز شريطي – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء رموز DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

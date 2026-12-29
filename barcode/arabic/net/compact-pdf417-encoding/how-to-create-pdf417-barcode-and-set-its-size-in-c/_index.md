@@ -33,10 +33,6 @@ title: كيفية إنشاء رمز شريطي PDF417 وتحديد حجمه في
 url: /ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 وتحديد حجمه في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في C#، يوضح لك هذا الدليل كيفية توليد الباركود، التحكم في أبعاده، وحفظ النتيجة كملف صورة. سواءً كنت تبني نظام تذاكر، أو ملصق لوجستي، أو هوية آمنة، فإن إتقان تنسيق PDF417 يتيح لك ترميز كميات كبيرة من البيانات في شكل بصري مدمج.
@@ -234,8 +230,3 @@ class Program
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [إنشاء بيانات تعريفية لباركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

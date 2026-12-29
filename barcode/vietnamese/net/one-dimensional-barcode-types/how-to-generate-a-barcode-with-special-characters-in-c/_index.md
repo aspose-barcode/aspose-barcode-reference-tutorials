@@ -54,10 +54,6 @@ title: Cách tạo mã vạch với các ký tự đặc biệt trong C#
 url: /vi/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với ký tự đặc biệt trong C#
 
 Nếu bạn cần tạo mã vạch có ký tự đặc biệt trong C#, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang mã hoá các chữ có dấu như **Å** hay các ký hiệu như **©**, các bước dưới đây sẽ giúp bạn tạo một mã MacroPdf417 giữ nguyên mọi ký tự như bạn nhập.
@@ -224,14 +220,8 @@ namespace BarcodeSpecialCharsDemo
 
 ## Bạn nên học gì tiếp theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

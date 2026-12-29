@@ -36,10 +36,6 @@ title: مثال على مولد الباركود – إنشاء صورة DataBar
 url: /ar/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود – إنشاء صورة DataBar باستخدام C#
 
 هل احتجت يوماً إلى **مثال مولد باركود** يطبع باركود حقيقي دون أن تجعلك تشعر بالإحباط؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحاولون معرفة **كيفية ضبط الأبعاد** لباركود DataBar Stacked Omni‑Directional، خاصةً عندما تكون الوثائق مغطاة بطبقات من المصطلحات التقنية.
@@ -199,8 +195,3 @@ class Program
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

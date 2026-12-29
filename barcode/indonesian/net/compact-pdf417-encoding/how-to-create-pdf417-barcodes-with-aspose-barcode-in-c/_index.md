@@ -52,10 +52,6 @@ title: Cara membuat kode batang PDF417 dengan Aspose.BarCode di C#
 url: /id/net/compact-pdf417-encoding/how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode PDF417 dengan Aspose.BarCode di C#
 
 Jika Anda perlu **cara membuat PDF417** barcode untuk inventaris, pengiriman, atau pelacakan dokumen, panduan ini menunjukkan langkah‑langkah tepat dengan Aspose.BarCode. Anda akan melihat cara membuat barcode aspose, mengonfigurasi bidang Macro PDF417, dan mengekspor hasilnya sebagai gambar PNG—semua dalam satu program C# yang dapat dijalankan.
@@ -236,14 +232,8 @@ namespace Pdf417Demo
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to create a micro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hur man skapar en streckkodsbild i Python med Aspose.BarCode
 url: /sv/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodbild i Python med Aspose.BarCode
 
 Om du behöver **create barcode image Python** projekt, visar den här handledningen hur du genererar streckkod med Aspose.BarCode. Du får ett komplett, körbart exempel som producerar en Databar Omni‑directional PNG-fil.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Hur man genererar DataMatrix‑streckkod i Python med Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [Generera Code128‑streckkod med Aspose.Barcode Python – Full guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

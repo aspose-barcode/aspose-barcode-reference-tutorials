@@ -56,10 +56,6 @@ title: Comment créer un PNG de code‑barres en C# – guide étape par étape
 url: /fr/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PNG de code-barres en C# – guide étape par étape
 
 Si vous avez besoin de **créer des PNG de code-barres** à partir de code C#, ce tutoriel vous montre une solution complète en quelques lignes seulement. Vous verrez comment définir les colonnes, ajuster la taille du module et enregistrer un code-barres PDF417 compact en tant qu'image PNG — le tout avec un exemple unique et facile à lire.
@@ -278,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code-barres PDF417 et l'enregistrer en PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Comment créer un code-barres PDF417 et définir sa taille en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Comment créer un code-barres PDF417 en C# avec le mode compact](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

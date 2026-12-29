@@ -37,10 +37,6 @@ url: /cs/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárové kódy DotCode – Průvodce konfigurací
 
 ## Úvod
@@ -151,8 +147,3 @@ Learn to configure DotCode Structured Append Mode with Aspose.BarCode for .NET a
 - [Přizpůsobit poměr stran DotCode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Konfigurace rozšířeného textu kódu DotCode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Režim kódování DotCode (Auto) v Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho Macro PDF417
 url: /vi/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng trình tạo mã vạch C# cho Macro PDF417
 
 Nếu bạn cần một **barcode generator C#** có thể tạo ra ký hiệu Macro PDF417 với siêu dữ liệu ở mức file, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách cấu hình giao diện mã vạch, nhúng thông tin macro như file ID và số đoạn, và cuối cùng lưu kết quả dưới dạng ảnh PNG.
@@ -212,7 +208,6 @@ Chạy chương trình sẽ tạo một file có tên **MacroPdf417.png** trong 
 
 * **Cache the generator** –
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -220,8 +215,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

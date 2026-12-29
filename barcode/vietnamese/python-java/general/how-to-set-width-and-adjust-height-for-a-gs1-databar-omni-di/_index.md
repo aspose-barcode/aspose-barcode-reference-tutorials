@@ -61,10 +61,6 @@ title: Cách thiết lập chiều rộng và điều chỉnh chiều cao cho m�
 url: /vi/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt chiều rộng và điều chỉnh chiều cao cho mã vạch GS1 DataBar Omni‑Directional trong C#
 
 Việc đặt chiều rộng cho mã vạch GS1 DataBar Omni‑Directional là một nhiệm vụ thường gặp khi bạn cần kích thước chính xác cho thiết bị quét. Trong hướng dẫn này, bạn cũng sẽ học **cách thay đổi chiều cao** để mã vạch phù hợp hoàn hảo với bố cục của bạn. Hướng dẫn sẽ đưa bạn qua toàn bộ quy trình, từ thiết lập dự án đến một mẫu mã có thể chạy được đầy đủ.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Ví dụ trình tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

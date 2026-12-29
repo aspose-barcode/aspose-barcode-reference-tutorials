@@ -34,10 +34,6 @@ title: Hur man skapar en poststreckkodsbild med anpassade höjder i C#
 url: /sv/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar poststreckkodbild med anpassade höjder i C#
 
 Om du behöver **skapa poststreckkodbild** för postetiketter visar den här handledningen exakt hur du går tillväga. Du lär dig att generera en Planet‑streckkod, justera streckhöjden och spara resultatet som en PNG‑fil – allt med Aspose.BarCode‑biblioteket för .NET.
@@ -215,8 +211,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Come creare un codice a barre da testo in C# con Aspose.BarCode
 url: /it/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre da testo in C# con Aspose.BarCode
 
 Se hai bisogno di **creare un codice a barre da testo** in un'applicazione .NET, questa guida ti accompagna attraverso l'intero processo. Vedrai un esempio pronto all'uso che **genera un codice a barre PDF417** e risponde anche a **come generare un codice a barre PDF417** in un layout compatto.
@@ -194,8 +190,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare un codice a barre PDF417 in C# – esempio compatto](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [Come creare un codice a barre PDF417 in C# con modalità compatta](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Come generare un codice a barre PDF417 in C# – guida passo‑passo](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

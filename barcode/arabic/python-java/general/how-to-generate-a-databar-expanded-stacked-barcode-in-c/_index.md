@@ -66,10 +66,6 @@ title: كيفية إنشاء باركود Databar موسع مكدس في C#
 url: /ar/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تولد شيفرة شريطية (باركود) Databar Expanded Stacked باستخدام C#
 
 إذا كنت بحاجة إلى توليد شيفرة شريطية **databar expanded stacked** باستخدام C#، فإن هذا الدليل يوضح لك كيفية ذلك. رموز databar expanded stacked مثالية لتشفير كميات كبيرة من البيانات بشكل مضغوط، ويمكنك إنشاء الصورة ببضع أسطر من الشيفرة فقط. ستتعلم أيضًا كيفية **إنشاء ملفات صورة شيفرة شريطية** بصيغ مختلفة وتخصيص الصفوف أو الأعمدة لتتناسب مع بيئة المسح الخاصة بك.
@@ -298,7 +294,6 @@ namespace DatabarExpandedStackedDemo
 
 **الناتج المتوقع**
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -306,8 +301,3 @@ namespace DatabarExpandedStackedDemo
 - [كيفية ضبط الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [كيفية بناء مثال مولد باركود في C# باستخدام DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

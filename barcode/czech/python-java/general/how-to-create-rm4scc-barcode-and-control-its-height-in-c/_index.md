@@ -58,10 +58,6 @@ title: Jak vytvořit čárový kód rm4scc a ovládat jeho výšku v C#
 url: /cs/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód rm4scc a nastavit jeho výšku v C#
 
 Pokud potřebujete **vytvořit čárový kód rm4scc** pro poštovní systém, tento návod vám přesně ukáže, jak generovat poštovní čárové kódy a nastavit přesnou výšku čáry. Uvidíte jak výchozí (automaticky velikost) přístup, tak techniku s explicitní výškou, takže si můžete vybrat metodu, která odpovídá vašim návrhovým požadavkům.
@@ -250,8 +246,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

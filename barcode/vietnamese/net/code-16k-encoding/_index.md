@@ -36,10 +36,6 @@ url: /vi/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tùy Chỉnh Mã Vạch – Mã Code 16K với .NET
 
 ## Giới thiệu
@@ -113,14 +109,8 @@ A: Sử dụng phương thức `Validate` của Aspose.BarCode hoặc bất kỳ
 **Kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [hướng dẫn tạo barcode c# – Tùy chỉnh tỉ lệ khung Code 16K với Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Cách tạo vùng yên tĩnh cho Code 16K bằng Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Các tutorial và ví dụ toàn diện của Aspose.BarCode cho .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

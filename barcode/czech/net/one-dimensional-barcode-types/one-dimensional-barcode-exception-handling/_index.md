@@ -9,10 +9,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování 1D čárového kódu – Zpracování výjimek s Aspose.BarCode pro .NET
 
 Čárové kódy jsou tichými tahouny v maloobchodu, logistice a mnoha dalších odvětvích. Když **generujete 1D čárový kód** obrázky z .NET aplikace, chcete, aby proces byl spolehlivý, zejména když uživatelé zadávají neočekávaná data. Tento tutoriál vám krok za krokem ukáže, jak použít Aspose.BarCode pro .NET k generování 1D čárových kódů a zároveň elegantně zpracovávat chyby – aby vaše aplikace zůstala robustní ve Visual Studio projektech.
@@ -134,10 +130,3 @@ Pokud máte jakékoli otázky nebo potřebujete pomoc, můžete navštívit fór
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

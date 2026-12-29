@@ -58,10 +58,6 @@ url: /cs/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java knihovna pro čtení čárových kódů: Detekce orientace čárového kódu s Aspose.BarCode
 
 ## Úvod
@@ -178,11 +174,3 @@ A5: Prozkoumejte [dokumentaci Aspose.BarCode](https://reference.aspose.com/barco
 - [Číst čárový kód z obrázku – Ovládání extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Číst čárový kód v Javě: Vysoce výkonná čtečka čárových kódů pro rychlejší zpracování obrázků](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Jak číst 1D čárové kódy v Javě pomocí Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

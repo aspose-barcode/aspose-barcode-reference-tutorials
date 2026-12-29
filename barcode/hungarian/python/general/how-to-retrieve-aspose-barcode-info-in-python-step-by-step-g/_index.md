@@ -38,10 +38,6 @@ title: Hogyan lehet lekérni az Aspose.Barcode információkat Pythonban – lé
 url: /hu/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Aspose.Barcode info in Python – complete guide
 
 Ha Pythonban szeretnél Aspose.Barcode információkat lekérni, ez a cikk pontosan megmutatja, hogyan teheted meg. A útmutató végére a termék nevét, az assembly verziót, a fájl verziót, a fő‑ és alverziószámot, valamint a kiadás dátumát fogod a konzolra nyomtatni.
@@ -163,17 +159,10 @@ Most már tudod, hogyan kell Pythonban lekérni az Aspose.Barcode információka
 
 Ezután fedezd fel a kapcsolódó témákat, például **generating barcodes with Aspose.Barcode**, **reading barcode images**, és **customizing symbology options**. Mindegyik feladat ugyanazon könyvtárra épül, így a most megtanult verzióinformációk segítenek a megvalósítások stabilitásának megőrzésében frissítések során.
 
-
 ## What Should You Learn Next?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket is kipróbálhass a saját projektjeidben.
 
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

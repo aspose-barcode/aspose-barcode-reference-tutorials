@@ -48,10 +48,6 @@ title: كيفية ملء الباركود في C# باستخدام Aspose.BarCod
 url: /ar/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعبئة الباركود في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **كيفية تعبئة الباركود** في تطبيق .NET، فإن هذا الدليل يوضح العملية بالكامل. ستقوم بإنشاء باركود بريدي من نوع Planet بأشرطة صلبة، ثم إنشاء نسخة بأشرطة فارغة من نفس الباركود، كل ذلك بتغيير سطر واحد من الشيفرة.
@@ -213,8 +209,3 @@ if (!System.IO.Directory.Exists(outputFolder))
 - [إنشاء باركود كوكب فارغ، توليد باركود بريدي في C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [كيفية إنشاء باركود كوكب بأشرطة صلبة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

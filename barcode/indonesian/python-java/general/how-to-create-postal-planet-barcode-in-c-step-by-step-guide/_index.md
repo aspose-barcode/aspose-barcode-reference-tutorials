@@ -36,10 +36,6 @@ title: Cara membuat barcode Postal Planet di C# – panduan langkah demi langkah
 url: /id/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode postal planet di C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **membuat gambar barcode postal planet** dalam aplikasi .NET, tutorial ini menunjukkan solusi siap‑jalankan. Baik Anda sedang membangun sistem label pengiriman atau alat verifikasi alamat, Anda akan melihat secara tepat cara menghasilkan varian **filled‑bars** dan **empty‑bars** menggunakan kelas Aspose.Barcode `BarcodeGenerator`.
@@ -180,8 +176,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Gambar Barcode Planet di C# – Cara Menghasilkan Barcode Postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Generator Barcode C# – contoh pembuatan barcode Planet dan RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Buat Barcode Planet di C# – Panduan Lengkap Langkah‑demi‑Langkah](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

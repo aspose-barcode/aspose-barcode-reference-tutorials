@@ -38,10 +38,6 @@ title: Создать изображение штрихкода с пользо�
 url: /ru/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода с пользовательской высотой в C#
 
 Если вам нужно **создать изображение штрих‑кода** и контролировать его размеры, это руководство покажет вам, как это сделать. С помощью библиотеки Aspose.BarCode .NET вы можете сгенерировать штрих‑код GS1‑Databar Omni‑Directional, а затем **как настроить высоту**, чтобы соответствовать любым требованиям макета.
@@ -223,8 +219,3 @@ namespace BarcodeHeightDemo
 - [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Пример генератора штрих‑кодов — создание штрих‑кодов Planet и RM4SCC с пользовательской высотой](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Как создать штрих‑код rm4scc и контролировать его высоту в C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

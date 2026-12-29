@@ -38,10 +38,6 @@ url: /hu/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk DotCode vonalkódokat – Konfigurációs útmutató
 
 ## Bevezetés
@@ -152,8 +148,3 @@ Tanulja meg, hogyan konfigurálja a DotCode strukturált hozzáfűzés módot az
 - [DotCode arány testreszabása az Aspose.BarCode for .NET használatával](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode kiterjesztett kódszöveg konfiguráció az Aspose.BarCode for .NET használatával](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode kódolási mód (Auto) az Aspose.BarCode for .NET-ben](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

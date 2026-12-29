@@ -50,10 +50,6 @@ title: สร้างบาร์โค้ดด้วย C# – สร้า�
 url: /th/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด C# – สร้างบาร์โค้ด DataBar
 
 กำลังมองหา **generate barcode C#** โดยไม่ต้องคุ้ยผ่านเอกสารที่ไม่มีที่สิ้นสุด? คุณมาถูกที่แล้ว ในคู่มือนี้เราจะพาคุณผ่านการสร้าง **DataBar barcode**, ปรับขนาดของมัน, และสุดท้าย **exporting the barcode image**—ทั้งหมดด้วยไม่กี่บรรทัดของ C#.
@@ -219,8 +215,3 @@ class Program
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

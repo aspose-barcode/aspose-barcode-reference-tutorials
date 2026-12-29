@@ -33,10 +33,6 @@ title: Hur man skapar poststreckkod med RM4SCC i Python – steg‑för‑steg�
 url: /sv/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar poststreckkod med RM4SCC i Python – steg‑för‑steg‑guide
 
 Om du behöver **skapa poststreckkod** för ett postningssystem visar den här guiden exakt hur du genererar en RM4SCC‑streckkod i Python. Du får se hur du konfigurerar X‑dimensionen, anger en anpassad stapelhöjd och sparar resultatet som en PNG‑bild – allt med ett enda, självständigt skript.
@@ -197,8 +193,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger vidare 
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

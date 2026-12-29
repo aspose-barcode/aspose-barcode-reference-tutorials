@@ -44,10 +44,6 @@ title: Decode barcode from image with a C# barcode reader example
 url: /net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decode barcode from image with a C# barcode reader example
 
 If you need to **decode barcode from image**, this guide shows you exactly how to do it in C#. Using a compact **C# barcode reader example**, you’ll read Macro PDF417 data with just a few lines of code.
@@ -214,17 +210,10 @@ namespace BarcodeDemo
 
 By following this **C# barcode reader example**, you now have a reliable way to **decode barcode from image** and extract rich Macro PDF417 information. Experiment with different `DecodeType` values, combine this logic with file‑watchers, or embed it in mobile back‑ends—your barcode‑processing capabilities are ready to scale.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

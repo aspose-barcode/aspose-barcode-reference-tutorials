@@ -69,10 +69,6 @@ title: C#'ta barkodu nasıl kaydederim – tam barkod oluşturucu rehberi
 url: /tr/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod nasıl kaydedilir – tam barkod oluşturucu rehberi
 
 C#'ta barkod görüntülerini kaydetmek, faturalara, gönderi etiketlerine veya envanter etiketlerine posta barkodları eklemeniz gerektiğinde yaygın bir gereksinimdir. Bu rehber, bir Planet barkodu oluşturmaktan dolu çubuklar ve boş çubuklar PNG dosyalarını dışa aktarmaya kadar pratik bir **c# barcode generator** iş akışını adım adım gösterir.
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [DataMatrix C40 ile PNG Kaydetme (Aspose.BarCode kullanarak)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode ile .NET için DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Barkod Oluşturma – Code 39 Konfigürasyonu (Aspose.BarCode ile)](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

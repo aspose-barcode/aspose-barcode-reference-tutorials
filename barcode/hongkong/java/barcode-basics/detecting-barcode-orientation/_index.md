@@ -57,10 +57,6 @@ url: /zh-hant/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 條碼閱讀器函式庫：使用 Aspose.BarCode 偵測條碼方向
 
 ## 介紹
@@ -177,11 +173,3 @@ A5: 請參考 [Aspose.BarCode documentation](https://reference.aspose.com/barcod
 - [從影像讀取條碼 – 精通 Java 中的條碼區域提取 (使用 Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java 讀取條碼：高效能條碼閱讀器加速影像處理](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [如何在 Java 中使用 Aspose.BarCode 讀取 1D 條碼](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

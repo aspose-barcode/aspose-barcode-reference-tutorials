@@ -78,10 +78,6 @@ title: C# में Aspose.BarCode का उपयोग करके बार
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ बारकोड जनरेट करें और मेटाडेटा जोड़ें
 
 यदि आपको लॉजिस्टिक्स या इन्वेंटरी सिस्टम के लिए **C# में बारकोड जनरेट** करना है, तो यह गाइड एक पूर्ण, प्रोडक्शन‑रेडी समाधान दिखाता है। आप देखेंगे कि कैसे मैक्रो PDF417 बारकोड बनाएं, समृद्ध मेटाडेटा संलग्न करें, और सटीक टाइमस्टैम्प सेट करें—सब कुछ Aspose.BarCode लाइब्रेरी के साथ।
@@ -261,7 +257,6 @@ byte[] barcodeBytes = System.IO.File.ReadAllBytes("ExtPDF417Meta.png");
 
 कोडिंग का आनंद लें!
 
-
 ## आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -269,8 +264,3 @@ byte[] barcodeBytes = System.IO.File.ReadAllBytes("ExtPDF417Meta.png");
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

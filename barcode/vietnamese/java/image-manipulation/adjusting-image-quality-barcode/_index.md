@@ -36,10 +36,6 @@ url: /vi/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh chất lượng hình ảnh mã vạch trong Java với Aspose.BarCode
 
 ## Câu trả lời nhanh
@@ -150,10 +146,3 @@ A: Sử dụng `bb.getParameters().getImage().setBackgroundColor(Color.getWhite(
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Đọc mã vạch hiệu suất cao: Xử lý hình ảnh nhanh hơn cho nhận dạng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Cách tạo mã vạch trong Java: Tạo hình ảnh mã vạch chính xác](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

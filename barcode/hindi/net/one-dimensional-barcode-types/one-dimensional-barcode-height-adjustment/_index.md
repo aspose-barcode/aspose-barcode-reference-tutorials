@@ -9,10 +9,6 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड कस्टम ऊँचाई बनाएं – एक-आयामी बारकोड
 
 जब आपको .NET एप्लिकेशन में **बारकोड कस्टम ऊँचाई बनानी** हो, तो Aspose.BarCode for .NET आपको एक‑आयामी बारकोड की दृश्य उपस्थिति पर पूर्ण नियंत्रण देता है। चाहे आप इन्वेंटरी लेबल, पॉइंट‑ऑफ़‑सेल रसीदें, या शिपिंग टैग बना रहे हों, बारकोड की ऊँचाई को सूक्ष्म रूप से समायोजित करने से स्कैनिंग प्रदर्शन अनुकूलित होता है और एक परिष्कृत लुक मिलता है। इस चरण‑दर‑चरण गाइड में हम Aspose.BarCode for .NET का उपयोग करके एक‑आयामी बारकोड की ऊँचाई कैसे समायोजित करें, यह सब समझेंगे।
@@ -117,10 +113,3 @@ A: आप विस्तृत जानकारी के लिए डॉक
 **अंतिम अपडेट:** 2026-02-22  
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

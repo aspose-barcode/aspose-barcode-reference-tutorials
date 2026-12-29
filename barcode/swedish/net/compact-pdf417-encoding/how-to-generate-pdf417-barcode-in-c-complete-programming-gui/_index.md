@@ -55,10 +55,6 @@ title: Hur man genererar PDF417-streckkod i C# – komplett programmeringsguide
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du PDF417-streckkod i C# – komplett programmeringsguide
 
 Om du behöver **generera PDF417-streckkod** i en .NET-applikation visar den här guiden exakt hur du gör det. Du får se ett komplett, körbart exempel som skapar en PDF417-streckkod, konfigurerar dess dimensioner och sparar den som en PNG-bild.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417-streckkod i C# med anpassade dimensioner](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Hur man genererar PDF417-streckkod i C# och ställer in streckkodsstorlek](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Hur man genererar PDF417-streckkod i C# med Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

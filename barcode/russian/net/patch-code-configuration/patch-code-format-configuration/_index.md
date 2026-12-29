@@ -10,10 +10,6 @@ url: /ru/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кодов Patch Code с помощью Aspose.BarCode для .NET
 
 В этом руководстве вы узнаете **как генерировать штрих‑коды Patch Code с помощью aspose barcode .net**. Patch Code — это двумерные символы, помогающие организовывать и извлекать документы в больших архивах. К концу этого руководства вы сможете добавить штрих‑коды Patch Code в любое приложение .NET всего за несколько строк кода.
@@ -139,10 +135,3 @@ Aspose.BarCode for .NET — это мощная библиотека, позво
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

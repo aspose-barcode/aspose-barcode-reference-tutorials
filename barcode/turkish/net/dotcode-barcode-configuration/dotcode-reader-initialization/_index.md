@@ -66,10 +66,6 @@ url: /tr/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET ile DotCode Nasıl Oluşturulur
 
 ## Giriş
@@ -181,11 +177,3 @@ Evet, satın almadan önce Aspose.BarCode for .NET'in yeteneklerini test etmek i
 - [DotCode Barkodları Nasıl Oluşturulur – Konfigürasyon Rehberi](/barcode/net/dotcode-barcode-configuration/)
 - [Aspose.BarCode ile DotCode Barkod Oluşturma .NET (Otomatik Mod)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları Nasıl Okunur](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

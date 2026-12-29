@@ -33,10 +33,6 @@ title: Πώς να δημιουργήσετε ένα παράδειγμα γεν
 url: /el/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα δημιουργού barcode – δημιουργία DataBar Expanded Stacked barcode σε C#
 
 Αν χρειάζεστε ένα **παράδειγμα δημιουργού barcode** που λειτουργεί σε έργο .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε barcode C# χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα δείτε πώς να διαμορφώσετε ένα DataBar Expanded Stacked barcode για διάταξη με στήλες και για διάταξη με γραμμές, και θα λάβετε κώδικα έτοιμο για εκτέλεση που παράγει εικόνες PNG.
@@ -217,17 +213,10 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 Μη διστάσετε να πειραματιστείτε με διαφορετικές συμβολοσειρές δεδομένων, μορφές εικόνας και συνδυασμούς διάταξης. Καλό coding!
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

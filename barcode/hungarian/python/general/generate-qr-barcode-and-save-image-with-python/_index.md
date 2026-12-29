@@ -35,10 +35,6 @@ title: QR kód generálása és kép mentése Pythonnal
 url: /hu/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR barcode generálása és kép mentése Pythonban
 
 Ha Python alkalmazásban **QR barcode**-t kell generálnod, ez az útmutató megmutatja, hogyan teheted ezt az Aspose.Barcode könyvtár segítségével. Megtanulod a **barcode kép mentése** helyes módját egy helyi mappába, a könyvtár verzióinformációinak lekérdezését, valamint a kiterjesztett kódszöveg szegmensek kezelését.
@@ -221,8 +217,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

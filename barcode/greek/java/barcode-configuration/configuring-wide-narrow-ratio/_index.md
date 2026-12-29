@@ -73,10 +73,6 @@ url: /el/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την αναγνωσιμότητα των barcode με τον λόγο πλάτους‑στένους CODE_128
 
 ## Εισαγωγή
@@ -189,15 +185,8 @@ A: Επισκεφθείτε το φόρουμ κοινότητας Aspose.BarCod
 **Δοκιμάστηκε με:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Ανίχνευση προσανατολισμού Barcode σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

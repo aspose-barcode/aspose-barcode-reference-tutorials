@@ -76,10 +76,6 @@ title: 이미지에서 바코드 읽기 – C# 바코드 리더 예제
 url: /ko/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 바코드 읽기 – C# 바코드 리더 예제
 
 C# 애플리케이션에서 **이미지에서 바코드 읽기**가 필요하신가요? 바로 여기입니다. 이번 튜토리얼에서는 Aspose.BarCode for .NET 라이브러리를 사용해 Macro PDF417 바코드를 디코딩하고 표준이 제공하는 모든 확장 정보를 추출하는 *c# barcode reader example*을 단계별로 살펴보겠습니다.
@@ -270,8 +266,3 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 - [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

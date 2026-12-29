@@ -36,10 +36,6 @@ title: Jak wygenerować kod kreskowy Code 128 i zapisać obraz kodu kreskowego
 url: /pl/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy Code 128 i zapisać obraz kodu kreskowego przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **wygenerować kod kreskowy Code 128** i **zapisać obraz kodu kreskowego** w projekcie Python, ten samouczek pokazuje dokładne kroki. Korzystając z `ExtCodetextBuilder` Aspose.BarCode możesz osadzić zwykły tekst i segmenty Unicode w jednym ładunku, a następnie wyrenderować wynik jako plik PNG.
@@ -168,8 +164,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: बारकोड कैसे सेट करें – पूर्�
 url: /hi/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड सेट कैसे करें – पूर्ण C# गाइड
 
 यदि आप .NET प्रोजेक्ट में **how to set barcode** पैरामीटर खोज रहे हैं, तो यह ट्यूटोरियल आपको आवश्यक सटीक चरण दिखाता है। आप **how to generate barcode** इमेजेज बनाना, Databar बारकोड बनाना, और बार की ऊँचाई को पिक्सेल‑दर‑पिक्सेल नियंत्रित करना सीखेंगे—सभी साफ़, प्रोडक्शन‑रेडी C# कोड के साथ।
@@ -206,8 +202,3 @@ Aspose.Barcode एक `PdfGenerator` क्लास प्रदान कर�
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम आस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode के साथ बारकोड – Code 39 कॉन्फ़िगरेशन कैसे जनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية حفظ صور الباركود وتعيين نسبة العر�
 url: /ar/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ صور الباركود وتعيين نسبة العرض إلى الارتفاع في C#
 
 إذا كنت بحاجة إلى معرفة **كيفية حفظ صور الباركود** في C#، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سنغطي أيضًا **كيفية تعيين نسبة العرض إلى الارتفاع** لباركودات DataBar Stacked Omnidirectional، حتى تتمكن من التحكم في الكثافة البصرية للرموز المولدة. في نهاية البرنامج التعليمي ستحصل على ملفي PNG—كل منهما بنسبة عرض إلى ارتفاع مختلفة—محفوظين في مجلد تختاره.
@@ -211,8 +207,3 @@ class Program
 - [كيفية إنشاء صورة باركود في C# باستخدام DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [كيفية إنشاء صورة باركود وضبط نسبة عرضها إلى ارتفاعها في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [كيفية حفظ صور الباركود في C# باستخدام BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

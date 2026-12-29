@@ -82,10 +82,6 @@ url: /de/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1-Coupon-Zusatzraumkonfiguration
 
 In diesem Tutorial **erstellen Sie einen benutzerdefinierten Barcode‑Raum** für den GS1‑Coupon‑Zusatzraum mit Aspose.BarCode für .NET. Das Anpassen des Zusatzraums ist entscheidend, wenn Sie die **Lesbarkeit von Barcodes** auf niedrigauflösenden Scannern erhöhen oder retailer‑vorgeschriebene Ränder einhalten müssen. Am Ende dieses Leitfadens verstehen Sie, warum der Zusatzraum wichtig ist, wie er programmgesteuert gesetzt wird und wie Sie Bilder mit unterschiedlichen Pixelwerten erzeugen.
@@ -197,10 +193,3 @@ Durch die oben beschriebenen Schritte wissen Sie jetzt, wie Sie **einen benutzer
 
 - [Generieren Sie Aspose.BarCode Databar-Barcode mit .NET API – Zeilen‑ & Spaltenkonfiguration](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

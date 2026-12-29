@@ -63,10 +63,6 @@ url: /ru/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать 2D штрих-код ASP.NET с кодированием Codablock F
 
 В этом руководстве вы **создадите проекты 2d barcode aspnet**, использующие Codablock F — компактный многослойный линейный формат, идеальный для данных высокой плотности. Мы пройдём процесс настройки соотношения сторон, конфигурирования строк и столбцов, а также рендеринга штрих‑кода в виде изображения, которое можно встроить в любой .NET UI. К концу вы получите готовый к использованию фрагмент кода, который можно добавить в приложения ASP.NET Core, MVC или WebForms.
@@ -147,14 +143,8 @@ A: Для продакшн‑использования обязательна �
 **Tested With:** Aspose.BarCode for .NET 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как настроить соотношение сторон Codablock F с Aspose.BarCode для .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Создать изображение штрих‑кода c# – Настройка строк и столбцов Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

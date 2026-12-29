@@ -65,10 +65,6 @@ title: Как создать штрих‑код в C# с помощью Aspose.
 url: /ru/python-java/general/how-to-create-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код в C# с помощью Aspose.BarCode  
 
 Если вам нужно **быстро создавать проекты с штрих‑кодом c#**, Aspose.BarCode предоставляет удобный API, который берёт на себя сложную работу. В этом руководстве вы увидите полный **пример генератора штрих‑кода**, узнаете **как настроить высоту полосы**, и экспортируете результат в файлы PNG.  
@@ -269,8 +265,3 @@ catch (ArgumentException ex)
 - [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
 - [Как создать PNG‑файл штрих‑кода с регулируемой высотой в C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
 - [Как генерировать штрих‑код в C# – Полное руководство Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

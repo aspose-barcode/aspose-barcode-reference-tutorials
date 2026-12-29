@@ -34,10 +34,6 @@ title: C#'ta posta barkodu resmi oluşturma – adım adım rehber
 url: /tr/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta posta barkod görüntüsü oluşturma – adım adım rehber
 
 C#'ta **posta barkod görüntüsü oluşturmanız** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. **Posta barkodu nasıl oluşturulur**, **barkod boyutları nasıl ayarlanır** ve yaygın posta standartları için **planet barkodu nasıl oluşturulur** konularını ele alacağız.
@@ -200,8 +196,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Tipleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Java'da barkod nasıl oluşturulur – Aspose ile Avustralya Posta Barkodu](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách tạo mã vạch bưu chính trong C# bằng Aspose
 url: /vi/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# sử dụng Aspose
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho quy trình gửi thư, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách cấu hình một đối tượng barcode generator trong C#, điều chỉnh kích thước và tạo ra một hình ảnh PNG đáp ứng tiêu chuẩn bưu điện.
@@ -159,8 +155,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode](/barcode/english/net/)
 - [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách tạo vùng yên tĩnh cho mã vạch .NET cho Code 16K sử dụng Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

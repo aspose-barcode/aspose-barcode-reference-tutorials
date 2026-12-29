@@ -33,10 +33,6 @@ title: Tạo hình ảnh databar và mã vạch đa hướng bằng Python
 url: /vi/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo omni directional databar và hình ảnh mã vạch trong Python
 
 Nếu bạn cần **tạo omni directional databar** trong một dự án Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện và cũng cách **tạo hình ảnh mã vạch python** bằng thư viện Aspose.BarCode. Bạn sẽ nhận được một script sẵn sàng chạy tạo ra hai tệp PNG với tỷ lệ khung hình khác nhau.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to create barcode image and render it in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

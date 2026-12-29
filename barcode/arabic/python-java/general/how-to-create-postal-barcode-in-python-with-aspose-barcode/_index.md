@@ -56,10 +56,6 @@ title: كيفية إنشاء رمز شريطي بريدي في بايثون با
 url: /ar/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي في بايثون باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لنظام البريد، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك في بايثون. في بضع أسطر فقط سترى كيفية توليد الباركود، وضبط حجمه، وحفظ الباركود كملف PNG.
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [كيفية توليد باركود باستخدام Aspose.BarCode في بايثون](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: C#에서 rm4scc 바코드를 생성하고 높이를 제어하는 방법
 url: /ko/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 rm4scc 바코드를 생성하고 높이를 제어하는 방법
 
 메일링 시스템을 위해 **rm4scc 바코드 생성**이 필요하다면, 이 가이드는 우편 바코드를 정확히 생성하고 바 높이를 정밀하게 설정하는 방법을 보여줍니다. 기본(자동 크기) 방식과 명시적인 높이 지정 기술을 모두 확인할 수 있어, 디자인 요구사항에 맞는 방법을 선택할 수 있습니다.
@@ -243,17 +239,10 @@ namespace PostalBarcodeDemo
 
 `XDimension` 값, 색상, 배경 이미지 등을 다양하게 실험해 브랜드에 맞게 조정하면서도 바코드 표준을 준수하세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

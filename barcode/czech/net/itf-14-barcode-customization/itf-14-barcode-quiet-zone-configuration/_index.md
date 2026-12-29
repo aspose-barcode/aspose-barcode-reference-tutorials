@@ -11,10 +11,6 @@ url: /cs/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace tiché zóny čárového kódu ITF-14
 
 ## Úvod
@@ -140,10 +136,3 @@ Postupným dodržením výše uvedených kroků nyní víte, jak **create barcod
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

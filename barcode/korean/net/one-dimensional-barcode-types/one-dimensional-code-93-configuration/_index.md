@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 이미지 생성 – 일차원 Code 93 with Aspose.BarCode
 
 ## 소개
@@ -131,10 +127,3 @@ A: 지원 및 토론을 위한 커뮤니티 포럼은 [Aspose.BarCode for .NET S
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

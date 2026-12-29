@@ -35,10 +35,6 @@ title: Hasilkan kode batang PDF417 dan buat PNG kode batang di C#
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan kode batang PDF417 dan buat PNG kode batang di C#
 
 Jika Anda perlu **menghasilkan kode batang PDF417** untuk boarding pass, tiket, atau tag inventaris, panduan ini menunjukkan secara tepat cara melakukannya di C#. Pada beberapa baris pertama Anda akan melihat contoh lengkap yang dapat dijalankan yang membuat kode batang PDF417 dan menyimpannya sebagai gambar PNG. Anda juga akan belajar **cara membuat PDF417** dengan tata letak khusus sehingga kode batang sesuai dengan ukuran tepat yang Anda butuhkan.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Buat kode batang PDF417 dengan tata letak khusus di C# menggunakan Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Cara menghasilkan kode batang PDF417 di C# – contoh ringkas](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

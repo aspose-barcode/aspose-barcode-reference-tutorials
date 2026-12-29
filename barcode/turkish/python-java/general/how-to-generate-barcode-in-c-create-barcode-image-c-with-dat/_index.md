@@ -34,10 +34,6 @@ title: C#'ta barkod nasıl oluşturulur – DataBar Expanded ile barkod resmi ol
 url: /tr/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod nasıl oluşturulur – DataBar Expanded ile barkod görüntüsü c# oluşturma
 
 C#'ta barkod oluşturmak, uygulamalarınıza makine tarafından okunabilir veri yerleştirmeniz gerektiğinde sık karşılaşılan bir gereksinimdir. Bu kılavuz, Aspose.BarCode kütüphanesini kullanarak barkod görüntüsü c# oluşturmayı, 2‑D birleşik bileşeni devre dışı bırakmayı ve sonucu PNG dosyaları olarak kaydetmeyi gösterir.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET Kullanarak Tek Boyutlu Databar İçin Barkod Yüksekliği Nasıl Oluşturulur ve Ayarlanır](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET Kullanarak Özel En‑Boy Oranı ile Aztec Barkod Nasıl Oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

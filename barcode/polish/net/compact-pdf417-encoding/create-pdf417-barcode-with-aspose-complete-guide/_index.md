@@ -33,10 +33,6 @@ title: Tworzenie kodu kreskowego PDF417 w Aspose – Kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kodu kreskowego PDF417 przy użyciu Aspose – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć kod kreskowy PDF417**, ale nie byłeś pewien, która biblioteka poradzi sobie z makro‑metadanymi bez problemów? Nie jesteś sam. W tym samouczku pokażemy Ci **jak wygenerować kod kreskowy PDF417** przy użyciu biblioteki Aspose.BarCode, ustawić wszystkie pola makro i zapisać wynik jako PNG — wszystko w kilku linijkach C#.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: สร้างภาพบาร์โค้ดใน C# ด้วย Ba
 url: /th/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดใน C# ด้วย BarCodeGenerator
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าต้องทำอย่างไรด้วยคลาส `BarCodeGenerator` ไม่ว่าคุณจะกำลังสร้างระบบ POS สำหรับร้านค้าปลีกหรือเครื่องมือการติดตามสินค้าคงคลัง คุณจะได้เรียนรู้การสร้างสัญลักษณ์ DataBar การควบคุมขนาดภาพบาร์โค้ด และการผลิตบาร์โค้ดหลายรายการในหนึ่งการทำงาน
@@ -216,8 +212,6 @@ foreach (var file in files)
 
 ด้านล่างเป็นโปรแกรมเต็มที่รวมทุกขั้นตอนตั้งแต่การเริ่มต้นจนถึงการตรวจสอบ คัดลอกโค้ดไปยังโปรเจกต์คอนโซลใหม่และรันมัน
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ
@@ -225,8 +219,3 @@ foreach (var file in files)
 - [สร้างภาพบาร์โค้ด – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

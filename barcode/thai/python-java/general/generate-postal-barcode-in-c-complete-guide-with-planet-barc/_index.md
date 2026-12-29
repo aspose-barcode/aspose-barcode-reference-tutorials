@@ -51,10 +51,6 @@ title: สร้างบาร์โค้ดไปรษณีย์ใน C# 
 url: /th/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรหัสบาร์โค้ดไปรษณีย์ใน C# – คู่มือฉบับสมบูรณ์กับ Planet Barcode
 
 เคยต้อง **generate postal barcode** ในโครงการ .NET แต่ไม่แน่ใจว่าจะเลือก API ไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้างโซลูชันการส่งจดหมาย โดยเฉพาะเมื่อบริการไปรษณีย์ต้องการสัญลักษณ์ **Planet** เฉพาะ  
@@ -246,8 +242,3 @@ namespace PostalBarcodeDemo
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

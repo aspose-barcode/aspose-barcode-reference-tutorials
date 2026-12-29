@@ -74,10 +74,6 @@ title: วิธีอ่านบาร์โค้ด PDF417 ด้วย C# �
 url: /th/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านบาร์โค้ด PDF417 ใน C# ด้วย Aspose – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **วิธีอ่านบาร์โค้ด PDF417** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าการอ่านบาร์โค้ด PDF417 ใน C# ด้วยไลบรารี Aspose.BarCode ทำอย่างไร ไม่ว่าคุณจะกำลังประมวลผลเอกสารที่สแกน, การจับภาพจากมือถือ, หรือภาพที่นำเข้าเป็นชุด, โค้ดด้านล่างจะถอดรหัสบาร์โค้ดและดึงคุณสมบัติ Macro PDF417 ทุกอย่างที่คุณอาจต้องการ
@@ -305,8 +301,3 @@ MacroPdf417Terminator: True
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

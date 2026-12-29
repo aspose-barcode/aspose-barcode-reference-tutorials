@@ -13,10 +13,6 @@ url: /zh-hant/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中旋轉條碼圖像
 
 ## 簡介
@@ -132,10 +128,3 @@ A：不會。Aspose.BarCode 在旋轉過程中保留條碼資料完整性，標�
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

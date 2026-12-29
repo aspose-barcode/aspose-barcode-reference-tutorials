@@ -13,10 +13,6 @@ url: /zh/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Barcode Java 为条形码添加标题
 
 ## 介绍
@@ -145,10 +141,3 @@ Aspose.BarCode 社区论坛是获取支持和讨论的极佳场所。请访问�
 **最后更新：** 2026-05-04  
 **测试环境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

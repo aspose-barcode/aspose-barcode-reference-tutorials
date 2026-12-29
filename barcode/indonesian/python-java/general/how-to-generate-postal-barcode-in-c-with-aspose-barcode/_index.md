@@ -47,10 +47,6 @@ title: Cara menghasilkan kode batang pos di C# dengan Aspose.BarCode
 url: /id/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode
 
 Jika Anda perlu **menghasilkan barcode pos** untuk aplikasi pengiriman, panduan ini menunjukkan secara tepat cara menghasilkan barcode menggunakan pustaka Aspose.BarCode. Anda akan melihat contoh lengkap yang dapat dijalankan yang membuat barcode Planet (tinggi dihitung secara otomatis) dan barcode RM4SCC dengan tinggi bar yang eksplisit.
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menghasilkan Gambar Barcode dengan Kustomisasi Ruang Tambahan menggunakan Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

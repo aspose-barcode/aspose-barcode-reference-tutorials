@@ -46,10 +46,6 @@ url: /sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser DataMatrix-streckkod C# – Auto‑läge
 
 I dagens snabbrörliga digitala värld är **hur man läser datamatrix** snabbt och pålitligt avgörande för lagerhantering, säker dokumenthantering och många andra företags scenarier. Denna handledning guidar dig genom att generera en DataMatrix‑streckkod i *Auto*‑läge med Aspose.BarCode för .NET och visar sedan hur du läser tillbaka streckkoden i C#. Oavsett om du följer en streckkodshandledningsguide eller behöver ett färdigt kodexempel, avslutar du med en produktionsklar lösning som du kan lägga in i vilket .NET‑projekt som helst.
@@ -163,10 +159,3 @@ Du har nu ett komplett, produktionsklart exempel som **läser DataMatrix‑strec
 - [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/)
 - [DataMatrix strukturerad tilläggskonfiguration med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [DataMatrix‑läsarprogrammering med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

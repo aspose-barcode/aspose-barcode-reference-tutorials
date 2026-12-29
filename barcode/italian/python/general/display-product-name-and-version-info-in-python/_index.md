@@ -35,10 +35,6 @@ title: Visualizza nome del prodotto e informazioni sulla versione in Python
 url: /it/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza il nome del prodotto e le informazioni sulla versione in Python
 
 Se hai bisogno di **visualizzare il nome del prodotto** da una libreria, questa guida ti mostra esattamente come fare. Imparerai anche a **stampare la data di rilascio**, **ottenere la versione** e **mostrare la versione minore** usando codice Python conciso.
@@ -239,7 +235,6 @@ Sentiti libero di sperimentare con diversi formati di output o di estendere lo s
 
 ![Output del terminale che mostra il nome del prodotto e i dettagli della versione](image.png "Terminal output")
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -247,8 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [visualizza il nome del prodotto usando la libreria Python barcode – guida passo‑passo](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Come stampare la versione di Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Come generare un codice a barre con Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /es/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear filas y columnas de código de barras dotcode con Aspose.BarCode
 
 ## Introducción
@@ -187,12 +183,6 @@ Si encuentra algún desafío o desea profundizar, consulte los recursos oficiale
 **Probado con:** Aspose.BarCode for .NET 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -231,11 +221,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Crear código de barras DotCode .NET (Modo automático) con Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Crear código de barras dotcode .NET – Structured Append con Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

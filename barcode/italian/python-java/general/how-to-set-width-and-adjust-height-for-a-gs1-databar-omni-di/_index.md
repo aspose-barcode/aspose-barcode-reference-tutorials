@@ -60,10 +60,6 @@ title: Come impostare la larghezza e regolare l'altezza per un codice a barre GS
 url: /it/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la larghezza e regolare l'altezza per un codice a barre GS1 DataBar Omni‑Directional in C#
 
 Impostare la larghezza di un codice a barre GS1 DataBar Omni‑Directional è un'operazione frequente quando è necessario un dimensionamento preciso per le apparecchiature di scansione. In questo tutorial imparerai anche **come cambiare l'altezza** in modo che il codice a barre si adatti perfettamente al tuo layout. La guida ti accompagna attraverso l'intero processo, dalla configurazione del progetto a un esempio di codice completamente eseguibile.
@@ -243,8 +239,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come cambiare l'altezza del codice a barre in C# – Guida completa](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Esempio di generatore di codici a barre in C# – impostare larghezza e altezza](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Come usare un generatore di codici a barre C# per creare codici a barre DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

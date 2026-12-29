@@ -50,10 +50,6 @@ title: C# में PDF417 बारकोड बनाएं – पूर्�
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create pdf417 barcode** बनाना पड़ा है लेकिन यह नहीं पता था कि कौनसी लाइब्रेरी या सेटिंग्स चुनें? आप अकेले नहीं हैं—कई डेवलपर्स को GS1‑Micro‑PDF417 के साथ पहली बार प्रयोग करते समय यही समस्या आती है। अच्छी बात यह है कि कुछ ही C# लाइनों से आप एक पूरी तरह से फॉर्मेटेड बारकोड बना सकते हैं, उसकी उपस्थिति को समायोजित कर सकते हैं, और इमेज को सीधे डिस्क पर सहेज सकते हैं।
@@ -206,8 +202,3 @@ class Program
 - [कैसे बनाएं बारकोड – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [कैसे बनाएं बारकोड क्वाइट ज़ोन ITF-14 के लिए Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [कैसे बनाएं Aztec बारकोड .NET में एरर करेक्शन के साथ](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

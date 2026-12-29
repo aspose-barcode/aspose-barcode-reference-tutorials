@@ -13,10 +13,6 @@ url: /ja/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java バーコードライブラリでデータマトリックスバーコードを作成し、コードテキストの位置を設定する
 
 ## はじめに
@@ -145,10 +141,3 @@ A: `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(d
 **最終更新日:** 2026-05-04  
 **テスト環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

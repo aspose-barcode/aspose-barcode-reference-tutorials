@@ -38,10 +38,6 @@ title: Hogyan generáljunk vonalkód képet az Aspose.BarCode segítségével C#
 url: /hu/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képet az Aspose.BarCode segítségével C#-ban
 
 Ha **hogyan generáljunk vonalkód képet** kell egy kiskereskedelmi vagy logisztikai rendszerhez, ez az útmutató végigvezet egy teljes, termelés‑kész megoldáson. Megmutatjuk, hogyan hozhat létre DataBar Expanded vonalkódot, amely megfelel a GS1 szabványoknak, hogyan kapcsolhatja be és ki a GS1 ellenőrzést, és hogyan kezelheti elegánsan a kódolási hibákat.
@@ -259,8 +255,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databarhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Databar stacked omnidirectional čárový kód v C# – Kompletní průvo
 url: /cs/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional čárový kód v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak nastavit poměr stran při **databar stacked omnidirectional čárovém kódu** v C#? Nejste v tom jediní. Mnoho vývojářů narazí na problémy při dolaďování těchto čárových kódů pro maloobchodní nebo logistické štítky a dokumentace může být poněkud skromná.  
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přizpůsobení poměru stran databar stacked omnidirectional v .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [Úprava výšky jednorozměrného Databar čárového kódu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generování obrázku čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

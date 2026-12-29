@@ -38,10 +38,6 @@ title: Créer une image de code‑barres avec une hauteur personnalisée en C#
 url: /fr/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image de code-barres avec hauteur personnalisée en C#
 
 Si vous devez **créer une image de code-barres** et contrôler ses dimensions, ce guide vous montre exactement comment faire. En utilisant la bibliothèque Aspose.BarCode .NET, vous pouvez générer un code‑barres GS1‑Databar Omni‑Directional, puis **comment ajuster la hauteur** pour répondre à n'importe quelle exigence de mise en page.
@@ -223,8 +219,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment changer la hauteur du code‑barres en C# – Guide complet](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Exemple de générateur de code‑barres – créer des codes Planet et RM4SCC avec hauteur personnalisée](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Comment créer un code‑barres rm4scc et contrôler sa hauteur en C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

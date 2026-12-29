@@ -54,10 +54,6 @@ title: Python'da Aspose.BarCode ile QR barkod oluşturma – adım adım rehber
 url: /tr/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose.BarCode ile QR barkod oluşturma – adım adım rehber
 
 Python'da **QR barkod oluşturmanız** gerekiyorsa, bu öğretici Aspose.BarCode kütüphanesini kullanarak tüm süreci adım adım gösterir. Ürün kimliklerini, çok dilli metinleri veya özel verileri kodluyor olsanız da, genişletilmiş kod metni nasıl oluşturulur, görsel ayarlar nasıl ayarlanır ve son görüntünün tek bir çalıştırılabilir betikte nasıl kaydedileceğini göreceksiniz.
@@ -258,8 +254,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.BarCode ile .NET için dotcode genişletilmiş kod metni oluşturma](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose .NET ile barkod oluşturma – DataMatrix kod metnini yapılandırma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode ile .NET için ITF-14 Barkod Sessiz Bölgesi Oluşturma](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Maak een postbarcode‑afbeelding in C# – stapsgewijze handleiding
 url: /nl/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een postbarcode‑afbeelding in C# – stap‑voor‑stap gids
 
 Als je een **postbarcode‑afbeelding wilt maken** in C#, laat deze gids je precies zien hoe. We behandelen **hoe je een postbarcode genereert**, **hoe je barcode‑afmetingen instelt**, en hoe je een **Planet‑barcode genereert** voor veelvoorkomende poststandaarden.
@@ -199,8 +195,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hoe een barcode te genereren in Java – Australia Post‑barcode met Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

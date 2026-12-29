@@ -85,10 +85,6 @@ url: /el/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα 128 με GS1 χρησιμοποιώντας το Aspose.BarCode
 
 Σε αυτό το μάθημα θα μάθετε πώς να **δημιουργήσετε γραμμωτό κώδικα 128** που συμμορφώνεται με το πρότυπο GS1 χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode για .NET. Είτε χρειάζεστε έναν κώδικα για απογραφή, αποστολή ή σημείο πώλησης, αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα—από τη ρύθμιση του περιβάλλοντος ανάπτυξης μέχρι την αποθήκευση της τελικής εικόνας—ώστε να μπορείτε να αρχίσετε να παράγετε αξιόπιστους κώδικες σε λίγα λεπτά.
@@ -203,11 +199,3 @@ gen.Save($"{path}GS1Code128Example.png", BarCodeImageFormat.Png);
 
 - [Πώς να δημιουργήσετε κώδικα ITF-14 .NET – Πλήρη μαθήματα Aspose.BarCode](/barcode/net/)
 - [Δημιουργία μονοδιάστατων Databar 2D κωδίκων χρησιμοποιώντας το Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

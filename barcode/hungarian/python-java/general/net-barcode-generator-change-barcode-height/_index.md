@@ -59,10 +59,6 @@ title: .NET vonalkód generátor – a vonalkód magasságának módosítása
 url: /hu/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – vonalkód magasságának módosítása
 
 Gondolkodtál már azon, **hogyan generálj vonalkód** képeket anélkül, hogy tucatnyi harmadik féltől származó eszközt kellene használni? A .NET világban meglepően egyszerű módja van ennek, és a kulcsfontosságú elem a **.net barcode generator**. Néhány C# sorral előállíthatsz egy GS1‑Databar Omni‑Directional szimbólumot, módosíthatod a vonal magasságát, és elmentheted az eredményt PNG fájlba.
@@ -204,8 +200,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generálj Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan hozz létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET segítségével](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Hogyan generálj DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

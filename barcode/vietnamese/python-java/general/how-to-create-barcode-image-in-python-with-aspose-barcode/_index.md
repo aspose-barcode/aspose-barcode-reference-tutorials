@@ -52,10 +52,6 @@ title: Cách tạo hình ảnh mã vạch trong Python bằng Aspose.BarCode
 url: /vi/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch trong Python với Aspose.BarCode
 
 Nếu bạn cần **tạo hình ảnh mã vạch Python** cho các dự án, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch với Aspose.BarCode. Bạn sẽ nhận được một ví dụ hoàn chỉnh, có thể chạy được, tạo ra một tệp PNG Databar Omni‑directional.
@@ -223,8 +219,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Cách tạo hình ảnh QR Code trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cách tạo mã DataMatrix trong Python với Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [Tạo mã Code128 với Aspose.Barcode Python – Hướng dẫn đầy đủ](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

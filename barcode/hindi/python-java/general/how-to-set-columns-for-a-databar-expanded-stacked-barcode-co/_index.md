@@ -36,10 +36,6 @@ title: डेटाबार एक्सपैंडेड स्टैक्�
 url: /hi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded Stacked बारकोड के लिए कॉलम कैसे सेट करें – पूर्ण C# गाइड
 
 यदि आपको Databar Expanded Stacked बारकोड के लिए **कॉलम कैसे सेट करें** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। चाहे आप रिटेल लेबलिंग सिस्टम बना रहे हों या लॉजिस्टिक्स एप्लिकेशन, कॉलम और रो को नियंत्रित करने से आप बारकोड का आकार और स्कैन विश्वसनीयता को बारीकी से समायोजित कर सकते हैं। इसके अतिरिक्त, आप **बारकोड कैसे जेनरेट करें** छवियों को देखेंगे, रो की संख्या को समायोजित करेंगे, और सही ढंग से **बारकोड फ़ाइल को डिस्क पर सहेजें**।
@@ -215,8 +211,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

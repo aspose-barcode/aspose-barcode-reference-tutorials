@@ -76,10 +76,6 @@ url: /sv/java/barcode-basics/creating-image-exact-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod java: Skapa en exakt streckkodbild
 
 ## Snabba svar
@@ -206,15 +202,8 @@ Grattis! Du har nu ett komplett **java barcode generator example** som skapar en
 **Testad med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Anpassad streckkodsstorlek Java - Konfigurera exakta dimensioner med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hur man skapar streckkod Aspose Java - Justera bildkvalitet](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

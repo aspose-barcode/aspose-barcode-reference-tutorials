@@ -14,10 +14,6 @@ url: /cs/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat okraj k obrázkům čárových kódů v Javě
 
 ## Úvod
@@ -84,10 +80,3 @@ A: Ačkoliv Aspose.BarCode může generovat otočené statické obrázky, budete
 **Poslední aktualizace:** 2026-04-12  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

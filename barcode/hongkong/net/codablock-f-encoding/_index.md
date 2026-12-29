@@ -62,10 +62,6 @@ url: /zh-hant/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Codablock F 編碼建立 2D 條碼 ASP.NET
 
 在本教學中，您將 **create 2d barcode aspnet** 專案，使用 Codablock F —— 一種緊湊的堆疊線性格式，適合高密度資料。我們將逐步說明如何調整長寬比、設定列與欄，並將條碼渲染為可嵌入任何 .NET UI 的影像。完成後，您將擁有可直接放入 ASP.NET Core、MVC 或 WebForms 應用程式的可投入生產的程式碼片段。
@@ -140,15 +136,8 @@ A: 生產環境必須擁有有效的 Aspose.BarCode 授權。可使用免費試�
 **測試環境：** Aspose.BarCode for .NET 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何自訂條碼 - Codablock F 長寬比與 Aspose.BarCode for .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [建立條碼影像 C# – 設定 Codablock F 列與欄](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

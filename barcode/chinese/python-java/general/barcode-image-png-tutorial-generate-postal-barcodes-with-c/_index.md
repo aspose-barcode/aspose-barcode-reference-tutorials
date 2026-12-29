@@ -31,10 +31,6 @@ title: 条形码图像 PNG 教程 – 使用 C# 生成邮政条形码
 url: /zh/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码图片 PNG 教程 – 使用 C# 生成邮政条形码
 
 有没有想过如何将一串数字转换为清晰的 **barcode image png**（条形码 PNG 图像）？你并不是唯一的需求者。无论是构建运单标签系统，还是仅仅需要快速可视化邮政编码，生成条形码图片 PNG 都是一项实用技能。在本指南中，我们将完整演示整个过程——从设置像素尺寸到创建 Planet 条形码和 RM4SCC 条形码——让你在几分钟内生成邮政条形码图像。
@@ -257,8 +253,3 @@ catch (Exception ex)
 - [创建条形码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [创建条形码图片 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Γεννήτρια barcode C# – δημιουργία εικόνας bar
 url: /el/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γεννήτρια barcode C# – δημιουργία εικόνας barcode
 
 Αν χρειάζεστε μια γεννήτρια barcode C# που μπορεί να δημιουργήσει εικόνα barcode για DataBar Expanded Stacked, αυτός ο οδηγός σας καθοδηγεί μέσω της πλήρους διαδικασίας. Θα μάθετε πώς να ρυθμίσετε τις ρυθμίσεις στήλης και γραμμής, να αποθηκεύσετε το αποτέλεσμα ως PNG και να προσαρμόσετε τον κώδικα για άλλες συμβολές.
@@ -213,8 +209,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

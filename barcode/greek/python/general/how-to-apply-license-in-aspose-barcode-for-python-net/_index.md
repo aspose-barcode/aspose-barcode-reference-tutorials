@@ -55,10 +55,6 @@ title: Πώς να εφαρμόσετε την άδεια στο Aspose.BarCode 
 url: /el/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εφαρμόσετε Άδεια στο Aspose.BarCode για Python.NET
 
 Σας έχει σκεφτεί ποτέ **πώς να εφαρμόσετε άδεια** στη βιβλιοθήκη Aspose.BarCode όταν γράφετε κώδικα Python.NET; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα την πρώτη φορά που προσπαθούν να ξεκλειδώσουν το πλήρες σύνολο λειτουργιών. Τα καλά νέα; Είναι αρκετά απλό μόλις γνωρίζετε τα ακριβή βήματα.
@@ -250,8 +246,3 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 - [Πώς να Διαβάσετε DataMatrix Barcodes με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Πώς να δημιουργήσετε Aztec barcode με διόρθωση σφαλμάτων σε .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

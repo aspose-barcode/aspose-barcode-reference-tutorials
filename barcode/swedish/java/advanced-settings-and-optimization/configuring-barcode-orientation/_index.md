@@ -56,10 +56,6 @@ title: Hur man upptäcker streckkodens orientering i Java med Aspose.BarCode
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man upptäcker streckkodens orientering i Java med Aspose.BarCode
 
 ## Introduktion
@@ -191,10 +187,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Läs streckkod från bild – Mästra extrahering av streckkodsområden i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Läs streckkod Java: Högpresterande streckkodsläsare för snabbare bildbehandling](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Hur man läser 1D streckkoder i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

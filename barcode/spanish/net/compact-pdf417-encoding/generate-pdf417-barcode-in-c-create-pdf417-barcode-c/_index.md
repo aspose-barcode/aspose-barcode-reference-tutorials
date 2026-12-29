@@ -73,10 +73,6 @@ title: Generar código de barras PDF417 en C# – Crear código de barras PDF417
 url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras PDF417 en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **generar códigos de barras PDF417** en una aplicación C# sin tener que buscar en interminables hilos de foros? No eres el único. Ya sea que estés construyendo un sistema de tickets, una tarjeta de identificación segura, o simplemente necesites una forma rápida de incrustar datos en un formato imprimible, dominar el formato PDF417 puede ahorrarte horas de prueba y error.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Después de guardar, puedes abrir el PNG con cualquier visor de imágenes. Para verificar que el código de barras codifica los datos previstos, usa `BarCodeReader` de Aspose:
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -218,8 +212,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [biblioteca de códigos de barras java – Añadir código de barras a PDF usando Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

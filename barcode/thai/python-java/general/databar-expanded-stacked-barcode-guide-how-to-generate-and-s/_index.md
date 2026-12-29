@@ -69,10 +69,6 @@ title: คู่มือบาร์โค้ด Databar Expanded Stacked – �
 url: /th/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – คอร์สสอน C# เต็มรูปแบบ
 
 เคยสงสัยไหมว่าจะสร้างบาร์โค้ด **databar expanded stacked** ได้อย่างไรโดยไม่ต้องคุ้ยค้นเอกสาร API ที่ไม่มีที่สิ้นสุด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างระบบชำระเงินในร้านค้าปลีกหรือเครื่องพิมพ์ป้ายโลจิสติกส์ การเชี่ยวชาญบาร์โค้ดประเภทนี้สามารถประหยัดเวลาหลายชั่วโมงจากการลอง‑และ‑ผิดพลาดได้
@@ -286,7 +282,6 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 | 1️⃣ | ติดตั้ง Aspose.BarCode | `dotnet add package Aspose.BarCode` |
 | 2️⃣ | สร้าง generator สำหรับ **databar expanded stacked** | `new BarcodeGenerator(EncodeTypes.DatabarExpandedStacked, "your`
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
@@ -294,8 +289,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

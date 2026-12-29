@@ -53,10 +53,6 @@ url: /ru/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Контрольная сумма и проверка
 
 В современных Java‑приложениях **генерация штрих‑кода Codabar** с гарантией корректной контрольной суммы является важным для целостности данных и надёжного сканирования. Этот учебник, основанный на Aspose.BarCode for Java, показывает, как создать штрих‑код Codabar, отобразить его контрольную сумму и проверить результат, чтобы ваше программное обеспечение оставалось надёжным, безопасным и готовым к продакшн‑использованию.
@@ -139,8 +135,6 @@ Aspose.BarCode for Java поддерживает **30+ символогий шт
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
 
-
-
 ## Связанные учебники
 
 [Как создать изображение штрих‑кода Codabar с контрольной суммой в Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
@@ -152,10 +146,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

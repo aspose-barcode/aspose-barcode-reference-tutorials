@@ -76,10 +76,6 @@ url: /hu/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # code128 vonalkód létrehozása Java-ban: Méret egység beállítása a vonalkód képhez
 
 ## Bevezetés
@@ -208,14 +204,8 @@ A: A könyvtár tucatnyi szimbólumot támogat, többek között CODE_128, QR_CO
 **Tesztelve ezzel:** Aspose.BarCode for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Vonalkód generálása Java – Kép felbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hogyan hozzunk létre kis vonalkód címkéket Java‑ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Egyedi vonalkód méret Java - Pontos méretek konfigurálása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

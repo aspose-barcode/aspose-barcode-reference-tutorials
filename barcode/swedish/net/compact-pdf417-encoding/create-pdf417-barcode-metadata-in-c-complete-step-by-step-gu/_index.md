@@ -62,10 +62,6 @@ title: Skapa PDF417‑streckkodmetadata i C# – Komplett steg‑för‑steg‑g
 url: /sv/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF417 streckkodmetadata i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa PDF417 streckkodmetadata** i C# men varit osäker på vilka egenskaper du ska justera? Du är inte ensam—utvecklare stöter ofta på problem när specifikationen kräver saker som fil‑ID:n, segmentantal eller anpassade tidsstämplar.  
@@ -278,7 +274,6 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 ---
 
-
 **Last Updated:** 2026-09-28  
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose
@@ -288,11 +283,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa Pdf417 streckkod med Aspose Barcode steg‑för‑steg‑guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode‑exempel generera Macro Pdf417 i C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Hur man genererar Pdf417 streckkodbild i C med Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

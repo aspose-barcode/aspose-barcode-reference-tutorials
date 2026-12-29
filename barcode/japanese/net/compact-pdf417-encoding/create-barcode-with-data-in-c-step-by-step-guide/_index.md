@@ -43,10 +43,6 @@ title: C#でデータを使用してバーコードを作成する – ステッ
 url: /ja/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でデータ付きバーコードを作成 – 完全プログラミングウォークスルー
 
 .NET アプリで **データ付きバーコードを作成** する必要があったことはありませんか？どの API 呼び出しを使えばよいか分からないこともあるでしょう。 在庫にタグ付けしたり、チケットを印刷したり、モバイルスキャンに情報を埋め込んだりする場合でも、バーコード作成のスキルはすべての C# 開発者にとって便利です。
@@ -218,8 +214,3 @@ C# で **データ付きバーコードを作成** する方法を次の手順�
 - [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode バーコード画像の作成 – 行と列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

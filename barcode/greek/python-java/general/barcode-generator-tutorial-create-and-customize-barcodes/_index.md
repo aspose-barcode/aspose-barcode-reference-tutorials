@@ -36,10 +36,6 @@ title: 'Οδηγός δημιουργίας barcode: δημιουργία και
 url: /el/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός δημιουργίας barcode: δημιουργία και προσαρμογή barcode
 
 Αν χρειάζεστε ένα **barcode generator tutorial**, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία δημιουργίας ενός barcode από κείμενο, την προσαρμογή της εμφάνισής του και την εξαγωγή του ως εικόνα. Είτε δημιουργείτε σύστημα ετικετών αποστολής είτε εργαλείο απογραφής προϊόντων, θα δείτε πώς να προσαρμόσετε τις διαστάσεις, τα χρώματα και τη μορφή αρχείου του barcode με λίγες μόνο γραμμές κώδικα.
@@ -186,8 +182,3 @@ class Program
 - [Μάθετε πώς να δημιουργήσετε και να τοποθετήσετε κείμενο barcode σε Java με Aspose.BarCode – Προσαρμογή κειμένου και στυλ](/barcode/english/java/text-and-styling/)
 - [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Πώς να δημιουργήσετε εικόνα barcode σε Java με Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

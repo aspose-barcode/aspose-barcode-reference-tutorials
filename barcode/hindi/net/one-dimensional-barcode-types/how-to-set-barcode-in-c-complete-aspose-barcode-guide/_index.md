@@ -32,10 +32,6 @@ title: C# में बारकोड कैसे सेट करें – �
 url: /hi/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे सेट करें – पूर्ण Aspose.BarCode गाइड
 
 यदि आपको .NET एप्लिकेशन में **how to set barcode** की आवश्यकता है, तो यह ट्यूटोरियल Aspose.BarCode का उपयोग करके सटीक चरण दिखाता है। आप देखेंगे कि मैक्रो कैरेक्टर्स को कैसे बदलें, विज़ुअल पैरामीटर्स को कैसे समायोजित करें, और **create barcode image C#** फ़ाइलें जो सीधे डिस्क पर सहेजी जा सकती हैं।
@@ -154,8 +150,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [Aspose.BarCode for .NET का उपयोग करके Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

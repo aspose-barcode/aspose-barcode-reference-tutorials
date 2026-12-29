@@ -62,10 +62,6 @@ title: Python 바코드 라이브러리를 사용하여 제품 이름 표시 –
 url: /ko/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python barcode 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드
 
 바코드 라이브러리에서 **제품 이름을 표시**해야 할 때, 어디서 시작해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 재고 관리 프로젝트에서 개발자들이 가장 먼저 묻는 것은 *버전 정보를 얻는 방법*이며, 이를 로그에 남기거나 UI에 표시하려고 합니다. 이 튜토리얼에서는 몇 줄의 Python 코드만으로 **제품 이름을 표시**, **버전 번호를 출력**, 그리고 **출시 날짜를 표시**하는 정확한 방법을 보여줍니다.
@@ -224,8 +220,3 @@ Release date: 2024-03-15
 - [Java에서 바코드 생성 – 전체 설정 가이드](/barcode/english/java/barcode-configuration/)
 - [Java에서 Aspose.BarCode를 사용해 바코드에 캡션 추가](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [Java에서 Aspose.BarCode로 바코드 이미지 생성](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

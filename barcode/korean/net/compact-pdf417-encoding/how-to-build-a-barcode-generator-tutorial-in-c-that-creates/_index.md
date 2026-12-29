@@ -66,10 +66,6 @@ title: C#로 컴팩트 PDF417 바코드를 생성하는 바코드 생성기 튜�
 url: /ko/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 컴팩트 PDF417 바코드를 생성하는 바코드 생성기 튜토리얼 만드는 방법
 
 코드 한 줄 한 줄을 안내해 주는 **barcode generator tutorial**을 찾고 있다면, 바로 여기가 정답입니다. 이 가이드는 **generate PDF417 barcode** 이미지 생성, **create compact barcode** 파일 만들기, 그리고 **c# generate pdf417** 시나리오에 대한 모범 사례를 보여줍니다.
@@ -232,8 +228,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [맞춤형 치수를 사용해 C#에서 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [C#에서 컴팩트 설정으로 PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

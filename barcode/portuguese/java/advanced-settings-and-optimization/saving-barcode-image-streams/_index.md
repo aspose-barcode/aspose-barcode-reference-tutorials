@@ -48,10 +48,6 @@ url: /pt/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando imagem de código de barras em streams em Java com Aspose.BarCode
 
 Neste tutorial você aprenderá **how to generate barcode java** e armazenará a imagem resultante diretamente em um stream de memória. Salvar em um stream evita arquivos temporários, reduz a sobrecarga de I/O e facilita a incorporação do código de barras em respostas HTTP, PDFs ou bancos de dados. Aspose.BarCode for Java suporta mais de 30 simbologias de código de barras e pode renderizar imagens de até 10 000 × 10 000 pixels, oferecendo o desempenho e a qualidade necessários para cenários empresariais de alto volume.
@@ -172,11 +168,3 @@ Aspose.BarCode for Java fornece uma solução poderosa e flexível para tarefas 
 - [Java Gerar Imagem de Código de Barras e Salvar no Banco de Dados](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Salvar Imagens de Código de Barras em Diferentes Formatos](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Como Gerar Código de Barras Java e Imprimir Código de Barras com Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Code128 vonalkód generálása Aspose.Barcode Python segítségével – 
 url: /hu/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code128 vonalkód generálása Aspose.Barcode Python segítségével – Teljes útmutató
 
 Valaha szükséged volt **Code128 vonalkód** generálására egy Python projektben, de nem tudtad, hogyan ágyazz be nem ASCII karaktereket? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor numerikus adatokat kever Unicode szöveggel – különösen orosz vagy kínai – egyetlen vonalkódban. A jó hír? Az Aspose.Barcode for Python egyszerűvé teszi ezt, és a *barcode with ECI* megfelelő használatával minden olvasható marad a világszerte lévő szkennerek számára.
@@ -315,8 +311,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

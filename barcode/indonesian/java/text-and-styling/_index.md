@@ -64,10 +64,6 @@ url: /id/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posisi Teks Barcode Java – Sesuaikan Teks dan Gaya
 
 Selamat datang di panduan komprehensif kami tentang **position barcode text java** menggunakan pustaka Aspose.BarCode. Apakah Anda sedang membangun sistem checkout ritel, aplikasi pelacakan gudang, atau solusi apa pun yang mencetak barcode, Anda akan belajar cara mengontrol penempatan tepat, warna, font, dan keterangan dari teks yang dapat dibaca manusia yang menyertai simbol barcode Anda.
@@ -168,11 +164,3 @@ Hasilkan barcode dengan mudah di Java menggunakan Aspose.BarCode. Ikuti panduan 
 - [Buat barcode data matrix dan atur lokasi teks kode di Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Cara Mengatur Warna Teks Barcode di Java dengan Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Cara Menambahkan Keterangan ke Barcode di Java Menggunakan Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

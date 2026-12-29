@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 일차원 Code 128 구성 – 체크섬이 포함된 바코드
 
 .NET 개발자라면 강력한 **barcode with checksum** 생성 도구로 Aspose.BarCode for .NET를 선택하세요. 이 가이드는 일차원 Code 128 바코드 생성 방법을 안내하고, 체크섬이 중요한 이유를 설명하며, 동일한 접근 방식을 **barcode generation .NET Core** 프로젝트와 **inventory barcode .NET** 시나리오에 적용하는 방법을 보여줍니다. 창고 관리 시스템이든 간단한 라벨 프린터이든, 애플리케이션에 신뢰할 수 있고 표준을 준수하는 바코드를 손쉽게 추가하는 방법을 확인할 수 있습니다.
@@ -136,10 +132,3 @@ A: [here](https://forum.aspose.com/c/barcode/13)에서 Aspose.BarCode for .NET �
 **마지막 업데이트:** 2026-02-25  
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: バーコードの設定方法 – 完全なC#ガイド
 url: /ja/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードの設定方法 – 完全な C# ガイド
 
 .NET プロジェクトで **how to set barcode** パラメータを設定する方法を探している方へ、このチュートリアルでは必要な手順を正確に示します。**how to generate barcode** 画像の生成、Databar バーコードの作成、バーの高さをピクセル単位で制御する方法を、クリーンで本番環境向けの C# コードとともに学べます。
@@ -226,8 +222,3 @@ Aspose.Barcode は `PdfGenerator` クラスを提供しています。画像を�
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode を使用したバーコード生成 – Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hoe een barcode opslaan als PNG en compacte modus inschakelen in C#
 url: /nl/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode opslaan als PNG en compacte modus inschakelen in C#
 
 Als je **how to save barcode** in een formaat wilt dat kan worden gebruikt op het web of in print, laat deze gids je de exacte stappen zien. Je leert ook hoe je **compact mode inschakelt**, **kolommen aanpast**, en **PDF417 barcode genereert** met de Aspose.BarCode bibliotheek voor .NET.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode opslaan en PDF417 genereren met Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Hoe PDF417 barcode maken in C# met compacte modus](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Hoe PDF417 barcode maken en opslaan als PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

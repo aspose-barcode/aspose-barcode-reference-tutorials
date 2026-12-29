@@ -36,10 +36,6 @@ title: Как создать изображение почтового штри�
 url: /ru/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение почтового штрихкода с пользовательской высотой в C#
 
 Если вам нужно **создать изображение почтового штрихкода** для почтовых ярлыков, этот учебник покажет точные шаги. Вы узнаете, как сгенерировать штрихкод Planet, изменить высоту полосы и сохранить результат в файл PNG — все это с помощью библиотеки Aspose.BarCode для .NET.
@@ -217,8 +213,3 @@ class Program
 - [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Создание почтовых штрихкодов – легко изменить высоту штрихкода](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Как сгенерировать почтовый штрихкод в C# с пользовательскими размерами](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

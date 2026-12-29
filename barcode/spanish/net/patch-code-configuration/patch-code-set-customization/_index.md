@@ -11,10 +11,6 @@ url: /es/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear varios códigos de barras – Personalización del conjunto de códigos Patch
 
 En este tutorial **creará varios códigos de barras** con Aspose.BarCode para .NET, centrándose en la familia Patch Code. Ya sea que esté construyendo un sistema de gestión de documentos o necesite etiquetar activos, generar varias imágenes de códigos de barras a la vez ahorra tiempo y reduce errores. Revisaremos los requisitos previos, importaremos los espacios de nombres necesarios y luego mostraremos un ejemplo paso a paso que le permite **personalizar los valores del código de barras Patch** y **guardar archivos PNG de códigos de barras** en disco.
@@ -158,10 +154,3 @@ Sí, puede buscar soporte y unirse a discusiones en el foro de Aspose.BarCode en
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

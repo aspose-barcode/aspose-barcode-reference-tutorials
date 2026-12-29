@@ -32,10 +32,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中创建 PDF417 条形码图像
 url: /zh/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中创建 PDF417 条形码图像
 
 如果您需要为产品标签、票据或库存系统**创建条形码图像**，本指南将向您展示具体步骤。我们将生成 PDF417 条形码，调整列数，并启用截断，使图像保持紧凑。完成后，您将拥有一个可随时嵌入的 PNG 文件。
@@ -205,8 +201,3 @@ Barcode image saved to: C:/Barcodes/CompactPdf417.png
 
 - [如何在 C# 中创建 PDF417 条形码图像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [如何在 C# 中使用 Macro PDF417 选项创建 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

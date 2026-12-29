@@ -14,10 +14,6 @@ url: /pt/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java gerar imagem de código de barras
 
 ## Introdução
@@ -149,10 +145,3 @@ Parabéns! Você aprendeu com sucesso **como gerar código de barras em Java** e
 **Última Atualização:** 2026-05-04  
 **Testado com:** Aspose.BarCode for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

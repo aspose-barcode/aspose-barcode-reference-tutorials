@@ -31,10 +31,6 @@ title: How to create pdf417 barcode in C# – step‑by‑step guide
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een pdf417 barcode in C# – stap‑voor‑stap gids
 
 Als je een **pdf417 barcode** moet maken in een .NET‑applicatie, laat deze tutorial je precies zien hoe je dat doet. Je zult zien hoe je pdf417 barcode‑afbeeldingen genereert in C# met behulp van de Aspose.BarCode‑bibliotheek, en je krijgt een kant‑klaar PNG‑bestand.
@@ -191,8 +187,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF417 Barcode Metadata maken in C# – Complete stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Hoe PDF417 lezen in C# – Compleet barcode‑voorbeeld](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [PDF417 Barcode maken in C# – Complete programmeergids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

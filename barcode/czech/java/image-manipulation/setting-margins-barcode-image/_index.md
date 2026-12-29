@@ -15,10 +15,6 @@ url: /cs/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení okrajů čárového kódu v Java
 
 ## Úvod
@@ -137,10 +133,3 @@ A: Plnou verzi Aspose.BarCode pro Java můžete zakoupit na [stránce nákupu](h
 **Poslední aktualizace:** 2026-04-23  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

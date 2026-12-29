@@ -36,10 +36,6 @@ title: Como salvar código de barras como imagem – guia completo de C#
 url: /pt/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar código de barras – guia completo em C# 
 
 If you need to **how to save barcode** in a .NET application, this tutorial shows you the exact steps. You’ll generate a MicroPDF417 barcode, tweak its dimensions, choose the column count, and finally write the image to disk as a PNG file. By the end of the guide you’ll understand why each setting matters and how to produce a production‑ready barcode image in just a few lines of C#.
@@ -231,11 +227,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Criar Barcode PNG em C Guia passo a passo](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Como gerar imagem de código de barras em C Guia Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Ajustar tamanho do código de barras C Guia para gerar códigos de barras Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

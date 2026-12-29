@@ -52,10 +52,6 @@ title: Как создать изображение штрихкода с пом
 url: /ru/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода с Aspose Barcode PDF417
 
 Если вам нужно **создать изображение штрихкода** в .NET‑приложении, Aspose.BarCode делает эту задачу простой. Это руководство проведет вас через полный **урок по генерации штрихкодов**, который создает штрихкод Macro PDF417, сохраняет его как PNG и позволяет настроить все соответствующие метаданные.
@@ -225,7 +221,6 @@ namespace BarcodeDemo
 
 Отсюда вы можете изучать дополнительные **уроки по генерации штрихкодов**
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -233,8 +228,3 @@ namespace BarcodeDemo
 - [Создать PDF417 штрихкод в C# с использованием Aspose.BarCode – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [Как создать изображение PDF417 штрихкода в C# с опциями Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Как считывать штрихкоды с изображения в C# с помощью Aspose.BarCode – пошаговое руководство](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

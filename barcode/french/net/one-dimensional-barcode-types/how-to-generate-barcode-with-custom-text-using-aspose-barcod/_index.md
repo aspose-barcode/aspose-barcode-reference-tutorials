@@ -64,10 +64,6 @@ title: Comment générer un code‑barres avec du texte personnalisé en utilisa
 url: /fr/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres avec du texte personnalisé en utilisant Aspose.BarCode pour .NET
 
 Générer un code-barres avec du texte personnalisé est une exigence fréquente lorsque vous devez intégrer des identifiants, des horodatages ou d’autres métadonnées directement dans un code visuel. Ce tutoriel vous montre comment générer un code-barres Macro PDF417 qui porte du texte personnalisé et un ensemble complet de métadonnées, en utilisant la bibliothèque **Aspose.BarCode** pour .NET.
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un code-barres PDF417 avec Aspose – Guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Générer un code-barres à partir du texte avec Aspose.BarCode – Guide C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Comment utiliser Aspose.BarCode pour créer du texte de code DataMatrix en .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

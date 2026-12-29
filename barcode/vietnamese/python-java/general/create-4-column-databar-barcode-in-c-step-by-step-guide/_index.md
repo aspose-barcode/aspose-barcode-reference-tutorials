@@ -50,10 +50,6 @@ title: Tạo mã vạch databar 4 cột trong C# – hướng dẫn từng bư�
 url: /vi/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch databar 4‑cột trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch databar 4 cột** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn cách tạo mã vạch DataBar Expanded Stacked, cấu hình bốn cột và lưu kết quả dưới dạng ảnh PNG.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tạo ảnh mã vạch c# – Cấu hình Codablock F Hàng & Cột](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Cách tạo dotcode với mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

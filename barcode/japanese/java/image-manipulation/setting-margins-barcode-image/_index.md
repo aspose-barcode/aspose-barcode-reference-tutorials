@@ -12,10 +12,6 @@ url: /ja/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードの余白設定 Java
 
 ## はじめに
@@ -128,10 +124,3 @@ A: [purchase page](https://purchase.aspose.com/buy) から Aspose.BarCode for Ja
 **最終更新日:** 2026-04-23  
 **テスト環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

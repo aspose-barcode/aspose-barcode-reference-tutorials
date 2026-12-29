@@ -36,10 +36,6 @@ title: Créer un PNG de code-barres avec PDF417 en C# – guide complet
 url: /fr/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG de code-barres avec PDF417 en C# – guide complet
 
 Si vous devez **create barcode PNG** depuis du code C#, ce guide vous montre exactement comment le faire. Nous parcourrons la génération d'un code-barres PDF417, la modification des lignes et la configuration de tous les paramètres clés avant d'enregistrer le résultat sous forme d'image PNG.
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code-barres PDF417 et exporter un PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Comment générer des codes-barres PDF417 en C# avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Comment créer un PNG de code-barres avec un ratio d'aspect personnalisé en C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

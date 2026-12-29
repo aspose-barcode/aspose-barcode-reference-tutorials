@@ -9,10 +9,6 @@ url: /ru/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка штрих‑кода ITF-14
 
 Если вы ищете полное руководство о **том, как установить границу** для штрих‑кодов ITF-14 и точно настроить другие визуальные параметры, вы попали по адресу. В этой статье мы пройдемся по настройке толщины границы, выбору различных типов границ и конфигурации зоны тишины с помощью Aspose.BarCode for .NET. Независимо от того, новичок вы в генерации штрих‑кодов или опытный профессионал, эти пошаговые учебники упростят процесс и помогут вашей упаковке выделиться.
@@ -94,10 +90,3 @@ weight: 24
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.BarCode for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

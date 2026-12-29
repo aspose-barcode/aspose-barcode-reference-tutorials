@@ -34,10 +34,6 @@ title: Cách tạo mã vạch, đặt kích thước tùy chỉnh và lưu hình
 url: /vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#
 
 Nếu bạn cần **cách tạo mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh. Bạn sẽ thấy cách điều chỉnh **kích thước mã vạch tùy chỉnh** và **lưu hình ảnh mã vạch** chỉ với vài dòng mã C#.
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cách tạo mã PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Cách tạo mã Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

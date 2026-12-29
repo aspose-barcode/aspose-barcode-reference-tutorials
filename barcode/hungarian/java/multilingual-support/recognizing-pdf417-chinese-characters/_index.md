@@ -14,10 +14,6 @@ url: /hu/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód felismerése kínai karakterekkel Java-ban
 
 ## Bevezetés
@@ -125,10 +121,3 @@ Gratulálunk! Megtanultad, **hogyan használjuk az Aspose-t**, hogy PDF417 vonal
 **Legutóbb frissítve:** 2026-04-29  
 **Tesztelve a következővel:** Aspose.BarCode for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

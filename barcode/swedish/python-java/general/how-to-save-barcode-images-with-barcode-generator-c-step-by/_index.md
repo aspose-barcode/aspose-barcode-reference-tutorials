@@ -62,10 +62,6 @@ title: Hur man sparar streckkodsbilder med Barcode Generator C# – steg‑för�
 url: /sv/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkodsbilder med Barcode Generator C# – steg‑för‑steg guide
 
 Om du behöver **how to save barcode**‑filer från en .NET‑applikation visar den här guiden den exakta koden du kan kopiera‑och‑klistra in. Oavsett om du bygger ett postningssystem, en detaljhandelskassa eller en logistikdashboard, kommer du att se hur du genererar planetary‑ och RM4SCC‑poststreckkoder och lagrar dem som PNG‑filer på disk.
@@ -262,8 +258,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – steg‑för‑steg guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

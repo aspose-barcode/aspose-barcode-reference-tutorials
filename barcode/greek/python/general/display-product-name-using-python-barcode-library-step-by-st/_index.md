@@ -66,10 +66,6 @@ title: Εμφάνιση ονόματος προϊόντος χρησιμοποι
 url: /el/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εμφάνιση ονόματος προϊόντος με τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **εμφανίσετε το όνομα του προϊόντος** από μια βιβλιοθήκη barcode αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλά έργα διαχείρισης αποθεμάτων, το πρώτο που ρωτούν οι προγραμματιστές είναι *πώς να πάρουν τις λεπτομέρειες έκδοσης* ώστε να τις καταγράψουν ή να τις εμφανίσουν σε UI. Αυτό το tutorial σας δείχνει ακριβώς πώς να ανακτήσετε και **να εμφανίσετε το όνομα του προϊόντος**, **να εκτυπώσετε τον αριθμό έκδοσης** και **να δείξετε την ημερομηνία κυκλοφορίας** με λίγες μόνο γραμμές Python.
@@ -228,8 +224,3 @@ Release date: 2024-03-15
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

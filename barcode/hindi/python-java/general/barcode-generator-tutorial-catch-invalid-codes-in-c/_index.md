@@ -34,10 +34,6 @@ title: 'बारकोड जेनरेटर ट्यूटोरियल:
 url: /hi/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर ट्यूटोरियल – C# में अमान्य कोड को पकड़ें
 
 यदि आप एक **barcode generator tutorial** की तलाश में हैं जो न केवल बारकोड इमेज बनाता है बल्कि आपके एप्लिकेशन को खराब इनपुट से भी बचाता है, तो आप सही जगह पर हैं। यह गाइड आपको पूरे वर्कफ़्लो से परिचित कराता है: लाइब्रेरी इंस्टॉल करना, वैलिडेशन कॉन्फ़िगर करना, इमेज जेनरेट करना, और जब कोड टेक्स्ट अमान्य हो तो एक्सेप्शन को हैंडल करना।
@@ -246,8 +242,3 @@ namespace BarcodeDemo
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

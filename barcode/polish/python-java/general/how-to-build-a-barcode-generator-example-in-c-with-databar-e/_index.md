@@ -32,10 +32,6 @@ title: Jak stworzyć przykład generatora kodów kreskowych w C# z DataBar Expan
 url: /pl/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład generatora kodów kreskowych – tworzenie kodów DataBar Expanded Stacked w C#
 
 Jeśli potrzebujesz **przykładu generatora kodów kreskowych**, który działa w projekcie .NET, ten przewodnik pokaże Ci dokładnie, jak generować kody kreskowe w C# przy użyciu biblioteki Aspose.BarCode. Zobaczysz, jak skonfigurować kod DataBar Expanded Stacked zarówno w układzie kolumnowym, jak i w układzie wierszowym, oraz otrzymasz gotowy do uruchomienia kod, który generuje obrazy PNG.
@@ -223,8 +219,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Generowanie kodu Databar Aspose.BarCode przy użyciu .NET API – Konfiguracja wierszy i kolumn](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

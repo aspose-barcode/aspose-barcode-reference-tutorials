@@ -52,10 +52,6 @@ title: Δημιουργία 4‑στήλης barcode τύπου databar σε C# 
 url: /el/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode databar 4‑στηλών σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε barcode databar 4‑στηλών** σε C#, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα περάσουμε από τη δημιουργία ενός barcode DataBar Expanded Stacked, τη ρύθμιση των τεσσάρων στηλών και την αποθήκευση του αποτελέσματος ως εικόνα PNG.
@@ -236,8 +232,3 @@ class FullExample
 - [Δημιουργία εικόνας barcode DotCode – σειρές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Δημιουργία εικόνας barcode c# – Διαμόρφωση σειρών & στηλών Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Πώς να δημιουργήσετε εκτεταμένο κείμενο κώδικα dotcode με Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

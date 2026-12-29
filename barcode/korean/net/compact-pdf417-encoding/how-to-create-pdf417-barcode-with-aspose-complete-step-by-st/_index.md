@@ -45,10 +45,6 @@ title: Aspose를 사용하여 PDF417 바코드 생성하는 방법 – 완전 �
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 PDF417 바코드 생성 방법 – 완전 단계별 가이드
 
 Aspose로 **PDF417 바코드를 만드는 방법**을 흩어진 문서들을 뒤져보지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 매크로 PDF417 심볼에 풍부한 메타데이터를 삽입해야 할 때 벽에 부딪히고, 결국 제대로 작동하지 않는 시도와 오류 코드를 작성하게 됩니다.
@@ -256,8 +252,3 @@ class Program
 - [바코드 생성 방법 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET를 사용한 Code 16K 바코드 조용 영역 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

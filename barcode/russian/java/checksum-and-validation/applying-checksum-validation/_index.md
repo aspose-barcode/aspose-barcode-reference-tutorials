@@ -14,10 +14,6 @@ url: /ru/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение проверки контрольной суммы Java
 
 Создание надёжных штрих‑кодов является основной требованием для любой системы, обменивающейся данными через визуальные коды. В этом руководстве вы **примените проверку контрольной суммы Java** с Aspose.BarCode, гарантируя, что каждое отсканированное значение проверяется на точность перед обработкой.
@@ -115,10 +111,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **Последнее обновление:** 2026-04-08  
 **Тестировано с:** Aspose.BarCode 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

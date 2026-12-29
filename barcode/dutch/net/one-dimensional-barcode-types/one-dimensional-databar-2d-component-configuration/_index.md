@@ -13,10 +13,6 @@ weight: 15
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One‑Dimensionale Databar 2D Componentconfiguratie
 
 In deze tutorial maak je **barcode generator Aspose** voor een One‑Dimensionale Databar 2D‑component met behulp van de Aspose.BarCode .NET‑bibliotheek. Of je nu retail‑labels, voorraad‑tags of een andere toepassing maakt die compacte, hoge‑dichtheid data vereist, deze gids leidt je stap voor stap – van project‑opzet tot het opslaan van de uiteindelijke PNG‑afbeeldingen.
@@ -143,10 +139,3 @@ A: Verhoog de `XDimension`‑waarde en zorg voor voldoende contrast tussen de ba
 **Laatst bijgewerkt:** 2026-02-28  
 **Getest met:** Aspose.BarCode 24.12 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: vonalkód méretének beállítása – C# útmutató PDF417 vonalkódok 
 url: /hu/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vonalkód méretének beállítása – Teljes C# útmutató PDF417 vonalkódok generálásához
 
 Próbált már **vonalkód méretét beállítani**, és csak elmosódott vagy olvashatatlan képeket kapott? Nem egyedül van. Sok projektben – legyen szó jegyrendszerről, raktárcímke nyomtatóról vagy mobilalkalmazásról – a PDF417 vonalkód megfelelő méretének beállítása döntő lehet a felhasználói élmény szempontjából.
@@ -219,8 +215,3 @@ Ezek a témák mind a jelen cikkben lefedett alapelveken alapulnak, és ugyanaz 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: PDF417 generátorral barcode PNG létrehozása C#‑ban
 url: /hu/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 generátor használata C#‑ban barcode PNG létrehozásához
 
 Ha **barcode PNG** fájlokat szeretnél létrehozni C#‑kódból, ez a bemutató pontosan megmutatja, hogyan generálj PDF417 vonalkódot, és mentsd el PNG képként. Akár jegyrendszert, raktárcímke‑nyomtatót vagy mobil szkenner‑alkalmazást építesz, egy kész, futtatható példát kapsz, amely tiszta barcode PNG‑t állít elő.
@@ -234,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create PDF417 barcode in C# and save it as PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to create micro pdf417 barcode in C# and save it as PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

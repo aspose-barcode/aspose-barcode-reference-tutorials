@@ -64,10 +64,6 @@ url: /vi/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí Văn bản Mã vạch Java – Tùy chỉnh Văn bản và Định dạng
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về **position barcode text java** sử dụng thư viện Aspose.BarCode. Cho dù bạn đang xây dựng hệ thống thanh toán bán lẻ, ứng dụng theo dõi kho, hoặc bất kỳ giải pháp nào in mã vạch, bạn sẽ học cách kiểm soát vị trí chính xác, màu sắc, phông chữ và chú thích của văn bản có thể đọc được kèm theo các ký hiệu mã vạch của bạn.
@@ -168,11 +164,3 @@ Tạo mã vạch một cách dễ dàng trong Java với Aspose.BarCode. Thực 
 - [Tạo mã vạch data matrix và đặt vị trí code text trong Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Cách Đặt Màu Văn bản Mã vạch trong Java với Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Cách Thêm Chú thích vào Mã vạch trong Java Sử dụng Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,9 +34,7 @@ Make sure not to translate code placeholders.
 
 Also keep markdown formatting.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # Jednorozměrná konfigurace Code 39
 
@@ -148,10 +146,3 @@ Dodržením těchto jednoduchých kroků můžete **generovat obrázky čárový
 **Poslední aktualizace:** 2026-02-25  
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

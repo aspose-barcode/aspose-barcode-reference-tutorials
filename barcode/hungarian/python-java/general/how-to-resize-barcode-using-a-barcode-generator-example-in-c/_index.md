@@ -46,10 +46,6 @@ title: Hogyan méretezhetünk át egy vonalkódot C#-os vonalkódgenerátor pél
 url: /hu/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezhetünk át vonalkódot egy vonalkód‑generátor példával C#‑ban
 
 Ha **hogyan méretezzen át vonalkód** képeket egy .NET projektben, ez az útmutató bemutatja a teljes megoldást. Egy tömör **vonalkód‑generátor példa C#**‑t láthat, amely a vonal magasságát 30 px‑ről 60 px‑re változtatja, és minden verziót PNG fájlként ment.
@@ -238,7 +234,6 @@ Ez a minta jól skálázható termékkatalógusok tömeges feldolgozásához.
 2. Nyomtassa ki a képeket 100 % méretben.  
 3. Olvassa be egy kézi vonalkód‑olvasóval vagy mobilalkalmazással. A dekódolt adatnak a következőnek kell lennie
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -246,8 +241,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód‑generátor példa C# – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Hogyan méretezzen át vonalkódot C#‑ban az Aspose.BarCode használatával – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Hogyan mentse a vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

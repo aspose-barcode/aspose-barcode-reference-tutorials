@@ -52,10 +52,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 建立 FCC 11 條碼
 url: /zh-hant/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 建立 FCC 11 條碼
 
 如果您需要在 .NET 應用程式中 **建立 FCC 11 條碼**，本教學將示範完整程式碼。您將了解如何設定條碼尺寸、選擇正確的編碼表，並將結果儲存為 PNG 檔案。
@@ -221,8 +217,6 @@ Australia Post 定義了三種編碼表：
 
 以下是一個獨立的程式，您可以直接複製到新建的 Console 專案（`dotnet new console`）中執行，無需額外修改。
 
-
-
 ## 接下來您可以學習什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化您對本指南所示技術的掌握。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
@@ -230,8 +224,3 @@ Australia Post 定義了三種編碼表：
 - [如何在 Java 中產生 Australia Post 條碼 – 使用 Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [使用 Aspose.BarCode 建立一維 Databar GS1 編碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [如何在 .NET 中為 Code 16K 條碼設定靜默區 (quiet zone) – 使用 Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

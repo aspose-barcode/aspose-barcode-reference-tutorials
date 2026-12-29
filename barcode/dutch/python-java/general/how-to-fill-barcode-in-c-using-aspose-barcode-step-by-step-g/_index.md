@@ -48,10 +48,6 @@ title: Hoe een barcode invullen in C# met Aspose.BarCode – stap‑voor‑stap 
 url: /nl/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode in C# te vullen met Aspose.BarCode
 
 Als je **hoe een barcode te vullen** in een .NET‑applicatie nodig hebt, laat deze tutorial het volledige proces zien. Je genereert een post‑Planet‑barcode met solide balken, en maakt vervolgens een lege‑balk versie van dezelfde barcode, allemaal met één regel code.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Lege planet‑barcode maken, post‑barcode genereren in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Hoe planet‑barcode te maken met gevulde en lege balken](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Hoe post‑barcode te genereren in C# met Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

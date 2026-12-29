@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να τον αποθηκεύσετε ως PNG σε C#
 
 Αν χρειάζεστε **δημιουργία γραμμωτού κώδικα PDF417** σε εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα λάβετε ένα έτοιμο απόσπασμα C# που παράγει ένα αρχείο **barcode PNG** υψηλής ποιότητας, και θα κατανοήσετε κάθε ρύθμιση που επηρεάζει το αποτέλεσμα.
@@ -259,8 +255,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [Πώς να δημιουργήσετε pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [Πώς να δημιουργήσετε micro pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Πώς να δημιουργήσετε PDF417 barcode σε C# με λειτουργία compact](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

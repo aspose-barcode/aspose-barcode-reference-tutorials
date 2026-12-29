@@ -33,10 +33,6 @@ title: วิธีสร้างตัวอย่างเครื่อง�
 url: /th/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างตัวสร้างบาร์โค้ดด้วย C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **ตัวอย่างตัวสร้างบาร์โค้ด** สำหรับโครงการ .NET คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าต้องสร้าง, ตั้งค่า, และบันทึกบาร์โค้ด DataBar Omni‑Directional ด้วย C# อย่างไร คุณจะได้เรียนรู้วิธีเปลี่ยนความสูง, ปรับขนาดบาร์โค้ด, และส่งออกภาพ PNG คุณภาพสูง—all ในแอปพลิเคชันคอนโซลที่สามารถรันได้ในครั้งเดียว
@@ -268,8 +264,3 @@ namespace BarcodeDemo
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Exemple de générateur de codes-barres en C# – Définir les colonnes, 
 url: /fr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de générateur de code-barres en C# – Guide complet
 
 Vous vous êtes déjà demandé comment créer un **exemple de générateur de code-barres** en C# qui vous permette d’ajuster les colonnes, les lignes, puis d’exporter le résultat sous forme d’image ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils ont besoin d’une méthode rapide pour générer des codes-barres DataBar Expanded Stacked avec des options de mise en page personnalisées. Dans ce tutoriel, nous résoudrons ce problème étape par étape, en vous montrant **comment définir les colonnes**, **comment définir les lignes**, et enfin **exporter des fichiers d’image de code-barres**—le tout avec du code propre, prêt pour la production.
@@ -279,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Créer une image de code‑barres c# – Configurer les lignes & colonnes de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

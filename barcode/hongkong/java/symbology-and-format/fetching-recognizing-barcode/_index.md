@@ -14,10 +14,6 @@ url: /zh-hant/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取條碼 Java – 取得與辨識條碼
 
 ## 介紹
@@ -147,10 +143,3 @@ A: 您可於 **[here](https://purchase.aspose.com/temporary-license/)** 取得�
 **最後更新:** 2026-04-29  
 **測試環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

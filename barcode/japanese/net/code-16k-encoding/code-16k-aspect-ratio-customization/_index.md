@@ -57,10 +57,6 @@ url: /ja/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用した Code 16K バーコードのアスペクト比のカスタマイズ
 
 プログラムでバーコードを作成するのは大変に思えるかもしれませんが、適切な **barcode generator tutorial c#** があれば数分で始められます。このガイドでは、**create custom barcode .net** ソリューションを学び、必要な任意のアスペクト比で Code 16K バーコードを生成する方法を紹介します。デスクトップの在庫管理システムや Web ベースのラベリングソリューションを構築する場合でも、以下の手順に従うことで幅と高さの関係を完全に制御でき、信頼性の高いスキャンとプロフェッショナルな外観を実現できます。
@@ -181,8 +177,3 @@ A5: はい、[here](https://releases.aspose.com/) から完全機能のトライ
 - [バーコードのカスタマイズ – .NET での Code 16K エンコーディング](/barcode/net/code-16k-encoding/)
 - [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーンの作成方法](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

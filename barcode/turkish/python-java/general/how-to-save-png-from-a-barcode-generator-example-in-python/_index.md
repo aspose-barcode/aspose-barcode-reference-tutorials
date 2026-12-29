@@ -34,10 +34,6 @@ title: Python'da bir barkod oluşturucu örneğinden PNG nasıl kaydedilir
 url: /tr/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da bir barkod oluşturucu örneğinden PNG nasıl kaydedilir
 
 Eğer **PNG nasıl kaydedilir** sorusuna bir barkod oluşturucu örneği üzerinden cevap arıyorsanız, bu kılavuz tam olarak bunu gösterir. Yığılmış Omni‑directional DataBar oluşturmayı, en‑boy oranını ayarlamayı ve barkod görüntüsünü PNG dosyası olarak dışa aktarmayı öğreneceksiniz.
@@ -187,17 +183,10 @@ Artık **PNG nasıl kaydedilir** sorusunun cevabını, **en‑boy oranı nasıl 
 
 İyi kodlamalar ve programatik barkod oluşturmanın esnekliğinin tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

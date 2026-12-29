@@ -36,10 +36,6 @@ title: Comment créer un code‑barres Postal Planet en C# – guide étape par 
 url: /fr/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres postal Planet en C# – guide étape par étape
 
 Si vous devez **créer des images de code‑barres postal Planet** dans une application .NET, ce tutoriel vous propose une solution prête à l’emploi. Que vous construisiez un système d’étiquettes d’envoi ou un outil de vérification d’adresses, vous verrez exactement comment générer les variantes à barres pleines et à barres vides avec la classe `BarcodeGenerator` d’Aspose.Barcode.
@@ -173,17 +169,10 @@ Vous savez maintenant comment **créer des images de code‑barres postal Planet
 
 Prêt à explorer davantage ? Essayez de générer d’autres symbologies postales (par ex., **Postnet** ou **Intelligent Mail**) ou combinez le code‑barres avec une étiquette PDF à l’aide d’Aspose.PDF. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer une image de code‑barres Planet en C# – Comment générer un code‑barres postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Générateur de code‑barres C# – créer un code‑barres Planet et un exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

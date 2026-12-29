@@ -36,10 +36,6 @@ title: Utwórz kod kreskowy PNG z PDF417 w C# – kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PNG z kodem kreskowym PDF417 w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **utworzyć kod kreskowy PNG** z kodu C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez generowanie kodu kreskowego PDF417, zmianę wierszy i konfigurowanie wszystkich kluczowych parametrów przed zapisaniem wyniku jako obrazu PNG.
@@ -230,8 +226,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod kreskowy PDF417 i wyeksportować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Jak generować kody kreskowe PDF417 w C# z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Jak utworzyć PNG z kodem kreskowym o niestandardowym współczynniku proporcji w C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ru/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение изображения штрихкода в потоках на Java с Aspose.BarCode
 
 В этом руководстве вы узнаете **how to generate barcode java** и как сохранить полученное изображение непосредственно в поток памяти. Сохранение в поток избегает временных файлов, снижает нагрузку ввода‑вывода и упрощает встраивание штрихкода в HTTP‑ответы, PDF‑файлы или базы данных. Aspose.BarCode for Java поддерживает более 30 символогий штрихкодов и может отрисовывать изображения размером до 10 000 × 10 000 пикселей, обеспечивая производительность и качество, необходимые для сценариев с высоким объёмом в корпоративных приложениях.
@@ -158,11 +154,3 @@ Aspose.BarCode for Java предоставляет мощное и гибкое 
 - [Java Генерация изображения штрихкода и сохранение в базу данных](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Сохранение изображений штрихкода в разных форматах](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Как сгенерировать штрихкод на Java и распечатать его с помощью Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

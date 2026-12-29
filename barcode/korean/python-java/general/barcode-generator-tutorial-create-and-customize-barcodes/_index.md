@@ -34,10 +34,6 @@ title: '바코드 생성기 튜토리얼: 바코드 만들기 및 맞춤 설정'
 url: /ko/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 튜토리얼: 바코드 만들기 및 맞춤 설정
 
 바코드 생성기 튜토리얼이 필요하다면, 이 가이드는 텍스트에서 바코드를 생성하고, 모양을 맞춤 설정하며, 이미지를 내보내는 전체 과정을 단계별로 안내합니다. 배송 라벨 시스템이나 제품 재고 도구를 구축하든, 몇 줄의 코드만으로 바코드 크기, 색상 및 파일 형식을 맞춤 설정하는 방법을 확인할 수 있습니다.
@@ -184,8 +180,3 @@ class Program
 - [Aspose.BarCode를 사용한 Java에서 바코드 텍스트 생성 및 위치 지정 방법 배우기 – 텍스트 및 스타일 맞춤 설정](/barcode/english/java/text-and-styling/)
 - [Aspose.BarCode를 사용한 Java에서 code128 바코드 이미지 생성 방법](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Aspose.BarCode를 사용한 Java에서 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

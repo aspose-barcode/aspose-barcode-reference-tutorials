@@ -67,10 +67,6 @@ title: Cách lưu mã vạch trong C# – hướng dẫn đầy đủ về trìn
 url: /vi/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch trong C# – hướng dẫn đầy đủ về trình tạo mã vạch
 
 Cách lưu hình ảnh mã vạch trong C# là một yêu cầu phổ biến khi bạn cần nhúng mã vạch bưu chính vào hoá đơn, nhãn vận chuyển, hoặc thẻ tồn kho. Hướng dẫn này sẽ đưa bạn qua quy trình **c# barcode generator** thực tế, từ việc tạo mã Planet đến xuất cả hai file PNG có thanh đầy và thanh rỗng.
@@ -254,8 +250,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách lưu PNG sử dụng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

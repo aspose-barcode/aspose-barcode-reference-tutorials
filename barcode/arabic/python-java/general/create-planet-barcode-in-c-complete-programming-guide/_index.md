@@ -34,10 +34,6 @@ title: إنشاء باركود كوكب في C# – دليل برمجي كامل
 url: /ar/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود كوكب في C# – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **إنشاء باركود كوكب** في C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستكتشف أيضًا **كيفية ضبط أبعاد الباركود** بحيث تظهر الأشرطة بالعرض الدقيق الذي تحتاجه.
@@ -214,8 +210,3 @@ class Program
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

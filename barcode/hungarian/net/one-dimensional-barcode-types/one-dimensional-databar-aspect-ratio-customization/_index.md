@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A databar stacked omnidirectional képarány testreszabása .NET-ben
 
 A vonalkódok világában a pontosság és a testreszabás kulcsfontosságú a kívánt eredmények eléréséhez. Ebben az útmutatóban megtanulja, hogyan **testreszabja a databar stacked omnidirectional képarányt** az Aspose.BarCode for .NET segítségével. Lépésről‑lépésre bontjuk le a folyamatot, elmagyarázzuk, miért fontos minden beállítás, és pontosan megmutatjuk, hogyan generálja a végső képeket. Kezdjünk is!
@@ -141,10 +137,3 @@ Mélyebb ismeretekért tekintse meg a teljes **[dokumentációt](https://referen
 **Utoljára frissítve:** 2026-02-25  
 **Tesztelve:** Aspose.BarCode 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية إنشاء صور PNG لباركود Databar باستخدام 
 url: /ar/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صور PNG لباركود DataBar باستخدام C# و Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء ملفات PNG لباركود DataBar** في تطبيق .NET، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ يولد رموز DataBar مكدسة متعددة الاتجاهات، يضبط المعلمات الرئيسية، ويحفظ ملفي PNG بنسب أبعاد مختلفة.
@@ -149,8 +145,3 @@ namespace DatabarPngDemo
 - [كيفية إنشاء وضبط ارتفاع الباركود لباركود DataBar أحادي البعد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [إنشاء ترميز GS1 لباركود DataBar أحادي البعد باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [إنشاء باركود Aspose.BarCode DataBar باستخدام .NET API – تكوين الصف والعمود](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

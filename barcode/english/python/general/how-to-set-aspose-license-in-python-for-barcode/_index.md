@@ -57,10 +57,6 @@ title: How to set Aspose license in Python for barcode
 url: /python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set Aspose license in Python for barcode
 
 If you’re wondering **how to set Aspose license** in a Python project, you’re in the right place. This tutorial shows you the exact steps to load an Aspose.BarCode license from a file or a stream so the library works without evaluation restrictions. By the end of the guide you’ll be able to generate barcodes confidently, whether you run the code locally or inside a web service.
@@ -220,17 +216,10 @@ If you’re interested in other Aspose products, the same licensing pattern (`Li
 
 *You now have a complete, production‑ready solution for loading an Aspose license in Python. Apply the steps above, generate your first barcode, and start building the barcode‑centric features your application needs.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

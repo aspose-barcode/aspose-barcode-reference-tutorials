@@ -71,10 +71,6 @@ url: /cs/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte čárový kód Patch v Javě s Aspose.BarCode
 
 ## Úvod
@@ -228,10 +224,3 @@ A: Dokumentace je k dispozici na [Aspose.BarCode for Java documentation](https:/
 - [Vytvořit čárový kód s Aspose – nastavit rozměry X a Y v Javě](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Generovat čárový kód v Javě – nastavit rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

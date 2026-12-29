@@ -38,10 +38,6 @@ schemas:
       to get assistance from the community and Aspose experts.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifying Symbology for Barcode in Java
 
 ## Introduction
@@ -156,15 +152,8 @@ A: Visit the [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) to ge
 **Tested With:** Aspose.BarCode Java 24.12 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Generate Barcode in Java: Create an Exact Barcode Image](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

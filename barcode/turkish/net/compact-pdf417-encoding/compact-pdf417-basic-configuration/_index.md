@@ -57,10 +57,6 @@ url: /tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Oluşturma – Compact PDF417 ile Aspise.BarCode for .NET
 
 ## Giriş
@@ -190,14 +186,8 @@ Artık Aspose.BarCode for .NET kullanarak **how to create barcode** görüntüle
 **Test Edilen:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.BarCode for .NET'in Kapsamlı Öğreticileri ve Örnekleri](/barcode/net/)
 - [Aspose.BarCode for .NET ile Aztec Kod Metin Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET kullanarak Code 16K için barkod sessiz bölgesi nasıl oluşturulur](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

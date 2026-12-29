@@ -10,10 +10,6 @@ url: /el/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode EAN-2 με Aspose.BarCode για .NET
 
 ## Εισαγωγή
@@ -105,10 +101,3 @@ A: Επαληθεύστε ότι το `SupplementSpace` είναι τουλάχ�
 **Τελευταία ενημέρωση:** 2026-03-07  
 **Δοκιμάστηκε με:** Aspose.BarCode for .NET 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

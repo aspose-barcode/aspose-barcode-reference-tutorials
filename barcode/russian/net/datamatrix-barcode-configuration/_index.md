@@ -57,10 +57,6 @@ url: /ru/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода DataMatrix – Профессиональное руководство с Aspose.BarCode
 
 Добро пожаловать в наш всесторонний учебный цикл по **generate datamatrix barcode** с использованием Aspose.BarCode для .NET. Независимо от того, являетесь ли вы опытным разработчиком, оттачивающим вывод штрих‑кода, или новичком, желающим понять основы, это руководство проведёт вас через каждый шаг — от базовой конфигурации до продвинутых техник кодирования — чтобы вы могли создавать надёжные, готовые к сканированию штрих‑коды в любом приложении .NET.
@@ -201,8 +197,3 @@ A: Абсолютно — библиотека полностью совмест
 - [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Освоение кодирования DataMatrix в ASCII с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Создание PNG штрих‑кода — соотношение сторон DataMatrix — Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

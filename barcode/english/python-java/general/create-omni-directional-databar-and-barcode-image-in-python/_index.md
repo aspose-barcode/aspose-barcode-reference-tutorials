@@ -33,10 +33,6 @@ title: Create omni directional databar and barcode image in Python
 url: /python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create omni directional databar and barcode image in Python
 
 If you need to **create omni directional databar** in a Python project, this guide shows you how to do it and also how to **create barcode image python** using the Aspose.BarCode library. You will get a ready‑to‑run script that produces two PNG files with different aspect ratios.
@@ -206,17 +202,10 @@ This tutorial showed how to **create omni directional databar** and how to **cre
 
 Next, explore generating QR codes, adding the barcode to PDF invoices, or automating batch processing for large product catalogs. Each of those topics builds on the same `BarcodeGenerator` pattern demonstrated here. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to create barcode image and render it in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Generovat čárový kód s textem – Kompletní průvodce PDF417 Macro
 url: /cs/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu s textem – Kompletní průvodce Macro PDF417
 
 Už jste se někdy zamýšleli **jak generovat PDF417** čárové kódy, které také obsahují vlastní text? V tomto tutoriálu uvidíte přesně, jak **generovat čárový kód s textem** pomocí Aspose.BarCode pro .NET a projdeme všechna nastavení, která potřebujete pro symbol Macro PDF417. Žádné zbytečnosti, jen kompletní, spustitelný příklad, který můžete dnes vložit do svého projektu.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak generovat DataMatrix čárový kód pomocí Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

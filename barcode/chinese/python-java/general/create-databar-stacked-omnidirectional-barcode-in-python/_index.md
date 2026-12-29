@@ -35,10 +35,6 @@ title: 在 Python 中创建堆叠式全方向 Databar 条码
 url: /zh/python-java/general/create-databar-stacked-omnidirectional-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建 Databar 堆叠全向条形码
 
 是否曾经需要在 Python 中**创建 databar 堆叠全向**条形码，却不知从何入手？你并不孤单——许多开发者在第一次使用 `BarcodeGenerator` 类时都会遇到这个难题。好消息是，一旦了解关键属性，整个过程其实相当简单。
@@ -206,8 +202,3 @@ print("✅ Two PNG files created – AR15 and AR30")
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man sparar streckkod som bild – komplett C#‑guide
 url: /sv/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkod – komplett C#-guide
 
 Om du behöver **hur man sparar streckkod** i en .NET‑applikation visar den här handledningen exakt vilka steg du ska följa. Du kommer att generera en MicroPDF417‑streckkod, justera dess dimensioner, välja kolumnantal och slutligen skriva bilden till disk som en PNG‑fil. I slutet av guiden förstår du varför varje inställning är viktig och hur du på bara några rader C# kan producera en produktionsklar streckkodsbild.
@@ -221,7 +217,6 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna i 
 
 ---
 
-
 **Senast uppdaterad:** 2026-10-09  
 **Testat med:** Aspose.BarCode 24.10 för .NET  
 **Författare:** Aspose
@@ -231,11 +226,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna i 
 - [Skapa streckkod PNG i C steg‑för‑steg‑guide](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Hur man genererar streckkodsbild i C Micropdf417‑guide](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Justera streckkodsstorlek C‑guide för att generera Pdf417‑streckkoder](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

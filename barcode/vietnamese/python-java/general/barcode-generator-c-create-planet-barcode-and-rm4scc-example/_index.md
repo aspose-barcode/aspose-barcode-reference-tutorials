@@ -30,10 +30,6 @@ title: Trình tạo mã vạch C# – tạo ví dụ mã vạch Planet và RM4SC
 url: /vi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình tạo mã vạch C# – tạo ví dụ mã vạch Planet và RM4SCC
 
 Nếu bạn cần một **barcode generator C#** có thể tạo ra các ký hiệu đặc thù cho bưu chính, hướng dẫn này sẽ chỉ cho bạn cách **tạo hình ảnh mã vạch Planet** bằng Aspose.BarCode. Bạn sẽ thấy cách cấu hình kích thước X, tạo một mã vạch RM4SCC tương ứng, và lưu cả hai dưới dạng tệp PNG—tất cả trong vài bước ngắn gọn.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

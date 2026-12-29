@@ -35,10 +35,6 @@ title: C#'ta Planet Barkod Oluşturma – Adım Adım Rehber
 url: /tr/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Planet Barkod Oluşturma – Adım Adım Kılavuz
 
 Hiç **planet barkod oluşturmanız** gerekti ama nereden başlayacağınızı bilemediniz mi? Bu öğreticide Aspose.Barcode kütüphanesini kullanarak **planet barkod nasıl oluşturulur** gösterilecek ve hem varsayılan hem de özel yükseklik seçenekleri ele alınacak.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

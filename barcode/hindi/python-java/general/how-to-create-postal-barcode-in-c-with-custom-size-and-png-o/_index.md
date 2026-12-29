@@ -46,10 +46,6 @@ title: C# में कस्टम आकार और PNG आउटपुट �
 url: /hi/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको किसी मेलिंग सिस्टम के लिए **पोस्टल बारकोड** बनाना है, तो यह ट्यूटोरियल C# में पूरी प्रक्रिया दिखाता है। आप देखेंगे कि बारकोड जेनरेटर C# लाइब्रेरी का उपयोग कैसे करें, **कस्टम साइज बारकोड** के लिए मॉड्यूल साइज कैसे समायोजित करें, और परिणाम को **बारकोड इमेज PNG** फ़ाइल के रूप में कैसे एक्सपोर्ट करें।
@@ -209,8 +205,3 @@ class Program
 - [C# में Aspose.BarCode का उपयोग करके पोस्टल बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [C# में पोस्टल बारकोड बनाएं – पूर्ण जेनरेटर उदाहरण](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [C# में बारकोड को कस्टम साइज सेट करके इमेज कैसे सेव करें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

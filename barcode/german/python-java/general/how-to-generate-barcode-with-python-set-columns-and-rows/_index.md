@@ -55,10 +55,6 @@ title: Wie man mit Python Barcodes erzeugt, Spalten und Zeilen festlegt
 url: /de/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcodes mit Python generiert, Spalten und Zeilen festlegt
 
 Wenn Sie **wie man Barcodes generiert** in einer Python‑Anwendung benötigen, zeigt Ihnen dieser Leitfaden den kompletten Ablauf. Sie sehen, wie man Spalten festlegt, wie man Zeilen festlegt und wie man das Ergebnis als PNG‑Datei exportiert, wobei eine beliebte barcode‑generator‑Bibliothek verwendet wird.
@@ -206,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode‑Bilder in Python mit Aspose.BarCode generiert](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Wie man PNG aus einem Barcode‑Generator‑Beispiel in Python speichert](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Wie man QR‑Code‑Bild in Python mit Aspose.Barcode generiert – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

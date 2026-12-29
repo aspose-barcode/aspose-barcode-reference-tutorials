@@ -63,10 +63,6 @@ title: إنشاء صورة الباركود في C# – دليل برمجي كا
 url: /ar/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة الباركود في C# – دليل برمجة شامل
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، يوضح لك هذا الدليل بالضبط **كيفية توليد الباركود** باستخدام مكتبة Aspose.BarCode. ستتعرف على كيفية التحكم في **ارتفاع الباركود بوحدات البكسل**، حفظ الصورة، وإنتاج **باركودات متعددة** دون تكرار الشيفرة.
@@ -296,8 +292,3 @@ class Program
 - [إنشاء ارتفاع مخصص للباركود – باركودات أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

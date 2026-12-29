@@ -63,10 +63,6 @@ title: Cómo cambiar el tamaño del código de barras en C# con DataBar Stacked
 url: /es/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar el tamaño del código de barras en C# con DataBar Stacked
 
 Si necesitas **cómo cambiar el tamaño del código de barras** en una aplicación .NET, esta guía muestra los pasos exactos usando el generador de códigos de barras DataBar Stacked Omni‑Directional. Verás cómo controlar la X‑dimension en píxeles, ajustar la relación de aspecto del código de barras y guardar el resultado como un archivo PNG.
@@ -204,8 +200,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo ajustar el tamaño del código de barras – Relación de aspecto Codablock F con Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

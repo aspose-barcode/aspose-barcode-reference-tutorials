@@ -48,10 +48,6 @@ url: /pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler código de barras DataMatrix C# – Modo Auto
 
 No mundo digital de hoje, que se move rapidamente, **como ler datamatrix** de forma rápida e confiável é essencial para rastreamento de inventário, manuseio seguro de documentos e muitos outros cenários empresariais. Este tutorial orienta você a gerar um código de barras DataMatrix no modo *Auto* com Aspose.BarCode para .NET e, em seguida, mostra como ler esse código de volta em C#. Seja seguindo um guia de tutorial de código de barras ou precisando de um exemplo de código pronto para uso, você terminará com uma solução pronta para produção que pode ser inserida em qualquer projeto .NET.
@@ -165,9 +161,3 @@ Agora você tem um exemplo completo e pronto para produção que **lê código d
 - [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Configuração de Structured Append do DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Programação do leitor DataMatrix com Aspose.BarCode para .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

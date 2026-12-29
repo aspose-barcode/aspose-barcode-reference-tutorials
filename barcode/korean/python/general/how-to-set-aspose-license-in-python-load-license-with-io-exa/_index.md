@@ -49,10 +49,6 @@ title: Python에서 Aspose 라이선스 설정 방법 – io 예제로 라이선
 url: /ko/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose 라이선스 설정 방법 – io 예제로 라이선스 로드
 
 If you need to **how to set Aspose license** for the Aspose.BarCode library in Python, this tutorial gives you a ready‑to‑run solution. You’ll see how to set Aspose license and **load license with io** when the license file is embedded, downloaded, or otherwise supplied as a stream.
@@ -261,8 +257,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 확인](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Python.NET용 Aspose.BarCode 라이선스 적용 방법](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

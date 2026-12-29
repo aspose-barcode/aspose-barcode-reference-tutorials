@@ -34,10 +34,6 @@ title: Hogyan állítsuk be a vonalkódot – teljes C# útmutató
 url: /hu/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkódot – teljes C# útmutató
 
 Ha **how to set barcode** paramétereket keres egy .NET projektben, ez a bemutató megmutatja a szükséges lépéseket. Megtanulja **how to generate barcode** képeket létrehozni, egy Databar vonalkódot készíteni, és a vonalmagasságot pixelről pixelre szabályozni – mindezt tiszta, termelésre kész C# kóddal.
@@ -229,8 +225,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

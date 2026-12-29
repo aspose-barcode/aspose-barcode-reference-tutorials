@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε ένα παράδειγμα γεν
 url: /el/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα γεννήτριας barcode σε C# – δημιουργία Planet barcode και δημιουργία εικόνας barcode
 
 Αν χρειάζεστε ένα **barcode generator example** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα Planet barcode και να δημιουργήσετε μια εικόνα barcode c# με λίγες μόνο γραμμές κώδικα. Θα δείτε μια πλήρη, έτοιμη‑για‑εκτέλεση λύση που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο .NET.
@@ -214,8 +210,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [δημιουργία εικόνας planet barcode – Οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Γεννήτρια Barcode C# – δημιουργία Planet barcode και παράδειγμα RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Δημιουργία εικόνας barcode C# με παράδειγμα γεννήτριας barcode](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

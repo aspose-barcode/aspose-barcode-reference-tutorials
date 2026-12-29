@@ -65,10 +65,6 @@ title: Aspose を使用して C# でバーコードを保存し、PDF417 を生�
 url: /ja/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して C# でバーコードを保存し PDF417 を生成する方法
 
 Aspose.BarCode を使用して C# でバーコードを保存することは、画像ファイルにデータを埋め込む必要がある場合の一般的な要件です。このガイドでは、マクロメタデータ付き PDF417 バーコードを生成し、結果を PNG 画像として保存する手順をすべて解説します。最後まで読むと、**PDF417 の生成方法**、**PDF417 のオプション設定方法**、そして最も重要な **バーコードの保存方法** をプログラムで実装できるようになります。
@@ -188,8 +184,3 @@ Aspose.BarCode では PDF417 固有のパラメータが多数公開されてい
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to generate barcode in C# with Aspose.BarCode and add metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

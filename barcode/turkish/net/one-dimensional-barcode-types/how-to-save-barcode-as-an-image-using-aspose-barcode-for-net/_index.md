@@ -30,10 +30,6 @@ title: Aspose.BarCode for .NET kullanarak barkodu görüntü olarak nasıl kayde
 url: /tr/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET kullanarak barkodu resim olarak kaydetme
 
 Aspose.BarCode tarafından oluşturulan **barkodu nasıl kaydedeceğinizi** öğrenmeniz gerekiyorsa, bu kılavuz hazır‑çalıştır çözümü sunar. **Aspose ile barkod oluşturmayı**, MacroPdf417 seçeneklerini yapılandırmayı ve sonucu sadece birkaç C# satırıyla bir PNG dosyasına yazdırmayı göreceksiniz.
@@ -169,8 +165,6 @@ Bu kod parçasını çalıştırmak, orijinal dizeyi ve macro‑özel alanları 
 
 Aşağıda tüm adımları birleştiren tam program yer almaktadır. Yeni bir konsol projesine kopyalayın ve çalıştırın.
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -178,8 +172,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.BarCode ile Code 128 barkodu oluşturma ve barkod resmini kaydetme](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [C# ile PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Aspose.Barcode ile barkod resmi oluşturma – adım adım rehber](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

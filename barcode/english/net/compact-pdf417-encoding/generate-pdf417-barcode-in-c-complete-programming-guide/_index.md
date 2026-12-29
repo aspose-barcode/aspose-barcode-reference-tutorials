@@ -62,10 +62,6 @@ title: Generate PDF417 Barcode in C# – Complete Programming Guide
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate PDF417 Barcode in C# – Complete Programming Guide
 
 Ever needed to **generate PDF417 barcode** in a .NET app but weren’t sure where to start? You’re not alone. Whether you’re building a boarding‑pass printer, a warehouse scanner, or just experimenting with 2‑D barcodes, getting a PDF417 up and running is easier than you think.
@@ -254,17 +250,10 @@ Remember, the key takeaways are:
 
 Feel free to experiment with the extra parameters, and don’t hesitate to share your results or ask questions in the comments. Happy coding, and may your barcodes always scan on the first try!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

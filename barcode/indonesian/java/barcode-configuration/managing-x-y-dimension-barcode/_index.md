@@ -68,10 +68,6 @@ url: /id/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyesuaikan dimensi barcode di Java dengan Aspose
 
 Ketika Anda perlu **membuat barcode dengan Aspose** untuk label, tiket, atau tag inventaris, mengontrol ukuran tepat setiap bar sangat penting. Dalam tutorial ini Anda akan mempelajari **cara menyesuaikan dimensi barcode**—baik X‑dimension (lebar bar sempit) maupun Y‑dimension (tinggi bar keseluruhan)—menggunakan Aspose.BarCode Java API. Pada akhir tutorial Anda akan dapat **menyesuaikan barcode**, **menghasilkan gambar barcode java**, dan dengan percaya diri **membuat barcode dengan aspose** untuk proyek Java apa pun.
@@ -218,11 +214,3 @@ Mengelola dimensi X dan Y dengan Aspose.BarCode untuk Java sangat mudah. Dengan 
 - [Ukuran Barcode Kustom Java - Konfigurasi Dimensi Tepat dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Cara membuat label barcode kecil di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Setel Margin Barcode Java – Sesuaikan Jarak Gambar Barcode dengan Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

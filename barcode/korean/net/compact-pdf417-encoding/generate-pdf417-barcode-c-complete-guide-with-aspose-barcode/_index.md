@@ -64,10 +64,6 @@ title: C#에서 PDF417 바코드 생성 – Aspose.BarCode를 활용한 완전 �
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 바코드 C# 생성 – 완전 가이드
 
 물류 또는 문서 관리 시스템을 위해 **PDF417 바코드 C# 생성**이 필요하다면, 이 튜토리얼에서는 Aspose.BarCode를 사용하여 정확히 어떻게 수행하는지 보여드립니다. 바코드 설정 방법, Macro PDF417 메타데이터 삽입 방법, 그리고 몇 줄의 코드만으로 결과를 PNG 이미지로 저장하는 과정을 확인할 수 있습니다.
@@ -226,17 +222,10 @@ namespace Pdf417MacroDemo
 
 메타데이터 필드를 비즈니스 규칙에 맞게 수정하고, 바코드 생성이 C# 애플리케이션에 자연스럽게 녹아들도록 하세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [바코드 만들기 – Aspose.BarCode로 Compact PDF417 생성](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [바코드 만들기 – Aspose.BarCode로 Compact PDF417 생성 (독일어)](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Aspose를 사용해 PDF에 바코드 추가](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Skapa GS1-streckkods bilder i C# – Så genererar du streckkoder i C# sn
 url: /sv/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa GS1-streckkodsbilder i C# – Så här genererar du streckkod C#
 
 Har du någonsin behövt **create gs1 barcode images** för en förpackningsetikett men varit osäker på var du ska börja? Du är inte ensam. I den här handledningen kommer du att se exakt **how to generate barcode c#** kod som producerar GS1‑MicroPDF417‑bilder på bara några minuter.
@@ -190,8 +186,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

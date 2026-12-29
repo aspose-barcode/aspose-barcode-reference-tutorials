@@ -56,10 +56,6 @@ title: Jak číst čárový kód PDF417 v C# – kompletní průvodce čtečkou 
 url: /cs/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst čárový kód PDF417 v C# – kompletní průvodce čtečkou čárových kódů
 
 Pokud potřebujete **jak číst PDF417 čárový kód** v .NET aplikaci, tento průvodce vám ukáže připravené řešení. Uvidíte, jak **číst čárový kód z obrázku C#** pomocí populární knihovny a získat všechny atributy Macro PDF417 bez dalšího nástroje.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to read PDF417 in C# – complete barcode reader guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [How to decode PDF417 in C# with a barcode reader example](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /id/java/barcode-rendering-techniques/rendering-barcode-printer/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode Java dan Cetak Barcode dengan Aspose
 
 ## Pendahuluan
@@ -168,10 +164,3 @@ Anda kini telah mempelajari cara **generate barcode java**, merendernya pada kom
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.BarCode 24.12 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

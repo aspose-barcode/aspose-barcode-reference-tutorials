@@ -51,10 +51,6 @@ title: 如何使用 Planet 產生器儲存條碼及設定尺寸
 url: /zh-hant/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Planet 產生器儲存條碼並設定尺寸
 
 **How to save barcode** 是在程式化產生條碼時常見的任務。在本教學中，你將學習 **如何設定尺寸** 以及 **使用 Aspose.BarCode Python API 建立 Planet 條碼** 圖片，然後將它們儲存為磁碟上的 PNG 檔案。
@@ -228,8 +224,3 @@ except Exception as e:
 - [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [如何使用 Python 建立 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [如何在 Python 中使用 Planet 格式建立帶文字的條碼](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

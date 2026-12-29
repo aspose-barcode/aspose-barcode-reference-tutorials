@@ -31,10 +31,6 @@ title: Posta barkod görüntüleri oluşturun ve C#'ta barkod yüksekliğini aya
 url: /tr/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile posta barkodu görselleri oluşturma ve barkod yüksekliğini ayarlama
 
 Posta gönderim uygulamaları için **posta barkodu görselleri oluşturmanız** gerektiğinde, bu kılavuz size tamamen çalışır bir çözüm sunar. **Barkod üreticisi örneği C#** ile hem Planet hem de RM4SCC barkodlarını nasıl üreteceğinizi ve **barkod yüksekliğini** koddan çıkmadan nasıl değiştireceğinizi öğreneceksiniz.
@@ -260,14 +256,8 @@ Each
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaştırabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barkod üreticisi – barkod yüksekliğini değiştir](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

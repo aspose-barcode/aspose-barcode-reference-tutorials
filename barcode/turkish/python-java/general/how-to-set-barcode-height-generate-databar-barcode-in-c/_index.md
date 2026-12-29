@@ -35,10 +35,6 @@ title: Barkod yüksekliğini nasıl ayarlarsınız, C#'ta DataBar barkodu nasıl
 url: /tr/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod yüksekliğini ayarlama, C#'ta DataBar barkodu oluşturma
 
 Programmatically barkod boyutlarını **how to set barcode** ayarlamanız gerekiyorsa, bu kılavuz size tam adımları gösterir. DataBar Omni‑directional barkodu nasıl oluşturacağınızı, yüksekliğini nasıl ayarlayacağınızı ve her iki versiyonu da PNG dosyaları olarak nasıl kaydedeceğinizi öğreneceksiniz.
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [C# ve Aspose.BarCode ile databar PNG görüntüleri oluşturma](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [C#'ta barkodu özel boyutta oluşturma ve görüntüyü kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

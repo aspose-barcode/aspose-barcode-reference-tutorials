@@ -79,10 +79,6 @@ title: Odczytaj kod kreskowy z obrazu – przykład czytnika kodów kreskowych w
 url: /pl/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczytaj kod kreskowy z obrazu – przykład czytnika kodów kreskowych w C#
 
 Potrzebujesz **odczytać kod kreskowy z obrazu** w aplikacji C#? Jesteś we właściwym miejscu. W tym samouczku przeprowadzimy Cię przez kompletny *c# barcode reader example*, który używa biblioteki Aspose.BarCode for .NET do dekodowania kodu Macro PDF417 i wyciągnięcia każdej części rozszerzonych informacji, które standard zapewnia.
@@ -273,8 +269,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Programowanie czytnika DataMatrix z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Inicjalizacja czytnika DotCode z Aspose.BarCode dla .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [Jak odczytywać kody DataMatrix z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

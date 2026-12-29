@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 1D 바코드 생성 – Aspose.BarCode for .NET 예외 처리
 
 바코드는 소매, 물류 및 기타 많은 산업에서 눈에 보이지 않는 핵심 역할을 합니다. .NET 애플리케이션에서 **1d 바코드** 이미지를 생성할 때, 특히 사용자가 예상치 못한 데이터를 제공할 경우 프로세스가 신뢰할 수 있어야 합니다. 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 1d 바코드 이미지를 생성하면서 오류를 우아하게 처리하는 방법을 단계별로 보여드리며, Visual Studio 프로젝트에서 애플리케이션이 견고하게 유지되도록 합니다.
@@ -135,10 +131,3 @@ Aspose.BarCode for .NET 라이선스 구매는 [여기](https://purchase.aspose.
 **마지막 업데이트:** 2026-02-22  
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

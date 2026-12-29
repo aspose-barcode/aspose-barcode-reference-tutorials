@@ -33,10 +33,6 @@ title: C#でカスタム高さのバーコード画像を作成する
 url: /ja/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でカスタム高さのバーコード画像を作成する
 
 バーコード画像を**作成**し、そのサイズを制御する必要がある場合、このガイドではその手順を正確に示します。Aspose.BarCode .NET ライブラリを使用すると、GS1‑Databar Omni‑Directional バーコードを生成でき、**高さの調整方法**を示すことで、あらゆるレイアウト要件に対応できます。
@@ -218,8 +214,3 @@ namespace BarcodeHeightDemo
 - [C#でバーコードの高さを変更する方法 – 完全ガイド](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [バーコードジェネレータ例 – カスタム高さで Planet と RM4SCC バーコードを作成](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [C#で rm4scc バーコードを作成し高さを制御する方法](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

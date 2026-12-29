@@ -34,10 +34,6 @@ title: Vytvořte poštovní čárový kód s vlastní šířkou a výškou v C#
 url: /cs/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte poštovní čárový kód s vlastní šířkou a výškou v C#
 
 Pokud potřebujete **vytvořit poštovní čárový kód** v C#, tento návod vám ukáže, jak generovat čárové kódy Planet a RM4SCC s přesnými rozměry. Po přečtení prvních dvou vět budete znát přesná volání API pro **nastavení šířky** a **změnu výšky čárového kódu**, takže můžete vytvářet skenovatelné kódy, které odpovídají specifikacím poštovních služeb.
@@ -201,8 +197,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

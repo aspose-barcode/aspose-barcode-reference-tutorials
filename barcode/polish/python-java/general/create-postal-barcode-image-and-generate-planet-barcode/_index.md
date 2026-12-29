@@ -34,10 +34,6 @@ title: Utwórz obraz kodu kreskowego pocztowego i wygeneruj kod kreskowy planety
 url: /pl/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz kodu kreskowego pocztowego i wygeneruj kod Planet
 
 Utwórz obraz kodu kreskowego pocztowego w C# przy użyciu biblioteki Aspose.BarCode. Jeśli potrzebujesz generować kod Planet lub kody kreskowe RM4SCC do zastosowań pocztowych, ten samouczek zapewnia kompletną, gotową do uruchomienia rozwiązanie.
@@ -165,8 +161,6 @@ Jeśli którykolwiek obraz wygląda na zniekształcony, sprawdź następujące e
 
 Skopiuj poniższy kod do nowego projektu konsolowego C#. Kompiluje się z .NET 6.0 i automatycznie tworzy wszystkie cztery obrazy kodów kreskowych.
 
-
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -174,8 +168,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć obraz kodu kreskowego pocztowego z niestandardowymi wysokościami w C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Jak utworzyć kod RM4SCC i wygenerować kod Planet w C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Utwórz obraz kodu kreskowego pocztowego w C# – przewodnik krok po kroku](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

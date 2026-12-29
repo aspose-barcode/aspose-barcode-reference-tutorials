@@ -14,10 +14,6 @@ url: /sv/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känna igen PDF417-streckkod med kinesiska tecken i Java
 
 ## Introduktion
@@ -131,10 +127,3 @@ Grattis! Du har lärt dig **how to use Aspose** att känna igen PDF417‑streckk
 **Senast uppdaterad:** 2026-04-29  
 **Testad med:** Aspose.BarCode for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

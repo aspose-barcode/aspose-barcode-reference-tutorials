@@ -57,10 +57,6 @@ title: 如何在 Python 中使用 Planet 條碼產生條碼
 url: /zh-hant/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中產生 Planet 條碼
 
 如果你需要了解 **如何在 Python 中產生條碼**，本指南將一步步帶領你完成整個流程。我們亦會示範如何 **建立 Planet 條碼**，並可自訂尺寸與空白條，最後將結果儲存為 PNG 圖片。
@@ -236,8 +232,3 @@ if not data.isdigit() or len(data) > 6:
 - [如何使用 Python 建立 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [如何在 Python 中使用 Planet 格式建立帶文字的條碼](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [如何建立帶實心與空白條的 Planet 條碼](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

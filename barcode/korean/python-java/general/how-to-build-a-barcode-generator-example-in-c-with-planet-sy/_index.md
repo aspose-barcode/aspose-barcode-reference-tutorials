@@ -31,10 +31,6 @@ title: Planet 심볼로지를 사용한 C# 바코드 생성기 예제 만들기
 url: /ko/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성기 예제 – Planet 바코드 생성 및 바코드 이미지 만들기
 
 C#에서 **바코드 생성기 예제**가 필요하다면, 이 가이드는 몇 줄의 코드만으로 Planet 바코드를 생성하고 바코드 이미지를 만드는 방법을 정확히 보여줍니다. .NET 프로젝트에 바로 넣어 실행할 수 있는 완전한 솔루션을 확인해 보세요.
@@ -205,14 +201,8 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

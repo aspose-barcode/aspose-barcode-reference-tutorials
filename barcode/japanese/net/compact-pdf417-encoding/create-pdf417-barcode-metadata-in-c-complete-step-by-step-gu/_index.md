@@ -61,10 +61,6 @@ title: C# で PDF417 バーコードメタデータを作成 – 完全ステッ
 url: /ja/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードメタデータを作成する – 完全ステップバイステップガイド
 
 C# で **PDF417 バーコードメタデータ** を作成したいと思ったことはありませんか？どのプロパティを調整すればよいか分からないことがあります。あなただけではありません—開発者は、仕様でファイル ID、セグメント数、カスタムタイムスタンプなどが求められると壁にぶつかることがよくあります。
@@ -286,10 +282,3 @@ A: Aspose.BarCode は単一の Macro PDF417 ストリームで最大 10 MB の
 - [Aspose Barcode で PDF417 バーコードを作成するステップバイステップガイド](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode の例 – C# で Macro PDF417 を生成する](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Aspose を使用して C# で PDF417 バーコード画像を生成する方法](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

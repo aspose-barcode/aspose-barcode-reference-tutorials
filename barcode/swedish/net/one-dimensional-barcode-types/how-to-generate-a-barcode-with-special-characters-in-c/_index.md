@@ -54,10 +54,6 @@ title: Hur man genererar en streckkod med specialtecken i C#
 url: /sv/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du en streckkod med specialtecken i C#
 
 Om du behöver generera en streckkod med specialtecken i C#, visar den här guiden en komplett, färdig‑att‑köra lösning. Oavsett om du kodar accentuerade bokstäver som **Å** eller symboler som **©**, låter stegen nedan dig skapa en MacroPdf417‑streckkod som bevarar varje tecken exakt som du skrev det.
@@ -180,8 +176,6 @@ Genom att åtgärda dessa punkter säkerställer du att hur man genererar barcod
 
 Kopiera hela programmet nedan till ett nytt konsolprojekt och kör det. Ingen ytterligare konfiguration krävs utöver NuGet‑paketet.
 
-
-
 ## Vad du bör lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -189,8 +183,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Streckkod med specialtecken – Komplett guide för att generera PDF417](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Hur man genererar streckkodsbild med Aspose.BarCode i C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Hur man genererar PDF417‑streckkodsbild i C# med Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

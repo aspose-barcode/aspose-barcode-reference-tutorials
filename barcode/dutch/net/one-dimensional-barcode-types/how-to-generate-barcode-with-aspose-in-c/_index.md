@@ -53,10 +53,6 @@ title: Hoe een barcode te genereren met Aspose in C#
 url: /nl/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode te genereren met Aspose in C#
 
 Het genereren van een barcode in C# is eenvoudig wanneer je de Aspose.BarCode bibliotheek gebruikt. Deze tutorial laat je stap voor stap zien hoe je **een barcode met Aspose** maakt, met aandacht voor het MacroPdf417-formaat, algemene weergave‑instellingen en hoe je het resultaat opslaat als een PNG‑afbeelding.
@@ -270,7 +266,6 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 
 Je weet nu **hoe je een barcode kunt genereren** in C# met Aspose.BarCode en, specifiek, hoe je **een barcode met Aspose** maakt voor de MacroPdf417‑symbologie. De tutorial behandelde installatie, configuratie van weergave‑ en macro‑specifieke velden
 
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -278,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hoe een PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hoe een Aztec‑barcode met aangepaste beeldverhouding te genereren met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Come creare un codice a barre PDF417 con Aspose – Guida completa passo�
 url: /it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre PDF417 con Aspose – Guida completa passo‑passo
 
 Ti sei mai chiesto **come creare un codice a barre PDF417** con Aspose senza dover setacciare documenti sparsi? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono incorporare metadati ricchi in un simbolo Macro PDF417 e finiscono per scrivere codice di prova‑e‑errore che non funziona mai del tutto.
@@ -251,14 +247,8 @@ Abbiamo appena coperto **come creare un codice a barre PDF417** con Aspose dall�
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

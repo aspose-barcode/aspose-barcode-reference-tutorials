@@ -34,10 +34,6 @@ title: Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot 
 url: /hu/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#-ban
 
 Ha **hogyan állítsuk be a szélességet** egy Planet vonalkódhoz, ez az útmutató bemutatja a teljes folyamatot. Emellett megtekintheted, **hogyan készítsünk üres** vonalakat, **hogyan töltsük ki a vonalakat**, és a pontos lépéseket a **Planet vonalkód generálásához** az Aspose.BarCode for .NET segítségével.
@@ -184,8 +180,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Hogyan hozzunk létre Code128 vonalkódot üres vonalakkal Java‑ban](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Post-Barcode in C# erstellen – Vollständiges Generatorbeispiel
 url: /de/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Post-Barcode in C# erstellen – Vollständiges Generator‑Beispiel
 
 Haben Sie sich jemals gefragt, wie man **postal barcode** in einem .NET‑Projekt erstellt, ohne endlos durch Dokumentationen zu wühlen? Sie sind nicht allein. Egal, ob Sie ein System für Versandetiketten bauen oder die Massensendung automatisieren, das Erzeugen einer sauberen Barcode‑PNG ist eine unverzichtbare Fähigkeit. In diesem Tutorial führen wir Sie durch ein vollständiges **barcode generator example**, das genau zeigt, wie man **export barcode image**‑Dateien im **barcode PNG format** erstellt.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode‑Bild erstellen C# – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Wie man erweiterten Codetext für Dotcode mit Aspose.BarCode für .NET erstellt](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Wie man Aztec‑Barcode mit Fehlerkorrektur in .NET erstellt](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

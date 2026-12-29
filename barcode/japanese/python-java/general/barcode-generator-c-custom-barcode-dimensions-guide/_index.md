@@ -48,10 +48,6 @@ title: バーコードジェネレーター C# – カスタムバーコード�
 url: /ja/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – カスタムバーコード寸法ガイド
 
 **barcode generator c#** が必要なサイズを正確に生成できるか、疑問に思ったことはありませんか？ あなただけではありません。工場のフロアで製品ラベルを印刷したり、在庫システム用の QR スタイルタグを生成したりする場合、正しい寸法を得ることは極めて重要です。
@@ -247,8 +243,3 @@ foreach (int h in heights)
 - [バーコード カスタム高さの作成 – 1 次元バーコード](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [1 次元 Databar バーコード高さ調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET を使用した Code 16K バーコードのアスペクト比カスタマイズ](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

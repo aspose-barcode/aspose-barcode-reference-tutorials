@@ -59,10 +59,6 @@ title: Hogyan készítsünk postai vonalkódot Pythonban az Aspose.BarCode segí
 url: /hu/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk postai vonalkódot Pythonban az Aspose.BarCode segítségével
 
 Ha **postai vonalkódot** kell létrehoznod egy levelezési rendszerhez, ez az útmutató pontosan megmutatja, hogyan teheted ezt Pythonban. Néhány sorban láthatod, hogyan generálj vonalkódot, állítsd be a méretét, és mentsd PNG fájlként.
@@ -198,8 +194,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode segítségével](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Hogyan generáljunk vonalkódot az Aspose.BarCode segítségével Pythonban](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Hogyan hozzunk létre Planet vonalkód PNG‑t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

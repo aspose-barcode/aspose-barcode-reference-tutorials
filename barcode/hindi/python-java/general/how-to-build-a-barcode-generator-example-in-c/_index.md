@@ -33,10 +33,6 @@ title: C# में बारकोड जेनरेटर उदाहरण 
 url: /hi/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर उदाहरण – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको .NET प्रोजेक्ट के लिए **बारकोड जेनरेटर उदाहरण** चाहिए, तो यह गाइड आपको दिखाता है कि कैसे DataBar Omni‑Directional बारकोड को C# में बनाएं, कॉन्फ़िगर करें और सहेजें। आप सीखेंगे कि ऊँचाई कैसे बदलें, बारकोड के आयाम कैसे समायोजित करें, और उच्च‑गुणवत्ता वाली PNG इमेज कैसे आउटपुट करें—सभी एक ही चलाने योग्य कंसोल एप्लिकेशन में।
@@ -268,8 +264,3 @@ namespace BarcodeDemo
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

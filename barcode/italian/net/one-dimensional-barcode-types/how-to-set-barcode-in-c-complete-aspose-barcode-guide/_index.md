@@ -34,10 +34,6 @@ title: Come impostare il codice a barre in C# – guida completa ad Aspose.BarCo
 url: /it/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il codice a barre in C# – guida completa ad Aspose.BarCode
 
 Se hai bisogno di **come impostare il codice a barre** in un'applicazione .NET, questo tutorial ti mostra i passaggi esatti usando Aspose.BarCode. Vedrai come modificare i caratteri macro, regolare i parametri visivi e **creare file immagine barcode C#** che possono essere salvati direttamente su disco.
@@ -156,8 +152,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bytes 모드에서 Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성
 
 이 튜토리얼에서는 **Bytes 인코딩 모드**를 사용하여 **DataMatrix 바코드**를 생성하고, Aspose.BarCode for .NET으로 **DataMatrix 바코드**를 다시 읽는 방법을 배웁니다. 창고 관리 시스템이든 모바일 티켓팅 앱이든, 아래 단계별 바코드 가이드를 통해 바코드 생성 설정을 구성하고 고품질 이미지를 만든 뒤, 몇 줄의 C# 코드만으로 다시 디코딩하는 방법을 확인할 수 있습니다.
@@ -203,11 +199,3 @@ A: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-li
 - [ASCII 모드에서 Aspose.BarCode for .NET을 사용한 DataMatrix 인코딩 마스터](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [DataMatrix 바코드 읽기 C# – 자동 모드 생성](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.BarCode ile Code 128 barkod oluşturma ve barkod görüntüsün�
 url: /tr/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code 128 barkod nasıl oluşturulur ve Aspose.BarCode ile barkod görüntüsü nasıl kaydedilir
 
 Python projesinde **Code 128 barkod oluşturmak** ve **barkod görüntüsü kaydetmek** istiyorsanız, bu öğretici tam adımları gösterir. Aspose.BarCode’in `ExtCodetextBuilder` sınıfını kullanarak düz metin ve Unicode bölümlerini tek bir yük içinde gömebilir, ardından sonucu PNG dosyası olarak oluşturabilirsiniz.
@@ -165,8 +161,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Barcode Python ile Code128 Barkod Oluşturma – Tam Kılavuz](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Python’da barkod nasıl oluşturulur – tam adım‑adım kılavuz](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Aspose.Barcode ile Python’da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

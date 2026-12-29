@@ -51,10 +51,6 @@ title: C#で特殊文字を含むバーコードを生成する方法
 url: /ja/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で特殊文字を含むバーコードを生成する方法
 
 C# で特殊文字を含むバーコードを生成する必要がある場合、このガイドでは完全な実行可能なソリューションを示します。**Å** のようなアクセント付き文字や **©** のような記号をエンコードする場合でも、以下の手順で入力した文字をそのまま保持した MacroPdf417 バーコードを作成できます。
@@ -175,8 +171,6 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 
 以下の完全なプログラムを新しいコンソールプロジェクトにコピーして実行してください。NuGet パッケージ以外の追加設定は不要です。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -184,8 +178,3 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 - [特殊文字を含むバーコード – PDF417 生成の完全ガイド](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Aspose を使用して C# で PDF417 バーコード画像を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

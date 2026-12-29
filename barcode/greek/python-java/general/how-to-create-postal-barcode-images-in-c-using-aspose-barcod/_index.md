@@ -60,10 +60,6 @@ title: Πώς να δημιουργήσετε εικόνες ταχυδρομι�
 url: /el/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνες ταχυδρομικού barcode σε C# χρησιμοποιώντας το Aspose.BarCode
 
 Αν χρειάζεστε να **δημιουργήσετε ταχυδρομικό barcode** εικόνες σε ένα έργο .NET, αυτός ο οδηγός παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να δημιουργήσετε barcode Planet και RM4SCC, να εναλλάξετε μεταξύ γεμιστών και κενών ράβδων, και να αποθηκεύσετε τα αποτελέσματα ως αρχεία PNG—όλα με λίγες γραμμές κώδικα C#.
@@ -250,8 +246,3 @@ class PostalBarcodeDemo
 - [Πώς να δημιουργήσετε planet barcode με γεμιστές και κενές ράβδους](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Πώς να δημιουργήσετε RM4SCC barcode και να δημιουργήσετε planet barcode σε C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

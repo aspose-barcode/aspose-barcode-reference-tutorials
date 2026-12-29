@@ -47,10 +47,6 @@ title: Generate pdf417 barcode in C# with custom columns and rows
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate pdf417 barcode in C# – complete programming guide
 
 If you need to **generate pdf417 barcode** in a .NET application, this guide shows you how to do it with a few lines of code. You’ll see a practical example that configures the number of columns and rows, then saves the result as a PNG image. The same approach works for any text you want to encode, so you can adapt it to invoices, tickets, or ID cards.
@@ -214,17 +210,10 @@ You now know how to **generate pdf417 barcode** in C# with full control over col
 
 Next, explore related topics such as **pdf417 barcode layout** optimization, embedding barcodes in PDF reports, or decoding barcodes on mobile devices. Adjusting error‑correction levels and experimenting with different image resolutions will help you fine‑tune the solution for your specific use case. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

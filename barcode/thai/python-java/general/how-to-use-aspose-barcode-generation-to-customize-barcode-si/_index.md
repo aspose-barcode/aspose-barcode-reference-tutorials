@@ -33,10 +33,6 @@ title: วิธีใช้การสร้างบาร์โค้ดข�
 url: /th/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้การสร้างบาร์โค้ด Aspose เพื่อปรับขนาดบาร์โค้ดใน C#
 
 หากคุณต้องการทำการสร้างบาร์โค้ดด้วย Aspose และควบคุมขนาดที่แน่นอนของผลลัพธ์ คู่มือนี้จะแสดงขั้นตอนทั้งหมดให้คุณเห็น คุณจะได้เรียนรู้วิธีตั้งค่าความกว้างของโมดูล, ปรับความสูงของบาร์, และบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -167,8 +163,3 @@ namespace BarcodeDemo
 - [วิธีปรับขนาดมิติของบาร์โค้ดใน Java ด้วย Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [วิธีตั้งค่าขนาดบาร์โค้ดแบบกำหนดเองใน Java ด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [ตั้งค่าขอบบาร์โค้ดใน Java – ปรับระยะห่างภาพบาร์โค้ดด้วย Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

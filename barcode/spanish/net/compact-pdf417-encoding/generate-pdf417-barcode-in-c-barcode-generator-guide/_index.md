@@ -34,10 +34,6 @@ title: Generar código de barras PDF417 en C# – guía del generador de código
 url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras PDF417 en C# – guía del generador de códigos de barras
 
 Si necesitas **generar un código de barras PDF417** en una aplicación .NET, esta guía te muestra exactamente cómo hacerlo. Usando la biblioteca Aspose.BarCode puedes codificar datos binarios, cambiar el codificador PDF417 al modo binario y generar una imagen PNG de alta resolución en solo unas pocas líneas de C#.
@@ -97,8 +93,6 @@ El modo binario te permite almacenar cualquier secuencia de bytes—útil para i
 
 ## Paso 4: Inicializar el generador de códigos de barras y configurar PDF417 para el modo binario
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -106,8 +100,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacto](/barcode/english/net/compact-pdf417-encoding/)
 - [Cómo generar códigos de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

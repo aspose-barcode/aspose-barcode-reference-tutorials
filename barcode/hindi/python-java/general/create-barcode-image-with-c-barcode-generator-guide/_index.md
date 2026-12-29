@@ -35,10 +35,6 @@ title: C# बारकोड जेनरेटर के साथ बारक
 url: /hi/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barcode generator के साथ बारकोड इमेज बनाएं – गाइड
 
 यदि आपको **बारकोड इमेज** जल्दी बनानी है, तो यह गाइड आपको C# barcode generator का उपयोग करके इसे करने का तरीका दिखाता है। आप कई बारकोड जेनरेट करना, आस्पेक्ट रेशियो बदलना, और प्रत्येक इमेज को PNG फ़ाइल के रूप में सेव करना सीखेंगे।
@@ -218,8 +214,3 @@ foreach (int ratio in ratios)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

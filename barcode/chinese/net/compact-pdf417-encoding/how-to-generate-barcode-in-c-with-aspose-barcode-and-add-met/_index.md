@@ -76,10 +76,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中生成条形码并添加元数据
 url: /zh/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中生成条形码并添加元数据
 
 如果您需要为物流或库存系统 **在 C# 中生成条形码**，本指南提供了一个完整、可投入生产的解决方案。您将了解如何创建 Macro PDF417 条形码、附加丰富的元数据以及设置精确的时间戳——全部使用 Aspose.BarCode 库。
@@ -264,8 +260,3 @@ byte[] barcodeBytes = System.IO.File.ReadAllBytes("ExtPDF417Meta.png");
 - [如何在 C# 中生成条形码 – 完整 Aspose.BarCode 指南](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [如何生成 PDF417 条形码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [如何在 C# 中保存条形码 – 生成 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

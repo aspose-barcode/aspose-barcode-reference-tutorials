@@ -33,10 +33,6 @@ title: Como criar imagem de código de barras em C# com DataBar empilhado omnidi
 url: /pt/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar **criar imagem de código de barras** em C# com DataBar stacked omnidirectional
 
 Se você precisa **criar imagem de código de barras** em uma aplicação .NET, este tutorial mostra uma solução completa, pronta‑para‑executar. Você verá exatamente como usar a API **Barcode Generator C#** para produzir um DataBar stacked omnidirectional, que é o formato abordado na consulta *how to generate databar*.
@@ -203,8 +199,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

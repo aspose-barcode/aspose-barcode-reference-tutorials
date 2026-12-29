@@ -16,10 +16,6 @@ url: /hu/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR kód létrehozása Java – Szimbólum és formátum
 
 ## Bevezetés
@@ -117,10 +113,3 @@ A: Teljes mértékben – a könyvtár képes végigiterálni egy PDF minden old
 **Legutóbb frissítve:** 2026-04-29  
 **Tesztelve ezzel:** Aspose.BarCode for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

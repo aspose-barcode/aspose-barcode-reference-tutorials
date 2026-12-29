@@ -57,10 +57,6 @@ url: /fr/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer le code-barres DataMatrix – Guide Pro avec Aspose.BarCode
 
 Bienvenue dans notre série de tutoriels complète sur **generate datamatrix barcode** utilisant Aspose.BarCode pour .NET. Que vous soyez un développeur chevronné ajustant la sortie des codes-barres ou un nouveau venu désireux de comprendre les bases, ce guide vous accompagne à chaque étape — de la configuration de base aux techniques d’encodage avancées — afin que vous puissiez fournir des codes-barres fiables et prêts à être scannés dans n’importe quelle application .NET.
@@ -208,8 +204,3 @@ R : Absolument – la bibliothèque est entièrement compatible avec .NET Fram
 - [Comment générer des codes‑barres DataMatrix (ECC 200) avec Aspose.BarCode pour .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Maîtriser l’encodage DataMatrix en ASCII avec Aspose.BarCode pour .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Créer un PNG de code‑barres – Rapport d’aspect DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

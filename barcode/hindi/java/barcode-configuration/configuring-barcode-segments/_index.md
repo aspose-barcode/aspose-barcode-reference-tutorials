@@ -68,10 +68,6 @@ url: /hi/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में सेगमेंट्स के साथ बारकोड कॉन्फ़िगर करना
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, **जावा में सेगमेंटेड बारकोड कैसे जनरेट करें** यह प्रश्न जावा डेवलपर्स के बीच आम है। Aspose.BarCode for Java इस कार्य को सरल बनाता है, जिससे आप कुछ ही लाइनों के कोड में सेगमेंटेड डेटा के साथ परिष्कृत बारकोड बना सकते हैं। यह ट्यूटोरियल आपको पर्यावरण सेटअप से लेकर अंतिम इमेज सहेजने तक की पूरी प्रक्रिया दिखाता है—ताकि आप किसी भी जावा एप्लिकेशन में बारकोड कार्यक्षमता को आत्मविश्वास के साथ जोड़ सकें।
@@ -188,15 +184,8 @@ generator.save(dataDir + "6segments.png");
 **टेस्टेड विथ:** Aspose.BarCode Java 24.11 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/java/barcode-configuration/)
 - [Generate Barcode Java: Save to Streams with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

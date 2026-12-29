@@ -10,10 +10,6 @@ url: /sv/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa EAN-2 streckkod med Aspose.BarCode för .NET
 
 ## Introduction
@@ -107,10 +103,3 @@ A: Kontrollera att `SupplementSpace` är minst 2 X‑Dimension‑enheter och a
 **Senast uppdaterad:** 2026-03-07  
 **Testat med:** Aspose.BarCode for .NET 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

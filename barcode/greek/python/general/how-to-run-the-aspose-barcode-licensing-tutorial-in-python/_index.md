@@ -38,10 +38,6 @@ title: Πώς να τρέξετε το tutorial αδειοδότησης aspose.
 url: /el/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε τον οδηγό αδειοδότησης aspose.barcode σε Python
 
 Αν ψάχνετε για έναν **aspose.barcode licensing tutorial**, έχετε βρεθεί στο σωστό μέρος. Αυτός ο οδηγός σας καθοδηγεί στη φόρτωση και εφαρμογή ενός αρχείου άδειας Aspose.BarCode ώστε να μπορείτε να αρχίσετε να δημιουργείτε barcodes χωρίς περιορισμούς αξιολόγησης.
@@ -185,8 +181,3 @@ license_stream.close()
 - [Πώς να εφαρμόσετε άδεια στο Aspose.BarCode για Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [Πώς να ορίσετε άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Πώς να εκτυπώσετε την έκδοση της βιβλιοθήκης σε Python χρησιμοποιώντας Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

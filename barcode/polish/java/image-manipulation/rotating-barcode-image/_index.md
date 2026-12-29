@@ -14,10 +14,6 @@ url: /pl/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obracanie obrazu kodu kreskowego w Javie
 
 ## Wprowadzenie
@@ -131,10 +127,3 @@ Teraz nauczyłeś się **jak obracać kod kreskowy** w Javie przy użyciu Aspose
 **Ostatnia aktualizacja:** 2026-05-04  
 **Testowano z:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

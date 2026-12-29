@@ -31,10 +31,6 @@ title: Jak wygenerować kod kreskowy w C# przy użyciu Aspose.BarCode
 url: /pl/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz wiedzieć **jak wygenerować kod kreskowy** w projekcie .NET, ten samouczek przeprowadzi Cię przez cały proces przy użyciu biblioteki Aspose.BarCode. Dowiesz się także, jak **ustawić rozmiar kodu kreskowego**, aby obraz pasował do Twojego interfejsu użytkownika lub wymagań drukowania.
@@ -158,8 +154,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować obraz kodu PDF417 w C# przy użyciu Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Jak wygenerować kod PDF417 przy użyciu Aspose – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak wygenerować kod kreskowy w C# – Kompletny przewodnik Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

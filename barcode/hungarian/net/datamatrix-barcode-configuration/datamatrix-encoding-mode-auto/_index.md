@@ -48,10 +48,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a DataMatrix vonalkódot C#‑ban – Auto mód
 
 A mai gyorsan változó digitális világban a **how to read datamatrix** gyors és megbízható elvégzése elengedhetetlen a készletkövetéshez, a biztonságos dokumentumkezeléshez és számos más vállalati forgatókönyvhöz. Ez az útmutató végigvezet a DataMatrix vonalkód *Auto* módban történő generálásán az Aspose.BarCode for .NET segítségével, majd megmutatja, hogyan olvassuk vissza azt C#‑ban. Akár egy vonalkód oktatóanyagot követsz, akár egy kész kódrészletre van szükséged, egy termelésre kész megoldással zársz, amelyet bármely .NET projektbe beilleszthetsz.
@@ -165,10 +161,3 @@ Most már egy teljes, termelésre kész példával rendelkezel, amely **reads Da
 - [Hogyan olvassuk be a DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/)
 - [DataMatrix Structured Append konfiguráció az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [DataMatrix olvasó programozás az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

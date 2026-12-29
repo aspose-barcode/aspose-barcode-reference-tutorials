@@ -15,10 +15,6 @@ url: /cs/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat popisek k čárovému kódu v Javě pomocí Aspose.Barcode Java
 
 ## Úvod
@@ -138,10 +134,3 @@ Komunitní fórum Aspose.BarCode je vynikajícím místem pro podporu a diskusi.
 **Poslední aktualizace:** 2026-05-04  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Πώς να δημιουργήσετε γραμμικό κώδικα σε
 url: /el/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode σε Python – πλήρης οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να δημιουργήσετε barcode** σε μια εφαρμογή Python, αυτό το tutorial σας δείχνει τον ακριβή κώδικα που χρειάζεστε. Θα μάθετε να **δημιουργείτε barcode από δεδομένα**, να προσαρμόζετε την εμφάνισή του και να **εξάγετε εικόνα barcode** ως αρχείο PNG—όλα σε λιγότερο από δέκα γραμμές κώδικα.
@@ -248,8 +244,3 @@ if __name__ == "__main__":
 - [Πώς να δημιουργήσετε εικόνα Barcode σε Java με Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Πώς να δημιουργήσετε Barcode Java – Πλήρης Οδηγός Διαμόρφωσης](/barcode/english/java/barcode-configuration/)
 - [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /id/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Simbologi untuk Barcode di Java
 
 ## Pendahuluan
@@ -158,15 +154,8 @@ A: Kunjungi [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) untuk 
 **Diuji Dengan:** Aspose.BarCode Java 24.12 (latest)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Barcode di Java: Membuat Gambar Barcode yang Tepat](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Generate Barcode Java - Atur Teks Kode menggunakan Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

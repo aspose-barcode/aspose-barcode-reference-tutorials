@@ -54,10 +54,6 @@ title: Πώς να δημιουργήσετε έναν γραμμωτό κώδι
 url: /el/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έναν barcode με ειδικούς χαρακτήρες σε C#
 
 Αν χρειάζεστε να δημιουργήσετε έναν barcode με ειδικούς χαρακτήρες σε C#, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε κωδικοποιείτε γράμματα με τόνους όπως **Å** είτε σύμβολα όπως **©**, τα παρακάτω βήματα σας επιτρέπουν να δημιουργήσετε έναν MacroPdf417 barcode που διατηρεί κάθε χαρακτήρα ακριβώς όπως τον πληκτρολόγησατε.
@@ -229,8 +225,3 @@ namespace BarcodeSpecialCharsDemo
 - [Barcode με ειδικούς χαρακτήρες – Πλήρης οδηγός για τη δημιουργία PDF417 χρησιμοποιώντας](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Πώς να δημιουργήσετε εικόνα barcode με Aspose.BarCode σε C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Πώς να δημιουργήσετε εικόνα PDF417 Barcode σε C# με Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

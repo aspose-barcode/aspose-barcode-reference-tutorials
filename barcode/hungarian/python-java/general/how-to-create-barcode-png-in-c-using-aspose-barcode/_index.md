@@ -46,10 +46,6 @@ title: Hogyan hozzunk létre vonalkód PNG-t C#-ban az Aspose.Barcode segítség
 url: /hu/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre barcode PNG-t C#-ban az Aspose.Barcode használatával
 
 Ha **barcode PNG** fájlokat kell létrehoznod C# kódból, ez az útmutató pontosan megmutatja, hogyan teheted ezt. Akár postacímke‑rendszert, akár értékesítési pont alkalmazást építesz, egy teljes **barcode generator example**‑t tanulhatsz, amely Planet vonalkódot generál, lehetővé teszi a **barcode size** testreszabását, és PNG képként menti az eredményt.
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create barcode PNG in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

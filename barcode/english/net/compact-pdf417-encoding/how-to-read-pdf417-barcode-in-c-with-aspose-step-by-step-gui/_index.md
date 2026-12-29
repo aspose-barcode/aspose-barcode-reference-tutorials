@@ -76,10 +76,6 @@ title: How to read PDF417 barcode in C# with Aspose – step‑by‑step guide
 url: /net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to read PDF417 barcode in C# with Aspose – step‑by‑step guide
 
 If you need to **how to read PDF417 barcode** in a .NET application, this guide shows you exactly how to read PDF417 barcode in C# using the Aspose.BarCode library. Whether you are processing scanned documents, mobile captures, or batch‑imported images, the code below decodes the barcode and extracts every Macro PDF417 property you might need.
@@ -300,17 +296,10 @@ A: The `MacroPdf417Checksum` field contains the raw CRC‑16 value. You can reco
 * **Combine multiple segments** – after reading all segments, order them by `MacroPdf417SegmentID` and concatenate `CodeText` to reconstruct the original payload.  
 * **Performance tuning** – for high‑throughput scenarios, reuse a single `BarCodeReader` instance across many images and
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

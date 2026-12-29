@@ -9,10 +9,6 @@ url: /hi/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EAN-13 बारकोड बनाएं सप्लीमेंटल डेटा के साथ – Aspose.BarCode for .NET
 
 इस व्यावहारिक ट्यूटोरियल में आप **EAN-13 बारकोड** बनाएँगे जिसमें सप्लीमेंटल EAN‑2 या EAN‑5 डेटा शामिल होगा, और आप देखेंगे कि कैसे **बारकोड PNG जेनरेट करें** केवल कुछ ही C# लाइनों से **जेनरेट** की जा सकती हैं। चाहे आप रिटेल चेकआउट सिस्टम, लॉजिस्टिक्स एप्लिकेशन, या एक साधारण इन्वेंटरी टूल बना रहे हों, सप्लीमेंटल जानकारी जोड़ने की क्षमता आपके बारकोड को बहुत अधिक उपयोगी बनाती है।
@@ -150,10 +146,3 @@ gen.Save($"{path}SupplementEAN5.png", BarCodeImageFormat.Png);
 **अंतिम अपडेट:** 2026-03-07  
 **परीक्षण किया गया:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

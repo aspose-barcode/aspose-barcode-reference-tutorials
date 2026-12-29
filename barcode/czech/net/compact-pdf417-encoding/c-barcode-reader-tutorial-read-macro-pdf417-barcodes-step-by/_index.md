@@ -34,10 +34,6 @@ title: c# návod na čtečku čárových kódů – krok za krokem čtení makro
 url: /cs/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# barcode reader tutorial – čtení Macro PDF417 čárových kódů krok za krokem
 
 Pokud potřebujete **c# barcode reader tutorial**, který skutečně dekóduje symboly Macro PDF417, jste na správném místě. Tento průvodce vás provede vytvořením instance `BarCodeReader`, extrahováním všech polí Macro PDF417 a řešením okrajových případů, na které narazíte v reálných skenovacích projektech.
@@ -190,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak číst PDF417 v C# – Kompletní příklad čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Jak vytvořit macro PDF417 čárový kód v C# pomocí Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Jak generovat PDF417 čárový kód v C# s nastavením Macro‑PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

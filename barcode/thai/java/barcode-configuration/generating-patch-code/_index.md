@@ -69,10 +69,6 @@ url: /th/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Patch Barcode Java ด้วย Aspose.BarCode
 
 ## บทนำ
@@ -226,10 +222,3 @@ A: เอกสารอ้างอิงเต็มอยู่ที่ [Asp
 - [สร้างบาร์โค้ดด้วย Aspose - ตั้งค่ามิติ X & Y ใน Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [วิธีสร้างภาพบาร์โค้ด code128 ใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

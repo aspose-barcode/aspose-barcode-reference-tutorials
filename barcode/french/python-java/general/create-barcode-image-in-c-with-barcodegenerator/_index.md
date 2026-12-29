@@ -52,10 +52,6 @@ title: Créer une image de code-barres en C# avec BarCodeGenerator
 url: /fr/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image de code-barres en C# avec BarCodeGenerator
 
 Si vous devez **créer une image de code-barres** dans une application .NET, ce guide vous montre exactement comment le faire avec la classe `BarCodeGenerator`. Que vous construisiez un système de point de vente (POS) pour le commerce de détail ou un outil de suivi d'inventaire, vous apprendrez à générer des symboles DataBar, à contrôler la taille de l'image du code-barres et à produire plusieurs codes-barres en une seule exécution.
@@ -218,8 +214,6 @@ Si la hauteur ne reflète pas la valeur que vous avez définie, vérifiez :
 
 Voici le programme complet qui intègre toutes les étapes, de l'initialisation à la vérification. Copiez le code dans un nouveau projet console et exécutez-le.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -227,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Générer une image de code-barres – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Créer une image de code-barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Comment créer une zone silencieuse de code-barres pour ITF‑14 avec Aspose.BarCode pour .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

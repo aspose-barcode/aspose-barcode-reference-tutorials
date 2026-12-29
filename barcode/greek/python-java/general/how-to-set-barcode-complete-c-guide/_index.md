@@ -34,10 +34,6 @@ title: Πώς να ορίσετε τον γραμμωτό κώδικα – πλ�
 url: /el/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε barcode – πλήρης οδηγός C#
 
 Αν ψάχνετε για **how to set barcode** παραμέτρους σε ένα .NET project, αυτό το tutorial δείχνει τα ακριβή βήματα που χρειάζεστε. Θα μάθετε **how to generate barcode** εικόνες, να δημιουργήσετε ένα Databar barcode και να ελέγξετε το ύψος της γραμμής pixel‑by‑pixel—όλα με καθαρό, έτοιμο για παραγωγή C# κώδικα.
@@ -229,8 +225,3 @@ Saved 60-pixel barcode.
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε Barcode – Code 39 Configuration με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

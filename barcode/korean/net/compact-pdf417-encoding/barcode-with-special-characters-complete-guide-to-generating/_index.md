@@ -62,10 +62,6 @@ title: 특수 문자가 포함된 바코드 – Aspose를 사용한 PDF417 생�
 url: /ko/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 특수 문자 바코드 – Aspose를 사용한 PDF417 생성 완전 가이드
 
 특수 문자(악센트, 기호, 심지어 저작권 기호)를 포함한 **특수 문자 바코드**를 만드는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 데이터에 “Å”, “é”, “©”와 같은 문자가 포함될 때 난관에 봉착합니다. 일반 예제에서는 이러한 문자를 처리하는 방법을 거의 보여주지 않죠. 이 튜토리얼에서는 그 문제를 해결할 뿐만 아니라 Aspose.BarCode 라이브러리를 사용해 **PDF417 바코드 생성 방법**을 시연하는 구체적인 예제를 단계별로 살펴보겠습니다.
@@ -236,7 +232,6 @@ namespace BarcodeSpecialCharsDemo
 
 다음 단계가 준비되셨나요? 이미지 형식을 SVG로 바꾸어 보거나, 더 큰 페이로드를 실험해 보세요.
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
@@ -244,8 +239,3 @@ namespace BarcodeSpecialCharsDemo
 - [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Java에서 중국어 문자와 함께 PDF417 바코드 인식](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Java에서 터키어 문자와 함께 PDF417 바코드 인식](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

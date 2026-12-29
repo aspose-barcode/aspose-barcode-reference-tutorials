@@ -56,10 +56,6 @@ title: Как создать планетный штрих‑код с запо�
 url: /ru/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Planet barcode с заполненными и пустыми полосами
 
 Если вам нужно **создать planet barcode** изображения в C#, это руководство покажет, как точно сгенерировать версии с заполненными‑бар и пустыми‑бар. Вы увидите, как установить ширину полосы (X‑dimension), переключить свойство `FilledBars` и сохранить результаты в виде PNG‑файлов — всё с помощью библиотеки Aspose.Barcode.
@@ -237,8 +233,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Создать planet barcode в C# – полное программное руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Генератор штрих‑кодов C# – пример создания Planet barcode и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

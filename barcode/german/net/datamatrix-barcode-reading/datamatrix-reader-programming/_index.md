@@ -67,10 +67,6 @@ url: /de/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-Bild .NET mit Aspose.BarCode für DataMatrix erstellen
 
 In diesem Tutorial lernen Sie, wie Sie **Barcode-Bild .NET**-Anwendungen erstellen, die DataMatrix-Codes mit Aspose.BarCode erzeugen und lesen. Egal, ob Sie Barcodes in Fertigungsetiketten einbetten oder die Bestandsverfolgung automatisieren müssen, führt Sie dieser Leitfaden durch jeden Schritt – von der Projektkonfiguration bis zum Auslesen des Barcodes – sodass Sie schnell eine zuverlässige Lösung implementieren können.
@@ -202,11 +198,3 @@ Für weiterführende Referenzmaterialien besuchen Sie die offizielle [Dokumentat
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET liest](/barcode/net/datamatrix-barcode-reading/)
 - [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

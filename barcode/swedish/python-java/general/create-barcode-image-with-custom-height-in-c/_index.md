@@ -35,10 +35,6 @@ title: Skapa streckkodbild med anpassad höjd i C#
 url: /sv/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild med anpassad höjd i C#
 
 Om du behöver **skapa streckkodbild** och kontrollera dess dimensioner, visar den här guiden exakt hur du gör. Med Aspose.BarCode .NET‑biblioteket kan du generera en GS1‑Databar Omni‑Directional‑streckkod, och sedan **hur du justerar höjden** för att uppfylla alla layoutkrav.
@@ -220,8 +216,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator‑exempel – skapa Planet‑ och RM4SCC‑streckkoder med anpassad höjd](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Hur man skapar rm4scc‑streckkod och kontrollerar dess höjd i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

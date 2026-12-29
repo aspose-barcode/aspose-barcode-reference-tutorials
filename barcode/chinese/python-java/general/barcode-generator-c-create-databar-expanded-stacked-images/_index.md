@@ -31,10 +31,6 @@ title: 条形码生成器 C# – 创建 DataBar 扩展堆叠图像
 url: /zh/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器 C# – DataBar Expanded Stacked 完整指南
 
 有没有想过如何使用 **barcode generator c#** 在几秒钟内生成清晰、可扫描的图像？也许你曾盯着一个空白项目，不确定列或行该放在哪里，或者如何真正 *generate barcode image* 文件而不头疼。好吧，你来对地方了。在本教程中，我们将创建一个小型控制台应用程序，生成一个 DataBar Expanded Stacked 条形码，调整其布局，并将结果保存为 PNG——全部使用 **barcode generator c#** 库。
@@ -242,8 +238,3 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [创建条形码图像 c# – 配置 Codablock F 行与列](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

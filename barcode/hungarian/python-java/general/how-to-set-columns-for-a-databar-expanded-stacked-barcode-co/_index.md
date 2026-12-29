@@ -38,10 +38,6 @@ title: Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkód
 url: /hu/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató
 
 Ha **hogyan állítsuk be az oszlopokat** egy Databar Expanded Stacked vonalkódhoz, ez a bemutató pontos lépéseket mutat. Akár kiskereskedelmi címkézési rendszert, akár logisztikai alkalmazást építesz, az oszlopok és sorok vezérlése lehetővé teszi a vonalkód méretének és a beolvasási megbízhatóság finomhangolását. Emellett megmutatjuk, **hogyan generáljunk vonalkód** képeket, állítsuk be a sorok számát, és helyesen **vonalkód fájl mentése** a lemezre.
@@ -217,8 +213,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

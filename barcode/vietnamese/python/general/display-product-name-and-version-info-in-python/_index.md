@@ -34,10 +34,6 @@ title: Hiển thị tên sản phẩm và thông tin phiên bản trong Python
 url: /vi/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị tên sản phẩm và thông tin phiên bản trong Python
 
 Nếu bạn cần **hiển thị tên sản phẩm** từ một thư viện, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ học cách **in ngày phát hành**, **lấy phiên bản**, và **hiển thị phiên bản phụ** bằng mã Python ngắn gọn.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [hiển thị tên sản phẩm bằng thư viện Python barcode – hướng dẫn chi tiết](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Cách in phiên bản của Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: How to set barcode – complete C# guide
 url: /python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set barcode – complete C# guide
 
 If you’re looking for **how to set barcode** parameters in a .NET project, this tutorial shows the exact steps you need. You’ll learn **how to generate barcode** images, create a Databar barcode, and control the bar height pixel‑by‑pixel—all with clean, production‑ready C# code.
@@ -220,17 +216,10 @@ You now know **how to set barcode** properties such as X‑dimension and bar hei
 
 Next, explore related topics such as **how to generate barcode** in bulk, embedding barcodes into PDFs, or switching to other symbologies like QR or Code 128. Experiment with the parameters shown here to fine‑tune barcode appearance for your specific scanning environment. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

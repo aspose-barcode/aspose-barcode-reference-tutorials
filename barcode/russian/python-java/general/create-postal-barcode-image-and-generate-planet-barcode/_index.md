@@ -34,10 +34,6 @@ title: Создать изображение почтового штрихкод
 url: /ru/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения почтового штрихкода и генерация штрихкода Planet
 
 Создайте изображение почтового штрихкода на C# с помощью библиотеки Aspose.BarCode. Если вам нужно генерировать штрихкоды Planet или RM4SCC для почтовых приложений, этот учебник предоставляет готовое решение, готовое к запуску.
@@ -167,8 +163,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 Скопируйте код ниже в новый консольный проект C#. Он компилируется с .NET 6.0 и автоматически создаёт все четыре изображения штрихкодов.
 
-
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -176,8 +170,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

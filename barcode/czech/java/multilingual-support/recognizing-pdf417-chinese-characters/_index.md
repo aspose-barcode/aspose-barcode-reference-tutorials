@@ -14,10 +14,6 @@ url: /cs/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání PDF417 čárového kódu s čínskými znaky v Javě
 
 ## Úvod
@@ -131,10 +127,3 @@ Gratulujeme! Naučili jste se **jak používat Aspose** k rozpoznání PDF417 č
 **Poslední aktualizace:** 2026-04-29  
 **Testováno s:** Aspose.BarCode for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

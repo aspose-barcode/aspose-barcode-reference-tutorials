@@ -35,10 +35,6 @@ title: Cách sử dụng ECI trong việc tạo mã QR bằng Python
 url: /vi/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng ECI trong việc tạo mã QR bằng Python
 
 Nếu bạn cần **cách sử dụng eci** khi tạo mã QR, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ thấy cách tạo QR từ văn bản, xóa bộ xây dựng, và cuối cùng lưu hình ảnh QR—tất cả chỉ với vài dòng Python.
@@ -249,8 +245,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch với ECI bằng Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Cách tạo ảnh mã QR trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cách tạo mã vạch trong Python – hướng dẫn chi tiết từng bước](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

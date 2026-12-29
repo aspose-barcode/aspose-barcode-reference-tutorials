@@ -35,10 +35,6 @@ title: Cách tạo mã vạch Code 128 và lưu hình ảnh mã vạch bằng As
 url: /vi/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch Code 128 và lưu hình ảnh mã vạch bằng Aspose.BarCode
 
 Nếu bạn cần **tạo mã vạch Code 128** và **lưu hình ảnh mã vạch** trong một dự án Python, hướng dẫn này sẽ chỉ ra các bước chính xác. Sử dụng `ExtCodetextBuilder` của Aspose.BarCode, bạn có thể nhúng văn bản thuần và các đoạn Unicode trong một payload duy nhất, sau đó render kết quả thành tệp PNG.
@@ -165,8 +161,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo mã vạch Code128 với Aspose.Barcode Python – Hướng dẫn đầy đủ](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Cách tạo mã vạch trong Python – hướng dẫn chi tiết từng bước](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Cách tạo ảnh QR Code trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

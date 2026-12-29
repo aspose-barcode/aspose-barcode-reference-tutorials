@@ -57,10 +57,6 @@ title: Создание изображения почтового штрихко
 url: /ru/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения почтового штрихкода в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **создать изображение почтового штрихкода** в C#, но вы не знали, какие свойства настраивать? Вы не одиноки. Независимо от того, создаёте ли вы систему почтовых ярлыков или просто экспериментируете с почтовыми символьными системами, освоение правильных вызовов API делает всё это простым как раз.
@@ -239,8 +235,3 @@ namespace PostalBarcodeDemo
 - [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
 - [Как генерировать штрихкоды — конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

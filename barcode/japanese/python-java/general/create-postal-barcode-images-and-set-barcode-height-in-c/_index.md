@@ -29,10 +29,6 @@ title: C#で郵便バーコード画像を作成し、バーコードの高さ�
 url: /ja/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で郵便バーコード画像を作成し、バーコードの高さを設定する
 
 郵便アプリケーション向けに **郵便バーコード画像を作成** する必要がある場合、このガイドではすぐに実行できる完全なソリューションを示します。**C# のバーコードジェネレータ例** を通じて、Planet と RM4SCC の両方のバーコードを生成し、コード内で **バーコードの高さを変更** する方法を学びます。
@@ -263,8 +259,3 @@ class PostalBarcodeDemo
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: كيفية إنشاء باركود بنص مخصص باستخدام Aspos
 url: /ar/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بنص مخصص باستخدام Aspose.BarCode لـ .NET
 
 كيفية إنشاء باركود بنص مخصص هي حاجة متكررة عندما تحتاج إلى تضمين معرفات أو طوابع زمنية أو بيانات وصفية أخرى مباشرةً داخل رمز بصري. يوضح هذا البرنامج التعليمي كيفية إنشاء باركود Macro PDF417 يحمل نصًا مخصصًا ومجموعة كاملة من البيانات الوصفية، باستخدام مكتبة **Aspose.BarCode** لـ .NET.
@@ -242,8 +238,3 @@ catch (Exception ex)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generate barcode from text using Aspose.BarCode – C# Guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [How to use Aspose.BarCode to create DataMatrix code text in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

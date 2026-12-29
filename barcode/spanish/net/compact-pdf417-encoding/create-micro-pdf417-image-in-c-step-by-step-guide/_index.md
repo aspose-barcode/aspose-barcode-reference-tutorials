@@ -35,10 +35,6 @@ title: Crear imagen micro PDF417 en C# – guía paso a paso
 url: /es/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen micro PDF417 en C# – guía paso a paso
 
 Si necesitas **crear una imagen micro PDF417** en una aplicación .NET, este tutorial te muestra cómo hacerlo con unas pocas líneas de C#. Verás el código exacto para generar un código de barras PDF417 en C# y cómo ajustar el tamaño, el número de columnas y el formato del archivo.
@@ -218,8 +214,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacto](/barcode/english/net/compact-pdf417-encoding/)
 - [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

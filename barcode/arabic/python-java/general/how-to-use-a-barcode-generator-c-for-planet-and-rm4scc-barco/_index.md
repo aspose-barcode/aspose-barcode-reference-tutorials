@@ -54,10 +54,6 @@ title: كيفية استخدام مولد الباركود C# لباركودات
 url: /ar/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولّد الباركود C# للباركودات Planet و RM4SCC
 
 إذا كنت بحاجة إلى **مولّد باركود C#** يتيح لك إنشاء صور باركود Planet والتحكم في ارتفاع الخط بالضبط، فإن هذا الدليل يوضح لك ذلك خطوة بخطوة. ستتعرف على تقنيتي الحجم التلقائي والارتفاع الثابت، بالإضافة إلى السبب وراء كل إعداد.
@@ -237,8 +233,3 @@ foreach (var val in values)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

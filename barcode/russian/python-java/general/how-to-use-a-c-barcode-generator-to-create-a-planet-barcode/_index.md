@@ -45,10 +45,6 @@ title: Как использовать генератор штрихкодов C
 url: /ru/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрихкодов C# для создания штрихкода Planet
 
 Если вам нужен **c# barcode generator**, способный создавать штрихкод Planet, этот учебник покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, который регулирует разрешение, рендерит пустые полосы и сохраняет результат в виде PNG‑изображения.
@@ -171,17 +167,10 @@ BarcodeGenerator planetBarcode = new BarcodeGenerator(EncodeTypes.Planet, "98765
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to use barcode generator C# for Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

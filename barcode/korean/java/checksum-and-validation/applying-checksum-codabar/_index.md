@@ -14,10 +14,6 @@ url: /ko/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 체크섬이 포함된 Codabar 바코드 Java 이미지 생성 방법
 
 ## 소개
@@ -158,10 +154,3 @@ A: 예, [here](https://releases.aspose.com/) 에서 무료 체험판을 다운�
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.BarCode for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

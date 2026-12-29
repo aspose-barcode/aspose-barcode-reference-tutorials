@@ -54,10 +54,6 @@ title: Jak dekódovat PDF417 čárové kódy v C# a načíst obrázek čárovéh
 url: /cs/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dekódovat PDF417 čárové kódy v C# a načíst obrázek čárového kódu C#
 
 Pokud potřebujete **how to decode pdf417** v .NET aplikaci, tento průvodce vám poskytne připravené řešení. Ukážeme vám přesně, jak **read barcode image c#** pomocí knihovny Aspose.BarCode, extrahovat pole macro‑PDF417 a zobrazit je v konzoli.
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak dekódovat PDF417 v C# s příkladem čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Jak generovat PDF417 čárové kódy v C# s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

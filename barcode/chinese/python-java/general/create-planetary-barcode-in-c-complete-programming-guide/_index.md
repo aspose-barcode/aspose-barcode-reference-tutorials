@@ -45,10 +45,6 @@ title: 使用 C# 创建行星条形码 – 完整编程指南
 url: /zh/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建行星条码 – 完整编程指南
 
 是否曾需要**创建行星条码**却不确定该调整哪些属性？你并不孤单；行星符号系统在实际操作之前可能显得有些神秘。在本指南中，我们将**生成行星条码**对象，调整**自定义条码高度**，并最终**导出条码图像**文件，以适配任何邮政工作流。
@@ -236,7 +232,6 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 
 有问题或想分享自己的条码技巧吗？在下方留言吧，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -244,8 +239,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

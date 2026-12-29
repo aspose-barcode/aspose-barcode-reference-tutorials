@@ -47,10 +47,6 @@ title: C# में माइक्रो PDF417 बारकोड कैसे
 url: /hi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में माइक्रो PDF417 बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको टिकटिंग सिस्टम, इन्वेंटरी लेबल, या मोबाइल स्कैन के लिए **micro PDF417 barcode बनाएं** की आवश्यकता है, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि कैसे। आप पूरा C# प्रोग्राम देखेंगे जो बारकोड PNG बनाता है, बारकोड आयाम कैसे सेट करें सीखेंगे, और प्रत्येक कॉन्फ़िगरेशन विकल्प को समझेंगे।
@@ -207,8 +203,3 @@ namespace MicroPdf417Demo
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
 - [.NET के लिए Aspose.BarCode के साथ Aztec बारकोड कैसे बनाएं](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

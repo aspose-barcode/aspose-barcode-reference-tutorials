@@ -69,10 +69,6 @@ title: Hur man genererar streckkod i Python – komplett steg‑för‑steg‑gu
 url: /sv/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du streckkod i Python – komplett steg‑för‑steg‑guide
 
 Om du behöver **how to generate barcode** i en Python‑applikation visar den här handledningen exakt vilken kod du behöver. Du kommer att lära dig att **create barcode from data**, justera dess utseende och **export barcode image** som en PNG‑fil – allt på mindre än tio kodrader.
@@ -247,8 +243,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

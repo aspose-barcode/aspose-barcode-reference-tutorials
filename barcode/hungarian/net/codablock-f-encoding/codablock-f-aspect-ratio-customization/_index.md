@@ -59,10 +59,6 @@ url: /hu/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Codablock F képarány testreszabása az Aspose.BarCode for .NET segítségével
 
 ## Bevezetés
@@ -179,10 +175,3 @@ V: Az hivatalos Aspose.BarCode dokumentáció részletes kópmintákat tartalmaz
 - [Hogyan testreszabjuk a vonalkódot – Codablock F kódolás az Aspose.BarCode‑dal](/barcode/net/codablock-f-encoding/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [DotCode képarány testreszabása az Aspose.BarCode for .NET segítségével](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

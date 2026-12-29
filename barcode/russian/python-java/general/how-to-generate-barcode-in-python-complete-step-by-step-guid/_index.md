@@ -69,10 +69,6 @@ title: Как сгенерировать штрих‑код в Python — по�
 url: /ru/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код в Python – полное пошаговое руководство
 
 Если вам нужно **how to generate barcode** в приложении на Python, этот учебник покажет точный код, который вам нужен. Вы научитесь **create barcode from data**, настраивать его внешний вид и **export barcode image** в виде PNG‑файла — всё это менее чем в десяти строках кода.
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /vi/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch – GS1 Coupon UPC‑A Databar
 
 ## Giới thiệu
@@ -194,11 +190,3 @@ Khám phá đầy đủ khả năng của thư viện trong [tài liệu Aspose.
 - [Tạo mã vạch từ chuỗi – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Tạo mã vạch Databar Aspose.BarCode bằng .NET API – Cấu hình Hàng & Cột](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Cách tạo và điều chỉnh chiều cao mã vạch cho One-Dimensional Databar bằng Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

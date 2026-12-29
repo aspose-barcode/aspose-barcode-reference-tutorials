@@ -47,10 +47,6 @@ title: Create planetary barcode in C# – Complete Programming Guide
 url: /python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create planetary barcode in C# – Complete Programming Guide
 
 Ever needed to **create planetary barcode** but weren’t sure which properties to tweak? You’re not alone; the Planet symbology can feel a bit mysterious until you see it in action. In this guide we’ll **generate planet barcode** objects, adjust a **custom barcode height**, and finally **export barcode image** files that work with any postal workflow.
@@ -238,17 +234,10 @@ Give it a try: change the data string, experiment with different `XDimension` va
 
 Got questions or want to share your own barcode tricks? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

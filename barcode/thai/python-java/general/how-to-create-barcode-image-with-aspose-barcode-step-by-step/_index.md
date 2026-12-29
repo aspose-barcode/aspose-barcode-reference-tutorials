@@ -35,10 +35,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย 
 url: /th/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode – คู่มือแบบขั้นตอน
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ด้วยโปรแกรม, คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธี **เปลี่ยนขนาดบาร์โค้ด**, ตั้งค่า **ความกว้างโมดูลของบาร์โค้ด**, และ **สร้างบาร์โค้ดไปรษณีย์** ที่ตรงตามมาตรฐานไปรษณีย์
@@ -214,8 +210,3 @@ class Program
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode ใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [วิธีสร้างบาร์โค้ดกำหนดขนาดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือแบบขั้นตอน](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

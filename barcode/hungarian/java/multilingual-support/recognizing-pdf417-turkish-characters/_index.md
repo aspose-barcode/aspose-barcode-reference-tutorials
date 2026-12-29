@@ -15,10 +15,6 @@ url: /hu/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk PDF417 vonalkódokat török karakterekkel Java-ban
 
 ## Bevezetés
@@ -129,10 +125,3 @@ Az Aspose.BarCode for Java segítségével a **PDF417** vonalkódok, amelyek tö
 **Utolsó frissítés:** 2026-04-23  
 **Tesztelve ezzel:** Aspose.BarCode for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

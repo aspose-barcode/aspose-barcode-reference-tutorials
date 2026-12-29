@@ -61,10 +61,6 @@ title: Aspose.BarCode for .NET을 사용하여 사용자 지정 텍스트로 바
 url: /ko/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용하여 사용자 정의 텍스트가 포함된 바코드 생성 방법
 
 사용자 정의 텍스트가 포함된 바코드 생성은 식별자, 타임스탬프 또는 기타 메타데이터를 시각 코드에 직접 삽입해야 할 때 자주 요구됩니다. 이 튜토리얼에서는 **Aspose.BarCode** 라이브러리를 사용해 사용자 정의 텍스트와 전체 메타데이터 세트를 담은 Macro PDF417 바코드를 생성하고 PNG 이미지로 저장하는 방법을 보여줍니다. 외부 도구는 필요 없으며 Aspose.BarCode NuGet 패키지와 .NET 개발 환경만 있으면 됩니다.
@@ -240,8 +236,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generate barcode from text using Aspose.BarCode – C# Guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [How to use Aspose.BarCode to create DataMatrix code text in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

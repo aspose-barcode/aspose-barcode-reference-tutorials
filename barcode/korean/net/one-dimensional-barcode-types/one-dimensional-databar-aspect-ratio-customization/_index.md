@@ -13,9 +13,7 @@ weight: 16
 
 Make sure markdown formatting preserved.
 
-Now craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final output.
 
 # .NET에서 databar stacked omnidirectional 종횡비 맞춤 설정
 
@@ -146,10 +144,3 @@ A: **[here](https://purchase.aspose.com/temporary-license/)**에서 체험 라�
 **마지막 업데이트:** 2026-02-25  
 **테스트 환경:** Aspose.BarCode 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

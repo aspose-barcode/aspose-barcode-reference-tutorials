@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一维 Code 128 配置 – 带校验码的条形码
 
 如果您是一名 .NET 开发者，正在寻找一个强大的工具来生成 **barcode with checksum**，Aspose.BarCode for .NET 是您的首选解决方案。本指南将带您创建一维 Code 128 条形码，解释校验码为何重要，并展示相同方法如何适用于 **barcode generation .NET Core** 项目和 **inventory barcode .NET** 场景。无论您是构建仓库管理系统还是简单的标签打印机，您都将看到向应用程序添加可靠、符合标准的条形码是多么容易。
@@ -136,10 +132,3 @@ A: 您可以在 Aspose.BarCode for .NET 论坛 [here](https://forum.aspose.com/c
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

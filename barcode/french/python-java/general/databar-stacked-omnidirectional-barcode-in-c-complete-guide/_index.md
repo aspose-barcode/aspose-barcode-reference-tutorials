@@ -51,10 +51,6 @@ title: Code-barres Databar empilé omnidirectionnel en C# – Guide complet
 url: /fr/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # code-barres databar empilé omnidirectionnel en C# – guide complet
 
 Vous vous êtes déjà demandé comment définir le ratio d’aspect lorsque vous **databar stacked omnidirectional barcode** en C# ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur en essayant d’ajuster ces codes-barres pour les étiquettes de vente au détail ou de logistique, et la documentation peut sembler un peu maigre.  
@@ -214,8 +210,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

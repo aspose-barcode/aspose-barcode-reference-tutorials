@@ -67,10 +67,6 @@ title: Hoe barcode op te slaan en PDF417 te genereren met Aspose in C#
 url: /nl/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode op te slaan en PDF417 te genereren met Aspose in C#
 
 Barcode opslaan met Aspose.BarCode in C# is een veelvoorkomende vereiste wanneer je gegevens in een afbeeldingsbestand wilt embedden. Deze gids leidt je door het volledige proces van het genereren van een PDF417-barcode met macro‑metadata en het opslaan van het resultaat als een PNG-afbeelding. Aan het einde weet je **hoe PDF417 te genereren**, **hoe PDF417 in te stellen** opties, en, vooral, **hoe barcode op te slaan** bestanden programmatisch.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417-barcode te genereren met Aspose – Complete gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hoe PDF417-barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hoe barcode te genereren in C# met Aspose.BarCode en metadata toe te voegen](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

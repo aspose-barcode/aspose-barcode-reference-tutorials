@@ -60,10 +60,6 @@ title: Pythonバーコードライブラリを使用して製品名を表示す�
 url: /ja/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python バーコードライブラリで製品名を表示する – ステップバイステップガイド
 
 Ever needed to **display product name** from a barcode library but weren’t sure where to start? You’re not alone. In many inventory‑management projects the first thing developers ask is *how to get version* details so they can log or show them in a UI. This tutorial shows you exactly how to retrieve and **display product name**, **print version number**, and **show release date** with just a few lines of Python.
@@ -226,8 +222,3 @@ Release date: 2024-03-15
 - [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/english/java/barcode-configuration/)
 - [Java で Aspose.BarCode を使用してバーコードにキャプションを追加する方法](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [Java で Aspose.BarCode を使ってバーコード画像を生成する方法](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

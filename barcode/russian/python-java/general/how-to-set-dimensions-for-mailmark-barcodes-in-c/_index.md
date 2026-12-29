@@ -35,10 +35,6 @@ title: Как задать размеры штрихкодов Mailmark в C#
 url: /ru/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать размеры штрихкодов Mailmark в C#
 
 Если вам нужно **задать размеры** штрихкода Mailmark в C#, это руководство покажет точные шаги. Вы увидите, как настроить X‑dimension и высоту полос, а затем сохранить штрихкод как PNG‑изображение без дополнительного инструментария.
@@ -178,8 +174,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [Как установить границу для настройки штрихкода ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Как настроить штрихкоды Patch Code с помощью Aspose.BarCode для .NET](/barcode/english/net/patch-code-configuration/)
 - [Как генерировать штрихкоды DataMatrix с использованием Aspose.BarCode для .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

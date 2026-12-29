@@ -56,10 +56,6 @@ title: 如何在 C# 中为 GS1 DataBar Omni‑Directional 条码设置宽度并�
 url: /zh/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中设置 GS1 DataBar Omni‑Directional 条码的宽度并调整高度
 
 在需要为扫描设备提供精确尺寸时，设置 GS1 DataBar Omni‑Directional 条码的宽度是常见任务。在本教程中，您还将学习 **how to change height**，使条码完美适配您的布局。指南将带您完整了解整个过程，从项目设置到可直接运行的代码示例。
@@ -239,8 +235,3 @@ namespace BarcodeDemo
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

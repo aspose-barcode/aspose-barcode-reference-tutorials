@@ -10,10 +10,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu Hình Tỷ Lệ Rộng‑Hẹp Một Chiều
 
 Bạn đang muốn **how to generate barcode** một cách dễ dàng trong các ứng dụng .NET của mình? Aspose.BarCode for .NET giúp việc tạo mã vạch trong các dự án Visual Studio trở nên đơn giản và mạnh mẽ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tạo mã vạch một chiều với tỷ lệ rộng‑hẹp tùy chỉnh, giải thích tại sao tỷ lệ này quan trọng và chỉ cho bạn cách điều chỉnh nó cho các môi trường quét khác nhau.
@@ -149,10 +145,3 @@ A: Có, thuộc tính `WideNarrowRatio` áp dụng cho tất cả các ký hiệ
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

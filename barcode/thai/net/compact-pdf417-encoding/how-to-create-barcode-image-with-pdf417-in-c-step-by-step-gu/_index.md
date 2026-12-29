@@ -52,10 +52,6 @@ title: วิธีสร้างภาพบาร์โค้ด PDF417 ด�
 url: /th/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วย PDF417 ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงให้คุณเห็น **วิธีสร้างบาร์โค้ด PDF417** ด้วยการจัดวางแบบกำหนดเองและบันทึกเป็นไฟล์ PNG คุณจะได้เห็นโค้ดที่ทำงานได้เต็มรูปแบบ เข้าใจว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไร และเรียนรู้ข้อผิดพลาดทั่วไปเพื่อให้บาร์โค้ดของคุณทำงานอย่างเชื่อถือได้ในสภาพการผลิต
@@ -237,8 +233,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

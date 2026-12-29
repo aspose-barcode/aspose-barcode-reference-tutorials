@@ -47,10 +47,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/getting-barcode-recognitio
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Barcode Java 取得條碼品質百分比
 
 ## 簡介
@@ -158,18 +154,11 @@ A5: 有，官方文件中提供完整的程式碼範例，請見[此處](https:/
 **測試環境:** Aspose.Barcode Java 24.11  
 **作者:** Aspose  
 
-
-
 ## 相關教學
 
 - [從影像讀取條碼 – 精通 Java 中的條碼區域提取 (Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [偵測 Java 中的條碼方向 (Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [如何在 Java 中使用 Aspose.BarCode 讀取 1D 條碼](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-
-
-
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -196,10 +185,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

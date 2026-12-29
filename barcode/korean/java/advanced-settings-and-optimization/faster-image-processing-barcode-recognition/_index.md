@@ -82,10 +82,6 @@ url: /ko/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드를 빠르게 읽기 위해 고성능 모드 활성화
 
 현대 Java 애플리케이션에서는 바코드를 빠르고 신뢰성 있게 읽어야 할 때, 특히 고처리량 스캔 스테이션이나 대량 이미지 배치를 처리할 경우 **고성능 모드 활성화**가 필요합니다. Aspose.BarCode for Java는 **고성능 바코드 리더**를 제공하여 최적화된 구성으로 전환하고, 품질 설정을 미세 조정하며 인식 정확도를 최고 수준으로 유지할 수 있게 합니다. 이 가이드는 정확한 단계들을 안내하고, 속도 향상이 왜 중요한지 설명하며, 일반적인 감지 문제를 해결하는 방법을 보여줍니다.
@@ -215,10 +211,3 @@ A: 공식 [Aspose.BarCode 포럼](https://forum.aspose.com/c/barcode/13)에서 �
 - [이미지에서 바코드 읽기 – Aspose.BarCode와 함께 Java에서 바코드 영역 추출 마스터링](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 바코드 인식 품질을 백분율로 얻기](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [바코드 생성 Java – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

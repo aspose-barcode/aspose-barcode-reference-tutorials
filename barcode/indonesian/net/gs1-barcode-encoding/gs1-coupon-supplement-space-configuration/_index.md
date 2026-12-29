@@ -82,10 +82,6 @@ url: /id/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi ruang suplemen kupon GS1
 
 Dalam tutorial ini Anda akan **membuat ruang khusus barcode** untuk Ruang Suplemen Kupon GS1 menggunakan Aspose.BarCode untuk .NET. Menyesuaikan ruang suplemen sangat penting ketika Anda perlu **meningkatkan keterbacaan barcode** pada pemindai beresolusi rendah atau mematuhi margin yang ditetapkan retailer. Pada akhir panduan ini Anda akan memahami mengapa ruang suplemen penting, cara mengaturnya secara programatik, dan cara menghasilkan gambar dengan nilai piksel yang berbeda.
@@ -197,11 +193,3 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu cara **membuat ruang 
 
 - [Hasilkan barcode Databar Aspose.BarCode menggunakan API .NET – Konfigurasi Baris & Kolom](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Cara Menghasilkan Barcode DataMatrix Menggunakan Aspose.BarCode untuk .NET – Panduan Langkah‑per‑Langkah](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

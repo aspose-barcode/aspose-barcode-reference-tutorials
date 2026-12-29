@@ -62,10 +62,6 @@ title: Создать штрих‑код PDF417 с компактными на�
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрих‑кода PDF417 с компактными настройками в C#
 
 Если вам нужно **создать штрих‑код PDF417** в приложении .NET, это руководство покажет, как сделать это с помощью Aspose.Barcode for .NET. Мы пройдемся по созданию генератора, настройке колонок, X‑размера и включению компактного режима, чтобы полученный символ был как можно меньше.
@@ -229,8 +225,3 @@ namespace Pdf417Demo
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

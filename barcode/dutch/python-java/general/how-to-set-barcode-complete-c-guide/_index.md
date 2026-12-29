@@ -34,10 +34,6 @@ title: Hoe een barcode instellen – volledige C#‑gids
 url: /nl/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode in te stellen – volledige C# gids
 
 Als je op zoek bent naar **how to set barcode** parameters in een .NET‑project, laat deze tutorial de exacte stappen zien die je nodig hebt. Je leert **how to generate barcode** afbeeldingen maken, een Databar‑barcode creëren, en de balkhoogte pixel‑voor‑pixel regelen — allemaal met nette, productie‑klare C#‑code.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hoe Aztec‑barcode genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hoe Barcode genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

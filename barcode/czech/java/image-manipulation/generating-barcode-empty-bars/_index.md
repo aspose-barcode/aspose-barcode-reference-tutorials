@@ -15,10 +15,6 @@ url: /cs/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód Code128 s prázdnými pruhy v Javě
 
 ## Úvod
@@ -150,10 +146,3 @@ A: Ano – vytvořte novou instanci `BarcodeGenerator` uvnitř smyčky nebo znov
 **Poslední aktualizace:** 2026-04-12  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hogyan hozhatunk létre vonalkód képet C#‑ban egy vonalkód generáto
 url: /hu/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet C#-ban egy vonalkód generátorral
 
 Ha programozott módon **vonalkód képet** kell létrehoznod, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be C#-ban. Egy vonalkód generátor használatával szabályozhatod a **vonalkód pixelméretét**, **állíthatod a vonalkód magasságát**, és meghatározhatod a **testreszabott vonalkód méreteket** anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -220,8 +216,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkód képet C#-ban állítható magassággal](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Hogyan generáljunk vonalkód készletet egyedi mérettel és mentsünk képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Vonalkód kép létrehozása C#-ban vonalkód generátor példával](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

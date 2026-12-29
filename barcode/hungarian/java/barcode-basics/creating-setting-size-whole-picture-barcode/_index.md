@@ -7,10 +7,6 @@ weight: 11
 url: /hu/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes kép létrehozása és méretének beállítása vonalkóddal Java nyelven
 
 ## Bevezetés
@@ -118,9 +114,3 @@ Ez a lépésenkénti útmutató biztosítja, hogy könnyedén hozhat létre dina
 ### 5. kérdés: Van lehetőség ideiglenes licencre?
 
  V5: Igen, beszerezhet ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Jak vytvořit příklad generátoru čárových kódů v C# s DataBar Exp
 url: /cs/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad generátoru čárových kódů – vytvoření DataBar Expanded Stacked čárových kódů v C#
 
 Pokud potřebujete **příklad generátoru čárových kódů**, který funguje v .NET projektu, tento průvodce vám přesně ukáže, jak generovat čárový kód v C# pomocí knihovny Aspose.BarCode. Uvidíte, jak nakonfigurovat DataBar Expanded Stacked čárový kód pro rozložení založené na sloupcích i na řádcích, a získáte připravený kód, který vytváří PNG obrázky.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad generátoru čárových kódů v C# – Nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Generování Aspose.BarCode Databar čárového kódu pomocí .NET API – Konfigurace řádků a sloupců](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

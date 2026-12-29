@@ -35,10 +35,6 @@ title: Jak używać generatora kodów kreskowych w C# do tworzenia kodów DataBa
 url: /pl/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar z własnymi kolumnami i wierszami
 
 Jeśli potrzebujesz **c# barcode generator**, który potrafi generować kody DataBar z precyzyjnymi konfiguracjami kolumn i wierszy, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz, dlaczego dostosowywanie kolumn i wierszy ma znaczenie, oraz otrzymasz kompletny, gotowy do uruchomienia przykład, który tworzy zarówno 4‑kolumnowy, jak i 3‑wierszowy kod DataBar Expanded Stacked.
@@ -254,8 +250,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

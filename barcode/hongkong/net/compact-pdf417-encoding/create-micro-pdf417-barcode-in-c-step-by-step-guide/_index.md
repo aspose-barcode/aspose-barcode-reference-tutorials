@@ -58,10 +58,6 @@ title: 於 C# 中建立微型 PDF417 條碼 – 逐步指南
 url: /zh-hant/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立微型 PDF417 條碼 – 步驟指南
 
 如果您需要在 C# 中**建立微型 PDF417 條碼**，本指南將會一步步說明。 我們會逐步說明如何初始化**條碼產生器**、設定**X‑dimension**、選擇欄位數量，並將結果儲存為 PNG 檔案。
@@ -235,8 +231,3 @@ namespace MicroPdf417Demo
 - [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [建立 DotCode 條碼影像 – 行與欄設定（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼安靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

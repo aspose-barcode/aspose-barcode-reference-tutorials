@@ -14,10 +14,6 @@ url: /ru/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить границу к изображениям штрих‑кода в Java
 
 ## Введение
@@ -84,10 +80,3 @@ weight: 27
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

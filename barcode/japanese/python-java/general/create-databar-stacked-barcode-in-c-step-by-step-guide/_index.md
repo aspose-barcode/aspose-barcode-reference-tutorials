@@ -35,10 +35,6 @@ title: C#でデータバー スタックドバーコードを作成する – �
 url: /ja/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でデータバー スタックド バーコードを作成する – ステップバイステップ ガイド
 
 C# で **create databar stacked barcode** 画像を作成する必要がある場合、このガイドでは Aspose.BarCode ライブラリを使用して正確に行う方法を示します。X 次元の設定、バーコードのアスペクト比の変更、結果を PNG ファイルとして保存する方法を、簡潔な手順で学べます。
@@ -183,8 +179,3 @@ X 次元は最小バー（モジュール）の幅を制御します。値が小
 
 - [一次元データバーバーコードの高さ調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [バーコード画像の生成 – GS1 クーポン UPC-A データバー](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

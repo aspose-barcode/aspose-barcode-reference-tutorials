@@ -79,10 +79,6 @@ url: /cs/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat malé štítky s čárovým kódem v Javě pomocí Aspose.BarCode
 
 ## Úvod
@@ -214,10 +210,3 @@ V tomto **tutorialu generátoru čárových kódů v Javě** jste se naučili, j
 - [Vlastní velikost čárového kódu v Javě – Konfigurace přesných rozměrů s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: Vytvořit CODE_128 čárový kód s jednotkou velikosti](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generovat čárový kód v Javě – Nastavit rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

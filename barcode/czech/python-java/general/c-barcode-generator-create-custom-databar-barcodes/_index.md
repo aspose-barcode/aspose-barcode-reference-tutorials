@@ -58,10 +58,6 @@ title: 'Generátor čárových kódů v C#: vytvořte vlastní DataBar kódy'
 url: /cs/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# generátor čárových kódů: vytvořte vlastní DataBar čárové kódy
 
 Pokud potřebujete **c# barcode generator**, který dokáže vytvářet symboly DataBar Expanded Stacked, tento průvodce vám přesně ukáže, jak generovat obrázky čárových kódů s vlastními řádky a sloupci. Naučíte se konfigurovat parametry databar, upravit velikost čárového kódu a uložit výsledek jako soubory PNG.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

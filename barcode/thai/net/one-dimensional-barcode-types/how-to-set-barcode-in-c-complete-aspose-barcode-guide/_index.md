@@ -32,10 +32,6 @@ title: วิธีตั้งค่าบาร์โค้ดใน C# – �
 url: /th/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า barcode ใน C# – คู่มือ Aspose.BarCode ฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีตั้งค่า barcode** ในแอปพลิเคชัน .NET นี้ จะอธิบายขั้นตอนโดยใช้ Aspose.BarCode คุณจะได้เห็นวิธีเปลี่ยนตัวอักษร macro ปรับพารามิเตอร์การแสดงผล และ **สร้างไฟล์ภาพ barcode C#** ที่สามารถบันทึกลงดิสก์ได้โดยตรง
@@ -154,8 +150,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ja/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 クーポン UPC-A Code 128 エンコーディング
 
 ## はじめに
@@ -225,11 +221,3 @@ A: `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` を設定し
 - [Aspose.BarCode for .NET を使用したテキストエンコーディング付き Aztec バーコードの生成](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成方法 – ステップバイステップガイド](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode .NET API を使用した 1 次元 Databar 2D バーコードの生成](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Xây dựng mã văn bản mở rộng và tạo mã QR trong Python
 url: /vi/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng extended codetext và tạo QR barcode trong Python
 
 Nếu bạn cần **build extended codetext** trong Python, hướng dẫn này sẽ cho bạn thấy cách thực hiện. Bạn cũng sẽ khám phá **cách thêm ECI** dữ liệu và **generate QR barcode Python** style bằng cách sử dụng thư viện Aspose.BarCode.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch với ECI bằng Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Cách Tạo Hình Ảnh QR Code trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Vonalkód-generátor példa – lépésről‑lépésre útmutató egyedi
 url: /hu/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode generator example – lépésről‑lépésre útmutató egyedi pixelméretekhez
 
 Ha **barcode generator example**-ra van szükséged, amely lehetővé teszi minden pixel vezérlését, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Megtanulod beállítani a modul szélességét, meghatározni egy rögzített sávmagasságot, és generálni a Planet és RM4SCC vonalkódokat előre meghatározott méretekkel.
@@ -284,8 +280,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Hogyan generáljunk vonalkódot Java-ban: teljes kép méretének létrehozása és beállítása](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Hogyan hozzunk létre code128 vonalkódot Java-ban és állítsuk be a sávmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

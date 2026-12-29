@@ -31,10 +31,6 @@ title: Vytvoření čárového kódu PDF417 pomocí Aspose.BarCode – krok za k
 url: /cs/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu PDF417 pomocí Aspose.BarCode – krok za krokem
 
 Pokud potřebujete **vytvořit čárový kód PDF417** v aplikaci .NET, tento průvodce vám ukáže, jak generovat čárový kód PDF417 pomocí Aspose.BarCode. Uvidíte kompletní, připravený příklad, pochopíte, proč je každé nastavení důležité, a naučíte se, jak kód přizpůsobit pro různé scénáře.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak číst čárový kód z PDF v Javě pomocí Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

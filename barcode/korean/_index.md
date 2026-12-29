@@ -54,10 +54,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode로 코다바 바코드 만들기 – 생성기 및 리더 API
 
 이 포괄적인 가이드에서는 Aspose.Barcode for .NET 및 Java를 사용하여 **코다바 바코드 생성** 이미지를 만드는 방법을 배웁니다. 포인트‑오브‑세일 터미널, 도서관 관리 시스템, 물류 추적 솔루션을 구축하든, 이 튜토리얼은 생성기, 리더 및 신뢰할 수 있는 바코드 워크플로를 제공하기 위해 필요한 주요 사용자 정의 옵션을 단계별로 안내합니다.
@@ -91,9 +87,8 @@ Codabar 바코드를 생성하려면 `BarcodeGenerator` 클래스를 사용합�
 > **전문가 팁:** 고밀도 데이터를 위해 **pdf417 바코드 구성** 매개변수(예: 오류 정정 수준 또는 행/열)를 설정해야 할 경우, 동일한 `BarcodeGenerator` 클래스가 `Pdf417EncodeMode` 아래에 전용 속성을 제공합니다.
 
 ## .NET용 Aspose.Barcode 튜토리얼
-{{% alert color="primary" %}}
-Aspose.Barcode를 마스터하기 위한 코딩 여정을 시작하십시오. 포괄적인 튜토리얼을 통해 궁극적인 생성기 및 리더 API를 익히게 됩니다. 숙련된 개발자이든 이제 시작하는 개발자이든, 설치 과정부터 바코드 생성의 복잡성을 해석하고 바코드를 손쉽게 커스터마이징하는 방법까지 단계별로 안내합니다. 성능을 향상시키는 최적화 기법을 배우고 애플리케이션이 원활히 실행되도록 보장하십시오. 오늘 코딩 실력을 높이고 Aspose.Barcode의 전체 잠재력을 활용하여 바코드 생성 및 스캔을 순식간에 마스터하세요.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Barcode를 마스터하기 위한 코딩 여정을 시작하십시오. 포괄적인 튜토리얼을 통해 궁극적인 생성기 및 리더 API를 익히게 됩니다. 숙련된 개발자이든 이제 시작하는 개발자이든, 설치 과정부터 바코드 생성의 복잡성을 해석하고 바코드를 손쉽게 커스터마이징하는 방법까지 단계별로 안내합니다. 성능을 향상시키는 최적화 기법을 배우고 애플리케이션이 원활히 실행되도록 보장하십시오. 오늘 코딩 실력을 높이고 Aspose.Barcode의 전체 잠재력을 활용하여 바코드 생성 및 스캔을 순식간에 마스터하세요.
 
 다음은 유용한 리소스 링크입니다:
 
@@ -112,9 +107,8 @@ Aspose.Barcode를 마스터하기 위한 코딩 여정을 시작하십시오. �
 - [DotCode 바코드 구성](./net/dotcode-barcode-configuration/)
 
 ## Java용 Aspose.Barcode 튜토리얼
-{{% alert color="primary" %}}
-동적인 Java 코딩 세계에 뛰어들어 Aspose.BarCode for Java의 포괄적인 튜토리얼 및 예제를 탐색하십시오. 기술을 향상시키고자 하는 숙련된 개발자이든 바코드 통합 영역을 탐구하고자 하는 신입 개발자이든, 이 튜토리얼 시리즈는 기본 [바코드 기본](./java/barcode-basics/)부터 [고급 설정 및 최적화](./java/advanced-settings-and-optimization/)와 같은 고급 주제까지 전체 가이드를 제공합니다. 각 튜토리얼은 Java 애플리케이션에서 바코드 통합, 커스터마이징 및 인식을 원활히 수행하는 데 필요한 지식을 제공하도록 설계되었습니다. 코딩 여정을 한 단계 끌어올리고 Aspose.BarCode의 방대한 잠재력을 활용하여 단계별 안내와 실용적인 예제로 바코드 조작의 예술을 마스터하십시오.
-{{% /alert %}}
+> [!NOTE]
+> 동적인 Java 코딩 세계에 뛰어들어 Aspose.BarCode for Java의 포괄적인 튜토리얼 및 예제를 탐색하십시오. 기술을 향상시키고자 하는 숙련된 개발자이든 바코드 통합 영역을 탐구하고자 하는 신입 개발자이든, 이 튜토리얼 시리즈는 기본 [바코드 기본](./java/barcode-basics/)부터 [고급 설정 및 최적화](./java/advanced-settings-and-optimization/)와 같은 고급 주제까지 전체 가이드를 제공합니다. 각 튜토리얼은 Java 애플리케이션에서 바코드 통합, 커스터마이징 및 인식을 원활히 수행하는 데 필요한 지식을 제공하도록 설계되었습니다. 코딩 여정을 한 단계 끌어올리고 Aspose.BarCode의 방대한 잠재력을 활용하여 단계별 안내와 실용적인 예제로 바코드 조작의 예술을 마스터하십시오.
 
 다음은 유용한 리소스 링크입니다:
 
@@ -157,10 +151,3 @@ Aspose.Barcode를 마스터하기 위한 코딩 여정을 시작하십시오. �
 **마지막 업데이트:** 2026-09-18  
 **테스트 환경:** Aspose.Barcode 24.11 for .NET & Java  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 生成条码 C# – 创建 DataBar 条码
 url: /zh/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成条形码 C# – 创建 DataBar 条形码
 
 想要 **生成条形码 C#** 而不必在海量文档中翻找吗？你来对地方了。在本指南中，我们将一步步演示如何创建 **DataBar 条形码**、调整其尺寸，最后 **导出条形码图像**——只需几行 C# 代码。
@@ -212,7 +208,6 @@ class Program
 
 **结论**：现在你已经了解如何 **生成条形码 C#**、**自定义条形码尺寸**、**更改条形码尺寸**，以及 **导出条形码图像**，全部使用 Aspose.BarCode。尝试不同的列/行值、切换图像格式，并将代码集成到你的库存或 POS 系统中。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -220,8 +215,3 @@ class Program
 - [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [生成 DataMatrix 条形码 – Aspose.BarCode 专业指南](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

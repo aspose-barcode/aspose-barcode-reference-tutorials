@@ -46,10 +46,6 @@ title: Hur man genererar poststreckkod i C# med Aspose.BarCode
 url: /sv/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar poststreckkod i C# med Aspose.BarCode
 
 Om du behöver **generera poststreckkod** för postapplikationer visar den här guiden exakt hur du skapar streckkod med Aspose.BarCode‑biblioteket. Du får ett komplett, körbart exempel som skapar både en Planet‑streckkod (höjden beräknas automatiskt) och en RM4SCC‑streckkod med en explicit stapelhöjd.
@@ -204,8 +200,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

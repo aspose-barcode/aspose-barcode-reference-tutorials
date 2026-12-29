@@ -58,10 +58,6 @@ url: /fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code-barres – Compact PDF417 avec Aspise.BarCode pour .NET
 
 ## Introduction
@@ -185,15 +181,8 @@ You’ve now learned **comment créer un code-barres** images using Aspose.BarCo
 **Testé avec**: Aspose.BarCode 24.11 for .NET  
 **Auteur**: Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Tutoriels complets et exemples d’Aspose.BarCode pour .NET](/barcode/net/)
 - [Encodage du texte du code Aztec avec Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Comment créer une zone silencieuse de code-barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

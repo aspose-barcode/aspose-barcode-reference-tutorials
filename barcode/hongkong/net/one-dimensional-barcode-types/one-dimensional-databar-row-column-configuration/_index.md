@@ -9,10 +9,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-row-colu
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 Databar 條碼 .NET – 列與欄配置
 
 ## 快速答案
@@ -155,10 +151,3 @@ Aspose.BarCode for .NET 讓開發者能夠為各種應用建立動態且可客�
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

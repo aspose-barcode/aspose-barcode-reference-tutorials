@@ -52,10 +52,6 @@ title: Vonalkód generátor C# – Egyedi vonalkód méretek útmutatója
 url: /hu/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – Egyedi vonalkód méretek útmutató
 
 Gondolkodtál már azon, hogyan lehet a **barcode generator c#** pontosan a kívánt méretben előállítani? Nem vagy egyedül. Akár termékcímkéket nyomtatsz a gyártósoron, akár QR‑stílusú címkéket generálsz egy készletkezelő rendszerhez, a megfelelő méretek kritikusak.
@@ -246,14 +242,8 @@ Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on, oszd meg a
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /it/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera codice a barre Codabar con checksum (Aspose.BarCode .NET)
 
 Codabar è una simbologia di codice a barre lineare ampiamente adottata, utilizzata nella logistica, nelle biblioteche e nell’assistenza sanitaria. **Generare un codice a barre Codabar con checksum** migliora notevolmente l’integrità dei dati rilevando errori di trascrizione prima che causino problemi. In questo tutorial imparerai come aggiungere un checksum quando *generi un codice a barre Codabar* con Aspose.BarCode per .NET, e vedrai in azione entrambe le modalità di checksum Mod10 e Mod16.
@@ -144,8 +140,6 @@ Se incontri difficoltà, la community di Aspose.BarCode è pronta ad aiutarti su
 **Testato con:** Aspose.BarCode 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -180,9 +174,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Genera codice a barre Codabar con caratteri di inizio/fine in Aspose.BarCode per .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Tutorial completi ed esempi di Aspose.BarCode per .NET](/barcode/net/)
 - [Genera codice a barre DataMatrix – Guida professionale con Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

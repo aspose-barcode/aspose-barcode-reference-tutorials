@@ -16,10 +16,6 @@ url: /es/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reconocer códigos de barras desde documentos de Word – Guía Java
 
 ## Introducción
@@ -152,10 +148,3 @@ R: Consulta la documentación completa [aquí](https://reference.aspose.com/barc
 **Última actualización:** 2026-04-12  
 **Probado con:** Aspose.BarCode 24.11 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

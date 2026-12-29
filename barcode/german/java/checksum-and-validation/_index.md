@@ -52,10 +52,6 @@ url: /de/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prüfsumme und Validierung
 
 In modernen Java‑Anwendungen ist **die Erzeugung eines Codabar‑Barcodes** bei gleichzeitiger Sicherstellung einer gültigen Prüfsumme für Datenintegrität und zuverlässiges Scannen unerlässlich. Dieses Tutorial, unterstützt von Aspose.BarCode für Java, zeigt Ihnen, wie Sie einen Codabar‑Barcode erstellen, seine Prüfsumme anzeigen und das Ergebnis validieren, damit Ihre Software robust, sicher und produktionsreif bleibt.
@@ -149,10 +145,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

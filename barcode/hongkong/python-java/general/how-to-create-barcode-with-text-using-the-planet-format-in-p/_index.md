@@ -33,10 +33,6 @@ title: 如何在 Python 中使用 Planet 格式建立帶文字的條碼
 url: /zh-hant/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Planet 格式建立帶文字的條碼
 
 如果您需要為郵件系統 **create barcode with text**，本教學將完整示範操作步驟。您將看到一個簡潔的端對端範例，產生 Planet 條碼、調整解析度，並將結果儲存為 PNG 圖片。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

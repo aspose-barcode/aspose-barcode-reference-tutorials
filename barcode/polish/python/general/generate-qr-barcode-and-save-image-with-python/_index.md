@@ -35,10 +35,6 @@ title: Wygeneruj kod QR i zapisz obraz w Pythonie
 url: /pl/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie kodu QR i zapisywanie obrazu w Pythonie
 
 Jeśli potrzebujesz **wygenerować kod QR** w aplikacji Python, ten przewodnik pokaże Ci, jak to zrobić przy użyciu biblioteki Aspose.Barcode. Dowiesz się także, jak prawidłowo **zapisać obraz kodu** w lokalnym folderze, jak uzyskać informacje o wersji biblioteki oraz jak obsługiwać rozszerzone segmenty tekstu.
@@ -216,17 +212,10 @@ Kolejne kroki, które możesz rozważyć:
 
 Śmiało eksperymentuj z różnymi ładunkami danych, poziomami korekcji błędów i formatami obrazów. Powodzenia w kodowaniu!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

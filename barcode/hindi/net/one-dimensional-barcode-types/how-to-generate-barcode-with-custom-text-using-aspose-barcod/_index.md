@@ -63,10 +63,6 @@ title: Aspose.BarCode for .NET का उपयोग करके कस्ट�
 url: /hi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET का उपयोग करके कस्टम टेक्स्ट के साथ बारकोड कैसे जनरेट करें
 
 कस्टम टेक्स्ट के साथ बारकोड जनरेट करना एक सामान्य आवश्यकता है जब आपको पहचानकर्ता, टाइमस्टैम्प या अन्य मेटाडेटा सीधे विज़ुअल कोड में एम्बेड करना हो। यह ट्यूटोरियल आपको दिखाता है कि कैसे **Aspose.BarCode** लाइब्रेरी for .NET का उपयोग करके एक Macro PDF417 बारकोड जनरेट किया जाए जो कस्टम टेक्स्ट और पूर्ण मेटाडेटा सेट ले जाता है।
@@ -240,8 +236,3 @@ catch (Exception ex)
 - [Aspose के साथ PDF417 बारकोड कैसे बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Aspose.BarCode का उपयोग करके टेक्स्ट से बारकोड जनरेट करें – C# गाइड](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Aspose.BarCode का उपयोग करके .NET में DataMatrix कोड टेक्स्ट कैसे बनाएं](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

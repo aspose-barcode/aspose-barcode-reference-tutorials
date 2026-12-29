@@ -52,10 +52,6 @@ title: Vytvořte všesměrový obrázek čárového kódu pomocí Aspose – kom
 url: /cs/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření omnidirekčního obrázku čárového kódu pomocí Aspose – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit omnidirekční obrázek čárového kódu**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. V mnoha logistických a maloobchodních projektech je formát DataBar Stacked Omnidirectional tajnou ingrediencí pro kompaktní, vysoce husté kódování.
@@ -288,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak vytvořit čárový kód Aspose Java – úprava kvality obrázku](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

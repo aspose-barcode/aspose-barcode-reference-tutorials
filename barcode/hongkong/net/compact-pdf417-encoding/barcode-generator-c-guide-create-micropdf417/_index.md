@@ -32,10 +32,6 @@ title: 條碼產生器 C# 指南：建立 MicroPdf417
 url: /zh-hant/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條碼產生器 C# 指南：建立 MicroPdf417
 
 如果你需要在 .NET 專案中使用 **barcode generator C#**，本教學將一步步帶你從頭建立 MicroPdf417 條碼。你將學會 **如何產生條碼**、調整尺寸、設定欄位，並且輕鬆 **自訂條碼大小**。
@@ -204,8 +200,3 @@ namespace MicroPdf417Demo
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

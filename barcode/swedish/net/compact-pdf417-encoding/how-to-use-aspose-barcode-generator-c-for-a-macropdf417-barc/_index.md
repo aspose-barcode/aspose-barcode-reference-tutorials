@@ -34,10 +34,6 @@ title: Hur man använder Aspose Barcode Generator C# för en MacroPdf417‑strec
 url: /sv/net/compact-pdf417-encoding/how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose Barcode Generator C# för en MacroPdf417-streckkod
 
 Om du behöver skapa en MacroPdf417-streckkod i C#, **Aspose Barcode Generator C#** tillhandahåller ett koncist API som hanterar både streckkodsbilden och den nödvändiga makro‑metadata. Den här handledningen visar exakt hur du lägger till makroinformation och genererar en PDF417‑streckkodsbild på bara några steg.
@@ -212,8 +208,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar macro PDF417-streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Hur man genererar PDF417-streckkod i C# med Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
 - [Aspose barcode‑exempel: generera Macro PDF417 i C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

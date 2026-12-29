@@ -59,10 +59,6 @@ schemas:
       symbologies are fully supported.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Encode Aztec Bytes Using Barcode Generator .NET
 
 In this comprehensive tutorial you’ll learn **how to encode Aztec** barcodes with the **barcode generator .NET** supplied by Aspose.BarCode. We’ll cover everything from installing the library and importing namespaces to converting a byte array to a string in C#, generating a 2‑D Aztec barcode, saving the image, and finally reading the Aztec barcode to verify the result. By the end you’ll be able to embed any binary payload—files, hashes, or encrypted data—directly into an Aztec symbol.
@@ -196,11 +192,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

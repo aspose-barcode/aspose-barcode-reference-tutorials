@@ -37,10 +37,6 @@ title: Jak získat informace o Aspose.Barcode v Pythonu – krok za krokem
 url: /cs/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání informací o Aspose.Barcode v Pythonu – kompletní průvodce
 
 Pokud potřebujete v Pythonu získat informace o Aspose.Barcode, tento článek vám přesně ukáže, jak na to. Na konci průvodce uvidíte název produktu, verzi assembly, verzi souboru, hlavní a vedlejší čísla a datum vydání vytištěné do konzole.
@@ -167,8 +163,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytisknout verzi knihovny v Pythonu pomocí Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Jak zobrazit informace z knihovny čárových kódů v Pythonu](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Jak nastavit licenci v Aspose.BarCode pro Python – kompletní průvodce](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

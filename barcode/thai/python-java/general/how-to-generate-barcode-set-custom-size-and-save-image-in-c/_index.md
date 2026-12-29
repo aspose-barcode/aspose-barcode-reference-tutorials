@@ -34,10 +34,6 @@ title: วิธีสร้างบาร์โค้ดกำหนดขน�
 url: /th/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชุดบาร์โค้ดขนาดกำหนดเองและบันทึกภาพใน C#
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** ในแอปพลิเคชัน .NET นี้ จะเป็นบทแนะนำที่ให้วิธีแก้ไขแบบครบวงจร คุณจะได้เห็นวิธีปรับ **ขนาดบาร์โค้ดกำหนดเอง** และ **บันทึกภาพบาร์โค้ด** เพียงไม่กี่บรรทัดของโค้ด C# เท่านั้น
@@ -192,7 +188,6 @@ Saved DatabarAspectRatio15.jpg
 
 ไฟล์ภาพสี่ไฟล์จะถูกสร้างในโฟลเดอร์ของโปรแกรม
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณเอง
@@ -200,8 +195,3 @@ Saved DatabarAspectRatio15.jpg
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือฉบับสมบูรณ์](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

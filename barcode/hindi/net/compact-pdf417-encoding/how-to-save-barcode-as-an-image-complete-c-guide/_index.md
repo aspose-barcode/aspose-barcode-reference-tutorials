@@ -35,10 +35,6 @@ title: बारकोड को छवि के रूप में सहे�
 url: /hi/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड कैसे सहेजें – पूर्ण C# गाइड
 
 यदि आपको .NET एप्लिकेशन में **बारकोड कैसे सहेजें** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप एक MicroPDF417 बारकोड जनरेट करेंगे, उसके आयामों को समायोजित करेंगे, कॉलम संख्या चुनेंगे, और अंत में इमेज को PNG फ़ाइल के रूप में डिस्क पर लिखेंगे। गाइड के अंत तक आप समझेंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है और केवल कुछ ही C# लाइनों में उत्पादन‑तैयार बारकोड इमेज कैसे बनाएं।
@@ -221,10 +217,3 @@ A: X‑dimension और कॉलम सेटिंग्स की जाँ�
 - [C में बारकोड PNG बनाना चरण‑दर‑चरण गाइड](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [C में Micropdf417 गाइड के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [बारकोड आकार समायोजित करने के लिए C गाइड - Pdf417 बारकोड जनरेट करना](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Как создать штрихкоды PDF417 с помощью Aspose.
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создавать штрих‑коды PDF417 с помощью Aspose.BarCode в C#
 
 Если вам нужно **создавать штрих‑коды PDF417** для инвентаризации, доставки или отслеживания документов, это руководство покажет точные шаги с Aspose.BarCode. Вы увидите, как создать штрих‑код, настроить поля Macro PDF417 и экспортировать результат в виде PNG‑изображения — всё в одной исполняемой программе на C#.
@@ -241,8 +237,3 @@ namespace Pdf417Demo
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to create a micro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

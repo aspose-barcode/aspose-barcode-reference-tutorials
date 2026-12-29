@@ -45,10 +45,6 @@ title: Tworzenie kodu kreskowego z danymi w C# – Przewodnik krok po kroku
 url: /pl/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kodu kreskowego z danymi w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **utworzyć kod kreskowy z danymi** w aplikacji .NET, ale nie wiedziałeś, które wywołania API użyć? Nie jesteś sam. Niezależnie od tego, czy oznaczasz zapasy, drukujesz bilety, czy osadzasz informacje w skanie mobilnym, opanowanie tworzenia kodów kreskowych to przydatna umiejętność dla każdego programisty C#.
@@ -220,8 +216,3 @@ Następujące tutoriale obejmują ściśle powiązane tematy, które rozwijają 
 - [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Utwórz PNG kodu DataMatrix – stosunek proporcji – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

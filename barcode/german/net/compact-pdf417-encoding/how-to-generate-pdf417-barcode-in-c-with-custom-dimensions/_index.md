@@ -59,10 +59,6 @@ title: Wie man in C# einen PDF417-Barcode mit benutzerdefinierten Abmessungen er
 url: /de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-Barcode in C# mit benutzerdefinierten Abmessungen erzeugen
 
 Wenn Sie in einer .NET-Anwendung **PDF417-Barcode** erzeugen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen ein vollständiges, ausführbares Beispiel, das ein PNG‑Bild erstellt und Ihnen die Kontrolle über die Barcode‑Abmessungen ermöglicht.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man den Fehlergrad im PDF417‑Barcode festlegt – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Wie man Barcode in C# speichert – PDF417‑Barcodes erzeugen](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417‑Barcode in C# erzeugen – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

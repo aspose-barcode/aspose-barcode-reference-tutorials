@@ -55,10 +55,6 @@ title: วิธีบันทึกรูปภาพบาร์โค้ด�
 url: /th/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกภาพบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **how to save barcode** ภาพในแอปพลิเคชัน .NET นี้ จะสอนวิธีแก้ปัญหาแบบพร้อมใช้งาน คุณจะได้เรียนรู้วิธีสร้างบาร์โค้ด PDF417, ใช้การจำลอง Code 128, และเขียนไฟล์ PNG ที่ได้ลงดิสก์
@@ -228,8 +224,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส Compact PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [วิธีบันทึก PNG ด้วย DataMatrix C40 ด้วย Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดหนึ่งมิติ](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

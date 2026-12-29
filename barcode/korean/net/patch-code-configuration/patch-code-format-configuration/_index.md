@@ -9,10 +9,6 @@ url: /ko/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용한 패치 코드 바코드 생성
 
 이 튜토리얼에서는 **aspose barcode .net**을 사용하여 패치 코드 바코드를 생성하는 방법을 배웁니다. 패치 코드는 대형 아카이브에서 문서를 정리하고 검색하는 데 도움이 되는 2차원 기호입니다. 이 가이드를 끝까지 따라오면 몇 줄의 코드만으로 모든 .NET 애플리케이션에 패치 코드 바코드를 추가할 수 있게 됩니다.
@@ -138,10 +134,3 @@ Aspose.BarCode for .NET은 .NET 개발자가 패치 코드, QR 코드 등 다양
 **마지막 업데이트:** 2026-03-02  
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

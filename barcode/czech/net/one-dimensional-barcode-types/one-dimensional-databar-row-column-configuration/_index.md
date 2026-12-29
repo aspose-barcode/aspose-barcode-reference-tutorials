@@ -9,9 +9,7 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+.
 
 # Generovat čárový kód Databar .NET – konfigurace řádků a sloupců
 
@@ -154,10 +152,3 @@ Prozkoumejte rozsáhlou dokumentaci [zde](https://reference.aspose.com/barcode/n
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

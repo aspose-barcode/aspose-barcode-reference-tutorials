@@ -37,10 +37,6 @@ title: Создание штрих‑кода Databar Stacked в C# – пош�
 url: /ru/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание датабар-стекового штрихкода в C# – пошаговое руководство
 
 Если вам нужно **создать датабар-стековый штрихкод** в C#, это руководство покажет, как сделать это с помощью библиотеки Aspose.BarCode. Вы научитесь задавать X‑размер, менять соотношение сторон штрихкода и сохранять результат в виде PNG‑файлов — всё за несколько лаконичных шагов.
@@ -185,8 +181,3 @@ X‑размер определяет ширину самого маленько
 
 - [Регулировка высоты одноразмерного Databar штрихкода](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Генерация изображения штрихкода – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

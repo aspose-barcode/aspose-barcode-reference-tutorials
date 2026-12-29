@@ -50,10 +50,6 @@ title: Python में Aspose लाइसेंस कैसे सेट क�
 url: /hi/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose लाइसेंस कैसे सेट करें – io के साथ लाइसेंस लोड करने का उदाहरण
 
 यदि आपको Python में Aspose.BarCode लाइब्रेरी के लिए **how to set Aspose license** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान देता है। आप देखेंगे कि लाइसेंस फ़ाइल एम्बेडेड, डाउनलोडेड, या किसी स्ट्रीम के रूप में प्रदान की गई होने पर **load license with io** कैसे किया जाता है।
@@ -210,8 +206,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 - [Aspose बारकोड लाइसेंसिंग ट्यूटोरियल – Python में लाइसेंस सेट अप और सत्यापित करें](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Python.NET के लिए Aspose.BarCode में लाइसेंस कैसे लागू करें](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [Python में Aspose.BarCode के साथ बारकोड कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

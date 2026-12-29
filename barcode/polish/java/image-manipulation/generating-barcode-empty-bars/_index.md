@@ -15,10 +15,6 @@ url: /pl/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy Code128 z pustymi paskami w Javie
 
 ## Wprowadzenie
@@ -145,10 +141,3 @@ A: Tak – utwórz nową instancję `BarcodeGenerator` wewnątrz pętli lub pono
 **Ostatnia aktualizacja:** 2026-04-12  
 **Testowano z:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

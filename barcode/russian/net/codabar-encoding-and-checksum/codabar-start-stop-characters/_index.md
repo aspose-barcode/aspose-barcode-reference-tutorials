@@ -57,10 +57,6 @@ url: /ru/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода Codabar с символами начала/конца в Aspose.BarCode для .NET
 
 ## Введение
@@ -207,12 +203,3 @@ A: Присоединяйтесь к сообществу на [форуме п�
 - [Codabar: символы начала/конца и контрольная сумма](/barcode/net/codabar-encoding-and-checksum/)
 - [Как добавить контрольную сумму к штрих‑кодам Codabar с помощью Aspose.BarCode для .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

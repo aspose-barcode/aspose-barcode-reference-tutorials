@@ -65,10 +65,6 @@ url: /vi/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch java – Tạo mã vạch Australia Post trong Java
 
 ## Giới thiệu
@@ -193,11 +189,3 @@ Bạn đã nắm vững **cách tạo mã vạch java** bằng Aspose.BarCode, c
 - [Cách tạo mã vạch Java – Hướng dẫn cấu hình đầy đủ](/barcode/java/barcode-configuration/)
 - [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Hogyan állítsuk be a licencet az Aspose.BarCode Pythonhoz – Teljes ú
 url: /hu/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a licencet az Aspose.BarCode számára Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be a licencet** az Aspose.BarCode esetén, amikor Python .NET‑ben programozol? Nem vagy egyedül – sok fejlesztő akadályba ütközik, amint megpróbálja futtatni az első vonalkód-generáló szkriptjét, mert a könyvtár érvényes licenc nélkül nem működik.  
@@ -224,8 +220,6 @@ Ez a megközelítés praktikus Docker konténerekhez vagy CI csővezetékekhez, 
 
 Mindent összevonva, itt egy egyetlen szkript, amelyet azonnal futtathatsz. Telepíti a csomagot (ha szükséges), alkalmazza a licencet, ellenőrzi, majd végül egyszerű QR-kód képet hoz létre.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -233,8 +227,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
 - [Vonalkód generálás Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Vonalkód létrehozása Aspose-szal – X és Y méretek beállítása Java-ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

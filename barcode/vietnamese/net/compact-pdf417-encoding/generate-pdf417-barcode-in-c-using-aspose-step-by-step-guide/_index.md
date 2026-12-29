@@ -34,10 +34,6 @@ title: Tạo mã vạch PDF417 trong C# bằng Aspose – hướng dẫn từng 
 url: /vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch PDF417 trong C# bằng Aspose – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, sẵn sàng chạy, tạo các mã vạch PDF417 cơ bản, gọn, Micro, GS1‑Micro và Macro bằng Aspose.BarCode cho .NET.
@@ -302,8 +298,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cách tạo mã vạch PDF417 – Hướng dẫn lập trình đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Cách tạo mã vạch PDF417 trong C# – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

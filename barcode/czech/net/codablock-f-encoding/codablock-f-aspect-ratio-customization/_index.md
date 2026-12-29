@@ -59,10 +59,6 @@ url: /cs/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení poměru stran Codablock F pomocí Aspose.BarCode pro .NET
 
 ## Úvod
@@ -179,10 +175,3 @@ A: Oficiální dokumentace Aspose.BarCode poskytuje rozsáhlé ukázky kódu pro
 - [Jak přizpůsobit čárový kód – kódování Codablock F pomocí Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Přizpůsobení poměru stran DotCode pomocí Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

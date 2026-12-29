@@ -51,10 +51,6 @@ title: Hogyan készítsünk vonalkód képet C#-ban az Aspose.BarCode használat
 url: /hu/python-java/general/how-to-create-barcode-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkód képet C#-ban az Aspose.BarCode segítségével
 
 Ha gyorsan **create barcode image c#**-t kell készítened, ez az útmutató egy teljes, futtatható példán keresztül vezet végig. Akár szállítási címkenyomtató rendszert, akár készletleolvasót építesz, az alábbi lépések pontosan megmutatják, hogyan konfigurálj DataBar Stacked Omnidirectional vonalkódot, állítsd be a vizuális paramétereket, és mentsd el az eredményt PNG fájlként.
@@ -206,17 +202,10 @@ Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz – legyen szó egyetle
 
 ---
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozhatunk létre vonalkód képet az Aspose.Barcode segítségével C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Hogyan hozhatunk létre postai vonalkód képet C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

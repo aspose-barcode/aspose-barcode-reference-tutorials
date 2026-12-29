@@ -7,10 +7,6 @@ weight: 11
 url: /el/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και ρύθμιση μεγέθους για ολόκληρη εικόνα με γραμμωτό κώδικα σε Java
 
 ## Εισαγωγή
@@ -118,9 +114,3 @@ ImageIO.write(img, "png", outputfile);
 ### Ε5: Υπάρχει επιλογή για προσωρινή άδεια;
 
  A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

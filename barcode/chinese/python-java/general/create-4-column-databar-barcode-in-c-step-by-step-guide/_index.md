@@ -49,10 +49,6 @@ title: 在 C# 中创建 4 列 DataBar 条码 – 步骤指南
 url: /zh/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 4 列 DataBar 条形码 – 步骤指南
 
 如果您需要在 C# 中 **创建 4 列 DataBar 条形码**，本教程将精准演示。我们将逐步讲解生成 DataBar Expanded Stacked 条形码、配置四列以及将结果保存为 PNG 图像的过程。
@@ -233,8 +229,3 @@ class FullExample
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

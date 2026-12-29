@@ -34,10 +34,6 @@ title: C#'ta PDF417 barkod nasıl oluşturulur ve boyutu nasıl ayarlanır
 url: /tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 barkod nasıl oluşturulur ve boyutu nasıl ayarlanır
 
 Eğer C#’ta **PDF417 barkod oluşturmanız** gerekiyorsa, bu kılavuz barkodu nasıl üreteceğinizi, boyutlarını nasıl kontrol edeceğinizi ve sonucu bir görüntü dosyası olarak nasıl kaydedeceğinizi gösterir. Biletleme sistemi, lojistik etiketi ya da güvenli kimlik gibi bir uygulama geliştiriyor olun, PDF417 formatını ustalıkla kullanmak büyük miktarda veriyi kompakt bir görsel biçimde kodlamanızı sağlar.
@@ -228,7 +224,6 @@ Program çalıştırıldığında `Barcodes` klasörü içinde üç PNG dosyası
 
 Herhangi bir görüntü görüntüleyicide bir resmi açın; yığılmış barkodun ayırt edilebilir yapısını göreceksiniz.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -236,8 +231,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Utwórz kod kreskowy RM4SCC w C# – Pełny przewodnik ustawiania wysoko�
 url: /pl/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy RM4SCC w C# – Pełny przewodnik ustawiania wysokości
 
 Czy kiedykolwiek potrzebowałeś **utworzyć kod kreskowy RM4SCC** w aplikacji .NET, ale nie byłeś pewien, jak kontrolować jego rozmiar? Nie jesteś sam. Niezależnie od tego, czy tworzysz system pocztowy, czy pulpit logistyczny, uzyskanie właściwej wysokości kodu kreskowego może być różnicą między udanym skanowaniem a niepowodzeniem.
@@ -250,8 +246,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować kod kreskowy Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak utworzyć strefę ciszy (quiet zone) kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

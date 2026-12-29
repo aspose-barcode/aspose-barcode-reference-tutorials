@@ -34,10 +34,6 @@ title: Utwórz plik PNG kodu kreskowego w C# – Przewodnik krok po kroku
 url: /pl/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie plików PNG z kodami kreskowymi w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **create barcode PNG** pliki z C# bez wyrzucania włosów? Nie jesteś jedyny. Niezależnie od tego, czy potrzebujesz GS1‑Micro‑PDF417 na etykietę wysyłkową, czy prostego kodu QR na ulotkę marketingową, opanowanie **c# barcode generator** sprawia, że cały proces jest dziecinnie prosty.
@@ -229,8 +225,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

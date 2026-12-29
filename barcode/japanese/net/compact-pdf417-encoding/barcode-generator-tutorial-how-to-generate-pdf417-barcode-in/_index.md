@@ -32,10 +32,6 @@ title: バーコードジェネレーター チュートリアル：C#でPDF417�
 url: /ja/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレーター チュートリアル – C#でPDF417バーコードを生成
 
 ギリシャ文字の文字列をスキャン可能なPDF417バーコードに変換する方法を考えたことがありますか？この **barcode generator tutorial** では、ライブラリのインストールから画像をディスクに保存するまで、必要なすべての手順を解説します。最後まで実行すれば、適切なECIエンコーディングを使用して **generates PDF417 barcode** を行う完全なC#プログラムが手に入ります。
@@ -199,8 +195,3 @@ namespace Pdf417Generator
 - [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [バーコードジェネレーター .net を使用した Aztec バイトエンコーディング](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

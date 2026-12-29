@@ -36,10 +36,6 @@ title: Hogyan használjuk az Aspose vonalkódgenerálást a vonalkód méreténe
 url: /hu/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose vonalkódgenerálást a vonalkód méretének testreszabásához C#-ban
 
 Ha Aspose vonalkódgenerálást kell végrehajtanod, és pontosan szabályozni szeretnéd a kimenet méretét, ez az útmutató bemutatja a teljes folyamatot. Megmutatjuk, hogyan állíthatod be a modul szélességét, módosíthatod a vonal magasságát, és mentheted az eredményt PNG képként – mindezt néhány tömör lépésben.
@@ -170,8 +166,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan testreszabjuk a vonalkód dimenziókat Java-ban az Aspose segítségével](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hogyan állítsunk be egyedi vonalkód méretet Java-ban az Aspose.BarCode használatával](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Vonalkód margók beállítása Java-ban – A vonalkód kép távolságának módosítása az Aspose segítségével](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

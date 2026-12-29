@@ -36,10 +36,6 @@ title: Создание PNG‑штрихкода в Python — Полное ру
 url: /ru/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create barcode PNG в Python – Полное руководство
 
 Когда‑нибудь вам нужно было **create barcode PNG**, но вы не знали, какую библиотеку или настройки использовать? Вы не одиноки. Во многих системах учёта или касс первый шаг — превратить сырые данные в чёткое PNG‑изображение, которое любят сканеры.  
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [Как создать штрих‑код code128 в Java и задать высоту полосы](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Как сгенерировать штрих‑код в Java: создать точное изображение штрих‑кода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ko/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 세그먼트가 포함된 바코드 구성
 
 오늘날 빠르게 변화하는 디지털 세계에서 **how to generate segmented barcode java**를 효율적으로 구현하는 것은 Java 개발자들에게 흔한 질문입니다. Aspose.BarCode for Java는 이 작업을 간단하게 만들어 주며, 몇 줄의 코드만으로 세그먼트된 데이터를 포함한 정교한 바코드를 생성할 수 있습니다. 이 튜토리얼은 환경 설정부터 최종 이미지 저장까지 전체 과정을 단계별로 안내하므로, 어떤 Java 애플리케이션에도 자신 있게 바코드 기능을 추가할 수 있습니다.
@@ -186,15 +182,8 @@ A: 예, [free trial](https://releases.aspose.com/)에 접근하여 Aspose.BarCod
 **테스트 환경:** Aspose.BarCode Java 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 바코드 생성 방법 – 전체 구성 가이드](/barcode/java/barcode-configuration/)
 - [Java 바코드 생성: Aspose.BarCode로 스트림에 저장](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java 바코드 라이브러리 – Aspose를 사용해 PDF에 바코드 추가](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

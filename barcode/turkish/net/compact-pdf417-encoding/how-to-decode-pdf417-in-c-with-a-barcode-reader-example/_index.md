@@ -32,10 +32,6 @@ title: C# ile bir barkod okuyucu örneği kullanarak PDF417 nasıl çözümlenir
 url: /tr/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF417'yi bir barkod okuyucu örneği kullanarak nasıl çözeriz
 
 Eğer C# içinde PDF417'yi çözmeniz gerekiyorsa, bu rehber size bir görüntü dosyasından PDF417'yi nasıl çözeceğinizi adım adım gösterir. Görüntüden barkodları okuma, genişletilmiş Macro PDF417 alanlarına erişme ve çözümü herhangi bir .NET projesine entegre etme konularını öğreneceksiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile PDF417 Okuma – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [C# ile Aspose kullanarak PDF417 Barkod Görüntüsü Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Görüntüden barkod okuma – C# barkod okuyucu örneği](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

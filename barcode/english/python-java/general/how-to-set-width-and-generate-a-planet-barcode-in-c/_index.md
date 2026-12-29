@@ -32,10 +32,6 @@ title: How to set width and generate a Planet barcode in C#
 url: /python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set width and generate a Planet barcode in C#
 
 If you need to **how to set width** for a Planet barcode, this guide shows the complete process. You’ll also see **how to make empty** bars, **how to fill bars**, and the exact steps to **generate Planet barcode** with Aspose.BarCode for .NET.
@@ -175,17 +171,10 @@ You now know **how to set width**, **how to make empty**, **how to fill bars**, 
 
 Next, explore related topics such as **how to add QR codes to the same label**, **customizing barcode colors**, or **embedding the barcode into a PDF document**. Each of these builds on the same fundamentals covered here. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

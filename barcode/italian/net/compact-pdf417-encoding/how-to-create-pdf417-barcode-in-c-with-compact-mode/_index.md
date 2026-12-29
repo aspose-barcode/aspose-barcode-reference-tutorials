@@ -33,10 +33,6 @@ title: Come creare un codice a barre PDF417 in C# con modalità compatta
 url: /it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre PDF417 in C# con modalità compatta
 
 Se hai bisogno di **creare un codice a barre PDF417** in un'applicazione .NET, questa guida ti mostra esattamente come farlo. Vedrai come **abilitare la modalità compatta**, impostare il numero di colonne e salvare il risultato come immagine PNG usando la libreria BarcodeGenerator per C#.
@@ -189,8 +185,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea codice a barre PDF417 in C# – Guida completa passo‑per‑passo](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Come impostare il livello di errore nel codice a barre PDF417 – Guida completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

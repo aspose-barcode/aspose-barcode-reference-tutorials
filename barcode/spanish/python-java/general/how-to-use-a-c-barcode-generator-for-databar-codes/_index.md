@@ -55,10 +55,6 @@ title: Cómo usar un generador de códigos de barras C# para códigos DataBar
 url: /es/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar un generador de códigos de barras C# para códigos DataBar
 
 Si necesitas un **c# barcode generator** que pueda producir símbolos DataBar apilados Omni‑Directional, esta guía te brinda una solución completa y lista para ejecutar. Verás cómo generar imágenes de códigos de barras, controlar la dimensión X y cambiar la relación de aspecto sin salir del IDE.
@@ -264,7 +260,6 @@ Si deseas explorar más, prueba:
 
 Experimenta con diferentes valores de `AspectRatio`, tamaños de dimensión X y formatos de salida para coincidir exactamente con lo que necesitas
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -272,8 +267,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo generar códigos de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cómo ajustar el tamaño del código de barras – Relación de aspecto Codablock F con Aspose.BarCode para .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Cómo generar y ajustar la altura del código de barras One-Dimensional Databar usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

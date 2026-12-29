@@ -65,10 +65,6 @@ title: 在 C# 中创建 PDF417 条码 – 条码生成器指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF417 条形码 – 条形码生成器指南
 
 是否曾经需要在 C# 应用程序中**创建 PDF417 条形码**却不知从何入手？你并不孤单——许多开发者在首次接触二维条形码时都会遇到同样的难题。好消息是？使用内置的**C# PDF417 条形码生成器**，只需几行代码即可生成功能完整的条形码。
@@ -255,8 +251,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

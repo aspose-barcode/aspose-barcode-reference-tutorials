@@ -33,10 +33,6 @@ title: 使用 C# 建立 Planet Barcode – 一步一步教學
 url: /zh-hant/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Planet 條碼 – 步驟指南
 
 是否曾需要 **建立 Planet 條碼**，卻不知從何入手？在本教學中，你將會看到如何使用 Aspose.Barcode 函式庫 **產生 Planet 條碼**，並提供預設與自訂高度兩種選項。
@@ -207,8 +203,3 @@ static void VerifyBarcodes()
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [如何使用 Aspose.BarCode 建立條碼 – Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

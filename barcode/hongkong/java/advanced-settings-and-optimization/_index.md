@@ -50,10 +50,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用自訂尺寸提升條碼可讀性
 
 ## 介紹
@@ -239,10 +235,3 @@ A: 完全支援。使用 `BarCodeImageFormat.Png` 並透過 `setBackgroundColor(
 - [Setting Image Resolution Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Setting Size Unit Barcode Image](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Configuring Custom Size Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด 1 มิติ – การจัดการข้อยกเว้นด้วย Aspose.BarCode สำหรับ .NET
 
 บาร์โค้ดเป็นแรงงานเงียบของอุตสาหกรรมค้าปลีก โลจิสติกส์ และหลายอุตสาหกรรมอื่น ๆ เมื่อคุณ **สร้างภาพบาร์โค้ด 1 มิติ** จากแอปพลิเคชัน .NET คุณต้องการให้กระบวนการทำงานอย่างเชื่อถือได้ โดยเฉพาะเมื่อผู้ใช้ป้อนข้อมูลที่ไม่คาดคิด บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนต่อขั้นตอนว่าใช้ Aspose.BarCode สำหรับ .NET เพื่อสร้างภาพบาร์โค้ด 1 มิติพร้อมการจัดการข้อผิดพลาดอย่างราบรื่น—เพื่อให้แอปของคุณคงความเสถียรในโครงการ Visual Studio
@@ -134,10 +130,3 @@ Aspose.BarCode สำหรับ .NET เป็นไลบรารีที�
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

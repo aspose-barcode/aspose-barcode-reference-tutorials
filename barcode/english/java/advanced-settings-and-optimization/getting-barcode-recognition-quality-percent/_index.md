@@ -49,10 +49,6 @@ url: /java/advanced-settings-and-optimization/getting-barcode-recognition-qualit
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve barcode quality percentage using Aspose.Barcode Java
 
 ## Introduction
@@ -176,18 +172,11 @@ By leveraging **Aspose.Barcode Java**, you can effortlessly retrieve the **barco
 **Tested With:** Aspose.Barcode Java 24.11  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Detect Barcode Orientation in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [How to read 1D barcodes in Java using Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-
-
-
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -214,10 +203,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

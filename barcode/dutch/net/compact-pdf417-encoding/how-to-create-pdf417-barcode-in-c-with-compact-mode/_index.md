@@ -33,10 +33,6 @@ title: Hoe maak je een PDF417‑barcode in C# met compacte modus
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417 barcode te maken in C# met compacte modus
 
 Als je een **PDF417 barcode wilt maken** in een .NET‑applicatie, laat deze gids je precies zien hoe je dat doet. Je ziet hoe je **compacte modus inschakelt**, het aantal kolommen instelt, en het resultaat opslaat als een PNG‑afbeelding met behulp van de BarcodeGenerator C#‑bibliotheek.
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak PDF417 Barcode in C# – Complete Stapsgewijze Gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Hoe foutniveau in PDF417 Barcode in te stellen – Complete Gids](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Hoe Barcode op te slaan in C# – PDF417 Barcodes genereren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

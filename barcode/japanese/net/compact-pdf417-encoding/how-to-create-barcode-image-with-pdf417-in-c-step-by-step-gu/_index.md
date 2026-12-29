@@ -52,10 +52,6 @@ title: C#でPDF417を使用してバーコード画像を作成する方法 – 
 url: /ja/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコード画像を作成する方法 – ステップバイステップガイド
 
 .NET アプリケーションで **バーコード画像を作成** する必要がある場合、このガイドではカスタムレイアウトで **PDF417 バーコードを生成** し、PNG ファイルとして保存する方法を正確に示します。完全な実行可能コードを確認し、各設定が重要な理由を理解し、一般的な落とし穴を学ぶことで、バーコードが本番環境で確実に機能するようになります。
@@ -237,8 +233,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [C# でマイクロ PDF417 バーコードを作成し PNG を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

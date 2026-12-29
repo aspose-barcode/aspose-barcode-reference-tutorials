@@ -34,10 +34,6 @@ title: كيفية إنشاء صورة باركود في C# باستخدام مو
 url: /ar/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود في C# باستخدام مولد الباركود
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** برمجياً، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ في C#. باستخدام مولد الباركود يمكنك التحكم في **حجم بكسل الباركود**، **ضبط ارتفاع الباركود**، وتعريف **أبعاد باركود مخصصة** دون مغادرة بيئة التطوير المتكاملة.
@@ -206,8 +202,3 @@ class Program
 - [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [إنشاء صورة باركود C# مع مثال مولد الباركود](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

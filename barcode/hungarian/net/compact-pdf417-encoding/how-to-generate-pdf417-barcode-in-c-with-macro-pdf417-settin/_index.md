@@ -36,10 +36,6 @@ title: Hogyan generáljunk PDF417 vonalkódot C#‑ban Macro‑PDF417 beállít�
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#-ban Macro‑PDF417 beállításokkal
 
 Ha **hogyan generáljunk PDF417 vonalkódot** egy dokumentumfolyamhoz, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan konfiguráljuk a Macro‑PDF417 paramétereket, állítsuk be a vonalkód méreteit, és exportáljuk az eredményt PNG képként – mindezt egyetlen, futtatható C# programban.
@@ -207,8 +203,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

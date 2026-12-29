@@ -54,10 +54,6 @@ title: วิธีสร้างบาร์โค้ดด้วย Python �
 url: /th/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดด้วย Python, ตั้งค่าคอลัมน์และแถว
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** ในแอปพลิเคชัน Python คู่มือนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เห็นวิธีตั้งค่าคอลัมน์, วิธีตั้งค่าแถว, และวิธีส่งออกผลลัพธ์เป็นไฟล์ PNG โดยใช้ไลบรารีสร้างบาร์โค้ดที่เป็นที่นิยม
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [วิธีสร้างภาพบาร์โค้ดใน Python ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [วิธีบันทึก PNG จากตัวอย่างตัวสร้างบาร์โค้ดใน Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

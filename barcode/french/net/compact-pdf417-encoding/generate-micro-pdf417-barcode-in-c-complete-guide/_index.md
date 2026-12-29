@@ -69,10 +69,6 @@ title: Générer un code‑barres Micro PDF417 en C# – Guide complet
 url: /fr/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code‑barres Micro PDF417 en C# – Guide complet
 
 Vous êtes‑vous déjà demandé comment **générer un code‑barres micro pdf417** directement depuis votre application C# ? Vous n'êtes pas le seul. Que vous étiquetiez des stocks, encodiez des URL courtes ou construisiez une solution de numérisation personnalisée, maîtriser ce petit mais puissant code 2‑D peut vous éviter bien des tracas.
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Générer un code‑barres DataMatrix – Guide Pro avec Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

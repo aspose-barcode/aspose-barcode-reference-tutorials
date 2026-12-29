@@ -36,10 +36,6 @@ title: Crear código de barras PNG en Python – Guía completa
 url: /es/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear barcode PNG en Python – Guía completa
 
 ¿Alguna vez necesitaste **create barcode PNG** pero no estabas seguro de qué biblioteca o configuración usar? No estás solo. En muchos sistemas de inventario o de pago, el primer paso es convertir datos sin procesar en una imagen PNG nítida que a los escáneres les encanta.  
@@ -195,8 +191,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

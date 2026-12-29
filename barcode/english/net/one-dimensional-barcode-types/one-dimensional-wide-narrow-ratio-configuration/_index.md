@@ -8,10 +8,6 @@ date: 2026-03-02
 url: /net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One-Dimensional Wide-Narrow Ratio Configuration
 
 Are you looking to **how to generate barcode** effortlessly in your .NET applications? Aspose.BarCode for .NET makes barcode generation visual studio projects simple and powerful. In this tutorial we’ll walk through creating one‑dimensional barcodes with a custom wide‑narrow ratio, explain why the ratio matters, and show you how to tweak it for different scanning environments.
@@ -145,10 +141,3 @@ A: Yes, the `WideNarrowRatio` property applies to all 1D symbologies that suppor
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: إنشاء باركود بريدي في C# – مثال كامل للمو
 url: /ar/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود بريدي في C# – مثال كامل للمولد
 
 هل تساءلت يومًا كيف **create postal barcode** في مشروع .NET دون البحث في وثائق لا تنتهي؟ لست وحدك. سواء كنت تبني نظام ملصقات بريدية أو تقوم بأتمتة الطباعة الجماعية، فإن توليد صورة باركود PNG نظيفة هو مهارة أساسية. في هذا الدرس سنستعرض **barcode generator example** كامل يوضح بالضبط كيف **export barcode image** بصيغة **barcode PNG format**.
@@ -270,8 +266,3 @@ class Program
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [كيفية إنشاء نص موسع لرمز dotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [كيفية إنشاء باركود Aztec مع تصحيح الأخطاء في .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: สร้างบาร์โค้ด PDF417 ด้วย Aspose – �
 url: /th/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **สร้างบาร์โค้ด PDF417** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับเมตาดาต้าแบบแมโครได้โดยไม่ยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะแสดงให้คุณ **วิธีสร้างบาร์โค้ด PDF417** ด้วยการใช้ไลบรารี Aspose.BarCode ตั้งค่าฟิลด์แมโครทั้งหมด และบันทึกผลลัพธ์เป็น PNG—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -223,8 +219,3 @@ Aspose จะทำการแยกข้อมูลเป็นหลาย�
 - [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode (สเปน)](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีใช้ Aspose.BarCode สร้างบาร์โค้ด PDF417 แบบกะทัดรัด](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

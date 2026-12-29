@@ -31,10 +31,6 @@ title: 如何在 C# 中建立微型 PDF417 條碼並轉換為 PNG
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立微型 PDF417 條碼並轉換為 PNG
 
 如果您需要在 .NET 應用程式中 **建立微型 PDF417 條碼**，本教學將完整說明步驟。您將看到一個完整、可執行的範例，產生標準 Micro PDF417 條碼與符合 GS1 標準的版本，然後 **將條碼轉換為 PNG**，以供列印或網頁顯示等下游使用。
@@ -186,8 +182,3 @@ Barcode generation complete.
 - [如何在 C# 中建立微型 pdf417 條碼並儲存為 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [在 C# 中建立條碼 PNG – 完整的 GS1 Micro PDF417 指南](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [在 C# 中產生 Micro PDF417 條碼 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

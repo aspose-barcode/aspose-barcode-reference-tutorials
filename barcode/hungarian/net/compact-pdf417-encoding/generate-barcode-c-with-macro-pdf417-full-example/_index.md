@@ -47,10 +47,6 @@ title: Vonalkód generálása C#-ban Macro PDF417-vel – teljes példa
 url: /hu/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Macro PDF417 vonalkód generálása C#‑ban – teljes példa
 
 Ha **generate barcode C#**-ra van szükséged egy Macro PDF417 formátumhoz, ez az útmutató egy kész‑a‑futtatáshoz megoldást mutat be. Megmutatja, hogyan **how to generate pdf417**, beágyaz egy egyedi szöveget, és **generate barcode image file** egyetlen, önálló programban.
@@ -243,8 +239,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Vonalkód kép generálása – Code 93 az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databarhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

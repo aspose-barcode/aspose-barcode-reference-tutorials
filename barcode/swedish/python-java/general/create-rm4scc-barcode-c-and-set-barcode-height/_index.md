@@ -31,10 +31,6 @@ title: Skapa RM4SCC‑streckkod i C# och ange streckkodshöjd
 url: /sv/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa RM4SCC streckkod C# och ange streckkodshöjd
 
 Skapa RM4SCC streckkod C# snabbt med Aspose.BarCode-biblioteket. Denna handledning visar **hur man anger streckkodshöjd** och anpassar andra visuella egenskaper så att streckkoden passar exakt i din layout.
@@ -143,8 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Kopiera följande kod till `Program.cs`. Bygg och kör projektet; tre PNG‑filer kommer att dyka upp i mappen `GeneratedBarcodes`.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -152,8 +146,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar code128 streckkod Java och anger stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Hur man skapar tyst zon för streckkod .NET för Code 16K med Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man skapar Aztec‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

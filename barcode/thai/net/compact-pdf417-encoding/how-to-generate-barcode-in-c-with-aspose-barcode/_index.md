@@ -30,10 +30,6 @@ title: วิธีสร้างบาร์โค้ดใน C# ด้วย
 url: /th/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการทราบ **วิธีสร้างบาร์โค้ด** ในโครงการ .NET นี้ บทแนะนำจะพาคุณผ่านกระบวนการทั้งหมดโดยใช้ไลบรารี Aspose.BarCode คุณจะได้เรียนรู้วิธี **ตั้งขนาดบาร์โค้ด** เพื่อให้ภาพพอดีกับ UI หรือความต้องการการพิมพ์ของคุณ
@@ -157,8 +153,3 @@ namespace BarcodeDemo
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [วิธีสร้างบาร์โค้ดใน C# – คู่มือ Aspose.BarCode เต็มรูปแบบ](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

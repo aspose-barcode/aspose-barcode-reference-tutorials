@@ -64,10 +64,6 @@ title: Πώς να χρησιμοποιήσετε τη γεννήτρια barcod
 url: /el/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το barcode generator C# για σειρές και στήλες
 
 Αν χρειάζεστε ένα **barcode generator C#** που σας επιτρέπει να ελέγχετε τη οπτική διάταξη ενός Databar Expanded Stacked barcode, αυτό το tutorial σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα μάθετε **πώς να ορίζετε σειρές** και **πώς να ορίζετε στήλες** ώστε η παραγόμενη εικόνα να ταιριάζει ακριβώς με το σχεδιασμό που απαιτείτε.
@@ -241,8 +237,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Οδηγός Databar Expanded Stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Σειρών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

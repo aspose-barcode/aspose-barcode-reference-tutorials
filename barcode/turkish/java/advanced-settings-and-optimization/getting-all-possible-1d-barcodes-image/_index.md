@@ -52,10 +52,6 @@ url: /tr/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.BarCode ile barkodları hızlıca nasıl çözeriz
 
 ## Giriş
@@ -175,10 +171,3 @@ Artık **Java'da Aspose.BarCode kullanarak barkodları nasıl çözeceğinizi** 
 - [Java'da Barkod Okuma: Daha Hızlı Görüntü İşleme için Yüksek Performanslı Barkod Okuyucu](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Görüntüden Barkod Okuma – Aspose.BarCode ile Java'da Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Alma](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

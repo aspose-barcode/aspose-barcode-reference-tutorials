@@ -58,10 +58,6 @@ title: วิธีสร้างบาร์โค้ด rm4scc และค�
 url: /th/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง rm4scc barcode และควบคุมความสูงใน C#
 
 หากคุณต้องการ **create rm4scc barcode** สำหรับระบบส่งจดหมาย คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องสร้างบาร์โค้ดไปรษณีย์อย่างไรและตั้งค่าความสูงของบาร์ให้แม่นยำ คุณจะได้เห็นทั้งวิธีเริ่มต้น (auto‑sized) และเทคนิคการกำหนดความสูงอย่างชัดเจน เพื่อให้คุณเลือกวิธีที่ตรงกับความต้องการการออกแบบของคุณ
@@ -250,8 +246,3 @@ namespace PostalBarcodeDemo
 - [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [วิธีสร้างบาร์โค้ด Planet PNG ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [วิธีตั้งความกว้างและสร้างบาร์โค้ด Planet ใน C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

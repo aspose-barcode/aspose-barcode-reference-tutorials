@@ -30,10 +30,6 @@ title: كيفية حفظ الباركود كصورة باستخدام Aspose.Bar
 url: /ar/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود كصورة باستخدام Aspose.BarCode لـ .NET
 
 إذا كنت بحاجة إلى معرفة **كيفية حفظ الباركود** الذي تم إنشاؤه بواسطة Aspose.BarCode، فإن هذا الدليل يوفر حلاً جاهزًا للتنفيذ. ستتعرف على **كيفية إنشاء باركود باستخدام Aspose**، وتكوين خيارات MacroPdf417، وكتابة النتيجة إلى ملف PNG في بضع أسطر فقط من C#.
@@ -221,8 +217,3 @@ class Program
 - [كيفية إنشاء باركود Code 128 وحفظ صورة الباركود باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [كيفية إنشاء باركود PDF417 وحفظه كـ PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 如何在 C# 中使用 BarCodeReader 读取图像中的条形码
 url: /zh/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 BarCodeReader 读取图像中的条形码
 
 如果您需要 **how to use BarCodeReader** 来快速扫描条形码，本指南将为您提供确切的步骤。无论您是在构建销售点系统还是自动化文档采集，您都将学习如何在 C# 项目中仅用几行代码读取图像中的条形码。
@@ -246,8 +242,3 @@ class Program
 - [c# 条形码读取器教程 – 使用 GroupDocs.Barcode 步骤式读取 Macro PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [如何在 C# 中使用条形码生成器生成 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Как создать PNG штрихкода в C# с помощью Aspo
 url: /ru/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG штрихкода в C# с использованием Aspose.Barcode
 
 Если вам нужно **создавать PNG штрихкода** из кода C#, это руководство покажет, как это сделать. Независимо от того, создаёте ли вы систему почтовых этикеток или приложение точка‑продажи, вы изучите полный **пример генератора штрихкода**, который генерирует штрихкод Planet, позволяет **настраивать размер штрихкода** и сохраняет результат в виде PNG‑изображения.
@@ -231,8 +227,3 @@ dotnet run
 - [Как создать PNG штрихкода в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [Как создать PNG штрихкода с пользовательским соотношением сторон в C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Как использовать генератор штрихкода C# для создания штрихкода Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

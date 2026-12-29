@@ -74,10 +74,6 @@ url: /ar/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الباركود إلى servlet في Java
 
 ## المقدمة
@@ -234,11 +230,3 @@ public class RenderBarcodeToServlet extends HttpServlet {
 - [كيفية توليد باركود Java وطباعة الباركود باستخدام Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [تقنيات عرض الباركود](/barcode/java/barcode-rendering-techniques/)
 - [إنشاء باركود Code128 وتعيين نص الكود باستخدام Aspose.BarCode for Java](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

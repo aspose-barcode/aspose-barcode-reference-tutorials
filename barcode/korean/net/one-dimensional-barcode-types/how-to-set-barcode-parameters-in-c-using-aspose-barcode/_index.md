@@ -31,10 +31,6 @@ title: Aspose.BarCode를 사용하여 C#에서 바코드 매개변수 설정 방
 url: /ko/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode를 사용하여 바코드 매개변수 설정 방법
 
 C# 프로젝트에서 **바코드 설정 방법**을 알아야 한다면, 이 가이드는 전체 과정을 보여줍니다. 바코드 생성, X‑dimension 설정, 열 개수 선택, PNG 파일로 저장까지 한 번에 실행 가능한 예제로 배울 수 있습니다.
@@ -190,17 +186,10 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 
 다양한 X‑dimension, 열 개수, 데이터 페이로드를 실험해 보세요. 바코드 생성은 강력한 도구이며, 기본 **바코드 설정 방법** 워크플로를 마스터하면 어떤 비즈니스 요구에도 손쉽게 확장할 수 있습니다. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

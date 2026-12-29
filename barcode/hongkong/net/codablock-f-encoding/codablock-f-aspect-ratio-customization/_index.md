@@ -56,10 +56,6 @@ url: /zh-hant/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 自訂 Codablock F 長寬比
 
 ## 介紹
@@ -176,10 +172,3 @@ gen.Save($"{path}CodablockFAspectRatio30.png", BarCodeImageFormat.Png);
 - [如何自訂條碼 - 使用 Aspose.BarCode 進行 Codablock F 編碼](/barcode/net/codablock-f-encoding/)
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [使用 Aspose.BarCode for .NET 自訂 DotCode 長寬比](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

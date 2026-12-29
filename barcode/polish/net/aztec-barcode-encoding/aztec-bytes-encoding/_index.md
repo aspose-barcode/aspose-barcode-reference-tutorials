@@ -60,10 +60,6 @@ url: /pl/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zakodować bajty Aztec przy użyciu generatora kodów kreskowych .NET
 
 W tym obszernej tutorialu nauczysz się **jak zakodować Aztec** kody przy użyciu **generatora kodów kreskowych .NET** dostarczanego przez Aspose.BarCode. Omówimy wszystko, od instalacji biblioteki i importowania przestrzeni nazw, po konwersję tablicy bajtów na ciąg znaków w C#, generowanie dwuwymiarowego kodu Aztec, zapisywanie obrazu oraz ostateczne odczytanie kodu Aztec w celu weryfikacji wyniku. Po zakończeniu będziesz mógł osadzić dowolny ładunek binarny — pliki, hashe lub zaszyfrowane dane — bezpośrednio w symbolu Aztec.
@@ -197,11 +193,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Kodowanie tekstu kodu Aztec przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak utworzyć kod Aztec z korekcją błędów w .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

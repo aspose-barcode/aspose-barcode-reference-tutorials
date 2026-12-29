@@ -55,10 +55,6 @@ title: 如何在 Python 中为条形码设置 Aspose 许可证
 url: /zh/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中设置 Aspose 许可证（用于条形码）
 
 如果你想了解 **如何在 Python 项目中设置 Aspose 许可证**，这里正是你需要的地方。本教程会逐步演示如何从文件或流中加载 Aspose.BarCode 许可证，使库在没有评估限制的情况下正常工作。阅读完本指南后，你就能自信地生成条形码，无论是本地运行代码还是在 Web 服务中运行。
@@ -225,8 +221,3 @@ Barcode generated successfully – license is active.
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Omnidirekcionális vonalkód kép létrehozása Aspose-szal – Teljes ú
 url: /hu/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omnidirekcionális vonalkód kép létrehozása Aspose-szal – Teljes útmutató
 
 Valaha szükséged volt **omnidirekcionális vonalkód kép** létrehozására, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok logisztikai és kiskereskedelmi projektben a DataBar Stacked Omnidirectional formátum a titkos összetevő a kompakt, nagy sűrűségű kódoláshoz.  
@@ -288,8 +284,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan hozzunk létre vonalkódot Aspose Java‑val – Képminőség beállítása](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

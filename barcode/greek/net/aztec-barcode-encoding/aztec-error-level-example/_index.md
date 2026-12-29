@@ -37,10 +37,6 @@ url: /el/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κωδικό Aztec .net με διόρθωση σφαλμάτων
 
 Σε αυτό το βήμα‑βήμα tutorial, θα μάθετε πώς να **δημιουργήσετε κωδικούς Aztec .net** εικόνες που περιλαμβάνουν διαφορετικά επίπεδα διόρθωσης σφαλμάτων χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode για .NET. Είτε χρειάζεστε έναν αξιόπιστο barcode για συσκευασία, εισιτήρια ή κινητή σάρωση, ο έλεγχος του επιπέδου σφάλματος σας βοηθά να ισορροπήσετε τη χωρητικότητα των δεδομένων και την ανθεκτικότητα σε ζημιές. Θα περάσουμε από κάθε επιλογή διαμόρφωσης, θα σας δείξουμε τον ακριβή κώδικα που χρειάζεστε και θα εξηγήσουμε γιατί κάθε ρύθμιση είναι σημαντική.
@@ -180,10 +176,3 @@ A: Ναι. Οι στιγμές `BarcodeGenerator` μπορούν να χρησι
 - [Κωδικοποίηση Κειμένου Aztec Code με Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Κατάκτηση του Aztec Symbol Mode με Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

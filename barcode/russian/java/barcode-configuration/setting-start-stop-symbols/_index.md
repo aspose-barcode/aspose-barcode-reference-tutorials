@@ -44,10 +44,6 @@ url: /ru/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Создание изображения штрихкода с символами начала/конца
 
 ## Введение
@@ -202,11 +198,3 @@ generator.save(dataDir + "startAndStopSymbols.png");
 - [Проверка контрольной суммы и создание штрихкода Codabar в Java с Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Создание штрихкода с Aspose — установка размеров X и Y в Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Как генерировать штрихкод java: создание точного изображения штрихкода](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

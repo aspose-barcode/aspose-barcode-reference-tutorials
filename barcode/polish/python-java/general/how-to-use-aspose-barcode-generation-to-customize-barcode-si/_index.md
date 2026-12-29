@@ -37,10 +37,6 @@ title: Jak używać generowania kodów kreskowych Aspose do dostosowywania rozmi
 url: /pl/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generowania kodów kreskowych Aspose do dostosowywania rozmiaru kodu w C#
 
 Jeśli musisz wykonać generowanie kodów kreskowych Aspose i kontrolować dokładny rozmiar wyniku, ten przewodnik pokaże Ci kompletny proces. Zobaczysz, jak ustawić szerokość modułu, zmienić wysokość kreski oraz zapisać rezultat jako obraz PNG — wszystko w kilku zwięzłych krokach.
@@ -173,8 +169,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

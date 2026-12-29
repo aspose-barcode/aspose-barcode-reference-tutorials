@@ -58,10 +58,6 @@ url: /pl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy codabar przy użyciu Aspose.Barcode – API generatora i czytnika
 
 W tym obszernej przewodniku dowiesz się, jak **tworzyć kod kreskowy codabar** przy użyciu Aspose.Barcode dla .NET i Java. Niezależnie od tego, czy tworzysz terminal punktu sprzedaży, system zarządzania biblioteką czy rozwiązanie do śledzenia logistycznego, samouczek przeprowadzi Cię przez generator, czytnik oraz kluczowe opcje dostosowywania, które są niezbędne do zapewnienia niezawodnych przepływów kodów kreskowych.
@@ -95,9 +91,8 @@ Aby wygenerować kod kreskowy Codabar, używasz klasy `BarcodeGenerator`, która
 > **Pro tip:** Gdy potrzebujesz parametrów **configure pdf417 barcode** (np. poziomu korekcji błędów lub liczby wierszy/kolumn), ta sama klasa `BarcodeGenerator` oferuje dedykowane właściwości w `Pdf417EncodeMode`.
 
 ## Samouczki Aspose.Barcode dla .NET
-{{% alert color="primary" %}}
-Rozpocznij podróż programistyczną, aby opanować Aspose.Barcode, ostateczny generator i API czytnika, dzięki naszym kompleksowym samouczkom. Niezależnie od tego, czy jesteś doświadczonym deweloperem, czy dopiero zaczynasz, nasz przewodnik przeprowadzi Cię przez proces instalacji, odsłoni zawiłości tworzenia kodów kreskowych i umożliwi łatwe dostosowywanie Twoich kodów. Poznaj techniki optymalizacji, aby zwiększyć wydajność, zapewniając płynne działanie aplikacji. Podnieś dziś swoje umiejętności programistyczne i odblokuj pełny potencjał Aspose.Barcode, czyniąc generowanie i skanowanie kodów sztuką opanowaną w mgnieniu oka.
-{{% /alert %}}
+> [!NOTE]
+> Rozpocznij podróż programistyczną, aby opanować Aspose.Barcode, ostateczny generator i API czytnika, dzięki naszym kompleksowym samouczkom. Niezależnie od tego, czy jesteś doświadczonym deweloperem, czy dopiero zaczynasz, nasz przewodnik przeprowadzi Cię przez proces instalacji, odsłoni zawiłości tworzenia kodów kreskowych i umożliwi łatwe dostosowywanie Twoich kodów. Poznaj techniki optymalizacji, aby zwiększyć wydajność, zapewniając płynne działanie aplikacji. Podnieś dziś swoje umiejętności programistyczne i odblokuj pełny potencjał Aspose.Barcode, czyniąc generowanie i skanowanie kodów sztuką opanowaną w mgnieniu oka.
 
 Oto linki do przydatnych zasobów:
  
@@ -116,9 +111,8 @@ Oto linki do przydatnych zasobów:
 - [Konfiguracja kodu kreskowego DotCode](./net/dotcode-barcode-configuration/)
 
 ## Samouczki Aspose.Barcode dla Java
-{{% alert color="primary" %}}
-Zanurz się w dynamiczny świat programowania w Javie dzięki kompleksowym samouczkom i przykładom Aspose.BarCode dla Java. Niezależnie od tego, czy jesteś doświadczonym deweloperem chcącym podnieść swoje umiejętności, czy nowicjuszem pragnącym odkrywać integrację kodów kreskowych, ta seria samouczków oferuje holistyczny przewodnik. Od podstawowych [Podstawy kodów kreskowych](./java/barcode-basics/) po zaawansowane tematy, takie jak [Zaawansowane ustawienia i optymalizacja](./java/advanced-settings-and-optimization/), każdy samouczek został opracowany, aby wyposażyć Cię w wiedzę niezbędną do płynnej integracji, dostosowywania i rozpoznawania kodów kreskowych w aplikacjach Java. Podnieś swoją podróż programistyczną i odblokuj ogromny potencjał Aspose.BarCode, opanowując sztukę manipulacji kodami kreskowymi dzięki krok po kroku wskazówkom i praktycznym przykładom.
-{{% /alert %}}
+> [!NOTE]
+> Zanurz się w dynamiczny świat programowania w Javie dzięki kompleksowym samouczkom i przykładom Aspose.BarCode dla Java. Niezależnie od tego, czy jesteś doświadczonym deweloperem chcącym podnieść swoje umiejętności, czy nowicjuszem pragnącym odkrywać integrację kodów kreskowych, ta seria samouczków oferuje holistyczny przewodnik. Od podstawowych [Podstawy kodów kreskowych](./java/barcode-basics/) po zaawansowane tematy, takie jak [Zaawansowane ustawienia i optymalizacja](./java/advanced-settings-and-optimization/), każdy samouczek został opracowany, aby wyposażyć Cię w wiedzę niezbędną do płynnej integracji, dostosowywania i rozpoznawania kodów kreskowych w aplikacjach Java. Podnieś swoją podróż programistyczną i odblokuj ogromny potencjał Aspose.BarCode, opanowując sztukę manipulacji kodami kreskowymi dzięki krok po kroku wskazówkom i praktycznym przykładom.
 
 Oto linki do przydatnych zasobów:
 
@@ -161,10 +155,3 @@ A: Zapomnienie o uwzględnieniu wymaganych symboli start/stop (A, B, C lub D) sp
 **Ostatnia aktualizacja:** 2026-09-18  
 **Testowano z:** Aspose.Barcode 24.11 for .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

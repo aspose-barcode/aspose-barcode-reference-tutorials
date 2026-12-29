@@ -34,10 +34,6 @@ title: Aspose Barcode Generator C# ile MacroPdf417 barkodu nasıl kullanılır
 url: /tr/net/compact-pdf417-encoding/how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Generator C# ile MacroPdf417 barkod nasıl kullanılır
 
 C# içinde bir MacroPdf417 barkodu oluşturmanız gerekiyorsa, **Aspose Barcode Generator C#** hem barkod görüntüsünü hem de gerekli makro meta verilerini yöneten özlü bir API sağlar. Bu öğreticide, makro bilgilerini nasıl ekleyeceğinizi ve sadece birkaç adımda bir PDF417 barkod görüntüsü oluşturacağınızı tam olarak göreceksiniz.
@@ -207,14 +203,8 @@ Bu konuları keşfetmek, **PDF417** barkodlarını zengin makro bilgileriyle nas
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [C# kullanarak Aspose.BarCode ile macro PDF417 barkod nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Barcode Generator ile C# içinde PDF417 barkod nasıl üretilir](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
 - [Aspose barcode örneği: C# içinde Macro PDF417 nasıl üretilir](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

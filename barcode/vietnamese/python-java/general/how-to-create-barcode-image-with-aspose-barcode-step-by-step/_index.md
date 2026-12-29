@@ -36,10 +36,6 @@ title: Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫ
 url: /vi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước
 
 Nếu bạn cần **create barcode image** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **change barcode size**, đặt **barcode module width**, và **generate postal barcode** đáp ứng tiêu chuẩn bưu điện.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Tạo hình ảnh mã bưu chính trong C# – hướng dẫn từng bước](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

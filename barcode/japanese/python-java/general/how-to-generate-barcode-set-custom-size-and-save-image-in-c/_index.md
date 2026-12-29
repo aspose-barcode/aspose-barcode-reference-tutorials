@@ -32,10 +32,6 @@ title: C#でバーコードを生成し、カスタムサイズを設定して�
 url: /ja/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバーコードセットのカスタムサイズを生成し、画像を保存する方法
 
 .NET アプリケーションで **バーコードの生成方法** が必要な場合、このチュートリアルでは完全なソリューションを示します。数行の C# コードで **カスタムバーコードサイズ** を調整し、**バーコード画像の保存** ファイルを作成する方法が分かります。
@@ -197,8 +193,3 @@ Saved DatabarAspectRatio15.jpg
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose を使用した PDF417 バーコードの生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

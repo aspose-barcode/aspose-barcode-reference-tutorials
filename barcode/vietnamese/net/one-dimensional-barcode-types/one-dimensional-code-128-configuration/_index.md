@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Code 128 một chiều – barcode with checksum
 
 Nếu bạn là một nhà phát triển .NET đang tìm kiếm một công cụ mạnh mẽ để tạo **barcode with checksum**, Aspose.BarCode for .NET là giải pháp hàng đầu của bạn. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch Code 128 một chiều, giải thích lý do checksum quan trọng, và cho thấy cách tiếp cận này phù hợp với các dự án **barcode generation .NET Core** và các kịch bản **inventory barcode .NET**. Dù bạn đang xây dựng hệ thống quản lý kho hay một máy in nhãn đơn giản, bạn sẽ thấy việc thêm các mã vạch đáng tin cậy, tuân thủ tiêu chuẩn vào ứng dụng của mình thật dễ dàng.
@@ -139,10 +135,3 @@ A: Bạn có thể tìm kiếm trợ giúp và chia sẻ kinh nghiệm trên di�
 **Cập nhật lần cuối:** 2026-02-25  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

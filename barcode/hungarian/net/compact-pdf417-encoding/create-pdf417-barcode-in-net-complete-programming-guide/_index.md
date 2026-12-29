@@ -36,10 +36,6 @@ title: PDF417 vonalkód létrehozása .NET‑ben – Teljes programozási útmut
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása .NET-ben – Teljes programozási útmutató
 
 Valaha szükséged volt **PDF417 vonalkód** létrehozására egy .NET alkalmazásban, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, *hogyan generáljunk vonalkódot*, amely egy adott elrendezésbe illeszkedik anélkül, hogy felrobbantaná a fájlméretet.  
@@ -197,8 +193,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑el](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

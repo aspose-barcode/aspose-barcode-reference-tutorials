@@ -30,10 +30,6 @@ title: Jak wygenerować kod kreskowy PDF417 – kompletny przewodnik programisty
 url: /pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy PDF417 – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak wygenerować PDF417** kody kreskowe, które poprawnie obsługują znaki Unicode? Nie jesteś sam. W wielu systemach inwentaryzacji, biletowania lub śledzenia dokumentów będziesz potrzebował kodu Macro PDF417, który respektuje **kodowanie UTF8 kodu kreskowego**, w przeciwnym razie znaki specjalne zamienią się w bełkot.
@@ -197,8 +193,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować kody PDF417 – Kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak wygenerować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

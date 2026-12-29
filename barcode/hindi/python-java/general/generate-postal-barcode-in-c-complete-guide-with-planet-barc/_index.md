@@ -51,10 +51,6 @@ title: C# में पोस्टल बारकोड जनरेट कर
 url: /hi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल बारकोड जेनरेट करें – प्लैनेट बारकोड के साथ पूर्ण गाइड
 
 क्या आपको कभी .NET प्रोजेक्ट में **generate postal barcode** करने की ज़रूरत पड़ी लेकिन सही API चुनने में संदेह रहा? आप अकेले नहीं हैं—कई डेवलपर्स को मेलिंग समाधान बनाते समय यह समस्या आती है, विशेषकर जब पोस्टल सर्विस एक विशिष्ट **Planet** सिम्बोलॉजी की मांग करती है।  
@@ -244,8 +240,3 @@ namespace PostalBarcodeDemo
 - [जावा में बारकोड कैसे जेनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड Aspose के साथ](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [बारकोड इमेज जेनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

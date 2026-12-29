@@ -54,10 +54,6 @@ title: Jak generovat čárový kód v C# – Kompletní programovací průvodce
 url: /cs/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak generovat čárový kód** v C# bez boje s kryptickými knihovnami? Nejste v tom sami. Ať už potřebujete malý štítek zásob nebo elegantní QR kód na lístek, vytvoření čárového kódu programově může skutečně ušetřit čas. V tomto tutoriálu projdeme každý krok — **jak nastavit rozměry**, upravit rozložení a nakonec exportovat **generátor čárových kódů pro PNG** obrázky.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generovat čárový kód – Konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

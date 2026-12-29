@@ -13,10 +13,6 @@ keywords:
   - extract barcodes pdf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Barcodes in Documents with Aspose.BarCode – Mastering Java Recognition
 
 Are you ready to elevate your Java applications to new heights? In this comprehensive guide, **you’ll learn how to read barcodes** from a variety of document formats using Aspose.BarCode. Whether you’re a seasoned developer or just getting started, these tutorials give you the confidence to integrate barcode detection Java‑wide, boost data extraction, and streamline document workflows.
@@ -87,10 +83,3 @@ A: Verify that the barcode symbology is supported and that the image resolution 
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

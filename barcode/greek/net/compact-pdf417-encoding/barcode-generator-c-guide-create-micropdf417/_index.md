@@ -36,10 +36,6 @@ title: 'Οδηγός γεννήτριας barcode C#: δημιουργία Micro
 url: /el/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός δημιουργίας barcode C#: δημιουργία MicroPdf417
 
 Αν χρειάζεστε έναν **barcode generator C#** για το .NET project σας, αυτό το tutorial σας καθοδηγεί στη δημιουργία ενός MicroPdf417 barcode από το μηδέν. Θα μάθετε **πώς να δημιουργήσετε barcode**, να αλλάξετε διαστάσεις, να ορίσετε στήλες, και **να προσαρμόσετε το μέγεθος του barcode** εύκολα.
@@ -206,8 +202,3 @@ namespace MicroPdf417Demo
 
 - [Πώς να δημιουργήσετε εικόνα Barcode σε C# – Οδηγός MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Πώς να δημιουργήσετε barcode PDF417 σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

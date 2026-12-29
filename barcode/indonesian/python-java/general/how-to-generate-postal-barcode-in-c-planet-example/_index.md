@@ -52,10 +52,6 @@ title: Cara menghasilkan kode batang pos di C# – contoh planet
 url: /id/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode pos di C# – contoh planet
 
 Jika Anda perlu menghasilkan barcode pos di C#, panduan ini akan menuntun Anda melalui solusi lengkap. Anda akan melihat contoh barcode planet yang praktis yang mengkodekan string numerik, memungkinkan Anda mengatur lebar barcode, dan menyimpan gambar bar yang terisi maupun kosong.
@@ -232,17 +228,10 @@ namespace PostalBarcodeDemo
 3. Temukan `PostalPlanetFilledBars.png` dan `PostalPlanetEmptyBars.png` di folder `bin/Debug/net6.0`.  
 4. Buka masing‑masing gambar; Anda akan melihat serangkaian bar vertikal yang mewakili string numerik
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

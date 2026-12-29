@@ -30,10 +30,6 @@ title: Cách tạo mã vạch PDF417 – Hướng dẫn lập trình toàn diệ
 url: /vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch PDF417 – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch PDF417** sao cho xử lý đúng các ký tự Unicode chưa? Bạn không phải là người duy nhất. Trong nhiều hệ thống quản lý tồn kho, bán vé, hoặc theo dõi tài liệu, bạn sẽ cần một mã vạch Macro PDF417 tuân thủ **barcode UTF8 encoding**, nếu không các ký tự đặc biệt sẽ biến thành mớ hỗn độn.
@@ -185,8 +181,3 @@ Bây giờ bạn đã có một mã vạch macro hoạt động, bạn có thể
 - [Cách Tạo Mã Vạch PDF417 – Mã Hóa PDF417 Nén](/barcode/english/net/compact-pdf417-encoding/)
 - [Cách Tạo Mã Vạch – PDF417 Nén với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

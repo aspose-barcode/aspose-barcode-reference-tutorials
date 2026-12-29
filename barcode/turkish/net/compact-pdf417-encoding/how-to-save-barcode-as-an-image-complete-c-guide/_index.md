@@ -36,10 +36,6 @@ title: Barkodu Görüntü Olarak Kaydetme – Tam C# Rehberi
 url: /tr/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod kaydetme – tam C# rehberi
 
 If you need to **how to save barcode** in a .NET application, this tutorial shows you the exact steps. You’ll generate a MicroPDF417 barcode, tweak its dimensions, choose the column count, and finally write the image to disk as a PNG file. By the end of the guide you’ll understand why each setting matters and how to produce a production‑ready barcode image in just a few lines of C#.
@@ -216,7 +212,6 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 ---
 
-
 **Son Güncelleme:** 2026-10-09  
 **Test Edilen Versiyon:** Aspose.BarCode 24.10 for .NET  
 **Yazar:** Aspose
@@ -226,11 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C'de Barcode PNG Oluşturma Adım Adım Kılavuzu](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [C'de Micropdf417 Rehberi ile Barkod Görüntüsü Oluşturma](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Pdf417 Barkodları Oluşturmak için C Rehberi ile Barkod Boyutunu Ayarlama](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

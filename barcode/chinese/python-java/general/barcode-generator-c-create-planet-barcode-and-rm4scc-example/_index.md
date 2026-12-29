@@ -29,10 +29,6 @@ title: 条码生成器 C# – 创建 Planet 条码和 RM4SCC 示例
 url: /zh/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – 创建 Planet 条码和 RM4SCC 示例
 
 如果您需要一个能够生成邮政专用符号的 **barcode generator C#**，本指南将准确展示如何使用 Aspose.BarCode **创建 Planet 条码** 图像。您将看到如何配置 X‑dimension、生成匹配的 RM4SCC 条码，并将两者保存为 PNG 文件——只需几个简明步骤。
@@ -200,8 +196,3 @@ class Program
 - [创建条码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [如何使用 DataMatrix C40 保存 PNG – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – 使用 Aspose.BarCode 为 .NET 定制 Code 16K 条码长宽比](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

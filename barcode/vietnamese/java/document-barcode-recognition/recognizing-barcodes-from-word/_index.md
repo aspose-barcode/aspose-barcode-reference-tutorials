@@ -16,10 +16,6 @@ url: /vi/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Dạng Mã Vạch Từ Tài Liệu Word – Hướng Dẫn Java
 
 ## Giới thiệu
@@ -153,10 +149,3 @@ A: Tham khảo tài liệu đầy đủ [here](https://reference.aspose.com/barc
 **Cập nhật lần cuối:** 2026-04-12  
 **Được kiểm tra với:** Aspose.BarCode 24.11 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

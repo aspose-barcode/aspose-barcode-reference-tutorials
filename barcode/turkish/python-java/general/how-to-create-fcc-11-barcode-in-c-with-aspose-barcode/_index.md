@@ -54,10 +54,6 @@ title: Aspose.BarCode ile C#'ta FCC 11 barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak FCC 11 barkod nasıl oluşturulur
 
 Bir .NET uygulamasında **FCC 11 barkod oluşturmanız** gerekiyorsa, bu kılavuz gerekli tam kodu gösterir. Barkod boyutlarını nasıl yapılandıracağınızı, doğru kodlama tablosunu nasıl seçeceğinizi ve sonucu PNG dosyası olarak nasıl kaydedeceğinizi göreceksiniz.
@@ -221,8 +217,6 @@ Bu pratik ipuçları, posta barkodu çözümlerinin gerçek dünyadaki uygulamal
 
 Aşağıda, yeni bir konsol projesine (`dotnet new console`) kopyalayıp değişiklik yapmadan çalıştırabileceğiniz bağımsız bir program bulunmaktadır.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -230,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile barkod oluşturma – Aspose ile Australia Post Barkodu](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Aspose.BarCode ile Tek Boyutlu Databar GS1 Kodlaması Oluşturma](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Code 16K için .NET'te barkod sessiz bölgesi oluşturma – Aspose.BarCode kullanarak](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: C#'ta genişletilmiş yığılmış bir databar barkodu nasıl oluşturul
 url: /tr/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta databar expanded stacked barkod nasıl oluşturulur
 
 C#'ta **databar expanded stacked** barkod oluşturmanız gerekiyorsa, bu kılavuz size nasıl yapılacağını gösterir. Databar expanded stacked sembolü, büyük miktarda veriyi kompakt bir biçimde kodlamak için idealdir ve görüntüyü sadece birkaç satır kodla oluşturabilirsiniz. Ayrıca farklı formatlarda **barcode image** dosyaları oluşturmayı ve tarama ortamınıza uygun olacak şekilde satırları veya sütunları özelleştirmeyi de öğreneceksiniz.
@@ -304,8 +300,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Databar Expanded Stacked barkod için sütunları ayarlama – eksiksiz C# kılavuzu](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [DataBar Expanded Stacked ile C#'ta barkod oluşturucu örneği nasıl oluşturulur](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked barkod rehberi – C#'ta nasıl oluşturulur ve boyutlandırılır](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

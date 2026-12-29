@@ -32,10 +32,6 @@ title: C#で郵便プラネットバーコードを作成する方法 – ステ
 url: /ja/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で郵便プラネットバーコードを作成する方法 – ステップバイステップガイド
 
 .NET アプリケーションで **郵便プラネットバーコード** の画像を作成する必要がある場合、このチュートリアルではすぐに実行できるソリューションを示します。メールラベルシステムや住所検証ツールを構築している場合でも、Aspose.Barcode の `BarcodeGenerator` クラスを使用して、filled‑bars と empty‑bars の両方のバリエーションを生成する方法が分かります。
@@ -176,8 +172,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Planet 생성기를 사용하여 바코드를 저장하고 치수를 설�
 url: /ko/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet 생성기를 사용하여 바코드 저장 및 치수 설정 방법
 
 **바코드 저장**은 바코드를 프로그래밍 방식으로 생성할 때 흔히 수행하는 작업입니다. 이 튜토리얼에서는 Aspose.BarCode Python API를 사용해 **치수를 설정하고** **Planet 바코드** 이미지를 만든 뒤 PNG 파일로 디스크에 저장하는 방법을 배웁니다.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

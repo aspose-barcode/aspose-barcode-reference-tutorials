@@ -37,10 +37,6 @@ url: /pl/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowanie jakości obrazu kodu kreskowego w Javie przy użyciu Aspose.BarCode
 
 Integracja kodów kreskowych w aplikacjach Java może znacząco usprawnić przechwytywanie danych i procesy inwentaryzacji. Dzięki **Aspose.BarCode for Java** możesz **dostosować jakość obrazu kodu kreskowego**, aby uzyskać krystalicznie czyste obrazy spełniające wymagania druku wysokiej rozdzielczości. W tym samouczku przeprowadzimy Cię krok po kroku przez proces generowania kodu kreskowego CODE_128, precyzyjnego dostrojenia jego rozdzielczości oraz zapisania wyniku z optymalną jakością.
@@ -152,11 +148,3 @@ A: Użyj `bb.getParameters().getImage().setBackgroundColor(Color.getWhite());` p
 - [Generowanie kodu kreskowego w Javie – ustawienie rozdzielczości obrazu przy użyciu Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Wysokowydajny czytnik kodów kreskowych: szybsze przetwarzanie obrazu dla rozpoznawania kodów w Javie przy użyciu Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Jak generować kod kreskowy w Javie: tworzenie dokładnego obrazu kodu kreskowego](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET का उपयोग करके पैच कोड बारकोड बनाना
 
 इस ट्यूटोरियल में आप सीखेंगे **aspose barcode .net के साथ पैच कोड बारकोड कैसे जेनरेट करें**। पैच कोड दो‑आयामी प्रतीक हैं जो बड़े अभिलेखों में दस्तावेज़ों को व्यवस्थित और पुनः प्राप्त करने में मदद करते हैं। इस गाइड के अंत तक आप कुछ ही कोड लाइनों में किसी भी .NET एप्लिकेशन में पैच कोड बारकोड जोड़ सकेंगे।
@@ -139,10 +135,3 @@ Aspose.BarCode for .NET एक शक्तिशाली लाइब्रे
 **अंतिम अपडेट:** 2026-03-02  
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

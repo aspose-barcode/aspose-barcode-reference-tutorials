@@ -77,10 +77,6 @@ title: barcode generator example – step‑by‑step guide for custom pixel siz
 url: /python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode generator example – step‑by‑step guide for custom pixel sizes
 
 If you need a **barcode generator example** that lets you control every pixel, this guide shows exactly how to do it. You’ll learn to set the module width, define a fixed bar height, and generate both Planet and RM4SCC barcodes with predictable dimensions.
@@ -280,17 +276,10 @@ Run the program with `dotnet run`. After execution you will find three PNG files
 * **Embedding barcodes in PDFs** – combine Aspose.BarCode with Aspose.PDF to place barcodes directly onto invoice templates.
 * **Dynamic barcode size based on user input** – calculate
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

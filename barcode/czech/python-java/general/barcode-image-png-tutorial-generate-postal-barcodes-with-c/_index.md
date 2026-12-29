@@ -36,10 +36,6 @@ title: Návod na PNG obrázek čárového kódu – generování poštovních č
 url: /cs/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode image png tutorial – generování poštovních čárových kódů v C#
 
 Už jste se někdy zamýšleli, jak převést řetězec čísel na ostrý **barcode image png** pomocí C#? Nejste v tom sami. Ať už budujete systém štítků pro zásilky nebo jen potřebujete rychle vizualizovat poštovní kódy, vytvoření **barcode image png** je užitečná dovednost. V tomto průvodci projdeme celý proces – od nastavení velikosti pixelu po vytvoření Planet čárového kódu a RM4SCC čárového kódu – takže během několika minut můžete generovat poštovní čárové kódy jako obrázky.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Barcode PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Vytvořit barcode image C# – Příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

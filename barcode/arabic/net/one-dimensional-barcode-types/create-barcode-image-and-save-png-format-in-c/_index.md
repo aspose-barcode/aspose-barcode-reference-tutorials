@@ -33,10 +33,6 @@ title: إنشاء صورة باركود وحفظها بصيغة PNG في C#
 url: /ar/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة الباركود وحفظها بصيغة PNG في C#
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، يوضح لك هذا الدليل كيفية توليد باركود Macro PDF417 و**حفظ الصورة بصيغة PNG** باستخدام Aspose.BarCode. ستحصل على مثال كامل قابل للتنفيذ وتفسير لكل إعداد حتى تتمكن من تعديل الكود وفق متطلباتك الخاصة.
@@ -204,8 +200,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [كيفية قراءة الباركود من صورة باستخدام C# مع Aspose.BarCode – دليل خطوة بخطوة](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

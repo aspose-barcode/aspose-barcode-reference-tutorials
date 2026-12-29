@@ -34,10 +34,6 @@ title: Create barcode image with C# barcode generator – guide
 url: /python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create barcode image with C# barcode generator – guide
 
 If you need to **create barcode image** quickly, this guide shows you how to do it with a C# barcode generator. You will learn to generate multiple barcodes, change the aspect ratio, and save each image as a PNG file.
@@ -210,17 +206,10 @@ Next, you might explore:
 * Exporting to other formats like JPEG or SVG (`BarCodeImageFormat.Jpeg`, `BarCodeImageFormat.Svg`)  
 * Integrating the barcode creation logic into a Web API to serve images on demand (secondary keyword
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

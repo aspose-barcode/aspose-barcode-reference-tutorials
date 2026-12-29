@@ -47,10 +47,6 @@ title: Cara membuat barcode micro PDF417 di C# – panduan langkah demi langkah
 url: /id/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat micro PDF417 barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat micro PDF417 barcode** untuk sistem tiket, label inventaris, atau pemindaian seluler, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat program C# lengkap yang menghasilkan barcode PNG, mempelajari cara mengatur dimensi barcode, dan memahami setiap opsi konfigurasi.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara Menghasilkan Barcode PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
 - [Cara membuat barcode Aztec dengan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

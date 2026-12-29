@@ -52,10 +52,6 @@ title: Cara membuat gambar barcode dengan Aspose Barcode PDF417
 url: /id/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode dengan Aspose Barcode PDF417
 
 Jika Anda perlu **membuat gambar barcode** dalam aplikasi .NET, Aspose.BarCode membuat pekerjaan ini menjadi mudah. Panduan ini memandu Anda melalui **tutorial generator barcode** lengkap yang menghasilkan barcode Macro PDF417, menyimpannya sebagai PNG, dan memungkinkan Anda menyesuaikan semua metadata yang relevan.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat barcode PDF417 di C# menggunakan Aspose.BarCode – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Cara membaca barcode dari gambar menggunakan C# dengan Aspose.BarCode – panduan langkah demi langkah](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

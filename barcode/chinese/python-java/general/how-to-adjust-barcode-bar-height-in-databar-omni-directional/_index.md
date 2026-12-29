@@ -34,10 +34,6 @@ title: 如何在 DataBar 全方向生成器中调整条码条的高度
 url: /zh/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 DataBar Omni‑Directional 生成器中调整条码条的高度
 
 如果您需要**调整条码条的高度**以适用于 DataBar Omni‑Directional 条码，本指南将为您提供完整的操作步骤。您将看到一个完整、可运行的 Python 示例，它将条码高度从 30 px 改为 60 px，同时保持 X‑dimension 和图像格式不变。
@@ -202,8 +198,3 @@ python adjust_barcode_height.py
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Barkod oluşturucu öğreticisi – Planet PNG barkodu oluşturma
 url: /tr/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod oluşturucu öğreticisi – Planet PNG barkodu oluşturma
 
 Eğer bir **barcode generator tutorial** arıyorsanız, bu kılavuz size Planet (POSTNET) barkodunu nasıl oluşturacağınızı, barkod boyutunu nasıl değiştireceğinizi ve Python kullanarak PNG görüntüsü olarak nasıl kaydedeceğinizi tam olarak gösterir. Posta etiketleri ya da envanter takibi için barkodlara ihtiyacınız olsun, sadece birkaç adımda eksiksiz, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -213,17 +209,10 @@ Bu **barcode generator tutorial**, kütüphanenin kurulumu, **change barcode siz
 
 İyi kodlamalar, ve barkodlarınızın ilk denemede taranmasını dileriz!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

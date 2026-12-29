@@ -30,10 +30,6 @@ title: Jak generovat čárový kód PDF417 – kompletní programovací průvodc
 url: /cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PDF417 čárový kód – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak generovat PDF417** čárové kódy, které správně zacházejí s Unicode znaky? Nejste v tom sami. V mnoha systémech pro inventář, vstupenky nebo sledování dokumentů budete potřebovat Macro PDF417 čárový kód, který respektuje **barcode UTF8 encoding**, jinak se speciální znaky změní na nesmyslný text.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

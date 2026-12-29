@@ -58,10 +58,6 @@ url: /hi/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET में स्टार्ट/स्टॉप कैरेक्टर के साथ कोडाबार बारकोड बनाएं
 
 ## परिचय
@@ -210,11 +206,3 @@ A: सहायता के लिए [Aspose.BarCode for .NET सपोर्�
 - [कोडाबार स्टार्ट स्टॉप कैरेक्टर और चेकसम](/barcode/net/codabar-encoding-and-checksum/)
 - [Aspose.BarCode for .NET का उपयोग करके कोडाबार बारकोड में चेकसम कैसे जोड़ें](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET के व्यापक ट्यूटोरियल और उदाहरण](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -33,10 +33,6 @@ title: إنشاء رمز شريطي بريدي بعرض وارتفاع مخصص�
 url: /ar/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود بريدي بعرض وارتفاع مخصص في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** بصور في C#، يوضح لك هذا الدليل كيفية توليد باركودات Planet وRM4SCC بأبعاد دقيقة. بحلول نهاية الجملتين الأوليين ستعرف استدعاءات API الدقيقة **لتعيين العرض** و**لتغيير ارتفاع الباركود**، بحيث يمكنك إنتاج باركودات قابلة للمسح تتطابق مع مواصفات خدمات البريد.
@@ -200,8 +196,3 @@ Both postal barcodes have been saved.
 - [إنشاء صورة باركود بريدي في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [مثال مولد باركود في C# – تعيين العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

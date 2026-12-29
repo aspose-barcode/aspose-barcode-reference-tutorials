@@ -14,9 +14,7 @@ weight: 15
 
 Make sure to preserve code block placeholders exactly.
 
-Let's construct final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's construct final output.
 
 # Configuration du composant Databar 2D unidimensionnel
 
@@ -142,10 +140,3 @@ A : Augmentez la valeur de `XDimension` et assurez un contraste suffisant entr
 **Dernière mise à jour :** 2026-02-28  
 **Testé avec :** Aspose.BarCode 24.12 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /fr/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Créer une image de code-barres avec les symboles de début/fin
 
 ## Introduction
@@ -202,11 +198,3 @@ Vous avez maintenant appris comment **créer des images de code‑barres java** 
 - [Valider le checksum et créer un code‑barres Codabar en Java avec Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Créer un code‑barres avec Aspose - Définir les dimensions X & Y en Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Comment générer un code‑barres java : créer une image de code‑barres exacte](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

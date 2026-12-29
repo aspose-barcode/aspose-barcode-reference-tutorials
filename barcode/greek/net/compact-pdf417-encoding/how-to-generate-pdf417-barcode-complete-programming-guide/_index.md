@@ -31,10 +31,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Barcode PDF417 – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε PDF417** barcodes που διαχειρίζονται σωστά χαρακτήρες Unicode; Δεν είστε μόνοι. Σε πολλά συστήματα αποθεμάτων, εισιτηρίων ή παρακολούθησης εγγράφων θα χρειαστείτε ένα Macro PDF417 barcode που σέβεται **barcode UTF8 encoding**, διαφορετικά οι ειδικοί χαρακτήρες μετατρέπονται σε ακατανόητο κείμενο.
@@ -200,8 +196,3 @@ dotnet run
 - [Πώς να Δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

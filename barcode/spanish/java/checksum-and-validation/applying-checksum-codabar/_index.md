@@ -15,10 +15,6 @@ url: /es/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen de código de barras codabar java con suma de verificación
 
 ## Introducción
@@ -159,10 +155,3 @@ Ejecutar el código mostrará el texto decodificado, el tipo de simbología y la
 **Última actualización:** 2026-04-05  
 **Probado con:** Aspose.BarCode para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

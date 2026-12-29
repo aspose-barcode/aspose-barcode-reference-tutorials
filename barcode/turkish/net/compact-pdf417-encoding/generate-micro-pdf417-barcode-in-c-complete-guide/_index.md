@@ -69,10 +69,6 @@ title: C#'ta Mikro PDF417 Barkod Oluşturma – Tam Kılavuz
 url: /tr/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Mikro PDF417 Barkod Oluşturma – Tam Kılavuz
 
 C# uygulamanızdan doğrudan **generate micro pdf417 barcode** yapmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Envanter etiketlemesi, kısa URL'leri kodlamak ya da özel bir tarama çözümü oluşturmak isterken, bu küçük ama güçlü 2‑D kodu ustalaşmak size büyük bir zahmetten tasarruf sağlayabilir.
@@ -258,8 +254,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Nasıl Barcode Oluşturulur – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode barcode görüntüsü oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DataMatrix Barcode Oluşturma – Aspose.BarCode ile Pro Rehber](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

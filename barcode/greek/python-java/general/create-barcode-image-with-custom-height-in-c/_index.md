@@ -37,10 +37,6 @@ title: Δημιουργία εικόνας barcode με προσαρμοσμέν
 url: /el/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode με προσαρμοσμένο ύψος σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα barcode** και να ελέγξετε τις διαστάσεις της, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode .NET μπορείτε να δημιουργήσετε ένα barcode GS1‑Databar Omni‑Directional, και στη συνέχεια **πώς να προσαρμόσετε το ύψος** για να καλύψετε οποιαδήποτε απαίτηση διάταξης.
@@ -222,8 +218,3 @@ namespace BarcodeHeightDemo
 - [Πώς να αλλάξετε το ύψος του Barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Παράδειγμα δημιουργού Barcode – δημιουργία Planet και RM4SCC barcodes με προσαρμοσμένο ύψος](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Πώς να δημιουργήσετε rm4scc barcode και να ελέγξετε το ύψος του σε C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

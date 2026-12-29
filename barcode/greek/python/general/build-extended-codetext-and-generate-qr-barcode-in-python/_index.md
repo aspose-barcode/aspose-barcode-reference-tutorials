@@ -33,10 +33,6 @@ title: Δημιουργία εκτεταμένου κειμένου κώδικα
 url: /el/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εκτεταμένου κειμένου κώδικα και δημιουργία QR barcode σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε εκτεταμένο κείμενο κώδικα** σε Python, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα ανακαλύψετε επίσης **πώς να προσθέσετε δεδομένα ECI** και **να δημιουργήσετε QR barcode σε Python** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode.
@@ -227,8 +223,3 @@ ABC123Привет
 - [Πώς να δημιουργήσετε barcode με ECI χρησιμοποιώντας Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Πώς να δημιουργήσετε barcode με Aspose.BarCode σε Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

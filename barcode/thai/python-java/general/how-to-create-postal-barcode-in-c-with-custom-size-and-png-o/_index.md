@@ -46,10 +46,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างบาร์โค้ดไปรษณีย์** สำหรับระบบการส่งจดหมาย บทแนะนำนี้จะแสดงกระบวนการทั้งหมดใน C# คุณจะได้เห็นวิธีใช้ไลบรารีสร้างบาร์โค้ด C# ปรับขนาดโมดูลเพื่อ **บาร์โค้ดขนาดกำหนดเอง** และส่งออกผลลัพธ์เป็นไฟล์ **barcode image PNG**  
@@ -207,8 +203,3 @@ class Program
 - [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างตัวสร้างเต็มรูปแบบ](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [วิธีสร้างบาร์โค้ดกำหนดขนาดกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

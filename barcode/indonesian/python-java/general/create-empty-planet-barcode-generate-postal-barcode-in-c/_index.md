@@ -34,10 +34,6 @@ title: Buat barcode planet kosong, hasilkan barcode pos di C#
 url: /id/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode planet kosong, hasilkan barcode pos dalam C#
 
 Jika Anda perlu **membuat barcode planet kosong** untuk sistem pengiriman, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.BarCode untuk .NET. Anda juga akan belajar **cara menghasilkan gambar barcode pos** seperti Planet dan RM4SCC, menyesuaikan lebar bar, dan mengontrol opsi filled‑bars.
@@ -137,8 +133,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Hasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Barcode Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

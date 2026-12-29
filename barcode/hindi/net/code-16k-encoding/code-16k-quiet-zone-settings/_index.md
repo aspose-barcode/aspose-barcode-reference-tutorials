@@ -37,10 +37,6 @@ url: /hi/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code 16K के लिए Aspose.BarCode का उपयोग करके .NET में बारकोड क्वाइट ज़ोन कैसे बनाएं
 
 ## परिचय
@@ -167,14 +163,8 @@ gen.Save($"{path}Code16KQuietZoneL20R20.png", BarCodeImageFormat.Png);
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [बारकोड को कस्टमाइज़ कैसे करें – Code 16K एन्कोडिंग .NET के साथ](/barcode/net/code-16k-encoding/)
 - [बारकोड जेनरेटर ट्यूटोरियल c# – Aspose.BarCode for .NET के साथ Code 16K बारकोड एस्पेक्ट रेशियो को कस्टमाइज़ करें](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के व्यापक ट्यूटोरियल और उदाहरण](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

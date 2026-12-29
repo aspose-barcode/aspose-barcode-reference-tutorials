@@ -32,10 +32,6 @@ title: C# のバーコードジェネレータ例 – 幅と高さを設定
 url: /ja/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータ例 – 幅と高さの設定
 
 C# で **バーコードジェネレータ例** が必要な場合、このガイドでは X‑dimension の幅の設定方法、バーの高さの変更方法、そしてバーコード画像ファイルの生成方法を示します。異なる高さの PNG ファイルを 2 つ生成する、完全に実行可能なプログラムをご覧いただけます。
@@ -216,8 +212,3 @@ class Program
 - [バーコードの生成方法 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
 - [ITF-14 バーコードのカスタマイズで枠線を設定する方法](/barcode/english/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

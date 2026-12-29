@@ -78,10 +78,6 @@ url: /ko/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 dotcode 바코드 생성 – Structured Append와 Aspose
 
 ## 소개
@@ -244,10 +240,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode를 사용한 DotCode 바코드 .NET 생성 (자동 모드)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET를 사용한 DotCode 인코딩 모드 (바이트)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [Aspose.BarCode for .NET를 사용해 dotcode 확장 코드텍스트 생성 방법](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak změnit velikost čárového kódu v C# pomocí Aspose.BarCode – kr
 url: /cs/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit velikost čárového kódu v C# pomocí Aspose.BarCode – krok za krokem průvodce
 
 Pokud potřebujete **jak změnit velikost čárového kódu** v .NET aplikaci, tento tutoriál ukazuje přesný kód, který můžete dnes zkopírovat‑vložit a spustit. Naučíte se, jak **generovat čárový kód v C#**, upravit výšku čáry a **exportovat obrázek čárového kódu** soubory, aniž byste opustili své IDE.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

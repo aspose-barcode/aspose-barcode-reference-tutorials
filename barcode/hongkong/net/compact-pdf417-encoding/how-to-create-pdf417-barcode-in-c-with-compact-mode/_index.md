@@ -31,10 +31,6 @@ title: 如何在 C# 中使用緊湊模式建立 PDF417 條碼
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用緊湊模式建立 PDF417 條碼
 
 如果你需要在 .NET 應用程式中 **建立 PDF417 條碼**，本教學會一步一步示範如何完成。你將會看到如何 **啟用緊湊模式**、設定欄位數量，並使用 BarcodeGenerator C# 函式庫將結果儲存為 PNG 圖片。
@@ -187,8 +183,3 @@ class Program
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

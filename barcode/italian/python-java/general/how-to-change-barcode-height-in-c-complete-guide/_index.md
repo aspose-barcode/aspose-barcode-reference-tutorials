@@ -50,10 +50,6 @@ title: Come modificare l'altezza del codice a barre in C# – Guida completa
 url: /it/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare l'altezza del codice a barre in C# – Guida completa
 
 Modificare l'altezza del codice a barre in C# è un ostacolo comune quando hai bisogno di un codice a barre che si adatti a un'etichetta o a un design di imballaggio specifico. In questo tutorial vedremo come generare un codice a barre, regolare l'altezza delle barre e salvarlo come immagine PNG—tutto con la libreria **barcode generator C#**.
@@ -226,8 +222,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come cambiare il bordo – Generazione del tipo di bordo per codice a barre ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Come generare un codice a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

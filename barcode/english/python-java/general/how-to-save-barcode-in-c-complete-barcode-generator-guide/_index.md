@@ -68,10 +68,6 @@ title: How to save barcode in C# – complete barcode generator guide
 url: /python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save barcode in C# – complete barcode generator guide
 
 How to save barcode images in C# is a common requirement when you need to embed postal barcodes into invoices, shipping labels, or inventory tags. This guide walks you through a practical **c# barcode generator** workflow, from creating a Planet barcode to exporting both filled‑bars and empty‑bars PNG files.
@@ -250,17 +246,10 @@ Open the `Barcodes` folder and you’ll see the two PNG files. Both images can b
 
 The same pattern works for other `EncodeTypes` such as `Code128`, `QR`, or `DataMatrix`. Simply replace `EncodeTypes.Planet` with the desired type and adjust any type‑specific parameters (e.g., `QRCodeVersion`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

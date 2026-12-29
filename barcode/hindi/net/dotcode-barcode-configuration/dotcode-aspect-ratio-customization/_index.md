@@ -47,10 +47,6 @@ url: /hi/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉटकोड बारकोड .NET बनाएं – पहलू अनुपात को अनुकूलित करें
 
 यदि आपको **create DotCode barcode .NET** समाधान चाहिए जो तंग स्थानों या विशिष्ट लेआउट आवश्यकताओं में फिट हों, तो Aspose.BarCode for .NET आपको पूर्ण नियंत्रण देता है। इस ट्यूटोरियल में हम डॉटकोड बारकोड उत्पन्न करने और उसके पहलू अनुपात को समायोजित करने की पूरी प्रक्रिया को देखेंगे ताकि यह पैकेजिंग, लेबल या मोबाइल स्क्रीन पर बिल्कुल वही दिखे जैसा आप चाहते हैं।  
@@ -149,12 +145,3 @@ Aspose.BarCode DotCode जेनरेशन के लिए सुविधा
 - [Aspose.BarCode for .NET के साथ DotCode विस्तारित कोड टेक्स्ट कॉन्फ़िगरेशन](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET के साथ DotCode स्ट्रक्चर्ड अपेंड मोड कॉन्फ़िगरेशन](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

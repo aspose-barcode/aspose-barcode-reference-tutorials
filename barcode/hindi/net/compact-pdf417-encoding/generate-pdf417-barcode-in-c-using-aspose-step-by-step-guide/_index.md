@@ -35,10 +35,6 @@ title: Aspose का उपयोग करके C# में PDF417 बार�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-using-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग करके C# में PDF417 बारकोड बनाना – चरण‑दर‑चरण गाइड
 
 यदि आपको **PDF417 बारकोड बनाना** एक .NET एप्लिकेशन में है, तो यह गाइड आपको बिल्कुल दिखाता है कि कैसे। आप एक पूर्ण, तैयार‑चलाने योग्य उदाहरण देखेंगे जो Aspose.BarCode for .NET के साथ बेसिक, कॉम्पैक्ट, माइक्रो, GS1‑माइक्रो, और मैक्रो PDF417 बारकोड बनाता है।
@@ -208,8 +204,6 @@ using (var macroPdf417 = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Sample t
 
 नीचे पूर्ण `Program.cs` दिया गया है जिसे आप अपने कंसोल प्रोजेक्ट में कॉपी करके बिना किसी संशोधन के चला सकते हैं (यदि आप कस्टम फ़ोल्डर चाहते हैं तो `YOUR_DIRECTORY` को वास्तविक पथ से बदलें)।
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को खोजने में मदद करती हैं।
@@ -217,8 +211,3 @@ using (var macroPdf417 = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Sample t
 - [PDF417 बारकोड कैसे जनरेट करें – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [C# में PDF417 बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Aspose के साथ C# में PDF417 बारकोड इमेज कैसे जनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

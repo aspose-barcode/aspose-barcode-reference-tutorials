@@ -50,10 +50,6 @@ title: مولد الباركود C# – دليل أبعاد الباركود ا�
 url: /ar/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مولد الباركود c# – دليل أبعاد الباركود المخصصة
 
 هل تساءلت يومًا كيف تجعل **barcode generator c#** ينتج بالضبط الحجم الذي تحتاجه؟ لست الوحيد. سواء كنت تطبع ملصقات المنتجات في المصنع أو تولد علامات على نمط QR لنظام الجرد، فإن الحصول على الأبعاد الصحيحة أمر حاسم.
@@ -249,8 +245,3 @@ foreach (int h in heights)
 - [إنشاء ارتفاع مخصص للباركود – الباركود أحادي الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [ضبط ارتفاع باركود Databar أحادي الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [دروس barcode generator c# – تخصيص نسب أبعاد باركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

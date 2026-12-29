@@ -35,10 +35,6 @@ title: How to create databar PNG images with C# and Aspose.BarCode
 url: /python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create databar PNG images with C# and Aspose.BarCode
 
 If you need to **create databar PNG** files in a .NET application, this guide shows you exactly how. You’ll see a complete, runnable example that generates stacked omnidirectional DataBar codes, configures key parameters, and saves two PNG files with different aspect ratios.
@@ -143,17 +139,10 @@ Open the generated PNG files in any image viewer. You should see a clean, high�
 
 > **Watch out for:** Setting an X‑dimension that’s too small (< 1 pixel) can produce a barcode that looks blurry after
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

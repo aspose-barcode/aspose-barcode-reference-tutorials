@@ -30,10 +30,6 @@ title: 在 Python 中构建扩展码文本并生成 QR 条码
 url: /zh/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 构建扩展码文本并在 Python 中生成 QR 条码
 
 如果您需要在 Python 中 **构建扩展码文本**，本指南将准确展示操作方法。您还将了解如何 **添加 ECI** 数据以及使用 Aspose.BarCode 库 **以 Python 方式生成 QR 条码**。
@@ -224,8 +220,3 @@ ABC123Привет
 - [如何使用 Aspose.Barcode Python 生成带 ECI 的条码](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [如何在 Python 中使用 Aspose.BarCode 生成条码](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /id/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Beberapa Barcode – Kustomisasi Set Patch Code
 
 Dalam tutorial ini Anda akan **membuat beberapa barcode** dengan Aspose.BarCode untuk .NET, dengan fokus pada keluarga Patch Code. Baik Anda sedang membangun sistem manajemen dokumen atau perlu memberi label pada aset, menghasilkan beberapa gambar barcode sekaligus menghemat waktu dan mengurangi kesalahan. Kami akan membahas prasyarat, mengimpor namespace yang diperlukan, dan kemudian menunjukkan contoh langkah‑demi‑langkah yang memungkinkan Anda **menyesuaikan nilai patch barcode** dan **menyimpan file PNG barcode** ke disk.
@@ -156,10 +152,3 @@ Ya, Anda dapat mencari dukungan dan bergabung dalam diskusi di forum Aspose.BarC
 **Terakhir Diperbarui:** 2026-03-02  
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

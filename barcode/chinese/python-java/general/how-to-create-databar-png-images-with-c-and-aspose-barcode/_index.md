@@ -33,10 +33,6 @@ title: 如何使用 C# 和 Aspose.BarCode 创建 DataBar PNG 图像
 url: /zh/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 和 Aspose.BarCode 创建 databar PNG 图像
 
 如果您需要在 .NET 应用程序中 **创建 databar PNG** 文件，本指南将一步步演示完整可运行的示例，生成堆叠全向 DataBar 条码，配置关键参数，并保存两个具有不同宽高比的 PNG 文件。
@@ -148,8 +144,3 @@ X 维度控制最小条形元素的大小。以像素设置可精确控制最终
 - [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [使用 Aspose.BarCode 创建一维 Databar GS1 编码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [使用 .NET API 生成 Aspose.BarCode Databar 条码 – 行列配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

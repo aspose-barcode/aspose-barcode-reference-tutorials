@@ -32,10 +32,6 @@ title: Como criar código de barras pdf417 em C# – guia passo a passo
 url: /pt/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar código de barras pdf417 em C# – guia passo a passo
 
 Se você precisa **criar código de barras pdf417** em uma aplicação .NET, este tutorial mostra exatamente como fazer isso. Você verá como gerar imagens de código de barras pdf417 em C# usando a biblioteca Aspose.BarCode e terminará com um arquivo PNG pronto para uso.
@@ -192,8 +188,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Create PDF417 Barcode in C# – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

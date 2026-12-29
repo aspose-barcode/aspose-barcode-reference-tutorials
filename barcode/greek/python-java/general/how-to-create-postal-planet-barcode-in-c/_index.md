@@ -49,10 +49,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα Post
 url: /el/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα Postal Planet σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε γραμμωτό κώδικα postal planet** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε planet barcode** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα δείτε πώς να ρυθμίσετε τη διάσταση X, να εναλλάξετε μεταξύ γεμιστών και κενών γραμμών, και να αποθηκεύσετε τις εικόνες σε μορφή PNG.
@@ -248,8 +244,3 @@ planetEmpty.Parameters.Barcode.BackColor = System.Drawing.Color.LightGray;
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

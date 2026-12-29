@@ -7,10 +7,6 @@ weight: 11
 url: /vi/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và thiết lập kích thước cho toàn bộ hình ảnh bằng mã vạch trong Java
 
 ## Giới thiệu
@@ -118,9 +114,3 @@ Tóm lại, Aspose.BarCode for Java cung cấp một giải pháp liền mạch 
 ### Câu hỏi 5: Có lựa chọn nào cho giấy phép tạm thời không?
 
  Câu trả lời 5: Có, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

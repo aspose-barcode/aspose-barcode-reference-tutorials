@@ -43,10 +43,6 @@ title: C# barkod oluşturucu kullanarak Planet barkodu oluşturma
 url: /tr/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barkod üreteci kullanarak Planet barkodu oluşturma
 
 Eğer Planet barkodu üretebilen bir **c# barcode generator**'a ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Çözünürlüğü ayarlayan, boş çubukları çizen ve sonucu PNG görüntüsü olarak kaydeden eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -172,8 +168,3 @@ Buradan toplu üretim, farklı çıktı formatları veya insan doğrulaması iç
 - [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım kılavuz](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Planet barkodu için barcode generator C# kullanma](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

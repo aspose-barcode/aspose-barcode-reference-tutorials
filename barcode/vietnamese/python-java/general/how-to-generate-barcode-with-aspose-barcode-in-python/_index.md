@@ -53,10 +53,6 @@ title: Cách tạo mã vạch với Aspose.BarCode trong Python
 url: /vi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với Aspose.BarCode trong Python
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch** trong một dự án Python mà không phải vật lộn với các thư viện ảnh cấp thấp chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống nhãn vận chuyển, nền tảng bán vé, hay chỉ cần một QR code nhanh cho bản demo, việc thành thạo tạo mã vạch có thể tiết kiệm cho bạn hàng giờ thử nghiệm và lỗi.
@@ -249,8 +245,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cách tạo hình ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cách tô màu hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

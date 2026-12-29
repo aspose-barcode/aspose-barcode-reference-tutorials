@@ -64,10 +64,6 @@ title: PDF417 vonalkód metaadatok létrehozása C#-ban – Teljes lépésről�
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód metaadatok létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Volt már szükséged **PDF417 vonalkód metaadatok** létrehozására C#‑ban, de nem tudtad, mely tulajdonságokat kell módosítani? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor a specifikáció fájlazonosítókat, szegmensszámokat vagy egyedi időbélyegeket követel.
@@ -280,7 +276,6 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 ---
 
-
 **Legutóbb frissítve:** 2026-09-28  
 **Tesztelve a következővel:** Aspose.BarCode 24.10 for .NET  
 **Szerző:** Aspose
@@ -290,10 +285,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [PDF417 vonalkód létrehozása Aspose Barcode lépésről‑lépésre útmutatóval](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode példa: Macro PDF417 generálása C#‑ban](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Hogyan generáljunk PDF417 vonalkód képet C#‑ban az Aspose használatával](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /vi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch ma trận 2d bằng Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -223,10 +219,3 @@ Nếu bạn cần thêm hướng dẫn hoặc có câu hỏi, đừng ngần ng�
 - [Tạo mã vạch DotCode .NET (Chế độ Tự động) với Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Cách tạo mã vạch DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/net/datamatrix-barcode-configuration/)
 - [Cách tạo mã vạch Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

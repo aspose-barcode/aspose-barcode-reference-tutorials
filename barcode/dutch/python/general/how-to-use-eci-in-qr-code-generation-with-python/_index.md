@@ -35,10 +35,6 @@ title: Hoe ECI te gebruiken in QR-codegeneratie met Python
 url: /nl/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ECI te gebruiken bij QR-codegeneratie met Python
 
 Als je **hoe eci te gebruiken** bij het maken van QR-codes nodig hebt, laat deze gids de exacte stappen zien. Je zult zien hoe je QR vanuit tekst genereert, de builder leegt, en uiteindelijk de QR‑afbeelding opslaat — allemaal met een paar regels Python.
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode met ECI te genereren met Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Hoe een barcode te genereren in Python – volledige stapsgewijze gids](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /pl/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java generowanie obrazu kodu kreskowego
 
 ## Wprowadzenie
@@ -149,10 +145,3 @@ Congratulations! You have successfully learned **how to generate barcode java** 
 **Ostatnia aktualizacja:** 2026-05-04  
 **Testowano z:** Aspose.BarCode for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

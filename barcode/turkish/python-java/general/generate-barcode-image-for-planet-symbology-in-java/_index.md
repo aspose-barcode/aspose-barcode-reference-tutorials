@@ -33,10 +33,6 @@ title: Java'da Planet sembolojisi için barkod resmi oluştur
 url: /tr/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Planet sembolojisi için barkod resmi oluşturma
 
 Planet sembolojisi için **barkod resmi oluşturmanız** gerektiğinde, bu kılavuz size sürecin tamamını adım adım gösterir. Posta otomasyon sistemi ya da özel bir takip çözümü geliştiriyor olun, **planet barkodu** oluşturmayı, **özel barkod boyutları** ve (boş) çubuk hatlarıyla nasıl yapacağınızı öğreneceksiniz.
@@ -191,17 +187,10 @@ Artık Java’da Planet sembolojisi için **barkod resmi oluşturmayı**, **öze
 
 İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Dolu ve boş çubuklarla planet barkodu oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [planet barkod resmi oluşturma – Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Java’da barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

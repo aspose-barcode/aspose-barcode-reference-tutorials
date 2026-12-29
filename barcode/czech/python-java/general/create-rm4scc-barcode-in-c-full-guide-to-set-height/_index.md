@@ -31,10 +31,6 @@ title: Vytvořte čárový kód RM4SCC v C# – Kompletní průvodce nastavením
 url: /cs/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu RM4SCC v C# – Kompletní průvodce nastavením výšky
 
 Už jste někdy potřebovali **vytvořit čárový kód RM4SCC** v .NET aplikaci, ale nebyli jste si jisti, jak ovládat jeho velikost? Nejste v tom sami. Ať už budujete poštovní systém nebo logistický dashboard, správná výška čárového kódu může být rozdílem mezi úspěšným skenováním a selháním.
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

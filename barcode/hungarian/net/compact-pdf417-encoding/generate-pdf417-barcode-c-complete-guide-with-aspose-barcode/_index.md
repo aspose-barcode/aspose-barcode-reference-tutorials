@@ -66,10 +66,6 @@ title: PDF417 vonalkód generálása C#-ban – teljes útmutató az Aspose.BarC
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása C#‑ban – teljes útmutató
 
 Ha **PDF417 vonalkód C#‑ban** generálására van szüksége logisztikai vagy dokumentumkezelő rendszerhez, ez a bemutató pontosan megmutatja, hogyan teheti meg az Aspose.BarCode segítségével. Megmutatjuk, hogyan konfigurálja a vonalkódot, hogyan ágyaz be Macro PDF417 metaadatokat, és hogyan menti az eredményt PNG képként néhány sor kóddal.
@@ -235,8 +231,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal (német) ](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java vonalkód könyvtár – Vonalkód hozzáadása PDF‑hez az Aspose használatával](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

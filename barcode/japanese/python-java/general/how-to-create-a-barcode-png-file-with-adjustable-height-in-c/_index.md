@@ -43,10 +43,6 @@ title: C#で高さを調整可能なバーコードPNGファイルの作成方�
 url: /ja/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で高さ調整可能なバーコードPNGファイルを作成する方法
 
 C#で **バーコードPNGファイル** を作成する必要がある場合、このガイドで手順を正確に示します。**バーコードの生成方法** と **バーコードの高さを調整する方法** を示す、完全に実行可能なサンプルをご覧いただけます。
@@ -206,8 +202,3 @@ A: `generator.Parameters.Image.BackgroundColor = Color.White;`（または任意
 - [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [バーコード生成 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

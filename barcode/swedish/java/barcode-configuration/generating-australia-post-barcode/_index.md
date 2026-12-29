@@ -66,10 +66,6 @@ url: /sv/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod java – Skapa Australia Post-streckkod i Java
 
 ## Introduktion
@@ -192,11 +188,3 @@ Du har nu bemästrat **hur man genererar streckkod java** med Aspose.BarCode, sp
 - [Hur man genererar streckkod Java – Komplett konfigurationsguide](/barcode/java/barcode-configuration/)
 - [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

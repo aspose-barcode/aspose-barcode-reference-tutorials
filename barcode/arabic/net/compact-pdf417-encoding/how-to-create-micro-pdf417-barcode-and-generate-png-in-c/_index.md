@@ -34,10 +34,6 @@ title: كيفية إنشاء باركود micro pdf417 وتوليد PNG في C#
 url: /ar/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود micro pdf417 وتوليد PNG باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء باركود micro pdf417** لنظام التذاكر، أو ملصق جرد، أو تطبيق جوال، فإن هذا الدليل يوضح لك بالضبط **كيفية توليد PNG للباركود** باستخدام C#. ستحصل على برنامج كامل قابل للتنفيذ، شرح لكل خيار تكوين، ونصائح للتعامل مع الحالات الشائعة.
@@ -174,8 +170,3 @@ dotnet run
 * **كيفية إنشاء رموز QR باستخدام Aspose.BarCode** – سير عمل مشابه، رموز مختلفة.  
 * **تضمين PNG للباركود في بريد إلكتروني HTML** – ترميز الصورة بـ base64 وإدراجها في `<img src="data:image/png;base64,…">`.  
 * **إنشاء ملفات PDF للباركود** – دمج PNG مع مكتبة PDF مثل
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

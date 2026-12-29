@@ -44,10 +44,6 @@ title: Tạo mã vạch với dữ liệu trong C# – Hướng dẫn từng bư
 url: /vi/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch với dữ liệu trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo mã vạch với dữ liệu** trong một ứng dụng .NET nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Dù bạn đang gắn nhãn tồn kho, in vé, hay nhúng thông tin vào một lần quét trên điện thoại, việc thành thạo tạo mã vạch là một kỹ năng hữu ích cho bất kỳ nhà phát triển C# nào.
@@ -219,8 +215,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo Barcode – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Tạo ảnh Barcode DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

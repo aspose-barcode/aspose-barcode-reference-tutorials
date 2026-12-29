@@ -13,10 +13,6 @@ url: /tr/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çok Dilli PDF417 Barkod Java
 
 ## Giriş
@@ -83,10 +79,3 @@ C: Evet, Aspose.BarCode for Java, minimum API seviyesi 21 olan Android Studio pr
 **Son Güncelleme:** 2026-04-23  
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

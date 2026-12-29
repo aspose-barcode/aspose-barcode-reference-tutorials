@@ -47,10 +47,6 @@ url: /cs/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte čárový kód DotCode .NET – Přizpůsobení poměru stran
 
 Pokud potřebujete **vytvořit DotCode barcode .NET** řešení, která se vejdou do úzkých prostorů nebo splňují specifické požadavky na rozvržení, Aspose.BarCode pro .NET vám poskytuje plnou kontrolu. V tomto tutoriálu projdeme celý proces generování čárového kódu DotCode a úpravy jeho poměru stran, aby vypadal přesně tak, jak chcete na obalech, štítcích nebo mobilních obrazovkách.  
@@ -149,12 +145,3 @@ Aspose.BarCode poskytuje komplexní sadu funkcí pro generování DotCode, včet
 - [Rozšířená konfigurace textu kódu DotCode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Konfigurace strukturovaného režimu připojení DotCode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Vytvořit obrázek čárového kódu DotCode – řádky a sloupce (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

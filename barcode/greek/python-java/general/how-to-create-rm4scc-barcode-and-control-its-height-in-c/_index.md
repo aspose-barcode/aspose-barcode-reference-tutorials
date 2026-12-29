@@ -61,10 +61,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα rm4s
 url: /el/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε rm4scc barcode και να ελέγξετε το ύψος του σε C#
 
 Αν χρειάζεστε **create rm4scc barcode** για ένα σύστημα αλληλογραφίας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ταχυδρομικούς γραμμωτούς κώδικες και να ορίσετε ακριβές ύψος γραμμής. Θα δείτε τόσο την προεπιλεγμένη (αυτόματη) προσέγγιση όσο και την τεχνική ρητού ύψους, ώστε να μπορείτε να επιλέξετε τη μέθοδο που ταιριάζει στις απαιτήσεις του σχεδίου σας.
@@ -253,8 +249,3 @@ namespace PostalBarcodeDemo
 - [Πώς να δημιουργήσετε ταχυδρομικό γραμμωτό κώδικα σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Πώς να δημιουργήσετε PNG γραμμωτού κώδικα Planet με C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Πώς να ορίσετε πλάτος και να δημιουργήσετε γραμμωτό κώδικα Planet σε C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

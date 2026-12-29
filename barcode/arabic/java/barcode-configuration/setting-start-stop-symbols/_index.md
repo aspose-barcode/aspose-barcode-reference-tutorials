@@ -42,10 +42,6 @@ url: /ar/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – إنشاء صورة الباركود مع رموز البداية/النهاية
 
 ## مقدمة
@@ -201,10 +197,3 @@ generator.save(dataDir + "startAndStopSymbols.png");
 - [تحقق من صحة المجموع الاختباري وإنشاء باركود Codabar في Java باستخدام Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [إنشاء باركود باستخدام Aspose - تعيين أبعاد X و Y في Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [كيفية توليد باركود java: إنشاء صورة باركود دقيقة](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

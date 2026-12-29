@@ -32,10 +32,6 @@ title: Cara membuat contoh generator barcode di C# dengan DataBar Expanded Stack
 url: /id/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # contoh generator barcode – buat barcode DataBar Expanded Stacked dalam C#
 
 Jika Anda memerlukan **contoh generator barcode** yang berfungsi dalam proyek .NET, panduan ini menunjukkan secara tepat cara menghasilkan barcode C# menggunakan pustaka Aspose.BarCode. Anda akan melihat cara mengonfigurasi barcode DataBar Expanded Stacked untuk tata letak berbasis kolom maupun berbasis baris, dan Anda akan mendapatkan kode siap‑jalan yang menghasilkan gambar PNG.
@@ -223,8 +219,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Contoh generator barcode di C# – atur lebar dan tinggi](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

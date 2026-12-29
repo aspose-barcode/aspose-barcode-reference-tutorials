@@ -16,10 +16,6 @@ url: /sv/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodbild Java – Lägg till ram med Aspose
 
 Att skapa streckkodbilder i Java är ett vanligt behov, och många utvecklare undrar **hur man lägger till en ram** för att få streckkoden att sticka ut på utskrivna dokument eller skärmar. I den här guiden kommer du att **skapa streckkodbild java** och lära dig hur du **genererar streckkod med ram** med hjälp av Aspose.BarCode‑biblioteket, vilket ger dig full kontroll över stil, bredd, färg och marginaler.
@@ -175,10 +171,3 @@ Du har nu en komplett, end‑to‑end‑lösning för **skapa streckkodbild java
 **Senast uppdaterad:** 2026-04-12  
 **Testat med:** Aspose.BarCode 24.11 för Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

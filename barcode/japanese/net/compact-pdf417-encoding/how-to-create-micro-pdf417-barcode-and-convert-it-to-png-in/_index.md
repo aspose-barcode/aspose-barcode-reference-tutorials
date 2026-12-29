@@ -31,10 +31,6 @@ title: C#でマイクロPDF417バーコードを作成し、PNGに変換する�
 url: /ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でマイクロ PDF417 バーコードを作成し PNG に変換する方法
 
 .NET アプリケーションで **マイクロ PDF417 バーコードを作成** する必要がある場合、このチュートリアルで手順を正確に示します。標準の Micro PDF417 バーコードと GS1 準拠バージョンの両方を生成し、**バーコードを PNG に変換** して印刷やウェブ表示などの下流利用に使える、完全で実行可能なサンプルをご覧いただけます。
@@ -188,8 +184,3 @@ Barcode generation complete.
 - [C# でマイクロ PDF417 バーコードを作成し PNG として保存する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [C# でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [C# でマイクロ PDF417 バーコードを生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

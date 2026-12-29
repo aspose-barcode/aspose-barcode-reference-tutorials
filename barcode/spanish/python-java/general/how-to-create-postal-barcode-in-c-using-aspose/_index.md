@@ -36,10 +36,6 @@ title: Cómo crear un código de barras postal en C# usando Aspose
 url: /es/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un código de barras postal en C# usando Aspose
 
 Si necesita **crear un código de barras postal** para un flujo de trabajo de envío, esta guía le muestra los pasos exactos. Verá cómo configurar un objeto generador de códigos de barras en C#, ajustar dimensiones y producir una imagen PNG que cumpla con los estándares postales.
@@ -160,8 +156,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un código de barras ITF-14 .NET – Tutoriales completos de Aspose.BarCode](/barcode/english/net/)
 - [Cómo crear una zona silenciosa para código de barras ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cómo crear zona silenciosa para código de barras .NET para Code 16K usando Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

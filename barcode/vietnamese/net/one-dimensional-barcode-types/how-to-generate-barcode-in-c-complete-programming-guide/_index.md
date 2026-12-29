@@ -53,10 +53,6 @@ title: Cách tạo mã vạch trong C# – Hướng dẫn lập trình đầy đ
 url: /vi/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch** trong C# mà không phải vật lộn với những thư viện khó hiểu chưa? Bạn không phải là người duy nhất. Dù bạn cần một thẻ kho nhỏ hay một QR ticket sang trọng, việc tạo mã vạch bằng chương trình có thể tiết kiệm thời gian thực sự. Trong hướng dẫn này, chúng ta sẽ đi qua từng bước—**cách đặt kích thước**, điều chỉnh bố cục, và cuối cùng xuất **bộ tạo mã vạch cho ảnh PNG**.
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Пример генератора штрихкода на C# – уст
 url: /ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрихкодов на C# – установка ширины и высоты
 
 Если вам нужен **пример генератора штрихкодов** на C#, это руководство покажет, как установить ширину X‑dimension, как изменить высоту штриха и как сгенерировать файл изображения штрихкода. Вы увидите полностью готовую программу, которая создает два PNG‑файла с разной высотой.
@@ -219,8 +215,3 @@ class Program
 - [Как генерировать штрихкоды – одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
 - [Как установить границу для настройки штрихкода ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

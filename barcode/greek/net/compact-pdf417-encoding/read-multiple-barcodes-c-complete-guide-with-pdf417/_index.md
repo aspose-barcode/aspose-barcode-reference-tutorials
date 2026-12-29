@@ -64,10 +64,6 @@ title: Πώς να αποκωδικοποιήσετε PDF417 και να δια�
 url: /el/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκωδικοποιήσετε PDF417 και να διαβάσετε πολλαπλά barcode σε C#
 
 Έχετε ποτέ αναρωτηθεί πώς να **διαβάσετε πολλαπλά barcode C#** από μία μόνο εικόνα; Ίσως έχετε μια παρτίδα ετικετών αποστολής, ένα κολάζ εισιτηρίων ή ένα έγγραφο PDF417 που περιέχει αρκετούς κώδικες σε μία εικόνα. Στην καθημερινή μου δουλειά, αντιμετώπισα ακριβώς αυτό το πρόβλημα—μέχρι που ανακάλυψα το `BarCodeReader` του Aspose.BarCode. Αυτό το tutorial θα σας καθοδηγήσει στη διαδικασία αποκωδικοποίησης κάθε barcode σε μια εικόνα, θα εντοπίσει αν κάθε PDF417 είναι σε συμπαγή (truncated) λειτουργία, και θα διαχειριστεί τα αποτελέσματα με καθαρό τρόπο.
@@ -266,10 +262,3 @@ license.SetLicense("Aspose.BarCode.lic");
 **Τελευταία ενημέρωση:** 2026-10-04  
 **Δοκιμάστηκε με:** Aspose.BarCode 23.9 for .NET  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

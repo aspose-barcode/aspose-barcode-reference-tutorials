@@ -52,10 +52,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود ITF-14 .NET – دروس شاملة Aspose.BarCode
 
 في هذا الدليل ستكتشف كيفية **create ITF-14 barcode .NET** باستخدام Aspose.BarCode لـ .NET. سواءً كنت تبني حلًا للتعبئة، أو نظام إدارة مستودعات، أو أي تطبيق يحتاج إلى باركود GTIN‑14 مكون من 14 رقمًا موثوقًا، سنرشدك عبر المفاهيم الأساسية، خيارات التخصيص، ونصائح الممارسات المثلى. ستحصل على صورة واضحة عن سبب كون ITF‑14 المعيار الصناعي لحاويات الشحن وكيف يجعل Aspose.BarCode التنفيذ بسيطًا.
@@ -171,14 +167,8 @@ generator.Save("itf14.png", BarCodeImageFormat.Png);
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء نوع حد باركود ITF-14](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [دروس مولد الباركود c# – تخصيص نسب أبعاد باركود Code 16K مع Aspose.BarCode لـ .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ title: Comment utiliser un générateur de codes-barres C# pour créer des codes
 url: /fr/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser un générateur de code‑barres C# pour créer des codes‑barres DataBar avec des colonnes et des lignes personnalisées
 
 Si vous avez besoin d'un **générateur de code‑barres c#** capable de produire des codes‑barres DataBar avec des configurations précises de colonnes et de lignes, ce tutoriel vous montre exactement comment faire. Vous verrez pourquoi ajuster les colonnes et les lignes est important, et vous obtiendrez un exemple complet, prêt à l'exécution, qui crée à la fois un code‑barres DataBar Expanded Stacked à 4 colonnes et à 3 lignes.
@@ -251,14 +247,8 @@ Chaque sujet s’appuie sur les bases présentées ici et vous aide à créer de
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

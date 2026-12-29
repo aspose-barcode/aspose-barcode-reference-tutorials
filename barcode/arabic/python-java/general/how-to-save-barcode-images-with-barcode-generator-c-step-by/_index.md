@@ -61,10 +61,6 @@ title: كيفية حفظ صور الباركود باستخدام مولد ال�
 url: /ar/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **how to save barcode** ملفات من تطبيق .NET، يوضح لك هذا الدليل الشيفرة الدقيقة التي يمكنك نسخها ولصقها. سواءً كنت تبني نظامًا للبريد، أو نقطة دفع تجزئة، أو لوحة تحكم لوجستية، سترى كيفية إنشاء باركودات بريدية من نوع Planetary و RM4SCC وتخزينها كملفات PNG على القرص.
@@ -263,8 +259,3 @@ All barcode images have been saved successfully.
 - [كيفية إنشاء باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء وضبط ارتفاع باركود Databar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

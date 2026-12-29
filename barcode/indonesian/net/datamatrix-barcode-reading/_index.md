@@ -52,10 +52,6 @@ url: /id/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Barcode DataMatrix
 
 Jika Anda perlu **cara membaca datamatrix** secara efisien dalam lingkungan .NET, panduan ini memberikan langkah‑demi‑langkah cara membaca, mengonfigurasi structured append, dan menghasilkan barcode DataMatrix dengan Aspose.BarCode untuk .NET. Anda akan melihat mengapa perpustakaan ini menjadi pilihan utama, apa yang harus dipersiapkan sebelumnya, dan di mana menemukan potongan kode yang paling berguna.
@@ -132,10 +128,3 @@ Pelajari cara menghasilkan barcode DataMatrix di .NET menggunakan Aspose.BarCode
 - [Cara Menghasilkan Barcode DataMatrix Menggunakan Aspose.BarCode untuk .NET – Panduan Langkah demi Langkah](/barcode/net/datamatrix-barcode-configuration/)
 - [Cara Membaca DataMatrix Append dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Hasilkan barcode DataMatrix dalam mode ASCII dengan Aspose.BarCode untuk .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

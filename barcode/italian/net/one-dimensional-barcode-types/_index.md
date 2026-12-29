@@ -7,12 +7,7 @@ weight: 25
 url: /it/net/one-dimensional-barcode-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tipi di codici a barre unidimensionali
-
 
 ## introduzione
 
@@ -118,9 +113,3 @@ Impara a generare un'immagine PNG di un codice a barre in C# usando Aspose.BarCo
 In questa serie di tutorial, abbiamo approfondito il mondo dei tipi di codici a barre unidimensionali, concentrandoci sulla loro configurazione e personalizzazione. Con Aspose.BarCode per .NET, il processo è reso semplice, garantendo la possibilità di creare codici a barre su misura per le tue esigenze. Quindi, che tu sia uno sviluppatore esperto o che tu abbia appena iniziato, questi tutorial ti consentiranno di sfruttare la potenza dei codici a barre unidimensionali nei tuoi progetti .NET. Inizia subito e libera il potenziale della tecnologia dei codici a barre!
 
 Con questo articolo non solo acquisirai conoscenze sui vari tipi di codici a barre unidimensionali, ma avrai anche la sicurezza necessaria per implementarli nei tuoi progetti. Buona programmazione!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

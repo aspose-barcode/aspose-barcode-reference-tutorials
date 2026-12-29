@@ -51,10 +51,6 @@ title: 4‑oszlopos Databar vonalkód létrehozása C#‑ban – lépésről‑l
 url: /hu/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 4‑oszlopos databar vonalkód létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban **4‑oszlopos databar vonalkódot** kell létrehoznod, ez a tutorial pontosan megmutatja, hogyan. Végigvezetünk egy DataBar Expanded Stacked vonalkód generálásán, négy oszlop beállításán, és az eredmény PNG képként való mentésén.
@@ -233,8 +229,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to read DataMatrix barcodes
 
 If you need to **how to read datamatrix** efficiently in a .NET environment, this guide gives you a step‑by‑step walkthrough of reading, configuring structured append, and generating DataMatrix barcodes with Aspose.BarCode for .NET. You’ll see why the library is a top choice, what you must prepare beforehand, and where to find the most useful code snippets.
@@ -134,11 +130,3 @@ A: Yes—use the `BarcodeReader` with `ReadMultipleBarcodes` set to `true` and p
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
 - [How to Read DataMatrix Append with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

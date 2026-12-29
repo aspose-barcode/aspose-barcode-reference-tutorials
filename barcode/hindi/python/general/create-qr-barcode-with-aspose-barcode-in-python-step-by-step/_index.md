@@ -53,10 +53,6 @@ title: Python में Aspose.BarCode के साथ QR बारकोड �
 url: /hi/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.BarCode के साथ QR बारकोड बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको Python में **QR बारकोड बनाना** है, तो यह ट्यूटोरियल Aspose.BarCode लाइब्रेरी का उपयोग करके पूरी प्रक्रिया को समझाता है। चाहे आप प्रोडक्ट आईडी, बहुभाषी टेक्स्ट, या कस्टम डेटा एन्कोड कर रहे हों, आप देखेंगे कि कैसे विस्तारित कोडटेक्स्ट बनाएं, विज़ुअल सेटिंग्स को समायोजित करें, और अंतिम इमेज को एक ही चलाने योग्य स्क्रिप्ट में सहेजें।
@@ -257,8 +253,3 @@ print(f"Barcode saved to {output_file}")
 - [Aspose.BarCode के साथ .NET के लिए डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose .NET में बारकोड बनाएं - DataMatrix कोड टेक्स्ट कॉन्फ़िगर करना](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

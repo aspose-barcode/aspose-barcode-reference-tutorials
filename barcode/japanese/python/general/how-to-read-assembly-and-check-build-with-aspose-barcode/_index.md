@@ -47,10 +47,6 @@ title: Aspose.Barcode を使用してアセンブリを読み取り、ビルド�
 url: /ja/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode でアセンブリを読み取り、ビルドを確認する方法
 
 Aspose.Barcode ライブラリから **アセンブリ情報の読み取り方法** が必要な場合、このガイドが完全なソリューションを提供します。また、**バージョン取得方法** と **ビルド日付の確認方法** も、数行の Python コードで学べます。
@@ -251,8 +247,3 @@ Happy coding!
 - [Aspose.Barcode のバージョンを表示する方法 (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Python 用 Aspose.Barcode のライセンス設定方法 – 完全ガイド](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Python で Aspose.Barcode を使用してバーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

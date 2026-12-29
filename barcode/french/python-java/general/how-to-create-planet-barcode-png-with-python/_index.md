@@ -54,10 +54,6 @@ title: Comment créer un code‑barres planétaire PNG avec Python
 url: /fr/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres Planet PNG avec Python
 
 Si vous devez **créer un code‑barres Planet PNG**, ce tutoriel vous guide à travers le processus complet en utilisant Python. Vous apprendrez également **comment générer un code‑barres Planet** étape par étape, configurer son apparence et enregistrer le résultat sous forme d’image PNG de haute qualité.
@@ -178,17 +174,10 @@ Vous savez maintenant comment **créer un code‑barres Planet PNG** avec Python
 
 N’hésitez pas à expérimenter avec différentes valeurs de données, tailles d’image et formats de sortie. Lorsque vous serez prêt, intégrez le script dans votre flux de travail plus large et profitez d’une génération de codes‑barres fiable et programmatique.
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

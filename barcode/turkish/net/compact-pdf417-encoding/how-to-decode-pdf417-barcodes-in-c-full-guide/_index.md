@@ -33,10 +33,6 @@ title: C#'ta PDF417 barkodlarını nasıl çözeriz – tam rehber
 url: /tr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 barkodlarını nasıl çözeriz – tam kılavuz
 
 Bir .NET projesinde **how to decode pdf417**'e ihtiyacınız varsa, bu öğretici size tam adımları gösterir. Tek bir görüntüden birden fazla barkodu nasıl okuyacağınızı ve barkod verilerini net bir konsol çıktısında nasıl görüntüleyeceğinizi göreceksiniz. Sonunda, eksiksiz bir şekilde Macro PDF417 çözümlemesini yapan, çalıştırmaya hazır bir C# programına sahip olacaksınız.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [C#'ta PDF417 Nasıl Okunur – Tam Barkod Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [PDF417 Barkodunda Hata Seviyesi Nasıl Ayarlanır – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

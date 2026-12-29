@@ -58,10 +58,6 @@ title: Generovat čárový kód z textu pomocí Aspose.BarCode – C# průvodce
 url: /cs/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu z textu pomocí Aspose.BarCode – C# průvodce
 
 Generování čárového kódu z textu pomocí Aspose.BarCode je překvapivě jednoduché. V tomto tutoriálu si projdeme **jak generovat čárový kód**, upravíme rozložení sloupců a nakonec **uložíme obrázek čárového kódu** jako soubor PNG. Ať už budujete systém pro prodej vstupenek, tiskárnu štítků ve skladu, nebo jen experimentujete s kódy ve stylu QR, níže uvedené kroky vás rychle dostanou k cíli.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

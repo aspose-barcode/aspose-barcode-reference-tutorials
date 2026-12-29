@@ -52,10 +52,6 @@ title: C#'ta ayarlanabilir yükseklikte barkod resmi nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile ayarlanabilir yüksekliğe sahip barkod resmi nasıl oluşturulur
 
 Bir satış noktası sistemi veya envanter takip uygulaması için C# ile barkod resmi oluşturmanız gerekiyorsa, bu kılavuz tam iş akışını gösterir. Barkod parametrelerini nasıl ayarlayacağınızı, barkod yüksekliğini nasıl değiştireceğinizi ve görsel gereksinimlere uygun barkod PNG dosyaları oluşturmayı öğreneceksiniz.
@@ -212,17 +208,10 @@ Artık C#’ta **barkod resmi oluşturma**, **barkod boyutlarını ayarlama**, *
 
 Sonraki adımda, **kullanıcı girişiyle barkod yüksekliğini dinamik olarak değiştirme**, Aspose.PDF ile PDF raporlarına barkod ekleme veya `EncodeTypes.QR` ile QR‑kod üretimine geçiş gibi ilgili konuları keşfedin. Farklı sembolojiler ve çıktı formatlarıyla deney yaparak C#’ta barkod oluşturma konusunda tam bir uzmanlık kazanın.
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

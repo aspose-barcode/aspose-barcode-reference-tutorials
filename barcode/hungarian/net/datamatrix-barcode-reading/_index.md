@@ -53,10 +53,6 @@ url: /hu/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a DataMatrix vonalkódokat
 
 Ha hatékonyan szeretne **hogyan olvassuk a DataMatrix**-t egy .NET környezetben, ez az útmutató lépésről‑lépésre bemutatja a beolvasást, a strukturált hozzáfűzés konfigurálását, és a DataMatrix vonalkódok generálását az Aspose.BarCode for .NET segítségével. Megtudja, miért a könyvtár első választás, mit kell előre előkészíteni, és hol találja a leghasznosabb kódrészleteket.
@@ -129,10 +125,3 @@ V: Igen—használja a `BarcodeReader`‑t a `ReadMultipleBarcodes` `true` ért�
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET‑el – Lépésről‑lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
 - [Hogyan olvassuk a DataMatrix hozzáfűzést az Aspose.BarCode for .NET‑el](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [DataMatrix vonalkód generálása ASCII módban az Aspose.BarCode for .NET (C#) segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: วิธีใช้ตัวสร้างบาร์โค้ด C# 
 url: /th/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ C# barcode generator เพื่อสร้าง Planet barcode
 
 หากคุณต้องการ **c# barcode generator** ที่สามารถสร้าง Planet barcode ได้ บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ ซึ่งปรับความละเอียด เรนเดอร์บาร์ที่ว่างเปล่า และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -174,8 +170,3 @@ BarcodeGenerator planetBarcode = new BarcodeGenerator(EncodeTypes.Planet, "98765
 - [วิธีตั้งความกว้างและสร้าง Planet barcode ด้วย C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [วิธีบันทึกภาพ barcode ด้วย Barcode Generator C# – คู่มือขั้นตอน](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [วิธีใช้ barcode generator C# สำหรับ Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

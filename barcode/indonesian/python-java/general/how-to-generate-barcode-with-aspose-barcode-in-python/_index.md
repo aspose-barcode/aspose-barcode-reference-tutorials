@@ -53,10 +53,6 @@ title: Cara menghasilkan barcode dengan Aspose.BarCode di Python
 url: /id/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode dengan Aspose.BarCode di Python
 
 Pernah bertanya-tanya **how to generate barcode** dalam proyek Python tanpa berurusan dengan perpustakaan gambar tingkat rendah? Anda tidak sendirian. Baik Anda sedang membangun sistem label pengiriman, platform tiket, atau hanya membutuhkan QR code cepat untuk demo, menguasai pembuatan barcode dapat menghemat jam‑jam percobaan‑dan‑kesalahan.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cara Mewarnai Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

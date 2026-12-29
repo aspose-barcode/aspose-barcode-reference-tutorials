@@ -52,10 +52,6 @@ url: /ru/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать штрих‑код Java и извлекать регион из изображений
 
 В современных Java‑приложениях **чтение штрих‑кода из изображения** является частой задачей — независимо от того, создаёте ли вы системы учёта, проверку билетов или решения, ориентированные на мобильные устройства. Aspose.BarCode for Java упрощает эту задачу, позволяя извлекать точную информацию о регионе штрих‑кода всего несколькими строками кода. В этом руководстве мы пройдём полный **пример считывателя штрих‑кода Java**, покажем, как **распознавать штрих‑код на изображении**, и объясним, почему извлечение региона штрих‑кода важно для последующей обработки.
@@ -178,10 +174,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /cs/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód v Javě – Vytvoření čárového kódu Australia Post v Javě
 
 ## Úvod
@@ -194,11 +190,3 @@ Nyní ovládáte **jak generovat čárový kód v Javě** pomocí Aspose.BarCode
 - [Jak generovat čárový kód v Javě – Kompletní průvodce konfigurací](/barcode/java/barcode-configuration/)
 - [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Generování čárového kódu v Javě – Nastavení rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

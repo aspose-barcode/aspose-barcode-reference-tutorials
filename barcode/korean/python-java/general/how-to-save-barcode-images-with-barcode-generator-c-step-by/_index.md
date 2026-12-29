@@ -61,10 +61,6 @@ title: Barcode Generator C#를 사용하여 바코드 이미지를 저장하는 
 url: /ko/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# 로 바코드 이미지를 저장하는 방법 – 단계별 가이드
 
 .NET 애플리케이션에서 **바코드 저장 방법**이 필요하다면, 이 가이드에서는 복사‑붙여넣기 할 수 있는 정확한 코드를 보여줍니다. 메일링 시스템, 소매 결제, 물류 대시보드 등 어떤 작업을 하든, 행성 바코드와 RM4SCC 우편 바코드를 생성하고 PNG 파일로 디스크에 저장하는 방법을 확인할 수 있습니다.
@@ -265,8 +261,3 @@ Happy coding, and may your barcodes always scan on the first try!
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

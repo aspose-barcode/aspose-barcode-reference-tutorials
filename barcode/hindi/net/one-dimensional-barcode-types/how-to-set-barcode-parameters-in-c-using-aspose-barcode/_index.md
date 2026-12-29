@@ -32,10 +32,6 @@ title: Aspose.BarCode का उपयोग करके C# में बार
 url: /hi/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode का उपयोग करके बारकोड पैरामीटर कैसे सेट करें
 
 यदि आपको C# प्रोजेक्ट में **how to set barcode** विकल्प सेट करने की आवश्यकता है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप सीखेंगे कि बारकोड कैसे बनाएं, X‑डायमेंशन को कॉन्फ़िगर करें, कॉलम काउंट चुनें, और परिणाम को PNG फ़ाइल के रूप में सहेजें—सभी एक ही चलाने योग्य उदाहरण के साथ।
@@ -196,8 +192,3 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET के साथ Aztec बारकोड कैसे बनाएं](/barcode/english/net/aztec-barcode-encoding/)
 - [Aspose.BarCode के साथ बारकोड – कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

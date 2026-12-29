@@ -51,10 +51,6 @@ url: /th/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีถอดรหัสบาร์โค้ดใน Java ด้วย Aspose.BarCode อย่างรวดเร็ว
 
 ## บทนำ
@@ -174,10 +170,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [อ่านบาร์โค้ด Java: ตัวอ่านบาร์โค้ดประสิทธิภาพสูงสำหรับการประมวลผลภาพที่เร็วขึ้น](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [อ่านบาร์โค้ดจากภาพ – การเชี่ยวชาญการสกัดข้อมูลพื้นที่บาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – การรับคุณภาพการจดจำบาร์โค้ดเป็นเปอร์เซ็นต์](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan készítsünk kiterjesztett kódszöveget Pythonban az ExtCodetext
 url: /hu/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre kiterjesztett kódszöveget Pythonban az ExtCodetextBuilder segítségével
 
 Ha **kiterjesztett kódszöveget** kell létrehoznod vonalkód vagy data‑matrix alkalmazásokhoz, ez az útmutató pontosan megmutatja, hogyan teheted ezt Pythonban. Megtanulod, hogyan kombinálj egyszerű szöveget, hogyan adj hozzá ECI (Extended Channel Interpretation) szakaszokat Unicode karakterekhez, és hogyan kapj egyetlen, helyesen formázott karakterláncot, amely készen áll a kódolásra.
@@ -274,8 +270,3 @@ Most már tudod, hogyan **hozz létre kiterjesztett kódszöveget** Pythonban az
 3. Szerezd meg a végső karakterláncot, és add át a vonalkód generátorodnak.
 
 A fenti minta követésével bármilyen ASCII és Unicode adatkeveréket kezelhetsz, elkerülheted a gyakori kódolási hibákat, és olyan vonalkód‑kész karakterláncokat állíthatsz elő, amelyek széles skánerkészletben működnek. Kísérletezz különböző ECI-kkel, integráld a buildert az adatfolyamodba, és szilárd alapot kapsz minden kiterjesztett‑kódszöveg igényedhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

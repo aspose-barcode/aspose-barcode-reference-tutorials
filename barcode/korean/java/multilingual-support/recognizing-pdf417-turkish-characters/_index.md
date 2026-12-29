@@ -14,10 +14,6 @@ url: /ko/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 터키어 문자가 포함된 PDF417 바코드 읽는 방법
 
 ## 소개
@@ -122,10 +118,3 @@ Aspose.BarCode for Java를 사용하면 **터키어 문자가 포함된 PDF417**
 **마지막 업데이트:** 2026-04-23  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

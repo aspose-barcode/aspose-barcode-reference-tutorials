@@ -37,10 +37,6 @@ title: Cách lấy thông tin Aspose.Barcode trong Python – hướng dẫn t�
 url: /vi/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy thông tin Aspose.Barcode trong Python – hướng dẫn đầy đủ
 
 Nếu bạn cần lấy thông tin Aspose.Barcode trong Python, bài viết này sẽ chỉ cho bạn cách thực hiện chính xác. Khi kết thúc hướng dẫn, bạn sẽ thấy tên sản phẩm, phiên bản assembly, phiên bản file, số phiên bản chính và phụ, và ngày phát hành được in ra console.
@@ -165,8 +161,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách in phiên bản thư viện trong Python bằng Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Cách hiển thị thông tin từ thư viện barcode trong Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Cách thiết lập License trong Aspose.BarCode cho Python – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

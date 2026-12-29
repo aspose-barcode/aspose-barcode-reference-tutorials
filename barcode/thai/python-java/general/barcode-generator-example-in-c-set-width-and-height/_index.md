@@ -33,10 +33,6 @@ title: ตัวอย่างการสร้างบาร์โค้ด�
 url: /th/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างการสร้างบาร์โค้ดใน C# – ตั้งค่าความกว้างและความสูง
 
 หากคุณต้องการ **ตัวอย่างการสร้างบาร์โค้ด** ใน C# คู่มือนี้จะแสดงวิธีตั้งค่าความกว้างของ X‑dimension, วิธีเปลี่ยนความสูงของบาร์, และวิธีสร้างไฟล์ภาพบาร์โค้ด คุณจะได้เห็นโปรแกรมที่ทำงานได้เต็มรูปแบบซึ่งสร้างไฟล์ PNG สองไฟล์ที่มีความสูงต่างกัน
@@ -215,8 +211,3 @@ class Program
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/)
 - [วิธีตั้งค่าขอบสำหรับการปรับแต่งบาร์โค้ด ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

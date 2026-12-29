@@ -47,10 +47,6 @@ title: Wie man einen PDF417‑Barcode mit benutzerdefiniertem Layout in C# erste
 url: /de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen PDF417‑Barcode mit benutzerdefiniertem Layout in C# erstellt
 
 Wenn Sie **einen PDF417‑Barcode** für ein Ticket‑System, ein Inventar‑Tag oder das Scannen in einer mobilen App benötigen, zeigt dieses Tutorial den kompletten Prozess. Sie sehen, wie Sie PDF417 schnell erzeugen und wie Sie PDF417‑Einstellungen wie Spalten und Zeilen anpassen, sodass der Barcode in Ihre Design‑Beschränkungen passt.
@@ -252,8 +248,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcode in C# erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Wie man Barcode erzeugt und PDF417‑Barcode in C# anpasst](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Wie man PDF417‑Barcode erstellt und PNG in C# exportiert](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

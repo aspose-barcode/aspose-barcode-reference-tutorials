@@ -37,10 +37,6 @@ title: C#'ta Databar yığılmış barkod nasıl oluşturulur – adım adım re
 url: /tr/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta databar stacked barkod nasıl oluşturulur – adım adım rehber
 
 Bir .NET uygulamasında **databar stacked barkod** oluşturmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. X‑boyutunu nasıl yapılandıracağınızı, en‑boy oranını nasıl değiştireceğinizi ve barkodu PNG dosyaları olarak nasıl kaydedeceğinizi göreceksiniz.
@@ -209,17 +205,10 @@ Sonraki adımda, **DataBar Stacked Omnidirectional** tarama en iyi uygulamaları
 
 İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

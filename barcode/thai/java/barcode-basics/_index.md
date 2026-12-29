@@ -64,10 +64,6 @@ url: /th/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดและเพิ่มลงใน PDF ด้วย Java
 
 ## บทนำ
@@ -196,10 +192,3 @@ pdf.save("output.pdf");
 - [วิธีอ่านบาร์โค้ดจาก PDF ใน Java ด้วย Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [สร้างบาร์โค้ดใน Java ด้วย Aspose.BarCode – ระบุสัญลักษณ์](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [วิธีสร้างบาร์โค้ดใน Java: การสร้างและตั้งค่าขนาดสำหรับภาพทั้งหมด](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

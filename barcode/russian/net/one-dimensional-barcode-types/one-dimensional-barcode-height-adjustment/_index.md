@@ -9,10 +9,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательской высоты штрих‑кода – Одномерные штрих‑коды
 
 Когда вам нужно **создать пользовательскую высоту штрих‑кода** в приложении .NET, Aspose.BarCode for .NET предоставляет полный контроль над визуальным отображением одномерных штрих‑кодов. Независимо от того, создаёте ли вы этикетки для инвентаря, чеки в точке продаж или транспортные бирки, возможность точно настроить высоту штрих‑кода обеспечивает оптимальную читаемость сканером и аккуратный внешний вид. В этом пошаговом руководстве мы рассмотрим всё, что необходимо знать для изменения высоты одномерного штрих‑кода с помощью Aspose.BarCode for .NET.
@@ -117,10 +113,3 @@ A: Обратитесь к документации [здесь](https://referen
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hoe een barcode met aangepaste grootte te genereren en de afbeelding op t
 url: /nl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode met aangepaste grootte te genereren en afbeelding op te slaan in C#
 
 Als je **hoe je een barcode moet genereren** in een .NET‑applicatie, laat deze tutorial je een volledige oplossing zien. Je zult zien hoe je de **aangepaste barcode‑grootte** kunt aanpassen en **barcode‑afbeeldingen** kunt opslaan met slechts een paar regels C#‑code.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode for .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hoe PDF417‑barcode te genereren met Aspose – Complete gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

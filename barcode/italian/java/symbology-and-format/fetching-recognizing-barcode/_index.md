@@ -16,10 +16,6 @@ url: /it/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi Barcode Java – Recupera e Riconosci i Barcode
 
 ## Introduzione
@@ -149,10 +145,3 @@ A: Puoi ottenere una licenza temporanea **[qui](https://purchase.aspose.com/temp
 **Ultimo Aggiornamento:** 2026-04-29  
 **Testato Con:** Aspose.BarCode for Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

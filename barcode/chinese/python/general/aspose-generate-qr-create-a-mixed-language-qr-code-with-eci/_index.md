@@ -32,10 +32,6 @@ title: Aspose 生成 QR：使用 Python 创建带 ECI 的混合语言二维码
 url: /zh/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 生成 QR：在 Python 中使用 ECI 创建混合语言 QR 码
 
 如果您需要生成包含多种语言的 **aspose generate qr** 图像，本指南将向您展示如何仅用几行 Python 代码实现。您将学习如何添加 ECI（扩展通道标识符）段，组合普通文本和编码文本，最终生成一个能够显示英文和俄文字符的 QR 条码字符串。
@@ -193,7 +189,6 @@ print(f"QR code saved to {output_file}")
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
@@ -201,8 +196,3 @@ print(f"QR code saved to {output_file}")
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [使用 extcodetextbuilder aspose：生成带混合 ECI 文本的 QR 码](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [如何使用 Aspose.Barcode Python 生成带 ECI 的条码](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

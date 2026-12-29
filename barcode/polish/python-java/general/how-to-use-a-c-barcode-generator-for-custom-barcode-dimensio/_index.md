@@ -36,10 +36,6 @@ title: Jak używać generatora kodów kreskowych w C# do własnych wymiarów kod
 url: /pl/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych w C# do niestandardowych wymiarów kodu kreskowego
 
 Jeśli potrzebujesz **c# barcode generator**, który pozwala **zmieniać rozmiar kodu kreskowego** w locie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Wygenerujemy kod DataBar Expanded Stacked, dostosujemy jego szerokość i wysokość, ustawiając niestandardowe kolumny i wiersze, oraz zapisujemy trzy przykładowe obrazy.
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak dostosować rozmiar kodu kreskowego – współczynnik proporcji Codablock F przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

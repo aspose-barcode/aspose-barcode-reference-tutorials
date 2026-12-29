@@ -10,10 +10,6 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration du rapport large‑étroit unidimensionnel
 
 Vous cherchez à **générer des codes-barres** facilement dans vos applications .NET ? Aspose.BarCode for .NET rend la génération de codes-barres dans les projets Visual Studio simple et puissante. Dans ce tutoriel, nous allons parcourir la création de codes-barres unidimensionnels avec un rapport large‑étroit personnalisé, expliquer pourquoi ce rapport est important, et vous montrer comment l’ajuster pour différents environnements de numérisation.
@@ -149,10 +145,3 @@ R : Oui, la propriété `WideNarrowRatio` s’applique à toutes les symbologi
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

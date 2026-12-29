@@ -49,10 +49,6 @@ title: Tạo mã vạch PNG trong Python – Hướng dẫn đầy đủ Aspose.
 url: /vi/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo barcode png trong Python – Hướng dẫn đầy đủ Aspose.Barcode
 
 Bạn có bao giờ tự hỏi làm thế nào để **create barcode png** mà không phải vật lộn với các thư viện ảnh cấp thấp không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách nhanh chóng, đáng tin cậy để chuyển dữ liệu thô thành một mã vạch PNG sạch sẽ, và Aspose.Barcode làm cho việc này trở nên dễ dàng.
@@ -229,8 +225,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Cách lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Cách tạo ảnh barcode code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

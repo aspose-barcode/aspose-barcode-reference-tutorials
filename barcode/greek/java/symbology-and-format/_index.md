@@ -16,10 +16,6 @@ url: /el/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία QR Code Java – Συμβολολογία και Μορφή
 
 ## Εισαγωγή
@@ -121,10 +117,3 @@ A: Απόλυτα – η βιβλιοθήκη μπορεί να επαναλάβ
 **Τελευταία ενημέρωση:** 2026-04-29  
 **Δοκιμάστηκε με:** Aspose.BarCode for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

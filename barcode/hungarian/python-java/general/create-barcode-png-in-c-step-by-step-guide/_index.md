@@ -54,10 +54,6 @@ title: Barcode PNG létrehozása C#‑ban – lépésről‑lépésre útmutató
 url: /hu/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban **barcode PNG**‑t kell létrehoznod, ez a tutorial pontosan megmutatja, hogyan. Generálni fogsz egy stacked omnidirectional DataBar vonalkódot, PNG fájlként mented, és megtanulod, **hogyan változtasd meg az arányt** különböző szkennelési környezetekhez.
@@ -204,8 +200,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Barcode PNG létrehozása – DataMatrix arány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi aránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan testre szabjuk a vonalkódot – Codablock F arány az Aspose.BarCode for .NET‑tel](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

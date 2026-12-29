@@ -14,10 +14,6 @@ url: /el/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση barcode από PDF σε Java
 
 ## Εισαγωγή
@@ -157,10 +153,3 @@ while (extractor.hasNextImage()) {
 **Τελευταία Ενημέρωση:** 2026-04-08  
 **Δοκιμάστηκε Με:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

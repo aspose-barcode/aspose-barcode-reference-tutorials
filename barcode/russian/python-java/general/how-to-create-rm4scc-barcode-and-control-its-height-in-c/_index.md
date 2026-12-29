@@ -58,10 +58,6 @@ title: Как создать штрих‑код rm4scc и управлять е
 url: /ru/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код rm4scc и задать его высоту в C#
 
 Если вам нужно **создать штрих‑код rm4scc** для почтовой системы, это руководство покажет, как именно генерировать почтовые штрих‑коды и задавать точную высоту полос. Вы увидите как подход с автоматическим размером, так и технику явного указания высоты, чтобы выбрать метод, соответствующий вашим требованиям к дизайну.
@@ -250,8 +246,3 @@ namespace PostalBarcodeDemo
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

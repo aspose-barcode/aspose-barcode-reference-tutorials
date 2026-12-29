@@ -50,10 +50,6 @@ title: 使用 Aspose.BarCode 在 Python 中建立 QR 條碼 – 逐步指南
 url: /zh-hant/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 在 Python 中建立 QR 條碼 – 步驟指南
 
 如果您需要在 Python 中 **建立 QR 條碼**，本教學將帶您一步步使用 Aspose.BarCode 函式庫完成整個流程。無論是編碼產品編號、多語言文字或自訂資料，您都會看到如何組合延伸的 codetext、調整視覺設定，並在單一可執行腳本中儲存最終影像。
@@ -256,8 +252,3 @@ print(f"Barcode saved to {output_file}")
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

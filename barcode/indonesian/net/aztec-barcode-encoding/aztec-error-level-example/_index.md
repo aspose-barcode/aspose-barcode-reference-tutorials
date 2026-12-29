@@ -37,10 +37,6 @@ url: /id/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat aztec barcode .net dengan koreksi kesalahan
 
 Dalam tutorial langkah‑demi‑langkah ini, Anda akan belajar cara **membuat aztec barcode .net** gambar yang mencakup tingkat koreksi kesalahan yang berbeda menggunakan perpustakaan Aspose.BarCode untuk .NET. Apakah Anda memerlukan barcode yang kuat untuk pengemasan, tiket, atau pemindaian seluler, mengontrol tingkat kesalahan membantu Anda menyeimbangkan kapasitas data dan ketahanan terhadap kerusakan. Kami akan membahas setiap opsi konfigurasi, menunjukkan kode tepat yang Anda perlukan, dan menjelaskan mengapa setiap pengaturan penting.
@@ -182,11 +178,3 @@ Jika Anda menemui tantangan, komunitas aktif di [Aspose.BarCode forum](https://f
 - [Pengkodean Teks Kode Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Menguasai Mode Simbol Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

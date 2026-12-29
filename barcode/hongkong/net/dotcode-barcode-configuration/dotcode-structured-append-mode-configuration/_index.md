@@ -77,10 +77,6 @@ url: /zh-hant/net/dotcode-barcode-configuration/dotcode-structured-append-mode-c
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 DotCode 條碼 .NET – 結構化追加模式與 Aspose
 
 ## 介紹
@@ -243,11 +239,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [使用 Aspose.BarCode 建立 DotCode 條碼 .NET（自動模式）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [使用 Aspose.BarCode for .NET 的 DotCode 編碼模式（位元組）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [如何使用 Aspose.BarCode for .NET 建立 DotCode 延伸代碼文字](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

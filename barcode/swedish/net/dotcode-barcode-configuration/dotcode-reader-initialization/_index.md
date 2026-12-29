@@ -65,10 +65,6 @@ url: /sv/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar DotCode med Aspose.BarCode för .NET
 
 ## Introduktion
@@ -189,11 +185,3 @@ A5: Ja, du kan ladda ner en gratis provversion på [Aspose.BarCode free trial pa
 - [Hur man genererar DotCode‑streckkoder – Konfigurationsguide](/barcode/net/dotcode-barcode-configuration/)
 - [Skapa DotCode‑streckkod .NET (Auto‑läge) med Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

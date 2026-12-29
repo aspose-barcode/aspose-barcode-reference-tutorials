@@ -63,10 +63,6 @@ title: Как изменить размер штрихкода в C# с помо
 url: /ru/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер штрих‑кода в C# с помощью DataBar Stacked
 
 Если вам нужно **изменить размер штрих‑кода** в приложении .NET, это руководство покажет точные шаги с использованием генератора штрих‑кода DataBar Stacked Omni‑Directional. Вы увидите, как управлять X‑размером в пикселях, регулировать соотношение сторон штрих‑кода и сохранять результат в файл PNG.
@@ -206,8 +202,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [Как настроить размер штрих‑кода – соотношение сторон Codablock F с Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как генерировать и регулировать высоту штрих‑кода One‑Dimensional Databar с Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

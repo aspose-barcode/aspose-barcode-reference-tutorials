@@ -49,10 +49,6 @@ title: Как заполнить штрих‑код в C# с помощью Asp
 url: /ru/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заполнить штрих‑код в C# с помощью Aspose.BarCode
 
 Если вам нужно **заполнить штрих‑код** в приложении .NET, этот учебник покажет полный процесс. Вы сгенерируете почтовый штрих‑код Planet со сплошными полосами, а затем создадите версию того же штрих‑кода с пустыми полосами, изменив лишь одну строку кода.
@@ -207,17 +203,10 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

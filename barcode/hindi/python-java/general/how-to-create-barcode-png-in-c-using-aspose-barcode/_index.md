@@ -45,10 +45,6 @@ title: C# में Aspose.Barcode का उपयोग करके बार
 url: /hi/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Barcode का उपयोग करके बारकोड PNG कैसे बनाएं
 
 यदि आपको C# कोड से **बारकोड PNG** फ़ाइलें बनानी हैं, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। चाहे आप एक मेल‑लेबल सिस्टम बना रहे हों या पॉइंट‑ऑफ़‑सेल ऐप, आप एक पूर्ण **बारकोड जेनरेटर उदाहरण** सीखेंगे जो एक Planet बारकोड उत्पन्न करता है, आपको **बारकोड आकार को अनुकूलित करने** की अनुमति देता है, और परिणाम को PNG छवि के रूप में सहेजता है।
@@ -232,8 +228,3 @@ dotnet run
 - [C# में बारकोड PNG कैसे बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [C# में कस्टम आस्पेक्ट रेशियो के साथ बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [C# बारकोड जेनरेटर का उपयोग करके Planet बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

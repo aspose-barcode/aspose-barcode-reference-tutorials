@@ -83,10 +83,6 @@ url: /sv/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera högprestandaläge för att läsa streckkoder snabbt i Java
 
 I moderna Java‑applikationer **aktiverar du högprestandaläge** när du behöver läsa streckkoder snabbt och pålitligt, särskilt på hög‑genomströmning‑skanningsstationer eller vid bearbetning av stora bildbatcher. Aspose.BarCode för Java tillhandahåller en **high performance barcode reader** som låter dig växla till en optimerad konfiguration, finjustera kvalitetsinställningar och hålla igenkänningsnoggrannheten på topp. Denna guide går igenom de exakta stegen, förklarar varför hastighetsökningen är viktig och visar hur du felsöker vanliga detekteringsproblem.
@@ -216,10 +212,3 @@ A: Besök det officiella [Aspose.BarCode forum](https://forum.aspose.com/c/barco
 - [Läs streckkod från bild – Mästra extraktion av streckkodsområde i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Få streckkodigenkänningens kvalitet i procent](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

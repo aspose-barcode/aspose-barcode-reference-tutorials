@@ -34,10 +34,6 @@ title: Πώς να δημιουργήσετε μικρό barcode PDF417 και �
 url: /el/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε micro PDF417 barcode και να το μετατρέψετε σε PNG σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε micro PDF417 barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που δημιουργεί τόσο ένα τυπικό Micro PDF417 barcode όσο και μια έκδοση συμβατή με GS1, και στη συνέχεια **να μετατρέψετε το barcode σε PNG** για downstream χρήση όπως εκτύπωση ή εμφάνιση στο web.
@@ -189,8 +185,3 @@ Barcode generation complete.
 - [Πώς να δημιουργήσετε micro pdf417 barcode σε C# και να το αποθηκεύσετε ως PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Δημιουργία barcode PNG σε C# – πλήρης οδηγός για GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Δημιουργία Micro PDF417 Barcode σε C# – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

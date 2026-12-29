@@ -36,10 +36,6 @@ title: Cara menyesuaikan tinggi bar kode batang di generator DataBar Omni‑Dire
 url: /id/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyesuaikan tinggi bar kode batang dalam generator DataBar Omni‑Directional
 
 Jika Anda perlu **menyesuaikan tinggi bar kode batang** untuk kode batang DataBar Omni‑Directional, panduan ini menunjukkan secara tepat caranya. Anda akan melihat contoh Python lengkap yang dapat dijalankan yang mengubah tinggi bar dari 30 px menjadi 60 px sambil mempertahankan X‑dimension dan format gambar tetap konsisten.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

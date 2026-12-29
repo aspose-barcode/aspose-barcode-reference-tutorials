@@ -47,10 +47,6 @@ title: إنشاء رمز شريطي pdf417 في C# مع أعمدة وصفوف م
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود pdf417 في C# – دليل برمجي كامل
 
 إذا كنت بحاجة إلى **إنشاء باركود pdf417** في تطبيق .NET، يوضح لك هذا الدليل كيفية القيام بذلك ببضع أسطر من الشيفرة. ستشاهد مثالًا عمليًا يضبط عدد الأعمدة والصفوف، ثم يحفظ النتيجة كصورة PNG. نفس النهج يعمل مع أي نص تريد ترميزه، لذا يمكنك تكييفه للفواتير، التذاكر، أو بطاقات الهوية.
@@ -221,8 +217,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

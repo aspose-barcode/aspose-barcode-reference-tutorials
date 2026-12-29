@@ -58,10 +58,6 @@ title: Как создать почтовый штрих‑код в C# с по�
 url: /ru/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый штрих‑код в C# с помощью Aspose.Barcode
 
 Если вам нужно **создать почтовый штрих‑код** для почтовой системы, это руководство покажет, как сделать это в C#. Вы узнаете, как **сохранять файлы штрих‑кода**, переключаться между заполненными и пустыми полосами, а также **генерировать изображения штрих‑кода Planet** с использованием библиотеки Aspose.Barcode.
@@ -234,8 +230,3 @@ namespace PostalBarcodeDemo
 - [Как создать почтовый штрих‑код в C# с использованием Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [Как сгенерировать почтовый штрих‑код в C# – пример Planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [Как создать почтовый штрих‑код в C# с пользовательским размером и выводом PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

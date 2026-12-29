@@ -72,10 +72,6 @@ url: /it/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere il supplemento durante la generazione di un codice a barre in Java
 
 ## Introduzione
@@ -226,11 +222,3 @@ Puoi acquistare una licenza nella **[pagina di acquisto Aspose](https://purchase
 - [Come generare un codice a barre Java – Guida completa alla configurazione](/barcode/java/barcode-configuration/)
 - [Applicare la convalida del checksum Java – Guida Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Come aggiungere una didascalia al codice a barre in Java usando Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

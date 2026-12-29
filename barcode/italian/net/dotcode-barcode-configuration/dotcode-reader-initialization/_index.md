@@ -66,10 +66,6 @@ url: /it/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare DotCode con Aspose.BarCode per .NET
 
 ## Introduzione
@@ -186,11 +182,3 @@ Grazie per aver letto, speriamo che questo tutorial ti sia utile!
 - [Come generare codici a barre DotCode – Guida di configurazione](/barcode/net/dotcode-barcode-configuration/)
 - [Crea codice a barre DotCode .NET (Modalità automatica) con Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Come leggere codici a barre DataMatrix con Aspose.BarCode per .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

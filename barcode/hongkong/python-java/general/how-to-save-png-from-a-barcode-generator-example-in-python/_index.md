@@ -32,10 +32,6 @@ title: 如何在 Python 中從條碼產生器範例儲存 PNG
 url: /zh-hant/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Python 條碼產生器範例儲存 PNG
 
 如果您需要 **how to save PNG** 從條碼產生器範例中儲存 PNG，本指南將會完整說明。您將學會產生堆疊式全方向 DataBar、調整其長寬比，並將條碼影像匯出為 PNG 檔案。
@@ -192,8 +188,3 @@ else:
 - [如何使用 Barcode Generator C# 儲存條碼影像 – 步驟指南](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [如何在 C# 中使用自訂長寬比建立條碼 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [如何在 C# 中產生條碼、設定自訂大小並儲存影像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

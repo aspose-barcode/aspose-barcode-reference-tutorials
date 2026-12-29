@@ -45,10 +45,6 @@ title: Mendekode barcode dari gambar dengan contoh pembaca barcode C#
 url: /id/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendekode barcode dari gambar dengan contoh pembaca barcode C#
 
 Jika Anda perlu **decode barcode from image**, panduan ini menunjukkan secara tepat cara melakukannya di C#. Menggunakan contoh **C# barcode reader example** yang ringkas, Anda akan membaca data Macro PDF417 hanya dengan beberapa baris kode.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membaca PDF417 di C# – Contoh Pembaca Barcode Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Hasilkan barcode dengan teks – Panduan Macro PDF417 Lengkap](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Cara Membuat Barcode PDF417 dengan Aspose – Panduan Langkah‑per‑Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

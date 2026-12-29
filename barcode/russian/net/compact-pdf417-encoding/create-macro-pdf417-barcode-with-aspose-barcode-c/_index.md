@@ -38,10 +38,6 @@ title: Создание макро‑PDF417 штрихкода с Aspose.BarCode
 url: /ru/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание макро‑PDF417 штрих‑кода с Aspose.BarCode (C#)
 
 Если вам нужно **создать макро‑PDF417 штрих‑код** в .NET‑приложении, этот учебник покажет, как сделать это с помощью Aspose.BarCode. Вы увидите полностью готовый, исполняемый пример, который **генерирует штрих‑код с Aspose**, настраивает все макро‑специфичные поля и сохраняет результат в виде PNG‑изображения.
@@ -205,8 +201,6 @@ using (var reader = new BarCodeReader("ExtPDF417Meta.png", DecodeType.Pdf417))
 
 Ниже приведена полная программа, которую вы можете скопировать, вставить и запустить без изменений (при условии, что пакет NuGet установлен).
 
-
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -214,8 +208,3 @@ using (var reader = new BarCodeReader("ExtPDF417Meta.png", DecodeType.Pdf417))
 - [Пример штрих‑кода Aspose: генерация Macro PDF417 на C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Создание метаданных PDF417 штрих‑кода в C# – Полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Как сгенерировать изображение PDF417 штрих‑кода в C# с помощью Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

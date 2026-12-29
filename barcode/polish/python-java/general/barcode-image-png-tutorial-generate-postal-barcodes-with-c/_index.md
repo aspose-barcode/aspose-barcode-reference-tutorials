@@ -34,10 +34,6 @@ title: samouczek obrazu kodu kreskowego PNG – generowanie kodów pocztowych w 
 url: /pl/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial – obrazek kodu kreskowego png – generowanie kodów pocztowych w C#
 
 Zastanawiałeś się kiedyś, jak zamienić ciąg liczb w wyraźny **obrazek kodu kreskowego png** przy użyciu C#? Nie jesteś jedyny. Niezależnie od tego, czy budujesz system etykiet wysyłkowych, czy po prostu potrzebujesz szybkiego sposobu na wizualizację kodów pocztowych, tworzenie obrazu kodu kreskowego png to przydatna umiejętność. W tym przewodniku przejdziemy przez cały proces – od ustawiania rozmiaru piksela po tworzenie kodu Planet oraz kodu RM4SCC – abyś mógł generować obrazy kodów pocztowych w kilka minut.
@@ -260,8 +256,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

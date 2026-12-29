@@ -50,10 +50,6 @@ title: Hur man skapar utökad kodtext i Python med ExtCodetextBuilder
 url: /sv/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar utökad kodtext i Python med ExtCodetextBuilder
 
 Om du behöver **skapa utökad kodtext** för streckkod‑ eller datamatrisapplikationer, visar den här guiden exakt hur du gör det i Python. Du får se hur du kombinerar vanlig text, lägger till ECI (Extended Channel Interpretation)‑sektioner för Unicode‑tecken och hämtar en enda, korrekt formaterad sträng som är klar för kodning.
@@ -271,8 +267,3 @@ Du vet nu hur du **skapar utökad kodtext** i Python med `ExtCodetextBuilder`. P
 3. Hämta den slutgiltiga strängen och skicka den till din streckkodsgenerator.
 
 Genom att följa mönstret ovan kan du hantera vilken blandning av ASCII‑ och Unicode‑data som helst, undvika vanliga kodningsfel och producera streckkodsklara strängar som fungerar över ett brett spektrum av läsare. Experimentera med olika ECIs, integrera byggaren i din datapipeline, så har du en solid grund för alla dina behov av utökad kodtext.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

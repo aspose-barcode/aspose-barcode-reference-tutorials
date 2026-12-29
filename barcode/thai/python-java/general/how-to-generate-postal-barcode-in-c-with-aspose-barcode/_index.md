@@ -45,10 +45,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์ไปรษณีย์ใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างรหัสบาร์ไปรษณีย์** สำหรับแอปพลิเคชันการส่งจดหมาย คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนการสร้างรหัสบาร์โดยใช้ไลบรารี Aspose.BarCode อย่างละเอียด คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งสร้างทั้งรหัสบาร์ Planet (ความสูงคำนวณอัตโนมัติ) และรหัสบาร์ RM4SCC พร้อมความสูงที่ระบุอย่างชัดเจน
@@ -203,8 +199,3 @@ class Program
 - [วิธีสร้างภาพรหัสบาร์พร้อมการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [วิธีสร้างรหัสบาร์ – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [วิธีสร้างรหัสบาร์ DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

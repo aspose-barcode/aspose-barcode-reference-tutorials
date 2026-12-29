@@ -14,10 +14,6 @@ url: /ru/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать штрихкоды в определённом порядке с помощью Java
 
 ## Введение
@@ -161,10 +157,3 @@ for (FoundBarCodes barcode : found) {
 **Последнее обновление:** 2026-04-08  
 **Тестировано с:** Aspose.BarCode 24.10 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

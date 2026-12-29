@@ -35,10 +35,6 @@ title: Comment créer une image de code-barres PDF417 avec Aspose.BarCode en C#
 url: /fr/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une image de code-barres avec PDF417 en utilisant Aspose.BarCode en C#
 
 Si vous devez **créer une image de code-barres** pour une étiquette de produit, un ticket ou un système d'inventaire, ce guide vous montre les étapes exactes. Nous générerons un code-barres PDF417, ajusterons le nombre de colonnes et activerons la troncature afin que l'image reste compacte. À la fin, vous disposerez d'un fichier PNG prêt à l'emploi que vous pourrez intégrer n'importe où.
@@ -208,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment créer une image de code-barres PDF417 en C# – guide complet](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Comment créer une image de code-barres PDF417 en C# avec les options Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

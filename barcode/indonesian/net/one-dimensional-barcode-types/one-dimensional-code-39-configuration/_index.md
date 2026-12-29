@@ -20,9 +20,7 @@ Finally backtop button shortcode unchanged.
 
 Make sure to keep all markdown formatting.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Konfigurasi Code 39 Satu Dimensi
 
@@ -134,10 +132,3 @@ Dengan mengikuti langkah‑langkah sederhana ini, Anda dapat **menghasilkan barc
 **Last Updated:** 2026-02-25  
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

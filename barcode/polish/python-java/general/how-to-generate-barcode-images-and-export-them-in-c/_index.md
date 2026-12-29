@@ -33,10 +33,6 @@ title: Jak generować obrazy kodów kreskowych i eksportować je w C#
 url: /pl/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować obrazy kodów kreskowych i eksportować je w C#
 
 Jeśli potrzebujesz **jak generować kod kreskowy** obrazy w aplikacji .NET, ten przewodnik pokazuje dokładne kroki tworzenia kodów kreskowych Planet i RM4SCC oraz **jak eksportować kod kreskowy** jako pliki PNG. Otrzymasz gotowy do uruchomienia przykład kodu, opis każdego ustawienia oraz wskazówki dotyczące typowych pułapek.
@@ -200,8 +196,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Utwórz obrazy kodów GS1 w C# – Jak szybko generować kod kreskowy w C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [jak generować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

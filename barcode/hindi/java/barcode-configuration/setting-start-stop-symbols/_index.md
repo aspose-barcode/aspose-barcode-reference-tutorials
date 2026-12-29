@@ -43,10 +43,6 @@ url: /hi/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – प्रारंभ/समाप्त प्रतीकों के साथ बारकोड छवि बनाएं
 
 ## परिचय
@@ -199,10 +195,3 @@ generator.save(dataDir + "startAndStopSymbols.png");
 - [Java में Aspose.BarCode के साथ चेकसम वैलिडेट करें और Codabar बारकोड बनाएं](/barcode/java/checksum-and-validation/)
 - [Aspose के साथ बारकोड बनाएं - Java में X & Y डाइमेंशन सेट करें](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [बारकोड जावा कैसे जेनरेट करें: एक सटीक बारकोड इमेज बनाएं](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

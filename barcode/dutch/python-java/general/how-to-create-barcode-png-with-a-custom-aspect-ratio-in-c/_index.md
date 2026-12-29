@@ -31,10 +31,6 @@ title: Hoe een barcode PNG met een aangepaste beeldverhouding te maken in C#
 url: /nl/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode PNG te maken met een aangepaste beeldverhouding in C#
 
 Als je een **barcode PNG** moet maken in C#, laat deze gids je zien **hoe je de beeldverhouding** 15 instelt voor een gestapelde DataBar omnidirectionele barcode. We lopen elke API‑aanroep door, leggen uit waarom de beeldverhouding belangrijk is, en geven je een compleet, uitvoerbaar voorbeeld dat je in elk .NET‑project kunt gebruiken.
@@ -174,8 +170,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe databar PNG‑afbeeldingen te maken met C# en Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Hoe een gestapelde databar barcode te maken in C# met Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Databar gestapelde omnidirectionele beeldverhouding aanpassen in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

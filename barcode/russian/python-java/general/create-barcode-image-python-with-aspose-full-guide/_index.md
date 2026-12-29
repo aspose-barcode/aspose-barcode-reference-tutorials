@@ -35,10 +35,6 @@ title: Создание изображения штрих‑кода в Python �
 url: /ru/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрихкода python с Aspose – полное руководство
 
 Если вам нужно **создать изображение штрихкода python**, Aspose.Barcode предоставляет чистый API, устраняющий догадки. Это руководство проведёт вас через генерацию штрихкода Planet, настройку его размера и сохранение результата в файл PNG — всё в нескольких строках кода Python.
@@ -188,8 +184,3 @@ Barcode saved to output/PostalPlanetBarHeight100.png
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

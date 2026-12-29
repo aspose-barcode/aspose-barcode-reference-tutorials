@@ -57,10 +57,6 @@ title: Příklad generátoru čárových kódů v C# – Nastavení sloupců, ř
 url: /cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad generátoru čárových kódů v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak vytvořit **barcode generator example** v C#, který vám umožní upravit sloupce, řádky a poté exportovat výsledek jako obrázek? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují rychlý způsob, jak generovat DataBar Expanded Stacked čárové kódy s vlastními možnostmi rozložení. V tomto tutoriálu tento problém vyřešíme krok za krokem a ukážeme vám **jak nastavit sloupce**, **jak nastavit řádky** a nakonec **exportovat obrázek čárového kódu** – vše s čistým, připraveným k produkci kódem.
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit obrázek čárového kódu DotCode – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vytvořit obrázek čárového kódu c# – Konfigurace řádků a sloupců Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Vytvořit obrázek čárového kódu C# – Příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

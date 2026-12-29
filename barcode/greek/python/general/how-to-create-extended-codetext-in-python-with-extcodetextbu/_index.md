@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε επεκταμένο κείμεν�
 url: /el/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εκτεταμένο κείμενο κώδικα σε Python με ExtCodetextBuilder
 
 Αν χρειάζεστε **να δημιουργήσετε εκτεταμένο κείμενο κώδικα** για εφαρμογές barcode ή data‑matrix, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Python. Θα δείτε πώς να συνδυάσετε απλό κείμενο, να προσθέσετε τμήματα ECI (Extended Channel Interpretation) για χαρακτήρες Unicode, και να ανακτήσετε ένα ενιαίο, σωστά μορφοποιημένο string έτοιμο για κωδικοποίηση.
@@ -273,8 +269,3 @@ def test_extended_codetext():
 3. Ανακτήστε τη τελική συμβολοσειρά και δώστε την στον δημιουργό barcode σας.
 
 Ακολουθώντας το παραπάνω μοτίβο μπορείτε να διαχειριστείτε οποιοδήποτε συνδυασμό δεδομένων ASCII και Unicode, να αποφύγετε κοινά σφάλματα κωδικοποίησης, και να παράγετε συμβολοσειρές έτοιμες για barcode που λειτουργούν σε ευρύ φάσμα σαρωτών. Πειραματιστείτε με διαφορετικά ECIs, ενσωματώστε το builder στη ροή δεδομένων σας, και θα έχετε μια σταθερή βάση για όλες τις ανάγκες εκτεταμένου κειμένου κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 'Barkod Oluşturucu Öğreticisi: C#''ta PDF417 Barkodu Nasıl Oluşturul
 url: /tr/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Oluşturucu Eğitimi – C#'ta PDF417 Barkodu Oluşturma
 
 Yunan harflerinden oluşan bir dizeyi taranabilir bir PDF417 barkoduna nasıl dönüştürebileceğinizi hiç merak ettiniz mi? Bu **barcode generator tutorial** içinde kütüphaneyi kurmaktan diske resmi kaydetmeye kadar bilmeniz gereken her şeyi adım adım anlatacağız. Sonunda, doğru ECI kodlamasıyla **generates PDF417 barcode** bir tam işlevsel C# programına sahip olacaksınız.
@@ -199,8 +195,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417 Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bayt Kodlaması – barcode generator .net Kullanarak](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Barkod Oluşturma – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

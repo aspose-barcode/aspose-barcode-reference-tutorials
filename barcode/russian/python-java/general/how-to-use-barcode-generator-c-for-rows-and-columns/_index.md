@@ -64,10 +64,6 @@ title: Как использовать генератор штрихкодов C
 url: /ru/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрих‑кодов C# для строк и столбцов
 
 Если вам нужен **barcode generator C#**, позволяющий управлять визуальным расположением штрих‑кода Databar Expanded Stacked, этот учебник предоставит полностью готовое решение. Вы узнаете, **как задать строки** и **как задать столбцы**, чтобы полученное изображение точно соответствовало требуемому дизайну.
@@ -243,8 +239,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

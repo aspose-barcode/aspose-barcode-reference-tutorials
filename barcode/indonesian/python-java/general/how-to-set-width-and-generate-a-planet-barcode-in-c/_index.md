@@ -33,10 +33,6 @@ title: Cara mengatur lebar dan menghasilkan kode batang Planet di C#
 url: /id/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lebar dan menghasilkan barcode Planet di C#
 
 Jika Anda perlu **cara mengatur lebar** untuk barcode Planet, panduan ini menunjukkan proses lengkapnya. Anda juga akan melihat **cara membuat bar kosong**, **cara mengisi bar**, dan langkah‑langkah tepat untuk **menghasilkan barcode Planet** dengan Aspose.BarCode untuk .NET.
@@ -176,17 +172,10 @@ Anda kini tahu **cara mengatur lebar**, **cara membuat kosong**, **cara mengisi 
 
 Selanjutnya, jelajahi topik terkait seperti **cara menambahkan QR code ke label yang sama**, **menyesuaikan warna barcode**, atau **menyematkan barcode ke dalam dokumen PDF**. Masing‑masing membangun atas dasar fundamental yang dibahas di sini. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

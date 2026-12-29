@@ -34,10 +34,6 @@ title: C# ile özel boyutlarda posta barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Özel Boyutlarla Posta Barkodu Nasıl Oluşturulur
 
 Eğer C# ile posta barkodu oluşturmanız gerekiyorsa, bu kılavuz tam iş akışını gösterir. Çubuk yüksekliğini nasıl kontrol edeceğinizi, barkod X boyutunu nasıl ayarlayacağınızı ve uygun barkod görüntü formatını nasıl seçeceğinizi göreceksiniz.
@@ -227,17 +223,10 @@ Artık C#'ta posta barkodu nasıl oluşturulacağını ve çubuk yüksekliği, m
 
 Sonraki adımda, insan‑okunur metin ekleme, renk paletleri uygulama veya barkodu PDF belgelerine gömme gibi gelişmiş özellikleri keşfedin. Bu konular, az önce ustalaştığınız **barcode generator C#** kavramlarını kullanır, böylece bu temeli güvenle genişletebilirsiniz.
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

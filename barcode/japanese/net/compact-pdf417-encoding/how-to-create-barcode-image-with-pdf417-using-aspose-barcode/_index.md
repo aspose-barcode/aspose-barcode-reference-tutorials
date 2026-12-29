@@ -32,10 +32,6 @@ title: C#でAspose.BarCodeを使用してPDF417のバーコード画像を作成
 url: /ja/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 と Aspose.BarCode を使用して C# でバーコード画像を作成する方法
 
 製品ラベル、チケット、在庫システム用に **バーコード画像を作成** する必要がある場合、このガイドでは正確な手順を示します。PDF417 バーコードを生成し、列数を調整し、トランケーションを有効にして画像をコンパクトに保ちます。最後には、どこにでも埋め込めるすぐに使用できる PNG ファイルが手に入ります。
@@ -205,8 +201,3 @@ Barcode image saved to: C:/Barcodes/CompactPdf417.png
 
 - [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [C# で Macro PDF417 オプション付き PDF417 バーコード画像を作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

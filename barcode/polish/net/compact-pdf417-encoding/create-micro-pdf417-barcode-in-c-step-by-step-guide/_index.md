@@ -60,10 +60,6 @@ title: Tworzenie mikro‑kodów PDF417 w C# – przewodnik krok po kroku
 url: /pl/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz mikro kod PDF417 w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć mikro kod PDF417** w C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez inicjalizację **generatora kodów kreskowych**, konfigurację **wymiaru X**, wybór liczby kolumn oraz zapis wyniku jako plik PNG.
@@ -239,8 +235,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

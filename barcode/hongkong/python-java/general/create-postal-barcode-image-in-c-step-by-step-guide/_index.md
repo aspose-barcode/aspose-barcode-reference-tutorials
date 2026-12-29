@@ -30,10 +30,6 @@ title: 在 C# 中建立郵政條碼圖像 – 步驟指南
 url: /zh-hant/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立郵政條碼圖像 – 步驟指南
 
 如果您需要在 C# 中 **建立郵政條碼圖像**，本指南將逐步說明。我們將涵蓋 **如何產生郵政條碼**、**如何設定條碼尺寸**，以及 **如何產生 Planet 條碼** 以符合常見的郵政標準。
@@ -196,8 +192,3 @@ Barcodes/
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何產生 Java 條碼 – 使用 Aspose 的澳洲郵政條碼](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

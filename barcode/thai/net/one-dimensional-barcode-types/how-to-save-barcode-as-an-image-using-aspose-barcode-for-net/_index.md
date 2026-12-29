@@ -30,10 +30,6 @@ title: วิธีบันทึกบาร์โค้ดเป็นภา�
 url: /th/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดเป็นภาพโดยใช้ Aspose.BarCode สำหรับ .NET
 
 หากคุณต้องการทราบ **วิธีบันทึกบาร์โค้ด** ที่สร้างโดย Aspose.BarCode คู่มือนี้จะให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เห็นวิธี **สร้างบาร์โค้ดด้วย Aspose**, ตั้งค่าตัวเลือก MacroPdf417, และเขียนผลลัพธ์เป็นไฟล์ PNG เพียงไม่กี่บรรทัดของ C#.
@@ -216,7 +212,6 @@ class Program
                 Console.WriteLine($"File ID: {reader.Get
 ```
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
@@ -224,8 +219,3 @@ class Program
 - [วิธีสร้างบาร์โค้ด Code 128 และบันทึกภาพบาร์โค้ดด้วย Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [วิธีสร้างบาร์โค้ด PDF417 และบันทึกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

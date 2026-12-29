@@ -34,10 +34,6 @@ title: บทเรียนการสร้างบาร์โค้ด –
 url: /th/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการสร้างบาร์โค้ด – สร้างบาร์โค้ด Planet PNG
 
 หากคุณกำลังมองหา **barcode generator tutorial** นี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะแก้ไขบาร์โค้ด Planet (POSTNET) อย่างไร ปรับขนาดบาร์โค้ด และบันทึกเป็นไฟล์ PNG ด้วย Python ไม่ว่าคุณจะต้องการบาร์โค้ดสำหรับป้ายส่งไปรษณีย์หรือการติดตามสินค้าคุณจะได้ตัวอย่างที่สมบูรณ์และสามารถรันได้ในไม่กี่ขั้นตอน
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [วิธีสร้าง planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [คู่มือเต็มการสร้างบาร์โค้ดสำหรับสร้าง Planet barcode ด้วย Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [วิธีบันทึก PNG จากตัวอย่าง barcode generator ใน Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

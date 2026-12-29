@@ -38,10 +38,6 @@ title: Codifica caratteri non ASCII nel codice QR e salva l'immagine del codice 
 url: /it/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codifica caratteri non ASCII in un codice QR e salva l'immagine del codice QR
 
 Se hai bisogno di **codificare caratteri non ASCII** in un codice QR, questa guida ti mostra esattamente come farlo e poi **salvare l'immagine del codice QR** su disco. Che tu stia gestendo dati in russo, cinese o emoji, l'ExtCodetextBuilder ti consente di mescolare testo semplice e segmenti codificati ECI senza dover manipolare manualmente i byte.
@@ -205,8 +201,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

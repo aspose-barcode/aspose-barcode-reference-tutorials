@@ -52,10 +52,6 @@ title: Příklad generátoru čárových kódů – vytvořte čárové kódy Pl
 url: /cs/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad generátoru čárových kódů – vytvořte čárové kódy Planet a RM4SCC s vlastní výškou
 
 Pokud hledáte **příklad generátoru čárových kódů**, tento průvodce vám poskytne kompletní, připravené řešení. Uvidíte **jak vytvořit obrázky planet čárových kódů**, naučíte se **jak nastavit výšku čárového kódu** a pochopíte malé rozdíly mezi automatickým a ručním nastavením velikosti.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Jak vytvořit PNG planet čárového kódu v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Jak použít C# generátor čárových kódů k vytvoření Planet čárového kódu](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /vi/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Cấu Hình Tạo Mã Vạch DotCode
 
 ## Giới thiệu
@@ -149,9 +145,3 @@ Học cách cấu hình Chế độ Nối cấu trúc DotCode với Aspose.BarCo
 - [Tùy chỉnh Tỷ lệ Khung hình DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Cấu hình Văn bản Mã mở rộng DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Chế độ Mã hoá DotCode (Auto) trong Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ title: Как создать изображение почтового штри�
 url: /ru/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение почтового штрихкода в C# с помощью Aspose.BarCode
 
 Если вам нужно **создать изображение почтового штрихкода** в C#, Aspose.BarCode предоставляет чистый API, который справляется с тяжелой работой. Независимо от того, создаете ли вы систему почтовых этикеток или сервис проверки адресов, это руководство покажет, как точно генерировать штрихкоды Planet и RM4SCC, переключаться между заполненными и пустыми полосами и экспортировать результат в виде PNG‑файлов.
@@ -256,8 +252,3 @@ catch (ArgumentException ex)
 - [Создать изображение почтового штрихкода в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Генерировать почтовый штрихкод в C# – Полное руководство с штрихкодом Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Как генерировать почтовый штрихкод в C# с Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

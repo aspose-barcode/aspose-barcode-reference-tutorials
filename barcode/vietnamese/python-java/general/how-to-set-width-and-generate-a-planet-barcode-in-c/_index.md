@@ -32,10 +32,6 @@ title: Cách đặt độ rộng và tạo mã vạch Planet trong C#
 url: /vi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt độ rộng và tạo mã vạch Planet trong C#
 
 Nếu bạn cần **cách đặt độ rộng** cho mã vạch Planet, hướng dẫn này sẽ trình bày toàn bộ quy trình. Bạn cũng sẽ thấy **cách tạo thanh trống**, **cách tô đầy thanh**, và các bước chính xác để **tạo mã vạch Planet** với Aspose.BarCode cho .NET.
@@ -182,8 +178,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch bưu chính](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Cách tạo mã vạch Code128 với thanh trống trong Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: '바코드 생성기 C# 튜토리얼: DataBar 전방향'
 url: /ko/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 C# 튜토리얼 – DataBar Omnidirectional 바코드 만들기
 
 바코드 생성기 C# 튜토리얼을 찾고 계시다면, 바로 여기입니다. 이 가이드는 DataBar Omnidirectional 바코드를 만들고, XDimension을 픽셀 단위로 설정하며, 바 높이를 조정해 PNG 이미지를 생성하는 과정을 단계별로 안내합니다.
@@ -184,8 +180,3 @@ namespace BarcodeDemo
 - [GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 높이 조정 방법](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [바코드 높이 설정 및 DataBar 바코드 C# 생성 방법](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [C#에서 Omnidirectional Databar 바코드 만들기](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

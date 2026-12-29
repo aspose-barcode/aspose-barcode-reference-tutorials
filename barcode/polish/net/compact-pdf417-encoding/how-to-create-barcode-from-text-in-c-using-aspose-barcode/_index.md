@@ -36,10 +36,6 @@ title: Jak utworzyć kod kreskowy z tekstu w C# przy użyciu Aspose.BarCode
 url: /pl/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy z tekstu w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **utworzyć kod kreskowy z tekstu** w aplikacji .NET, ten przewodnik zapewnia gotowe rozwiązanie do uruchomienia. Zobaczysz, jak **generować obrazy kodu kreskowego PDF417**, kontrolować szerokość modułu, liczbę kolumn i włączyć tryb kompaktowy bez opuszczania IDE.
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które budują na tech
 - [Generuj kod PDF417 w C# – Utwórz kod PDF417 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [Jak wygenerować kod PDF417 przy użyciu Aspose.BarCode w C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [Jak utworzyć obraz kodu PDF417 w C# – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

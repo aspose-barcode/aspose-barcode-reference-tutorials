@@ -10,10 +10,6 @@ url: /pl/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie kodu kreskowego ITF-14
 
 Jeśli szukasz kompleksowego przewodnika, jak **ustawić obramowanie** dla kodów kreskowych ITF-14 i dopracować inne aspekty wizualne, jesteś we właściwym miejscu. W tym artykule przeprowadzimy Cię przez dostosowywanie grubości obramowania, wybór różnych typów obramowania oraz konfigurowanie strefy ciszy przy użyciu Aspose.BarCode for .NET. Niezależnie od tego, czy jesteś nowicjuszem w generowaniu kodów kreskowych, czy doświadczonym specjalistą, te samouczki krok po kroku uproszczą proces i pomogą Twojemu opakowaniu wyróżnić się.
@@ -95,10 +91,3 @@ A: Wszystkie funkcje są dostępne w Aspose.BarCode for .NET 24.x i nowszych.
 **Ostatnia aktualizacja:** 2026-02-20  
 **Testowano z:** Aspose.BarCode for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

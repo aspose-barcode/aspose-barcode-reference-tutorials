@@ -48,10 +48,6 @@ title: 如何在 Python 中使用 ExtCodetextBuilder 创建扩展代码文本
 url: /zh/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 ExtCodetextBuilder 创建扩展码文本
 
 如果您需要为条形码或 Data‑Matrix 应用 **创建扩展码文本**，本指南将向您展示如何在 Python 中实现。您将看到如何组合普通文本、为 Unicode 字符添加 ECI（Extended Channel Interpretation）段，以及获取一个已正确格式化、可直接用于编码的字符串。
@@ -269,8 +265,3 @@ def test_extended_codetext():
 3. 检索最终字符串并将其提供给条码生成器。
 
 遵循上述模式，您即可处理任意 ASCII 与 Unicode 数据的混合，避免常见的编码错误，并生成可在各种扫描器上使用的条码就绪字符串。尝试不同的 ECI，将 builder 集成到数据管道中，您将拥有满足所有扩展码文本需求的坚实基础。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create codabar barcode with Aspose.Barcode – generator & reader API
 
 In this comprehensive guide you’ll learn how to **create codabar barcode** images using Aspose.Barcode for .NET and Java. Whether you are building a point‑of‑sale terminal, a library management system, or a logistics tracking solution, the tutorial walks you through the generator, the reader, and the key customization options you need to deliver reliable barcode workflows.
@@ -91,9 +87,8 @@ To generate a Codabar barcode you use the `BarcodeGenerator` class, which is the
 > **Pro tip:** When you need to **configure pdf417 barcode** parameters (e.g., error correction level or rows/columns), the same `BarcodeGenerator` class offers dedicated properties under `Pdf417EncodeMode`.
 
 ## Aspose.Barcode for .NET tutorials
-{{% alert color="primary" %}}
-Embark on a coding journey to master Aspose.Barcode, the ultimate generator and reader API, with our comprehensive tutorials. Whether you're a seasoned developer or just starting, our guide will walk you through the installation process, unravel the intricacies of barcode creation, and empower you to customize your barcodes with ease. Learn optimization techniques to enhance performance, ensuring your applications run seamlessly. Elevate your coding skills today and unlock the full potential of Aspose.Barcode, making barcode generation and scanning an art mastered in no time.
-{{% /alert %}}
+> [!NOTE]
+> Embark on a coding journey to master Aspose.Barcode, the ultimate generator and reader API, with our comprehensive tutorials. Whether you're a seasoned developer or just starting, our guide will walk you through the installation process, unravel the intricacies of barcode creation, and empower you to customize your barcodes with ease. Learn optimization techniques to enhance performance, ensuring your applications run seamlessly. Elevate your coding skills today and unlock the full potential of Aspose.Barcode, making barcode generation and scanning an art mastered in no time.
 
 These are links to some useful resources:
  
@@ -112,9 +107,8 @@ These are links to some useful resources:
 - [DotCode Barcode Configuration](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode for Java tutorials
-{{% alert color="primary" %}}
-Dive into the dynamic world of Java coding with Comprehensive Tutorials & Examples of Aspose.BarCode for Java. Whether you're a seasoned developer looking to enhance your skills or a newcomer eager to explore the realm of barcode integration, this series of tutorials offers a holistic guide. From the fundamental [Barcode Basics](./java/barcode-basics/) to advanced topics like [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), each tutorial is crafted to empower you with the knowledge needed for seamless integration, customization, and recognition of barcodes in Java applications. Elevate your coding journey and unlock the vast potential of Aspose.BarCode, mastering the art of barcode manipulation with step-by-step guidance and practical examples.
-{{% /alert %}}
+> [!NOTE]
+> Dive into the dynamic world of Java coding with Comprehensive Tutorials & Examples of Aspose.BarCode for Java. Whether you're a seasoned developer looking to enhance your skills or a newcomer eager to explore the realm of barcode integration, this series of tutorials offers a holistic guide. From the fundamental [Barcode Basics](./java/barcode-basics/) to advanced topics like [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), each tutorial is crafted to empower you with the knowledge needed for seamless integration, customization, and recognition of barcodes in Java applications. Elevate your coding journey and unlock the vast potential of Aspose.BarCode, mastering the art of barcode manipulation with step-by-step guidance and practical examples.
 
 These are links to some useful resources:
 
@@ -157,10 +151,3 @@ A: Forgetting to include the required start/stop symbols (A, B, C, or D) will ca
 **Last updated:** 2026-09-18  
 **Tested with:** Aspose.Barcode 24.11 for .NET & Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

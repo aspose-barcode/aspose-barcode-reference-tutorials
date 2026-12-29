@@ -52,10 +52,6 @@ title: Come generare il codice a barre postale in C# – esempio planet
 url: /it/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre postale in C# – esempio Planet
 
 Se hai bisogno di generare un codice a barre postale in C#, questa guida ti accompagna passo passo verso una soluzione completa. Vedrai un esempio pratico di codice a barre Planet che codifica una stringa numerica, ti permette di impostare la larghezza del codice a barre e salva sia le immagini delle barre piene che quelle vuote.
@@ -232,7 +228,6 @@ namespace PostalBarcodeDemo
 3. Individua `PostalPlanetFilledBars.png` e `PostalPlanetEmptyBars.png` nella cartella `bin/Debug/net6.0`.  
 4. Apri ciascuna immagine; dovresti vedere una serie di barre verticali che rappresentano la stringa numerica
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -240,8 +235,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare un codice a barre planet con barre piene e vuote](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Come impostare la larghezza e generare un codice a barre Planet in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Crea codice a barre postale in C# – esempio completo del generatore](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

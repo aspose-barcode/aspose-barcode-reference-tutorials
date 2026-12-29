@@ -34,10 +34,6 @@ title: C#에서 Mailmark 바코드의 크기를 설정하는 방법
 url: /ko/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Mailmark 바코드의 크기 설정 방법
 
 C#에서 Mailmark 바코드의 **크기 설정 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. X‑dimension과 바 높이를 구성하고, 추가 도구 없이 PNG 이미지로 바코드를 저장하는 방법을 확인할 수 있습니다.
@@ -170,17 +166,10 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 *다음 단계*: QR 코드용 **BarcodeGenerator dimensions**를 살펴보거나, 고해상도 인쇄를 위한 **DPI 설정**에 관한 Aspose.BarCode 문서를 읽어 보세요. PDF에 바코드를 삽입해야 한다면 **Aspose.PDF** 라이브러리와 결합해 완전한 엔드‑투‑엔드 솔루션을 만들 수 있습니다.
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

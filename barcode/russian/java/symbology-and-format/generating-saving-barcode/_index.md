@@ -14,10 +14,6 @@ url: /ru/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java генерировать изображение штрихкода
 
 ## Введение
@@ -149,10 +145,3 @@ A: Посетите форум поддержки [здесь](https://forum.asp
 **Последнее обновление:** 2026-05-04  
 **Тестировано с:** Aspose.BarCode for Java 24.10  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

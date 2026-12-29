@@ -39,10 +39,6 @@ url: /ko/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 심볼로지를 지정하기
 
 ## 소개
@@ -157,15 +153,8 @@ A: 커뮤니티와 Aspose 전문가에게 도움을 받으려면 [Aspose.BarCode
 **테스트 환경:** Aspose.BarCode Java 24.12 (latest)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 바코드 생성 방법: 정확한 바코드 이미지 만들기](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Java 바코드 생성 - Aspose.BarCode를 사용하여 코드 텍스트 설정](/barcode/java/text-and-styling/setting-code-text/)
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

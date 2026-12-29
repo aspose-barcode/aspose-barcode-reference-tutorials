@@ -34,10 +34,6 @@ title: كيفية إنشاء باركود بريدي في C# باستخدام As
 url: /ar/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي في C# باستخدام Aspose
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لتدفق عمل البريد، يوضح لك هذا الدليل الخطوات الدقيقة. سترى كيفية تكوين كائن مولد الباركود في C#، وضبط الأبعاد، وإنتاج صورة PNG تتوافق مع معايير البريد.
@@ -158,8 +154,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [كيفية إنشاء باركود ITF-14 .NET – دروس شاملة عن Aspose.BarCode](/barcode/english/net/)
 - [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [كيفية إنشاء منطقة هادئة للباركود .NET للترميز Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

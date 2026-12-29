@@ -34,10 +34,6 @@ title: Gerador de código de barras C# – gerar imagem de código de barras
 url: /pt/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerador de código de barras C# – gerar imagem de código de barras
 
 Se você precisa de um gerador de código de barras C# que possa gerar imagem de código de barras para DataBar Expanded Stacked, este guia o conduzirá através do processo completo. Você aprenderá como configurar as definições de colunas e linhas, salvar o resultado como PNG e adaptar o código para outras simbologias.
@@ -214,8 +210,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Gerar imagem de código de barras – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Como gerar códigos de barras DataMatrix (ECC 200) com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

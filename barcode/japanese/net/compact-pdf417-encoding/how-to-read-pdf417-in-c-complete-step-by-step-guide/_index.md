@@ -57,10 +57,6 @@ title: PDF417 バーコード C# の読み取り方法 – 完全ステップバ
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 バーコードの読み取り方法（C#） – 完全ステップバイステップガイド
 
 C# を使って画像から **PDF417 の読み取り方法** を疑問に思ったことはありませんか？あなただけではありません。スキャンした文書から拡張 Macro‑PDF417 フィールドを抽出しようとすると、多くの開発者が壁にぶつかります。良いニュースは、数行のコードだけで **PDF417 バーコードの読み取り（C#）** ができ、同じ画像内の複数のバーコードをデコードし、仕様が提供するすべての隠れたプロパティを取得できることです。
@@ -336,8 +332,3 @@ namespace Pdf417ReaderDemo
 - [Aspose を使用した C での Pdf417 バーコード画像生成方法](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)  
 - [Aspose Barcode で Pdf417 バーコードを作成するステップバイステップガイド](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)  
 - [Pdf417 を使用した 複数バーコード C 完全ガイド](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

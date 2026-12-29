@@ -47,10 +47,6 @@ title: Crear objeto medido Aspose – Guía completa de Python
 url: /es/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear objeto medido Aspose – Guía completa de Python
 
 ¿Alguna vez te has preguntado cómo **crear un objeto medido aspose** en un proyecto Python? Tal vez estés prototipando un escáner de códigos de barras y el paso de licenciamiento te está causando problemas. La buena noticia es que configurar una licencia medida es bastante sencillo una vez que conoces las llamadas correctas. En este tutorial recorreremos el código exacto que necesitas para **establecer claves públicas y privadas**, explicaremos por qué cada línea es importante y te mostraremos cómo verificar que la licencia está activa.
@@ -304,8 +300,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear código de barras Codabar con Aspose.Barcode – API de generador y lector](/barcode/english/)
 - [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generar código de barras Java – Establecer resolución de imagen con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

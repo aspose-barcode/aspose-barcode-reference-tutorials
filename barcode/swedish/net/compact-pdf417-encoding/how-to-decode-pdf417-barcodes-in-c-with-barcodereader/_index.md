@@ -58,10 +58,6 @@ title: Hur man avkodar PDF417‑streckkoder i C# med BarCodeReader
 url: /sv/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man avkodar PDF417‑streckkoder i C# med BarCodeReader
 
 Om du behöver **avkoda PDF417**‑streckkoder i en .NET‑applikation, guidar den här artikeln dig genom hela processen. Du får också reda på **hur du läser PDF417**‑data såsom MacroPdf417‑fil‑ och segmentidentifierare, allt med några få rader C#.
@@ -224,8 +220,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

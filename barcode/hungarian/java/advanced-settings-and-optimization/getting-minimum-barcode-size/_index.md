@@ -80,10 +80,6 @@ url: /hu/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk kis vonalkód címkéket Java-val az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -216,10 +212,3 @@ Ebben a **barcode generator tutorial Java**‑ban megtanulta, hogyan **generálj
 - [Egyedi vonalkód méret Java - Pontos dimenziók beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: CODE_128 vonalkód létrehozása méret egységgel](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generate Barcode Java – Kép felbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

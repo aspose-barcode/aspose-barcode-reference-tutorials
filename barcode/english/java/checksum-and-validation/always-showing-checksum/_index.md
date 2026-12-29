@@ -32,10 +32,6 @@ schemas:
     answer: You can get a temporary license [temporary license request page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate barcode checksum in Java using Aspose.BarCode
 
 ## Introduction
@@ -157,9 +153,3 @@ A: You can get a temporary license [temporary license request page](https://purc
 - [Create CODE_128 barcode in Java](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Create Codabar barcode with checksum in Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Add barcode to PDF in Java](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

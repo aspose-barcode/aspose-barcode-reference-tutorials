@@ -34,10 +34,6 @@ title: สร้าง barcode c# – คู่มือขั้นตอนเ
 url: /th/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง barcode c# – คู่มือขั้นตอนเต็ม
 
 หากคุณต้องการ **generate barcode c#** ในแอปพลิเคชัน .NET คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธีสร้าง barcode, จัดการอักขระพิเศษ, และสร้างการนำไปใช้ PDF417 barcode C# ที่ทำงานได้ทันที
@@ -291,10 +287,3 @@ class Program
 - [สร้าง Pdf417 Barcode ด้วย Aspose Barcode คู่มือขั้นตอน](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [วิธี Generate DataMatrix Barcodes ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอน](/barcode/net/datamatrix-barcode-configuration/)
 - [Generate PNG Barcode ด้วย Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

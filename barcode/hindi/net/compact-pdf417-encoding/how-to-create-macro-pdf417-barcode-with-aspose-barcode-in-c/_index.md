@@ -58,10 +58,6 @@ title: Aspose.BarCode का उपयोग करके C# में मैक
 url: /hi/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ C# में मैक्रो PDF417 बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **मैक्रो PDF417 बारकोड** बनाना है, तो यह ट्यूटोरियल सटीक चरण दिखाता है। आप देखेंगे कि मैक्रो‑विशिष्ट मेटाडेटा कैसे कॉन्फ़िगर करें, विज़ुअल सेटिंग्स को समायोजित करें, और परिणाम को PNG फ़ाइल के रूप में सहेजें।
@@ -261,8 +257,3 @@ CCITT‑16 चेकसम (`MacroPdf417Checksum`) अतिरिक्त त�
 - [C# में मैक्रो PDF417 विकल्पों के साथ PDF417 बारकोड इमेज कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [इमेज से बारकोड पढ़ें C# – मैक्रो PDF417 के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Aspose के साथ PDF417 बारकोड कैसे बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

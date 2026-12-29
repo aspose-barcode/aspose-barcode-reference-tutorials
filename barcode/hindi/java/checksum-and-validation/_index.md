@@ -52,10 +52,6 @@ url: /hi/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चेकसम और वैधता
 
 आधुनिक जावा अनुप्रयोगों में, **कोडाबार बारकोड जनरेट करना** और चेकसम की वैधता सुनिश्चित करना डेटा अखंडता और विश्वसनीय स्कैनिंग के लिए आवश्यक है। यह ट्यूटोरियल, Aspose.BarCode for Java द्वारा संचालित, आपको कोडाबार बारकोड बनाने, उसका चेकसम प्रदर्शित करने, और परिणाम को वैध करने का तरीका दिखाता है ताकि आपका सॉफ़्टवेयर मजबूत, सुरक्षित और प्रोडक्शन‑रेडी बना रहे।
@@ -149,10 +145,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

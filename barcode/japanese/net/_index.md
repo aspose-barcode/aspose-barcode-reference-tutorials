@@ -51,10 +51,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 バーコード .NET の作成方法 – 包括的な Aspose.BarCode チュートリアル
 
 このガイドでは、Aspose.BarCode for .NET を使用して **create ITF-14 barcode .NET** プロジェクトを作成する方法をご紹介します。パッケージングソリューション、倉庫管理システム、または信頼性の高い 14 桁 GTIN‑14 バーコードが必要なあらゆるアプリケーションを構築する場合でも、基本概念、カスタマイズオプション、ベストプラクティスのヒントを順に解説します。ITF‑14 が出荷コンテナの業界標準である理由と、Aspose.BarCode が実装をシンプルにする方法が明確に理解できるでしょう。
@@ -170,14 +166,8 @@ Aspose.BarCode .NET でカスタマイズされた DotCode バーコードを簡
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [ITF-14 バーコード 境界タイプ生成](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET で Code 16K バーコードのアスペクト比をカスタマイズ](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET を使用してカスタムアスペクト比で Aztec バーコードを生成する方法](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

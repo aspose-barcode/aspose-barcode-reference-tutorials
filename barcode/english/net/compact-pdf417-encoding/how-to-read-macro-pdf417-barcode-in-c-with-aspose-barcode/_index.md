@@ -54,10 +54,6 @@ title: How to read macro PDF417 barcode in C# with Aspose.BarCode
 url: /net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to read macro PDF417 barcode in C# with Aspose.BarCode
 
 If you need to **read macro PDF417 barcode** in a .NET application, this tutorial shows you a complete, ready‑to‑run solution. You’ll see how to **read barcodes from image C#** using the Aspose.BarCode library, extract every extended Macro PDF417 field, and handle common edge cases.
@@ -218,17 +214,10 @@ From here you can explore batch decoding, asynchronous processing, or integrate 
 
 *Ready to try it yourself? Clone the repository, replace `ExtPDF417Meta.png` with your own barcode image, and run the program. If you run into any issues, the troubleshooting table above should point you in the right direction.*
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

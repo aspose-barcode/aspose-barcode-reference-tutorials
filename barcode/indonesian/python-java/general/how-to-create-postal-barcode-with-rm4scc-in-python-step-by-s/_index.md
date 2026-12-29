@@ -34,10 +34,6 @@ title: Cara membuat kode batang pos dengan RM4SCC di Python – panduan langkah 
 url: /id/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode pos dengan RM4SCC di Python – panduan langkah demi langkah
 
 Jika Anda perlu **membuat barcode pos** untuk sistem pengiriman, panduan ini menunjukkan secara tepat cara menghasilkan barcode RM4SCC di Python. Anda akan melihat cara mengonfigurasi dimensi X, mengatur tinggi bar khusus, dan menyimpan hasilnya sebagai gambar PNG—semua dengan satu skrip yang berdiri sendiri.
@@ -196,8 +192,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara membuat barcode pos di Python dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Buat barcode PNG di Python – Panduan Lengkap](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [Cara membuat barcode planet PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

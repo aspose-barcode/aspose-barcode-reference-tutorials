@@ -62,10 +62,6 @@ title: إنشاء شيفرة باركود بصيغة PNG في بايثون – �
 url: /ar/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود PNG في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود PNG** من تطبيق بايثون الخاص بك، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. سنستعرض **كيفية إنشاء صورة باركود** باستخدام Aspose.BarCode وبشكل خاص **إنشاء باركود كوكب** بأبعاد مخصصة.
@@ -252,8 +248,3 @@ except Exception as e:
 من خلال إتقان الخطوات أعلاه، أصبحت الآن تعرف **كيفية إنشاء صورة باركود** برمجيًا ويمكنك توسيع النمط لأي معيار باركود مدعوم من قبل Aspose.BarCode.
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

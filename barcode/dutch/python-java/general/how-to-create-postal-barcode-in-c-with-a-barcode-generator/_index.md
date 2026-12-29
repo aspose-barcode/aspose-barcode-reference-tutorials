@@ -33,10 +33,6 @@ title: Hoe maak je een postbarcode in C# met een barcodegenerator
 url: /nl/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een postale barcode te maken in C# met een barcodegenerator
 
 Als je een **postale barcode** moet maken voor een mailsysteem, laat deze gids de volledige workflow zien. Je ziet hoe je de barcode genereert, de balkhoogte instelt en de resulterende PNG‑bestanden opslaat met een C# barcodegenerator.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe postale barcode‑afbeeldingen te maken in C# met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [Hoe postale barcode te maken in C# met aangepaste grootte en PNG‑output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Postale barcode‑afbeeldingen maken – Barcode‑hoogte eenvoudig wijzigen](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

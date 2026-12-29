@@ -50,10 +50,6 @@ title: كيفية إنشاء باركود GS1 في ASP.NET باستخدام Aspo
 url: /ar/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود GS1 في ASP.NET باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **كيفية إنشاء باركود GS1** في تطبيق ASP.NET، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية إنشاء باركود من سلسلة نصية، وتكوين المظهر البصري، وحفظ النتيجة كصورة PNG.
@@ -236,8 +232,3 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 - [How to create code 128 barcode with GS1 using Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

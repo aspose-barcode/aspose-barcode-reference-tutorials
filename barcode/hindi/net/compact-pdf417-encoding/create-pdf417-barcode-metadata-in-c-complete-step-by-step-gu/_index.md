@@ -64,10 +64,6 @@ title: C# में PDF417 बारकोड मेटाडेटा बना
 url: /hi/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड मेटाडेटा बनाना – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको C# में **PDF417 बारकोड मेटाडेटा** बनाने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी प्रॉपर्टीज़ बदलनी हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर तब रुकावट का सामना करते हैं जब स्पेसिफिकेशन में फ़ाइल आईडी, सेगमेंट काउंट, या कस्टम टाइमस्टैम्प जैसी चीज़ें माँगी जाती हैं।  
@@ -288,11 +284,3 @@ A: Aspose.BarCode एक ही Macro PDF417 स्ट्रीम में अ
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

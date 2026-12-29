@@ -35,10 +35,6 @@ title: Lire le code‑barres à partir d’une image en C# – Tutoriel BarCodeR
 url: /fr/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un code‑barres à partir d’une image en C# – Tutoriel BarCodeReader
 
 Si vous devez **lire un code‑barres à partir d’une image** dans une application .NET, ce guide vous montre exactement comment le faire avec la classe `BarCodeReader`. Vous verrez également comment **lire plusieurs codes‑barres C#**, décoder un symbole PDF417, et obtenir un **exemple complet C# BarCodeReader** que vous pouvez copier dans votre projet.
@@ -244,17 +240,10 @@ Vous savez maintenant comment **lire un code‑barres à partir d’une image** 
 * Expérimentez avec l’objet `ReaderParameters` pour ajuster la vitesse et la précision de la détection.  
 * Combinez la lecture de code‑barres avec des bibliothèques de prétraitement d’image (
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment lire les codes‑barres DataMatrix avec Aspose.BarCode pour .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Lire un code‑barres DataMatrix C# – Générer le mode DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Lire un code‑barres à partir d’une image – Maîtriser l’extraction de région de code‑barres en Java avec Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

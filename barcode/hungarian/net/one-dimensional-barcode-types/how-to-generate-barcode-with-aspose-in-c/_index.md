@@ -54,10 +54,6 @@ title: Hogyan generáljunk vonalkódot C#-ban az Aspose használatával
 url: /hu/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot az Aspose-szal C#-ban
 
 A vonalkód generálása C#-ban egyszerű, ha az Aspose.BarCode könyvtárat használja. Ez az útmutató lépésről lépésre bemutatja, hogyan **hozzunk létre vonalkódot az Aspose-szal**, lefedve a MacroPdf417 formátumot, a gyakori megjelenési beállításokat, és azt, hogyan mentse az eredményt PNG képként.
@@ -273,8 +269,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat tárgyalnak, amelyek a be
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével – Lépésről lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose segítségével](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

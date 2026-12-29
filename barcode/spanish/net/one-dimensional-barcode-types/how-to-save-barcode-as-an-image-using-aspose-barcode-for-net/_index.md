@@ -31,10 +31,6 @@ title: Cómo guardar un código de barras como imagen usando Aspose.BarCode para
 url: /es/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un código de barras como imagen usando Aspose.BarCode para .NET
 
 Si necesitas saber **cómo guardar un código de barras** generado por Aspose.BarCode, esta guía proporciona una solución lista para ejecutar. Verás cómo **crear un código de barras con Aspose**, configurar las opciones de MacroPdf417 y escribir el resultado en un archivo PNG en solo unas pocas líneas de C#.
@@ -172,8 +168,6 @@ Ejecutar este fragmento imprime la cadena original y los campos específicos del
 
 A continuación se muestra el programa completo que combina todos los pasos. Cópialo en un nuevo proyecto de consola y ejecútalo.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -181,8 +175,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo generar un código de barras Code 128 y guardar la imagen del código de barras con Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Cómo crear un código de barras PDF417 y guardarlo como PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Cómo crear una imagen de código de barras con Aspose.Barcode – guía paso a paso](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

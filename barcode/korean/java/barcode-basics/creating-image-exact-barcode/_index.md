@@ -75,10 +75,6 @@ url: /ko/java/barcode-basics/creating-image-exact-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 생성 방법: 정확한 바코드 이미지 만들기
 
 ## 빠른 답변
@@ -205,15 +201,8 @@ Congratulations! You now have a solid **java barcode generator example** that cr
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 맞춤 바코드 크기 - Aspose.BarCode로 정확한 치수 구성](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose Java로 바코드 만들기 - 이미지 품질 조정](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

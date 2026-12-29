@@ -58,10 +58,6 @@ title: Tạo Mã Vạch Python – Hướng Dẫn Toàn Diện Để Tạo Datab
 url: /vi/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Barcode Python – Hướng Dẫn Toàn Diện để Tạo Databar Expanded Stacked
 
 Bạn đã bao giờ cần **create barcode python** nhưng không chắc thư viện nào nên chọn hoặc API hoạt động như thế nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên cố gắng nhúng các ký hiệu có thể đọc bằng máy vào ứng dụng của họ.  
@@ -273,7 +269,6 @@ Mỗi chủ đề này tự nhiên đưa vào các từ khóa phụ như **how t
 
 Bạn giờ đã có nền tảng vững chắc để **create barcode python**
 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có chú thích và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -281,8 +276,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Cách tạo mã vạch code128 Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

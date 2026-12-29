@@ -14,10 +14,6 @@ url: /zh-hant/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中讀取含有土耳其字元的 PDF417 條碼
 
 ## 介紹
@@ -128,10 +124,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **最後更新：** 2026-04-23  
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

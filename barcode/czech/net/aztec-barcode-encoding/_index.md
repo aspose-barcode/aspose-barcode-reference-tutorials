@@ -62,10 +62,6 @@ url: /cs/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódování Aztec čárových kódů
 
 Jste připraveni ponořit se do světa kódování Aztec čárových kódů a naučit se, jak **vytvářet Aztec čárové kódy** pomocí Aspose.BarCode pro .NET? Tato knihovna vám poskytuje plnou kontrolu nad velikostí, korekcí chyb a reprezentací dat, což ji činí ideální pro vše od mobilního prodeje vstupenek po sledování zásob.
@@ -167,15 +163,8 @@ A: Pro testování je k dispozici bezplatná evaluační licence; pro nasazení 
 **Testováno s:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Kódování bajtů Aztec pomocí generátoru čárových kódů .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

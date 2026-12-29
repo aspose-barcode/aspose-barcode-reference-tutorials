@@ -57,10 +57,6 @@ title: Membuat Gambar Barcode Pos di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah membutuhkan untuk **membuat gambar barcode pos** dalam C# tetapi tidak yakin properti mana yang harus diubah? Anda tidak sendirian. Baik Anda sedang membangun sistem label pengiriman atau hanya bereksperimen dengan simbol postal, menguasai pemanggilan API yang tepat membuat semuanya menjadi sangat mudah.
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Barcode - Tipe Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cara Membuat Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cara Membuat Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh-hant/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 barcode java – 使用 Aspose 在 PDF 中加入條碼
 
 ## 介紹
@@ -190,10 +186,3 @@ A: 可以，您可從[發行頁面](https://releases.aspose.com/)下載免費試
 - [將條碼加入 PDF – 條碼基礎](/barcode/java/barcode-basics/)
 - [如何使用 Aspose.BarCode 在 Java 中產生條碼影像](/barcode/java/barcode-rendering-techniques/)
 - [Generate Barcode Java: Save to Streams with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

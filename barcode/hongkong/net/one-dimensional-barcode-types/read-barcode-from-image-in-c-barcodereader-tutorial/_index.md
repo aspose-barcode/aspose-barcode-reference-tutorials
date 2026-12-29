@@ -33,10 +33,6 @@ title: 在 C# 中從圖像讀取條碼 – BarCodeReader 教學
 url: /zh-hant/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像讀取條碼（C#） – BarCodeReader 教程
 
 如果您需要在 .NET 應用程式中 **從圖像讀取條碼**，本指南將向您展示如何使用 `BarCodeReader` 類別完成此操作。您還會看到如何 **在 C# 中讀取多個條碼**、解碼 PDF417 符號，以及取得一個完整的 **C# BarCodeReader 範例**，可直接複製到您的專案中。
@@ -249,8 +245,3 @@ PDF417 text: 0987654321
 - [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)
 - [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [從圖像讀取條碼 – 精通 Java 中的條碼區域提取（使用 Aspose.BarCode）](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

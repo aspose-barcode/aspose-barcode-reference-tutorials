@@ -32,10 +32,6 @@ title: Δημιουργία εικόνων ταχυδρομικού barcode κα
 url: /el/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνων ταχυδρομικού barcode και ορισμός ύψους barcode σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνες ταχυδρομικού barcode** για εφαρμογές αποστολής, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε ένα **παράδειγμα δημιουργίας barcode σε C#** που παράγει τόσο τα barcode Planet όσο και RM4SCC και θα μάθετε πώς να **αλλάζετε το ύψος του barcode** χωρίς να βγείτε από τον κώδικα.
@@ -266,8 +262,3 @@ class PostalBarcodeDemo
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

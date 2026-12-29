@@ -33,10 +33,6 @@ title: 如何在 Python 中使用 ECI 生成 QR 码
 url: /zh/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中使用 ECI 生成 QR 码的方式
 
 如果您在创建 QR 码时需要 **how to use eci**，本指南将展示具体步骤。您将看到如何从文本生成 QR 码、清除构建器，最后保存 QR 图像——只需几行 Python 代码。
@@ -247,8 +243,3 @@ Happy coding, and enjoy creating multilingual QR codes!
 - [如何使用 Aspose.Barcode Python 生成带 ECI 的条形码](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [如何在 Python 中生成条形码 – 完整分步指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

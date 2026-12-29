@@ -46,10 +46,6 @@ title: Generate barcode C# with Macro PDF417 – full example
 url: /net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode C# with Macro PDF417 – full example
 
 If you need to **generate barcode C#** for a Macro PDF417 format, this guide shows you a ready‑to‑run solution. You’ll see how to **how to generate pdf417**, embed custom text, and **generate barcode image file** in a single, self‑contained program.
@@ -237,17 +233,10 @@ You now know how to **generate barcode C#** for a Macro PDF417, **how to generat
 
 Feel free to adapt the code for your own workflow, and let the barcode generation become a seamless part of your C# applications. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

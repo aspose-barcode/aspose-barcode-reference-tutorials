@@ -32,10 +32,6 @@ title: PythonでRM4SCCを使って郵便バーコードを作成する方法 –
 url: /ja/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでRM4SCC郵便バーコードを作成する方法 – ステップバイステップガイド
 
 メールシステム用に **郵便バーコードを作成** する必要がある場合、このガイドではPythonでRM4SCCバーコードを生成する方法を詳しく解説します。X 次元の設定方法、カスタムのバー高さの指定、結果を PNG 画像として保存する方法を、単一の自己完結型スクリプトで確認できます。
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 - [PythonでAspose.BarCodeを使用して郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [PythonでバーコードPNGを作成する – 完全ガイド](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [PythonでPlanetバーコードPNGを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

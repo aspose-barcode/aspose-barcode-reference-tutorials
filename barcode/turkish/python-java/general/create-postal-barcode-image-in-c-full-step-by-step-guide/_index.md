@@ -57,10 +57,6 @@ title: C#'ta Posta Barkod Görüntüsü Oluşturma – Tam Adım Adım Rehber
 url: /tr/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Posta Barkod Görüntüsü Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç C#'ta **posta barkod görüntüsü oluşturma** gerekti, ancak hangi özellikleri ayarlamanız gerektiğinden emin değildiniz mi? Yalnız değilsiniz. İster bir posta etiketi sistemi oluşturuyor olun, ister posta sembolleriyle sadece deneme yapıyor olun, doğru API çağrılarını öğrenmek işi çocuk oyuncağı haline getirir.
@@ -239,8 +235,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Barkod Oluşturma - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [Barkod Oluşturma – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

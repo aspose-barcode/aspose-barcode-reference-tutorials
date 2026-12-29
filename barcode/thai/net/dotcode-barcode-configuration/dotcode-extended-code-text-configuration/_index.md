@@ -48,10 +48,6 @@ url: /th/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดเมทริกซ์ 2 มิติด้วย Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -224,10 +220,3 @@ A: รุ่นล่าสุดของ Aspose.BarCode เข้ากัน�
 - [สร้าง DotCode Barcode .NET (โหมดอัตโนมัติ) ด้วย Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [วิธีสร้าง DataMatrix Barcodes ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/net/datamatrix-barcode-configuration/)
 - [วิธีสร้าง Aztec barcode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

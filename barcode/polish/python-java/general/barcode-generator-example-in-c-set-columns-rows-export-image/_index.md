@@ -58,10 +58,6 @@ title: Przykład generatora kodów kreskowych w C# – ustaw kolumny, wiersze i 
 url: /pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład generatora kodów kreskowych w C# – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak stworzyć **przykład generatora kodów kreskowych** w C#, który pozwala dostosować kolumny, wiersze i następnie wyeksportować wynik jako obraz? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują szybkiego sposobu generowania kodów DataBar Expanded Stacked z własnymi opcjami układu. W tym tutorialu rozwiążemy ten problem krok po kroku, pokazując **jak ustawić kolumny**, **jak ustawić wiersze**, a na koniec **wyeksportować pliki obrazu kodu kreskowego** — wszystko przy użyciu czystego, gotowego do produkcji kodu.
@@ -273,17 +269,10 @@ Masz pytania dotyczące tworzenia programów generujących obrazy kodów kreskow
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: पंक्तियों और स्तंभों के लिए
 url: /hi/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्तियों और स्तंभों के लिए बारकोड जेनरेटर C# का उपयोग कैसे करें
 
 यदि आपको एक **barcode generator C#** चाहिए जो आपको Databar Expanded Stacked बारकोड के दृश्य लेआउट को नियंत्रित करने की अनुमति देता है, तो यह ट्यूटोरियल आपको एक पूर्ण, चलाने योग्य समाधान देता है। आप सीखेंगे **पंक्तियों को कैसे सेट करें** और **स्तंभों को कैसे सेट करें** ताकि उत्पन्न छवि आपके आवश्यक सटीक डिज़ाइन से मेल खाए।
@@ -244,8 +240,3 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 - [Databar Expanded Stacked बारकोड के लिए स्तंभ सेट करने का तरीका – पूर्ण C# गाइड](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked बारकोड गाइड – C# में इसे कैसे उत्पन्न और आकार दें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [C# में बारकोड जेनरेटर उदाहरण – स्तंभ, पंक्तियाँ सेट करें और छवि निर्यात करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

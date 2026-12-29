@@ -73,10 +73,6 @@ title: Генерация штрихкода PDF417 в C# – Создание 
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода PDF417 в C# – Полный пошаговый пример
 
 Когда‑нибудь задумывались, как **создать штрих‑код PDF417** в приложении на C# без бесконечного поиска по форумам? Вы не одиноки. Будь то система билетов, защищённая ID‑карта или просто быстрый способ внедрить данные в печатный формат, освоение формата PDF417 может сэкономить часы проб и ошибок.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 После сохранения откройте PNG в любом просмотрщике изображений. Чтобы убедиться, что штрих‑код действительно содержит нужные данные, используйте `BarCodeReader` от Aspose:
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -218,8 +212,3 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

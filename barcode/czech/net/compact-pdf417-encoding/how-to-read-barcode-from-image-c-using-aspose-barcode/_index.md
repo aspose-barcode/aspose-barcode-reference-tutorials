@@ -51,10 +51,6 @@ title: Jak načíst čárový kód z obrázku v C# pomocí Aspose.BarCode
 url: /cs/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode
 
 Pokud potřebujete **číst čárový kód z obrázku c#**, tento průvodce vás provede kompletním, spustitelným řešením. Naučíte se, jak dekódovat PDF417 čárový kód, získat jeho rozšířená makro data a vytisknout výsledky do konzole.
@@ -248,7 +244,6 @@ Odtud můžete:
 * Spojit více segmentů a obnovit původní dokument.  
 * Prozkoumat další symbologie podporované Aspose.BarCode, a
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -256,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

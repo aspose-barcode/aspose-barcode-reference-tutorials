@@ -49,10 +49,6 @@ schemas:
     answer: A commercial license is required for non‑trial deployments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Code Text for a Code128 Barcode in Java
 
 In this tutorial, you'll learn how to **create Code128 barcode Java** using the Aspose.BarCode Java library. Whether you're building an inventory system, a document‑tracking solution, or any application that needs barcodes, we’ll walk you through every step—from instantiating a **Code128** barcode to customizing the code text and fine‑tuning the bar width. By the end, you’ll have a ready‑to‑use image that you can embed wherever you need it.
@@ -153,8 +149,6 @@ Aspose.BarCode for Java offers a comprehensive set of features that simplify bar
 **Tested With:** Aspose.BarCode 24.12 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Create data matrix barcode and set code text location in Java](/barcode/java/text-and-styling/setting-code-text-location/)
@@ -164,10 +158,3 @@ Aspose.BarCode for Java offers a comprehensive set of features that simplify bar
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

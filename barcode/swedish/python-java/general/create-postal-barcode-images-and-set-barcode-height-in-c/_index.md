@@ -31,10 +31,6 @@ title: Skapa poststreckkods‑bilder och ange streckkodshöjd i C#
 url: /sv/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkodsbilder och ställ in streckkodshöjd i C#
 
 Om du behöver **skapa poststreckkodsbilder** för postapplikationer visar den här guiden en komplett, färdig‑körbar lösning. Du får se ett **barcode generator example C#** som producerar både Planet‑ och RM4SCC‑streckkoder och lär dig hur du **ändrar streckkodshöjden** utan att lämna koden.
@@ -265,8 +261,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

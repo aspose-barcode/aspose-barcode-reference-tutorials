@@ -37,10 +37,6 @@ title: Cara mengambil info Aspose.Barcode di Python – panduan langkah demi lan
 url: /id/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil info Aspose.Barcode di Python – panduan lengkap
 
 Jika Anda perlu mengambil info Aspose.Barcode di Python, artikel ini menunjukkan secara tepat cara melakukannya. Pada akhir panduan Anda akan melihat nama produk, versi assembly, versi file, nomor mayor dan minor, serta tanggal rilis yang dicetak ke konsol.
@@ -164,14 +160,8 @@ Selanjutnya, jelajahi topik terkait seperti **membuat barcode dengan Aspose.Barc
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

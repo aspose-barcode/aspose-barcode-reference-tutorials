@@ -50,10 +50,6 @@ title: Jak wygenerować kod DataMatrix w Pythonie przy użyciu Aspose.BarCode
 url: /pl/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod DataMatrix w Pythonie przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **generować kod DataMatrix** w Pythonie przy **kodowaniu rosyjskiego tekstu**, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz kompletny, gotowy do uruchomienia przykład, który tworzy rozszerzony kod tekstowy, konfiguruje kod kreskowy i zapisuje obraz w jednym skrypcie.
@@ -241,8 +237,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – Przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generowanie kodu DataMatrix w trybie ASCII przy użyciu Aspose.BarCode dla .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

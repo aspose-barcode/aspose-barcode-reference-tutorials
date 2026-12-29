@@ -35,10 +35,6 @@ title: 'Vonalkód-generátor útmutató: PDF417 vonalkód generálása C#-ban'
 url: /hu/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód Generátor Oktatóanyag – PDF417 Vonalkód Generálása C#-ban
 
 Valaha is elgondolkodtál, hogyan lehet egy görög betűkből álló karakterláncot beolvastható PDF417 vonalkóddá alakítani? Ebben a **barcode generator tutorial** lépésről lépésre végigvezetünk mindenen, amit tudnod kell, a könyvtár telepítésétől a kép lemezre mentéséig. A végére egy teljesen működő C# programod lesz, amely **generates PDF417 barcode** megfelelő ECI kódolással.
@@ -202,8 +198,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan Hozzunk Létre Vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec bájt kódolás a barcode generator .net használatával](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Hogyan Generáljunk Vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

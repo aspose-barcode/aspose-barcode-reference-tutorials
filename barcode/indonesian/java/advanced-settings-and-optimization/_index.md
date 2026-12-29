@@ -52,10 +52,6 @@ url: /id/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan keterbacaan kode batang dengan dimensi khusus di Java
 
 ## Pendahuluan
@@ -241,10 +237,3 @@ J: Tentu. Gunakan `BarCodeImageFormat.Png` dan atur warna latar menjadi transpar
 - [Setting Image Resolution Barcode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Setting Size Unit Barcode Image](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Configuring Custom Size Barcode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

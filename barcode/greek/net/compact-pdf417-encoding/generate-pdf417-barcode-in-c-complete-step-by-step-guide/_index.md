@@ -34,10 +34,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – πλήρης οδηγός βήμα‑βήμα
 
 Ποτέ χρειάστηκε να **δημιουργήσετε γραμμωτό κώδικα PDF417** αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να προσαρμόσετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν αρχίζουν να πειραματίζονται με γραμμωτούς κώδικες 2‑Δ. Τα καλά νέα; Με μερικές γραμμές C# μπορείτε να μετατρέψετε οποιαδήποτε συμβολοσειρά σε μια σαρωτική εικόνα PDF417, να ελέγξετε το ακριβές μέγεθός της και ακόμη να ορίσετε μια προσαρμοσμένη διάταξη στήλης‑γραμμής.
@@ -222,11 +218,6 @@ class Program
 **Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -236,11 +227,3 @@ dotnet add package Aspose.BarCode
 - [Οδηγός προσαρμογής μεγέθους γραμμωτού κώδικα C για τη δημιουργία PDF417 γραμμωτών κωδίκων](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Παράδειγμα Aspose Barcode: Δημιουργία Macro PDF417 σε C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Δημιουργία μικρογραφικού PDF417 σε C – Πλήρης οδηγός](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

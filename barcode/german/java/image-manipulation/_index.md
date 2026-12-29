@@ -14,10 +14,6 @@ url: /de/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie Barcode-Bildern in Java einen Rand hinzu
 
 ## Einführung
@@ -88,10 +84,3 @@ A: Obwohl Aspose.BarCode rotierte statische Bilder erzeugen kann, benötigen Sie
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

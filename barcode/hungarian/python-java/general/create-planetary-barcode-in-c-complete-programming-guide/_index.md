@@ -48,10 +48,6 @@ title: Planétás vonalkód létrehozása C#‑ban – Teljes programozási útm
 url: /hu/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planéta vonalkód létrehozása C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **create planetary barcode**‑ra, de nem tudtad, mely tulajdonságokat kell módosítani? Nem vagy egyedül; a Planet szimbólumrendszer kissé titokzatos lehet, amíg nem látod működés közben. Ebben az útmutatóban **generate planet barcode** objektumokat hozunk létre, beállítunk egy **custom barcode height**‑t, és végül **export barcode image** fájlokat, amelyek bármely postai munkafolyamatban használhatók.
@@ -230,8 +226,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Egyedi magasságú vonalkód létrehozása – Egy-dimenziós vonalkódok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

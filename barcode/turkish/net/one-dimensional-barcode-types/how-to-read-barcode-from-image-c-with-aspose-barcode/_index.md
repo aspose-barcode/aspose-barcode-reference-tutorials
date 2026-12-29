@@ -34,10 +34,6 @@ title: Aspose.BarCode ile C#'ta görüntüden barkod nasıl okunur
 url: /tr/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak görüntüden barkod okuma
 
 Eğer **C# ile görüntüden barkod okuma** ihtiyacınız varsa, bu öğretici size hazır‑çalıştır bir çözüm gösterir. PNG dosyasını nasıl yükleyeceğinizi, Aspose.BarCode `BarCodeReader`'ı nasıl çağıracağınızı ve birçok nakliye ve envanter sisteminin dayandığı Macro PDF417 meta verilerini nasıl çıkaracağınızı öğreneceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile Aspose.BarCode kullanarak macro PDF417 barkodu okuma](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [C# içinde PDF417 barkodlarını çözme ve barkod görüntüsü okuma](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [C# ile Aspose.BarCode kullanarak PDF417 barkod görüntüsü oluşturma – adım‑adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

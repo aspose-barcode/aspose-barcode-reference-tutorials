@@ -15,10 +15,6 @@ url: /vi/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch codabar bằng Java với checksum
 
 ## Giới thiệu
@@ -157,10 +153,3 @@ A: Có, bạn có thể khám phá các tính năng của Aspose.BarCode bằng 
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.BarCode for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

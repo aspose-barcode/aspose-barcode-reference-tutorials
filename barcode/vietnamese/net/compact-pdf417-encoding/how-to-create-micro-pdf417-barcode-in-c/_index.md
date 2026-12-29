@@ -49,10 +49,6 @@ title: Cách tạo mã vạch micro PDF417 trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch micro PDF417 trong C#  
 
 Nếu bạn cần **tạo mã vạch micro PDF417** nhanh chóng, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách khởi tạo trình tạo mã vạch, cấu hình kích thước X, chọn số cột, và cuối cùng lưu kết quả dưới dạng ảnh PNG—tất cả đều sử dụng thư viện Aspose.BarCode cho .NET.
@@ -186,8 +182,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Create PDF417 barcode in C# using Aspose.BarCode – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

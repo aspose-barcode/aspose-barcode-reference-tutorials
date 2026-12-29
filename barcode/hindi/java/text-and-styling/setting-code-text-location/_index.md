@@ -16,10 +16,6 @@ url: /hi/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा बारकोड लाइब्रेरी के साथ डेटा मैट्रिक्स बारकोड बनाएं और कोड टेक्स्ट लोकेशन सेट करें
 
 ## परिचय
@@ -142,10 +138,3 @@ A: `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(d
 **अंतिम अपडेट:** 2026-05-04  
 **टेस्टेड विद:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Πώς να αποθηκεύσετε το barcode και να ορίσε�
 url: /el/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το barcode και να ορίσετε διαστάσεις χρησιμοποιώντας τον δημιουργό Planet
 
 **Πώς να αποθηκεύσετε το barcode** είναι μια συνηθισμένη εργασία κάθε φορά που δημιουργείτε barcodes προγραμματιστικά. Σε αυτό το tutorial θα μάθετε **πώς να ορίσετε διαστάσεις** και **πώς να δημιουργήσετε εικόνες Planet barcode** με το Aspose.BarCode Python API, έπειτα να τις αποθηκεύσετε ως αρχεία PNG στον δίσκο.
@@ -234,8 +230,3 @@ except Exception as e:
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

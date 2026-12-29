@@ -35,10 +35,6 @@ title: Cách tạo mã vạch PDF417 trong C# với cài đặt Macro‑PDF417
 url: /vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch PDF417 trong C# với cài đặt Macro‑PDF417
 
 Nếu bạn cần **cách tạo mã vạch PDF417** cho quy trình tài liệu, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy cách cấu hình các tham số Macro‑PDF417, thiết lập kích thước mã vạch, và xuất kết quả dưới dạng ảnh PNG—tất cả trong một chương trình C# có thể chạy được.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo mã vạch C# với Macro PDF417 – ví dụ đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [Cách tạo mã vạch PDF417 – Hướng dẫn lập trình đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Cách tạo mã vạch PDF417 trong C# với kích thước tùy chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

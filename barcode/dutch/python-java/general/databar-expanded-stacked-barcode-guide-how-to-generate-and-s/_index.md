@@ -72,10 +72,6 @@ title: databar expanded stacked barcode gids – hoe je het genereert en de groo
 url: /nl/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Complete C#-tutorial
 
 Heb je je ooit afgevraagd hoe je een **databar expanded stacked** barcode kunt genereren zonder eindeloze API‑documentatie door te ploeteren? Je bent niet de enige. Of je nu een retail‑kassasysteem bouwt of een logistiek labelprinter, het beheersen van dit barcode‑type kan je uren aan trial‑and‑error besparen.
@@ -296,8 +292,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Barcode‑afbeelding genereren – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Hoe barcode genereren in Java – Complete configuratie‑gids](/barcode/english/java/barcode-configuration/)
 - [Barcode maken met Aspose – X‑ en Y‑dimensies instellen in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

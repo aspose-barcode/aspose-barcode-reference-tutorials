@@ -67,10 +67,6 @@ url: /hu/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix vonalkód kép létrehozása .NET-ben az Aspose.BarCode segítségével
 
 Ebben az oktatóanyagban megtanulja, hogyan **hozzon létre .NET vonalkód képet** olyan alkalmazásokban, amelyek DataMatrix kódokat generálnak és olvasnak az Aspose.BarCode használatával. Akár gyártási címkékbe szeretne vonalkódot ágyazni, akár az készletkövetést szeretné automatizálni, ez az útmutató minden lépést végigvezet – a projekt beállításától a vonalkód visszaolvasásáig –, hogy gyorsan megvalósíthassa a megbízható megoldást.
@@ -208,11 +204,3 @@ További részletes anyagokért tekintse meg a hivatalos [documentation](https:/
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-reading/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Vonalkód PNG létrehozása – DataMatrix arány testreszabása – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

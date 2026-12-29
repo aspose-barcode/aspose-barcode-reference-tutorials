@@ -59,10 +59,6 @@ url: /zh/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Codabar 条形码图像 – 开始/停止 与 校验和
 
 如果您是一名需要 **create codabar barcode image** 文件并在图书馆、血库或物流领域实现可靠扫描的 .NET 开发者，那么您来对地方了。本教程解释了为何开始/停止符号是必需的，Aspose.BarCode for .NET 如何让校验和处理变得轻松，以及哪些最佳实践设置能让您的条形码符合行业标准。
@@ -154,10 +150,3 @@ A: 该库兼容 .NET Framework 4.6+、.NET Core 3.1+ 以及 .NET 5/6/7�
 - [Generate Codabar Barcode with Start/Stop Characters in Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [How to Add Checksum to Codabar Barcodes Using Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

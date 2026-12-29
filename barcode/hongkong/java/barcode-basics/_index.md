@@ -63,10 +63,6 @@ url: /zh-hant/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中產生條碼並將其加入 PDF
 
 ## 介紹
@@ -192,11 +188,3 @@ pdf.save("output.pdf");
 - [如何在 Java 中使用 Aspose.BarCode 從 PDF 讀取條碼](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [使用 Aspose.BarCode 在 Java 中產生條碼 – 指定符號](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [如何在 Java 中產生條碼：建立並設定整張圖片的大小](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

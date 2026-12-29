@@ -56,10 +56,6 @@ url: /zh-hant/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.BarCode for .NET 中建立帶有起止字元的 Codabar 條碼
 
 ## 介紹
@@ -208,12 +204,3 @@ A: 加入[Aspose.BarCode for .NET 支援論壇](https://forum.aspose.com/c/barco
 - [Codabar 起止字元與校驗碼](/barcode/net/codabar-encoding-and-checksum/)
 - [如何在 Aspose.BarCode for .NET 中為 Codabar 條碼加入校驗碼](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

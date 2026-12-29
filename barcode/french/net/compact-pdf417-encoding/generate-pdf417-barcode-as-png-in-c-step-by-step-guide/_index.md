@@ -36,10 +36,6 @@ title: Générer un code‑barres PDF417 au format PNG en C# – guide étape pa
 url: /fr/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code‑barres PDF417 en PNG avec C# – guide étape par étape
 
 Si vous devez **générer un code‑barres PDF417** dans une application .NET, ce guide vous montre exactement comment créer le code‑barres et l’enregistrer en tant qu’image PNG. Vous apprendrez à configurer la mise en page du code‑barres, à définir le nombre de colonnes et de lignes, et à produire un fichier pouvant être utilisé dans les scénarios d’inventaire, de billetterie ou de numérisation mobile.
@@ -184,8 +180,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code‑barres PDF417 – Guide de programmation complet](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Comment générer un code‑barres PDF417 en C# et définir la taille du code‑barres](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Comment générer un code‑barres PDF417 avec Aspose – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

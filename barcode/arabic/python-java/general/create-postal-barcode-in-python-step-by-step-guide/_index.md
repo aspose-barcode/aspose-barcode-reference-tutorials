@@ -31,10 +31,6 @@ title: إنشاء باركود بريدي في بايثون – دليل خطو�
 url: /ar/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود بريدي في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لتطبيقات البريد، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام بايثون. سترى مثالًا مختصرًا وقابلًا للتنفيذ يحول سلسلة بسيطة إلى صورة PNG عالية الجودة باستخدام ترميز RM4SCC.  
@@ -201,8 +197,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء باركود بريدي في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [كيفية إنشاء باركود من سلسلة في بايثون باستخدام Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

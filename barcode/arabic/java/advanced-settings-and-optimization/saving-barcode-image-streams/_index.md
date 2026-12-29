@@ -47,10 +47,6 @@ url: /ar/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صورة الباركود إلى تدفقات في Java باستخدام Aspose.BarCode
 
 في هذا الدرس ستتعلم **كيفية توليد باركود Java** وتخزين الصورة الناتجة مباشرةً في تدفق الذاكرة. الحفظ إلى تدفق يتجنب الملفات المؤقتة، يقلل من عبء الإدخال/الإخراج، ويسهل تضمين الباركود في استجابات HTTP أو ملفات PDF أو قواعد البيانات. يدعم Aspose.BarCode for Java أكثر من 30 نوعًا من رموز الباركود ويمكنه إنشاء صور تصل إلى 10 000 × 10 000 بكسل، مما يمنحك الأداء والجودة المطلوبة للسيناريوهات المؤسسية عالية الحجم.
@@ -171,11 +167,3 @@ generator.save(outStream, BarCodeImageFormat.JPEG);
 - [إنشاء صورة باركود Java وحفظها في قاعدة البيانات](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [حفظ صور الباركود بصيغ مختلفة](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [كيفية إنشاء باركود Java وطباعة الباركود باستخدام Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One-Dimensionale Breed‑Dun Ratio Configuratie
 
 Bent u op zoek naar **barcode genereren** moeiteloos in uw .NET‑toepassingen? Aspose.BarCode for .NET maakt het genereren van barcodes in Visual Studio‑projecten eenvoudig en krachtig. In deze tutorial lopen we door het maken van één‑dimensionale barcodes met een aangepaste breed‑dun ratio, leggen we uit waarom de ratio belangrijk is, en laten we zien hoe u deze kunt aanpassen voor verschillende scanomgevingen.
@@ -149,10 +145,3 @@ U kunt het [Aspose.BarCode‑forum](https://forum.aspose.com/c/barcode/13) bezoe
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

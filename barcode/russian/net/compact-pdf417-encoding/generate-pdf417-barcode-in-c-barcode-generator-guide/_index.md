@@ -33,10 +33,6 @@ title: Создание штрихкода PDF417 в C# – руководст�
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрих‑кода PDF417 в C# – руководство по генератору штрих‑кодов
 
 Если вам нужно **создать штрих‑код PDF417** в .NET‑приложении, это руководство покажет, как это сделать. С помощью библиотеки Aspose.BarCode вы можете кодировать бинарные данные, переключить кодировщик PDF417 в бинарный режим и вывести изображение PNG высокого разрешения всего в несколько строк кода C#.
@@ -96,8 +92,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## Шаг 4: Инициализируйте генератор штрих‑кода и настройте PDF417 для бинарного режима
 
-
-
 ## Что стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -105,8 +99,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как генерировать штрих‑коды PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

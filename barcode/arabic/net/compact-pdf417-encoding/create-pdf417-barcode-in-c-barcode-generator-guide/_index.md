@@ -67,10 +67,6 @@ title: إنشاء باركود PDF417 في C# – دليل مولد البارك
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة PDF417 في C# – دليل مولد الشيفرات
 
 هل احتجت يوماً إلى **إنشاء شيفرة PDF417** في تطبيق C# لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يتعاملون لأول مرة مع الشيفرات الثنائية الأبعاد. الخبر السار؟ باستخدام **مولد شيفرة PDF417 المدمج في C#** يمكنك إنشاء شيفرة كاملة المميزات في بضع أسطر فقط.
@@ -255,8 +251,3 @@ class Program
 - [كيفية إنشاء شيفرة – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء نص شيفرة dotcode موسع باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [إنشاء صورة شيفرة c# – ضبط صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

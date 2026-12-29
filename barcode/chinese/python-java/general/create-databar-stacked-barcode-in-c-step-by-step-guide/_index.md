@@ -33,10 +33,6 @@ title: 在 C# 中创建 Databar 堆叠条码 – 步骤指南
 url: /zh/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 databar stacked barcode – 步骤指南
 
 如果您需要在 C# 中**创建 databar stacked barcode**图像，本指南将向您展示如何使用 Aspose.BarCode 库完成此操作。您将学习设置 X 维度、修改条形码宽高比，并将结果保存为 PNG 文件——全部只需几个简洁的步骤。
@@ -181,8 +177,3 @@ X 维度决定最小条（模块）的宽度。数值过小可能在低分辨率
 
 - [一维 DataBar 条形码高度调整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [生成条形码图像 – GS1 优惠券 UPC-A DataBar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

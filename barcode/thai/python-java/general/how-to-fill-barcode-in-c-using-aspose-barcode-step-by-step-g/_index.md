@@ -47,10 +47,6 @@ title: วิธีเติมบาร์โค้ดใน C# ด้วย As
 url: /th/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเติมบาร์โค้ดใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **วิธีเติมบาร์โค้ด** ในแอปพลิเคชัน .NET นี้ การสอนนี้จะแสดงกระบวนการทั้งหมด คุณจะสร้างบาร์โค้ด Planet สำหรับไปรษณีย์ที่มีบาร์เต็ม (solid) แล้วสร้างเวอร์ชันบาร์ว่างของบาร์โค้ดเดียวกัน ทั้งหมดนี้ด้วยการเปลี่ยนแค่บรรทัดเดียวของโค้ด
@@ -205,7 +201,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -213,8 +208,3 @@ if (!System.IO.Directory.Exists(outputFolder))
 - [สร้างบาร์โค้ด planet ว่าง, สร้างบาร์โค้ดไปรษณีย์ใน C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [วิธีสร้างบาร์โค้ด planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

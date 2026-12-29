@@ -63,10 +63,6 @@ title: Tworzenie kodu kreskowego PNG w C# – pełny przewodnik po GS1 Micro PDF
 url: /pl/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PNG z kodem kreskowym w C# – pełny przewodnik po GS1 Micro PDF417
 
 Jeśli potrzebujesz **utworzyć plik PNG z kodem kreskowym** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się generować kod kreskowy PDF417 w C# i zobaczysz **użycie generatora kodów kreskowych**, które działa w środowisku produkcyjnym.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak zapisać PNG używając DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak wygenerować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

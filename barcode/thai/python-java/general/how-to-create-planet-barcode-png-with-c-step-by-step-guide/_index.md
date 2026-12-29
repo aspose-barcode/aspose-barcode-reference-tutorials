@@ -46,10 +46,6 @@ title: วิธีสร้าง Planet Barcode PNG ด้วย C# – คู
 url: /th/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Planet Barcode PNG ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **สร้างไฟล์ planet barcode PNG** ด้วย C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอน ไม่ว่าคุณจะกำลังสร้างการผสานรวมบริการไปรษณีย์หรือแดชบอร์ดโลจิสติกส์ คุณจะได้เรียนรู้ **วิธีสร้างภาพ planet barcode** ที่มีทั้งแถบเต็มและแถบว่างโดยใช้ไลบรารี Aspose.BarCode
@@ -228,8 +224,3 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 - [สร้างภาพ Planet Barcode ใน C# – วิธีสร้าง Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [สร้าง PNG Barcode ด้วย Aspose.BarCode for .NET: แถบเต็มแบบมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hur man skapar streckkod från text i C# med Aspose.BarCode
 url: /sv/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkod från text i C# med Aspose.BarCode
 
 Om du behöver **skapa streckkod från text** i en .NET-applikation, ger den här guiden en färdig‑till‑körning‑lösning. Du kommer att se hur du **genererar PDF417‑streckkod**‑bilder, styr modulbredd, kolumnantal och aktiverar kompakt läge utan att lämna din IDE.
@@ -216,8 +212,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera PDF417‑streckkod i C# – Skapa PDF417‑streckkod C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [Hur man genererar PDF417‑streckkod med Aspose.BarCode i C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [Hur man skapar PDF417‑streckkodbild i C# – komplett guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

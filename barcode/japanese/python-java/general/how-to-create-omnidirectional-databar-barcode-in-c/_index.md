@@ -51,10 +51,6 @@ title: C#で全方向性Databarバーコードを作成する方法
 url: /ja/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で全方向性 Databar バーコードを作成する方法
 
 .NET アプリケーションで **全方向性 Databar バーコードを作成** する必要がある場合、このガイドでは正確な手順を示します。DataBar stacked omnidirectional バーコードの初期化方法、X‑dimension の設定、アスペクト比の変更、そして Aspose.BarCode を使用した PNG 画像の生成方法が分かります。
@@ -186,8 +182,3 @@ foreach (var ratio in ratios)
 - [C# のバーコードジェネレータを使用して DataBar Omni‑directional バーコードを作成する方法](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C# における databar stacked omnidirectional バーコード – 完全ガイド](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C# でバーコードを生成する方法 – DataBar Expanded でバーコード画像を作成する](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

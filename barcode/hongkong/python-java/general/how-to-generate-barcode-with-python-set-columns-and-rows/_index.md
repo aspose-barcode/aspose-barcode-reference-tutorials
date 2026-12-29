@@ -53,10 +53,6 @@ title: 如何使用 Python 生成條碼，設定列與行
 url: /zh-hant/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 產生條碼，設定欄與列
 
 如果你需要在 Python 應用程式中 **產生條碼**，本指南會向你展示完整的工作流程。你將會看到如何設定欄位、如何設定列，並使用流行的條碼產生器函式庫將結果匯出為 PNG 檔案。
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.BarCode 在 Python 中產生條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [如何在 Python 中的條碼產生器範例中儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 影像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

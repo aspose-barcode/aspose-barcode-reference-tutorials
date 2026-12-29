@@ -81,10 +81,6 @@ url: /zh/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 创建符合 GS1 标准的 Code 128 条形码
 
 在本教程中，您将学习如何使用 .NET 的 Aspose.BarCode 库 **创建符合 GS1 标准的 Code 128 条形码**。无论您需要用于库存、运输还是销售点的条形码，本指南都会一步步带您完成——从搭建开发环境到保存最终图像——让您在几分钟内开始生成可靠的条形码。
@@ -196,10 +192,3 @@ A: Aspose 提供永久授权、订阅授权和基于云的授权模式。试用�
 
 - [如何在 .NET 中创建 ITF-14 条形码 – Aspose.BarCode 综合教程](/barcode/net/)
 - [使用 Aspose.BarCode .NET API 生成一维 Databar 2D 条形码](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

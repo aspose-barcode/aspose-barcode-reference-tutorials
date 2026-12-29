@@ -32,10 +32,6 @@ title: 在 Python 中建立條碼 PNG – 完整指南
 url: /zh-hant/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立條碼 PNG – 完整指南
 
 曾經需要 **create barcode PNG**，卻不確定該使用哪個函式庫或設定嗎？你並不孤單。在許多庫存或結帳系統中，第一步就是將原始資料轉換成掃描器喜愛的清晰 PNG 圖片。
@@ -191,8 +187,3 @@ if __name__ == "__main__":
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

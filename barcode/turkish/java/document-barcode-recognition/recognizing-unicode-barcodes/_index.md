@@ -10,10 +10,6 @@ url: /tr/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Unicode Barkodları Tanıma
 
 ## Giriş
@@ -161,10 +157,3 @@ Tebrikler! Artık Aspose.BarCode kullanarak Java'da **how to read barcode image*
 **Son Güncelleme:** 2025-12-21  
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

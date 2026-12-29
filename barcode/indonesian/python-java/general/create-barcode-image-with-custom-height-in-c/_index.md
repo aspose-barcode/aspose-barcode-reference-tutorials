@@ -36,10 +36,6 @@ title: Buat gambar barcode dengan tinggi khusus di C#
 url: /id/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode dengan tinggi khusus di C#
 
 Jika Anda perlu **membuat gambar barcode** dan mengontrol dimensinya, panduan ini menunjukkan secara tepat caranya. Dengan menggunakan pustaka Aspose.BarCode .NET Anda dapat menghasilkan barcode GS1‑Databar Omni‑Directional, kemudian **cara menyesuaikan tinggi** untuk memenuhi kebutuhan tata letak apa pun.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengubah Tinggi Barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Contoh generator barcode – buat barcode Planet dan RM4SCC dengan tinggi khusus](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Cara membuat barcode rm4scc dan mengontrol tingginya di C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

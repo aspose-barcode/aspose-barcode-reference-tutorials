@@ -79,10 +79,6 @@ url: /hu/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre code128 vonalkódot Java-ban az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -220,10 +216,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [Hogyan hozzunk létre code128 vonalkódot Java-ban és állítsuk be a vonal magasságát](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Hogyan hozzunk létre vonalkódot Aspose Java‑val – Képminőség beállítása](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hogyan színezhetünk vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

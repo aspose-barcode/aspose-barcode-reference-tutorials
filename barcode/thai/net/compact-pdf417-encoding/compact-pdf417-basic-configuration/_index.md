@@ -57,10 +57,6 @@ url: /th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspise.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -189,14 +185,8 @@ gen.Save($"{path}CompactPdf417Basic.png", BarCodeImageFormat.Png);
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บทแนะนำและตัวอย่างเชิงลึกของ Aspose.BarCode สำหรับ .NET](/barcode/net/)
 - [การเข้ารหัสข้อความ Aztec Code ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

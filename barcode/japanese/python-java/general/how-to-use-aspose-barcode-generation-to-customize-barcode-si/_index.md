@@ -31,10 +31,6 @@ title: C#でAsposeバーコード生成を使用してバーコードサイズ�
 url: /ja/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose バーコード生成を使用してバーコードサイズをカスタマイズする方法
 
 Aspose バーコード生成を実行し、出力の正確なサイズを制御する必要がある場合、このガイドでは完全な手順を示します。モジュール幅の設定、バー高さの変更、結果を PNG 画像として保存する方法を、簡潔な手順で確認できます。
@@ -165,8 +161,3 @@ namespace BarcodeDemo
 - [Aspose を使用した Java でのバーコード寸法カスタマイズ方法](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Aspose.BarCode を使用した Java でのカスタムバーコードサイズ設定方法](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Java でのバーコード余白設定 – Aspose を使用したバーコード画像間隔の調整](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

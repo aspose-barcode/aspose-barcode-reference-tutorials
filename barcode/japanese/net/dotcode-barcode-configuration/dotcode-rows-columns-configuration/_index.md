@@ -72,10 +72,6 @@ url: /ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用したドットコードバーコードの行と列の作成
 
 ## はじめに
@@ -183,12 +179,6 @@ A: `gen.Save(Stream, BarCodeImageFormat.Png)` を呼び出し、ストリーム�
 **テスト環境:** Aspose.BarCode for .NET 24.11（執筆時点での最新）  
 **作者:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -227,11 +217,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode を使用した DotCode バーコード .NET（自動モード）作成](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET でドットコード拡張コードテキストを作成する方法](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose を使用した DotCode バーコード .NET – 構造化付加モードの設定](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

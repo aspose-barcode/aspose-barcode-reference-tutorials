@@ -33,10 +33,6 @@ title: C#'ta PDF417 barkod oluşturma – barkod oluşturucu rehberi
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 barkod oluşturma – barkod oluşturucu rehberi
 
 Bir .NET uygulamasında **PDF417 barkod** oluşturmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Aspose.BarCode kütüphanesini kullanarak ikili verileri kodlayabilir, PDF417 kodlayıcıyı ikili moda geçirebilir ve sadece birkaç satır C# koduyla yüksek çözünürlüklü PNG görüntüsü elde edebilirsiniz.
@@ -96,8 +92,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## Adım 4: Barkod oluşturucuyu başlatın ve PDF417’yi ikili moda yapılandırın
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaştırmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
@@ -105,8 +99,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 Barkodları Oluşturma – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

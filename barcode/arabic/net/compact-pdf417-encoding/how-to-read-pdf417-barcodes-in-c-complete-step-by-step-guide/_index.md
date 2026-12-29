@@ -59,10 +59,6 @@ title: كيفية قراءة باركود PDF417 في C# – دليل كامل �
 url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود PDF417 في C# – دليل كامل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية قراءة pdf417** في تطبيق .NET، يوضح لك هذا الدليل الكود الدقيق والمنطق الذي تحتاجه. بحلول نهاية الجملتين الأوليين ستعرف كيفية قراءة صورة الباركود C# باستخدام الفئة الشائعة `BarCodeReader`، وستحصل على مثال جاهز للتنفيذ يستخرج كل قطعة من بيانات تعريف Macro PDF417.
@@ -251,8 +247,3 @@ MacroPdf417Terminator: True
 - [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [كيفية قراءة PDF417 في C# – دليل كامل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

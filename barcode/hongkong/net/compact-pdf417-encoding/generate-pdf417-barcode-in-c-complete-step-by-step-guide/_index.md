@@ -32,10 +32,6 @@ title: 如何在 C# 中生成 PDF417 條碼 – 完整步驟指南
 url: /zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生 PDF417 條碼 – 完整逐步指南
 
 是否曾需要 **產生 PDF417 條碼**，卻不確定要調整哪些設定？你並非唯一遇到這種情況的開發者——許多開發者在首次接觸 2‑D 條碼時都會卡住。好消息是，只要幾行 C# 程式碼，就能將任何字串轉換為可掃描的 PDF417 圖像，精確控制其尺寸，甚至自訂欄列佈局。
@@ -229,10 +225,3 @@ dotnet add package Aspose.BarCode
 - [調整條碼大小 C 指南：產生 Pdf417 條碼](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose 條碼範例：在 C 中產生 Macro Pdf417](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [產生 Micro Pdf417 條碼 C 完整指南](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create 2d matrix barcode via Aspose.BarCode for .NET
 
 ## Introduction
@@ -225,11 +221,3 @@ If you need further guidance or have questions, don't hesitate to visit the [Asp
 - [Create DotCode Barcode .NET (Auto Mode) with Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

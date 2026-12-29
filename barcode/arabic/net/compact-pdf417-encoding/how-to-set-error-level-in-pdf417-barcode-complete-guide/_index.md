@@ -52,10 +52,6 @@ title: كيفية ضبط مستوى الخطأ في باركود PDF417 – دل
 url: /ar/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين مستوى الخطأ في باركود PDF417 – دليل كامل
 
 هل تساءلت يومًا **كيفية تعيين الخطأ** عند إنشاء باركود PDF417؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يحتاجون إلى باركود أكثر قوة للمسح في بيئات قاسية. الخبر السار؟ تعديل مستوى تصحيح الأخطاء سهل جدًا باستخدام Aspose.BarCode، وستتعلم أيضًا **كيفية إنشاء PDF417** بنصك المخصص.
@@ -174,8 +170,3 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء باركود Aztec مع تصحيح الأخطاء في .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

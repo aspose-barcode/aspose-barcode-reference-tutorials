@@ -69,10 +69,6 @@ title: Jak zapisać kod kreskowy w C# – kompletny przewodnik po generatorze ko
 url: /pl/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać kod kreskowy w C# – kompletny przewodnik po generatorze kodów kreskowych
 
 Zapisywanie obrazów kodów kreskowych w C# jest powszechnym wymaganiem, gdy trzeba osadzać kody pocztowe w fakturach, etykietach wysyłkowych lub tagach inwentaryzacyjnych. Ten przewodnik przeprowadzi Cię przez praktyczny **c# barcode generator** workflow, od tworzenia kodu Planet po eksportowanie zarówno plików PNG z filled‑bars i empty‑bars.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać PNG używając DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

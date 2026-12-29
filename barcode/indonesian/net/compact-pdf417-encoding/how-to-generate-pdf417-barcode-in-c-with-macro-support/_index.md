@@ -52,10 +52,6 @@ title: Cara menghasilkan barcode PDF417 di C# dengan dukungan makro
 url: /id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode PDF417 di C# dengan dukungan makro
 
 Jika Anda perlu menghasilkan barcode PDF417 di C#, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Baik Anda membangun sistem label logistik maupun mengkodekan blok data besar, Anda akan melihat cara mengonfigurasi pengaturan barcode PDF417, membuat barcode Macro PDF417, dan menyimpan hasilnya sebagai gambar PNG.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Cara membuat barcode Macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Cara menyimpan barcode dan menghasilkan PDF417 dengan Aspose di C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

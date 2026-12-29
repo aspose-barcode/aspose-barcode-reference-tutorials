@@ -36,10 +36,6 @@ title: Cách tạo hình ảnh mã vạch trong C# bằng trình tạo mã vạc
 url: /vi/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ảnh mã vạch trong C# bằng trình tạo mã vạch
 
 Nếu bạn cần **tạo ảnh mã vạch** một cách lập trình, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy trong C#. Bằng cách sử dụng trình tạo mã vạch, bạn có thể kiểm soát **kích thước pixel của mã vạch**, **điều chỉnh chiều cao mã vạch**, và định nghĩa **kích thước mã vạch tùy chỉnh** mà không rời khỏi IDE của mình.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách tạo ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Tạo ảnh mã vạch C# với ví dụ trình tạo mã vạch](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

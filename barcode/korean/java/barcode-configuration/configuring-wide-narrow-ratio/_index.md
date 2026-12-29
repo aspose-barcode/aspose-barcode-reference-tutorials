@@ -69,10 +69,6 @@ url: /ko/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CODE_128 와이드‑내로우 비율로 바코드 가독성 향상
 
 ## 소개
@@ -187,15 +183,8 @@ A: 지원 및 커뮤니티 토론을 위해 [Aspose.BarCode 커뮤니티 포럼]
 **테스트 환경:** Aspose.BarCode for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Java에서 Aspose.BarCode로 바코드 방향 감지](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Aspose.BarCode를 사용해 Java에서 code128 바코드 이미지 생성 방법](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

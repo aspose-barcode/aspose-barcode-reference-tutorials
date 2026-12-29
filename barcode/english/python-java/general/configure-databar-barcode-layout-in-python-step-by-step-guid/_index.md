@@ -63,10 +63,6 @@ title: Configure Databar barcode layout in Python – step‑by‑step guide
 url: /python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure Databar barcode layout in Python – step‑by‑step guide
 
 If you need to **configure Databar barcode layout in Python**, this guide walks you through the entire process. You’ll see how to set the number of columns or rows for a Databar Expanded Stacked barcode and how to save the resulting image with a single call to the barcode generator library.
@@ -241,17 +237,10 @@ Experiment with different column and row values to see how they affect scan reli
 
 *Happy coding! If you found this tutorial useful, share it with teammates or leave a comment about the layout challenges you faced.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

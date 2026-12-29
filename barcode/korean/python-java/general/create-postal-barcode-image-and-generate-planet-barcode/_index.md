@@ -33,10 +33,6 @@ title: 우편 바코드 이미지 생성 및 행성 바코드 생성
 url: /ko/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 우편 바코드 이미지 생성 및 플래닛 바코드 생성
 
 Aspose.BarCode 라이브러리를 사용하여 C#에서 우편 바코드 이미지를 생성합니다. 우편용 플래닛 바코드 또는 RM4SCC 바코드를 생성해야 하는 경우, 이 튜토리얼은 완전하고 바로 실행 가능한 솔루션을 제공합니다.
@@ -166,8 +162,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 아래 코드를 새 C# 콘솔 프로젝트에 복사하십시오. .NET 6.0에서 컴파일되며 네 개의 바코드 이미지를 자동으로 생성합니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -175,8 +169,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

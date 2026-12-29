@@ -57,10 +57,6 @@ title: .NET barcode generator – thay đổi chiều cao mã vạch
 url: /vi/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – thay đổi chiều cao mã vạch
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch** mà không phải dùng hàng tá công cụ bên thứ ba chưa? Trong thế giới .NET có một cách khá gọn gàng để làm điều này, và thành phần then chốt là **.net barcode generator**. Chỉ với vài dòng C# bạn có thể tạo ra một ký hiệu GS1‑Databar Omni‑Directional, điều chỉnh chiều cao các thanh, và lưu kết quả thành file PNG.
@@ -202,8 +198,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo dotcode với văn bản mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cách tạo mã DataMatrix (ECC 200) bằng Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

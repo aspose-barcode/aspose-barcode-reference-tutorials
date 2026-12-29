@@ -61,10 +61,6 @@ title: C#'ta GS1 DataBar Omni‑Directional barkodunun genişliğini ayarlama ve
 url: /tr/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 DataBar Omni‑Directional barkodunun genişliğini ayarlama ve yüksekliğini ayarlama C#'ta
 
 GS1 DataBar Omni‑Directional barkodunun genişliğini ayarlama, tarama ekipmanları için tam boyutlandırma gerektiğinde sıkça yapılan bir işlemdir. Bu öğreticide ayrıca **yüksekliği nasıl değiştireceğinizi** de öğrenecek ve barkodun tasarımınıza mükemmel oturmasını sağlayacaksınız. Kılavuz, proje kurulumundan tamamen çalıştırılabilir bir kod örneğine kadar tüm süreci adım adım anlatıyor.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [C#’ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C#’ta Barkod Üreteci Örneği – Genişlik ve Yükseklik Ayarı](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [C# ile DataBar Omni‑directional barkod oluşturmak için barkod üreteci kullanma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

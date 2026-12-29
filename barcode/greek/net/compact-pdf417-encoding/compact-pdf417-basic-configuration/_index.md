@@ -58,10 +58,6 @@ url: /el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με Aspise.BarCode για .NET
 
 ## Εισαγωγή
@@ -187,14 +183,8 @@ gen.Save($"{path}CompactPdf417Basic.png", BarCodeImageFormat.Png);
 **Δοκιμάστηκε Με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πλήρεις Οδηγοί και Παραδείγματα του Aspose.BarCode για .NET](/barcode/net/)
 - [Κωδικοποίηση Κειμένου Aztec Code με Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Πώς να δημιουργήσετε ήσυχη ζώνη γραμμωτού κώδικα για Code 16K χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

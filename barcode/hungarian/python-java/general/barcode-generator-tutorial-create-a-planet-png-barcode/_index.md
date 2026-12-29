@@ -36,10 +36,6 @@ title: Vonalkód-generátor útmutató – Planet PNG vonalkód létrehozása
 url: /hu/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generátor oktatóanyag – Planet PNG vonalkód létrehozása
 
 Ha **vonalkód generátor oktatóanyagra** van szükséged, ez az útmutató pontosan megmutatja, hogyan generálj Planet (POSTNET) vonalkódot, hogyan változtasd meg a vonalkód méretét, és hogyan mentsd PNG képként Python segítségével. Akár címkékre, akár készletkövetésre van szükséged, néhány lépésben egy teljes, futtatható példát kapsz.
@@ -214,7 +210,6 @@ Ez a **vonalkód generátor oktatóanyag** végigvezette a teljes folyamatot: a 
 
 Boldog kódolást, és legyenek a vonalkódjaid mindig első próbálkozásra olvashatóak!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
@@ -222,8 +217,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

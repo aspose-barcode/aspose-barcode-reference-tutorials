@@ -56,10 +56,6 @@ title: Jak zapisać obrazy kodów kreskowych w C# – kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać obrazy kodów kreskowych w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **how to save barcode** obrazów w aplikacji .NET, ten tutorial pokazuje gotowe rozwiązanie. Nauczysz się generować kody kreskowe PDF417, stosować emulację Code 128 i zapisywać powstałe pliki PNG na dysku.
@@ -227,8 +223,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kody kreskowe PDF417 – kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak generować kody kreskowe – jednowymiarowe typy kodów kreskowych](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

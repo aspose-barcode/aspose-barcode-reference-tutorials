@@ -35,10 +35,6 @@ title: Tạo mã vạch GS1 trong C# và xuất ra PNG
 url: /vi/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch GS1 trong C# và xuất ra PNG
 
 Nếu bạn cần **tạo mã vạch GS1** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác. Bạn sẽ thấy một giải pháp ngắn gọn tạo ra một hình ảnh PNG của mã vạch và xuất hình ảnh mã vạch ra đĩa, tất cả đều sử dụng lớp Aspose.BarCode `BarcodeGenerator`.
@@ -189,8 +185,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Hình Ảnh Mã Vạch GS1 trong C# – Cách Tạo Mã Vạch C# Nhanh](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Tạo PNG Mã Vạch trong C# – Hướng Dẫn Từng Bước](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Tạo Hình Ảnh Mã Vạch trong C# – Hướng Dẫn Lập Trình Toàn Diện](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

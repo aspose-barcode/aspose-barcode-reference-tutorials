@@ -65,10 +65,6 @@ title: Hoe de licentie in Aspose.BarCode voor Python in te stellen – Complete 
 url: /nl/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe licentie instellen in Aspose.BarCode voor Python – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een licentie instelt** voor Aspose.BarCode wanneer je codeert in Python .NET? Je bent niet de enige—veel ontwikkelaars lopen tegen een probleem aan zodra ze hun eerste barcode‑generatiescript proberen uit te voeren, omdat de bibliotheek weigert te werken zonder een geldige licentie.  
@@ -269,7 +265,6 @@ def main():
     if not apply
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -277,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Barcode genereren Java - Code‑tekst instellen met Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Barcode maken met Aspose - X‑ en Y‑dimensies instellen in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

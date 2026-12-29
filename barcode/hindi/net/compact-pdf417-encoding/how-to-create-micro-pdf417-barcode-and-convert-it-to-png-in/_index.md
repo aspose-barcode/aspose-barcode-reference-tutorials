@@ -33,10 +33,6 @@ title: C# में माइक्रो PDF417 बारकोड कैसे
 url: /hi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में माइक्रो PDF417 बारकोड कैसे बनाएं और उसे PNG में बदलें
 
 यदि आपको .NET एप्लिकेशन में **create micro PDF417 barcode** बनाना है, तो यह ट्यूटोरियल आपको बिल्कुल सही तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक मानक माइक्रो PDF417 बारकोड और एक GS1‑compliant संस्करण दोनों उत्पन्न करता है, फिर **convert barcode to PNG** करता है ताकि प्रिंटिंग या वेब डिस्प्ले जैसे डाउनस्ट्रीम उपयोग के लिए।
@@ -188,8 +184,3 @@ Barcode generation complete.
 - [How to create micro pdf417 barcode in C# and save it as PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Generate Micro PDF417 Barcode in C# – Complete Guide](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

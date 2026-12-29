@@ -37,10 +37,6 @@ title: C#'de Barkod Görüntü Formatı – Barkodları Dışa Aktarma İçin Ta
 url: /tr/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barkod Görüntü Formatı – Barkodları Dışa Aktarma İçin Tam Kılavuz
 
 Bazı barkod görüntülerinin bulanık, bazılarının ise bıçak gibi keskin olduğunu hiç merak ettiniz mi? **barcode image format** (barkod görüntü formatı), tarayıcınızın kodu ilk denemede okuyup okumayacağını ya da hata verip vermeyeceğini belirleyen gizli bir kaldıraçtır. Bu öğreticide **how to export barcode** (barkodu nasıl dışa aktarılır) dosyalarını nasıl dışa aktaracağınızı yanıtlayacağız ve size **custom barcode dimensions** (özel barkod boyutları) üzerinde tam kontrol sağlayacağız, özellikle birçok geliştiricinin göz ardı ettiği **barcode pixel height** (barkod piksel yüksekliği) üzerine.
@@ -217,8 +213,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

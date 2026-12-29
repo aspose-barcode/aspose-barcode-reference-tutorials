@@ -57,10 +57,6 @@ title: Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode v C#
 url: /cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode v C#
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, Aspose.Barcode to usnadňuje. Tento tutoriál ukazuje, jak **vygenerovat PNG čárového kódu**, přizpůsobit rozměry čárového kódu a správně **uložit soubory čárového kódu** na disk.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vygenerovat obrázek čárového kódu s přizpůsobením doplňkového prostoru pomocí Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Jak vygenerovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

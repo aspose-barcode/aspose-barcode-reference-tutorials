@@ -57,10 +57,6 @@ title: C#'ta barkod görüntülerini nasıl kaydederiz – tam rehber
 url: /tr/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta barkod resimlerini nasıl kaydedilir – tam kılavuz
 
 Bir .NET uygulamasında **barkod resimlerini nasıl kaydedilir** ihtiyacınız varsa, bu öğretici hazır‑çalıştır bir çözüm sunar. PDF417 barkodlarını nasıl oluşturacağınızı, Code 128 taklit etmeyi ve ortaya çıkan PNG dosyalarını diske nasıl yazacağınızı öğreneceksiniz.
@@ -223,17 +219,10 @@ Artık Aspose.BarCode kullanarak C#’ta **barkod resimlerini nasıl kaydedilir*
 
 Sonraki adımda, **PDF belgelerine barkod gömme**, **özel renklerle QR kod oluşturma** veya **ASP.NET Core API’lerine barkod üretimini entegre etme** gibi ilgili konuları keşfedin. Bu uzantılar, burada ele alınan aynı prensipler üzerine kurulur ve geniş bir tarama iş akışını otomatikleştirmenizi sağlar.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

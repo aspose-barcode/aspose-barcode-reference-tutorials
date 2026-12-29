@@ -51,10 +51,6 @@ title: วิธีสร้างบาร์โค้ด PNG ด้วย Pyth
 url: /th/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง barcode PNG ด้วย Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างไฟล์ barcode PNG** จากสตริงใด ๆ คำแนะนำนี้จะให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เห็นขั้นตอนการสร้าง barcode Code 128, แปลงข้อความเป็นภาพ barcode, และบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดด้วยไม่กี่บรรทัดของ Python
@@ -261,8 +257,3 @@ python generate_barcode.py
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

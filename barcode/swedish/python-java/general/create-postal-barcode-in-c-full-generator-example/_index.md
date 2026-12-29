@@ -61,10 +61,6 @@ title: Skapa poststreckkod i C# – Fullt generatorexempel
 url: /sv/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkod i C# – Fullständigt generatorexempel
 
 Har du någonsin undrat hur man **create postal barcode** i ett .NET‑projekt utan att leta igenom ändlösa dokument? Du är inte ensam. Oavsett om du bygger ett system för postetiketter eller automatiserar masspost, är det en nödvändig färdighet att generera en ren barcode PNG. I den här handledningen går vi igenom ett komplett **barcode generator example** som visar exakt hur man **export barcode image** filer i **barcode PNG format**.
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Hur man skapar dotcode med utökad kodtext med Aspose.BarCode för .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Hur man skapar Aztec‑streckkod med felkorrigering i .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

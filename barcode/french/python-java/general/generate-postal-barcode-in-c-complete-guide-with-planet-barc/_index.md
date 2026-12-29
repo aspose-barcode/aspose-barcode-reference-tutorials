@@ -53,10 +53,6 @@ title: Générer un code-barres postal en C# – Guide complet avec Planet Barco
 url: /fr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres postal en C# – Guide complet avec Planet Barcode
 
 Vous avez déjà eu besoin de **générer un code-barres postal** dans un projet .NET mais vous ne saviez pas quelle API choisir ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils construisent des solutions d'envoi, surtout lorsque le service postal exige une symbologie **Planet** spécifique.  
@@ -241,17 +237,10 @@ Vous savez maintenant comment **générer un code-barres postal** en C# à l’a
 
 Testez, ajustez la largeur des barres, jouez avec les couleurs, et vous maîtriserez rapidement la création de codes‑barres postaux dans n’importe quel environnement .NET. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

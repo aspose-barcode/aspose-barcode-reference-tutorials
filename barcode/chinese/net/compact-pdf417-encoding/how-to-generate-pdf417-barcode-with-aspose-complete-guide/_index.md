@@ -53,10 +53,6 @@ title: 使用 Aspose 生成 PDF417 条形码 – 完整指南
 url: /zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 生成 PDF417 条形码 – 完整指南
 
 是否曾经想过 **how to generate PDF417** 条形码使用 Aspose 而不必翻阅无尽的 API 文档？你并不是唯一的提问者。无论你是在构建票务系统、运单标签，还是安全文档，掌握 **how to generate PDF417** 对任何 .NET 开发者来说都是一项实用技能。
@@ -242,8 +238,3 @@ Aspose 会自动对 Unicode 字符进行编码，正如 `"Åspóse.Barcóde©"` 
 - [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417]( /barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码]( /barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/ )
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)]( /barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

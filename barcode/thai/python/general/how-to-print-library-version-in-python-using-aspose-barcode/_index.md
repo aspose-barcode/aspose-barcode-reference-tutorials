@@ -51,10 +51,6 @@ title: วิธีพิมพ์เวอร์ชันของไลบร�
 url: /th/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีพิมพ์เวอร์ชันของไลบรารีใน Python ด้วย Aspose.Barcode
 
 หากคุณต้องการ **print library version python** สำหรับแพ็คเกจ Aspose.Barcode คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นสคริปต์สั้น ๆ ที่ไม่เพียงพิมพ์ชื่อผลิตภัณฑ์เท่านั้น แต่ยังทำให้คุณสามารถ **get major minor version** ตัวเลขและ **extract product version** ข้อมูลได้ในหนึ่งคำสั่ง
@@ -232,8 +228,3 @@ python show_version.py
 - [วิธีตั้งค่า License ใน Aspose.BarCode สำหรับ Python – คู่มือฉบับสมบูรณ์](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [สร้าง Code128 Barcode ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

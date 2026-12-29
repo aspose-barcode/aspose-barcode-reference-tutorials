@@ -69,10 +69,6 @@ url: /sv/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till supplement när man genererar streckkod i Java
 
 ## Introduktion
@@ -221,11 +217,3 @@ Du kan köpa en licens på **[Aspose purchase page](https://purchase.aspose.com/
 - [Hur man genererar streckkod Java – Komplett konfigurationsguide](/barcode/java/barcode-configuration/)
 - [Tillämpa kontrollsummevalidering Java – Aspose.BarCode‑guide](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Hur man lägger till rubrik till streckkod i Java med Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

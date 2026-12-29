@@ -75,10 +75,6 @@ url: /vi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch DataMatrix với ký tự macro trong .NET
 
 ## Giới thiệu
@@ -205,11 +201,3 @@ A: Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, bạn có
 - [Tạo mã vạch aspose .net - Cấu hình Văn bản Mã DataMatrix](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cấu hình Structured Append cho DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

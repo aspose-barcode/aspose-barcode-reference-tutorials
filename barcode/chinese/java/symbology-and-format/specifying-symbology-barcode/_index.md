@@ -39,10 +39,6 @@ url: /zh/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中指定条形码符号集
 
 ## 介绍
@@ -158,14 +154,8 @@ A: 访问 [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) 可获�
 **测试环境：** Aspose.BarCode Java 24.12 (latest)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中生成条形码：创建精确条形码图像](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [生成 Java 条形码 - 使用 Aspose.BarCode 设置代码文本](/barcode/java/text-and-styling/setting-code-text/)
 - [生成 Java 条形码 – 使用 Aspose.BarCode 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

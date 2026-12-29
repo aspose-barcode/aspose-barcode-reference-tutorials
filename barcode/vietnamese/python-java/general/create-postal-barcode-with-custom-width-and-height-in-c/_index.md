@@ -34,10 +34,6 @@ title: Tạo mã vạch bưu chính với chiều rộng và chiều cao tùy ch
 url: /vi/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch bưu chính với chiều rộng và chiều cao tùy chỉnh trong C#
 
 Nếu bạn cần **tạo mã vạch bưu chính** dưới dạng hình ảnh trong C#, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch Planet và RM4SCC với kích thước chính xác. Sau hai câu đầu tiên, bạn sẽ biết các lời gọi API chính xác để **đặt chiều rộng** và **thay đổi chiều cao mã vạch**, giúp bạn tạo ra các mã vạch có thể quét được phù hợp với các tiêu chuẩn của dịch vụ bưu chính.
@@ -201,8 +197,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Hình Ảnh Mã Vạch Bưu Chính trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Tạo Mã Vạch Bưu Chính trong C# – Ví Dụ Trình Tạo Đầy Đủ](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Ví dụ Trình Tạo Mã Vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

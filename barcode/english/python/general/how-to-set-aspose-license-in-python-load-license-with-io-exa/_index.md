@@ -49,10 +49,6 @@ title: How to set Aspose license in Python – load license with io example
 url: /python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set Aspose license in Python – load license with io example
 
 If you need to **how to set Aspose license** for the Aspose.BarCode library in Python, this tutorial gives you a ready‑to‑run solution. You’ll see how to set Aspose license and **load license with io** when the license file is embedded, downloaded, or otherwise supplied as a stream.
@@ -204,17 +200,10 @@ You now know **how to set Aspose license** in Python and how to **load license w
 
 Apply these patterns to any Aspose product that supports Python .NET, and adapt the stream‑loading technique whenever the license source is not a simple file. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

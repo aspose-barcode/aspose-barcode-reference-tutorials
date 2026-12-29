@@ -56,10 +56,6 @@ title: C# में पोस्टल बारकोड इमेज बना
 url: /hi/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Postal Barcode Image बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको C# में **postal barcode image** बनाना पड़ा है लेकिन आप नहीं जानते थे कि कौन सी प्रॉपर्टीज़ बदलनी हैं? आप अकेले नहीं हैं। चाहे आप एक मेलिंग लेबल सिस्टम बना रहे हों या सिर्फ पोस्टल सिम्बोलॉजीज़ के साथ प्रयोग कर रहे हों, सही API कॉल्स को समझना सब कुछ आसान बना देता है।
@@ -238,8 +234,3 @@ namespace PostalBarcodeDemo
 - [बारकोड कैसे जेनरेट करें - वन-डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
 - [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [डेटा मैट्रिक्स बारकोड (ECC 200) कैसे जेनरेट करें Aspose.BarCode for .NET के साथ](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

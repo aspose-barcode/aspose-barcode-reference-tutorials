@@ -46,10 +46,6 @@ title: Hur man skapar poststreckkod i C# med anpassad storlek och PNG-utdata
 url: /sv/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du poststreckkod i C# – steg‑för‑steg guide
 
 Om du behöver **skapa poststreckkod** för ett postningssystem visar den här handledningen hela processen i C#. Du får se hur du använder ett barcode‑generator‑bibliotek för C#, justerar modulstorleken för en **anpassad storlek på streckkoden**, och exporterar resultatet som en **barcode‑image PNG**‑fil.
@@ -202,17 +198,10 @@ Nästa steg du kan utforska:
 
 Känn dig fri att experimentera med olika X‑dimension‑värden, färger och bakgrundsalternativ för att matcha dina varumärkesriktlinjer. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

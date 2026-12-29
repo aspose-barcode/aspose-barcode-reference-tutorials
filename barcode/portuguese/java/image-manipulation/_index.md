@@ -14,10 +14,6 @@ url: /pt/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Borda a Imagens de Código de Barras em Java
 
 ## Introdução
@@ -90,10 +86,3 @@ A: Embora o Aspose.BarCode possa gerar imagens estáticas rotacionadas, você pr
 **Última Atualização:** 2026-04-12  
 **Testado com:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

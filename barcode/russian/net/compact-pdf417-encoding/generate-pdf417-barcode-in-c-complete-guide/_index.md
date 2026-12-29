@@ -34,10 +34,6 @@ title: Как создать изображение штрих‑кода PDF417
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода PDF417 в C# – полное руководство
 
 Если вам нужно **создать изображение штрихкода PDF417** в приложении .NET, вы попали по адресу. Независимо от того, печатаете ли вы бирки посадочных талонов, кодируете данные инвентаря или создаёте систему мобильных билетов, PDF417 обеспечивает высокую ёмкость, двумерные штрихкоды. Это руководство покажет, как сгенерировать изображение с помощью Aspose.BarCode и как задать количество столбцов, чтобы штрихкод был как можно более компактным.
@@ -233,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Создать штрихкод Pdf417 с Aspose Полное руководство](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Как сгенерировать изображение штрихкода Pdf417 в C с Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Создать штрихкод Pdf417 в C пошаговое руководство](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Gezegen barkod görüntüsü oluşturma – Adım Adım Rehber
 url: /tr/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # planet barkod görüntüsü oluştur – Tam C# Öğreticisi
 
 Hiç **planet barkodu nasıl oluşturulur** diye bir posta sistemi ya da lojistik uygulaması için merak ettiniz mi? Bu konuda kafasını kurcalayan ilk kişi siz değilsiniz. Bu öğreticide, `BarcodeGenerator` sınıfının temellerinden X‑dimension ayarına ve dolu çubukları boş çubuklarla değiştirmeye kadar **planet barkod görüntüsü oluştur** dosyalarını nasıl oluşturacağınızı adım adım göstereceğiz.
@@ -306,8 +302,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Как генерировать изображения штрихкодо
 url: /ru/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать изображения штрих‑кодов и экспортировать их в C#
 
 Если вам нужно **как генерировать штрих‑коды** в приложении .NET, это руководство покажет точные шаги по созданию штрих‑кодов Planet и RM4SCC, а затем **как экспортировать файлы штрих‑кода** в формате PNG. Вы получите готовый к запуску пример кода, описание каждой настройки и советы по типичным ошибкам.
@@ -199,8 +195,3 @@ foreach (var value in values)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [how to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

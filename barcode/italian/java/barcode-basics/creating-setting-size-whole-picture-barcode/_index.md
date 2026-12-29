@@ -7,10 +7,6 @@ weight: 11
 url: /it/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e impostazione delle dimensioni per l'intera immagine con codice a barre in Java
 
 ## introduzione
@@ -118,9 +114,3 @@ In conclusione, Aspose.BarCode per Java offre una soluzione perfetta per integra
 ### Q5: Esiste un'opzione per una licenza temporanea?
 
  R5: Sì, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

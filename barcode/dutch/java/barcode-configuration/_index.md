@@ -54,10 +54,6 @@ url: /nl/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode Java te genereren met Aspose.BarCode API
 
 In deze uitgebreide gids leer je hoe je barcode java genereert met Aspose.BarCode, de meest feature‑rich java barcode bibliotheek op de markt. Of je nu een desktop labelprinter bouwt, een web‑gebaseerd voorraadbeheersysteem, of een geautomatiseerde batch‑verwerkingspipeline, de onderstaande stappen geven je volledige controle over symbologie‑selectie, visuele afmetingen en geavanceerde opties zoals patch‑codes. Aan het einde van de tutorial kun je hoogwaardige barcodes maken die voldoen aan industriële specificaties en op schaal draaien.
@@ -166,10 +162,3 @@ A: In typische gebruikssituaties duurt het genereren van een 300 × 150 px
 - [Hoe een code128 barcode in Java te maken en balkhoogte in te stellen](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Barcode maken met Aspose - X- en Y-dimensies instellen in Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C#에서 우편 바코드 이미지 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 이미지 만들기 – 단계별 가이드
 
 C#에서 **우편 바코드 이미지 만들기**가 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. 우리는 **우편 바코드 생성 방법**, **바코드 크기 설정 방법**, 그리고 일반적인 우편 표준에 대한 **플래닛 바코드 생성**을 다룰 것입니다.
@@ -198,8 +194,3 @@ Barcodes/
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [barcode java 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

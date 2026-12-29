@@ -63,10 +63,6 @@ title: Wie man Informationen aus einer Barcode‑Bibliothek in Python anzeigt
 url: /de/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Informationen aus einer Barcode-Bibliothek in Python anzeigt
 
 Wenn Sie **Informationen anzeigen** aus einer Barcode-Bibliothek benötigen, zeigt Ihnen diese Anleitung genau, wie Sie den Produktnamen, Versionsnummern, die Assembly-Version und das Veröffentlichungsdatum abrufen und ausgeben. Die Lösung funktioniert mit dem Standard-`barcode`-Paket und erfordert nur wenige Code-Zeilen, sodass Sie sie sofort zu jedem Skript hinzufügen können.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Produktnamen mit Python Barcode-Bibliothek anzeigen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Wie man QR-Code-Bild in Python mit Aspose.Barcode erzeugt – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Wie man Barcode in C# erzeugt – Vollständiger Aspose.Barcode-Leitfaden](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

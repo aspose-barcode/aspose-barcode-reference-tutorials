@@ -52,10 +52,6 @@ title: Jak wygenerować kod kreskowy pocztowy w C# – przykład planet
 url: /pl/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy pocztowy w C# – przykład Planet
 
 Jeśli potrzebujesz wygenerować kod kreskowy pocztowy w C#, ten przewodnik poprowadzi Cię przez pełne rozwiązanie. Zobaczysz praktyczny przykład kodu kreskowego Planet, który koduje ciąg numeryczny, pozwala ustawić szerokość kodu kreskowego i zapisuje zarówno obrazy wypełnionych, jak i pustych pasków.
@@ -230,7 +226,6 @@ namespace PostalBarcodeDemo
 3. Zlokalizuj `PostalPlanetFilledBars.png` i `PostalPlanetEmptyBars.png` w folderze `bin/Debug/net6.0`.  
 4. Otwórz każdy obraz; powinieneś zobaczyć serię pionowych pasków reprezentujących ciąg numeryczny
 
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -238,8 +233,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Utwórz kod kreskowy pocztowy w C# – pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

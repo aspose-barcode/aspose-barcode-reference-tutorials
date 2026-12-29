@@ -55,10 +55,6 @@ title: Jak číst PDF417 v C# – Kompletní příklad čtečky čárových kód
 url: /cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst PDF417 v C# – Kompletní příklad čtečky čárových kódů
 
 Už jste se někdy ptali, **jak číst PDF417** v .NET projektu, aniž byste museli prohledávat nekonečné dokumentace? Nejste v tom sami. Ať už skenujete řidičské průkazy, palubní vstupenky nebo vlastní inventární štítky, spolehlivé získání těchto dat je reálná potřeba.  
@@ -267,17 +263,10 @@ Nebojte se experimentovat: změňte obrázek, pohrávejte si s příznakem `Deco
 
 Šťastné programování a ať jsou vaše skeny vždy čisté!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

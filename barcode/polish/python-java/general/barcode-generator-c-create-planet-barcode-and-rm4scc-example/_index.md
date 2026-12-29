@@ -32,10 +32,6 @@ title: Generator kodów kreskowych C# – tworzenie kodu Planet i przykład RM4S
 url: /pl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generator kodów kreskowych C# – tworzenie kodu Planet i przykład RM4SCC
 
 Jeśli potrzebujesz **generatora kodów kreskowych C#**, który może generować symbole specyficzne dla poczty, ten przewodnik pokaże Ci dokładnie, jak **tworzyć obrazy kodu Planet** przy użyciu Aspose.BarCode. Zobaczysz, jak skonfigurować wymiar X, wygenerować pasujący kod RM4SCC i zapisać oba jako pliki PNG — wszystko w kilku zwięzłych krokach.
@@ -203,8 +199,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy PNG – Współczynnik proporcji DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [samouczek generatora kodów kreskowych c# – Dostosuj współczynniki proporcji kodu 16K z Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

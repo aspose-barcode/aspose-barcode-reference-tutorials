@@ -59,10 +59,6 @@ title: Criar PNG de código de barras em C# usando um gerador PDF417
 url: /pt/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar barcode png em C# usando um gerador PDF417
 
 Se você precisa **criar arquivos barcode png** a partir de código C#, este tutorial mostra exatamente como gerar um código de barras PDF417 e salvá‑lo como uma imagem PNG. Seja você quem esteja construindo um sistema de bilhetagem, uma impressora de etiquetas de armazém ou um aplicativo móvel de leitura, você obterá um exemplo pronto‑para‑executar que produz um barcode PNG limpo.
@@ -234,8 +230,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar barcode PDF417 em C# e salvá‑lo como PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Como gerar barcode PDF417 em C# – guia passo a passo](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Como criar micro barcode PDF417 em C# e salvá‑lo como PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

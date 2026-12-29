@@ -33,10 +33,6 @@ title: C#에서 PDF417 바코드를 생성하고 PNG로 저장하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드를 생성하고 PNG로 저장하는 방법
 
 C# 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 튜토리얼이 정확한 단계를 보여줍니다. 바코드 생성기 C# 라이브러리를 사용해 문자열을 스캔 가능한 PDF417 이미지로 변환하고, 추가 도구 없이 PNG 파일로 저장하는 방법을 확인할 수 있습니다.
@@ -188,14 +184,8 @@ PNG 파일을 PDF417을 지원하는 스캐너(모바일 앱, 하드웨어 리�
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

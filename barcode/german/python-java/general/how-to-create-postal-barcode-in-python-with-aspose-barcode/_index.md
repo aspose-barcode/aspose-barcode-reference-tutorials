@@ -58,10 +58,6 @@ title: Wie man einen Post‑Barcode in Python mit Aspose.BarCode erstellt
 url: /de/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie einen Post-Barcode in Python mit Aspose.BarCode
 
 Wenn Sie einen **Post-Barcode** für ein Versandsystem benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie ihn in Python erstellen. In nur wenigen Zeilen sehen Sie, wie Sie den Barcode erzeugen, seine Größe anpassen und den Barcode als PNG-Datei speichern.
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Barcode‑Bild in Python mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Wie man einen Barcode mit Aspose.BarCode in Python erzeugt](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Wie man einen Planet‑Barcode‑PNG mit Python erstellt](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hogyan készítsünk bolygó vonalkódot kitöltött és üres sávokkal
 url: /hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Planet vonalkódot kitöltött és üres sávokkal
 
 Ha **Planet vonalkód** képeket szeretnél C#‑ban létrehozni, ez az útmutató pontosan megmutatja, hogyan generálj mind kitöltött, mind üres sávos változatot. Megtanulod, hogyan állítsd be a sáv szélességét (X‑dimenzió), hogyan kapcsolod be a `FilledBars` tulajdonságot, és hogyan mented el az eredményeket PNG fájlokként – mindezt az Aspose.Barcode könyvtárral.
@@ -238,8 +234,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Planet vonalkód C#‑ban – komplett programozási útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

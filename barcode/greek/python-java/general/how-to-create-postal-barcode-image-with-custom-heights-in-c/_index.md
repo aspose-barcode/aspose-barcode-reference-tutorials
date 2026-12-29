@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε εικόνα ταχυδρομικ�
 url: /el/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα ταχυδρομικού barcode με προσαρμοσμένα ύψη σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα ταχυδρομικού barcode** για ετικέτες αποστολής, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να δημιουργήσετε ένα Planet barcode, να προσαρμόσετε το ύψος των γραμμών και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PNG — όλα με τη βιβλιοθήκη Aspose.BarCode για .NET.
@@ -217,8 +213,3 @@ class Program
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

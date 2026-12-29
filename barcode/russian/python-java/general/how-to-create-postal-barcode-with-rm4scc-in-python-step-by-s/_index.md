@@ -34,10 +34,6 @@ title: Как создать почтовый штрих‑код RM4SCC в Pyth
 url: /ru/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый штрих‑код RM4SCC в Python – пошаговое руководство
 
 Если вам нужно **создать почтовый штрих‑код** для почтовой системы, это руководство покажет, как именно сгенерировать штрих‑код RM4SCC в Python. Вы увидите, как настроить X‑размер, задать пользовательскую высоту штриха и сохранить результат в виде PNG‑изображения — всё в одном автономном скрипте.
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - [Как создать почтовый штрих‑код в Python с Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Создать PNG штрих‑кода в Python – Полное руководство](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [Как создать PNG штрих‑кода Planet с Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: .NET बारकोड जनरेटर – बारकोड की 
 url: /hi/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – बारकोड की ऊँचाई बदलें
 
 क्या आप कभी सोचे हैं **बारकोड कैसे जेनरेट करें** छवियों को बिना कई थर्ड‑पार्टी टूल्स के झंझट के? .NET दुनिया में इसे करने का एक आश्चर्यजनक रूप से साफ़ तरीका है, और मुख्य हिस्सा है **.net barcode generator**। केवल कुछ ही C# लाइनों के साथ आप एक GS1‑Databar Omni‑Directional सिम्बल बना सकते हैं, बार की ऊँचाई को समायोजित कर सकते हैं, और परिणाम को PNG फ़ाइल में सहेज सकते हैं।
@@ -203,8 +199,3 @@ dotnet run
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम आस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

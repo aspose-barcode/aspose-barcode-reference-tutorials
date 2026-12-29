@@ -58,10 +58,6 @@ title: .NET‑генератор штрихкодов – изменить вы�
 url: /ru/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – изменение высоты штрих‑кода
 
 Когда‑нибудь задумывались **как генерировать штрих‑коды** без необходимости использовать десятки сторонних инструментов? В мире .NET существует удивительно простой способ сделать это, и ключевым элементом является **.net barcode generator**. Всего несколькими строками C# вы можете создать символ GS1‑Databar Omni‑Directional, отрегулировать высоту полос и сохранить результат в файл PNG.
@@ -203,8 +199,3 @@ dotnet run
 - [Как сгенерировать Aztec‑barcode с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как создать расширенный код текста dotcode с помощью Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Как генерировать DataMatrix штрих‑коды (ECC 200) с помощью Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

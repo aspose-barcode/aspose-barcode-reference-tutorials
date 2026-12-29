@@ -11,10 +11,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egy-dimenziós Databar GS1 kódolás létrehozása az Aspose.BarCode segítségével
 
 Ebben az útmutatóban **egy-dimenziós databar** vonalkódokat hozunk létre, amelyek megfelelnek a GS1 szabványnak, az Aspose.BarCode .NET könyvtár használatával. Akár szigorú GS1 validálásra, akár rugalmasabb vonalkódra van szüksége, lépésről lépésre végigvezetjük a könyvtár telepítésétől a kódolási kivételek kezeléséig, hogy megbízható vonalkódokat generálhasson saját alkalmazásaiban.
@@ -130,10 +126,3 @@ Az Aspose.BarCode for .NET licenc megvásárlásához látogassa fel a [vásárl
 **Utoljára frissítve:** 2026-03-07  
 **Tesztelve a következővel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

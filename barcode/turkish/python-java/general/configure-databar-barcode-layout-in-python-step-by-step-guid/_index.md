@@ -64,10 +64,6 @@ title: Python'da Databar barkod düzenini yapılandırma – adım adım rehber
 url: /tr/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Databar barkod düzenini yapılandırma – adım adım kılavuz
 
 **Python'da Databar barkod düzenini yapılandırmanız** gerekiyorsa, bu kılavuz sizi tüm süreç boyunca yönlendirecek. Databar Expanded Stacked barkod için sütun veya satır sayısını nasıl ayarlayacağınızı ve ortaya çıkan görüntüyü barkod oluşturucu kütüphanesine tek bir çağrı ile nasıl kaydedeceğinizi göreceksiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [DotCode barkod görüntüsü oluşturma – satırlar ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [c# ile barkod görüntüsü oluşturma – Codablock F Satır ve Sütunlarını Yapılandırma](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Tek Boyutlu Databar Barkod Yükseklik Ayarı](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ keywords:
 - how to print barcode
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Barcode Java and Print Barcode with Aspose
 
 ## Introduction
@@ -166,10 +162,3 @@ You’ve now learned how to **generate barcode java**, render it on a UI compone
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.BarCode 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

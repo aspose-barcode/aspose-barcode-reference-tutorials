@@ -31,10 +31,6 @@ title: C# バーコードリーダーチュートリアル – Macro PDF417 バ�
 url: /ja/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# バーコードリーダーチュートリアル – Macro PDF417 バーコードをステップバイステップで読み取る
 
 実際に Macro PDF417 シンボルをデコードする **c# barcode reader tutorial** が必要な方は、ここが正しい場所です。このガイドでは `BarCodeReader` インスタンスの作成、すべての Macro PDF417 フィールドの抽出、そして実際のスキャンプロジェクトで直面するエッジケースの処理方法を順を追って説明します。
@@ -187,8 +183,3 @@ Scanning complete. Press any key to exit.
 - [C# で PDF417 を読み取る方法 – 完全なバーコードリーダー例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose.BarCode を使用して C# で Macro PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [C# で Macro‑PDF417 設定を使用して PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

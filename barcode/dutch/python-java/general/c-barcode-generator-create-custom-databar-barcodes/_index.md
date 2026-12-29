@@ -56,10 +56,6 @@ title: 'C# barcodegenerator: maak aangepaste DataBar‑barcodes'
 url: /nl/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barcodegenerator: aangepaste DataBar-barcodes maken
 
 Als je een **c# barcode generator** nodig hebt die DataBar Expanded Stacked‑symbolen kan produceren, laat deze gids je precies zien hoe je barcode‑afbeeldingen met aangepaste rijen en kolommen kunt genereren. Je leert databar‑parameters te configureren, de barcode‑grootte aan te passen en het resultaat op te slaan als PNG‑bestanden.
@@ -235,7 +231,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **hoe barcode**‑PD
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -243,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode‑hoogte te genereren en aan te passen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Genereer één‑dimensionale Databar 2D‑barcodes met Aspose.BarCode .NET‑API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Genereer Aspose.BarCode Databar‑barcode met .NET‑API – rij‑ en kolomconfiguratie](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

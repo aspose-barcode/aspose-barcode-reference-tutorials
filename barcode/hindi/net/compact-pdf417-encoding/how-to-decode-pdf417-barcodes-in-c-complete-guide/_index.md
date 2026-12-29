@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: C# में PDF417 बारकोड को डिकोड कैसे करें – पूर्ण गाइड
 url: /hi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C# में PDF417 बारकोड को डिकोड करने का तरीका – पूर्ण गाइड
 
@@ -256,8 +252,3 @@ class Program
 `ReadBarCodes()` मेथड एक `BarCodeResultCollection` रिटर्न करता है। भले ही इमेज में केवल एक PDF417 सिम्बॉल हो, कलेक्शन फिर भी काम करता है, जिसका मतलब है कि आप हमेशा ऐसा कोड लिख सकते हैं जो **एक साथ कई बारकोड पढ़े** बिना अतिरिक्त कंडीशन के। विभिन्न सिम्बोलॉजी (जैसे, PDF417 + QR) को मिलाने वाली इमेजेज के लिए, वही लूप प्रत्येक को दिखाएगा, और आप `result.CodeTypeName` द्वारा फ़िल्टर कर सकते हैं।
 
 ### उदाहरण फ़िल्टर के लिए
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

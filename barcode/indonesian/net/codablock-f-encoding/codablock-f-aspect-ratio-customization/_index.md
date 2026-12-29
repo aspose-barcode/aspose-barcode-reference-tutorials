@@ -59,10 +59,6 @@ url: /id/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Rasio Aspek Codablock F dengan Aspose.BarCode untuk .NET
 
 ## Pendahuluan
@@ -179,10 +175,3 @@ A: Dokumentasi resmi Aspose.BarCode menyediakan contoh kode yang luas untuk ukur
 - [Cara Menyesuaikan Barcode - Enkoding Codablock F dengan Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Sesuaikan Rasio Aspek DotCode dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

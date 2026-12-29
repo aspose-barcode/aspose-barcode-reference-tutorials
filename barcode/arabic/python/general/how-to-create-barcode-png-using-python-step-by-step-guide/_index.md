@@ -51,10 +51,6 @@ title: كيفية إنشاء صورة باركود PNG باستخدام بايث
 url: /ar/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف PNG للباركود باستخدام بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء ملفات PNG للباركود** من سلاسل نصية عشوائية، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية توليد باركود Code 128، وتحويل النص إلى صورة باركود، وتخزين النتيجة كملف PNG—كل ذلك ببضع أسطر من بايثون.
@@ -261,8 +257,3 @@ python generate_barcode.py
 - [إنشاء باركود PNG في بايثون – دليل خطوة بخطوة](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [إنشاء باركود PNG في بايثون – دليل Aspose.Barcode الكامل](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [كيفية توليد باركود Code 128 وحفظ صورة الباركود باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

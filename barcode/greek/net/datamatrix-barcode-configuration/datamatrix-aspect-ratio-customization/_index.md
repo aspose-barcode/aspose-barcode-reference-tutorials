@@ -60,10 +60,6 @@ url: /el/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode
 
 Δημιουργία ενός **barcode PNG** με προσαρμοσμένο λόγο διαστάσεων DataMatrix είναι μια κοινή απαίτηση όταν χρειάζεται να **δημιουργήσετε αρχεία barcode PNG** που ταιριάζουν σε συγκεκριμένους περιορισμούς διάταξης. Σε αυτόν τον οδηγό θα περάσουμε βήμα προς βήμα τις ακριβείς ενέργειες για **δημιουργία αρχείων barcode PNG** χρησιμοποιώντας το Aspose.BarCode για .NET, θα εξηγήσουμε γιατί μπορεί να θέλετε να προσαρμόσετε το λόγο διαστάσεων και θα σας δείξουμε πώς να ρυθμίσετε ακριβώς την έξοδο για την εφαρμογή σας.
@@ -178,15 +174,8 @@ gen.Save($"{path}DataMatrixAspectRatio0.5.png", BarCodeImageFormat.Png);
 **Δοκιμή Με:** Aspose.BarCode 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία DataMatrix Barcode – Pro Guide με Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Κατακτήστε την Κωδικοποίηση DataMatrix σε ASCII με Aspose.BarCode για .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

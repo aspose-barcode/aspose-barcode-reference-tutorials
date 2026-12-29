@@ -74,10 +74,6 @@ url: /ko/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # code128 바코드 생성 Java: 바코드 이미지 크기 단위 설정
 
 ## 소개
@@ -204,14 +200,8 @@ A: 라이브러리는 CODE_128, QR_CODE, UPC_A, DataMatrix, PDF417 등을 포함
 **테스트 환경:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode를 사용해 Java에서 작은 바코드 라벨 만들기](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Java 맞춤 바코드 크기 – Aspose.BarCode로 정확한 치수 구성](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

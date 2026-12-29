@@ -78,10 +78,6 @@ url: /pl/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie kodu kreskowego w servletcie w Javie
 
 ## Wprowadzenie
@@ -241,10 +237,3 @@ W tym przewodniku omówiliśmy, jak **utworzyć servlet kodu kreskowego w Tomcat
 - [Jak generować kod kreskowy w Javie i drukować kod kreskowy przy użyciu Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [Techniki renderowania kodów kreskowych](/barcode/java/barcode-rendering-techniques/)
 - [Generowanie kodu Code128 i ustawianie tekstu kodu przy użyciu Aspose.BarCode for Java](/barcode/java/text-and-styling/setting-code-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: C#'ta barkod resmi oluşturma – tam programlama rehberi
 url: /tr/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta barkod resmi oluşturma – tam programlama rehberi
 
 Bir .NET uygulamasında **barkod resmi oluşturmanız** gerekiyorsa, bu rehber Aspose.BarCode kütüphanesini kullanarak **barkod nasıl oluşturulur** gösterir. **Barkod yüksekliği piksellerini** nasıl kontrol edeceğinizi, resmi nasıl kaydedeceğinizi ve kodu çoğaltmadan **birden fazla barkod** üretmeyi göreceksiniz.
@@ -296,8 +292,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Barkod Özel Yükseklik Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [C# – GS1 DataMatrix Örneği ile barkod resmi oluşturma](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode barkod resmi oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

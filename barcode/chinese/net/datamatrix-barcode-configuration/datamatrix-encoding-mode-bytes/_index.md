@@ -61,10 +61,6 @@ url: /zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 在字节模式下生成 DataMatrix 条码
 
 在本教程中，您将学习如何使用字节编码模式**生成 DataMatrix 条码**，然后使用 Aspose.BarCode for .NET **读取 DataMatrix 条码**。无论您是构建仓库管理系统还是移动票务应用，下面的逐步条码指南将向您展示如何配置条码生成器设置、生成高质量图像并再次解码——只需几行 C# 代码。
@@ -203,10 +199,3 @@ A: 可以，您可以从 [here](https://purchase.aspose.com/temporary-license/) 
 - [使用 Aspose.BarCode for .NET 的 ASCII 编码 Master DataMatrix](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [读取 DataMatrix 条码 C# – 生成 DataMatrix 模式（自动）](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

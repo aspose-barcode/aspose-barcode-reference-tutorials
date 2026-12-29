@@ -9,10 +9,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрихкода – Одномерный Code 93 с Aspose.BarCode
 
 ## Введение
@@ -129,10 +125,3 @@ catch (Exception e)
 **Последнее обновление:** 2026-02-25  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

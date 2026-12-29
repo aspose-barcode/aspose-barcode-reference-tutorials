@@ -48,10 +48,6 @@ url: /ja/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタム寸法を使用してバーコードの可読性を向上させる
 
 ## はじめに
@@ -234,10 +230,3 @@ A: もちろんです。`BarCodeImageFormat.Png` を使用し、`setBackgroundCo
 - [画像解像度設定バーコード](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [サイズ単位設定バーコード画像](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [カスタムサイズ設定バーコード](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Jak nastavit šířku a vygenerovat Planet čárový kód v C#
 url: /cs/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit šířku a vygenerovat Planet čárový kód v C#
 
 Pokud potřebujete **jak nastavit šířku** pro Planet čárový kód, tento průvodce ukazuje celý proces. Také uvidíte **jak vytvořit prázdné** pruhy, **jak vyplnit pruhy** a přesné kroky k **vygenerování Planet čárového kódu** pomocí Aspose.BarCode pro .NET.
@@ -182,8 +178,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Planet čárový kód jako obrázek v C# – Jak generovat poštovní čárový kód](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Jak vytvořit Code128 čárový kód s prázdnými pruhy v Javě](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

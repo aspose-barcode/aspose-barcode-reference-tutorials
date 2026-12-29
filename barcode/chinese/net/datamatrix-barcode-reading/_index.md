@@ -49,10 +49,6 @@ url: /zh/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取 DataMatrix 条码
 
 如果您需要在 .NET 环境中高效 **如何读取 DataMatrix**，本指南将为您提供一步步的读取、配置结构化追加以及使用 Aspose.BarCode for .NET 生成 DataMatrix 条码的完整演练。您将了解为何该库是首选、事先需要准备哪些内容，以及在哪里可以找到最实用的代码片段。
@@ -133,10 +129,3 @@ A: 可以——将 `BarcodeReader` 的 `ReadMultipleBarcodes` 设置为 `true`�
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 追加](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [使用 Aspose.BarCode for .NET (C#) 在 ASCII 模式下生成 DataMatrix 条码](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Tạo mã vạch PDF417 trong C# – Hướng dẫn chi tiết từng bư
 url: /vi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch PDF417 trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **create pdf417 barcode** nhưng không chắc thư viện hoặc cài đặt nào nên chọn? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi lần đầu làm việc với GS1‑Micro‑PDF417. Tin tốt là chỉ với vài dòng C# bạn có thể tạo một mã vạch được định dạng hoàn hảo, điều chỉnh giao diện và lưu hình ảnh trực tiếp vào đĩa.
@@ -185,8 +181,3 @@ Bây giờ bạn đã biết **how to generate barcode**, **how to set parameter
 - [Cách Tạo Mã Vạch – Compact PDF417 với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách Tạo Vùng Yên Tĩnh cho Mã Vạch ITF-14 Sử Dụng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách Tạo Mã Vạch Aztec với Sửa Lỗi trong .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

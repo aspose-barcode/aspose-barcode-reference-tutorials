@@ -31,10 +31,6 @@ title: 条形码生成器 C# – 生成条形码图像
 url: /zh/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器 C# – 生成条形码图像
 
 如果您需要一个能够为 DataBar Expanded Stacked 生成条形码图像的 C# 条形码生成器，本指南将带您完成整个过程。您将学习如何配置列和行设置，将结果保存为 PNG，并将代码适配到其他符号系统。
@@ -213,8 +209,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

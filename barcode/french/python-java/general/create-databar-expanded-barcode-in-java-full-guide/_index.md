@@ -34,10 +34,6 @@ title: Créer un code‑barres Databar Expanded en Java – guide complet
 url: /fr/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code‑barres Databar Expanded en Java – guide complet
 
 Si vous devez **créer un code‑barres databar expanded** en Java, ce tutoriel vous montre exactement **comment générer des images databar** à l’aide de la bibliothèque Aspose.BarCode. Vous apprendrez également comment configurer **les lignes du générateur de code‑barres** et **exporter des fichiers d’image de code‑barres** au format PNG.
@@ -171,8 +167,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code‑barres java : créer une image de code‑barres exacte](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Guide du code‑barres databar expanded stacked – comment le générer et le dimensionner en C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Comment créer un code‑barres Databar omnidirectionnel en C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

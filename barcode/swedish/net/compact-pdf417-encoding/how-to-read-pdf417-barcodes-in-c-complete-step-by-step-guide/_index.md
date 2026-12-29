@@ -60,10 +60,6 @@ title: Hur man läser PDF417‑streckkoder i C# – komplett steg‑för‑steg�
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser PDF417‑streckkoder i C# – komplett steg‑för‑steg‑guide
 
 Om du behöver **how to read pdf417** i en .NET‑applikation visar den här guiden exakt kod och resonemang du behöver. Efter de två första meningarna kommer du att veta hur man läser streckkodsbilder i C# med den populära `BarCodeReader`‑klassen, och du får ett färdigt exempel som extraherar varje del av Macro PDF417‑metadata.
@@ -252,8 +248,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Hur man läser PDF417 i C# – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Cách tạo mã vạch PNG trong C# – hướng dẫn từng bước
 url: /vi/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo barcode PNG trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo barcode PNG** từ mã C#, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh chỉ trong vài dòng. Bạn sẽ thấy cách đặt số cột, điều chỉnh kích thước module, và lưu một mã PDF417 dạng compact dưới dạng ảnh PNG — tất cả trong một ví dụ đơn giản, dễ hiểu.
@@ -277,8 +273,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo barcode PDF417 và lưu dưới dạng PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Cách tạo barcode PDF417 và đặt kích thước trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Cách tạo barcode PDF417 trong C# với chế độ compact](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

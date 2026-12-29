@@ -36,10 +36,6 @@ title: बारकोड का आकार समायोजित करे
 url: /hi/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड आकार समायोजित करें – PDF417 बारकोड उत्पन्न करने के लिए पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी **बारकोड आकार समायोजित** करने की कोशिश की और धुंधली या अपठनीय छवियों का सामना किया? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—चाहे वह टिकटिंग सिस्टम हो, वेयरहाउस लेबल प्रिंटर, या मोबाइल ऐप—में PDF417 बारकोड के सही आयाम प्राप्त करना उपयोगकर्ता अनुभव को बेहतर या बिगाड़ सकता है।
@@ -222,8 +218,3 @@ PNG खोलने पर एक स्पष्ट MicroPdf417 बारको
 - [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [कैसे जेनरेट करें Aztec बारकोड कस्टम एस्पेक्ट रेशियो के साथ Aspose.BarCode for .NET में](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [कैसे जेनरेट करें बारकोड – Code 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Tutoriel lecteur de code-barres C# – lire les codes-barres Macro PDF417
 url: /fr/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel lecteur de code‑barres c# – lire les codes Macro PDF417 pas à pas
 
 Si vous avez besoin d’un **tutoriel lecteur de code‑barres c#** qui décode réellement les symboles Macro PDF417, vous êtes au bon endroit. Ce guide vous accompagne dans la création d’une instance `BarCodeReader`, l’extraction de chaque champ Macro PDF417, et la gestion des cas limites que vous rencontrerez dans des projets de numérisation réels.
@@ -185,17 +181,10 @@ Ce **tutoriel lecteur de code‑barres c#** vous a fourni un exemple complet, pr
 
 Vous disposez maintenant des bases de la **numérisation de code‑barres en C#** pour les symboles PDF417 à macro‑activation. Essayez d’étendre le code pour traiter des dossiers en lot, ajouter une exécution asynchrone, ou alimenter les métadonnées extraites dans une chaîne d’assemblage de documents. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to generate PDF417 barcode in C# with Macro‑PDF417 settings](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 'Databar expanded stacked: δημιουργία εικόνας barcode σ
 url: /el/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: δημιουργία εικόνας barcode σε C#
 
 Αν χρειάζεστε να δημιουργήσετε μια εικόνα barcode **databar expanded stacked** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε εικόνες barcode** με προσαρμοσμένες διατάξεις στηλών και γραμμών. Θα δείτε πώς να ορίσετε στήλες, πώς να ορίσετε γραμμές και πώς να αποθηκεύσετε τις προκύπτουσες εικόνες χωρίς να αφήσετε το IDE.
@@ -232,8 +228,3 @@ namespace DatabarExpandedStackedDemo
 - [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Πώς να δημιουργήσετε Barcode - Τύποι One-Dimensional Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

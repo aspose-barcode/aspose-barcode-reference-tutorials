@@ -49,10 +49,6 @@ title: Aspose.BarCode를 사용하여 C#에서 텍스트로 바코드 생성하�
 url: /ko/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.BarCode를 사용하여 텍스트에서 바코드 만들기
 
 .NET 애플리케이션에서 **텍스트에서 바코드 만들기**가 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 실행 가능한 예제를 통해 **PDF417 바코드 생성**과 **컴팩트 레이아웃으로 PDF417 바코드 생성 방법**을 확인할 수 있습니다.
@@ -192,8 +188,3 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 - [How to generate PDF417 barcode in C# – compact example](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

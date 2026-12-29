@@ -34,10 +34,6 @@ title: Python'da ürün adını ve sürüm bilgisini göster
 url: /tr/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da ürün adını ve sürüm bilgilerini gösterme
 
 Bir kütüphaneden **ürün adını** görüntülemeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca **sürüm tarihini** **yazdırmayı**, **sürümü nasıl alacağınızı** ve **küçük sürümü** kısa Python kodu kullanarak öğrenebileceksiniz.
@@ -238,17 +234,10 @@ Farklı çıktı formatlarıyla denemeler yapmaktan veya betiği bilgileri denet
 
 ![Ürün adı ve sürüm detaylarını gösteren terminal çıktısı](image.png "Terminal çıktısı")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerinde uzmanlaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Python barcode kütüphanesini kullanarak ürün adını göster – adım adım rehber](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.BarCode ile Python'da barkod oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

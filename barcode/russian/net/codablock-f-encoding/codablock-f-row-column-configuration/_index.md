@@ -52,10 +52,6 @@ url: /ru/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка строк и столбцов Codablock F в Aspose.BarCode для .NET
 
 В этом пошаговом руководстве вы **create barcode image c#** путем настройки строк и столбцов Codablock F с помощью Aspose.BarCode для .NET. Codablock F — это высокоплотный 2‑мерный штрих‑код, широко используемый для **generate shipping label barcode** в таких приложениях, как отслеживание посылок, инвентаризация склада и оформление грузовой документации. Мы пройдем каждый пример, объясним, почему каждый параметр важен, и покажем, как подобрать размер штрих‑кода под спецификации вашей этикетки.
@@ -193,14 +189,8 @@ Aspose.BarCode for .NET упрощает **create barcode image c#** и наст
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как настроить штрих‑код — соотношение сторон Codablock F с Aspose.BarCode для .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Создание изображения штрих‑кода DotCode — строки и столбцы (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

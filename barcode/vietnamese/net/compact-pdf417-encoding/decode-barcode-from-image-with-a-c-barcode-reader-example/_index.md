@@ -44,10 +44,6 @@ title: Giải mã mã vạch từ hình ảnh bằng ví dụ trình đọc mã 
 url: /vi/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giải mã mã vạch từ hình ảnh với ví dụ trình đọc mã vạch C#
 
 Nếu bạn cần **giải mã mã vạch từ hình ảnh**, hướng dẫn này chỉ cho bạn cách thực hiện trong C#. Sử dụng một **ví dụ trình đọc mã vạch C#** gọn gàng, bạn sẽ đọc dữ liệu Macro PDF417 chỉ với vài dòng mã.
@@ -221,8 +217,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

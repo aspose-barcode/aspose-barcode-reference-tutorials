@@ -36,10 +36,6 @@ title: Hoe PDF417-barcode te genereren in C# – volledige gids
 url: /nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417 barcode genereren in C# – volledige gids
 
 Als je een **PDF417 barcode moet genereren** in een .NET‑applicatie, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je ziet hoe je de barcode‑grootte, het aantal kolommen en de compacte modus kunt configureren, en vervolgens het resultaat opslaat als een PNG‑bestand van hoge kwaliteit.
@@ -168,8 +164,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF417 barcode genereren in C# – volledige gids met compacte lay-out](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [Aspose barcode voorbeeld: Macro PDF417 genereren in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Hoe barcode opslaan in C# – PDF417 barcodes genereren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

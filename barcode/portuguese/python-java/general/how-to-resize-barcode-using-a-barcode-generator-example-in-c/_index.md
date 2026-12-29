@@ -48,10 +48,6 @@ title: Como redimensionar código de barras usando um exemplo de gerador de cód
 url: /pt/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como redimensionar código de barras usando um exemplo de gerador de código de barras em C#
 
 Se você precisa **redimensionar código de barras** em um projeto .NET, este guia mostra a solução completa. Você verá um conciso **exemplo de gerador de código de barras C#** que altera a altura da barra de 30 px para 60 px e salva cada versão como um arquivo PNG.
@@ -247,8 +243,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Exemplo de gerador de código de barras em C# – definir largura e altura](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Como redimensionar código de barras em C# com Aspose.BarCode – guia passo a passo](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Como salvar imagens de código de barras com Barcode Generator C# – guia passo a passo](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

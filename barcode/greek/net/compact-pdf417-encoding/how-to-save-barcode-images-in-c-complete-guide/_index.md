@@ -57,10 +57,6 @@ title: Πώς να αποθηκεύσετε εικόνες barcode σε C# – �
 url: /el/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε εικόνες barcode σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **how to save barcode** εικόνες σε μια εφαρμογή .NET, αυτό το tutorial σας παρουσιάζει μια έτοιμη λύση. Θα μάθετε πώς να δημιουργείτε barcode PDF417, να εφαρμόζετε εξομοίωση Code 128 και να γράφετε τα παραγόμενα αρχεία PNG στο δίσκο.
@@ -230,8 +226,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [Πώς να Δημιουργήσετε Barcode PDF417 – Συμπαγής Κωδικοποίηση PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

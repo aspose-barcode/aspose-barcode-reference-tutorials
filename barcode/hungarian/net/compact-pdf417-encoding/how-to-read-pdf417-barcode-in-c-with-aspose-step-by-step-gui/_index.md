@@ -78,10 +78,6 @@ title: Hogyan olvassuk be a PDF417 vonalkódot C#-ban az Aspose segítségével 
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a PDF417 vonalkódot C#-ban az Aspose segítségével – lépésről‑lépésre útmutató
 
 Ha **hogyan olvassuk be a PDF417 vonalkódot** egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan olvassuk be a PDF417 vonalkódot C#-ban az Aspose.BarCode könyvtár használatával. Akár beolvasott dokumentumokat, mobilrögzítéseket vagy kötegelt importált képeket dolgoz fel, az alábbi kód dekódolja a vonalkódot, és kinyeri minden Macro PDF417 tulajdonságot, amire szüksége lehet.
@@ -302,17 +298,10 @@ A: A `MacroPdf417Checksum` mező a nyers CRC‑16 értéket tartalmazza. Újrasz
 * **Combine multiple segments** – a szegmensek beolvasása után rendezze őket a `MacroPdf417SegmentID` szerint, és fűzze össze a `CodeText`‑et az eredeti payload visszaállításához.  
 * **Performance tuning** – nagy áteresztőképességű forgatókönyvekhez használja ugyanazt a `BarCodeReader` példányt sok kép feldolgozásához és
 
-
 ## What Should You Learn Next?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

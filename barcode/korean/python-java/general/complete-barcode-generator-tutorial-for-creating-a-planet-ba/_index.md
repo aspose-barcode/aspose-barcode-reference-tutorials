@@ -54,10 +54,6 @@ title: Python에서 Planet 바코드를 생성하기 위한 완전한 바코드 
 url: /ko/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Planet 바코드를 생성하기 위한 완전한 바코드 생성기 튜토리얼
 
 Planet 바코드 생성 과정을 단계별로 안내하는 **barcode generator tutorial**이 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. Planet 바코드를 생성하고, 바 너비를 설정하며, 빈 바를 구성하고, 결과를 PNG 이미지로 저장하는 방법을 몇 가지 간결한 단계로 배울 수 있습니다.
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [Python으로 planet 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python에서 바코드 생성 – 완전 단계별 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [채워진 바와 빈 바를 사용한 planet 바코드 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

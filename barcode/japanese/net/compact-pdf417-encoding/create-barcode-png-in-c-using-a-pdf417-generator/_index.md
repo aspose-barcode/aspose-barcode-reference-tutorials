@@ -56,10 +56,6 @@ title: PDF417ジェネレーターを使用してC#でバーコードPNGを作�
 url: /ja/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 ジェネレータを使用してバーコード PNG を作成する
 
 C# のコードから **create barcode png** ファイルを作成する必要がある場合、このチュートリアルでは PDF417 バーコードを生成し、PNG 画像として保存する方法を正確に示します。チケットシステム、倉庫ラベルプリンター、モバイルスキャンアプリのいずれを構築していても、クリーンなバーコード PNG を生成するすぐに実行できるサンプルが得られます。
@@ -229,8 +225,3 @@ foreach (var val in values)
 - [C# で PDF417 バーコードを作成し PNG として保存する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [C# で PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# でマイクロ PDF417 バーコードを作成し PNG として保存する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

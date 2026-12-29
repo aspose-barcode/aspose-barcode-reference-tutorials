@@ -47,10 +47,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό γραμμ�
 url: /el/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode
 
 Αν χρειάζεστε **δημιουργία ταχυδρομικού barcode** για εφαρμογές αποστολής, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε barcode χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που δημιουργεί τόσο ένα Planet barcode (ύψος υπολογιζόμενο αυτόματα) όσο και ένα RM4SCC barcode με ρητό ύψος γραμμής.
@@ -205,8 +201,3 @@ class Program
 - [Πώς να δημιουργήσετε εικόνα Barcode με προσαρμογή συμπληρωματικού χώρου χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Πώς να δημιουργήσετε Barcode – Διαμόρφωση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

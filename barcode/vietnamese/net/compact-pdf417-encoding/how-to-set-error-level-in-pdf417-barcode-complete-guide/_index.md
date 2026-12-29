@@ -53,10 +53,6 @@ title: Cách Đặt Mức Lỗi Trong Mã Vạch PDF417 – Hướng Dẫn Toàn
 url: /vi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Mức Lỗi trong Mã Vạch PDF417 – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đặt lỗi** khi tạo mã vạch PDF417 chưa? Bạn không phải là người duy nhất—hầu hết các nhà phát triển gặp khó khăn này khi cần một mã vạch mạnh hơn để quét trong môi trường khắc nghiệt. Tin tốt là gì? Việc điều chỉnh mức sửa lỗi rất dễ dàng với Aspose.BarCode, và bạn cũng sẽ học **cách tạo PDF417** với văn bản tùy chỉnh của riêng mình.
@@ -179,8 +175,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo mã vạch Aztec với sửa lỗi trong .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

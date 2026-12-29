@@ -65,10 +65,6 @@ title: Hur man använder streckkodsgenerator i C# för rader och kolumner
 url: /sv/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du barcode generator C# för rader och kolumner
 
 Om du behöver en **barcode generator C#** som låter dig kontrollera den visuella layouten för en Databar Expanded Stacked‑streckkod, ger den här handledningen dig en komplett, körbar lösning. Du kommer att lära dig **hur du ställer in rader** och **hur du ställer in kolumner** så att den genererade bilden matchar exakt den design du kräver.
@@ -240,8 +236,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur du ställer in kolumner för en Databar Expanded Stacked‑streckkod – komplett C#‑guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode‑guide – hur du genererar och dimensionerar den i C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

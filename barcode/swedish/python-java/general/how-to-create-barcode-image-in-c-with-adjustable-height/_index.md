@@ -52,10 +52,6 @@ title: Hur man skapar en streckkodsbild i C# med justerbar höjd
 url: /sv/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodbild i C# med justerbar höjd
 
 Om du behöver skapa streckkodbild i C# för ett kassasystem eller ett lagerhanteringssystem, visar den här guiden hela arbetsflödet. Du kommer att se hur du ställer in streckkodparametrar, ändrar streckkodens höjd och genererar streckkod‑PNG‑filer som uppfyller visuella krav.
@@ -217,8 +213,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa GS1‑streckkods bilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hur man genererar streckkodbild i C# – MicroPdf417‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

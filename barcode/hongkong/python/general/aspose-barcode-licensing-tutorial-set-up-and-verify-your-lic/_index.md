@@ -34,10 +34,6 @@ title: Aspose 條碼授權教學 – 在 Python 中設定與驗證授權
 url: /zh-hant/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 條碼授權教學 – 在 Python 中設定與驗證授權
 
 如果您需要 **aspose barcode licensing tutorial**，本指南會精確說明如何從檔案載入授權，並可選擇從串流載入。正確的授權可防止「Trial version」浮水印，並啟用所有條碼功能。
@@ -190,8 +186,3 @@ def apply_aspose_license(path_or_stream):
 - [如何在 Aspose.BarCode for Python 中設定授權 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [如何列印 Aspose.Barcode 版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 圖片 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

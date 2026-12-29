@@ -51,10 +51,6 @@ url: /cs/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit rozmazaný čárový kód nastavením DPI v Javě
 
 ## Úvod
@@ -205,10 +201,3 @@ Postupným dodržením těchto kroků nyní víte **jak opravit rozmazaný čár
 - [Jak vytvořit čárový kód Aspose Java – nastavení kvality obrazu](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Jak vytvořit obrázky kódu code128 v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Vlastní velikost čárového kódu Java – pokročilá nastavení a optimalizace](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

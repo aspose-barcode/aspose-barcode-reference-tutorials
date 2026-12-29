@@ -32,10 +32,6 @@ title: 创建邮政条形码图像并生成星球条码
 url: /zh/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建邮政条码图像并生成行星条码
 
 使用 Aspose.BarCode 库在 C# 中创建邮政条码图像。如果您需要为邮件应用生成行星条码或 RM4SCC 条码，本教程提供完整的、可直接运行的解决方案。
@@ -165,8 +161,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 将以下代码复制到新的 C# 控制台项目中。它在 .NET 6.0 下编译，并自动生成所有四个条码图像。
 
-
-
 ## What Should You Learn Next?
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能并探索在项目中实现的替代方案。每个资源都包含完整的可运行代码示例和逐步说明。
@@ -174,8 +168,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

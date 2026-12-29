@@ -37,10 +37,6 @@ title: Databar Stacked Omnidirectional vonalkód létrehozása Pythonban
 url: /hu/python-java/general/create-databar-stacked-omnidirectional-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Stacked Omnidirectional vonalkód létrehozása Pythonban
 
 Valaha szükséged volt **databar stacked omnidirectional** vonalkód létrehozására Pythonban, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanebbe a helyzetbe ütközik, amikor először a `BarcodeGenerator` osztállyal dolgozik. A jó hír, hogy a teljes folyamat meglehetősen egyszerű, ha megérted a kulcsfontosságú tulajdonságokat.
@@ -208,8 +204,3 @@ Van kérdésed egy adott felhasználási esettel kapcsolatban, vagy hibába ütk
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy megismerd a további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
 - [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

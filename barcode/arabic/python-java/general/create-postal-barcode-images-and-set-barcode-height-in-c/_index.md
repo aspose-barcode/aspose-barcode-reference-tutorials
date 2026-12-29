@@ -31,10 +31,6 @@ title: إنشاء صور باركود بريدية وتعيين ارتفاع ا�
 url: /ar/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور باركود بريدي وتعيين ارتفاع الباركود في C#
 
 إذا كنت بحاجة إلى **إنشاء صور باركود بريدي** لتطبيقات البريد، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ. ستشاهد **مثال مولّد باركود C#** ينتج كلًا من باركودات Planet وRM4SCC وتتعلم كيفية **تغيير ارتفاع الباركود** دون مغادرة الشيفرة.
@@ -258,7 +254,6 @@ class PostalBarcodeDemo
 
 كلٌ منها
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -266,8 +261,3 @@ class PostalBarcodeDemo
 - [إنشاء باركود بريدي في C# – مثال مولّد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net مولّد باركود – تغيير ارتفاع الباركود](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [إنشاء ارتفاع مخصص للباركود – باركودات أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

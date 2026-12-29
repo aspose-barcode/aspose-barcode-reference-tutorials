@@ -11,10 +11,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit výšku čárového kódu pro jednorozměrný Databar
 
 Ve světě automatizovaného označování může **jak nastavit výšku čárového kódu** rozhodnout o úspěšném nebo neúspěšném načtení. S Aspose.BarCode pro .NET získáte pixel‑dokonalou kontrolu nad každým prvkem, včetně výšky čáry. Tento tutoriál vás provede přesnými kroky, jak změnit výšku čárového kódu (v pixelech) pro jednorozměrný Databar, abyste mohli výstup přizpůsobit balení, tisku nebo požadavkům UI. Pojďme na to!
@@ -131,10 +127,3 @@ Nebojte se experimentovat s různými výškami, kombinovat je s jinými typy č
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

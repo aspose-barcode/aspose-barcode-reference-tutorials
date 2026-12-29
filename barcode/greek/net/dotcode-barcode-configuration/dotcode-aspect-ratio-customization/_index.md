@@ -47,10 +47,6 @@ url: /el/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία DotCode Barcode .NET – Προσαρμογή Αναλογίας Διαστάσεων
 
 Αν χρειάζεστε **να δημιουργήσετε DotCode barcode .NET** λύσεις που ταιριάζουν σε στενούς χώρους ή συγκεκριμένες απαιτήσεις διάταξης, το Aspose.BarCode for .NET σας παρέχει πλήρη έλεγχο. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία δημιουργίας ενός DotCode barcode και προσαρμογής της αναλογίας διαστάσεων ώστε να φαίνεται ακριβώς όπως θέλετε σε συσκευασίες, ετικέτες ή οθόνες κινητών.  
@@ -149,12 +145,3 @@ gen.Save($"{path}DotCodeAspectRatio0.5.png", BarCodeImageFormat.Png);
 - [Διαμόρφωση Εκτεταμένου Κειμένου Κώδικα DotCode με Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Διαμόρφωση Λειτουργίας Structured Append DotCode με Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

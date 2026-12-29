@@ -48,10 +48,6 @@ title: Создать штрих‑код pdf417 в C# с пользовател
 url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сгенерировать pdf417 barcode в C# – полное руководство по программированию
 
 Если вам нужно **сгенерировать pdf417 barcode** в .NET приложении, это руководство покажет, как сделать это несколькими строками кода. Вы увидите практический пример, который настраивает количество столбцов и строк, а затем сохраняет результат в виде PNG‑изображения. Такой же подход работает с любым текстом, который вы хотите закодировать, поэтому его можно адаптировать для счетов‑фактур, билетов или удостоверений личности.
@@ -220,8 +216,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [Как сгенерировать PDF417 barcode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как сохранить штрих‑код в C# – генерация PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Как сгенерировать PDF417 Barcode – полное руководство по программированию](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

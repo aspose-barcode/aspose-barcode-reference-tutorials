@@ -31,10 +31,6 @@ title: إنشاء باركود RM4SCC في C# – دليل كامل لضبط ا�
 url: /ar/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود RM4SCC في C# – دليل كامل لتعيين الارتفاع
 
 هل احتجت يومًا إلى **إنشاء باركود RM4SCC** في تطبيق .NET لكنك لم تكن متأكدًا من كيفية التحكم في حجمه؟ لست وحدك. سواءً كنت تبني نظامًا للبريد أو لوحة تحكم لوجستية، فإن الحصول على الارتفاع المناسب للباركود يمكن أن يكون الفارق بين عملية مسح ناجحة وفاشلة.
@@ -249,8 +245,3 @@ dotnet run
 - [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [كيفية إنشاء منطقة هادئة للباركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

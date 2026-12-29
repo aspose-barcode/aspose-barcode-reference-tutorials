@@ -85,10 +85,6 @@ url: /tr/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da barkodları hızlıca okumak için yüksek performans modunu etkinleştirin
 
 Modern Java uygulamalarında, özellikle yüksek verimli tarama istasyonlarında veya büyük görüntü topluluklarını işlerken barkodları hızlı ve güvenilir bir şekilde okumak gerektiğinde **yüksek performans modunu etkinleştirin**. Aspose.BarCode for Java, **yüksek performanslı barkod okuyucu** sağlayarak optimize edilmiş bir yapılandırmaya geçmenizi, kalite ayarlarını ince ayar yapmanızı ve tanıma doğruluğunu en üst seviyede tutmanızı sağlar. Bu kılavuz, tam adımları gösterir, hız artışının neden önemli olduğunu açıklar ve yaygın algılama sorunlarını nasıl giderileceğini gösterir.
@@ -218,10 +214,3 @@ C: Yardım, örnekler ve topluluk tartışmaları için resmi [Aspose.BarCode fo
 - [Görüntüden Barkod Oku – Java’da Aspose.BarCode ile Barkod Bölgesi Çıkarma Sanatı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Barkod Tanıma Kalitesini Yüzde Olarak Alma](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Barkod Oluştur Java – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

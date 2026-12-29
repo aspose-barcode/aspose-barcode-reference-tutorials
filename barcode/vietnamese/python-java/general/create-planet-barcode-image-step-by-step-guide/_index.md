@@ -78,10 +78,6 @@ title: Tạo hình ảnh mã vạch hành tinh – Hướng dẫn từng bước
 url: /vi/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo hình ảnh mã vạch planet – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch planet** cho hệ thống gửi thư hoặc ứng dụng logistics chưa? Bạn không phải là người đầu tiên bối rối về điều này. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn mọi thứ cần thiết để **tạo hình ảnh mã vạch planet** , từ những kiến thức cơ bản về lớp `BarcodeGenerator` đến việc điều chỉnh X‑dimension và thay đổi các thanh đầy thành các thanh rỗng.
@@ -306,8 +302,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /vi/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch DataMatrix
 
 Nếu bạn cần **cách đọc datamatrix** một cách hiệu quả trong môi trường .NET, hướng dẫn này cung cấp cho bạn một quy trình từng bước về việc đọc, cấu hình structured append, và tạo mã vạch DataMatrix với Aspose.BarCode cho .NET. Bạn sẽ thấy tại sao thư viện này là lựa chọn hàng đầu, những gì bạn cần chuẩn bị trước, và nơi tìm các đoạn mã hữu ích nhất.
@@ -129,10 +125,3 @@ A: Có—sử dụng `BarcodeReader` với `ReadMultipleBarcodes` được đặ
 - [Cách tạo mã vạch DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/net/datamatrix-barcode-configuration/)
 - [Cách đọc DataMatrix Append với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Tạo mã vạch DataMatrix ở chế độ ASCII với Aspose.BarCode cho .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

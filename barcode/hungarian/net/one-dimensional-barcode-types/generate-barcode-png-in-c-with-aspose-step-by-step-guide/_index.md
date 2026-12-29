@@ -60,10 +60,6 @@ title: Barcode PNG generálása C#‑ban az Aspose‑szal – lépésről‑lép
 url: /hu/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód PNG generálása C#-ban az Aspose segítségével – lépésről‑lépésre útmutató
 
 Ha **vonalkód PNG**-t kell generálnod egy .NET alkalmazásban, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.BarCode segítségével. Megtanulod, hogyan **hozz létre vonalkód képet C#-ban** kóddal, állítsd be a méreteket, határozd meg az oszlopokat, és mentsd el az eredményt PNG fájlként.
@@ -251,8 +247,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generálj vonalkódot egyedi mérettel és mentsd el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Vonalkód kép PNG C#-ban – vonalkódok generálása, magasság módosítása](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [Hogyan hozz létre vonalkód PNG-t C#-ban az Aspose.Barcode használatával](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

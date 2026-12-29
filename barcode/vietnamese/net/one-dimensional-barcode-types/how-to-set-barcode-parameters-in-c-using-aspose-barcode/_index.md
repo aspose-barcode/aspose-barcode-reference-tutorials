@@ -32,10 +32,6 @@ title: Cách thiết lập các tham số mã vạch trong C# bằng Aspose.BarC
 url: /vi/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập tham số mã vạch trong C# bằng Aspose.BarCode
 
 Nếu bạn cần **how to set barcode** các tùy chọn trong dự án C#, hướng dẫn này sẽ trình bày quy trình đầy đủ. Bạn sẽ học cách tạo mã vạch, cấu hình kích thước X, chọn số cột, và lưu kết quả dưới dạng tệp PNG — tất cả trong một ví dụ có thể chạy được.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo vùng yên tĩnh cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cách tạo mã vạch Aztec với Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

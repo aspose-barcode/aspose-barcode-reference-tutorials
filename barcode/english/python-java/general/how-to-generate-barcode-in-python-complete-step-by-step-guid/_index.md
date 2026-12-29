@@ -68,10 +68,6 @@ title: How to generate barcode in Python – complete step‑by‑step guide
 url: /python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate barcode in Python – complete step‑by‑step guide
 
 If you need to **how to generate barcode** in a Python application, this tutorial shows you the exact code you need. You’ll learn to **create barcode from data**, adjust its appearance, and **export barcode image** as a PNG file—all in under ten lines of code.
@@ -239,17 +235,10 @@ You now know **how to generate barcode** in Python using Aspose.BarCode, how to 
 
 Happy coding, and feel free to adapt the example to fit your own project requirements!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

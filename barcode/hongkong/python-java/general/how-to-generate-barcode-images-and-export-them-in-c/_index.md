@@ -29,10 +29,6 @@ title: 如何在 C# 中產生條碼圖像並匯出
 url: /zh-hant/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生條碼影像並匯出
 
 如果您需要在 .NET 應用程式中 **產生條碼** 影像，本指南將示範建立 Planet 與 RM4SCC 條碼的完整步驟，並說明 **如何匯出條碼** 為 PNG 檔案。您將取得可直接執行的程式範例、每個設定的說明，以及常見問題的技巧。
@@ -196,8 +192,3 @@ foreach (var value in values)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [在 C# 中建立 GS1 條碼影像 – 快速產生條碼教學](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [如何在 C# 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Planet Barcode létrehozása C#‑ban – Teljes lépésről‑lépésre 
 url: /hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **planet vonalkód** képek létrehozására, de nem tudtad, mely tulajdonságokat kell módosítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett kitöltött vonalak nem felelnek meg a specifikációnak, vagy amikor a vonal szélességét a nyomtató DPI‑jéhez kell igazítani.  
@@ -273,8 +269,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Készíts vonalkódot Aspose‑val – X és Y dimenziók beállítása Java‑ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hogyan hozz létre code128 vonalkód képeket Java‑ban az Aspose.BarCode‑dal](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hogyan hozz létre code128 vonalkódot Java‑ban és állítsd be a vonalmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: C#でカスタムサイズとPNG出力の郵便バーコードを作成�
 url: /ja/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でpostal barcodeを作成する方法 – ステップバイステップガイド
 
 If you need to **create postal barcode** for a mailing system, this tutorial shows you the complete process in C#. You will see how to use a barcode generator C# library, adjust the module size for a **custom size barcode**, and export the result as a **barcode image PNG** file.
@@ -205,8 +201,3 @@ class Program
 - [C# で Aspose.BarCode を使用して郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [C# で郵便バーコードを作成 – 完全ジェネレータ例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [C# でバーコードをカスタムサイズに設定し画像を保存する方法](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

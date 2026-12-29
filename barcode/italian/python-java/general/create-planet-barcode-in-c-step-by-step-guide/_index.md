@@ -36,10 +36,6 @@ title: Crea il codice a barre Planet in C# – Guida passo passo
 url: /it/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea il codice a barre Planet in C# – Guida passo‑passo
 
 Ti è mai capitato di **create planet barcode** ma non sapevi da dove cominciare? In questo tutorial vedrai esattamente **how to generate planet barcode** usando la libreria Aspose.Barcode, con opzioni di altezza predefinita e personalizzata.
@@ -212,8 +208,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

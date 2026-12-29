@@ -32,10 +32,6 @@ title: バーコードジェネレーターを使用してC#でバーコード�
 url: /ja/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコードジェネレータを使用してバーコード画像を作成する方法
 
 プログラムで **バーコード画像** ファイルを作成する必要がある場合、このガイドでは C# の完全な実行可能サンプルを示します。バーコードジェネレータを使用すれば、**バーコードのピクセルサイズ** を制御し、**バーコードの高さを調整** し、**カスタムバーコード寸法** を IDE から離れることなく定義できます。
@@ -215,8 +211,3 @@ class Program
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

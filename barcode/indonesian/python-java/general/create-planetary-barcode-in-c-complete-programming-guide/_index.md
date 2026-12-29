@@ -47,10 +47,6 @@ title: Buat barcode planet di C# – Panduan Pemrograman Lengkap
 url: /id/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode planetary di C# – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create planetary barcode** tetapi tidak yakin properti mana yang harus diubah? Anda tidak sendirian; simbol Planet dapat terasa agak misterius sampai Anda melihatnya beraksi. Dalam panduan ini kami akan **generate planet barcode** objek, menyesuaikan **custom barcode height**, dan akhirnya **export barcode image** file yang bekerja dengan alur kerja pos apa pun.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Barcode Tinggi Kustom – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek kustom menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

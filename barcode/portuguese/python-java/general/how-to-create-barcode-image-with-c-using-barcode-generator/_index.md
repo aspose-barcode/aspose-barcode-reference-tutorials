@@ -36,10 +36,6 @@ title: Como criar imagem de código de barras com C# usando o Gerador de Código
 url: /pt/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar imagem de código de barras com C# usando o Barcode Generator
 
 Se você precisa **criar imagem de código de barras** em uma aplicação .NET, este guia mostra exatamente como fazer. Você verá um exemplo completo e executável que usa a biblioteca Barcode Generator C# para gerar um código de barras DataBar stacked omnidirectional, definir o tamanho em pixels e alterar a proporção.
@@ -187,8 +183,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como criar imagem de código de barras e ajustar sua proporção em C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Como gerar conjunto de códigos de barras com tamanho personalizado e salvar a imagem em C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Como usar um gerador de código de barras C# para criar códigos DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

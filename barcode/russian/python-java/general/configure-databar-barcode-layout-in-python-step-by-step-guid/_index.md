@@ -63,10 +63,6 @@ title: Настройка макета штрих‑кода Databar в Python �
 url: /ru/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка макета штрих‑кода Databar в Python – пошаговое руководство
 
 Если вам нужно **настроить макет штрих‑кода Databar в Python**, это руководство проведёт вас через весь процесс. Вы увидите, как задать количество столбцов или строк для штрих‑кода Databar Expanded Stacked и как сохранить полученное изображение одним вызовом библиотеки генерации штрих‑кодов.
@@ -241,17 +237,10 @@ print(f"Row layout saved to {row_path}")
 
 *Счастливого кодинга! Если это руководство оказалось полезным, поделитесь им с коллегами или оставьте комментарий о проблемах с макетом, с которыми вы столкнулись.*
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

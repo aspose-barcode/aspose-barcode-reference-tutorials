@@ -32,10 +32,6 @@ title: Tạo hình ảnh mã vạch cho ký hiệu Planet trong Java
 url: /vi/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch cho ký hiệu Planet trong Java
 
 Nếu bạn cần **tạo hình ảnh mã vạch** cho ký hiệu Planet, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Dù bạn đang xây dựng hệ thống tự động hoá bưu chính hay giải pháp theo dõi tùy chỉnh, bạn sẽ học cách **tạo mã vạch planet** với **kích thước mã vạch tùy chỉnh** và các thanh viền (trống).
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Tạo hình ảnh mã vạch planet – Hướng dẫn từng bước](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Ví dụ Trình tạo Mã vạch – Xây dựng hình ảnh DataBar bằ
 url: /vi/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Trình tạo Mã vạch – Tạo hình ảnh DataBar trong C#
 
 Bạn đã bao giờ cần một **barcode generator example** thực sự tạo ra mã vạch thực tế mà không làm bạn phát điên không? Bạn không đơn độc. Hầu hết các nhà phát triển gặp khó khăn khi cố gắng tìm hiểu **how to set dimensions** cho mã vạch DataBar Stacked Omni‑Directional, đặc biệt khi tài liệu bị chôn sâu trong những thuật ngữ phức tạp.
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

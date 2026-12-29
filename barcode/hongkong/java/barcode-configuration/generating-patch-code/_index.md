@@ -69,10 +69,6 @@ url: /zh-hant/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 建立 Patch 條碼（Java）
 
 ## 介紹
@@ -222,11 +218,3 @@ A: 文件可於 [Aspose.BarCode for Java documentation](https://reference.aspose
 - [使用 Aspose 建立條碼 - 在 Java 中設定 X 與 Y 尺寸](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [產生 Java 條碼 – 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

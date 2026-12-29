@@ -34,10 +34,6 @@ title: Cara membuat gambar barcode PDF417 di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode PDF417 di C# – panduan lengkap
 
 Jika Anda perlu **membuat gambar barcode PDF417** dalam aplikasi .NET, Anda berada di tempat yang tepat. Baik Anda mencetak tag boarding‑pass, mengkodekan data inventaris, atau membangun sistem tiket seluler, PDF417 menyediakan barcode dua‑dimensi berkapasitas tinggi. Panduan ini menunjukkan cara menghasilkan gambar dengan Aspose.BarCode dan cara mengatur kolom sehingga barcode tetap sekecil mungkin.
@@ -224,11 +220,6 @@ A: BMP, JPEG, GIF, TIFF, dan SVG semuanya didukung melalui enumerasi `BarCodeIma
 **Diuji dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Buat Barcode Pdf417 dengan Panduan Lengkap Aspose](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Cara Menghasilkan Gambar Barcode Pdf417 di C dengan Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Buat Barcode Pdf417 di C Panduan Langkah demi Langkah](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

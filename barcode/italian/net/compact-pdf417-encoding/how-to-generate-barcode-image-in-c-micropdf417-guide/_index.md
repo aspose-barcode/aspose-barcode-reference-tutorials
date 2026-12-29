@@ -51,10 +51,6 @@ title: Come generare un'immagine di codice a barre in C# – Guida MicroPdf417
 url: /it/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un'immagine di codice a barre in C# – Guida MicroPdf417
 
 Ti sei mai chiesto **come generare un'immagine di codice a barre** in C# senza dover setacciare infinite documentazioni? Non sei l'unico. Che tu stia costruendo un sistema di biglietteria, un catalogo di prodotti, o abbia semplicemente bisogno di un rapido codice in stile QR, padroneggiare la creazione di codici a barre può farti risparmiare tempo e mal di testa.
@@ -246,8 +242,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Come generare codici a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
 - [Come generare codici DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

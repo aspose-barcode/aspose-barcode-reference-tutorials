@@ -50,10 +50,6 @@ title: วิธีสร้างบาร์โค้ด DataMatrix ด้ว�
 url: /th/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด DataMatrix ด้วย Python และ Aspose.BarCode
 
 หากคุณต้องการ **สร้างบาร์โค้ด DataMatrix** ด้วย Python พร้อมกับ **การเข้ารหัสข้อความรัสเซีย** คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้าง extended codetext, ตั้งค่าบาร์โค้ด, และบันทึกภาพในสคริปต์เดียว
@@ -241,8 +237,3 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [สร้างบาร์โค้ด DataMatrix ในโหมด ASCII ด้วย Aspose.BarCode สำหรับ .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: วิธีบันทึกบาร์โค้ดใน C# – ค�
 url: /th/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดใน C# – คู่มือสร้างบาร์โค้ดอย่างครบถ้วน
 
 การบันทึกภาพบาร์โค้ดใน C# เป็นความต้องการทั่วไปเมื่อคุณต้องฝังบาร์โค้ดไปรษณีย์ลงในใบแจ้งหนี้, ป้ายจัดส่ง, หรือแท็กสินค้าคงคลัง คู่มือนี้จะพาคุณผ่านกระบวนการทำงานของ **c# barcode generator** อย่างเป็นขั้นตอน ตั้งแต่การสร้างบาร์โค้ด Planet ไปจนถึงการส่งออกไฟล์ PNG ทั้งแบบบาร์เต็มและบาร์ว่าง  
@@ -254,8 +250,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [วิธีบันทึก PNG ด้วย DataMatrix C40 ด้วย Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)  
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)  
 - [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

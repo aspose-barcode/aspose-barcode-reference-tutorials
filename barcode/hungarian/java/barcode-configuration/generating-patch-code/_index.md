@@ -71,10 +71,6 @@ url: /hu/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Patch vonalkód Java létrehozása az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -226,11 +222,3 @@ A: A dokumentáció elérhető a [Aspose.BarCode for Java documentation](https:/
 - [Vonalkód létrehozása Aspose-szal – X és Y méretek beállítása Java-ban](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Vonalkód generálása Java – Képfelbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

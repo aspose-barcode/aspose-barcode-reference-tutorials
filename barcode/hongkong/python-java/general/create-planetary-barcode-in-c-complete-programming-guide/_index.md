@@ -45,10 +45,6 @@ title: 在 C# 中建立行星條碼 – 完整程式設計指南
 url: /zh-hant/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立行星條碼 – 完整程式指南
 
 是否曾經需要**建立行星條碼**卻不確定要調整哪些屬性？你並不孤單；Planet 符號系統在實際看到之前可能會顯得有點神祕。在本指南中，我們將**產生 planet 條碼**物件、調整**自訂條碼高度**，最後**匯出條碼影像**檔案，讓它能在任何郵件工作流程中使用。
@@ -231,8 +227,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [建立條碼自訂高度 – 一維條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

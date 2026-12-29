@@ -11,9 +11,7 @@ weight: 11
 
 .
 
-Now write final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now write final answer.
 
 # 一维 Code 39 配置
 
@@ -128,10 +126,3 @@ A: 您可以保存到 `MemoryStream`，并直接将字节数组返回给客户�
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

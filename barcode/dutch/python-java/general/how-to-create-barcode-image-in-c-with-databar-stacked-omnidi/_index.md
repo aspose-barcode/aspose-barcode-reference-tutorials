@@ -32,10 +32,6 @@ title: Hoe maak je een barcode‑afbeelding in C# met DataBar stacked omnidirect
 url: /nl/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te maken in C# met DataBar gestapeld omnidirectioneel
 
 Als je een **barcode‑afbeelding** moet maken in een .NET‑applicatie, laat deze tutorial je een complete, kant‑klaar oplossing zien. Je ziet precies hoe je de **Barcode Generator C#** API gebruikt om een gestapelde omnidirectionele DataBar te produceren, het formaat dat wordt behandeld in de *how to generate databar* query.
@@ -200,8 +196,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [Hoe een barcode‑generator C# te gebruiken om DataBar Omni‑directionele barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [Hoe een gestapelde databar‑barcode te maken in C# – stap‑voor‑stap gids](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

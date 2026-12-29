@@ -37,10 +37,6 @@ url: /ko/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode 바코드 생성 방법 – 구성 가이드
 
 ## 소개
@@ -151,8 +147,3 @@ Aspose.BarCode for .NET를 사용하여 DotCode 구조적 추가 모드를 구�
 - [Aspose.BarCode for .NET를 사용한 DotCode 종횡비 사용자 정의](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET를 사용한 DotCode 확장 코드 텍스트 구성](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET의 DotCode 인코딩 모드 (Auto)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

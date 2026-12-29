@@ -55,10 +55,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα με
 url: /el/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode με Python, ορίστε στήλες και γραμμές
 
 Αν χρειάζεστε **πώς να δημιουργήσετε barcode** σε μια εφαρμογή Python, αυτός ο οδηγός σας δείχνει τη πλήρη ροή εργασίας. Θα δείτε πώς να ορίσετε στήλες, πώς να ορίσετε γραμμές και πώς να εξάγετε το αποτέλεσμα ως αρχείο PNG χρησιμοποιώντας μια δημοφιλή βιβλιοθήκη δημιουργίας barcode.
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

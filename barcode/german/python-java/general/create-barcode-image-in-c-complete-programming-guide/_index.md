@@ -65,10 +65,6 @@ title: Barcode-Bild in C# erstellen – vollständiger Programmierleitfaden
 url: /de/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Bild in C# erstellen – vollständiger Programmierleitfaden
 
 Wenn Sie in einer .NET‑Anwendung **Barcode‑Bild** erstellen müssen, zeigt Ihnen dieser Leitfaden genau **wie man Barcode** mit der Aspose.BarCode‑Bibliothek generiert. Sie sehen, wie Sie die **Barcode‑Höhe in Pixeln** steuern, das Bild speichern und **mehrere Barcodes** erzeugen, ohne Code zu duplizieren.
@@ -291,17 +287,10 @@ class Program
 
 Das Ausführen dieses Programms
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Barcode mit benutzerdefinierter Höhe erstellen – Eindimensionale Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Barcode‑Bild C# erstellen – GS1 DataMatrix‑Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode‑Barcode‑Bild erstellen – Reihen & Spalten (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

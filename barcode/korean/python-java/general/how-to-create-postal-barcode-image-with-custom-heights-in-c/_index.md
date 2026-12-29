@@ -32,10 +32,6 @@ title: C#에서 맞춤 높이로 우편 바코드 이미지 만드는 방법
 url: /ko/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 높이로 우편 바코드 이미지 만들기
 
 우편 라벨용 **우편 바코드 이미지**를 만들어야 할 때, 이 튜토리얼에서는 정확한 단계별 방법을 보여줍니다. Planet 바코드를 생성하고, 바 높이를 조정한 뒤, 결과를 PNG 파일로 저장하는 과정을 Aspose.BarCode for .NET 라이브러리를 사용해 배울 수 있습니다.
@@ -213,8 +209,3 @@ class Program
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

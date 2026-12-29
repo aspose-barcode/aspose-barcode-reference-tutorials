@@ -33,10 +33,6 @@ title: Cara membuat gambar barcode pos dengan tinggi khusus di C#
 url: /id/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode pos dengan tinggi khusus di C#
 
 Jika Anda perlu **membuat gambar barcode pos** untuk label pengiriman, tutorial ini menunjukkan langkah‑langkah yang tepat. Anda akan belajar cara menghasilkan barcode Planet, menyesuaikan tinggi bar, dan menyimpan hasilnya sebagai file PNG—semua dengan library Aspose.BarCode untuk .NET.
@@ -210,8 +206,3 @@ Selamat coding, semoga kiriman Anda ter‑scan dengan sempurna!
 - [Buat gambar barcode pos di C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Buat Gambar Barcode Pos – Ubah Tinggi Barcode dengan Mudah](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

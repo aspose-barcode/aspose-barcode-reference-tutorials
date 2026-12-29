@@ -55,10 +55,6 @@ title: C#でカスタム寸法のPDF417バーコードを生成する方法
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でカスタムサイズのPDF417バーコードを生成する方法
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このガイドで具体的な手順を示します。バーコードのサイズを制御しながら PNG 画像を作成する、完全に実行可能なサンプルが確認できます。
@@ -228,8 +224,3 @@ barcodeGenerator.Save("Pdf417Layout.png", BarCodeImageFormat.Png, 300);
 - [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [C# でバーコードを保存する方法 – PDF417 バーコード生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [C# で PDF417 バーコードを生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Как сгенерировать штрих‑код PDF417 в C# с п�
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код PDF417 в C# с помощью Aspose.BarCode
 
 Если вам нужно **сгенерировать штрих‑код PDF417** в .NET‑приложении, это руководство покажет вам краткое решение от начала до конца. Вы увидите, как создать штрих‑код, точно настроить его размер и записать результат в файл PNG — всё с помощью библиотеки Aspose.BarCode.
@@ -224,8 +220,3 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 - [Как сгенерировать штрих‑код PDF417 в C# с помощью Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 - [Как сгенерировать штрих‑код PDF417 и отобразить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [Как сгенерировать штрих‑код PDF417 в C# и задать размер штрих‑кода](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

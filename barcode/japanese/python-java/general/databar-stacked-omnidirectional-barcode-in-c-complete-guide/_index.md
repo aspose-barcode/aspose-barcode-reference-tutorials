@@ -47,10 +47,6 @@ title: C#でのデータバー スタック型オムニディレクショナル�
 url: /ja/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# での databar stacked omnidirectional バーコード – 完全ガイド
 
 C# で **databar stacked omnidirectional バーコード** のアスペクト比を設定する方法を考えたことはありますか？ あなただけではありません。多くの開発者が小売や物流ラベル向けにバーコードを微調整しようとして壁にぶつかり、ドキュメントがやや薄いと感じています。  
@@ -230,8 +226,3 @@ C# で **databar stacked omnidirectional** バーコードを生成するのは�
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

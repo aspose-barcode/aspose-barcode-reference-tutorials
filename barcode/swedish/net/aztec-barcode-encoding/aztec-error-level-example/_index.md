@@ -37,10 +37,6 @@ url: /sv/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar aztec-streckkod .net med felkorrigering
 
 I den här steg‑för‑steg‑handledningen kommer du att lära dig hur du **skapar aztec-streckkod .net**‑bilder som inkluderar olika felkorrigeringsnivåer med hjälp av Aspose.BarCode‑biblioteket för .NET. Oavsett om du behöver en robust streckkod för förpackning, biljetthantering eller mobilskanning, hjälper kontroll av felnivån dig att balansera datakapacitet och motståndskraft mot skador. Vi går igenom varje konfigurationsalternativ, visar dig den exakta koden du behöver och förklarar varför varje inställning är viktig.
@@ -180,11 +176,3 @@ Om du stöter på några problem är communityn aktiv på [Aspose.BarCode‑foru
 - [Aztec‑kodtextkodning med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Behärska Aztec‑symbolläge med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

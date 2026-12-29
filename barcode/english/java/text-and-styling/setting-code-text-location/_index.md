@@ -13,10 +13,6 @@ keywords:
 - customize barcode text
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Data Matrix Barcode with Java Barcode Library and Set Code Text Location
 
 ## Introduction
@@ -139,10 +135,3 @@ You’ve now learned how to **create a Data Matrix barcode** in Java using a **j
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

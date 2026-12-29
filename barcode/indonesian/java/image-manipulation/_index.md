@@ -14,10 +14,6 @@ url: /id/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Garis Batas ke Gambar Barcode di Java
 
 ## Pendahuluan
@@ -90,10 +86,3 @@ A: Meskipun Aspose.BarCode dapat menghasilkan gambar statis yang diputar, Anda m
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk a elmosódott vonalkódot DPI beállításával Java-ban
 
 ## Bevezetés
@@ -207,10 +203,3 @@ Ezeknek a lépéseknek a követésével most már tudja, **hogyan javítsa ki az
 - [Hogyan hozzunk létre vonalkódot Aspose Java - Képminőség beállítása](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Egyedi vonalkód méret Java – Haladó beállítások és optimalizálás](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

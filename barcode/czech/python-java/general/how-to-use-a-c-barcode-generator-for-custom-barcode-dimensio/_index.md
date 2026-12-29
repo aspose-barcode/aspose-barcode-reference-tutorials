@@ -36,10 +36,6 @@ title: Jak použít generátor čárových kódů v C# pro vlastní rozměry č�
 url: /cs/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít generátor čárových kódů v C# pro vlastní rozměry čárových kódů
 
 Pokud potřebujete **c# barcode generator**, který vám umožní **měnit velikost čárového kódu** za běhu, tento průvodce vám přesně ukáže, jak na to. Vygenerujeme čárový kód DataBar Expanded Stacked, upravíme jeho šířku a výšku nastavením vlastních sloupců a řádků a uložíme tři ukázkové obrázky.
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak upravit velikost čárového kódu – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

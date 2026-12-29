@@ -55,10 +55,6 @@ title: C#'ta BarcodeGenerator API kullanarak barkod görüntülerini nasıl kayd
 url: /tr/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta BarcodeGenerator API kullanarak barkod görüntülerini kaydetme
 
 Bir .NET uygulamasından **how to save barcode** dosyalarına ihtiyacınız varsa, bu kılavuz tam adımları gösterir. **barcode generator example** içeren bir örnek göreceksiniz; bu örnek bir DataBar Stacked Omnidirectional barkod oluşturur, en‑boy oranını ayarlar ve iki PNG dosyası kaydeder.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [C# barcode generator kullanarak DataBar barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /vi/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giải mã mã vạch trong Java với Aspose.BarCode nhanh chóng
 
 ## Giới thiệu
@@ -174,10 +170,3 @@ Bạn đã học **cách giải mã mã vạch** trong Java bằng Aspose.BarCod
 - [Đọc mã vạch Java: Trình đọc mã vạch hiệu năng cao cho xử lý hình ảnh nhanh hơn](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Đọc mã vạch từ hình ảnh – Làm chủ việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Đạt chất lượng nhận dạng mã vạch tính bằng phần trăm](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

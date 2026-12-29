@@ -75,10 +75,6 @@ url: /el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμών και στηλών DotCode barcode με Aspose.BarCode
 
 ## Εισαγωγή
@@ -185,12 +181,6 @@ A: Καλέστε `gen.Save(Stream, BarCodeImageFormat.Png)` και επιστρ
 **Δοκιμάστηκε με:** Aspose.BarCode for .NET 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -229,11 +219,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Δημιουργία DotCode Barcode .NET (Auto Mode) με Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Πώς να δημιουργήσετε επεκταμένο κείμενο κώδικα dotcode με Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Δημιουργία dotcode barcode .NET – Structured Append με Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

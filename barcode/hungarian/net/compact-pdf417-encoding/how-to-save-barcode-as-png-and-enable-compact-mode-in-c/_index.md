@@ -62,10 +62,6 @@ title: Hogyan mentse el a vonalkódot PNG formátumban, és aktiválja a kompakt
 url: /hu/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkódot PNG formátumban és engedélyezze a kompakt módot C#-ban
 
 Ha **how to save barcode**-t szeretne egy olyan formátumban elmenteni, amely a weben vagy nyomtatásban használható, ez az útmutató bemutatja a pontos lépéseket. Emellett megtanulhatja, hogyan **enable compact mode**, **adjust columns**, és **generate PDF417 barcode** az Aspose.BarCode .NET könyvtárral.
@@ -227,8 +223,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a vonalkódot és generáljon PDF417-et Aspose-szal C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Hogyan hozzon létre PDF417 vonalkódot C#-ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Hogyan hozzon létre PDF417 vonalkódot és mentse PNG-ként C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /th/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำบาร์โค้ด PDF417 ที่มีอักขระจีนใน Java
 
 ## คำแนะนำ
@@ -130,10 +126,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **อัปเดตล่าสุด:** 2026-04-29  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

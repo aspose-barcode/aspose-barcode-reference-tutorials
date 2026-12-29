@@ -33,10 +33,6 @@ title: Wie man ein Barcode‑Generator‑Beispiel in C# mit Planet‑Symbologie 
 url: /de/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑Generator‑Beispiel in C# – Planet‑Barcode erzeugen und Barcode‑Bild erstellen
 
 Wenn Sie ein **Barcode‑Generator‑Beispiel** in C# benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie einen Planet‑Barcode erzeugen und ein Barcode‑Bild in C# mit nur wenigen Codezeilen erstellen. Sie sehen eine komplette, sofort ausführbare Lösung, die Sie in jedes .NET‑Projekt einbinden können.
@@ -212,8 +208,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Planet‑Barcode‑Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode‑Generator C# – Planet‑Barcode und RM4SCC‑Beispiel erstellen](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Barcode‑Bild in C# mit Barcode‑Generator‑Beispiel erstellen](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

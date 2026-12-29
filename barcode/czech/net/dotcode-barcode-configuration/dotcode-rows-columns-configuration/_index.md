@@ -75,10 +75,6 @@ url: /cs/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte řádky a sloupce čárových kódů dotcode pomocí Aspose.BarCode
 
 ## Úvod
@@ -185,12 +181,6 @@ Pokud narazíte na jakékoli potíže nebo se chcete ponořit hlouběji, podíve
 **Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -229,11 +219,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Vytvořte DotCode čárový kód .NET (Auto režim) s Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Jak vytvořit rozšířený kódový text dotcode s Aspose.BarCode pro .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Vytvořte dotcode čárový kód .NET – Structured Append s Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

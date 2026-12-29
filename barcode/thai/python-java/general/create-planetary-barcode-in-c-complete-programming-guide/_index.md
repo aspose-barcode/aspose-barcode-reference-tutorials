@@ -47,10 +47,6 @@ title: สร้างบาร์โค้ดดาวเคราะห์ใ�
 url: /th/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง planetary barcode ใน C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **create planetary barcode** แต่ไม่แน่ใจว่าคุณสมบัติใดควรปรับหรือไม่? คุณไม่ได้อยู่คนเดียว; symbology Planet อาจดูลึกลับจนกว่าจะเห็นการทำงานจริง ในคู่มือนี้เราจะ **generate planet barcode** objects, ปรับ **custom barcode height**, และสุดท้าย **export barcode image** files ที่ทำงานกับกระบวนการไปรษณีย์ใดก็ได้
@@ -243,8 +239,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

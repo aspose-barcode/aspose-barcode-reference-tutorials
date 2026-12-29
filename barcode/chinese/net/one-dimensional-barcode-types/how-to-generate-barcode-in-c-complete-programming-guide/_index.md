@@ -50,10 +50,6 @@ title: 如何在 C# 中生成条形码 – 完整编程指南
 url: /zh/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成条形码 – 完整编程指南
 
 是否曾经想过 **如何在 C# 中生成条形码** 而不必与晦涩的库搏斗？你并不孤单。无论你需要一个小巧的库存标签还是一个时尚的票据 QR，使用代码生成条形码都能大幅节省时间。在本教程中，我们将逐步演示每一个环节——**如何设置尺寸**、微调布局，最后导出 **用于 PNG 的条形码生成器**。
@@ -272,8 +268,3 @@ class BatchGenerator
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

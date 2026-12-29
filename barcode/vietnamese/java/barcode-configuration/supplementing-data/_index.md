@@ -69,10 +69,6 @@ url: /vi/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm phần bổ sung khi tạo mã vạch trong Java
 
 ## Giới thiệu
@@ -219,11 +215,3 @@ Bạn có thể mua giấy phép **[trang mua Aspose](https://purchase.aspose.co
 - [Cách tạo mã vạch Java – Hướng dẫn cấu hình đầy đủ](/barcode/java/barcode-configuration/)
 - [Áp dụng kiểm tra checksum Java – Hướng dẫn Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Cách thêm chú thích vào mã vạch trong Java bằng Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

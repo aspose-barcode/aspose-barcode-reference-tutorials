@@ -34,10 +34,6 @@ title: Jak ustawić kolumny i wiersze kodu kreskowego przy użyciu C# BarcodeGen
 url: /pl/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić kolumny i wiersze kodu kreskowego w C# BarcodeGenerator
 
 Jeśli potrzebujesz ustawić kolumny kodu kreskowego w aplikacji C#, ten tutorial pokazuje dokładne wymagane kroki. Zobaczysz, jak skonfigurować zarówno kolumny, jak i wiersze dla kodu DataBar Expanded Stacked, a następnie zapisać wynik jako obraz PNG.
@@ -185,8 +181,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Przewodnik po kodzie DataBar Expanded Stacked – jak generować i ustawiać rozmiar w C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

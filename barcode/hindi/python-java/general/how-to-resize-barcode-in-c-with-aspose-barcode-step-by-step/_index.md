@@ -48,10 +48,6 @@ title: C# में Aspose.BarCode के साथ बारकोड का �
 url: /hi/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ बारकोड का आकार कैसे बदलें – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **बारकोड का आकार कैसे बदलें** की आवश्यकता है, तो यह ट्यूटोरियल वह सटीक कोड दिखाता है जिसे आप आज ही कॉपी‑पेस्ट करके चला सकते हैं। आप सीखेंगे कि **generate barcode C#** कोड कैसे लिखें, बार की ऊँचाई कैसे समायोजित करें, और **export barcode image** फ़ाइलें बिना अपने IDE से बाहर निकले कैसे निर्यात करें।
@@ -251,8 +247,3 @@ Saved 60‑pixel barcode.
 - [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode के साथ बारकोड जनरेट करें – कोड 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

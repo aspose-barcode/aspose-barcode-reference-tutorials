@@ -73,10 +73,6 @@ url: /ru/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose.BarCode для создания текста DataMatrix в .NET
 
 Интеграция штрихкодов в современные .NET‑приложения больше не является нишевой задачей — это ключевое требование для инвентаризации, логистики и мобильных решений сканирования. В этом руководстве вы **узнаете, как использовать Aspose.BarCode** для настройки штрихкода DataMatrix с расширенным текстом кода, создания изображения и программной проверки. Вы увидите, почему этот подход идеален для создания штрихкода для инвентаризации и как он вписывается в проекты .NET Core или .NET 6.
@@ -216,11 +212,3 @@ A5: Официальный форум Aspose.BarCode — лучшее место
 - [Как генерировать штрихкоды DataMatrix с помощью Aspose.BarCode для .NET – пошаговое руководство](/barcode/net/datamatrix-barcode-configuration/)
 - [Создать штрихкод DataMatrix в режиме ASCII с Aspose.BarCode для .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Создать штрихкод Aztec с текстовым кодированием с помощью Aspose.BarCode для .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

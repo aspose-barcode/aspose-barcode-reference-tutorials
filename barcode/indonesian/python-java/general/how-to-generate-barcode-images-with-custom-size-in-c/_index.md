@@ -31,10 +31,6 @@ title: Cara menghasilkan gambar barcode dengan ukuran khusus di C#
 url: /id/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode dengan ukuran khusus di C#
 
 Jika Anda perlu **cara menghasilkan barcode** untuk otomatisasi pos, pelacakan inventaris, atau tiket acara, panduan ini menunjukkan solusi lengkap yang siap dijalankan di C#. Anda juga akan belajar **cara mengubah ukuran barcode** dan **mengekspor gambar barcode** dalam format PNG tanpa meninggalkan IDE Anda.
@@ -188,8 +184,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menghasilkan Barcode DataMatrix Menggunakan Aspose.BarCode untuk .NET – Panduan Langkah‑per‑Langkah](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk One-Dimensional Databar menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

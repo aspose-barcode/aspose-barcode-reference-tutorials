@@ -32,10 +32,6 @@ title: วิธีสร้างภาพบาร์โค้ดไปรษ�
 url: /th/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดไปรษณีย์ด้วยความสูงที่กำหนดเองใน C#
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ดไปรษณีย์** สำหรับป้ายจดหมาย, บทเรียนนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้วิธีสร้างบาร์โค้ด Planet, ปรับความสูงของบาร์, และบันทึกผลลัพธ์เป็นไฟล์ PNG — ทั้งหมดนี้ด้วยไลบรารี Aspose.BarCode สำหรับ .NET.
@@ -211,8 +207,3 @@ class Program
 - [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [สร้างภาพบาร์โค้ดไปรษณีย์ – ปรับความสูงบาร์โค้ดได้ง่าย](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: วิธีสร้างภาพบาร์โค้ดและส�
 url: /th/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดและส่งออกใน C#
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** ภายในแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงขั้นตอนที่แม่นยำเพื่อสร้างบาร์โค้ด Planet และ RM4SCC แล้ว **วิธีส่งออกบาร์โค้ด** เป็นไฟล์ PNG คุณจะได้รับตัวอย่างโค้ดที่พร้อมรัน คำอธิบายของแต่ละการตั้งค่า และเคล็ดลับสำหรับปัญหาที่พบบ่อย
@@ -197,8 +193,3 @@ foreach (var value in values)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [สร้างภาพบาร์โค้ด GS1 ใน C# – วิธีสร้างบาร์โค้ด C# อย่างรวดเร็ว](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

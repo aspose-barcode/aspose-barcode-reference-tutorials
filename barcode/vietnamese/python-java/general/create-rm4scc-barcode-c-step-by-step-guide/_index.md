@@ -32,10 +32,6 @@ title: Tạo mã vạch RM4SCC C# – hướng dẫn từng bước
 url: /vi/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch RM4SCC C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch RM4SCC C#** nhanh chóng, hướng dẫn này sẽ cho bạn một ví dụ hoàn chỉnh, có thể chạy được. Bạn cũng sẽ thấy một **ví dụ trình tạo mã vạch C#** minh họa **cách tạo mã vạch Planet** trong cùng dự án.  
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trình tạo mã vạch C# – tạo ví dụ mã vạch Planet và RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Tạo mã vạch RM4SCC C# và đặt chiều cao mã vạch](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [Tạo mã vạch Planet trong C# – Hướng dẫn đầy đủ từng bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

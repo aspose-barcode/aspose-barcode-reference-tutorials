@@ -60,10 +60,6 @@ title: Как читать изображения штрихкодов в C# �
 url: /ru/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать изображения штрихкодов в C# – полное руководство с примером
 
 Если вам нужно **как считывать штрихкод** из изображения в приложении .NET, это руководство предоставит готовое к запуску решение. Вы увидите полный **пример считывателя штрихкодов c#**, который работает с символами Macro‑PDF417 и может **считывать несколько штрихкодов** с одной картинки.
@@ -261,8 +257,3 @@ Terminator:END
 - [Считывание штрихкода из изображения C# – полное руководство с Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Как создать macro PDF417 штрихкод в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Как считать PDF417 в C# – полный пример считывателя штрихкодов](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

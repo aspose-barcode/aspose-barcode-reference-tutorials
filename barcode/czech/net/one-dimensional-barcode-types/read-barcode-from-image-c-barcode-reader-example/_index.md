@@ -78,10 +78,6 @@ title: Načíst čárový kód z obrázku – příklad čtečky čárových kó
 url: /cs/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení čárového kódu z obrázku – příklad čtečky čárových kódů v C#
 
 Potřebujete **číst čárový kód z obrázku** v aplikaci C#? Jste na správném místě. V tomto tutoriálu projdeme kompletní *příklad čtečky čárových kódů v C#*, který používá knihovnu Aspose.BarCode pro .NET k dekódování Macro PDF417 čárového kódu a získání všech rozšířených informací, které standard poskytuje.
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Programování čtečky DataMatrix s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Inicializace čtečky DotCode s Aspose.BarCode pro .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

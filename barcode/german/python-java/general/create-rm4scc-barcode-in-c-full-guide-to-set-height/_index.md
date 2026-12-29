@@ -34,10 +34,6 @@ title: Erstellen Sie einen RM4SCC-Barcode in C# – Vollständige Anleitung zum 
 url: /de/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen RM4SCC-Barcode in C# – Vollständige Anleitung zum Festlegen der Höhe
 
 Haben Sie jemals einen **RM4SCC-Barcode** in einer .NET‑App erstellen müssen, waren sich aber nicht sicher, wie Sie seine Größe steuern können? Sie sind nicht allein. Egal, ob Sie ein Mailing‑System oder ein Logistik‑Dashboard bauen, die richtige Barcode‑Höhe kann den Unterschied zwischen einem funktionierenden Scan und einem Fehlschlag ausmachen.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Wie man eine Barcode‑Quiet‑Zone für ITF‑14 erstellt mit Aspose.BarCode für .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Wie man eine Barcode‑Quiet‑Zone für Code 16K erstellt mit Aspose.BarCode für .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

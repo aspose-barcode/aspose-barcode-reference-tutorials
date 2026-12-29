@@ -65,10 +65,6 @@ title: Come impostare la licenza in Aspose.BarCode per Python – Guida completa
 url: /it/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la licenza in Aspose.BarCode per Python – Guida completa
 
 Ti sei mai chiesto **come impostare la licenza** per Aspose.BarCode quando programmi in Python .NET? Non sei solo—molti sviluppatori incontrano un problema non appena provano a eseguire il loro primo script di generazione di codici a barre perché la libreria rifiuta di funzionare senza una licenza valida.  
@@ -224,8 +220,6 @@ Questo approccio è utile per container Docker o pipeline CI dove non vuoi un fi
 
 Mettendo tutto insieme, ecco uno script unico che puoi eseguire subito. Installa il pacchetto (se necessario), applica la licenza, la verifica e infine crea un'immagine QR code semplice.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -233,8 +227,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare un'immagine di barcode in Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Genera barcode Java - Imposta il testo del codice usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Crea barcode con Aspose - Imposta le dimensioni X & Y in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ru/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код Java – Создание штрих‑кода Australia Post в Java
 
 ## Введение
@@ -194,11 +190,3 @@ generator.save(dataDir + "australiaPostBarcode.png");
 - [Как генерировать штрих‑код Java – Полное руководство по конфигурации](/barcode/java/barcode-configuration/)
 - [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

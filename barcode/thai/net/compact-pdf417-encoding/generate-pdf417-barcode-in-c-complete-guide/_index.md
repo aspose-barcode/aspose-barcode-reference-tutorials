@@ -33,10 +33,6 @@ title: วิธีสร้างภาพบาร์โค้ด PDF417 ใ�
 url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ด PDF417 ด้วย C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด PDF417** ในแอปพลิเคชัน .NET คุณมาถูกที่แล้ว ไม่ว่าจะเป็นการพิมพ์แท็กบอร์ดดิ้งพาส, การเข้ารหัสข้อมูลสินค้าคงคลัง, หรือการสร้างระบบตั๋วมือถือ PDF417 ให้ความจุสูงและเป็นบาร์โค้ดสองมิติ คู่มือนี้จะแสดงวิธีสร้างภาพด้วย Aspose.BarCode และวิธีตั้งค่าคอลัมน์เพื่อให้บาร์โค้ดมีขนาดกะทัดรัดที่สุด
@@ -219,11 +215,6 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 **Tested with:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -233,11 +224,3 @@ dotnet add package Aspose.BarCode
 - [สร้างบาร์โค้ด Pdf417 ด้วย Aspose คู่มือฉบับสมบูรณ์](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [วิธีสร้างภาพบาร์โค้ด Pdf417 ใน C ด้วย Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [สร้างบาร์โค้ด Pdf417 ใน C ขั้นตอนโดยละเอียด](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

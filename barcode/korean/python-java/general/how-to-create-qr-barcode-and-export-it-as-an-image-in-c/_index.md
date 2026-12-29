@@ -33,10 +33,6 @@ title: C#에서 QR 바코드를 생성하고 이미지를 내보내는 방법
 url: /ko/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 QR 바코드를 생성하고 이미지로 내보내는 방법
 
 마케팅 캠페인, 재고 시스템 또는 인증 흐름을 위해 **QR 바코드 생성**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. QR 코드 이미지를 생성하고, UTF‑8 문자를 위한 ECI를 활성화하며, 결과를 PNG 파일로 내보내는 과정을 **Aspose.BarCode** 라이브러리의 **BarcodeGenerator** 클래스를 사용해 단계별로 안내합니다.
@@ -209,8 +205,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Python에서 Aspose.Barcode을 사용해 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.BarCode 라이브러리를 사용한 Java QR 코드 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
 - [C#에서 PDF417 바코드 이미지 생성 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: كيفية إنشاء باركود من النص في C# باستخدام
 url: /ar/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود من نص في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **create barcode from text** في تطبيق .NET، فإن هذا الدليل يشرح لك العملية بالكامل. سترى مثالًا جاهزًا للتنفيذ **generates PDF417 barcode** ويجيب أيضًا على **how to generate PDF417 barcode** في تخطيط مضغوط.
@@ -192,8 +188,3 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 - [كيفية إنشاء باركود PDF417 في C# – مثال مضغوط](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [كيفية إنشاء باركود PDF417 في C# مع الوضع المضغوط](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [كيفية إنشاء باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Aspose Barcode Lizenzierungstutorial – Lizenz einrichten und in Python 
 url: /de/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Lizenzierungs‑Tutorial – Lizenz einrichten und verifizieren in Python
 
 Wenn Sie ein **Aspose Barcode Lizenzierungs‑Tutorial** benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie die Lizenz aus einer Datei und optional aus einem Stream laden. Eine korrekte Lizenzierung verhindert das Wasserzeichen „Trial version“ und aktiviert alle Barcode‑Funktionen.
@@ -193,8 +189,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Lizenz in Aspose.BarCode für Python setzt – Vollständige Anleitung](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Wie man die Version von Aspose.Barcode (Python) ausgibt](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Wie man ein QR‑Code‑Bild in Python mit Aspose.Barcode erzeugt – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ar/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة رموز DataMatrix
 
 إذا كنت بحاجة إلى **كيفية قراءة datamatrix** بكفاءة في بيئة .NET، فإن هذا الدليل يقدم لك شرحًا خطوة بخطوة لقراءة الرموز، وتكوين الإلحاق المنظم (structured append)، وإنشاء رموز DataMatrix باستخدام Aspose.BarCode for .NET. ستعرف لماذا تُعد المكتبة خيارًا مميزًا، وما الذي يجب إعداده مسبقًا، وأين يمكنك العثور على أكثر مقتطفات الشيفرة فائدة.
@@ -128,10 +124,3 @@ weight: 31
 - [كيفية إنشاء رموز DataMatrix باستخدام Aspose.BarCode for .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
 - [كيفية قراءة إلحاق DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [إنشاء رمز DataMatrix في وضع ASCII باستخدام Aspose.BarCode for .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

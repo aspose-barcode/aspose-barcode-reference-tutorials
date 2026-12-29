@@ -37,10 +37,6 @@ title: สร้างบาร์โค้ด stacked databars ใน C# – �
 url: /th/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด stacked databars ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างบาร์โค้ด stacked databars** ในโครงการ .NET นี้ คู่มือจะอธิบายขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธีกำหนดค่า X‑dimension, เปลี่ยนอัตราส่วน, และบันทึกผลลัพธ์เป็นไฟล์ PNG—ทั้งหมดด้วยไลบรารี Aspose.BarCode  
@@ -201,8 +197,3 @@ namespace StackedDataBarDemo
 - [สร้างบาร์โค้ด databar stacked ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [บาร์โค้ด databar stacked omnidirectional ใน C# – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [วิธีสร้างภาพ PNG ของ databar ด้วย C# และ Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

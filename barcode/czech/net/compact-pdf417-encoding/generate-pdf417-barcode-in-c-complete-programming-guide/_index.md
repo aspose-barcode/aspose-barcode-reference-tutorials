@@ -63,10 +63,6 @@ title: Generování čárového kódu PDF417 v C# – Kompletní programovací p
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování PDF417 čárového kódu v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit PDF417 čárový kód** v .NET aplikaci, ale nebyli jste si jisti, kde začít? Nejste v tom sami. Ať už stavíte tiskárnu palubních lístků, skladový skener, nebo jen experimentujete s 2‑D čárovými kódy, získat PDF417 do provozu je snadnější, než si myslíte.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /id/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Rasio Aspek Barcode Code 16K dengan Aspose.BarCode untuk .NET
 
 Membuat barcode secara programatik dapat terasa menakutkan, tetapi dengan **barcode generator tutorial c#** yang tepat Anda akan dapat menjalankannya dalam hitungan menit. Dalam panduan ini Anda akan belajar cara **create custom barcode .net** solusi yang menghasilkan barcode Code 16K dengan rasio‑aspek apa pun yang Anda butuhkan. Baik Anda membangun sistem inventaris desktop atau solusi pelabelan berbasis web, langkah‑langkah di bawah ini memberi Anda kontrol penuh atas hubungan lebar‑ke‑tinggi, memastikan pemindaian yang dapat diandalkan dan tampilan profesional.
@@ -184,8 +180,3 @@ Dalam panduan ini kami telah menunjukkan **barcode generator tutorial c#** prakt
 - [Cara Menyesuaikan Barcode – Pengkodean Code 16K dengan .NET](/barcode/net/code-16k-encoding/)
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

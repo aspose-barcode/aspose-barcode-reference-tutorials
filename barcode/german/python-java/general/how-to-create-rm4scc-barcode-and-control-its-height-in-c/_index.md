@@ -59,10 +59,6 @@ title: Wie man einen rm4scc-Barcode erstellt und seine Höhe in C# steuert
 url: /de/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen rm4scc‑Barcode erstellt und seine Höhe in C# steuert
 
 Wenn Sie einen **rm4scc‑Barcode** für ein Mailingsystem **erstellen** müssen, zeigt Ihnen diese Anleitung genau, wie Sie Post‑Barcodes generieren und eine präzise Balkenhöhe festlegen. Sie sehen sowohl den Standard‑ (automatisch‑größerten) Ansatz als auch die Technik mit fester Höhe, sodass Sie die Methode wählen können, die Ihren Design‑Anforderungen entspricht.
@@ -246,14 +242,8 @@ Experimentieren Sie gern mit verschiedenen `XDimension`‑Werten, Farben oder Hi
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man einen Post‑Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Wie man einen Planet‑Barcode‑PNG mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Wie man die Breite setzt und einen Planet‑Barcode in C# generiert](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

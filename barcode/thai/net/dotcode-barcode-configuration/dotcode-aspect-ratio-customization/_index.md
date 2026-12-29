@@ -47,10 +47,6 @@ url: /th/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด DotCode .NET – ปรับอัตราส่วนภาพ
 
 หากคุณต้องการ **สร้างบาร์โค้ด DotCode .NET** ที่เหมาะกับพื้นที่จำกัดหรือข้อกำหนดการจัดวางเฉพาะ Aspose.BarCode for .NET จะให้การควบคุมเต็มรูปแบบ ในบทแนะนำนี้เราจะอธิบายขั้นตอนทั้งหมดของการสร้างบาร์โค้ด DotCode และการปรับอัตราส่วนภาพเพื่อให้ได้รูปลักษณ์ตามที่คุณต้องการบนบรรจุภัณฑ์ ป้าย หรือหน้าจอมือถือ  
@@ -149,12 +145,3 @@ Aspose.BarCode มีชุดคุณสมบัติครบถ้วน�
 - [การกำหนดค่า DotCode Extended Code Text ด้วย Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [การกำหนดค่า DotCode Structured Append Mode ด้วย Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

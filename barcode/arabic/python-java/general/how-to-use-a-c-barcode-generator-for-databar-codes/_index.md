@@ -52,10 +52,6 @@ title: كيفية استخدام مولد الباركود C# لأكواد DataB
 url: /ar/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود C# لأكواد DataBar
 
 إذا كنت بحاجة إلى **c# barcode generator** يمكنه إنتاج رموز DataBar المكدسة Omni‑Directional، فإن هذا الدليل يقدم لك حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية إنشاء صور الباركود، التحكم في البُعد X، وتغيير نسبة العرض إلى الارتفاع دون مغادرة بيئة التطوير المتكاملة.
@@ -268,8 +264,3 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

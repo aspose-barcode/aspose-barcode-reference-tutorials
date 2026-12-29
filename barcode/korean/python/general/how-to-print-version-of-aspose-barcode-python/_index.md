@@ -46,10 +46,6 @@ title: Aspose.Barcode (Python) 버전을 출력하는 방법
 url: /ko/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode (Python)의 버전 출력 방법
 
 디버깅 중이거나 CI 파이프라인을 설정할 때 Aspose.Barcode 라이브러리의 **버전 출력 방법**을 궁금해 본 적 있나요? 사소한 단계이지만 이를 생략하면 서버의 라이브러리가 로컬 사본과 달라서 신비한 버그가 발생할 수 있습니다. 이 가이드에서는 **버전 가져오는 방법**을 살펴보고, 바코드 생성을 시작하기 전에 **버전 확인 방법** 호환성까지 다룹니다.
@@ -239,8 +235,3 @@ else:
 - [Aspose.BarCode를 사용하여 Java에서 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
 - [.NET용 Aspose.BarCode로 DataMatrix 바코드 읽는 방법](/barcode/english/net/datamatrix-barcode-reading/)
 - [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

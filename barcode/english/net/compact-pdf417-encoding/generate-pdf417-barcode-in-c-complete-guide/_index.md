@@ -35,10 +35,6 @@ title: How to create PDF417 barcode image in C# – complete guide
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode image in C# – complete guide
 
 If you need to **create PDF417 barcode image** in a .NET application, you’ve come to the right place. Whether you’re printing boarding‑pass tags, encoding inventory data, or building a mobile‑ticketing system, PDF417 delivers high‑capacity, two‑dimensional barcodes. This guide shows you how to generate the image with Aspose.BarCode and how to set columns so the barcode stays as compact as possible.
@@ -225,11 +221,6 @@ A: BMP, JPEG, GIF, TIFF, and SVG are all supported via the `BarCodeImageFormat` 
 **Tested with:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -239,11 +230,3 @@ dotnet add package Aspose.BarCode
 - [Create Pdf417 Barcode With Aspose Complete Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Create Pdf417 Barcode In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

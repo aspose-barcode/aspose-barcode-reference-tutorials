@@ -45,10 +45,6 @@ title: วิธีปรับขนาดบาร์โค้ดโดยใ�
 url: /th/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับขนาดบาร์โค้ดโดยใช้ตัวอย่างตัวสร้างบาร์โค้ดใน C#
 
 หากคุณต้องการ **ปรับขนาดบาร์โค้ด** ภาพในโครงการ .NET คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เห็น **ตัวอย่างตัวสร้างบาร์โค้ด C#** ที่เปลี่ยนความสูงของบาร์จาก 30 px เป็น 60 px และบันทึกแต่ละเวอร์ชันเป็นไฟล์ PNG
@@ -244,8 +240,3 @@ foreach (int h in heights)
 - [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งค่าความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [วิธีปรับขนาดบาร์โค้ดใน C# ด้วย Aspose.BarCode – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

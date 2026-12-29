@@ -34,10 +34,6 @@ title: How to generate postal barcode in C# with custom dimensions
 url: /python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate postal barcode in C# with custom dimensions
 
 If you need to generate postal barcode in C#, this guide shows you the complete workflow. You will see how to control bar height, adjust the barcode X dimension, and select the appropriate barcode image format.
@@ -227,17 +223,10 @@ You now know how to generate postal barcode in C# and fully control the bar heig
 
 Next, explore advanced features such as adding human‑readable text, applying color palettes, or embedding the barcode in PDF documents. Those topics involve the same **barcode generator C#** concepts you have just mastered, so you can extend this foundation with confidence.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

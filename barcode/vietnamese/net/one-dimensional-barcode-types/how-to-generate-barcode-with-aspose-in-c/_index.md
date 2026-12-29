@@ -53,10 +53,6 @@ title: Cách tạo mã vạch với Aspose trong C#
 url: /vi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với Aspose trong C#
 
 Việc tạo mã vạch trong C# rất đơn giản khi bạn sử dụng thư viện Aspose.BarCode. Hướng dẫn này sẽ chỉ cho bạn cách **tạo mã vạch với Aspose** từng bước, bao gồm định dạng MacroPdf417, các cài đặt hiển thị chung, và cách lưu kết quả dưới dạng ảnh PNG.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn chi tiết](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cách tạo ảnh mã vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

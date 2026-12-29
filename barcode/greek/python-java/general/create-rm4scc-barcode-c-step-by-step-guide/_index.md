@@ -34,10 +34,6 @@ title: Δημιουργία κωδικού RM4SCC C# – οδηγός βήμα�
 url: /el/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμωτού κώδικα RM4SCC C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε γρήγορα **να δημιουργήσετε γραμμωτό κώδικα RM4SCC C#**, αυτός ο οδηγός σας παρουσιάζει ένα πλήρες, εκτελέσιμο παράδειγμα. Θα δείτε επίσης ένα **παράδειγμα δημιουργού γραμμωτού κώδικα C#** που δείχνει **πώς να δημιουργήσετε γραμμωτό κώδικα Planet** στο ίδιο έργο.  
@@ -215,8 +211,3 @@ dotnet run
 - [Δημιουργός γραμμωτού κώδικα C# – δημιουργία γραμμωτού κώδικα Planet και παράδειγμα RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Δημιουργία γραμμωτού κώδικα RM4SCC C# και ορισμός ύψους γραμμωτού κώδικα](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [Δημιουργία γραμμωτού κώδικα Planet σε C# – πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

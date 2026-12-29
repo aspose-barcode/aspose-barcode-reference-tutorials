@@ -71,10 +71,6 @@ url: /zh-hant/java/barcode-rendering-techniques/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 產生 QR code（Java）及其他條碼
 
 在本指南中，您將學習如何 **產生 QR code（Java）** 以及使用 Aspose.BarCode 的許多其他條碼圖像，這是一個支援超過 50 種編碼規格的純 Java 函式庫。無論您需要直接在畫布上繪製、儲存 PNG/JPEG 檔案、從 Java 直接列印，或是從 servlet 串流影像，本教學皆涵蓋所有主要的渲染技術，並說明為何此函式庫是庫存、票務與發票專案的首選。
@@ -184,11 +180,3 @@ A: 此函式庫支援 Java 8 至 Java 17。
 - [Aspose Barcode Java：建立條碼圖形物件](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)
 - [如何使用 Aspose 在 Java 中建立條碼影像 – 加上邊框](/barcode/java/image-manipulation/adding-borders-barcode-image/)
 - [產生條碼 Java —— 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

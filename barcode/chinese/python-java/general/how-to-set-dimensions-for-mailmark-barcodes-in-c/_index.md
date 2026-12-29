@@ -33,10 +33,6 @@ title: 如何在 C# 中设置 Mailmark 条码的尺寸
 url: /zh/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中设置 Mailmark 条形码的尺寸
 
 如果您需要在 C# 中**设置尺寸**Mailmark 条形码，本指南将展示具体步骤。您将看到如何配置 X‑dimension（模块宽度）和条码高度，然后将条形码保存为 PNG 图像，无需额外工具。
@@ -176,8 +172,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [如何为 ITF-14 条形码自定义边框](/barcode/english/net/itf-14-barcode-customization/)
 - [如何使用 Aspose.BarCode for .NET 配置 Patch Code 条形码](/barcode/english/net/patch-code-configuration/)
 - [使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码的逐步指南](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

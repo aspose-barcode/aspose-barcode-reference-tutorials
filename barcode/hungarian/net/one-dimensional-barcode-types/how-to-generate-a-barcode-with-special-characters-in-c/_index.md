@@ -54,10 +54,6 @@ title: Hogyan generáljunk vonalkódot speciális karakterekkel C#-ban
 url: /hu/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot speciális karakterekkel C#-ban
 
 Ha C#-ban speciális karaktereket tartalmazó vonalkódot kell generálnia, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Akár ékezetes betűket, például **Å**-t, vagy szimbólumokat, például **©**-t szeretne kódolni, az alábbi lépések segítségével létrehozhat egy MacroPdf417 vonalkódot, amely pontosan úgy őrzi meg minden karaktert, ahogy beírta.
@@ -229,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

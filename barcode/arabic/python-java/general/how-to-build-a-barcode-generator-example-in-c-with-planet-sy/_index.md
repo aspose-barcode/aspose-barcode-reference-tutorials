@@ -32,10 +32,6 @@ title: كيفية بناء مثال مولد باركود بلغة C# باستخ
 url: /ar/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود في C# – إنشاء باركود Planet وإنشاء صورة باركود
 
 إذا كنت تحتاج إلى **مثال مولد باركود** بلغة C#، يوضح لك هذا الدليل بالضبط كيفية إنشاء باركود Planet وإنشاء صورة باركود c# في بضع أسطر من الشيفرة فقط. سترى حلاً كاملاً جاهزًا للتنفيذ يمكنك إدراجه في أي مشروع .NET.
@@ -211,8 +207,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

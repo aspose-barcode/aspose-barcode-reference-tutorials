@@ -35,10 +35,6 @@ title: Generar código de barras C# – guía completa paso a paso
 url: /es/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras c# – guía completa paso a paso
 
 Si necesita **generate barcode c#** en una aplicación .NET, esta guía lo lleva a través de todo el proceso. Verá cómo generar un código de barras, manejar caracteres especiales y crear una implementación de código de barras PDF417 en C# que funciona listo para usar.
@@ -294,10 +290,3 @@ A: Sí. Use la propiedad `BarcodeGenerator.Image` para cargar una imagen de logo
 - [Crear código de barras Pdf417 con Aspose Barcode Guía paso a paso](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Cómo generar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/net/datamatrix-barcode-configuration/)
 - [Generar código de barras PNG con Aspose.BarCode para .NET: Barras unidimensionales rellenas](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

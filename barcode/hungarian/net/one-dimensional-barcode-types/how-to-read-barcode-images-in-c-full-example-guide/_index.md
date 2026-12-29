@@ -60,10 +60,6 @@ title: Hogyan olvassunk be vonalkód képeket C#-ban – teljes példavezető
 url: /hu/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk le vonalkód képeket C#-ban – teljes példavezető
 
 Ha **hogyan olvassuk le a vonalkód** adatokat egy képről egy .NET alkalmazásban, ez az útmutató egy azonnal futtatható megoldást nyújt. Megtekinthet egy teljes **c# barcode reader example**-t, amely a Macro‑PDF417 szimbólumokkal működik, és **több vonalkódot olvasni** egyetlen képből.
@@ -261,8 +257,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód olvasása képről C# – teljes útmutató Macro PDF417‑vel](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [PDF417 olvasása C#‑ban – teljes vonalkód olvasó példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Aspose.BarCode を使用して C# で郵便バーコードを生成する
 url: /ja/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode で郵便バーコードを生成する方法
 
 メールアプリケーション向けに **郵便バーコードを生成** する必要がある場合、このガイドでは Aspose.BarCode ライブラリを使用してバーコードを生成する方法を正確に示します。Planet バーコード（高さは自動計算）と、明示的なバー高さを持つ RM4SCC バーコードの両方を作成する完全な実行可能サンプルが確認できます。
@@ -202,8 +198,3 @@ class Program
 - [Aspose.BarCode を使用した補足スペースカスタマイズでバーコード画像を生成する方法](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Aspose.BarCode でバーコードを生成 – Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

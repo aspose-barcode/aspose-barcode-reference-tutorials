@@ -69,10 +69,6 @@ url: /it/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurare il codice a barre con segmenti in Java
 
 Nel mondo digitale odierno, in rapida evoluzione, **come generare barcode segmentato java** in modo efficiente è una domanda comune per gli sviluppatori Java. Aspose.BarCode per Java rende questo compito semplice, consentendo di creare codici a barre sofisticati con dati segmentati in poche righe di codice. Questo tutorial ti guida attraverso l'intero processo—dalla configurazione dell'ambiente al salvataggio dell'immagine finale—così puoi aggiungere con fiducia la funzionalità di codice a barre a qualsiasi applicazione Java.
@@ -189,15 +185,8 @@ A: Sì, esplora le funzionalità di Aspose.BarCode accedendo alla [versione di p
 **Testato con:** Aspose.BarCode Java 24.11 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come generare barcode Java – Guida completa alla configurazione](/barcode/java/barcode-configuration/)
 - [Genera barcode Java: Salva su stream con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [libreria barcode java – Aggiungi barcode a PDF usando Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

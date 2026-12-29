@@ -64,10 +64,6 @@ title: Hogyan menthetünk vonalkód képeket a Barcode Generator C#‑vel – l�
 url: /hu/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató
 
 Ha **hogyan mentse el a vonalkód** fájlokat egy .NET alkalmazásból, ez az útmutató megmutatja a pontos kódot, amelyet másolás‑beillesztéssel használhat. Akár levelezési rendszert, kiskereskedelmi pénztárat vagy logisztikai műszerfalat épít, láthatja, hogyan generáljon planetary és RM4SCC postai vonalkódokat, és tárolja őket PNG fájlokként a lemezen.
@@ -266,8 +262,3 @@ Boldog kódolást, és legyenek a vonalkódjai mindig első próbálásra olvash
 * [Hogyan generáljon DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 * [Hogyan generáljon Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 * [Hogyan generáljon és állítson be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

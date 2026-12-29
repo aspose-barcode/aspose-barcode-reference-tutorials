@@ -28,10 +28,6 @@ title: 郵便バーコード画像を作成 – バーコードの高さを簡�
 url: /ja/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 郵便バーコード画像の作成 – バーコードの高さを簡単に変更する
 
 郵便バーコード画像を **作成** したいが、バーの高さをどう制御すればよいか分からないことはありませんか？ あなたは一人ではありません。Planet や RM4SCC バーコードを扱う際に多くの開発者が同じ壁にぶつかります。良いニュースは、プロパティを数個変更するだけで高さを調整でき、難解なドキュメントを掘り下げる必要がないことです。
@@ -214,8 +210,3 @@ class Program
 - [バーコード カスタム高さの作成 – 1次元バーコード](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーンの作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーンの作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

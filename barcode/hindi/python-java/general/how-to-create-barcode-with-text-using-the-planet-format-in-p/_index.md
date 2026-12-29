@@ -35,10 +35,6 @@ title: Python में Planet फ़ॉर्मेट का उपयोग �
 url: /hi/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Planet फ़ॉर्मेट का उपयोग करके टेक्स्ट के साथ बारकोड कैसे बनाएं
 
 यदि आपको **टेक्स्ट के साथ बारकोड** बनाना है किसी मेलिंग सिस्टम के लिए, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाएगा जो आपको करना है। आप एक संक्षिप्त, एंड‑टू‑एंड उदाहरण देखेंगे जो Planet बारकोड जेनरेट करता है, रिज़ॉल्यूशन को समायोजित करता है, और परिणाम को PNG इमेज के रूप में सहेजता है।
@@ -236,8 +232,3 @@ if __name__ == "__main__":
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

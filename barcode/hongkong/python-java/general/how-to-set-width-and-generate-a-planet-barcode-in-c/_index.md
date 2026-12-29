@@ -30,10 +30,6 @@ title: 如何設定寬度並在 C# 中產生 Planet 條碼
 url: /zh-hant/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定寬度並在 C# 中產生 Planet 條碼
 
 如果您需要 **設定寬度** 以產生 Planet 條碼，本指南將展示完整流程。您還會看到 **如何製作空白** 條、**如何填充條**，以及使用 Aspose.BarCode for .NET **產生 Planet 條碼** 的確切步驟。
@@ -180,8 +176,3 @@ Both barcodes generated successfully.
 - [在 C# 中建立 Planet 條碼影像 – 如何產生郵件條碼](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [如何在 Java 中建立帶空白條的 Code128 條碼](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [如何在 Java 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

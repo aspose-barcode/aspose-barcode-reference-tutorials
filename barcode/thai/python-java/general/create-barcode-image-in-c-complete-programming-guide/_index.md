@@ -63,10 +63,6 @@ title: สร้างภาพบาร์โค้ดใน C# – คู่�
 url: /th/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **วิธีสร้างบาร์โค้ด** ด้วยไลบรารี Aspose.BarCode คุณจะได้เห็นวิธีควบคุม **ความสูงของบาร์โค้ดเป็นพิกเซล**, การบันทึกภาพ, และการสร้าง **บาร์โค้ดหลายรายการ** โดยไม่ต้องทำซ้ำโค้ด
@@ -294,8 +290,3 @@ class Program
 - [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดแบบมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

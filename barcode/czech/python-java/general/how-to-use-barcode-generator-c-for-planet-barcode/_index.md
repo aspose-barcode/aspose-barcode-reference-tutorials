@@ -33,10 +33,6 @@ title: Jak použít generátor čárových kódů C# pro Planet kód
 url: /cs/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít barcode generator C# pro Planet čárový kód
 
 Pokud potřebujete **barcode generator C#**, který dokáže vytvořit Planet čárový kód, tento průvodce vám poskytne kompletní řešení. Naučíte se **jak generovat data čárového kódu**, přizpůsobit vzhled a **exportovat obrázek čárového kódu** jako PNG soubor pomocí několika řádků kódu.
@@ -187,8 +183,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Barcode generator C# – generovat obrázek čárového kódu](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Vytvořit Planet čárový kód v C# – Jak generovat poštovní čárový kód](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Příklad Barcode Generator v C# – Nastavit sloupce, řádky a exportovat obrázek](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

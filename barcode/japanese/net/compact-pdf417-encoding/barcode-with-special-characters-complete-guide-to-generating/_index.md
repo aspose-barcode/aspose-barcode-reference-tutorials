@@ -62,10 +62,6 @@ title: 特殊文字を含むバーコード – Aspose を使用した PDF417 �
 url: /ja/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 特殊文字を含むバーコード – Aspose を使用した PDF417 の生成完全ガイド
 
 アクセントや記号、さらには著作権マークなど、**特殊文字を含むバーコード**を作成したことがありますか？ あなた一人ではありません。開発者の多くが “Å”、 “é”、 “©” といった文字がデータに含まれると壁にぶつかりますが、標準的なサンプルではそれらの扱い方がほとんど示されていません。このチュートリアルでは、問題を解決するだけでなく、Aspose.BarCode ライブラリを使用して **PDF417 を生成する方法** を実演する具体的な例を順を追って説明します。
@@ -245,8 +241,3 @@ namespace BarcodeSpecialCharsDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

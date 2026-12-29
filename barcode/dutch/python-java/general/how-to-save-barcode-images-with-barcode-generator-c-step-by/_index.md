@@ -63,10 +63,6 @@ title: Hoe barcode‑afbeeldingen op te slaan met Barcode Generator C# – staps
 url: /nl/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑afbeeldingen op te slaan met Barcode Generator C# – stapsgewijze handleiding
 
 Als je **hoe barcode op te slaan** bestanden vanuit een .NET‑applicatie nodig hebt, laat deze gids je de exacte code zien die je kunt kopiëren‑plakken. Of je nu een mailsysteem, een kassa‑applicatie of een logistiek dashboard bouwt, je ziet hoe je planet‑ en RM4SCC‑postbarcodes genereert en opslaat als PNG‑bestanden op schijf.
@@ -267,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Создание штрих‑кода PDF417 в C# – пошагово�
 url: /ru/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих‑код PDF417 в C# – пошаговое руководство
 
 Если вам нужно **создать штрих‑код PDF417** в приложении .NET, это руководство покажет, как именно сгенерировать штрих‑код PDF417 и как сохранить изображение штрих‑кода в файл PNG. Вы получите компактное изображение, которое отлично подходит для мобильного сканирования, систем билетов или этикеточных принтеров.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

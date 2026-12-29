@@ -53,10 +53,6 @@ title: Πώς να εκτυπώσετε την έκδοση της βιβλιο�
 url: /el/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτυπώσετε την έκδοση της βιβλιοθήκης σε Python χρησιμοποιώντας το Aspose.Barcode
 
 Αν χρειάζεστε να **print library version python** για το πακέτο Aspose.Barcode, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα σύντομο script που όχι μόνο εκτυπώνει το όνομα του προϊόντος αλλά επίσης σας επιτρέπει να **get major minor version** αριθμούς και **extract product version** πληροφορίες σε μία κλήση.
@@ -232,8 +228,3 @@ python show_version.py
 - [Πώς να ορίσετε άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Δημιουργία Code128 Barcode με Aspose.Barcode Python – Πλήρης Οδηγός](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

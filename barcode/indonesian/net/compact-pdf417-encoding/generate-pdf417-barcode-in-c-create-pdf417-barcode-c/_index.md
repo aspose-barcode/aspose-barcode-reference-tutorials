@@ -73,10 +73,6 @@ title: Hasilkan Kode Barcode PDF417 di C# – Buat Kode Barcode PDF417 C#
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Barcode PDF417 di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menghasilkan barcode PDF417** dalam aplikasi C# tanpa harus mencari‑cari di forum yang tak berujung? Anda bukan satu‑satunya. Baik Anda sedang membangun sistem tiket, kartu identitas yang aman, atau hanya membutuhkan cara cepat untuk menyematkan data dalam format yang dapat dicetak, menguasai format PDF417 dapat menghemat Anda berjam‑jam percobaan‑dan‑kesalahan.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Setelah disimpan, Anda dapat membuka PNG dengan penampil gambar apa pun. Untuk memeriksa kembali bahwa barcode mengkodekan data yang dimaksud, gunakan `BarCodeReader` milik Aspose:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -218,8 +212,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Pustaka barcode java – Menambahkan barcode ke PDF menggunakan Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

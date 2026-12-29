@@ -54,10 +54,6 @@ title: Cách tạo ảnh mã vạch bằng MacroPdf417 trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch với MacroPdf417 trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng **Aspose.BarCode for .NET**. Chúng tôi sẽ hướng dẫn tạo một **mã vạch MacroPdf417**, cấu hình siêu dữ liệu của nó, và lưu kết quả dưới dạng tệp PNG.
@@ -182,8 +178,6 @@ Kích thước tệp ảnh sẽ khoảng 30‑40 KB, tùy thuộc vào `XDimen
 1. **Kiểm tra trực quan** – Mã vạch nên hiển thị một loạt các cột xếp chồng với vùng yên tĩnh (lề trắng) xung quanh.  
 2. **Kiểm tra giải mã** – Sử dụng ứng dụng quét mã vạch hoặc lớp `BarCodeReader` của Aspose.BarCode để đọc lại hình ảnh và xác nhận rằng tất cả các trường siêu dữ liệu đã được nhúng đúng.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -191,8 +185,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo hình ảnh mã vạch PDF417 với Aspose.BarCode trong C# – hướng dẫn chi tiết](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Cách tạo mã vạch với văn bản tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Cách đọc mã vạch từ ảnh bằng C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

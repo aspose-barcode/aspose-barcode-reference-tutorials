@@ -43,10 +43,6 @@ title: C#에서 데이터를 사용하여 바코드 만들기 – 단계별 가�
 url: /ko/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 데이터가 포함된 바코드 생성 – 완전 프로그래밍 워크스루
 
 .NET 앱에서 **데이터가 포함된 바코드 생성**이 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 재고에 태그를 붙이든, 티켓을 인쇄하든, 모바일 스캔에 정보를 삽입하든, 바코드 생성 기술은 모든 C# 개발자에게 유용한 스킬입니다.
@@ -218,8 +214,3 @@ namespace BarcodeDemo
 - [바코드 생성 방법 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

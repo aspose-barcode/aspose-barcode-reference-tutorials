@@ -32,10 +32,6 @@ title: Postai vonalkód képek létrehozása és a vonalkód magasságának beá
 url: /hu/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód képek létrehozása és a vonalkód magasságának beállítása C#-ban
 
 Ha **postai vonalkód képeket** kell létrehoznod levelezési alkalmazásokhoz, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtekintheted a **barcode generator example C#**, amely mind a Planet, mind az RM4SCC vonalkódokat generálja, és megtanulod, hogyan **változtatható a vonalkód magassága** a kódból kilépés nélkül.
@@ -264,8 +260,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

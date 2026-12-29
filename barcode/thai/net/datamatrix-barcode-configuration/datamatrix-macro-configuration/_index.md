@@ -74,10 +74,6 @@ url: /th/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด DataMatrix ด้วยอักขระแมโครใน .NET
 
 ## บทนำ
@@ -204,11 +200,3 @@ A: หากคุณมีคำถามหรือจำเป็นต้�
 - [สร้างบาร์โค้ด aspose .net - การกำหนดค่า DataMatrix Code Text](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [วิธีสร้าง DataMatrix Barcodes (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [การกำหนดค่า DataMatrix Structured Append ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

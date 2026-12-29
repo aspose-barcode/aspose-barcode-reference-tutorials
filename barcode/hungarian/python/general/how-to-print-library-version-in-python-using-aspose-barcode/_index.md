@@ -53,10 +53,6 @@ title: Hogyan nyomtassuk ki a könyvtár verzióját Pythonban az Aspose.Barcode
 url: /hu/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyomtassuk ki a könyvtár verzióját Pythonban az Aspose.Barcode használatával
 
 Ha szükséged van a **könyvtár verziójának kiírása Pythonban** az Aspose.Barcode csomaghoz, ez az útmutató pontosan megmutatja, hogyan. Egy rövid szkriptet láthatsz, amely nem csak a termék nevét írja ki, hanem lehetővé teszi a **kapni a fő és alverziót** számok és a **kivonni a termék verzióját** információk egyetlen hívásban történő lekérését.
@@ -234,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan állíts be licencet az Aspose.BarCode számára Pythonban – Teljes útmutató](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Code128 vonalkód generálása Aspose.Barcode Pythonnal – Teljes útmutató](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

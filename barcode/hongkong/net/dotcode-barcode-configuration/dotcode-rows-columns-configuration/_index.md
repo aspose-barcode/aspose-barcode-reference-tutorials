@@ -72,10 +72,6 @@ url: /zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configurati
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 DotCode 條碼的列與欄，使用 Aspose.BarCode
 
 ## 簡介
@@ -182,12 +178,6 @@ DotCode 條碼圖像是 DotCode 二維符號的點陣圖表示，將資料儲存
 **Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -226,11 +216,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [使用 Aspose.BarCode 建立 DotCode 條碼 .NET（自動模式）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [如何使用 Aspose.BarCode for .NET 建立 DotCode 擴充編碼文字](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [使用 Aspose 建立 DotCode 條碼 .NET – 結構化附加模式](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

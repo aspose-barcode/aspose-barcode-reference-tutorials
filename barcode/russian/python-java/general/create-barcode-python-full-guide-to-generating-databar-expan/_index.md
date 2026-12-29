@@ -62,10 +62,6 @@ title: Создание штрихкода на Python – Полное рук�
 url: /ru/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрихкода Python – Полное руководство по генерации Databar Expanded Stacked
 
 Когда‑то вам нужно было **create barcode python**, но вы не знали, какую библиотеку выбрать или как работает API? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые пытаются внедрить машинно‑читаемые символы в свои приложения.  
@@ -281,17 +277,10 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 
 Теперь у вас есть надёжная база для **create barcode python**
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают близкие темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

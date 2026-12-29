@@ -59,10 +59,6 @@ title: Skapa streckkod PNG i C# med en PDF417‑generator
 url: /sv/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkod png i C# med en PDF417‑generator
 
 Om du behöver **skapa streckkod png** filer från C#‑kod, visar den här handledningen exakt hur du genererar en PDF417‑streckkod och sparar den som en PNG‑bild. Oavsett om du bygger ett biljettsystem, en lageretikett‑skrivare eller en mobil skanningsapp, får du ett färdigt exempel som producerar en ren streckkod‑PNG.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar PDF417‑streckkod i C# och sparar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Hur man genererar PDF417‑streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hur man skapar micro‑pdf417‑streckkod i C# och sparar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

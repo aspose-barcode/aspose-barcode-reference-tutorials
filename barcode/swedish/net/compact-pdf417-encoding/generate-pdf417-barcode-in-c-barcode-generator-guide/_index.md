@@ -32,10 +32,6 @@ title: Generera PDF417‑streckkod i C# – guide för streckkodsgenerator
 url: /sv/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera PDF417‑streckkod i C# – guide för streckkodsgenerator
 
 Om du behöver **generera PDF417‑streckkod** i en .NET‑applikation visar den här guiden exakt hur. Med Aspose.BarCode‑biblioteket kan du koda binär data, växla PDF417‑kodaren till binärt läge och skapa en högupplöst PNG‑bild med bara några rader C#.
@@ -95,8 +91,6 @@ Binärt läge låter dig lagra vilken byte‑sekvens som helst—användbart fö
 
 ## Steg 4: Initiera streckkodsgeneratorn och konfigurera PDF417 för binärt läge
 
-
-
 ## Vad du bör lära dig härnäst
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -104,8 +98,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man genererar PDF417‑streckkoder – kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /vi/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch datamatrix aspose với Aspose.BarCode
 
 Trong phần mềm chuỗi cung ứng hiện đại, bạn thường cần **tạo mã vạch datamatrix aspose** một cách nhanh chóng và đáng tin cậy. Hướng dẫn này sẽ chỉ cho bạn cách tạo ký hiệu DataMatrix ECC 000‑140 bằng Aspose.BarCode cho .NET, một thư viện xử lý việc mã hoá, sửa lỗi và hiển thị hình ảnh. Khi hoàn thành, bạn sẽ có một đoạn mã C# sẵn sàng sử dụng có thể chèn vào bất kỳ dự án quản lý tồn kho .NET nào.
@@ -166,11 +162,3 @@ A: Chắc chắn. Sử dụng `generator.Parameters.Barcode.Color` và `generato
 - [Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Thành thạo mã hoá DataMatrix ở chế độ ASCII với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Cách đọc mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

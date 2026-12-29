@@ -32,10 +32,6 @@ title: Δημιουργία εικόνας barcode σε C# με παράδειγ
 url: /el/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode C# με παράδειγμα δημιουργού barcode
 
 Αν χρειάζεστε **create barcode image C#** για σήμανση προϊόντων, παρακολούθηση αποθεμάτων ή κινητή σάρωση, αυτός ο οδηγός παρουσιάζει μια πλήρη λύση. Θα δείτε ένα **barcode generator example C#** που ρυθμίζει το πλάτος του μοντέλου, το ύψος των γραμμών και αποθηκεύει αρχεία PNG με λίγες μόνο γραμμές κώδικα.
@@ -195,8 +191,3 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 - [Παράδειγμα Δημιουργού Barcode σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Παράδειγμα Δημιουργού Barcode – Δημιουργία Εικόνας DataBar σε C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

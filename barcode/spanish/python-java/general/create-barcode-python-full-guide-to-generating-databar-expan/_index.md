@@ -62,10 +62,6 @@ title: Crear código de barras en Python – Guía completa para generar Databar
 url: /es/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear códigos de barras con Python – Guía completa para generar Databar Expanded Stacked
 
 ¿Alguna vez necesitaste **create barcode python** pero no estabas seguro de qué biblioteca elegir o cómo funciona la API? No estás solo—muchos desarrolladores se topan con ese obstáculo cuando intentan incrustar símbolos legibles por máquina en sus aplicaciones.  
@@ -277,7 +273,6 @@ Cada uno de estos temas naturalmente incorpora nuestras palabras clave secundari
 
 Ahora tienes una base sólida para **create barcode python**
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -285,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar código de barras java: Crear una imagen de código de barras exacta](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Cómo crear código de barras code128 en Java y establecer la altura de la barra](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

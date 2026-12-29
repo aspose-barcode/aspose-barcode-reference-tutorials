@@ -33,10 +33,6 @@ title: Hur man skapar en mikro‑PDF417‑streckkod och konverterar den till PNG
 url: /sv/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar micro PDF417 streckkod och konverterar den till PNG i C#
 
 Om du behöver **create micro PDF417 barcode** i en .NET-applikation visar den här handledningen exakt hur. Du får se ett komplett, körbart exempel som genererar både en standard Micro PDF417 streckkod och en GS1‑kompatibel version, och sedan **convert barcode to PNG** för efterföljande användning såsom utskrift eller webbvisning.
@@ -188,8 +184,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar micro pdf417 streckkod i C# och sparar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Skapa streckkod PNG i C# – fullständig guide till GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Generera Micro PDF417 streckkod i C# – Komplett guide](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

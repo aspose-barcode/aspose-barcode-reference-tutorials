@@ -58,10 +58,6 @@ title: Hur man skapar poststreckkodsbilder i C# med Aspose.BarCode
 url: /sv/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar poststreckkodsbilder i C# med Aspose.BarCode
 
 Om du behöver **skapa poststreckkoder** i ett .NET‑projekt visar den här guiden en komplett, färdig‑att‑köra lösning. Du får se hur du genererar Planet‑ och RM4SCC‑streckkoder, växlar mellan fyllda och tomma staplar och sparar resultaten som PNG‑filer – allt med några få rader C#‑kod.
@@ -248,8 +244,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Generera poststreckkod i C# – Komplett guide med planet‑streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

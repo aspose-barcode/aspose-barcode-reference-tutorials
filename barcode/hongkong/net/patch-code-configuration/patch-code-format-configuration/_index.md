@@ -8,10 +8,6 @@ url: /zh-hant/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 建立 Patch Code 條碼
 
 在本教學中，您將學習 **如何使用 Aspose.BarCode for .NET 產生 Patch Code 條碼**。Patch Code 是一種二維符號，可協助在大型檔案庫中組織與檢索文件。完成本指南後，您只需幾行程式碼，即可在任何 .NET 應用程式中加入 Patch Code 條碼。
@@ -137,10 +133,3 @@ Aspose.BarCode for .NET 是一套功能強大的函式庫，讓 .NET 開發者�
 **最後更新：** 2026-03-02  
 **測試版本：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

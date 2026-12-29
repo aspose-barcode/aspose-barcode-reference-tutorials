@@ -47,10 +47,6 @@ url: /es/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras DotCode .NET – Personalizar la relación de aspecto
 
 Si necesita **create DotCode barcode .NET** soluciones que se ajusten a espacios reducidos o requisitos de diseño específicos, Aspose.BarCode para .NET le brinda control total. En este tutorial recorreremos todo el proceso de generar un código de barras DotCode y ajustar su relación de aspecto para que se vea exactamente como desea en empaques, etiquetas o pantallas móviles.  
@@ -149,12 +145,3 @@ Aspose.BarCode ofrece un conjunto completo de funciones para la generación de D
 - [Configuración de texto de código extendido DotCode con Aspose.BarCode para .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Configuración del modo de anexado estructurado DotCode con Aspose.BarCode para .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ title: Hoe de Printversie van Aspose.Barcode (Python)
 url: /nl/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de versie van Aspose.Barcode (Python) af te drukken
 
 Heb je je ooit afgevraagd **hoe je de versie** van de Aspose.Barcode‑bibliotheek kunt afdrukken terwijl je debugt of een CI‑pipeline opzet? Het is een kleine stap, maar het overslaan ervan kan leiden tot mysterieuze bugs wanneer de bibliotheek op de server verschilt van je lokale kopie. In deze gids lopen we **hoe je versie‑informatie** kunt verkrijgen, en behandelen we zelfs **hoe je versie** kunt controleren op compatibiliteit voordat je begint met het genereren van barcodes.
@@ -246,17 +242,10 @@ Klaar voor de volgende stap? Probeer het script uit te breiden zodat het automat
 
 Happy coding, en moge je barcode‑scans altijd spot‑on zijn!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

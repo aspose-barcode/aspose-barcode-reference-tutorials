@@ -16,10 +16,6 @@ url: /de/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR-Code in Java erstellen – Symbolik und Format
 
 ## Einführung
@@ -117,10 +113,3 @@ A: Absolut – die Bibliothek kann jede Seite eines PDFs durchlaufen und Barcode
 **Zuletzt aktualisiert:** 2026-04-29  
 **Getestet mit:** Aspose.BarCode for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Python बारकोड लाइब्रेरी का उपयो
 url: /hi/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python barcode लाइब्रेरी का उपयोग करके प्रोडक्ट नाम प्रदर्शित करना – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **display product name** को barcode लाइब्रेरी से दिखाने की ज़रूरत पड़ी, लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई इन्वेंटरी‑मैनेजमेंट प्रोजेक्ट्स में डेवलपर्स सबसे पहले पूछते हैं *how to get version* विवरण ताकि उन्हें लॉग किया जा सके या UI में दिखाया जा सके। यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि कैसे **display product name**, **print version number**, और **show release date** को केवल कुछ लाइनों के Python कोड से प्राप्त और प्रदर्शित किया जाए।
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java में बारकोड जनरेट करना – पूर्ण कॉन्फ़िगरेशन गाइड](/barcode/english/java/barcode-configuration/)
 - [Java में Aspose.BarCode का उपयोग करके बारकोड में कैप्शन जोड़ना](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [Java में Aspose.BarCode के साथ बारकोड इमेज जनरेट करना](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

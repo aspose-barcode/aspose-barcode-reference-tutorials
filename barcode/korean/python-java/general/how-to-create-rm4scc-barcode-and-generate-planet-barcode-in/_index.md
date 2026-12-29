@@ -33,10 +33,6 @@ title: C#에서 RM4SCC 바코드를 만들고 플래닛 바코드를 생성하�
 url: /ko/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 RM4SCC 바코드 생성 및 플래닛 바코드 생성 방법
 
 우편용 **RM4SCC 바코드**를 생성해야 하는 경우, 이 가이드는 정확한 단계를 보여줍니다. 또한 자동 높이와 고정 높이 모두를 사용하여 **플래닛 바코드**를 생성하는 방법을 배울 수 있으므로 동일한 코드가 모든 우편 심볼로지에 적용됩니다.
@@ -219,8 +215,3 @@ class Program
 - [C#에서 RM4SCC 바코드 생성 – 높이 설정 전체 가이드](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [바코드 생성기 C# – 플래닛 바코드 및 RM4SCC 예제 생성](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 전체 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

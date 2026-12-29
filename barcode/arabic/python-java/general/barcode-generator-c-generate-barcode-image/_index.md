@@ -31,10 +31,6 @@ title: مولد الباركود C# – إنشاء صورة الباركود
 url: /ar/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مولد الباركود C# – إنشاء صورة باركود
 
 إذا كنت بحاجة إلى مولد باركود C# يمكنه إنشاء صورة باركود لنوع DataBar Expanded Stacked، فإن هذا الدليل سيرشدك خلال العملية بالكامل. ستتعلم كيفية ضبط إعدادات الأعمدة والصفوف، حفظ النتيجة كملف PNG، وتكييف الشيفرة للرموز الأخرى.
@@ -213,8 +209,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

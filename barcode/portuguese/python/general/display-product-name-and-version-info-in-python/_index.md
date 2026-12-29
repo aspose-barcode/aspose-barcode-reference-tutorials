@@ -34,10 +34,6 @@ title: Exibir nome do produto e informações de versão em Python
 url: /pt/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir nome do produto e informações de versão em Python
 
 Se você precisa **exibir o nome do produto** de uma biblioteca, este guia mostra exatamente como fazer. Você também aprenderá a **imprimir a data de lançamento**, **como obter a versão** e **exibir a versão menor** usando código Python conciso.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [exibir nome do produto usando a biblioteca Python barcode – guia passo a passo](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Como imprimir a versão do Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Como gerar código de barras com Aspose.BarCode em Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

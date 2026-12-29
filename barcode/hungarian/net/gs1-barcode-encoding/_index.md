@@ -7,12 +7,7 @@ weight: 23
 url: /hu/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 vonalkód kódolás
-
 
 ## Bevezetés
 mai rohanó üzleti és kereskedelmi világban a hatékony és pontos vonalkód-kódolás iránti igény minden eddiginél fontosabb. A GS1 vonalkódok a termékek azonosításának és nyomon követhetőségének szabványai, létrehozásuk elsajátítása értékes készség. Ha szeretne elmélyülni a GS1 vonalkódok világában, akkor jó helyen jár.
@@ -74,10 +69,3 @@ Ismerje meg, hogyan generálhat GS1 vonalkódot ASP.NET alkalmazásban az Aspose
 
 ### [Hogyan hozzunk létre vonalkód képet C#-ban a GS1 MicroPDF417 használatával](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Ismerje meg, hogyan generálhat vonalkód képet C#-ban a GS1 MicroPDF417 formátummal az Aspose.BarCode segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

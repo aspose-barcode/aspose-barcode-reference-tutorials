@@ -37,10 +37,6 @@ title: Hogyan hozhatunk létre vonalkód képet PDF417 használatával az Aspose
 url: /hu/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk vonalkód képet PDF417 használatával az Aspose.BarCode segítségével C#-ban
 
 Ha **vonalkód képet létrehozni** kell egy termékcímkéhez, jegyhez vagy készletkezelő rendszerhez, ez az útmutató bemutatja a pontos lépéseket. Létrehozzuk a PDF417 vonalkódot, beállítjuk az oszlopszámot, és engedélyezzük a csonkítást, hogy a kép kompakt maradjon. A végére egy kész‑használatra alkalmas PNG fájlt kapunk, amelyet bárhol beágyazhat.
@@ -210,8 +206,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan készítsünk PDF417 vonalkód képet C#-ban – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Hogyan készítsünk PDF417 vonalkód képet C#-ban Macro PDF417 opciókkal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

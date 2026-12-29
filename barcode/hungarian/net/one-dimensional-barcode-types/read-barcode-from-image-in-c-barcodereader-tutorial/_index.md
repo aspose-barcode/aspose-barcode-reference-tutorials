@@ -35,10 +35,6 @@ title: Vonalkód olvasása képből C#-ban – BarCodeReader oktató
 url: /hu/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvasd be a vonalkódot képről C#‑ban – BarCodeReader bemutató
 
 Ha **vonalkódot szeretnél beolvasni képről** egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan teheted ezt a `BarCodeReader` osztállyal. Emellett láthatod, hogyan **olvashatsz több vonalkódot C#‑ban**, hogyan dekódolhatsz egy PDF417 szimbólumot, és megkapod a teljes **C# BarCodeReader példát**, amelyet beilleszthetsz a projektedbe.
@@ -249,8 +245,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-reading/)
 - [DataMatrix vonalkód beolvasása C# – DataMatrix mód generálása (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Vonalkód beolvasása képről – A vonalkód régió kinyerésének elsajátítása Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

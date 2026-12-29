@@ -14,10 +14,6 @@ url: /fr/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code-barres PDF417 multilingue Java
 
 ## Introduction
@@ -86,10 +82,3 @@ Le tutoriel vous accompagne à chaque étape, décomposant les processus de coda
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

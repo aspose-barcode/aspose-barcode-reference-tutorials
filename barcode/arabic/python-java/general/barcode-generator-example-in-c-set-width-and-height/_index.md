@@ -33,10 +33,6 @@ title: مثال على مولد الباركود في C# – تعيين العر
 url: /ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود بلغة C# – ضبط العرض والارتفاع
 
 إذا كنت بحاجة إلى **مثال مولد باركود** بلغة C#، يوضح لك هذا الدليل كيفية ضبط عرض البعد X، وكيفية تغيير ارتفاع الخط، وكيفية إنشاء ملف صورة للباركود. سترى برنامجًا كاملاً قابلاً للتنفيذ ينتج ملفي PNG بارتفاعات مختلفة.
@@ -217,8 +213,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

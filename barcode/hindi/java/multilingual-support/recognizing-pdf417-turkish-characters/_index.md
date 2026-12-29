@@ -15,10 +15,6 @@ url: /hi/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड को तुर्की अक्षरों के साथ जावा में कैसे पढ़ें
 
 ## परिचय
@@ -121,10 +117,3 @@ Aspose.BarCode for Java के साथ, **PDF417** बारकोड को �
 **अंतिम अपडेट:** 2026-04-23  
 **परीक्षण किया गया:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

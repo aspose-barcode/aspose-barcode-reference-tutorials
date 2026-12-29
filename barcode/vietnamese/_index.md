@@ -54,10 +54,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch codabar với Aspose.Barcode – generator & reader API
 
 Trong hướng dẫn toàn diện này, bạn sẽ học cách **create codabar barcode** hình ảnh bằng Aspose.Barcode cho .NET và Java. Cho dù bạn đang xây dựng một thiết bị điểm bán hàng, một hệ thống quản lý thư viện, hoặc một giải pháp theo dõi logistics, bài hướng dẫn sẽ dẫn bạn qua trình tạo, trình đọc, và các tùy chọn tùy chỉnh quan trọng mà bạn cần để cung cấp quy trình làm việc mã vạch đáng tin cậy.
@@ -91,9 +87,8 @@ Aspose.Barcode cung cấp **cross‑platform support** (chạy trên .NET và Ja
 > **Pro tip:** Khi bạn cần **configure pdf417 barcode** các tham số (ví dụ, mức sửa lỗi hoặc số hàng/cột), lớp `BarcodeGenerator` tương tự cung cấp các thuộc tính riêng dưới `Pdf417EncodeMode`.
 
 ## Hướng dẫn Aspose.Barcode cho .NET
-{{% alert color="primary" %}}
-Khởi đầu hành trình lập trình để làm chủ Aspose.Barcode, API tạo và đọc tối ưu, với các hướng dẫn toàn diện của chúng tôi. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, hướng dẫn sẽ dẫn bạn qua quá trình cài đặt, giải thích chi tiết việc tạo mã vạch, và giúp bạn tùy chỉnh mã vạch một cách dễ dàng. Học các kỹ thuật tối ưu hoá để nâng cao hiệu suất, đảm bảo ứng dụng của bạn chạy mượt mà. Nâng cao kỹ năng lập trình ngay hôm nay và khai thác toàn bộ tiềm năng của Aspose.Barcode, biến việc tạo và quét mã vạch thành một nghệ thuật được làm chủ trong thời gian ngắn.
-{{% /alert %}}
+> [!NOTE]
+> Khởi đầu hành trình lập trình để làm chủ Aspose.Barcode, API tạo và đọc tối ưu, với các hướng dẫn toàn diện của chúng tôi. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, hướng dẫn sẽ dẫn bạn qua quá trình cài đặt, giải thích chi tiết việc tạo mã vạch, và giúp bạn tùy chỉnh mã vạch một cách dễ dàng. Học các kỹ thuật tối ưu hoá để nâng cao hiệu suất, đảm bảo ứng dụng của bạn chạy mượt mà. Nâng cao kỹ năng lập trình ngay hôm nay và khai thác toàn bộ tiềm năng của Aspose.Barcode, biến việc tạo và quét mã vạch thành một nghệ thuật được làm chủ trong thời gian ngắn.
 
 Đây là một số tài nguyên hữu ích:
 
@@ -112,9 +107,8 @@ Khởi đầu hành trình lập trình để làm chủ Aspose.Barcode, API t�
 - [Cấu hình DotCode Barcode](./net/dotcode-barcode-configuration/)
 
 ## Hướng dẫn Aspose.Barcode cho Java
-{{% alert color="primary" %}}
-Khám phá thế giới Java năng động với các Hướng dẫn & Ví dụ Toàn diện của Aspose.BarCode cho Java. Dù bạn là nhà phát triển dày dặn kinh nghiệm muốn nâng cao kỹ năng hay người mới muốn khám phá tích hợp mã vạch, loạt hướng dẫn này cung cấp một hướng dẫn toàn diện. Từ những kiến thức cơ bản [Cơ bản về Barcode](./java/barcode-basics/) đến các chủ đề nâng cao như [Cài đặt nâng cao và tối ưu hoá](./java/advanced-settings-and-optimization/), mỗi hướng dẫn được thiết kế để trang bị cho bạn kiến thức cần thiết cho việc tích hợp liền mạch, tùy chỉnh và nhận dạng mã vạch trong các ứng dụng Java. Nâng cao hành trình lập trình của bạn và khai thác tiềm năng rộng lớn của Aspose.BarCode, làm chủ nghệ thuật thao tác mã vạch với hướng dẫn từng bước và các ví dụ thực tế.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá thế giới Java năng động với các Hướng dẫn & Ví dụ Toàn diện của Aspose.BarCode cho Java. Dù bạn là nhà phát triển dày dặn kinh nghiệm muốn nâng cao kỹ năng hay người mới muốn khám phá tích hợp mã vạch, loạt hướng dẫn này cung cấp một hướng dẫn toàn diện. Từ những kiến thức cơ bản [Cơ bản về Barcode](./java/barcode-basics/) đến các chủ đề nâng cao như [Cài đặt nâng cao và tối ưu hoá](./java/advanced-settings-and-optimization/), mỗi hướng dẫn được thiết kế để trang bị cho bạn kiến thức cần thiết cho việc tích hợp liền mạch, tùy chỉnh và nhận dạng mã vạch trong các ứng dụng Java. Nâng cao hành trình lập trình của bạn và khai thác tiềm năng rộng lớn của Aspose.BarCode, làm chủ nghệ thuật thao tác mã vạch với hướng dẫn từng bước và các ví dụ thực tế.
 
 Đây là một số tài nguyên hữu ích:
 
@@ -157,10 +151,3 @@ A: Forgetting to include the required start/stop symbols (A, B, C, or D) will ca
 **Cập nhật lần cuối:** 2026-09-18  
 **Kiểm tra với:** Aspose.Barcode 24.11 for .NET & Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

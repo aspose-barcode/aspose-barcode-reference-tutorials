@@ -65,10 +65,6 @@ title: C# में BarcodeGenerator का उपयोग करके PDF417 
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे जेनरेट करें BarcodeGenerator के साथ
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जेनरेट** करना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा जो करने की जरूरत है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो X‑Dimension सेट करता है, कॉलम की संख्या चुनता है, और परिणाम को PNG इमेज के रूप में सेव करता है।
@@ -276,8 +272,3 @@ namespace Pdf417Demo
 - [PDF417 बारकोड को PNG के रूप में C# में जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 - [C# में PDF417 बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# में कस्टम डाइमेंशन के साथ PDF417 बारकोड कैसे जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

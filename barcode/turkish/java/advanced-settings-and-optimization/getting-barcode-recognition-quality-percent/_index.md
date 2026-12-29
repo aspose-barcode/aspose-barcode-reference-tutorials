@@ -50,10 +50,6 @@ url: /tr/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode Java kullanarak barkod kalite yüzdesini al
 
 ## Giriş
@@ -166,16 +162,11 @@ C5: Evet, resmi belgelerde kapsamlı kod örnekleri [burada](https://reference.a
 **Test Edilen Versiyon:** Aspose.Barcode Java 24.11  
 **Yazar:** Aspose  
 
-
-
 ## İlgili öğreticiler
 
 - [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java'da Aspose.BarCode ile Barkod Yönelimini Algıla](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Aspose.BarCode kullanarak Java'da 1D barkodları nasıl okursunuz](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-
 
 ```java
 import com.aspose.barcode.barcoderecognition.BarCodeReader;
@@ -202,10 +193,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

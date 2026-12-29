@@ -36,10 +36,6 @@ title: Jak wygenerować kod kreskowy, ustawić własny rozmiar i zapisać obraz 
 url: /pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować zestaw kodów kreskowych o niestandardowym rozmiarze i zapisać obraz w C#
 
 Jeśli potrzebujesz **jak wygenerować kod kreskowy** w aplikacji .NET, ten tutorial pokaże Ci pełne rozwiązanie. Zobaczysz, jak dostosować **niestandardowy rozmiar kodu kreskowego** oraz **zapisać obraz kodu kreskowego** przy użyciu kilku linii kodu C#.
@@ -201,8 +197,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generować kod PDF417 przy użyciu Aspose – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak generować kod Aztec z niestandardowymi proporcjami przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

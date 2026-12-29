@@ -60,10 +60,6 @@ url: /hu/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java vonalkód olvasó könyvtár: Vonalkód orientációjának felismerése az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -180,11 +176,3 @@ A5: Tekintse meg az [Aspose.BarCode dokumentációt](https://reference.aspose.co
 - [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Vonalkód olvasása Java-ban: Magas teljesítményű vonalkód olvasó a gyorsabb képfeldolgozáshoz](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Hogyan olvassunk 1D vonalkódokat Java-ban az Aspose.BarCode használatával](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

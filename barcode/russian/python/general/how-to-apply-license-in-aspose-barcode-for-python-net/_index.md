@@ -53,10 +53,6 @@ title: Как применить лицензию в Aspose.BarCode для Pytho
 url: /ru/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить лицензию в Aspose.BarCode для Python.NET
 
 Когда‑то задавались вопросом **как применить лицензию** к библиотеке Aspose.BarCode, пиша код на Python.NET? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при первой попытке разблокировать полный набор функций. Хорошая новость: всё довольно просто, как только вы узнаете точные шаги.
@@ -250,8 +246,3 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 - [Как считывать DataMatrix штрих‑коды с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

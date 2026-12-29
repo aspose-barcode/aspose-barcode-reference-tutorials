@@ -34,10 +34,6 @@ title: Python में बारकोड PNG बनाएं – पूर्�
 url: /hi/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में barcode PNG बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **barcode PNG बनाना** पड़ा है लेकिन आप नहीं जानते थे कि कौनसी लाइब्रेरी या सेटिंग्स उपयोग करें? आप अकेले नहीं हैं। कई इन्वेंटरी या चेकआउट सिस्टम में पहला कदम कच्चे डेटा को एक स्पष्ट PNG इमेज में बदलना होता है जिसे स्कैनर पसंद करते हैं।  
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [कोड128 barcode Java कैसे बनाएं और बार की ऊँचाई सेट करें](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [barcode java कैसे जेनरेट करें: एक सटीक barcode इमेज बनाएं](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Create Barcode PNG – DataMatrix आस्पेक्ट रेशियो – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

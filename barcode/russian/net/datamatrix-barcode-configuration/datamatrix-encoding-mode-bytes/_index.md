@@ -63,10 +63,6 @@ url: /ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода DataMatrix в режиме Bytes с Aspose.BarCode для .NET
 
 В этом руководстве вы узнаете, как **создать штрих‑код DataMatrix** с использованием режима кодирования Bytes, а затем **прочитать штрих‑код DataMatrix** с помощью Aspose.BarCode для .NET. Независимо от того, разрабатываете ли вы систему управления складом или мобильное приложение для билетов, пошаговое руководство ниже покажет, как настроить параметры генератора штрих‑кода, создать изображение высокого качества и снова его декодировать — всё это в нескольких строках C#.
@@ -205,11 +201,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, strBl
 - [Мастер кодирования DataMatrix в ASCII с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Чтение штрих‑кода DataMatrix C# – Генерация режима DataMatrix (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Как создать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

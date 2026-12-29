@@ -50,10 +50,6 @@ title: Wie man einen Micro-PDF417-Barcode in C# erstellt
 url: /de/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Micro PDF417 Barcode in C# erstellt  
 
 Wenn Sie schnell einen **Micro PDF417 Barcode** erstellen müssen, zeigt Ihnen diese Anleitung eine vollständige, sofort einsatzbereite Lösung. Sie sehen, wie man den Barcode‑Generator instanziiert, die X‑Dimension konfiguriert, die Anzahl der Spalten auswählt und schließlich das Ergebnis als PNG‑Bild speichert – alles mit der Aspose.BarCode‑Bibliothek für .NET.
@@ -185,8 +181,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode PNG in C# erstellen – vollständige Anleitung zu GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Wie man einen Macro PDF417 Barcode in C# mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [PDF417 Barcode in C# mit Aspose.BarCode erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

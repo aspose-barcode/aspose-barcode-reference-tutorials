@@ -33,10 +33,6 @@ title: How to create RM4SCC barcode and generate planet barcode in C#
 url: /python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create RM4SCC barcode and generate planet barcode in C#
 
 If you need to **create RM4SCC barcode** for postal applications, this guide shows you the exact steps. You’ll also learn how to **generate planet barcode** with both automatic and fixed heights, so the same code works for any postal symbology.
@@ -212,17 +208,10 @@ Open any file to verify that the bars are crisp, the module width is 4 px, and
 
 By following this guide, you now know how to **create RM4SCC barcode** and **generate planet barcode** with full control over bar height. Feel free to adapt the code for batch processing or integrate it into a larger mailing system. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

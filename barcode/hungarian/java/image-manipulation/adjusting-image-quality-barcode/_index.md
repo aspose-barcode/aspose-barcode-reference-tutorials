@@ -37,10 +37,6 @@ url: /hu/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a vonalkód képminőségét Java-ban az Aspose.BarCode segítségével
 
 ## Gyors válaszok
@@ -149,11 +145,3 @@ A: Használja a `bb.getParameters().getImage().setBackgroundColor(Color.getWhite
 - [Vonalkód generálása Java – Kép felbontásának beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Nagy teljesítményű vonalkód olvasó: Gyorsabb képfeldolgozás a vonalkód felismeréshez Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Hogyan generáljunk vonalkódot Java-ban: Pontos vonalkód kép létrehozása](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

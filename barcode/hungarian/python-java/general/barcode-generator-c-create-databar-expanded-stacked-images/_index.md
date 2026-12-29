@@ -35,10 +35,6 @@ title: Vonalkód-generátor C# – DataBar Expanded Stacked képek létrehozása
 url: /hu/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# – Teljes útmutató a DataBar Expanded Stacked-hez
 
 Valaha is elgondolkodtál, hogyan használhatod a **barcode generator c#**-t, hogy másodpercek alatt éles, beolvasható képeket állítson elő? Lehet, hogy egy üres projektre bámultál, nem tudtad, hol legyenek az oszlopok vagy sorok, vagy hogyan lehet *generate barcode image* fájlokat létrehozni fejfájás nélkül. Nos, jó helyen vagy. Ebben az útmutatóban egy kis konzolos alkalmazást hozunk létre, elindítunk egy DataBar Expanded Stacked vonalkódot, finomhangoljuk a elrendezését, és PNG-ként mentjük az eredményt – mindezt a **barcode generator c#** könyvtárral.
@@ -246,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vonalkód kép létrehozása c# – Codablock F sorok és oszlopok beállítása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

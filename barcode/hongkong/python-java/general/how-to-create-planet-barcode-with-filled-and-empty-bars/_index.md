@@ -52,10 +52,6 @@ title: 如何創建帶有實心與空心條的行星條碼
 url: /zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 planet barcode（填滿條與空白條）
 
 如果你需要在 C# 中**建立 planet barcode**影像，本指南會明確說明如何產生填滿條與空白條兩種版本。你將會看到如何設定條寬（X‑dimension）、切換 `FilledBars` 屬性，並以 PNG 檔案儲存結果——全部使用 Aspose.Barcode 函式庫。
@@ -233,8 +229,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

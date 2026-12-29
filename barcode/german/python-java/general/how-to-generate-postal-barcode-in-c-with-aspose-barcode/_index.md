@@ -47,10 +47,6 @@ title: Wie man einen Post‑Barcode in C# mit Aspose.BarCode generiert
 url: /de/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So generieren Sie Post‑Barcode in C# mit Aspose.BarCode
 
 Wenn Sie **Post‑Barcode** für Versand‑Anwendungen erzeugen müssen, zeigt Ihnen diese Anleitung genau, wie Sie Barcodes mit der Aspose.BarCode‑Bibliothek generieren. Sie sehen ein komplettes, ausführbares Beispiel, das sowohl einen Planet‑Barcode (Höhe automatisch berechnet) als auch einen RM4SCC‑Barcode mit expliziter Balkenhöhe erstellt.
@@ -198,17 +194,10 @@ Mögliche nächste Schritte:
 
 Experimentieren Sie gern mit anderen Symbologien (z. B. `EncodeTypes.Postnet`) und teilen Sie Ihre Ergebnisse mit der Community. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

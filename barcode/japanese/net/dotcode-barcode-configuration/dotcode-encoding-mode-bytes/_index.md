@@ -77,10 +77,6 @@ url: /ja/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で DotCode（バイト）を使用して Aspose バーコードを生成する
 
 ## はじめに
@@ -216,12 +212,6 @@ A: コントローラのアクション内でジェネレータをインスタ�
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 ```
@@ -231,11 +221,3 @@ gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode を使用した .NET の DotCode バーコード作成（自動モード）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET を使用したバイトモードの DataMatrix バーコード生成](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成方法 – ステップバイステップガイド](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

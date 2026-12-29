@@ -29,10 +29,6 @@ title: 如何在 C# 中解碼 PDF417 – 條碼閱讀器範例
 url: /zh-hant/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中解碼 PDF417 – 條碼閱讀器範例
 
 如果您需要在 .NET 應用程式中 **how to decode PDF417**，本教學提供完整、可直接執行的解決方案。您將看到如何使用 Aspose.BarCode 函式庫在 C# 中讀取條碼影像、取得擴充的 PDF417 宏資訊，並顯示所有相關欄位。
@@ -247,8 +243,3 @@ MacroPdf417Terminator: False
 - [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [在 C# 中讀取 PDF417 條碼 – 條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

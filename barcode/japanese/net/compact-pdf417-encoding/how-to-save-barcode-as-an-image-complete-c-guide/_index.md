@@ -33,10 +33,6 @@ title: バーコードを画像として保存する方法 – 完全な C# ガ�
 url: /ja/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードの保存方法 – 完全な C# ガイド
 
 If you need to **バーコードの保存方法** in a .NET application, this tutorial shows you the exact steps. You’ll generate a MicroPDF417 barcode, tweak its dimensions, choose the column count, and finally write the image to disk as a PNG file. By the end of the guide you’ll understand why each setting matters and how to produce a production‑ready barcode image in just a few lines of C#.
@@ -219,7 +215,6 @@ A: X‑dimension と列設定を確認し、十分なコントラストを確保
 
 ---
 
-
 **Last Updated:** 2026-10-09  
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose
@@ -229,11 +224,3 @@ A: X‑dimension と列設定を確認し、十分なコントラストを確保
 - [C でバーコード PNG を作成するステップバイステップガイド](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [C で Micropdf417 バーコード画像を生成する方法ガイド](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [C ガイドでバーコードサイズを調整し Pdf417 バーコードを生成する方法](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

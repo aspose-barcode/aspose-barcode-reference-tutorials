@@ -81,10 +81,6 @@ url: /zh/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中启用高性能模式快速读取条形码
 
 在现代 Java 应用程序中，当您需要快速且可靠地读取条形码时，尤其是在高吞吐量扫描站或处理大批量图像时，请 **启用高性能模式**。Aspose.BarCode for Java 提供了 **高性能条形码阅读器**，让您可以切换到优化的配置，微调质量设置，并保持识别准确度达到最高水平。本指南将逐步带您完成具体操作，解释速度提升的重要性，并展示如何排除常见的检测问题。
@@ -214,10 +210,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [从图像读取条形码 – 使用 Aspose.BarCode 掌握 Java 条形码区域提取](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 获取条形码识别质量（百分比）](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [生成条形码 Java – 使用 Aspose.BarCode 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /ja/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java バーコード画像の生成
 
 ## はじめに
@@ -145,10 +141,3 @@ Congratulations! You have successfully learned **how to generate barcode java** 
 **最終更新日:** 2026-05-04  
 **テスト環境:** Aspose.BarCode for Java 24.10  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /tr/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 kupon ek alanı yapılandırması
 
 Bu öğreticide Aspose.BarCode for .NET kullanarak **GS1 Kupon Ek Alanı** için barkod özel alanı **oluşturacaksınız**. Ek alanı ayarlamak, düşük çözünürlüklü tarayıcılarda barkod okunabilirliğini **artırmak** veya perakendeci tarafından belirlenen marjlara uymak gerektiğinde önemlidir. Bu kılavuzun sonunda ek alanının neden önemli olduğunu, programlı olarak nasıl ayarlanacağını ve farklı piksel değerleriyle nasıl görüntü oluşturulacağını anlayacaksınız.
@@ -198,11 +194,3 @@ Yukarıdaki adımları izleyerek **GS1 Kupon Ek Alanı** için **barkod özel al
 
 - [Aspose.BarCode Databar barkodu .NET API kullanarak oluşturma – Satır ve Sütun Yapılandırması](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

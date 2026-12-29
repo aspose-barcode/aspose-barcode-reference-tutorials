@@ -78,10 +78,6 @@ title: barcodegenerator‑voorbeeld – stapsgewijze handleiding voor aangepaste
 url: /nl/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode generator voorbeeld – stapsgewijze gids voor aangepaste pixelgroottes
 
 Als je een **barcode generator voorbeeld** nodig hebt dat je elke pixel kunt laten controleren, laat deze gids precies zien hoe je dat doet. Je leert de modulebreedte in te stellen, een vaste balkhoogte te definiëren en zowel Planet- als RM4SCC-barcodes te genereren met voorspelbare afmetingen.
@@ -280,8 +276,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode genereren java: Maak een exacte barcode‑afbeelding](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Hoe barcode genereren in Java: Maak en stel de grootte in voor de volledige afbeelding](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Hoe een code128‑barcode maken in Java en de balkhoogte instellen](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

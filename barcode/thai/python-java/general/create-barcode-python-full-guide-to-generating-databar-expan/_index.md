@@ -58,10 +58,6 @@ title: สร้างบาร์โค้ดด้วย Python – คู่�
 url: /th/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Barcode ด้วย Python – คู่มือเต็มสำหรับการสร้าง Databar Expanded Stacked
 
 เคยต้อง **สร้าง barcode python** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนหรือ API ทำงานอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องฝังสัญลักษณ์ที่เครื่องอ่านได้เข้าในแอปของตน  
@@ -284,8 +280,3 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: วิธีสร้างภาพบาร์โค้ดใน C# –
 url: /th/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน C# – คู่มือ MicroPdf417
 
 เคยสงสัย **วิธีสร้างภาพบาร์โค้ด** ใน C# โดยไม่ต้องค้นหาเอกสารที่ไม่มีที่สิ้นสุดหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างระบบจองตั๋ว, แคตาล็อกสินค้า, หรือแค่ต้องการโค้ดสไตล์ QR อย่างรวดเร็ว การเชี่ยวชาญการสร้างบาร์โค้ดสามารถช่วยประหยัดเวลาและลดความยุ่งยากได้
@@ -246,8 +242,3 @@ generator.CodeText = "https://example.com";
 - [วิธีสร้างบาร์โค้ด Aztec พร้อมอัตราส่วนภาพแบบกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดหนึ่งมิติ](/barcode/english/net/one-dimensional-barcode-types/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

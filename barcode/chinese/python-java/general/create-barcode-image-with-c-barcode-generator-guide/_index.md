@@ -32,10 +32,6 @@ title: 使用 C# 条码生成器创建条码图像 – 指南
 url: /zh/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 条码生成器创建条码图像 – 指南
 
 如果您需要快速 **创建条码图像**，本指南将向您展示如何使用 C# 条码生成器实现。您将学习生成多个条码、修改宽高比，并将每个图像保存为 PNG 文件。
@@ -215,8 +211,3 @@ foreach (int ratio in ratios)
 - [创建条码 PNG – DataMatrix 宽高比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – 使用 Aspose.BarCode for .NET 自定义 Code 16K 条码宽高比](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 'Aspose tạo QR: tạo mã QR đa ngôn ngữ với ECI trong Python'
 url: /vi/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR: tạo mã QR đa ngôn ngữ với ECI trong Python
 
 Nếu bạn cần **aspose generate qr** hình ảnh chứa hơn một ngôn ngữ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chỉ trong vài dòng Python. Bạn sẽ học cách thêm các đoạn ECI (Extended Channel Identifier), kết hợp văn bản thường và đã mã hoá, và cuối cùng tạo một mã vạch QR từ chuỗi hiển thị cả ký tự tiếng Anh và tiếng Nga.
@@ -195,17 +191,10 @@ Tiếp theo, khám phá các tính năng khác của Aspose như màu tùy chỉ
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [use extcodetextbuilder aspose: Generate QR Codes with Mixed ECI Text](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

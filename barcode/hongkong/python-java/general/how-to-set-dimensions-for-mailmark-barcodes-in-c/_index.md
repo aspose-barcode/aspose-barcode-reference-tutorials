@@ -33,10 +33,6 @@ title: 如何在 C# 中設定 Mailmark 條碼的尺寸
 url: /zh-hant/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定 Mailmark 條碼的尺寸
 
 如果您需要在 C# 中 **設定尺寸** Mailmark 條碼，本指南會示範完整步驟。您將會看到如何設定 X‑dimension（模組寬度）與條碼高度，然後將條碼儲存為 PNG 圖片，無需額外工具。
@@ -169,7 +165,6 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 *下一步*：探索 **BarcodeGenerator** 在 QR Code 上的尺寸設定，或閱讀 Aspose.BarCode 文件中關於 **設定 DPI** 以進行高解析度列印的說明。若需將條碼嵌入 PDF，可結合 **Aspose.PDF** 函式庫，打造完整的端對端解決方案。
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步擴展您的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您熟悉更多 API 功能，並探索在專案中的其他實作方式。
@@ -177,8 +172,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: How to generate postal barcode in C# with Aspose.BarCode
 url: /python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate postal barcode in C# with Aspose.BarCode
 
 If you need to **generate postal barcode** for mailing applications, this guide shows you exactly how to generate barcode using the Aspose.BarCode library. You’ll see a complete, runnable example that creates both a Planet barcode (height calculated automatically) and an RM4SCC barcode with an explicit bar height.
@@ -196,17 +192,10 @@ Next steps you might explore:
 
 Feel free to experiment with different symbologies (e.g., `EncodeTypes.Postnet`) and share your results with the community. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

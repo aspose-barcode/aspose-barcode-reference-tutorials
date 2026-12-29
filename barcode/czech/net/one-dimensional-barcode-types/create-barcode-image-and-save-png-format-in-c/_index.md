@@ -35,10 +35,6 @@ title: Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C#
 url: /cs/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu a uložení ve formátu PNG v C#
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** v .NET aplikaci, tento průvodce vám ukáže, jak vygenerovat Macro PDF417 čárový kód a **uložit obrázek ve formátu PNG** pomocí Aspose.BarCode. Získáte kompletní, spustitelný příklad a vysvětlení každého nastavení, abyste mohli kód přizpůsobit svým požadavkům.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Jak vytvořit PDF417 obrázek čárového kódu v C# s možnostmi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Jak číst čárové kódy z obrázku pomocí C# s Aspose.BarCode – krok za krokem](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

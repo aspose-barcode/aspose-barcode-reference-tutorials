@@ -34,10 +34,6 @@ title: How to set barcode columns and rows with C# BarcodeGenerator
 url: /python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set barcode columns and rows with C# BarcodeGenerator
 
 If you need to set barcode columns in a C# application, this tutorial shows the exact steps required. You’ll see how to configure both columns and rows for a DataBar Expanded Stacked barcode, then save the result as a PNG image.
@@ -178,17 +174,10 @@ You now know how to set barcode columns and rows in C# using the **BarcodeGenera
 
 Next, explore related topics such as **customizing barcode colors**, **adding human‑readable text**, and **embedding barcodes into PDF documents**. All of these extensions build on the same configuration pattern demonstrated here, allowing you to create fully featured barcode solutions for any .NET application.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

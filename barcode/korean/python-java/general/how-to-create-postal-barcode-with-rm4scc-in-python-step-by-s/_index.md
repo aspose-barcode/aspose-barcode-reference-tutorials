@@ -33,10 +33,6 @@ title: Python으로 RM4SCC 우편 바코드 만드는 방법 – 단계별 가�
 url: /ko/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 RM4SCC를 사용하여 우편 바코드 생성하기 – 단계별 가이드
 
 메일링 시스템을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 Python에서 RM4SCC 바코드를 생성하는 방법을 정확히 보여줍니다. X 차원을 설정하고, 사용자 정의 바 높이를 지정하며, 결과를 PNG 이미지로 저장하는 과정을 모두 단일, 독립 실행형 스크립트로 확인할 수 있습니다.
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - [Python에서 Aspose.BarCode로 우편 바코드 생성하기](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Python에서 바코드 PNG 생성 – 완전 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [Python으로 플래닛 바코드 PNG 생성하기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

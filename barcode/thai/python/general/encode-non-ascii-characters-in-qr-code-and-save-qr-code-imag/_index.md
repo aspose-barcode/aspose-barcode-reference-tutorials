@@ -36,10 +36,6 @@ title: เข้ารหัสอักขระที่ไม่ใช่ ASC
 url: /th/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัสอักขระที่ไม่ใช่ ASCII ใน QR code และบันทึกภาพ QR code
 
 หากคุณต้องการ **encode non ASCII characters** ใน QR code คู่มือนี้จะแสดงให้คุณทราบอย่างละเอียดว่าต้องทำอย่างไรและจากนั้น **save QR code image** ลงดิสก์ ไม่ว่าคุณจะจัดการข้อมูลภาษารัสเซีย, จีน หรืออีโมจิ, ExtCodetextBuilder จะช่วยให้คุณผสานข้อความธรรมดาและส่วนที่เข้ารหัสด้วย ECI ได้โดยไม่ต้องจัดการไบต์ด้วยตนเอง
@@ -203,8 +199,3 @@ QR code saved to output/qr_extended.png
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [สร้างบาร์โค้ด Code128 ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [แสดงชื่อสินค้าโดยใช้ไลบรารีบาร์โค้ด Python – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

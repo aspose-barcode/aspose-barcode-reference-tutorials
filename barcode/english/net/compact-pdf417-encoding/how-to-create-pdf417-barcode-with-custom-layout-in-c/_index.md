@@ -44,10 +44,6 @@ title: Create a PDF417 barcode with custom layout in C# using Aspose.BarCode
 url: /net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode with custom layout in C#
 
 If you need to **create pdf417 barcode** for a ticketing system, inventory tag, or mobile‑app scan, this tutorial shows the complete process. You’ll see how to generate PDF417 quickly and how to customize PDF417 settings such as columns and rows, so the barcode fits your design constraints.
@@ -242,17 +238,10 @@ You now know how to **create pdf417 barcode** from start to finish, how to **gen
 
 Happy coding, and may your barcodes always scan on the first try!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate barcode and customize PDF417 barcode in C#](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [How to create PDF417 barcode and export PNG in C#](/barcode/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

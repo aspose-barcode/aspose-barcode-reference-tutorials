@@ -36,10 +36,6 @@ title: Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysok
 url: /pl/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość
 
 Jeśli potrzebujesz **przykładu generatora kodów kreskowych** w C#, ten przewodnik pokaże Ci, jak ustawić szerokość wymiaru X, jak zmienić wysokość pasków oraz jak wygenerować plik obrazu kodu kreskowego. Zobaczysz kompletny, działający program, który tworzy dwa pliki PNG o różnych wysokościach.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy – typy kodów jednowymiarowych](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak ustawić obramowanie dla dostosowywania kodu ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

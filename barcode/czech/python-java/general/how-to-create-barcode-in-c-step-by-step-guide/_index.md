@@ -37,10 +37,6 @@ title: Jak vytvořit čárový kód v C# – průvodce krok po kroku
 url: /cs/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód v C# – krok za krokem průvodce
 
 Pokud potřebujete **how to create barcode** v .NET aplikaci, tento tutoriál vám ukáže stručné, připravené řešení pro produkci. Naučíte se **generate barcode C#** kód, nakonfigurovat **custom barcode height** a **change barcode height** dynamicky, aniž byste opustili své IDE.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Jak změnit výšku čárového kódu v C# – kompletní průvodce](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Jak vytvořit PDF417 čárový kód v C# s generátorem čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

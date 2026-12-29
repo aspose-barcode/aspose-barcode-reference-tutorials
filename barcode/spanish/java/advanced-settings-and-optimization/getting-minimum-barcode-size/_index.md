@@ -79,10 +79,6 @@ url: /es/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar etiquetas de código de barras pequeñas en Java con Aspose.BarCode
 
 ## Introducción
@@ -213,10 +209,3 @@ En este **tutorial de generador de códigos de barras Java**, aprendiste cómo *
 - [Tamaño de código de barras personalizado Java - Configurar dimensiones exactas con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: Crear código de barras CODE_128 con unidad de tamaño](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generar código de barras Java – Establecer resolución de imagen con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

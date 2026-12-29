@@ -56,10 +56,6 @@ title: Hogyan olvassuk a PDF417-et C#-ban – Teljes vonalkódolvasó példa
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a PDF417-et C#‑ban – Teljes vonalkód olvasó példa
 
 Gondolkodtál már azon, **hogyan olvassuk a PDF417-et** egy .NET projektben anélkül, hogy végtelen dokumentációt böngésznél? Nem vagy egyedül. Akár jogosítványokat, beszállókártyákat vagy egyedi készletcímkéket szkennelsz, az adatok megbízható kinyerése valós igény.
@@ -275,8 +271,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

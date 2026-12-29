@@ -60,10 +60,6 @@ title: बारकोड पायथन बनाएं – डेटाबा
 url: /hi/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड पायथन बनाएं – डेटाबार विस्तारित स्टैक्ड जेनरेट करने के लिए पूर्ण गाइड
 
 क्या आपको कभी **create barcode python** बनाने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी चुनें या API कैसे काम करता है? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार अपने ऐप्स में मशीन‑रीडेबल सिम्बॉल एम्बेड करने की कोशिश करते समय यही समस्या आती है।  
@@ -279,7 +275,6 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 
 आपके पास अब **create barcode python** करने की एक ठोस नींव है
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -287,8 +282,3 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /hi/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड कैसे जेनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड जावा में बनाना
 
 ## परिचय
@@ -195,11 +191,3 @@ A: आप एक टेम्पररी लाइसेंस [here](https://p
 - [जावा में बारकोड जेनरेट कैसे करें – पूर्ण कॉन्फ़िगरेशन गाइड](/barcode/java/barcode-configuration/)
 - [Aspose.BarCode के साथ जावा में बारकोड इमेज कैसे जेनरेट करें](/barcode/java/barcode-rendering-techniques/)
 - [जावा में बारकोड जेनरेट करें – Aspose.BarCode के साथ इमेज रेज़ोल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

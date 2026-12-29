@@ -51,10 +51,6 @@ title: วิธีสร้างภาพบาร์โค้ดใน C# พ
 url: /th/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน C# พร้อมความสูงที่ปรับได้
 
 หากคุณต้องการสร้างภาพบาร์โค้ดใน C# สำหรับระบบจุดขายหรือระบบติดตามสินค้าคงคลัง คำแนะนำนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เห็นวิธีตั้งค่าพารามิเตอร์ของบาร์โค้ด การเปลี่ยนความสูงของบาร์โค้ด และการสร้างไฟล์ PNG ของบาร์โค้ดที่ตรงตามความต้องการด้านภาพ
@@ -218,8 +214,3 @@ class Program
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

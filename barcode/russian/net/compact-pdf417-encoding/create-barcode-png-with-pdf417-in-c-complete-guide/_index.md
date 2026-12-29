@@ -36,10 +36,6 @@ title: Создание PNG‑штрихкода PDF417 на C# – полно�
 url: /ru/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG штрихкода PDF417 на C# – полное руководство
 
 Если вам нужно **create barcode PNG** из кода C#, это руководство покажет, как это сделать. Мы пройдем процесс генерации штрихкода PDF417, изменения строк и настройки всех ключевых параметров перед сохранением результата в виде PNG‑изображения.
@@ -230,8 +226,3 @@ PNG остаётся лучшим выбором для без потерь ка
 - [Как создать штрихкод PDF417 и экспортировать PNG в C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Как генерировать штрихкоды PDF417 в C# с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Как создать PNG штрихкода с пользовательским соотношением сторон в C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

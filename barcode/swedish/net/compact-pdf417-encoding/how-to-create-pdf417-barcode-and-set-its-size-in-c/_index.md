@@ -34,10 +34,6 @@ title: Hur man skapar PDF417‑streckkod och anger dess storlek i C#
 url: /sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du PDF417-streckkod och ställer in dess storlek i C#
 
 Om du behöver **create PDF417 barcode** i C#, visar den här guiden hur du genererar streckkoden, styr dess dimensioner och sparar resultatet som en bildfil. Oavsett om du bygger ett biljettsystem, en logistiklapp eller ett säkert legitimationsbevis, låter behärskning av PDF417-formatet dig koda stora mängder data i en kompakt visuell form.
@@ -235,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man ställer in felnivå i PDF417-streckkod – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Skapa PDF417-streckkodmetadata i C# – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

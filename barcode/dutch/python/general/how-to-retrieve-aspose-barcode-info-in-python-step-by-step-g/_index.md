@@ -37,10 +37,6 @@ title: Hoe Aspose.Barcode‑informatie op te halen in Python – stapsgewijze ha
 url: /nl/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode‑informatie ophalen in Python – volledige gids
 
 Als je Aspose.Barcode‑informatie in Python wilt ophalen, laat dit artikel je precies zien hoe je dat doet. Aan het einde van de gids zie je de productnaam, assembly‑versie, bestandsversie, hoofd‑ en onderversie, en de releasedatum die naar de console worden geprint.
@@ -162,17 +158,10 @@ Je weet nu hoe je Aspose.Barcode‑informatie in Python kunt ophalen, alle relev
 
 Vervolgens kun je gerelateerde onderwerpen verkennen zoals **barcodes genereren met Aspose.Barcode**, **barcode‑afbeeldingen lezen**, en **symbologie‑opties aanpassen**. Al deze taken maken gebruik van dezelfde bibliotheek, dus de versie‑informatie die je nu hebt geleerd te extraheren helpt je implementaties stabiel te houden bij updates.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe de bibliotheekversie af te drukken in Python met Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Hoe informatie van een barcode‑bibliotheek weer te geven in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Hoe licentie in te stellen in Aspose.BarCode voor Python – volledige gids](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

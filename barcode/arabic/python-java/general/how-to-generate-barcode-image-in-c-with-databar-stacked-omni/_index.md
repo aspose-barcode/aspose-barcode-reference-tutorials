@@ -36,10 +36,6 @@ title: كيفية إنشاء صورة باركود في C# باستخدام Data
 url: /ar/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود في C# باستخدام DataBar Stacked Omni‑Directional
 
 إذا كنت بحاجة إلى **كيفية إنشاء صورة باركود** في تطبيق .NET، فإن هذا الدرس يوضح الخطوات الدقيقة. ستتعرف على كيفية إنشاء باركود DataBar Stacked Omni‑Directional، وضبط نسبة الأبعاد الخاصة به، وتصدير النتيجة كملفات PNG.
@@ -202,8 +198,3 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 - [دليل الباركود Databar الموسع المكدس – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية إنشاء صورة باركود باستخدام Aspose.BarCode في C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

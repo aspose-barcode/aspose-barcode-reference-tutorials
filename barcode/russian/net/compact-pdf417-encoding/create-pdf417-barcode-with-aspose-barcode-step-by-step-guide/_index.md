@@ -31,10 +31,6 @@ title: Создание штрихкода PDF417 с помощью Aspose.BarCo
 url: /ru/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода PDF417 с Aspose.BarCode – пошаговое руководство
 
 Если вам нужно **создать штрих‑код PDF417** в .NET‑приложении, это руководство покажет, как генерировать штрих‑код PDF417 с помощью Aspose.BarCode. Вы увидите полностью готовый к запуску пример, поймёте, почему важна каждая настройка, и научитесь адаптировать код под разные сценарии.
@@ -221,8 +217,3 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как генерировать штрих‑код PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Как считывать штрих‑код из PDF на Java с помощью Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /zh-hant/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Barcode Java 為條碼添加說明文字
 
 ## 簡介
@@ -145,10 +141,3 @@ Aspose.BarCode 社群論壇是取得支援與討論的好去處。請前往論�
 **最後更新：** 2026-05-04  
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

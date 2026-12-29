@@ -37,10 +37,6 @@ title: Как создать штрих‑код Postal Planet в C# – пош
 url: /ru/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код Postal Planet в C# – пошаговое руководство
 
 Если вам нужно **создать штрих‑код Postal Planet** в виде изображений в приложении .NET, этот учебник покажет готовое решение. Независимо от того, создаёте ли вы систему печати почтовых этикеток или инструмент проверки адресов, вы увидите, как генерировать варианты с заполненными и пустыми полосами с помощью класса Aspose.Barcode `BarcodeGenerator`.
@@ -179,8 +175,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

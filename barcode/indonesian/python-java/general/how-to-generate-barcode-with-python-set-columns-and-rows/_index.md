@@ -55,10 +55,6 @@ title: Cara menghasilkan barcode dengan Python, mengatur kolom dan baris
 url: /id/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode dengan Python, mengatur kolom dan baris
 
 Jika Anda perlu **cara menghasilkan barcode** dalam aplikasi Python, panduan ini menunjukkan alur kerja lengkap. Anda akan melihat cara mengatur kolom, cara mengatur baris, dan cara mengekspor hasilnya sebagai file PNG menggunakan pustaka pembuat barcode yang populer.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara menghasilkan gambar barcode di Python menggunakan Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

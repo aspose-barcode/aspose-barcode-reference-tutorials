@@ -34,10 +34,6 @@ title: 条码生成器示例 – 使用 C# 构建 DataBar 图像
 url: /zh/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器示例 – 在 C# 中构建 DataBar 图像
 
 有没有需要一个**条形码生成器示例**，能够真正生成可用的条形码而不让你抓狂？你并不孤单。大多数开发者在尝试弄清楚**如何设置尺寸**以生成 DataBar Stacked Omni‑Directional 条形码时会卡住，尤其是当文档被大量行话埋得很深时。
@@ -195,8 +191,3 @@ class Program
 - [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
 - [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

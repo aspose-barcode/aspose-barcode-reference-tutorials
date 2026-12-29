@@ -52,10 +52,6 @@ title: Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn t�
 url: /vi/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch với PDF417 trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo hình ảnh mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy chính xác **cách tạo mã vạch PDF417** với bố cục tùy chỉnh và lưu nó dưới dạng tệp PNG. Bạn sẽ thấy mã hoàn chỉnh, có thể chạy được, hiểu tại sao mỗi thiết lập quan trọng, và học các lỗi thường gặp để mã vạch của bạn hoạt động đáng tin cậy trong môi trường sản xuất.
@@ -237,8 +233,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# với tùy chọn Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Cách tạo mã vạch micro pdf417 và tạo PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

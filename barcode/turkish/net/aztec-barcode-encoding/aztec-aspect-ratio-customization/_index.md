@@ -57,10 +57,6 @@ url: /tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur
 
 Bu öğreticide **Aztec barcode** görüntülerini nasıl oluşturacağınızı ve tasarım gereksinimlerinize uygun olacak şekilde en‑boy oranını nasıl ince ayar yapacağınızı öğreneceksiniz. İster bir rozet için tamamen kare bir barkod, ister mobil bilet için daha geniş bir düzen ihtiyacınız olsun, Aspose.BarCode for .NET süreci basit, güvenilir ve hızlı hâle getirir.
@@ -181,15 +177,8 @@ A: Aspose.BarCode Unicode’u tam olarak destekler. `"Åspóse.Barcóde©"` örn
 **Test Edilen:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.BarCode for .NET ile Aztec Kod Metin Kodlaması](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Aspose.BarCode for .NET ile Aztec Sembol Modu Ustalığı](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

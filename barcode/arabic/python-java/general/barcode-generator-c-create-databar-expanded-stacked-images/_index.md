@@ -33,10 +33,6 @@ title: مولد الباركود C# – إنشاء صور DataBar الموسعة
 url: /ar/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مولد الباركود C# – الدليل الكامل لـ DataBar Expanded Stacked
 
 هل تساءلت يومًا كيف تستخدم **barcode generator c#** لإنتاج صور واضحة وقابلة للمسح في ثوانٍ؟ ربما وجدت نفسك تحدق في مشروع فارغ، غير متأكد من مكان الأعمدة أو الصفوف، أو كيفية *generate barcode image* الفعلي دون عناء. حسنًا، أنت في المكان الصحيح. في هذا الدرس سنقوم بإعداد تطبيق وحدة تحكم صغير، وإنشاء باركود DataBar Expanded Stacked، وتعديل تخطيطه، وحفظ النتيجة كملفات PNG—كل ذلك باستخدام مكتبة **barcode generator c#**.
@@ -244,8 +240,3 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [إنشاء صورة باركود c# – ضبط صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

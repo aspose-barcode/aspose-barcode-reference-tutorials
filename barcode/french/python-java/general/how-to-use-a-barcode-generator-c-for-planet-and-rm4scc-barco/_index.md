@@ -57,10 +57,6 @@ title: Comment utiliser un générateur de code‑barres C# pour les codes‑bar
 url: /fr/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser un générateur de code‑barres C# pour les codes‑barres Planet et RM4SCC
 
 Si vous avez besoin d’un **générateur de code‑barres C#** qui vous permette de créer des images de code‑barres Planet et de contrôler la hauteur exacte des barres, ce tutoriel vous montre exactement comment faire. Vous verrez à la fois les techniques de dimensionnement automatique et de hauteur fixe, ainsi que le raisonnement derrière chaque réglage.
@@ -233,17 +229,10 @@ Ensuite, explorez d’autres fonctionnalités d’Aspose.BarCode telles que :
 
 Expérimentez avec différentes dimensions X, couleurs et formats de sortie afin d’adapter le **générateur de code‑barres C#** aux exigences exactes de votre projet. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment définir la largeur et générer un code‑barres Planet en C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Exemple de générateur de code‑barres en C# – définir largeur et hauteur](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Comment enregistrer des images de code‑barres avec Barcode Generator C# – guide pas à pas](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

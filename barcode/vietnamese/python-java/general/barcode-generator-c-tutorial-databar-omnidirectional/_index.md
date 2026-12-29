@@ -36,10 +36,6 @@ title: 'Hướng dẫn tạo mã vạch C#: DataBar Omnidirectional'
 url: /vi/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo barcode C# – tạo mã DataBar Omnidirectional
 
 Nếu bạn đang tìm kiếm **hướng dẫn tạo barcode C#**, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã DataBar Omnidirectional, cấu hình XDimension tính bằng pixel, và điều chỉnh chiều cao thanh để tạo ảnh PNG.
@@ -185,8 +181,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách đặt chiều rộng và điều chỉnh chiều cao cho barcode GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Cách đặt chiều cao barcode, tạo barcode DataBar trong C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [Cách tạo barcode Databar omnidirectional trong C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

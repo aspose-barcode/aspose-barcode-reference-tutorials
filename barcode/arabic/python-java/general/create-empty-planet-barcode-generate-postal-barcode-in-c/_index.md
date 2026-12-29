@@ -34,10 +34,6 @@ title: إنشاء باركود كوكب فارغ، توليد باركود بر�
 url: /ar/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود كوكب فارغ، وتوليد باركود بريدي باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء باركود كوكب فارغ** لنظام البريد، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.BarCode for .NET. ستتعلم أيضًا **كيفية توليد صور باركود بريدي** مثل Planet و RM4SCC، وتخصيص عرض الخط، والتحكم في خيار الخطوط المملوءة.
@@ -137,8 +133,3 @@ RM4SCC هو الباركود الجديد لخدمة البريد الأمريك
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

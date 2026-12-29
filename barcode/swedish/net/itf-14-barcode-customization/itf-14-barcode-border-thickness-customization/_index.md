@@ -76,10 +76,6 @@ url: /sv/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa produktetikettstreckkod med ITF-14-ram i .NET
 
 I den här handledningen kommer du att lära dig hur du **skapar produktetikettstreckkod** genom att anpassa ramen för en ITF‑14-streckkod med Aspose.BarCode för .NET. Vi går igenom hur du ställer in ramtypen, justerar dess tjocklek och sparar resultatet som en högkvalitativ PNG‑bild — perfekt för produktetiketter, fraktsedlar eller någon lagerhanteringsprocess.
@@ -210,11 +206,3 @@ För mer detaljer, utforska den officiella dokumentationen [Aspose.BarCode for
 - [Hur man skapar ITF-14-streckkod .NET – Omfattande Aspose.BarCode-handledningar](/barcode/net/)
 - [Hur man skapar tystzon för ITF-14-streckkod med Aspose.BarCode för .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Generera PNG-streckkod med Aspose.BarCode för .NET: En-dimensionella fyllda staplar](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

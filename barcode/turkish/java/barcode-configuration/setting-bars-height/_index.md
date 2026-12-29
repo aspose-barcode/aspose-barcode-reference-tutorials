@@ -68,10 +68,6 @@ url: /tr/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Çubuk Yüksekliğini Ayarlama
 
 ## Giriş
@@ -176,14 +172,8 @@ C: Topluluk desteği ve tartışmalar için Aspose.BarCode forumunu ziyaret edin
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.12 (latest)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java'da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğünü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: Boyut birimiyle CODE_128 barkodu oluşturma](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Java'da Barkod Oluşturma – Aspose.BarCode ile Kod Metnini Ayarlama](/barcode/java/text-and-styling/setting-code-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

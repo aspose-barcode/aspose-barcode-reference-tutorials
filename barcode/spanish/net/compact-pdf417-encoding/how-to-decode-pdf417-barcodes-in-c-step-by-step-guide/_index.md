@@ -62,10 +62,6 @@ title: Cómo decodificar códigos de barras PDF417 en C# – guía paso a paso
 url: /es/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo decodificar códigos de barras PDF417 en C# – guía paso a paso
 
 Si necesitas **how to decode PDF417** códigos de barras en C#, este tutorial te brinda una solución completa y ejecutable. Verás un **barcode reader example** que demuestra **how to read barcode** imágenes, extrae información macro y muestra los resultados en la consola.
@@ -284,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo leer PDF417 en C# – guía completa del lector de códigos de barras](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Cómo crear código de barras PDF417 con Aspose – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

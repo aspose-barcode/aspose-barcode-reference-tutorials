@@ -35,10 +35,6 @@ title: Tutorial immagine barcode PNG – genera codici a barre postali con C#
 url: /it/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial barcode image png – genera codici a barre postali con C#
 
 Ti sei mai chiesto come trasformare una stringa di numeri in una nitida **barcode image png** usando C#? Non sei l'unico. Che tu stia costruendo un sistema di etichette di spedizione o abbia semplicemente bisogno di un modo rapido per visualizzare i codici postali, creare una barcode image png è una competenza utile da avere. In questa guida percorreremo l'intero processo—dalla definizione della dimensione dei pixel alla creazione di un Planet barcode e di un RM4SCC barcode—così potrai generare immagini di barcode postali in pochi minuti.
@@ -254,7 +250,6 @@ Ora puoi inserire questi PNG in etichette di spedizione, ricevute email, o quals
 
 Happy coding, and may your bar
 
-
 ## What Should You Learn Next?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
@@ -262,8 +257,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

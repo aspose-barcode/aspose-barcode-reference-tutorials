@@ -68,10 +68,6 @@ url: /hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód kép generálása – GS1 Kupon UPC‑A Databar
 
 ## Bevezetés
@@ -194,11 +190,3 @@ Fedezze fel a könyvtár teljes képességeit a [Aspose.BarCode for .NET dokumen
 - [Vonalkód generálása karakterláncból – GS1 Kupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Aspose.BarCode Databar vonalkód generálása .NET API-val – Sor és oszlop konfiguráció](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

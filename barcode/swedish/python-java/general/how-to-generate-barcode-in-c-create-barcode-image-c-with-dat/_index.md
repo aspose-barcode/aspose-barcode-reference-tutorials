@@ -34,10 +34,6 @@ title: Hur man genererar streckkod i C# – skapa streckkodsbild i C# med DataBa
 url: /sv/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkod i C# – skapa streckkodsbild c# med DataBar Expanded
 
 Att generera streckkod i C# är ett vanligt krav när du behöver bädda in maskinläsbara data i dina applikationer. Denna guide visar hur du skapar streckkodsbild c# med Aspose.BarCode‑biblioteket, inaktiverar den 2‑D‑kompositkomponenten och sparar resultatet som PNG‑filer.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

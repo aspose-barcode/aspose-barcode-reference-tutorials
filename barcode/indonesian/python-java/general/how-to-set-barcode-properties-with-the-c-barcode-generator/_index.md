@@ -35,10 +35,6 @@ title: Cara mengatur properti barcode dengan Generator Barcode C#
 url: /id/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur properti barcode dengan C# Barcode Generator
 
 Mengatur properti barcode sangat penting ketika Anda memerlukan kontrol yang tepat atas gaya visual barcode. Panduan ini menunjukkan cara menghasilkan barcode Planet, menyesuaikan lebar modul barcode, dan menyimpan gambar barcode menggunakan C# Barcode Generator.
@@ -177,8 +173,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Tutorial Barcode Generator: Cara Menghasilkan Barcode PDF417 di C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Cara Mengatur Tingkat Kesalahan pada Barcode PDF417 – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

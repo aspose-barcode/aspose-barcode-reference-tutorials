@@ -39,10 +39,6 @@ url: /ar/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Codabar مع مجموع تحقق (Aspose.BarCode .NET)
 
 Codabar هو نظام ترميز شريطي خطي واسع الاستخدام في اللوجستيات والمكتبات والرعاية الصحية. **إنشاء باركود Codabar مع مجموع تحقق** يحسّن بشكل كبير من سلامة البيانات عن طريق اكتشاف أخطاء النسخ قبل أن تتسبب في مشاكل. في هذا الدرس ستتعلم كيفية إضافة مجموع تحقق عند *إنشاء باركود Codabar* باستخدام Aspose.BarCode for .NET، وسترى وضعي Mod10 و Mod16 لمجموع التحقق عمليًا.
@@ -143,8 +139,6 @@ Codabar هو نظام ترميز شريطي خطي واسع الاستخدام �
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,8 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [إنشاء باركود Codabar مع أحرف البداية/النهاية في Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [دروس شاملة وأمثلة على Aspose.BarCode for .NET](/barcode/net/)
 - [إنشاء باركود DataMatrix – دليل احترافي مع Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

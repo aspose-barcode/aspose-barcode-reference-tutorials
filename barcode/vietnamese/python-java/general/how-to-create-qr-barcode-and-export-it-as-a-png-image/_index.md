@@ -54,10 +54,6 @@ title: Cách tạo mã QR và xuất ra dưới dạng ảnh PNG
 url: /vi/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch QR và xuất ra dưới dạng hình PNG
 
 Nếu bạn cần **tạo mã vạch QR** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn biết chính xác **cách tạo mã QR**, cấu hình phiên bản **Micro QR**, và **tạo tệp hình ảnh QR** có thể được sử dụng trong báo cáo, ứng dụng di động hoặc tài liệu in. Giải pháp hoạt động với Aspose.BarCode for .NET mới nhất (v23.9) và chỉ yêu cầu vài dòng mã C#.
@@ -234,8 +230,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, dự
 - [Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Tạo hình ảnh mã vạch và lưu định dạng PNG trong C# với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Cách tạo mã vạch micro pdf417 và tạo PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中读取图像中的条形码
 url: /zh/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中读取图像中的条形码
 
 如果您需要 **在 C# 中读取图像中的条形码**，本指南将为您提供完整、可运行的解决方案。您将学习如何解码 PDF417 条形码、访问其扩展宏数据，并将结果打印到控制台。
@@ -253,8 +249,3 @@ class Program
 - [如何在 C# 中读取 PDF417 – 完整条形码示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [如何在 C# 中读取 PDF417 – 完整条形码读取器示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

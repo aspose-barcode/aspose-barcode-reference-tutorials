@@ -53,10 +53,6 @@ url: /vi/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch java bằng API Aspose.BarCode
 
 Trong hướng dẫn toàn diện này, bạn sẽ học cách tạo mã vạch java với Aspose.BarCode, thư viện mã vạch java phong phú tính năng nhất trên thị trường. Dù bạn đang xây dựng một máy in nhãn desktop, một hệ thống quản lý tồn kho dựa trên web, hay một quy trình xử lý hàng loạt tự động, các bước dưới đây sẽ cho bạn kiểm soát đầy đủ việc lựa chọn ký hiệu, kích thước hình ảnh và các tùy chọn nâng cao như patch code. Khi kết thúc tutorial, bạn sẽ có thể tạo các mã vạch chất lượng cao đáp ứng tiêu chuẩn ngành và vận hành ở quy mô lớn.
@@ -165,11 +161,3 @@ A: Trong các trường hợp sử dụng điển hình, tạo một mã Code128
 - [How to create code128 barcode Java and set bar height](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

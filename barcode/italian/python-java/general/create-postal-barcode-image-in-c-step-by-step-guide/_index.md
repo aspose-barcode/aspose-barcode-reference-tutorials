@@ -34,10 +34,6 @@ title: Crea immagine di codice a barre postale in C# – guida passo passo
 url: /it/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un'immagine di codice a barre postale in C# – guida passo‑paso
 
 Se hai bisogno di **creare un'immagine di codice a barre postale** in C#, questa guida ti mostra esattamente come fare. Copriremo **come generare un codice a barre postale**, **come impostare le dimensioni del codice a barre** e come **generare il codice a barre Planet** per gli standard postali più comuni.
@@ -193,17 +189,10 @@ Ora sai come **creare file immagine di codice a barre postale** in C# configuran
 
 Successivamente, esplora **la personalizzazione dei colori del codice a barre**, l'aggiunta di **testo leggibile dall'uomo**, o l'integrazione delle immagini in fatture PDF. Lo stesso schema si applica a qualsiasi altro tipo di codice a barre supportato da Aspose.BarCode, permettendoti di estendere questa soluzione a un flusso di lavoro completo di automazione postale.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

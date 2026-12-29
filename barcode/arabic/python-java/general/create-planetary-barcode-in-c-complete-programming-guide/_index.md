@@ -47,10 +47,6 @@ title: إنشاء باركود كوكبي في C# – دليل برمجة شام
 url: /ar/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود كوكبي في C# – دليل برمجة شامل
 
 هل احتجت يومًا إلى **create planetary barcode** لكنك لم تكن متأكدًا من الخصائص التي يجب تعديلها؟ لست وحدك؛ قد تبدو رموز Planet غامضة قليلًا حتى تراها تعمل. في هذا الدليل سنقوم بـ **generate planet barcode**، وضبط **custom barcode height**، وأخيرًا **export barcode image** التي تعمل مع أي سير عمل بريدي.
@@ -229,8 +225,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [إنشاء باركود بارتفاع مخصص – الباركودات أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

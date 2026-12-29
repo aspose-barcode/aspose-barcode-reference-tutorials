@@ -36,10 +36,6 @@ url: /sv/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anpassar streckkod – Code 16K kodning med .NET
 
 ## Introduktion
@@ -112,14 +108,8 @@ A: Använd Aspose.BarCode:s `Validate`‑metod eller någon tredjeparts streckko
 **Testad med:** Aspose.BarCode 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [barcode generator tutorial c# – Anpassa Code 16K‑streckkodens bildförhållanden med Aspose.BarCode för .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Omfattande handledningar och exempel för Aspose.BarCode för .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

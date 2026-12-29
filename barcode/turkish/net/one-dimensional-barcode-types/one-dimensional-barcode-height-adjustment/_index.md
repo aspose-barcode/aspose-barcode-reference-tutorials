@@ -9,10 +9,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar
 
 .NET uygulamasında **barkod özel yüksekliği oluşturma** gerektiğinde, Aspose.BarCode for .NET tek‑boyutlu barkodların görsel görünümünü tam kontrol etmenizi sağlar. Envanter etiketleri, satış noktası makbuzları veya nakliye etiketleri oluşturuyor olun, barkod yüksekliğini ince ayar yapabilmek optimal tarama performansı ve şık bir görünüm sağlar. Bu adım‑adım kılavuzda, Aspose.BarCode for .NET kullanarak tek‑boyutlu bir barkodun yüksekliğini nasıl ayarlayacağınızı öğreneceksiniz.
@@ -117,10 +113,3 @@ Herhangi bir zorlukla karşılaşırsanız veya ek sorularınız olursa, Aspose 
 **Son Güncelleme:** 2026-02-22  
 **Test Edilen Sürüm:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

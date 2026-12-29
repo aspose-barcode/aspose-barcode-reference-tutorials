@@ -52,10 +52,6 @@ title: Como criar codetexto estendido em Python com ExtCodetextBuilder
 url: /pt/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar codetext estendido em Python com ExtCodetextBuilder
 
 Se você precisa **criar codetext estendido** para aplicações de código de barras ou data‑matrix, este guia mostra exatamente como fazer isso em Python. Você verá como combinar texto simples, adicionar seções ECI (Extended Channel Interpretation) para caracteres Unicode e obter uma única string formatada corretamente pronta para codificação.
@@ -273,8 +269,3 @@ Agora você sabe como **criar codetext estendido** em Python usando `ExtCodetext
 3. Recupere a string final e alimente seu gerador de códigos de barras.
 
 Seguindo o padrão acima, você pode lidar com qualquer mistura de dados ASCII e Unicode, evitar erros comuns de codificação e produzir strings prontas para códigos de barras que funcionam em uma ampla variedade de leitores. Experimente diferentes ECIs, integre o builder ao seu pipeline de dados e você terá uma base sólida para todas as suas necessidades de codetext estendido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

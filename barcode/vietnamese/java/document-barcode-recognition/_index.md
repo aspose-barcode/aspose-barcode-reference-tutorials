@@ -15,10 +15,6 @@ url: /vi/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Mã Vạch trong Tài Liệu với Aspose.BarCode – Thành Thạo Nhận Dạng Java
 
 Bạn đã sẵn sàng nâng cấp các ứng dụng Java của mình lên tầm cao mới chưa? Trong hướng dẫn toàn diện này, **bạn sẽ học cách đọc mã vạch** từ nhiều định dạng tài liệu khác nhau bằng cách sử dụng Aspose.BarCode. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, những bài hướng dẫn này sẽ giúp bạn tự tin tích hợp việc phát hiện mã vạch trong Java, tăng cường trích xuất dữ liệu và tối ưu hoá quy trình tài liệu.
@@ -89,10 +85,3 @@ A: Kiểm tra xem ký hiệu mã vạch có được hỗ trợ không và độ
 **Cập nhật lần cuối:** 2026-04-08  
 **Kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

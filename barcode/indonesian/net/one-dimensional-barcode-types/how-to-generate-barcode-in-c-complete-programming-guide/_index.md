@@ -54,10 +54,6 @@ title: Cara Membuat Barcode di C# – Panduan Pemrograman Lengkap
 url: /id/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **cara membuat barcode** di C# tanpa berjuang dengan pustaka yang membingungkan? Anda tidak sendirian. Baik Anda membutuhkan label inventaris kecil atau QR tiket yang elegan, membuat barcode secara programatik dapat menghemat waktu secara signifikan. Dalam tutorial ini kami akan membahas setiap langkah—**cara mengatur dimensi**, menyesuaikan tata letak, dan akhirnya mengekspor **generator barcode untuk gambar PNG**.
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membuat Barcode - Tipe Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cara Membuat Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cara Membuat Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

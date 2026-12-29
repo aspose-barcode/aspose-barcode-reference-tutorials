@@ -35,10 +35,6 @@ title: كيفية إنشاء صورة باركود باستخدام Aspose.Barco
 url: /ar/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود باستخدام Aspose.Barcode – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** برمجيًا، فإن هذا الدليل يوضح لك الطريقة بالضبط. ستتعلم **تغيير حجم الباركود**، ضبط **عرض وحدة الباركود**، و**إنشاء باركود بريدي** يتوافق مع معايير البريد.
@@ -216,8 +212,3 @@ class Program
 - [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [كيفية توليد باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

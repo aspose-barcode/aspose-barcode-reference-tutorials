@@ -9,10 +9,6 @@ url: /ru/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нескольких штрихкодов – Настройка набора Patch Code
 
 В этом руководстве вы **создадите несколько штрихкодов** с помощью Aspose.BarCode for .NET, сосредоточив внимание на семействе Patch Code. Независимо от того, разрабатываете ли вы систему управления документами или вам нужно маркировать активы, генерация нескольких изображений штрихкодов одновременно экономит время и уменьшает количество ошибок. Мы пройдемся по требованиям, импортируем необходимые пространства имён, а затем покажем пошаговый пример, который позволяет **настраивать значения штрихкода Patch** и **сохранять файлы PNG штрихкода** на диск.
@@ -156,10 +152,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

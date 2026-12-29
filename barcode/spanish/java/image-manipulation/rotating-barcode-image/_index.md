@@ -14,10 +14,6 @@ url: /es/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen de código de barras rotada en Java
 
 ## Introducción
@@ -131,10 +127,3 @@ Ahora has aprendido **cómo rotar códigos de barras** en Java usando Aspose.Bar
 **Última actualización:** 2026-05-04  
 **Probado con:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

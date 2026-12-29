@@ -33,10 +33,6 @@ title: Создание изображения почтового штрихко
 url: /ru/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения почтового штрих‑кода в C# – пошаговое руководство
 
 Если вам нужно **создать изображение почтового штрих‑кода** в C#, это руководство покажет, как это сделать. Мы рассмотрим **как генерировать почтовый штрих‑код**, **как задать размеры штрих‑кода** и как **создать штрих‑код Planet** для распространённых почтовых стандартов.
@@ -192,17 +188,10 @@ Barcodes/
 
 Далее изучайте **кастомизацию цветов штрих‑кода**, добавление **читаемого человеком текста** или интеграцию изображений в PDF‑счета. Тот же шаблон применим к любому другому типу штрих‑кода, поддерживаемому Aspose.BarCode, позволяя расширить решение до полной автоматизации почтовых процессов.
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают близкие темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

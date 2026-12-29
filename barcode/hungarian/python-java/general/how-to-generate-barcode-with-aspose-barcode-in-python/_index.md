@@ -54,10 +54,6 @@ title: Hogyan generáljunk vonalkódot az Aspose.BarCode használatával Pythonb
 url: /hu/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot az Aspose.BarCode segítségével Pythonban
 
 Gondolkodtál már azon, **hogyan generáljunk vonalkódot** egy Python projektben anélkül, hogy alacsony szintű képkönyvtárakkal küzdenél? Nem vagy egyedül. Akár szállítási címke rendszert, jegyvásárlási platformot építesz, vagy csak egy gyors QR kódra van szükséged egy demóhoz, a vonalkód generálás elsajátítása órákat takaríthat meg a próbálgatásból.
@@ -248,8 +244,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk vonalkódot – egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hogyan színezhetünk be vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

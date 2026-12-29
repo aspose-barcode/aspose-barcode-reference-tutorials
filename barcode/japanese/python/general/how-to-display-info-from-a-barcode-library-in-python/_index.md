@@ -59,10 +59,6 @@ title: Pythonでバーコードライブラリの情報を表示する方法
 url: /ja/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでバーコードライブラリの情報を表示する方法
 
 バーコードライブラリから **情報の表示方法** が必要な場合、このガイドでは製品名、バージョン番号、アセンブリバージョン、リリース日を取得して出力する方法を正確に示します。ソリューションは標準の `barcode` パッケージで動作し、数行のコードだけで済むので、任意のスクリプトにすぐに追加できます。
@@ -264,8 +260,3 @@ print("Python:", sys.version.split()[0])
 - [Python バーコードライブラリを使用した製品名の表示 – ステップバイステップガイド](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Aspose.Barcode を使用した Python での QR コード画像生成方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [C# でバーコードを生成する方法 – 完全 Aspose.Barcode ガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

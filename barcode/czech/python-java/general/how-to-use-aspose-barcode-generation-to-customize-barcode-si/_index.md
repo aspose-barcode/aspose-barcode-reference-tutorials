@@ -37,10 +37,6 @@ title: Jak použít generování čárových kódů Aspose k přizpůsobení vel
 url: /cs/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít generování čárových kódů Aspose k přizpůsobení velikosti čárového kódu v C#
 
 Pokud potřebujete provádět generování čárových kódů Aspose a řídit přesnou velikost výstupu, tento průvodce vám ukáže kompletní proces. Uvidíte, jak nastavit šířku modulu, změnit výšku čáry a uložit výsledek jako PNG obrázek – vše během několika stručných kroků.
@@ -171,8 +167,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přizpůsobit rozměry čárového kódu v Javě s Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Jak nastavit vlastní velikost čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Nastavení okrajů čárového kódu v Javě – Úprava mezery obrázku čárového kódu s Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Buat Gambar Barcode Pos – Ubah Tinggi Barcode dengan Mudah
 url: /id/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Barcode Pos – Ubah Tinggi Barcode dengan Mudah
 
 Pernah perlu **membuat gambar barcode pos** tetapi tidak yakin cara mengontrol tinggi bar? Anda tidak sendirian; banyak pengembang mengalami masalah itu saat bekerja dengan barcode Planet atau RM4SCC. Kabar baiknya, Anda dapat menyesuaikan tinggi dengan hanya beberapa perubahan properti—tanpa harus menggali dokumentasi yang sulit.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Tinggi Kustom Barcode – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

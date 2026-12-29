@@ -34,10 +34,6 @@ title: Hoe maak je een PDF417-barcode en stel je de grootte in C#
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417‑barcode te maken en de grootte in C# in te stellen
 
 Als je een **PDF417‑barcode** wilt **maken** in C#, laat deze gids je zien hoe je de barcode genereert, de afmetingen regelt en het resultaat opslaat als een afbeeldingsbestand. Of je nu een ticketsysteem, een logistiek label of een beveiligde legitimatie bouwt, het beheersen van het PDF417‑formaat stelt je in staat grote hoeveelheden data compact visueel te coderen.
@@ -228,7 +224,6 @@ Het uitvoeren van het programma maakt drie PNG‑bestanden aan in een `Barcodes`
 
 Open een van de afbeeldingen met een beeldviewer; je zult de karakteristieke gestapelde structuur zien.
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -236,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

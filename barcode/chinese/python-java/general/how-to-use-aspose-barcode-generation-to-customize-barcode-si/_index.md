@@ -31,10 +31,6 @@ title: 如何在 C# 中使用 Aspose 条码生成自定义条码尺寸
 url: /zh/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 条形码生成自定义条形码尺寸
 
 如果您需要执行 Aspose 条形码生成并精确控制输出尺寸，本指南将向您展示完整的流程。您将看到如何设置模块宽度、修改条码高度，并将结果保存为 PNG 图像——全部只需几个简明步骤。
@@ -165,8 +161,3 @@ namespace BarcodeDemo
 - [如何在 Java 中使用 Aspose 自定义条形码尺寸](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 设置自定义条形码尺寸](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [在 Java 中设置条形码边距 – 使用 Aspose 调整条形码图像间距](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

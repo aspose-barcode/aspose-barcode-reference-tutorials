@@ -13,10 +13,6 @@ url: /ko/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 바코드 읽기 (Java)
 
 ## 소개
@@ -156,10 +152,3 @@ Aspose.BarCode는 다양한 바코드 유형을 지원합니다. 전체 목록�
 **Last Updated:** 2026-04-08  
 **테스트 환경:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#에서 바코드 이미지를 저장하고 종횡비를 설정하는 �
 url: /ko/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지를 저장하고 종횡비를 설정하는 방법
 
 C#에서 **바코드 이미지를 저장하는 방법**을 알고 싶다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 DataBar Stacked Omnidirectional 바코드의 **종횡비를 설정하는 방법**도 다루어, 생성된 심볼의 시각적 밀도를 제어할 수 있습니다. 튜토리얼을 끝내면 서로 다른 종횡비를 가진 두 개의 PNG 파일이 원하는 폴더에 저장됩니다.
@@ -211,8 +207,3 @@ class Program
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

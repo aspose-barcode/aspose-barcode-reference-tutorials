@@ -63,10 +63,6 @@ url: /pl/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy 2D w ASP.NET z kodowaniem Codablock F
 
 W tym samouczku **create 2d barcode aspnet** projekty wykorzystujące Codablock F – kompaktowy, układany liniowy format idealny do danych o wysokiej gęstości. Przejdziemy przez dostosowywanie współczynnika proporcji, konfigurowanie wierszy i kolumn oraz renderowanie kodu kreskowego jako obrazu, który możesz osadzić w dowolnym interfejsie .NET UI. Po zakończeniu będziesz mieć gotowy do produkcji fragment kodu, który możesz wstawić do aplikacji ASP.NET Core, MVC lub WebForms.
@@ -145,14 +141,8 @@ A: Ważna licencja Aspose.BarCode jest wymagana w produkcji. Dostępna jest darm
 **Testowano z:** Aspose.BarCode for .NET 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dostosować kod kreskowy – współczynnik proporcji Codablock F z Aspose.BarCode dla .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Utwórz obraz kodu kreskowego c# – skonfiguruj wiersze i kolumny Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Kompleksowe samouczki i przykłady Aspose.BarCode dla .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

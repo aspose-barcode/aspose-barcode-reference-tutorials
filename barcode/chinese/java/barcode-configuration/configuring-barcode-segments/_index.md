@@ -66,10 +66,6 @@ url: /zh/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中配置带段的条形码
 
 在当今快速发展的数字世界中，**如何高效生成 Java 分段条形码** 是 Java 开发者常见的问题。Aspose.BarCode for Java 让此任务变得简单，只需几行代码即可创建带有分段数据的高级条形码。本教程将带您完整了解整个过程——从环境搭建到保存最终图像——帮助您自信地在任何 Java 应用中添加条形码功能。
@@ -184,15 +180,8 @@ A: 是的，您可以通过访问 [free trial](https://releases.aspose.com/) 体
 **测试环境：** Aspose.BarCode Java 24.11（撰写时最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何生成 Java 条形码 – 完整配置指南](/barcode/java/barcode-configuration/)
 - [生成 Java 条形码：使用 Aspose.BarCode 将图像保存到流](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [java 条形码库 – 使用 Aspose 将条形码添加到 PDF](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

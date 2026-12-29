@@ -32,10 +32,6 @@ title: Trình tạo mã vạch C# – tạo hình ảnh mã vạch
 url: /vi/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình tạo mã vạch C# – tạo hình ảnh mã vạch
 
 Nếu bạn cần một trình tạo mã vạch C# có thể tạo hình ảnh mã vạch cho DataBar Expanded Stacked, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn sẽ học cách cấu hình cài đặt cột và hàng, lưu kết quả dưới dạng PNG, và điều chỉnh mã cho các loại mã vạch khác.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo hình ảnh mã vạch – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cách tạo mã vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

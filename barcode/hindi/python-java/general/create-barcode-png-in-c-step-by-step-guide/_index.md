@@ -53,10 +53,6 @@ title: C# में बारकोड PNG बनाएं – चरण‑द�
 url: /hi/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड PNG बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको C# में **बारकोड PNG बनाना** है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है कि कैसे। आप एक stacked omnidirectional DataBar बारकोड जेनरेट करेंगे, इसे PNG फ़ाइल के रूप में सहेजेंगे, और विभिन्न स्कैनिंग पर्यावरणों के अनुरूप **aspect ratio बदलने का तरीका** सीखेंगे।
@@ -207,8 +203,3 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 - [बारकोड PNG बनाएं – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [बारकोड को कस्टमाइज़ करें - Codablock F Aspect Ratio के साथ Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

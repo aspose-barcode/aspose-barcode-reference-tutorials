@@ -37,10 +37,6 @@ title: Aspose vonalkód licencelési útmutató – licenc beállítása és ell
 url: /hu/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose barcode licencelési útmutató – a licenc beállítása és ellenőrzése Pythonban
 
 Ha **aspose barcode licencelési útmutatót** keres, ez az útmutató pontosan megmutatja, hogyan töltsd be a licencet egy fájlból, illetve opcionálisan egy streamből. A megfelelő licencelés megakadályozza a „Trial version” vízjelet, és engedélyezi az összes vonalkód funkciót.
@@ -193,8 +189,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állíts be licencet az Aspose.BarCode for Python‑ban – Teljes útmutató](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Hogyan jelenítsd meg az Aspose.Barcode (Python) verzióját](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode‑dal – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

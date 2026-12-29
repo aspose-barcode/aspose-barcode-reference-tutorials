@@ -32,10 +32,6 @@ title: Как создать пример генератора штрихкод�
 url: /ru/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрихкодов на C# – создание штрихкода Planet и изображения штрихкода
 
 Если вам нужен **пример генератора штрихкодов** на C#, это руководство покажет, как именно сгенерировать штрихкод Planet и создать изображение штрихкода c# всего в несколько строк кода. Вы увидите полностью готовое решение, которое можно вставить в любой проект .NET.
@@ -211,8 +207,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

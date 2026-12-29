@@ -77,10 +77,6 @@ url: /ko/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.BarCode를 사용하여 작은 바코드 라벨 생성하기
 
 ## 소개
@@ -202,10 +198,3 @@ A: 네, Aspose.BarCode 릴리스 페이지 [download trial](https://releases.a
 - [Custom Barcode Size Java - Aspose.BarCode로 정확한 치수 구성](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: 크기 단위로 CODE_128 바코드 생성](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generate Barcode Java – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

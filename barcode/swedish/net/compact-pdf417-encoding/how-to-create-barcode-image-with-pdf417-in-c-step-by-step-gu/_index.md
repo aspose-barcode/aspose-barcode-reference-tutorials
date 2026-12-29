@@ -52,10 +52,6 @@ title: Hur man skapar streckkodbild med PDF417 i C# – steg‑för‑steg‑gui
 url: /sv/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkodbild med PDF417 i C# – steg‑för‑steg guide
 
 Om du behöver **skapa streckkodbild** i en .NET‑applikation visar den här guiden exakt **hur man genererar PDF417‑streckkod** med en anpassad layout och sparar den som en PNG‑fil. Du får se den kompletta, körbara koden, förstå varför varje inställning är viktig, och lära dig vanliga fallgropar så att din streckkod fungerar pålitligt i produktion.
@@ -237,8 +233,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar PDF417‑streckkodbild i C# – komplett guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Hur man skapar micro PDF417‑streckkod och genererar PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

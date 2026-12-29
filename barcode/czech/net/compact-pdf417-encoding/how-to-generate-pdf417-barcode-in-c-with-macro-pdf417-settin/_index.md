@@ -35,10 +35,6 @@ title: Jak generovat čárový kód PDF417 v C# s nastavením Macro‑PDF417
 url: /cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat čárový kód PDF417 v C# s nastavením Macro‑PDF417
 
 Pokud potřebujete **jak vygenerovat PDF417 čárový kód** pro workflow dokumentů, tento návod vám ukáže přesné kroky. Uvidíte, jak nastavit parametry Macro‑PDF417, nastavit rozměry čárového kódu a exportovat výsledek jako PNG obrázek — vše v jednom spustitelném C# programu.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

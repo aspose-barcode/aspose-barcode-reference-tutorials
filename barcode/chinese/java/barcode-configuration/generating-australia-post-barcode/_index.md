@@ -65,10 +65,6 @@ url: /zh/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中生成条形码 – 使用 Java 创建澳大利亚邮政条形码
 
 ## 简介
@@ -193,10 +189,3 @@ A: 你可以在此处获取临时许可证 [here](https://purchase.aspose.com/te
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/java/barcode-configuration/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

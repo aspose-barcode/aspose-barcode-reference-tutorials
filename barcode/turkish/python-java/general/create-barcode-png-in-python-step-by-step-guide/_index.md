@@ -62,10 +62,6 @@ title: Python’da barkod PNG oluşturma – adım adım rehber
 url: /tr/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da barcode PNG oluşturma – adım adım rehber
 
 Python uygulamanızdan **barcode PNG** dosyaları oluşturmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.BarCode kullanarak **barcode görüntüsü oluşturmayı** ve özellikle **özel boyutlarla planet barcode** üretmeyi adım adım anlatacağız.
@@ -254,8 +250,3 @@ Yukarıdaki adımları kavrayarak, artık programlı bir şekilde **barcode gör
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

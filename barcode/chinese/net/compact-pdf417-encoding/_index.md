@@ -8,10 +8,6 @@ url: /zh/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何生成 PDF417 条形码（紧凑 PDF417 编码）
 
 ## 介绍
@@ -84,47 +80,35 @@ Aspose.BarCode 允许您设置 `ErrorLevel` 属性（0‑8）。更高的级别�
 ## 紧凑 PDF417 编码教程
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
 
 ### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [如何在 C# 中使用 Aspose.BarCode 创建 PDF417 条码图像](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
-
 ### [How to read PDF417 barcode in C# – complete programming guide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
-
 
 ### [How to generate PDF417 barcode in C# with Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [How to create PDF417 barcode in C# with a barcode generator](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
 
 ### [How to create micro PDF417 barcode in C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
 ### [如何在 C# 中创建微型 PDF417 条码并生成条码图像](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
-
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-
 
 ### [How to create barcode from text in C# using Aspose.BarCode](./how-to-create-barcode-from-text-in-c-using-aspose-barcode/)
 
 ### [如何使用 Aspose.BarCode 在 C# 中创建 PDF417 条形码](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 
-
 ### [How to generate PDF417 barcode with Aspose.BarCode in C#](./how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 
-
 ### [Create PDF417 barcode in C# using Aspose.BarCode – step‑by‑step guide](./create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
 
 ### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
 
 ### [使用 PDF417 在 C# 中创建条形码 PNG – 完整指南](./create-barcode-png-with-pdf417-in-c-complete-guide/)
-
 
 ### [Barcode generator C# guide: create MicroPdf417](./barcode-generator-c-guide-create-micropdf417/)
 
@@ -337,10 +321,3 @@ Aspose.BarCode 允许您设置 `ErrorLevel` 属性（0‑8）。更高的级别�
 - [如何在 C# 中读取 PDF417 条码 – 完整指南](./how-to-read-pdf417-barcodes-in-c-complete-guide/)
 - [如何在 C# 中创建 PDF417 条码并保存为 PNG](./how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 ### [如何在 C# 中解码 PDF417 条码 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

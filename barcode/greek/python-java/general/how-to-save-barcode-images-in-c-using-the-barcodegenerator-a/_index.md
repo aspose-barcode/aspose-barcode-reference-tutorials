@@ -57,10 +57,6 @@ title: Πώς να αποθηκεύσετε εικόνες barcode σε C# χρ�
 url: /el/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε εικόνες barcode σε C# χρησιμοποιώντας το BarcodeGenerator API
 
 Αν χρειάζεστε **how to save barcode** αρχεία από μια εφαρμογή .NET, αυτός ο οδηγός δείχνει τα ακριβή βήματα. Θα δείτε ένα πλήρες **barcode generator example** που δημιουργεί ένα DataBar Stacked Omnidirectional barcode, ρυθμίζει την αναλογία διαστάσεων και αποθηκεύει δύο αρχεία PNG.
@@ -246,8 +242,3 @@ barcodeGen.Save("AnotherBarcode.png", BarCodeImageFormat.Png);
 
 - [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Πώς να χρησιμοποιήσετε έναν barcode generator C# για να δημιουργήσετε DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

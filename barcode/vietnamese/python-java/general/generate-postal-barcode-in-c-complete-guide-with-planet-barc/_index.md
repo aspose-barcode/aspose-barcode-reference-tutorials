@@ -52,10 +52,6 @@ title: Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Toàn Diện v�
 url: /vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Planet Barcode
 
 Bạn đã bao giờ cần **generate postal barcode** trong một dự án .NET nhưng không chắc nên chọn API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi xây dựng giải pháp gửi thư, đặc biệt khi dịch vụ bưu chính yêu cầu một ký hiệu **Planet** cụ thể.  
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch java – Mã Bưu Chính Úc với Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Tạo hình ảnh mã vạch – Code 93 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

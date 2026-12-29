@@ -66,10 +66,6 @@ url: /ar/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط ارتفاع الأعمدة في Java
 
 ## المقدمة
@@ -178,15 +174,8 @@ generator.save(dataDir + "barsHeight.jpg");
 **تم الاختبار مع:** Aspose.BarCode للـ Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: إنشاء باركود CODE_128 بوحدة الحجم](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [إنشاء باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

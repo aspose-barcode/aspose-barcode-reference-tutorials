@@ -57,10 +57,6 @@ title: Java'da Aspose.BarCode ile barkod yönünü nasıl tespit edebilirsiniz
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.BarCode ile barkod yönelimini nasıl tespit ederiz
 
 ## Giriş
@@ -192,10 +188,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Görüntüden Barkod Okuma – Java’da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Barkod Java Okuma: Daha Hızlı Görüntü İşleme için Yüksek Performanslı Barkod Okuyucu](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Java’da Aspose.BarCode kullanarak 1D barkodları nasıl okursunuz](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan dekódoljuk a vonalkódokat Java-ban az Aspose.BarCode segítségével gyorsan
 
 ## Bevezetés
@@ -176,10 +172,3 @@ Most már megtanulta, **hogyan dekódoljuk a vonalkódokat** Java-ban az Aspose.
 - [Vonalkód olvasása Java-ban: Nagy teljesítményű vonalkód olvasó a gyorsabb képfeldolgozáshoz](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – A vonalkód felismerés minőségének százalékos meghatározása](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

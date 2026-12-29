@@ -62,10 +62,6 @@ url: /ko/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테두리 변경 방법 – ITF-14 바코드 테두리 유형 생성
 
 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 ITF‑14 바코드의 **테두리 변경 방법**을 알아봅니다. 포장 라벨링 시스템을 구축하거나 특정 인쇄 표준을 충족해야 할 경우, 테두리 유형을 제어하는 것이 필수적입니다. **C#을 사용한 바코드 생성**을 보여주는 완전하고 실행 가능한 예제를 단계별로 안내하므로, 필요에 맞게 ITF‑14 바코드를 정확히 생성할 수 있습니다.
@@ -205,10 +201,3 @@ Aspose.BarCode 사용에 대한 자세한 정보와 예제는 문서 [here](http
 - [Aspose.BarCode .NET으로 ITF-14 바코드 테두리 맞춤화](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [ITF-14 바코드 맞춤화를 위한 테두리 설정 방법](/barcode/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET을 사용하여 ITF-14 바코드 퀸트 존 만들기](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

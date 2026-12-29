@@ -14,10 +14,6 @@ url: /vi/java/barcode-rendering-techniques/rendering-barcode-printer/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Java và In Mã Vạch với Aspose
 
 ## Giới thiệu
@@ -166,10 +162,3 @@ Bạn đã học cách **generate barcode java**, hiển thị nó trên thành 
 **Cập nhật lần cuối:** 2026-04-05  
 **Kiểm tra với:** Aspose.BarCode 24.12 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

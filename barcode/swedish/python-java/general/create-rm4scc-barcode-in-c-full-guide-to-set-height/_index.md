@@ -31,10 +31,6 @@ title: Skapa RM4SCC-streckkod i C# – Fullständig guide för att ange höjden
 url: /sv/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa RM4SCC-streckkod i C# – Fullständig guide för att ställa in höjd
 
 Har du någonsin behövt **skapa RM4SCC barcode** i en .NET-app men varit osäker på hur du styr dess storlek? Du är inte ensam. Oavsett om du bygger ett postningssystem eller en logistikdashboard, kan rätt streckkodshöjd vara skillnaden mellan en lyckad skanning och en som misslyckas.
@@ -265,8 +261,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man skapar tyst zon för streckkod för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hur man skapar tyst zon för streckkod för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /hi/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET में Codablock F पंक्तियों और स्तंभों को कॉन्फ़िगर करें
 
 इस चरण‑दर‑चरण ट्यूटोरियल में आप Aspose.BarCode for .NET के साथ Codablock F पंक्तियों और स्तंभों को कॉन्फ़िगर करके **create barcode image c#** बनाएँगे। Codablock F एक उच्च‑घनत्व वाला 2D बारकोड है जो **generate shipping label barcode** जैसी अनुप्रयोगों में व्यापक रूप से उपयोग होता है, जैसे पार्सल ट्रैकिंग, वेयरहाउस इन्वेंटरी, और फ्रेट डॉक्यूमेंटेशन। हम प्रत्येक उदाहरण को देखेंगे, समझाएंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है, और दिखाएंगे कि लेबल विनिर्देशों के अनुसार बारकोड आकार को कैसे मिलाएँ।
@@ -190,14 +186,8 @@ A: आधिकारिक डॉक्यूमेंटेशन अतिर
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [कैसे कस्टमाइज़ करें बारकोड - Codablock F एस्पेक्ट रेशियो Aspose.BarCode for .NET के साथ](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और स्तंभ (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET के व्यापक ट्यूटोरियल और उदाहरण](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

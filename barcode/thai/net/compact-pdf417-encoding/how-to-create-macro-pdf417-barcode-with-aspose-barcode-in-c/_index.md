@@ -57,10 +57,6 @@ title: วิธีสร้างบาร์โค้ด Macro PDF417 ด้�
 url: /th/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด macro PDF417 ด้วย Aspose.BarCode ใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด macro PDF417** ในแอปพลิเคชัน .NET นี้ จะสอนขั้นตอนอย่างละเอียด คุณจะได้เห็นวิธีกำหนดค่าเมตาดาต้าเฉพาะ macro, ปรับการตั้งค่าการแสดงผล, และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -260,8 +256,3 @@ CCITT‑16 checksum (`MacroPdf417Checksum`) ให้ชั้นการตร
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# พร้อมตัวเลือก Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [อ่านบาร์โค้ดจากภาพ C# – คู่มือเต็มพร้อม Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

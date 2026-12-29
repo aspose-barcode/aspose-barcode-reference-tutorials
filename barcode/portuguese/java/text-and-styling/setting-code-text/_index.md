@@ -51,10 +51,6 @@ url: /pt/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Código de Barras Code128 em Java – Definir Texto do Código usando Aspose.BarCode
 
 Neste tutorial, você aprenderá como **criar código de barras Code128 Java** usando a biblioteca Aspose.BarCode Java. Seja construindo um sistema de inventário, uma solução de rastreamento de documentos ou qualquer aplicação que precise de códigos de barras, vamos guiá‑lo passo a passo — desde a instanciação de um código de barras **Code128** até a personalização do texto do código e o ajuste fino da largura das barras. Ao final, você terá uma imagem pronta para uso que pode incorporar onde precisar.
@@ -155,18 +151,11 @@ Aspose.BarCode para Java oferece um conjunto abrangente de recursos que simplifi
 **Testado com:** Aspose.BarCode 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar código de barras Data Matrix e definir localização do texto do código em Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Como definir a cor do texto do código de barras em Java com Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Gerar código de barras Java – Definir resolução da imagem com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

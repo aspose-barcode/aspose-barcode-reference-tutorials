@@ -33,10 +33,6 @@ title: PythonでQRコード生成にECIを使用する方法
 url: /ja/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでQRコード生成にECIを使用する方法
 
 QRコードを作成する際に **how to use eci** が必要な場合、このガイドでは正確な手順を示します。テキストからQRを生成し、ビルダーをクリアし、最終的にQR画像を保存する方法を、Python数行で確認できます。
@@ -247,8 +243,3 @@ Happy coding, and enjoy creating multilingual QR codes!
 - [Aspose.Barcode PythonでECIを使用してバーコードを生成する方法](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcodeを使用したPythonでのQRコード画像生成 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Pythonでバーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

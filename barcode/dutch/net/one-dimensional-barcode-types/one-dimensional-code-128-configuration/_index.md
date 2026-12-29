@@ -10,10 +10,6 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eendimensionale Code 128 Configuratie – barcode met checksum
 
 Als je een .NET‑ontwikkelaar bent die op zoek is naar een krachtig hulpmiddel om **barcode with checksum** te genereren, is Aspose.BarCode for .NET jouw oplossing. Deze gids leidt je door het maken van eendimensionale Code 128‑barcodes, legt uit waarom het checksum‑getal belangrijk is, en laat zien hoe dezelfde aanpak past in **barcode generation .NET Core**‑projecten en **inventory barcode .NET**‑scenario’s. Of je nu een magazijnbeheersysteem bouwt of een eenvoudige labelprinter, je ziet hoe eenvoudig het is om betrouwbare, standaarden‑conforme barcodes aan je applicatie toe te voegen.
@@ -138,10 +134,3 @@ A: U kunt hulp zoeken en uw ervaringen delen op het Aspose.BarCode for .NET‑fo
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

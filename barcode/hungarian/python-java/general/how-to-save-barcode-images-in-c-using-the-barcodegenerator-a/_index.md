@@ -55,10 +55,6 @@ title: Hogyan menthetünk vonalkód képeket C#-ban a BarcodeGenerator API haszn
 url: /hu/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkód képeket C#-ban a BarcodeGenerator API használatával
 
 Ha **how to save barcode** fájlokat kell menteni egy .NET alkalmazásból, ez az útmutató pontos lépéseket mutat. Megtekint egy teljes **barcode generator example**-t, amely DataBar Stacked Omnidirectional vonalkódot hoz létre, beállítja annak képarányát, és két PNG fájlt ment.
@@ -242,8 +238,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

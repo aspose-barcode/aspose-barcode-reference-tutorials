@@ -69,10 +69,6 @@ title: دليل الباركود Databar الموسع المتراكم – كي�
 url: /ar/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – دليل C# الكامل
 
 هل تساءلت يومًا كيف تُنشئ شيفرة **databar expanded stacked** دون الحاجة للغوص في وثائق API اللامتناهية؟ لست وحدك. سواء كنت تبني نظام نقاط بيع تجاري أو طابعة ملصقات لوجستية، فإن إتقان هذا النوع من الشيفرات يمكن أن يوفر لك ساعات من التجربة والخطأ.
@@ -275,8 +271,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [إنشاء صورة شيفرة – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [كيفية إنشاء شيفرة Java – دليل التكوين الكامل](/barcode/english/java/barcode-configuration/)
 - [إنشاء شيفرة مع Aspose - ضبط أبعاد X و Y في Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

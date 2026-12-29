@@ -35,10 +35,6 @@ title: Utwórz kod kreskowy pocztowy o niestandardowej szerokości i wysokości 
 url: /pl/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy pocztowy o niestandardowej szerokości i wysokości w C#
 
 Jeśli potrzebujesz **utworzyć kod kreskowy pocztowy** w C#, ten przewodnik pokaże, jak generować kody kreskowe Planet i RM4SCC o dokładnych wymiarach. Po przeczytaniu pierwszych dwóch zdań będziesz znać dokładne wywołania API do **ustawiania szerokości** i **zmiany wysokości kodu kreskowego**, aby tworzyć skanowalne kody spełniające specyfikacje usług pocztowych.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz obraz kodu kreskowego pocztowego w C# – Pełny przewodnik krok po kroku](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

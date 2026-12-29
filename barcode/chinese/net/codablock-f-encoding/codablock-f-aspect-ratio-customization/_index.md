@@ -56,10 +56,6 @@ url: /zh/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 自定义 Codablock F 纵横比
 
 ## 简介
@@ -176,10 +172,3 @@ A: 官方 Aspose.BarCode 文档提供了大量关于大小、颜色、文字等�
 - [如何使用 Aspose.BarCode 自定义条形码 - Codablock F 编码](/barcode/net/codablock-f-encoding/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条形码](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [使用 Aspose.BarCode for .NET 自定义 DotCode 纵横比](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

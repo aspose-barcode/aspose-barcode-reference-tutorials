@@ -42,10 +42,6 @@ url: /ko/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – 시작/정지 기호가 있는 바코드 이미지 생성
 
 ## 소개
@@ -200,11 +196,3 @@ generator.save(dataDir + "startAndStopSymbols.png");
 - [Validate Checksum and Create Codabar Barcode in Java with Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

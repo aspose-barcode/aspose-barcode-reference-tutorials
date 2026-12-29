@@ -51,10 +51,6 @@ title: Jak generować obrazy kodów kreskowych w C# przy użyciu Aspose.BarCode
 url: /pl/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować obrazy kodów kreskowych w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **how to generate barcode** obrazy z ciągu znaków w aplikacji .NET, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak generować standardowe kody kreskowe Planet i RM4SCC, dostosować szerokość pasków dla czytelności oraz **create empty barcode** warianty, w których paski są niewypełnione. Kod działa z najnowszą wersją Aspose.BarCode for .NET (v.24.10) i działa na .NET 6 lub nowszym.
@@ -292,8 +288,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć obraz kodu pocztowego w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Jak wygenerować kod pocztowy w C# z niestandardowymi wymiarami](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [Jak wygenerować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

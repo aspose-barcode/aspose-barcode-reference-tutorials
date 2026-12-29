@@ -32,10 +32,6 @@ title: Cara mengatur barcode di C# – panduan lengkap Aspose.BarCode
 url: /id/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur barcode di C# – panduan lengkap Aspose.BarCode
 
 Jika Anda perlu **cara mengatur barcode** dalam aplikasi .NET, tutorial ini menunjukkan langkah‑langkah tepat menggunakan Aspose.BarCode. Anda akan melihat cara mengubah karakter makro, menyesuaikan parameter visual, dan **membuat file gambar barcode C#** yang dapat disimpan langsung ke disk.
@@ -154,8 +150,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cara membuat teks kode dotcode yang diperluas dengan Aspose.BarCode untuk .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Cara Mengatur Border untuk Kustomisasi Barcode ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

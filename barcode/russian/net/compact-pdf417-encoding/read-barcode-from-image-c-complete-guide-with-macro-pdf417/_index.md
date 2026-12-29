@@ -36,10 +36,6 @@ title: Считывание штрихкода с изображения на C#
 url: /ru/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Считывание штрих‑кода с изображения C# – полное руководство с Macro PDF417
 
 Если вам нужно **считать штрих‑код с изображения C#**, это руководство покажет готовое решение. С помощью библиотеки Aspose.BarCode for .NET вы сможете декодировать штрих‑код Macro PDF417, извлечь его базовые данные и получить все расширенные свойства, которые предоставляет формат.
@@ -221,16 +217,9 @@ Press any key to exit...
 
 *Удачной разработки! Если возникнут проблемы, проверьте, действительно ли изображение содержит штрих‑код Macro PDF417 и соответствует ли версия Aspose.BarCode вашей среде .NET.*
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Read barcode from image in C# – BarCodeReader tutorial](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

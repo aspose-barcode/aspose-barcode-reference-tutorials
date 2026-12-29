@@ -32,10 +32,6 @@ title: สร้างบาร์โค้ด PDF417 และสร้าง�
 url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด PDF417 และสร้างไฟล์ PNG ของบาร์โค้ดใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด PDF417** สำหรับบัตรโดยสาร, ตั๋ว, หรือแท็กสินค้าคงคลัง, คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนการทำใน C# อย่างละเอียด ในบรรทัดแรก ๆ คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้างบาร์โค้ด PDF417 และบันทึกเป็นภาพ PNG คุณยังจะได้เรียนรู้ **วิธีสร้าง PDF417** ด้วยการจัดวางแบบกำหนดเองเพื่อให้บาร์โค้ดมีขนาดตรงตามที่คุณต้องการ.
@@ -234,8 +230,3 @@ generator.Parameters.Barcode.ShowCodeText = true;
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [สร้างบาร์โค้ด PDF417 ด้วยการจัดวางแบบกำหนดเองใน C# โดยใช้ Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# – ตัวอย่างสั้น](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

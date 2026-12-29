@@ -31,10 +31,6 @@ title: สร้างข้อความโค้ดที่ขยายแ�
 url: /th/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง extended codetext และสร้าง QR barcode ด้วย Python
 
 หากคุณต้องการ **build extended codetext** ด้วย Python คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้ค้นพบ **วิธีเพิ่มข้อมูล ECI** และ **สร้าง QR barcode ด้วย Python** โดยใช้ไลบรารี Aspose.BarCode
@@ -225,8 +221,3 @@ ABC123Привет
 - [วิธีสร้าง barcode พร้อม ECI ด้วย Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [วิธีสร้าง QR Code Image ด้วย Python และ Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [วิธีสร้าง barcode ด้วย Aspose.BarCode ใน Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

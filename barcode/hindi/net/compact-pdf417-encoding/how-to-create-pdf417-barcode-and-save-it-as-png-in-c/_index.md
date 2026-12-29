@@ -51,10 +51,6 @@ title: C# में PDF417 बारकोड कैसे बनाएं औ�
 url: /hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड कैसे बनाएं और C# में PNG के रूप में सहेजें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड बनाना** है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आपको एक तैयार‑से‑उपयोग C# स्निपेट मिलेगा जो उच्च‑गुणवत्ता वाली **बारकोड PNG** फ़ाइल उत्पन्न करता है, और आप आउटपुट को प्रभावित करने वाली प्रत्येक सेटिंग को समझ पाएँगे।
@@ -256,8 +252,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [C# में pdf417 बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# में माइक्रो pdf417 बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [C# में कॉम्पैक्ट मोड के साथ PDF417 बारकोड कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

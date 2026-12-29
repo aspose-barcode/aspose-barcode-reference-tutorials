@@ -33,10 +33,6 @@ title: Hogyan használjuk a C# vonalkódgenerátort a Planet vonalkódhoz
 url: /hu/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a C# nyelvű vonalkódgenerátort Planet vonalkódhoz
 
 Ha **C# nyelvű vonalkódgenerátort** keres, amely képes Planet vonalkódot előállítani, ez az útmutató teljes megoldást nyújt. Megtanulja, **hogyan generáljon vonalkód** adatot, testre szabja a megjelenést, és **exportálja a vonalkód képet** PNG fájlként néhány sor kóddal.
@@ -182,17 +178,10 @@ Ezek a kiegészítések mélyítik a vonalkód automatizálásának megértésé
 
 **Összefoglalás:** Ez a tutorial egy teljes **C# nyelvű vonalkódgenerátor** munkafolyamatot mutat be – Planet vonalkód létrehozása, megjelenés testreszabása, és **vonalkód kép exportálása** PNG‑ként. Ugyanezt a mintát alkalmazhatja más szimbólumokra, képformátumokra és kimeneti célokra. Jó kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

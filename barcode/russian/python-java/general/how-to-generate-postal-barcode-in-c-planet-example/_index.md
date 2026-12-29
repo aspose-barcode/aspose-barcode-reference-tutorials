@@ -52,10 +52,6 @@ title: Как сгенерировать почтовый штрих‑код в
 url: /ru/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать почтовый штрих‑код в C# – пример Planet
 
 Если вам нужно сгенерировать почтовый штрих‑код в C#, это руководство проведёт вас через полное решение. Вы увидите практический пример штрих‑кода Planet, который кодирует числовую строку, позволяет задать ширину штрих‑кода и сохраняет как заполненные, так и пустые изображения полос.
@@ -239,8 +235,3 @@ namespace PostalBarcodeDemo
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

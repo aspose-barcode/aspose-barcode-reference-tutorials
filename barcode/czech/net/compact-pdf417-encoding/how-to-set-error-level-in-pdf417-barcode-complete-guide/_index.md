@@ -54,10 +54,6 @@ title: Jak nastavit úroveň chyb v PDF417 čárovém kódu – kompletní prův
 url: /cs/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit úroveň chyb v PDF417 čárovém kódu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak nastavit chybu** při generování PDF417 čárového kódu? Nejste sami — většina vývojářů narazí na tento problém, když potřebují odolnější čárový kód pro skenování v drsných podmínkách. Dobrá zpráva? Nastavení úrovně korekce chyb je s Aspose.BarCode hračka a zároveň se naučíte **jak generovat PDF417** s vlastním textem.
@@ -178,8 +174,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

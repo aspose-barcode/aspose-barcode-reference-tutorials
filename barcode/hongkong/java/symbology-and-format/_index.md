@@ -14,10 +14,6 @@ url: /zh-hant/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 QR Code Java – 符號與格式
 
 ## 簡介
@@ -117,10 +113,3 @@ A: 當然可以——函式庫能遍歷 PDF 的每一頁，並從任意頁面擷
 **最後更新：** 2026-04-29  
 **測試環境：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

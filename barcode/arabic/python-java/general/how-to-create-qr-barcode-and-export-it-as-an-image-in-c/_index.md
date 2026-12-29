@@ -33,10 +33,6 @@ title: كيفية إنشاء رمز QR وتصديره كصورة في C#
 url: /ar/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز QR باركود وتصديره كصورة في C#
 
 إذا كنت بحاجة إلى **create QR barcode** لحملة تسويقية، أو نظام جرد، أو تدفق مصادقة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سنستعرض عملية إنشاء صورة رمز QR، وتمكين ECI لأحرف UTF‑8، وتصدير النتيجة إلى ملف PNG—كل ذلك باستخدام فئة **BarcodeGenerator** من مكتبة Aspose.BarCode.
@@ -202,7 +198,6 @@ using (MemoryStream ms = new MemoryStream())
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -210,8 +205,3 @@ using (MemoryStream ms = new MemoryStream())
 - [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية إنشاء رمز QR في جافا باستخدام مكتبة Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

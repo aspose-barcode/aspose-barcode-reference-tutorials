@@ -60,10 +60,6 @@ url: /id/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG Barcode – Rasio Aspek DataMatrix – Aspose.BarCode
 
 Membuat **barcode PNG** dengan rasio aspek DataMatrix khusus adalah kebutuhan umum ketika Anda perlu **membuat file barcode PNG** yang sesuai dengan batasan tata letak tertentu. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk **membuat file barcode PNG** menggunakan Aspose.BarCode untuk .NET, menjelaskan mengapa Anda mungkin ingin menyesuaikan rasio aspek, dan menunjukkan cara menyempurnakan output untuk aplikasi Anda.
@@ -178,15 +174,8 @@ Untuk eksplorasi lebih mendalam, lihat [dokumentasi](https://reference.aspose.co
 **Diuji Dengan:** Aspose.BarCode 24.12 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Barcode DataMatrix – Panduan Pro dengan Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Kuasi Enkoding DataMatrix dalam ASCII dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

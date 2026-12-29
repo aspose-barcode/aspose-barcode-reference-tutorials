@@ -51,10 +51,6 @@ title: Hogyan állítsuk be az Aspose licencet Pythonban – licenc betöltése 
 url: /hu/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet Pythonban – licenc betöltése io-val példaként
 
 Ha **hogyan állítsuk be az Aspose licencet** a Aspose.BarCode könyvtárhoz Pythonban, ez a tutorial egy kész‑a‑futtatásra megoldást nyújt. Megmutatjuk, hogyan állítsuk be az Aspose licencet és **licenc betöltése io-val**, amikor a licencfájl beágyazott, letöltött vagy más módon streamként kerül biztosításra.
@@ -213,8 +209,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

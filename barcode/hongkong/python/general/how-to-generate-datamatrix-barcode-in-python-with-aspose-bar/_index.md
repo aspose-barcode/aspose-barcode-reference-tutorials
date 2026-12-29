@@ -48,10 +48,6 @@ title: 如何在 Python 中使用 Aspose.BarCode 生成 DataMatrix 條碼
 url: /zh-hant/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.BarCode 產生 DataMatrix 條碼
 
 如果您需要在 Python 中 **產生 DataMatrix 條碼** 並 **編碼俄文文字**，本指南會向您展示完整步驟。您將看到一個完整、可執行的範例，該範例會建立擴充的 codetext、設定條碼，並在單一腳本中儲存圖像。
@@ -239,8 +235,3 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [在 Aspose.BarCode for .NET (C#) 中以 ASCII 模式產生 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

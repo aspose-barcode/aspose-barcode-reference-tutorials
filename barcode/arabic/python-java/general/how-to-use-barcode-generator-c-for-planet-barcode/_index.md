@@ -33,10 +33,6 @@ title: كيفية استخدام مولد الباركود C# لباركود Pla
 url: /ar/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود C# لباركود بلانيت
 
 إذا كنت بحاجة إلى **barcode generator C#** يمكنه إنشاء باركود بلانيت، فإن هذا الدليل يقدم لك حلاً كاملاً. ستتعلم **how to generate barcode**، وتخصيص المظهر، و**export barcode image** كملف PNG ببضع أسطر من الشيفرة فقط.
@@ -189,8 +185,3 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 QR 代码 java – 在单个图像上生成多个条形码
 
 ## 介绍
@@ -240,10 +236,3 @@ A: 确认 `offset` 和画布尺寸计算正确考虑了所有条形码的高度�
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 使用 C# 创建邮政条形码 – 完整生成器示例
 url: /zh/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建邮政条形码 – 完整生成器示例
 
 有没有想过如何在 .NET 项目中 **创建邮政条形码** 而不必在海量文档中苦苦搜索？你并不孤单。无论是构建邮件标签系统还是自动化批量邮资，生成干净的条形码 PNG 是必备技能。在本教程中，我们将逐步演示一个完整的 **条形码生成器示例**，准确展示如何 **导出条形码图像** 为 **条形码 PNG 格式** 的文件。
@@ -266,8 +262,3 @@ class Program
 - [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [如何使用 Aspose.BarCode for .NET 创建 dotcode 扩展代码文本](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [如何在 .NET 中创建带错误纠正的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

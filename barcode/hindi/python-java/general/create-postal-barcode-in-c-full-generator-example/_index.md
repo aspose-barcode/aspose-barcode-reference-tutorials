@@ -62,10 +62,6 @@ title: C# में पोस्टल बारकोड बनाएं – �
 url: /hi/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पोस्टल बारकोड बनाएं – पूर्ण जेनरेटर उदाहरण
 
 क्या आपने कभी सोचा है कि **पोस्टल बारकोड** को .NET प्रोजेक्ट में कैसे **बनाया** जाए बिना अनगिनत दस्तावेज़ों में घूसे? आप अकेले नहीं हैं। चाहे आप एक मेलिंग लेबल सिस्टम बना रहे हों या बड़े पैमाने पर पोस्टेज को ऑटोमेट कर रहे हों, एक साफ़ बारकोड PNG बनाना एक आवश्यक कौशल है। इस ट्यूटोरियल में हम एक पूर्ण **बारकोड जेनरेटर उदाहरण** के माध्यम से दिखाएंगे कि **बारकोड इमेज** फ़ाइलों को **बारकोड PNG फ़ॉर्मेट** में कैसे **एक्सपोर्ट** किया जाए।
@@ -271,8 +267,3 @@ class Program
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

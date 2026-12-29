@@ -37,10 +37,6 @@ title: Jak stworzyć kod kreskowy Databar stacked w C# – przewodnik krok po kr
 url: /pl/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy databar stacked w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **create databar stacked barcode** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak skonfigurować wymiar X, zmienić współczynnik proporcji i zapisać kod kreskowy jako pliki PNG.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć obrazy PNG databar w C# i Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Jak ustawić kolumny dla kodu kreskowego Databar Expanded Stacked – kompletny przewodnik C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional barcode w C# – kompletny przewodnik](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Wie man einen Post‑Barcode in C# generiert – Planetenbeispiel
 url: /de/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Postleitzahlen‑Barcode in C# erzeugt – Planet‑Beispiel
 
 Wenn Sie einen Postleitzahlen‑Barcode in C# erzeugen müssen, führt Sie diese Anleitung durch eine vollständige Lösung. Sie sehen ein praktisches Planet‑Barcode‑Beispiel, das einen numerischen String codiert, die Barcode‑Breite einstellbar macht und sowohl gefüllte als auch leere Balken‑Bilder speichert.
@@ -232,17 +228,10 @@ namespace PostalBarcodeDemo
 3. `PostalPlanetFilledBars.png` und `PostalPlanetEmptyBars.png` im Ordner `bin/Debug/net6.0` finden.  
 4. Jede Bilddatei öffnen; Sie sollten eine Reihe vertikaler Balken sehen, die den numerischen String darstellen.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

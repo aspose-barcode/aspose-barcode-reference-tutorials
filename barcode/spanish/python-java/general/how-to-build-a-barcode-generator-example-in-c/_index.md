@@ -35,10 +35,6 @@ title: Cómo crear un ejemplo de generador de códigos de barras en C#
 url: /es/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de generador de códigos de barras en C# – guía completa de programación
 
 Si necesitas un **ejemplo de generador de códigos de barras** para un proyecto .NET, esta guía te muestra exactamente cómo crear, configurar y guardar un código de barras DataBar Omni‑Directional usando C#. Aprenderás a cambiar la altura, ajustar las dimensiones del código de barras y generar una imagen PNG de alta calidad, todo en una única aplicación de consola ejecutable.
@@ -263,17 +259,10 @@ A continuación, explora temas relacionados como **creación de códigos QR con 
 
 ¡Feliz codificación, y que tus códigos de barras siempre sean escaneables!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

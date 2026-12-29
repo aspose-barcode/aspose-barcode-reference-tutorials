@@ -37,10 +37,6 @@ title: Hogyan generáljunk vonalkód képet C#‑ban DataBar Stacked Omni‑Dire
 url: /hu/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képet C#-ban DataBar Stacked Omni‑Directional használatával
 
 Ha **hogyan generáljunk vonalkód képet** kell egy .NET alkalmazásban, ez a bemutató pontos lépéseket mutat. Megmutatjuk, hogyan hozhat létre DataBar Stacked Omni‑Directional vonalkódot, állíthatja be annak képarányát, és exportálhatja az eredményt PNG fájlokként.
@@ -205,8 +201,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

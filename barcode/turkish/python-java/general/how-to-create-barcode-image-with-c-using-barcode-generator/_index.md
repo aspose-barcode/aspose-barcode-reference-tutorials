@@ -35,10 +35,6 @@ title: C# kullanarak Barcode Generator ile barkod resmi nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Barcode Generator kullanarak barkod resmi oluşturma
 
 Bir .NET uygulamasında **barkod resmi oluşturma** ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Barcode Generator C# kütüphanesini kullanarak bir DataBar stacked omnidirectional barkod oluşturacak, piksel boyutunu ayarlayacak ve en‑boy oranını değiştirecek eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -184,8 +180,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta barkod resmi oluşturma ve en‑boy oranını ayarlama](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [C#'ta barkod seti özel boyutta oluşturma ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C# barcode generator kullanarak DataBar barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

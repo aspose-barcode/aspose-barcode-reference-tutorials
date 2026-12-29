@@ -34,10 +34,6 @@ title: كيفية إنشاء مجموعة باركود بحجم مخصص وحف�
 url: /ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة باركود بحجم مخصص وحفظ الصورة في C#
 
 إذا كنت تحتاج إلى **كيفية إنشاء باركود** في تطبيق .NET، فإن هذا الدرس يوضح لك حلاً كاملاً. ستتعرف على كيفية تعديل **حجم الباركود المخصص** و**حفظ صورة الباركود** باستخدام بضع أسطر فقط من كود C#.
@@ -199,8 +195,3 @@ Saved DatabarAspectRatio15.jpg
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ar/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين قابلية قراءة الباركود باستخدام نسبة العرض‑الضيق لـ CODE_128
 
 ## مقدمة
@@ -189,15 +185,8 @@ generator.save(dataDir + "wideNarrowRatio.png");
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [كشف اتجاه الباركود في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [كيفية إنشاء صور باركود code128 في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

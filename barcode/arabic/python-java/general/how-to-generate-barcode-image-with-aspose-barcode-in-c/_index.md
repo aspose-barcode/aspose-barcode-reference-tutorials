@@ -36,10 +36,6 @@ title: كيفية إنشاء صورة الباركود باستخدام Aspose.B
 url: /ar/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة الباركود باستخدام Aspose.BarCode في C#
 
 إذا كنت بحاجة إلى **كيفية إنشاء صورة باركود** لنظام تجزئة أو لوجستيات، فإن هذا الدليل يشرح لك حلاً كاملاً وجاهزًا للإنتاج. ستتعرف على كيفية إنشاء باركود DataBar Expanded يتوافق مع معايير GS1، وكيفية تشغيل وإيقاف التحقق من GS1، وكيفية التقاط أخطاء الترميز بشكل سلس.
@@ -259,8 +255,3 @@ Encoding error: The code text does not follow the GS1 format.
 - [كيفية إنشاء وضبط ارتفاع الباركود أحادي البعد Databar باستخدام Aspose.BarCode للـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode للـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode للـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

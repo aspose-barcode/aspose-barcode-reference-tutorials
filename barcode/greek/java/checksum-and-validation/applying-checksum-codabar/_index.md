@@ -16,10 +16,6 @@ url: /el/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode codabar java με έλεγχο αθροίσματος
 
 ## Εισαγωγή
@@ -160,10 +156,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **Τελευταία Ενημέρωση:** 2026-04-05  
 **Δοκιμάστηκε Με:** Aspose.BarCode for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

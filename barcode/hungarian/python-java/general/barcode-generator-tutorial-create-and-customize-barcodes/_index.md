@@ -35,10 +35,6 @@ title: 'Vonalkód-generátor útmutató: vonalkódok létrehozása és testresza
 url: /hu/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generátor oktatóanyag: vonalkódok létrehozása és testreszabása
 
 Ha **barcode generator tutorial**-ra van szükséged, ez az útmutató végigvezet a teljes folyamaton, amely során szövegből hozol létre egy vonalkódot, testreszabod a megjelenését, és képként exportálod. Akár szállítási címke rendszert, akár termékkészlet‑kezelő eszközt építesz, néhány kódsorral megmutatjuk, hogyan testreszabhatod a vonalkód méreteit, színeit és fájlformátumát.
@@ -187,8 +183,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Tanulja meg, hogyan generáljon és helyezzen el vonalkód szöveget Java‑ban az Aspose.BarCode segítségével – Szöveg és stílus testreszabása](/barcode/english/java/text-and-styling/)
 - [Hogyan hozzon létre code128 vonalkód képeket Java‑ban az Aspose.BarCode használatával](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hogyan generáljon vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

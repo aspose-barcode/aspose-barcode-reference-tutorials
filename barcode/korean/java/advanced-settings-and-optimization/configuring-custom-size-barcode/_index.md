@@ -49,10 +49,6 @@ url: /ko/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용한 Java 사용자 지정 바코드 크기 설정 방법
 
 ## 소개
@@ -210,11 +206,3 @@ A: 예, API는 스트리밍 아키텍처를 사용해 전체 이미지를 메모
 - [Aspose로 바코드 만들기 - Java에서 X & Y 차원 설정](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Java에서 바코드 생성 방법: 전체 이미지 크기 만들기 및 설정](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Aspose.BarCode를 사용해 Java에서 작은 바코드 라벨 만들기](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

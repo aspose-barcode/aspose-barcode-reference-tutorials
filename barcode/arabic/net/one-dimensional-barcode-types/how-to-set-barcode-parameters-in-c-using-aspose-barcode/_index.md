@@ -31,10 +31,6 @@ title: كيفية ضبط معلمات الباركود في C# باستخدام 
 url: /ar/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط معلمات الباركود في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **how to set barcode** في مشروع C#، فإن هذا الدليل يوضح العملية بالكامل. ستتعلم كيفية إنشاء باركود، ضبط بعد X، اختيار عدد الأعمدة، وحفظ النتيجة كملف PNG—كل ذلك في مثال واحد قابل للتنفيذ.
@@ -197,8 +193,3 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

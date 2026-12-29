@@ -31,10 +31,6 @@ title: C# में RM4SCC बारकोड बनाएं – ऊँचा�
 url: /hi/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में RM4SCC बारकोड बनाएं – ऊँचाई सेट करने के लिए पूर्ण गाइड
 
 क्या आपको कभी .NET ऐप में **create RM4SCC barcode** बनाने की ज़रूरत पड़ी लेकिन आप इसकी साइज को कैसे नियंत्रित करें, यह नहीं पता था? आप अकेले नहीं हैं। चाहे आप एक मेलिंग सिस्टम बना रहे हों या लॉजिस्टिक्स डैशबोर्ड, सही बारकोड ऊँचाई होना यह तय कर सकता है कि स्कैन सफल हो या विफल।
@@ -265,8 +261,3 @@ dotnet run
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

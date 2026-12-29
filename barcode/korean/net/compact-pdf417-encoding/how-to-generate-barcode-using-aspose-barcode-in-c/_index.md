@@ -63,10 +63,6 @@ title: C#에서 Aspose.Barcode를 사용하여 바코드 생성하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Barcode를 사용해 바코드 생성하기
 
 데스크톱 또는 웹 애플리케이션에서 **바코드 생성 방법**이 필요하다면, Aspose.Barcode가 간단한 API를 제공합니다. 이 튜토리얼에서는 MicroPdf417 바코드를 생성하고, 크기를 커스터마이징한 뒤 PNG 파일로 저장하는 방법을 정확히 보여줍니다. 또한 IDE를 떠나지 않고 **Aspose로 바코드 만들기**를 다른 포맷에도 적용하는 방법을 확인할 수 있습니다.
@@ -241,17 +237,10 @@ MicroPdf417는 최대 1 KB까지 저장할 수 있습니다. 더 큰 데이터
 
 더 탐구하고 싶나요? URL 단축을 위한 QR 코드 생성, Aspose.PDF를 활용한 PDF 보고서에 바코드 삽입, 재고 관리를 위한 배치 바코드 자동화 등을 시도해 보세요. 각 시나리오는 여기서 배운 핵심 개념을 그대로 활용합니다. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

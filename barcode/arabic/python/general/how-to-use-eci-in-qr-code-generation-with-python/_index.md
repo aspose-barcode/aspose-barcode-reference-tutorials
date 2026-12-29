@@ -35,10 +35,6 @@ title: كيفية استخدام ECI في توليد رموز QR باستخدا�
 url: /ar/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام ECI في إنشاء رموز QR باستخدام Python
 
 إذا كنت تحتاج إلى **how to use eci** عند إنشاء رموز QR، فإن هذا الدليل يوضح الخطوات الدقيقة. ستتعرف على كيفية إنشاء QR من نص، مسح الـ builder، وأخيرًا حفظ صورة QR—كل ذلك ببضع أسطر من Python.
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية إنشاء باركود في Python – دليل خطوة بخطوة كامل](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

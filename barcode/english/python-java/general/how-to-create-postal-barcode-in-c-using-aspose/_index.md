@@ -34,10 +34,6 @@ title: How to create postal barcode in C# using Aspose
 url: /python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create postal barcode in C# using Aspose
 
 If you need to **create postal barcode** for a mailing workflow, this guide shows you the exact steps. You’ll see how to configure a barcode generator C# object, adjust dimensions, and produce a PNG image that meets postal standards.
@@ -151,17 +147,10 @@ You now know how to **create postal barcode** in C# with Aspose.Barcode, how to 
 
 Ready to explore more? Try adding QR codes to the same document, or integrate the generated PNG into an email template using the `System.Net.Mail` API. The same **barcode generator c#** pattern works for all supported symbologies, giving you a flexible foundation for future projects.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

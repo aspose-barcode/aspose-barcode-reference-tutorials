@@ -32,10 +32,6 @@ title: วิธีตั้งความกว้างและสร้า�
 url: /th/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความกว้างและสร้าง Planet barcode ด้วย C#
 
 หากคุณต้องการ **how to set width** สำหรับ Planet barcode คู่มือนี้จะแสดงขั้นตอนทั้งหมด คุณจะได้เห็น **how to make empty** bars, **how to fill bars**, และขั้นตอนที่แน่นอนเพื่อ **generate Planet barcode** ด้วย Aspose.BarCode สำหรับ .NET
@@ -182,8 +178,3 @@ Both barcodes generated successfully.
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /vi/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy tỷ lệ phần trăm chất lượng mã vạch bằng Aspose.Barcode Java
 
 ## Giới thiệu
@@ -176,8 +172,6 @@ Bằng cách tận dụng **Aspose.Barcode Java**, bạn có thể dễ dàng l�
 **Kiểm tra với:** Aspose.Barcode Java 24.11  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Đọc mã vạch từ ảnh – Làm chủ việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
@@ -209,10 +203,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

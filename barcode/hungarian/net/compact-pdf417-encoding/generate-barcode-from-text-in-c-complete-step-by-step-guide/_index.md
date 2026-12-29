@@ -36,10 +36,6 @@ title: Barcode generálása c# – teljes lépésről‑lépésre útmutató
 url: /hu/net/compact-pdf417-encoding/generate-barcode-from-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generálása C# – teljes lépésről‑lépésre útmutató
 
 Ha **generate barcode c#**-ra van szükséged egy .NET alkalmazásban, ez az útmutató végigvezet a teljes folyamaton. Megmutatjuk, hogyan generálj vonalkódot, kezeld a speciális karaktereket, és hogyan hozz létre egy PDF417 vonalkód C# megvalósítást, amely azonnal működik.
@@ -295,10 +291,3 @@ A: Igen. Használd a `BarcodeGenerator.Image` tulajdonságot egy logó kép bet�
 - [PDF417 vonalkód létrehozása Aspose Barcode segítségével – Lépésről‑lépésre útmutató](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
 - [PNG vonalkód generálása az Aspose.BarCode for .NET segítségével: Egydimenziós kitöltött sávok](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

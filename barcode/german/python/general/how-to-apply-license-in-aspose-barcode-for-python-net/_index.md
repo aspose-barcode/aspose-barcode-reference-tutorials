@@ -55,10 +55,6 @@ title: Wie man die Lizenz in Aspose.BarCode für Python.NET anwendet
 url: /de/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So wenden Sie eine Lizenz in Aspose.BarCode für Python.NET an
 
 Haben Sie sich jemals gefragt, **wie man eine Lizenz** auf die Aspose.BarCode‑Bibliothek anwendet, wenn Sie Python.NET‑Code schreiben? Sie sind nicht allein – viele Entwickler stoßen beim ersten Versuch, den vollen Funktionsumfang freizuschalten, auf dieses Problem. Die gute Nachricht? Es ist ziemlich einfach, sobald Sie die genauen Schritte kennen.
@@ -247,14 +243,8 @@ Falls Sie auf Probleme stoßen, prüfen Sie den Pfad erneut, stellen Sie sicher,
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

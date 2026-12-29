@@ -33,10 +33,6 @@ title: Hogyan építsünk fel egy vonalkód-generátor példát C#-ban a Planet 
 url: /hu/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód-generátor példa C#‑ban – Planet vonalkód generálása és vonalkód kép létrehozása
 
 Ha **barcode generator example**‑ra van szüksége C#‑ban, ez az útmutató pontosan megmutatja, hogyan generáljon Planet vonalkódot és hozzon létre vonalkód képet C#‑ban néhány kódsorral. Egy teljes, azonnal futtatható megoldást láthat, amelyet bármely .NET projektbe beilleszthet.
@@ -210,8 +206,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [planet vonalkód kép létrehozása – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Vonalkód kép létrehozása C#‑ban barcode generator example‑vel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

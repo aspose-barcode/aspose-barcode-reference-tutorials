@@ -31,10 +31,6 @@ title: Создавайте изображения почтовых штрихк
 url: /ru/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображений почтовых штрих‑кодов – легко изменяйте высоту штрих‑кода
 
 Когда‑нибудь вам нужно было **создать изображения почтовых штрих‑кодов**, но вы не знали, как управлять высотой полосы? Вы не одиноки; многие разработчики сталкиваются с этой проблемой при работе со штрих‑кодами Planet или RM4SCC. Хорошая новость в том, что высоту можно изменить, изменив всего пару свойств — без необходимости копаться в непонятной документации.
@@ -215,8 +211,3 @@ class Program
 - [Создать штрих‑код с пользовательской высотой – одноразмерные штрих‑коды](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

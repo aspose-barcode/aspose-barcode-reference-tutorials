@@ -94,10 +94,6 @@ title: Wie man QR-Bytes des Barcode-Generators in C# verwendet
 url: /de/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Barcode‑Generator QR‑Bytes in C# verwendet
 
 Wenn Sie mit rohen Byte‑Daten in einem QR‑Barcode arbeiten müssen, ermöglicht der **barcode generator QR bytes**‑Ansatz, exakt das zu kodieren, was Sie bereitstellen. Dieses Tutorial führt Sie durch das Erstellen eines QR‑Codes aus einem Byte‑Array und das **Anpassen der QR‑Code‑Größe** in C#.
@@ -246,14 +242,8 @@ Sie verfügen nun über eine vollständige **barcode generator QR bytes**‑Lös
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Aztec‑Bytes mit dem Barcode‑Generator .NET kodiert](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Wie man die Barcode‑Generierung von Aspose verwendet, um die Barcode‑Größe in C# anzupassen](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Barcode‑Generator‑Tutorial: Erstellen und Anpassen von Barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /th/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแสดงภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode
 
 ## บทนำ
@@ -158,11 +154,3 @@ A: มี, สามารถรับไลเซนส์ชั่วครา
 - [วิธีสร้างบาร์โค้ด Java: บันทึกเป็นสตรีมด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [สร้างบาร์โค้ด Java – ตั้งความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [วิธีสร้างภาพบาร์โค้ด Java – เพิ่มขอบด้วย Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

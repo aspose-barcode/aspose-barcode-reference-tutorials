@@ -10,10 +10,6 @@ url: /hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 बारकोड क्वाइट ज़ोन कॉन्फ़िगरेशन
 
 ## परिचय
@@ -141,10 +137,3 @@ Aspose.BarCode for .NET एक फ्री ट्रायल संस्क�
 **अंतिम अपडेट:** 2026-02-22  
 **परीक्षित संस्करण:** Aspose.BarCode 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

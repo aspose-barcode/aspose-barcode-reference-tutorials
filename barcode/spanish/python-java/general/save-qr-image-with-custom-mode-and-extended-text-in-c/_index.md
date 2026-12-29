@@ -62,10 +62,6 @@ title: Guardar imagen QR con modo personalizado y texto extendido en C#
 url: /es/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar imagen QR con modo personalizado y texto extendido en C#
 
 Si necesitas **guardar imagen QR** mientras controlas el modo de codificación, esta guía te muestra exactamente cómo hacerlo. Aprenderás a establecer el modo QR, personalizar la apariencia del código de barras y crear un código QR extendido que combina varios conjuntos de caracteres, incluido texto UTF‑8.
@@ -237,8 +233,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar código de barras como imagen – guía completa en C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Crear imagen de código de barras y guardar en formato PNG en C# con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Cómo generar imagen de código QR en Python con Aspose.Barcode – Guía completa](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

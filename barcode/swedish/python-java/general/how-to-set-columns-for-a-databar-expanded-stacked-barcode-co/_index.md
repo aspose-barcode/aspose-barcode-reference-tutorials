@@ -38,10 +38,6 @@ title: Hur man ställer in kolumner för en Databar Expanded Stacked‑streckkod
 url: /sv/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in kolumner för en Databar Expanded Stacked streckkod – komplett C#-guide
 
 Om du behöver **how to set columns** för en Databar Expanded Stacked streckkod, visar den här handledningen exakt hur du går tillväga. Oavsett om du bygger ett detaljhandels‑etiketteringssystem eller en logistikapplikation, låter kontroll av kolumner och rader dig finjustera streckkodens storlek och skanningspålitlighet. Dessutom kommer du att se **how to generate barcode** bilder, justera antalet rader och korrekt **barcode save file** till disk.
@@ -217,8 +213,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod – endimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

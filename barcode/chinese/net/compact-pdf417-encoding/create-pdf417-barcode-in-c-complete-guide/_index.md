@@ -30,10 +30,6 @@ title: 在 C# 中创建 PDF417 条码 – 完整指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF417 条形码 – 完整指南
 
 如果你需要在 .NET 应用程序中**创建 PDF417 条形码**，本教程将手把手教你。你将看到一个完整、可运行的示例，生成 PDF417 条形码，定制其列和行布局，并将结果保存为 PNG 图像。
@@ -196,7 +192,6 @@ var generator = new BarcodeGenerator(
 
 祝编码愉快，尽情在你的应用中嵌入强大的 PDF417 符号！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术基础上进一步深入。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索替代实现方式。
@@ -204,8 +199,3 @@ var generator = new BarcodeGenerator(
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Aspose barcode example: generate Macro PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Generate PDF417 barcode C# – complete guide with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

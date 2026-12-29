@@ -62,10 +62,6 @@ title: QR-kép mentése egyéni móddal és kiterjesztett szöveggel C#-ban
 url: /hu/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR kép mentése egyéni móddal és kiterjesztett szöveggel C#-ban
 
 Ha **QR képet szeretne menteni** miközben a kódolási módot is szabályozza, ez az útmutató pontosan megmutatja, hogyan teheti meg. Megtanulja, hogyan állítsa be a QR módot, testreszabja a vonalkód megjelenését, és hogyan hozza létre a kiterjesztett QR kódot, amely több karakterkészletet kever – beleértve az UTF‑8 szöveget is.
@@ -237,8 +233,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a vonalkódot képként – teljes C# útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Vonalkód kép létrehozása és PNG formátumban mentése C#-ban az Aspose.BarCode használatával](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Hogyan generáljon QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

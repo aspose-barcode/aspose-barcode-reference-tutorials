@@ -39,10 +39,6 @@ url: /zh/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成带校验和的 Codabar 条形码 (Aspose.BarCode .NET)
 
 Codabar 是一种广泛采用的线性条形码符号，应用于物流、图书馆和医疗保健。**生成带校验和的 Codabar 条形码** 能显著提升数据完整性，捕获转录错误，防止问题发生。在本教程中，您将学习如何在使用 Aspose.BarCode for .NET *生成 Codabar 条形码* 时添加校验和，并看到 Mod10 和 Mod16 两种校验和模式的实际效果。
@@ -143,8 +139,6 @@ A: 实例化一个 `BarcodeGenerator`，在每次迭代中更新 `CodeText` 属�
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,8 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [在 Aspose.BarCode for .NET 中生成带起止字符的 Codabar 条形码](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET 的综合教程和示例](/barcode/net/)
 - [生成 DataMatrix 条形码 – Aspose.BarCode 专业指南](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

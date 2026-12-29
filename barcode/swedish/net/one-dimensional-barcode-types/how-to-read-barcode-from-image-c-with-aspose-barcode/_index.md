@@ -34,10 +34,6 @@ title: Hur man läser streckkod från bild i C# med Aspose.BarCode
 url: /sv/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser streckkod från bild C# med Aspose.BarCode
 
 Om du behöver **läsa streckkod från bild C#**, visar den här handledningen en färdig‑till‑körning‑lösning. Du kommer att lära dig hur du laddar en PNG‑fil, anropar Aspose.BarCode `BarCodeReader` och extraherar Macro PDF417‑metadata som många frakt‑ och lagerhanteringssystem förlitar sig på.
@@ -215,8 +211,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man läser macro PDF417 streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [Hur man avkodar PDF417 streckkoder i C# och läser streckkod bild C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Generera PDF417 streckkod bild med Aspose.BarCode i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

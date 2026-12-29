@@ -12,10 +12,6 @@ url: /ja/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.BarCodeを使用してバーコードのテキスト色を設定する
 
 ## 概要
@@ -122,10 +118,3 @@ A: ライセンスを取得し、Aspose.BarCode の全機能を解放するに�
 **最終更新日:** 2026-05-04  
 **テスト環境:** Aspose.BarCode 24.12 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

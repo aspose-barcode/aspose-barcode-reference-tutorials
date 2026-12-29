@@ -62,10 +62,6 @@ title: كيفية إنشاء صورة الباركود وضبط نسبة الع�
 url: /ar/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود وضبط نسبة العرض إلى الارتفاع في C#
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** برمجياً، يوضح لك هذا الدليل حلاً كاملاً جاهزاً للتنفيذ. ستتعرف بالضبط على **كيفية ضبط نسبة العرض إلى الارتفاع** لباركود DataBar المتراكم متعدد الاتجاهات، وهو مطلب يتكرر كثيراً في تطبيقات التجزئة واللوجستيات.
@@ -207,8 +203,3 @@ foreach (var gtin in gtins)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

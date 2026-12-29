@@ -69,10 +69,6 @@ url: /ar/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة باركود باتش Java باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -224,11 +220,3 @@ public static void generateWholePage() throws IOException {
 - [إنشاء باركود باستخدام Aspose - ضبط أبعاد X & Y في Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [إنشاء باركود Java – ضبط دقة الصورة مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [كيفية إنشاء صور code128 باركود في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

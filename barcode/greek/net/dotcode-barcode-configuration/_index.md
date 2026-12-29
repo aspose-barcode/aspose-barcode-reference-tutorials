@@ -37,10 +37,6 @@ url: /el/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτούς κώδικες DotCode – Οδηγός διαμόρφωσης
 
 ## Εισαγωγή
@@ -151,8 +147,3 @@ weight: 32
 - [Προσαρμογή Λόγου Διαστάσεων DotCode με Aspose.BarCode για .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Διαμόρφωση Εκτεταμένου Κειμένου Κώδικα DotCode με Aspose.BarCode για .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Λειτουργία Κωδικοποίησης DotCode (Auto) στο Aspose.BarCode για .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

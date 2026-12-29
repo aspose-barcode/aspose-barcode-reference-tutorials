@@ -52,10 +52,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho mã DataBar
 url: /vi/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng trình tạo mã vạch C# cho mã DataBar
 
 Nếu bạn cần một **c# barcode generator** có thể tạo ra các ký hiệu DataBar stacked Omni‑Directional, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách tạo hình ảnh mã vạch, kiểm soát X‑dimension và thay đổi tỷ lệ khung hình mà không rời khỏi IDE.
@@ -268,8 +264,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

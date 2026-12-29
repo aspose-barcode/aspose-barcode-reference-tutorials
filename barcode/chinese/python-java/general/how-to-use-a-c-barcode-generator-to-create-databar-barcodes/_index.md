@@ -32,10 +32,6 @@ title: 如何使用 C# 条码生成器创建具有自定义列和行的 DataBar 
 url: /zh/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 条码生成器创建具有自定义列和行的 DataBar 条码
 
 如果您需要一个 **c# barcode generator** 能够生成具有精确列和行配置的 DataBar 条码，本教程将准确展示操作方法。您将了解为何调整列和行很重要，并获得一个完整、可直接运行的示例，创建 4 列和 3 行的 DataBar Expanded Stacked 条码。
@@ -251,8 +247,3 @@ namespace DatabarDemo
 - [如何使用 C# BarcodeGenerator 设置条码列和行](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

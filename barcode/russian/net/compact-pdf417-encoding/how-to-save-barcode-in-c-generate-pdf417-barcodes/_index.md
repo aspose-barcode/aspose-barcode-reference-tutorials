@@ -55,10 +55,6 @@ title: Как сохранить штрих‑код в C# – генериро�
 url: /ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код в C# – Генерация PDF417 штрих‑кодов
 
 Когда‑нибудь задумывались **как сохранить штрих‑код** напрямую из вашего C#‑приложения? Возможно, вы создаёте систему билетов, учёт запасов или просто нужен быстрый способ внедрить данные в печатный формат. В любом случае, вы попали в нужное место. В этом руководстве мы пройдём по точным шагам генерации штрих‑кода PDF417 и его сохранения в виде PNG‑файла — без загадочных библиотек и скрытых трюков.
@@ -227,8 +223,3 @@ generator.Parameters.Pdf417.Truncate = true;
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

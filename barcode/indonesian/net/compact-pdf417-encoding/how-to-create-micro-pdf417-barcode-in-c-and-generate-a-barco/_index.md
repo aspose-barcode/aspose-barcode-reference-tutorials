@@ -34,10 +34,6 @@ title: Cara membuat barcode micro PDF417 di C# dan menghasilkan gambar barcode
 url: /id/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat micro PDF417 barcode di C# dan menghasilkan gambar barcode
 
 Jika Anda perlu **membuat micro PDF417 barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya dan cara **membuat barcode image C#** yang dapat digunakan dalam laporan, label, atau aplikasi seluler. Anda akan melihat contoh lengkap yang siap‑to‑run, memahami mengapa setiap pengaturan penting, dan belajar cara menyesuaikan kode untuk kebutuhan yang berbeda.
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat micro PDF417 barcode dan mengonversinya ke PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [Buat PNG barcode di C# – panduan lengkap untuk GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Cara membuat micro PDF417 barcode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

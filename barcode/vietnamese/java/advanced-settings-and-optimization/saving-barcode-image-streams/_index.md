@@ -47,10 +47,6 @@ url: /vi/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh mã vạch vào luồng trong Java với Aspose.BarCode
 
 Trong hướng dẫn này, bạn sẽ học **cách tạo barcode java** và lưu trực tiếp hình ảnh kết quả vào một luồng bộ nhớ. Lưu vào luồng giúp tránh các tệp tạm thời, giảm tải I/O và dễ dàng nhúng mã vạch vào phản hồi HTTP, PDF hoặc cơ sở dữ liệu. Aspose.BarCode cho Java hỗ trợ hơn 30 loại mã vạch và có thể tạo hình ảnh lên tới 10 000 × 10 000 pixel, mang lại hiệu năng và chất lượng cần thiết cho các kịch bản doanh nghiệp có khối lượng lớn.
@@ -171,11 +167,3 @@ Aspose.BarCode cho Java cung cấp giải pháp mạnh mẽ và linh hoạt cho 
 - [Java Tạo hình ảnh mã vạch và Lưu vào Cơ sở dữ liệu](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Lưu hình ảnh mã vạch ở các định dạng khác nhau](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cách tạo mã vạch Java và in mã vạch với Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

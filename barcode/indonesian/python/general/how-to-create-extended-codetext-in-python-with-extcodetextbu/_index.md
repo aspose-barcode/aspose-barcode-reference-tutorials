@@ -52,10 +52,6 @@ title: Cara membuat codetext yang diperluas di Python dengan ExtCodetextBuilder
 url: /id/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat extended codetext di Python dengan ExtCodetextBuilder
 
 Jika Anda perlu **membuat extended codetext** untuk aplikasi barcode atau data‑matrix, panduan ini menunjukkan secara tepat cara melakukannya di Python. Anda akan melihat cara menggabungkan plain text, menambahkan bagian ECI (Extended Channel Interpretation) untuk karakter Unicode, dan mengambil satu string yang diformat dengan benar siap untuk encoding.
@@ -273,8 +269,3 @@ Anda sekarang tahu cara **membuat extended codetext** di Python menggunakan `Ext
 3. Ambil string akhir dan berikan ke generator barcode Anda.
 
 Dengan mengikuti pola di atas Anda dapat menangani campuran data ASCII dan Unicode apa pun, menghindari kesalahan encoding umum, dan menghasilkan string siap barcode yang berfungsi di berbagai pemindai. Bereksperimenlah dengan berbagai ECI, integrasikan builder ke dalam pipeline data Anda, dan Anda akan memiliki fondasi yang kuat untuk semua kebutuhan extended‑codetext Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

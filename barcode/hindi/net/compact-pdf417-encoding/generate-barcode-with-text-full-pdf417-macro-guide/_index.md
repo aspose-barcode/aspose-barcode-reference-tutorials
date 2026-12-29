@@ -32,10 +32,6 @@ title: पाठ के साथ बारकोड जेनरेट कर�
 url: /hi/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट के साथ बारकोड जेनरेट करें – पूर्ण PDF417 मैक्रो गाइड
 
 क्या आप कभी **PDF417 कैसे जेनरेट करें** बारकोड जो कस्टम टेक्स्ट भी एम्बेड करता है, के बारे में सोचते रहे हैं? इस ट्यूटोरियल में आप ठीक‑ठीक देखेंगे कि **टेक्स्ट के साथ बारकोड जेनरेट** कैसे किया जाता है Aspose.BarCode for .NET का उपयोग करके, और हम आपको मैक्रो PDF417 सिम्बल के लिए आवश्यक सभी सेटिंग्स के माध्यम से ले चलेंगे। कोई फालतू बातें नहीं, सिर्फ एक पूर्ण, रन करने योग्य उदाहरण जिसे आप आज ही अपने प्रोजेक्ट में डाल सकते हैं।
@@ -236,8 +232,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [बारकोड जेनरेट कैसे करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417バーコードの生成方法（コンパクトPDF417エンコーディング）
 
 ## はじめに
@@ -83,13 +79,11 @@ Aspose.BarCode では `ErrorLevel` プロパティ（0‑8）を設定できま�
 ## Compact PDF417 エンコーディングチュートリアル
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
 ### [Aspose Barcode PDF417でバーコード画像を作成する方法](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [How to create PDF417 barcodes with Aspose.BarCode in C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
-
 
 ### [How to decode PDF417 barcodes in C# and read barcode image C#](./how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 
@@ -99,30 +93,23 @@ Aspose.BarCode では `ErrorLevel` プロパティ（0‑8）を設定できま�
 
 ### [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
 
-
 ### [How to generate PDF417 barcode with Aspose.BarCode in C#](./how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-
 
 ### [How to generate barcode using Aspose.Barcode in C#](./how-to-generate-barcode-using-aspose-barcode-in-c/)
 
-
 ### [Generate pdf417 barcode in C# with custom columns and rows](./generate-pdf417-barcode-in-c-with-custom-columns-and-rows/)
 
-
 ### [Create barcode PNG with PDF417 in C# – complete guide](./create-barcode-png-with-pdf417-in-c-complete-guide/)
-
 
 ### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
 
 ### [C#でバーコードをPNGとして保存し、コンパクトモードを有効にする方法](./how-to-save-barcode-as-png-and-enable-compact-mode-in-c/)
-
 
 ### [How to generate PDF417 barcode in C# with Macro‑PDF417 settings](./how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
 
 ### [How to use BarCodeReader in C# to read barcodes from images](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
 
 ### [C#でマクロサポート付きPDF417バーコードを生成する方法](./how-to-generate-pdf417-barcode-in-c-with-macro-support/)
-
 
 ### [How to create micro PDF417 barcode and convert it to PNG in C#](./how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 
@@ -139,7 +126,6 @@ Aspose.BarCode では `ErrorLevel` プロパティ（0‑8）を設定できま�
 ### [How to create PDF417 barcode in C# with a barcode generator](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
 
 ### [Create PDF417 barcode in C# – complete guide](./create-pdf417-barcode-in-c-complete-guide/)
-
 
 ### [How to generate PDF417 barcode in C# – complete guide](./how-to-generate-pdf417-barcode-in-c-complete-guide/)
 
@@ -188,7 +174,6 @@ Aspose.BarCode では `ErrorLevel` プロパティ（0‑8）を設定できま�
 ### [C#で PDF417 バーコードを生成する – 完全プログラミングガイド](./generate-pdf417-barcode-in-c-complete-programming-guide/)
 
 ### [C#で PDF417 バーコードを生成する – 完全ステップバイステップガイド（GUI）](./how-to-generate-pdf417-barcode-in-c-complete-programming-gui/)
-
 
 ### [AsposeでPDF417バーコードを作成する – 完全ガイド](./create-pdf417-barcode-with-aspose-complete-guide/)
 
@@ -247,10 +232,3 @@ Aspose.BarCodeで .NET を使用した PDF417 バーコード生成の包括的�
 ### [C#でPDF417バーコードを生成する方法 – 完全ガイド](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
 
 ### [Aspose.BarCode を使用して PDF417 のバーコード画像を C# で作成する方法](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

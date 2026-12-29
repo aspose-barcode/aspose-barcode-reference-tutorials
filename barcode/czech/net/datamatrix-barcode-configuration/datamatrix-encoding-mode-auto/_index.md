@@ -48,10 +48,6 @@ url: /cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst DataMatrix čárový kód C# – Auto režim
 
 V dnešním rychle se rozvíjejícím digitálním světě je **jak číst datamatrix** rychle a spolehlivě nezbytné pro sledování zásob, bezpečnou manipulaci s dokumenty a mnoho dalších podnikových scénářů. Tento tutoriál vás provede generováním DataMatrix čárového kódu v režimu *Auto* pomocí Aspose.BarCode pro .NET a poté ukáže, jak tento čárový kód načíst zpět v C#. Ať už sledujete průvodce tutoriálem čárových kódů nebo potřebujete připravený ukázkový kód, skončíte s řešením připraveným pro produkci, které můžete vložit do libovolného .NET projektu.
@@ -165,10 +161,3 @@ Nyní máte kompletní, připravený příklad pro produkci, který **čte DataM
 - [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Konfigurace strukturovaného připojení DataMatrix s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Programování čtečky DataMatrix s Aspose.BarCode pro .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

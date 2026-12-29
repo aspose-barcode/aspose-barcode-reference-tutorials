@@ -35,10 +35,6 @@ title: How to set columns for a Databar Expanded Stacked barcode – complete C#
 url: /python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set columns for a Databar Expanded Stacked barcode – complete C# guide
 
 If you need to **how to set columns** for a Databar Expanded Stacked barcode, this tutorial shows you the exact steps. Whether you are building a retail labeling system or a logistics application, controlling columns and rows lets you fine‑tune the barcode size and scan reliability. In addition, you’ll see **how to generate barcode** images, adjust the number of rows, and correctly **barcode save file** to disk.
@@ -207,17 +203,10 @@ Next, consider exploring:
 
 Feel free to experiment with different column/row combinations, image formats, and barcode contents to match your project’s specifications. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

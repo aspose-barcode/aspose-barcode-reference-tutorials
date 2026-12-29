@@ -64,10 +64,6 @@ title: Wie man mit Aspose.BarCode für .NET einen Barcode mit benutzerdefinierte
 url: /de/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode mit benutzerdefiniertem Text mit Aspose.BarCode für .NET erzeugt
 
 Wie man Barcode mit benutzerdefiniertem Text erzeugt, ist ein häufiges Anliegen, wenn Sie Kennungen, Zeitstempel oder andere Metadaten direkt in einen visuellen Code einbetten müssen. Dieses Tutorial zeigt, wie man einen Macro PDF417‑Barcode erstellt, der benutzerdefinierten Text und einen vollständigen Satz von Metadaten enthält, und zwar mit der **Aspose.BarCode**‑Bibliothek für .NET.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcode mit Aspose erstellt – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Barcode aus Text mit Aspose.BarCode generieren – C#‑Leitfaden](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Wie man Aspose.BarCode verwendet, um DataMatrix‑Code‑Text in .NET zu erstellen](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

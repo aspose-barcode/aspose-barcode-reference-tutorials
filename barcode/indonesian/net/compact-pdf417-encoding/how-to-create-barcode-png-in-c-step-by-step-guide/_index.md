@@ -55,10 +55,6 @@ title: Cara membuat barcode PNG di C# – panduan langkah demi langkah
 url: /id/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode PNG di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat barcode PNG** dari kode C#, tutorial ini menunjukkan solusi lengkap dalam beberapa baris saja. Anda akan melihat cara mengatur kolom, menyesuaikan ukuran modul, dan menyimpan barcode PDF417 yang kompak sebagai gambar PNG—semua dengan contoh tunggal yang mudah dibaca.
@@ -277,8 +273,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara membuat barcode PDF417 dan menyimpannya sebagai PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Cara membuat barcode PDF417 dan mengatur ukurannya di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Cara membuat barcode PDF417 di C# dengan mode kompak](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

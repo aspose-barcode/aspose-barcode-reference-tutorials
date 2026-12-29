@@ -32,10 +32,6 @@ title: Come generare immagini di codici a barre ed esportarle in C#
 url: /it/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare immagini di codici a barre ed esportarle in C#
 
 Se hai bisogno di **come generare codici a barre** immagini in un'applicazione .NET, questa guida ti mostra i passaggi esatti per creare codici a barre Planet e RM4SCC e poi **come esportare i codici a barre** come file PNG. Otterrai un esempio di codice pronto all'uso, una descrizione di ogni impostazione e consigli per le difficoltà comuni.
@@ -199,8 +195,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare codici DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Crea immagini di codici GS1 in C# – Come generare rapidamente codici a barre in C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [come generare un'immagine di codice a barre con Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /hi/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ DotCode बारकोड .NET (ऑटो मोड) बनाएं
 
 ## त्वरित उत्तर
@@ -171,15 +167,9 @@ gen.Parameters.Barcode.DotCode.ECIEncoding = ECIEncodings.UTF8;
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.BarCode for .NET के साथ DotCode एस्पेक्ट रेशियो कस्टमाइज़ करें](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET के साथ DotCode रीडर इनिशियलाइज़ेशन](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

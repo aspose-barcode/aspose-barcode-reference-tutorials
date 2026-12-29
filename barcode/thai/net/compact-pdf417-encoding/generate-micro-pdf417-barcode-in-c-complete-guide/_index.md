@@ -68,10 +68,6 @@ title: สร้างบาร์โค้ด Micro PDF417 ด้วย C# – 
 url: /th/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Micro PDF417 Barcode ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะสร้าง micro pdf417 barcode** โดยตรงจากแอปพลิเคชัน C# ของคุณได้อย่างไร? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำการติดแท็กสินค้าคงคลัง, เข้ารหัส URL สั้น, หรือสร้างโซลูชันการสแกนแบบกำหนดเอง การเชี่ยวชาญโค้ด 2‑D ขนาดเล็กแต่ทรงพลังนี้สามารถช่วยคุณลดความยุ่งยากได้มาก
@@ -257,8 +253,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: إنشاء صورة باركود Planet في C# – كيفية توليد
 url: /ar/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود Planet في C# – كيفية إنشاء باركود بريدي
 
 هل احتجت يوماً إلى **إنشاء صورة باركود Planet** في مشروع .NET لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في هذا الدليل سنستعرض **كيفية إنشاء باركود بريدي** باستخدام Aspose.BarCode، ثم نوضح **كيفية حفظ صورة الباركود** على القرص كملف PNG.  
@@ -281,8 +277,3 @@ using (MemoryStream ms = new MemoryStream())
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية إنشاء منطقة صمت للباركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

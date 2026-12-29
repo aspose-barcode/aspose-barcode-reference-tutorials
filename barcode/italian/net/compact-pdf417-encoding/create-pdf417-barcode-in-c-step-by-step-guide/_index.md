@@ -55,10 +55,6 @@ title: Crea il codice a barre PDF417 in C# – guida passo‑passo
 url: /it/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea barcode PDF417 in C# – guida passo‑passo
 
 Se hai bisogno di **creare barcode PDF417** in un'applicazione .NET, questa guida ti mostra esattamente come generare un barcode PDF417 e come salvare l'immagine del barcode come file PNG. Otterrai un'immagine compatta che funziona benissimo per la scansione mobile, i sistemi di biglietteria o le stampanti di etichette.
@@ -223,10 +219,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

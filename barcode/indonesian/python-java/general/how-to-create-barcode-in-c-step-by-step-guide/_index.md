@@ -37,10 +37,6 @@ title: Cara membuat barcode di C# – panduan langkah demi langkah
 url: /id/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **cara membuat barcode** dalam aplikasi .NET, tutorial ini menunjukkan solusi yang ringkas dan siap produksi. Anda akan belajar cara **menghasilkan barcode C#** kode, mengonfigurasi **tinggi barcode khusus**, dan **mengubah tinggi barcode** secara dinamis tanpa meninggalkan IDE Anda.
@@ -179,8 +175,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara membuat gambar barcode di C# dengan tinggi yang dapat disesuaikan](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Cara Mengubah Tinggi Barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Cara membuat barcode PDF417 di C# dengan generator barcode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

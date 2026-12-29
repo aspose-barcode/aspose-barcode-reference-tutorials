@@ -63,10 +63,6 @@ title: C#에서 바코드 이미지 만들기 – 완전한 프로그래밍 가�
 url: /ko/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 만들기 – 완전 프로그래밍 가이드
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면, 이 가이드는 Aspose.BarCode 라이브러리를 사용하여 **바코드 생성 방법**을 정확히 보여줍니다. **바코드 높이 픽셀**을 제어하고, 이미지를 저장하며, 코드를 중복하지 않고 **여러 바코드**를 생성하는 방법을 확인할 수 있습니다.
@@ -294,8 +290,3 @@ class Program
 - [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [C# 바코드 이미지 만들기 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

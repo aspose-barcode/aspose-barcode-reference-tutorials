@@ -33,10 +33,6 @@ title: How to save barcode images and set aspect ratio in C#
 url: /python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save barcode images and set aspect ratio in C#
 
 If you need to know **how to save barcode** images in C#, this guide shows you the exact steps. We'll also cover **how to set aspect ratio** for DataBar Stacked Omnidirectional barcodes, so you can control the visual density of the generated symbols. By the end of the tutorial you will have two PNG files—each with a different aspect ratio—saved to a folder of your choice.
@@ -204,17 +200,10 @@ From here you can explore:
 
 Feel free to experiment with different aspect ratios and image formats to match your project's scanning requirements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

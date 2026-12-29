@@ -47,10 +47,6 @@ title: Jak utworzyć plik PNG z kodem kreskowym o regulowanej wysokości w C#
 url: /pl/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik PNG z kodem kreskowym o regulowanej wysokości w C#
 
 Jeśli potrzebujesz utworzyć **plik PNG z kodem kreskowym** w C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, gotowy do uruchomienia przykład, który demonstruje **jak generować obrazy kodów kreskowych** oraz jak **regulować wysokość kodu kreskowego** dla różnych zastosowań.
@@ -212,8 +208,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Jak generować i regulować wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generować kody kreskowe – jednowymiarowe typy kodów](/barcode/english/net/one-dimensional-barcode-types/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

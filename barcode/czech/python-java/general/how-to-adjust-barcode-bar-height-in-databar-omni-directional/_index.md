@@ -36,10 +36,6 @@ title: Jak nastavit výšku čáry čárového kódu v generátoru DataBar Omni�
 url: /cs/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit výšku čáry čárového kódu v generátoru DataBar Omni‑Directional
 
 Pokud potřebujete **upravit výšku čáry čárového kódu** pro DataBar Omni‑Directional čárový kód, tento návod vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad v Pythonu, který mění výšku čáry z 30 px na 60 px při zachování X‑dimension a formátu obrázku.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

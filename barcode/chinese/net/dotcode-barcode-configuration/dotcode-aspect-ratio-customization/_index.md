@@ -46,10 +46,6 @@ url: /zh/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 DotCode 条形码 .NET – 自定义宽高比
 
 如果您需要 **创建 DotCode 条形码 .NET** 解决方案以适应狭小空间或特定布局要求，Aspose.BarCode for .NET 为您提供完整的控制。在本教程中，我们将完整演示生成 DotCode 条形码并调整其宽高比的过程，使其在包装、标签或移动屏幕上呈现出您想要的外观。  
@@ -148,12 +144,3 @@ Aspose.BarCode 为 DotCode 生成提供了全面的功能集，包括高分辨�
 - [使用 Aspose.BarCode for .NET 的 DotCode 扩展代码文本配置](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [使用 Aspose.BarCode for .NET 的 DotCode 结构化追加模式配置](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [创建 DotCode 条形码图像 – 行列 (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

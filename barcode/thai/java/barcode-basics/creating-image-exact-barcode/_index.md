@@ -75,10 +75,6 @@ url: /th/java/barcode-basics/creating-image-exact-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดด้วย Java: สร้างภาพบาร์โค้ดที่แม่นยำ
 
 ## คำตอบอย่างรวดเร็ว
@@ -205,15 +201,8 @@ A5: เพื่อซื้อไลเซนส์, เยี่ยมชม [
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Custom Barcode Size Java - Configure Exact Dimensions with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

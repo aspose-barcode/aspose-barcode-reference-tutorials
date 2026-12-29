@@ -49,10 +49,6 @@ url: /ja/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DPI を設定して Java でぼやけたバーコードを修正する方法
 
 ## はじめに
@@ -200,10 +196,3 @@ A: DPI を 200 以上に保ち、保存した画像をスケーリングしな
 - [Aspose Java でバーコードを作成する方法 - 画像品質の調整](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Aspose.BarCode を使用して Java で code128 バーコード画像を作成する方法](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java のカスタムバーコードサイズ – 詳細設定と最適化](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

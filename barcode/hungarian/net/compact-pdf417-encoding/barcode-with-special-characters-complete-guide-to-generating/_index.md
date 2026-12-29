@@ -65,10 +65,6 @@ title: Vonalkód speciális karakterekkel – Teljes útmutató a PDF417 generá
 url: /hu/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód speciális karakterekkel – Teljes útmutató a PDF417 generálásához az Aspose használatával
 
 Gondolkodtál már azon, hogyan lehet **vonalkódot speciális karakterekkel** létrehozni, amely ékezeteket, szimbólumokat vagy akár szerzői jogi jeleket tartalmaz? Nem vagy egyedül. Sok fejlesztő akad el, amikor adataik olyan karaktereket tartalmaznak, mint a “Å”, “é” vagy “©”, és a szabványos példák ritkán mutatják meg, hogyan kell ezeket kezelni. Ebben az útmutatóban egy konkrét példán keresztül vezetünk végig, amely nemcsak ezt a problémát oldja meg, hanem bemutatja, **hogyan generáljunk PDF417** vonalkódokat az Aspose.BarCode könyvtár segítségével.
@@ -246,8 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

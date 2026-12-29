@@ -67,10 +67,6 @@ url: /ja/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでバーコードを生成する際にサプリメントを追加する方法
 
 ## はじめに
@@ -219,10 +215,3 @@ Aspose.BarCode for Java は Java 8 から Java 21 まで対応するよう�
 - [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/java/barcode-configuration/)
 - [Java でチェックサム検証を適用 – Aspose.BarCode ガイド](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Java で Aspose.Barcode を使用してバーコードにキャプションを追加する方法](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

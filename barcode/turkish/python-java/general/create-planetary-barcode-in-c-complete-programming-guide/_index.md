@@ -49,10 +49,6 @@ title: C#'ta Gezegen Barkodu Oluşturma – Tam Programlama Rehberi
 url: /tr/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta planetary barkod oluşturma – Tam Programlama Kılavuzu
 
 Hiç **planetary barcode** oluşturmanız gerekti ama hangi özellikleri ayarlamanız gerektiğinden emin olmadınız mı? Yalnız değilsiniz; Planet sembolojisi, uygulamaya konulana kadar biraz gizemli görünebilir. Bu kılavuzda **planet barcode** nesneleri **generate** edecek, **custom barcode height** ayarlayacak ve sonunda herhangi bir posta iş akışıyla çalışan **export barcode image** dosyaları oluşturacağız.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Barkod görüntüsü oluşturma C# – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

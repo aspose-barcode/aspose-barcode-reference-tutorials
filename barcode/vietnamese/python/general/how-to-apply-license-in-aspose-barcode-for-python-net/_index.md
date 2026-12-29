@@ -54,10 +54,6 @@ title: Cách áp dụng giấy phép trong Aspose.BarCode cho Python.NET
 url: /vi/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Áp Dụng Giấy Phép trong Aspose.BarCode cho Python.NET
 
 Bạn đã bao giờ tự hỏi **cách áp dụng giấy phép** cho thư viện Aspose.BarCode khi viết mã Python.NET chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này lần đầu tiên họ cố gắng mở khóa đầy đủ tính năng. Tin tốt? Nó khá đơn giản một khi bạn biết các bước chính xác.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

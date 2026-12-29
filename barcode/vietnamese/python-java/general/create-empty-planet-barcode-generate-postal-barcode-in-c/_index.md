@@ -34,10 +34,6 @@ title: Tạo mã vạch hành tinh trống, tạo mã vạch bưu chính bằng 
 url: /vi/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch planet trống, tạo mã vạch bưu chính bằng C#
 
 Nếu bạn cần **tạo mã vạch planet trống** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.BarCode cho .NET. Bạn cũng sẽ học **cách tạo mã vạch bưu chính** dưới dạng hình ảnh như Planet và RM4SCC, tùy chỉnh độ rộng thanh, và kiểm soát tùy chọn thanh đã điền.
@@ -130,7 +126,6 @@ Máy quét bưu chính thường chỉ định độ rộng mô-đun tối thi�
 
 **Mẹo:** Luôn kiểm tra a
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -138,8 +133,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch planet PNG bằng C# – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Tạo Mã Vạch Bưu Chính bằng C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Cách tạo mã vạch bưu chính bằng C# với Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: إنشاء باركود PDF417 باستخدام Aspose – دليل كا�
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود PDF417 باستخدام Aspose – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء باركود PDF417** لكنك لم تكن متأكدًا أي مكتبة ستتعامل مع البيانات الوصفية الماكرو دون عناء؟ لست وحدك. في هذا الدرس سنوضح لك **كيفية توليد باركود PDF417** باستخدام مكتبة Aspose.BarCode، وضبط جميع حقول الماكرو، وحفظ النتيجة كملف PNG—كل ذلك في بضع أسطر من C#.
@@ -225,8 +221,3 @@ Aspose سيقسم البيانات تلقائيًا عبر عدة قطاعات �
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

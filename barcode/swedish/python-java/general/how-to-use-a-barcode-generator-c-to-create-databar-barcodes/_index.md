@@ -32,10 +32,6 @@ title: Hur man använder en streckkodsgenerator i C# för att skapa DataBar‑st
 url: /sv/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här använder du en barcode generator C# för att skapa DataBar‑streckkoder
 
 Om du behöver en **barcode generator C#** för att skapa högkvalitativa streckkoder, visar den här guiden hur du **genererar barcode PNG**‑filer och **skapar DataBar‑streckkoder** med anpassade rader och kolumner. Oavsett om du bygger ett detaljhandelslagerhanteringssystem eller en biljettplattform, låter stegen nedan dig producera en DataBar Expanded Stacked‑streckkod i ett enda, självständigt exempel.
@@ -196,8 +192,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Generera streckkod C# – Skapa DataBar‑streckkod](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator‑exempel – Bygg DataBar‑bild i C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

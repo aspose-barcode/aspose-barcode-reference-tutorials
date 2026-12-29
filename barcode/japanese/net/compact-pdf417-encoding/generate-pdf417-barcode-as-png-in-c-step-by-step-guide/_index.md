@@ -32,10 +32,6 @@ title: C#でPDF417バーコードをPNGとして生成する – ステップバ
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを PNG として生成 – ステップバイステップ ガイド
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このガイドではバーコードの作成方法と PNG 画像として保存する方法を正確に示します。バーコードのレイアウト設定、列数と行数の指定方法、在庫管理、チケット発行、モバイルスキャンシナリオで使用できるファイルの作成方法を学びます。
@@ -180,8 +176,3 @@ class Program
 - [PDF417 バーコード生成方法 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [C# で PDF417 バーコードを生成し、サイズを設定する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

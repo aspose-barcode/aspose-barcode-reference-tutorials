@@ -62,10 +62,6 @@ title: Hur man skapar en streckkodbild och justerar dess bildförhållande i C#
 url: /sv/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du streckkodsbild och justerar dess bildförhållande i C#
 
 Om du behöver **skapa streckkodsbild** programatiskt visar den här guiden en komplett, färdig‑att‑köra lösning. Du får se exakt **hur du justerar bildförhållandet** för en DataBar staplad omni‑riktad streckkod, ett krav som ofta förekommer i detaljhandel och logistik.
@@ -207,8 +203,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar databar staplad streckkod i C# med Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Hur man skapar streckkodsbild med Aspose.Barcode i C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Hur man justerar streckkodsstorlek – Codablock F-aspektförhållande med Aspose.BarCode för .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

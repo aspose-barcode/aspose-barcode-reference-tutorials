@@ -38,10 +38,6 @@ title: Jak wygenerować obraz kodu kreskowego przy użyciu Aspose.BarCode w C#
 url: /pl/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować obraz kodu kreskowego przy użyciu Aspose.BarCode w C#
 
 Jeśli potrzebujesz **jak wygenerować obraz kodu kreskowego** dla systemu detalicznego lub logistycznego, ten przewodnik przeprowadzi Cię przez kompletną, gotową do produkcji rozwiązanie. Zobaczysz, jak stworzyć kod DataBar Expanded zgodny ze standardami GS1, jak włączać i wyłączać walidację GS1 oraz jak elegancko obsługiwać błędy kodowania.
@@ -259,8 +255,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować i dostosowywać wysokość kodu kreskowego One-Dimensional Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

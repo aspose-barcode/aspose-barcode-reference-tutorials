@@ -50,10 +50,6 @@ title: Tạo hình ảnh mã vạch trong C# với Aspose.BarCode
 url: /vi/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch trong C# với Aspose.BarCode
 
 Nếu bạn cần **tạo hình ảnh mã vạch** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang xây dựng hệ thống quản lý hàng tồn kho bán lẻ hay cổng thông tin theo dõi logistics, bạn sẽ thấy quy trình đầy đủ để tạo mã Databar Omnidirectional, điều chỉnh kích thước và lưu kết quả dưới dạng tệp PNG.
@@ -220,8 +216,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

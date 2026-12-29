@@ -57,10 +57,6 @@ title: Comment enregistrer des images de code‑barres en C# – guide complet
 url: /fr/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer des images de code-barres en C# – guide complet
 
 Si vous avez besoin de **how to save barcode** images dans une application .NET, ce tutoriel vous propose une solution prête à l’emploi. Vous apprendrez à générer des codes-barres PDF417, à appliquer l’émulation Code 128, et à écrire les fichiers PNG résultants sur le disque.
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer des codes-barres PDF417 – Encodage PDF417 compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Comment enregistrer des PNG en utilisant DataMatrix C40 avec Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Comment générer des codes-barres – Types de codes-barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

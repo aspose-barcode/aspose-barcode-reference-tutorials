@@ -69,10 +69,6 @@ url: /ko/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 생성 시 보조 데이터를 추가하는 방법
 
 ## 소개
@@ -221,11 +217,3 @@ Aspose.BarCode for Java는 Java 8부터 Java 21까지 지원하도록 설계
 - [Java에서 바코드 생성 방법 – 전체 구성 가이드](/barcode/java/barcode-configuration/)
 - [Java 체크섬 검증 적용 – Aspose.BarCode 가이드](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Java에서 Aspose.Barcode Java를 사용해 바코드에 캡션 추가 방법](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

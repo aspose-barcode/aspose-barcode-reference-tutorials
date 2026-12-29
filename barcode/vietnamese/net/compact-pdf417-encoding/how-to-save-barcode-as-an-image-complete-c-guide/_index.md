@@ -34,10 +34,6 @@ title: Cách lưu mã vạch dưới dạng hình ảnh – hướng dẫn C# đ
 url: /vi/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch – hướng dẫn đầy đủ C#
 
 Nếu bạn cần **cách lưu mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ tạo một mã vạch MicroPDF417, điều chỉnh kích thước của nó, chọn số cột, và cuối cùng ghi hình ảnh ra đĩa dưới dạng tệp PNG. Khi kết thúc hướng dẫn, bạn sẽ hiểu tại sao mỗi thiết lập quan trọng và cách tạo ra một hình ảnh mã vạch sẵn sàng cho sản xuất chỉ trong vài dòng C#.
@@ -229,11 +225,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo Barcode PNG trong C Bước từng Bước](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Cách tạo ảnh mã vạch trong C Hướng dẫn Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Điều chỉnh kích thước Barcode C Hướng dẫn tạo mã PDF417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

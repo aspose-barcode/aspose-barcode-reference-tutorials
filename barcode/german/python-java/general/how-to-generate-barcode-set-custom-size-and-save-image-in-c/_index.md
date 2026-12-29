@@ -37,10 +37,6 @@ title: Wie man Barcode mit benutzerdefinierter Größe generiert und das Bild in
 url: /de/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcodes mit benutzerdefinierter Größe erzeugt und das Bild in C# speichert
 
 Wenn Sie in einer .NET-Anwendung **Barcodes erzeugen** müssen, zeigt Ihnen dieses Tutorial eine vollständige Lösung. Sie sehen, wie Sie die **benutzerdefinierte Barcode-Größe** anpassen und **Barcode-Bilddateien** mit nur wenigen Zeilen C#‑Code speichern können.
@@ -202,8 +198,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Wie man PDF417‑Barcodes mit Aspose erzeugt – Vollständiger Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Wie man Aztec‑Barcodes mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

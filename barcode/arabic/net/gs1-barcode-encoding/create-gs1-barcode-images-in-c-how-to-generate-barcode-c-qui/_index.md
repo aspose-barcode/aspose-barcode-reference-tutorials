@@ -31,10 +31,6 @@ title: إنشاء صور باركود GS1 في C# – كيفية توليد با
 url: /ar/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور باركود GS1 في C# – كيفية إنشاء باركود C#
 
 هل احتجت يوماً إلى **إنشاء صور باركود gs1** لملصق تعبئة ولكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في هذا الدرس ستشاهد بالضبط **كيفية إنشاء باركود c#** الذي ينتج صور GS1‑MicroPDF417 في غضون دقائق.
@@ -206,8 +202,3 @@ foreach (var line in lines)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

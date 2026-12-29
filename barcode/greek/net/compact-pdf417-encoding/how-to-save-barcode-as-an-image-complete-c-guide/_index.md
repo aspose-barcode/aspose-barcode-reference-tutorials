@@ -36,10 +36,6 @@ title: Πώς να αποθηκεύσετε το barcode ως εικόνα – �
 url: /el/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε barcode – πλήρης οδηγός C#
 
 Αν χρειάζεστε **how to save barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει τα ακριβή βήματα. Θα δημιουργήσετε ένα barcode MicroPDF417, θα ρυθμίσετε τις διαστάσεις του, θα επιλέξετε τον αριθμό στηλών, και τέλος θα γράψετε την εικόνα στο δίσκο ως αρχείο PNG. Στο τέλος του οδηγού θα καταλάβετε γιατί κάθε ρύθμιση είναι σημαντική και πώς να παράγετε μια έτοιμη για παραγωγή εικόνα barcode με λίγες μόνο γραμμές C#.
@@ -222,7 +218,6 @@ A: Επαληθεύστε τις ρυθμίσεις διάστασης X και 
 
 ---
 
-
 **Τελευταία ενημέρωση:** 2026-10-09  
 **Δοκιμή με:** Aspose.BarCode 24.10 for .NET  
 **Συγγραφέας:** Aspose
@@ -232,11 +227,3 @@ A: Επαληθεύστε τις ρυθμίσεις διάστασης X και 
 - [Create Barcode Png In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [How To Generate Barcode Image In C Micropdf417 Guide](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

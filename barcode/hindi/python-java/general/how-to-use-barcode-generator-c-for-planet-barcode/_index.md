@@ -33,10 +33,6 @@ title: Planet बारकोड के लिए C# बारकोड जे�
 url: /hi/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet बारकोड के लिए C# बारकोड जनरेटर का उपयोग कैसे करें
 
 यदि आपको एक **barcode generator C#** चाहिए जो Planet बारकोड बना सके, तो यह गाइड आपको एक पूर्ण समाधान देता है। आप सीखेंगे **how to generate barcode** डेटा कैसे जनरेट करें, दिखावट को कस्टमाइज़ करें, और **export barcode image** को PNG फ़ाइल के रूप में कुछ ही कोड लाइनों से निर्यात करें।
@@ -187,8 +183,3 @@ PNG फ़ाइल खोलने पर एक साफ़ Planet बार�
 - [Barcode generator C# – बारकोड इमेज जनरेट करें](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [C# में Planet बारकोड इमेज बनाना – पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [C# में Barcode Generator उदाहरण – कॉलम, रो सेट करें और इमेज निर्यात करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

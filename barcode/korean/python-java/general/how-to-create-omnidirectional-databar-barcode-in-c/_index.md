@@ -51,10 +51,6 @@ title: C#에서 전방위 Databar 바코드 만드는 방법
 url: /ko/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 전방향 Databar 바코드 생성 방법
 
 .NET 애플리케이션에서 **전방향 Databar 바코드**를 생성해야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. DataBar stacked omnidirectional 바코드를 초기화하고, X‑dimension을 설정하고, 종횡비를 변경하며, Aspose.BarCode를 사용해 PNG 이미지를 생성하는 방법을 확인할 수 있습니다.
@@ -188,8 +184,3 @@ foreach (var ratio in ratios)
 - [C# 바코드 생성기를 사용해 DataBar 전방향 바코드 생성 방법](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C#에서 databar stacked omnidirectional 바코드 – 완전 가이드](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C#에서 바코드 생성 방법 – DataBar Expanded로 바코드 이미지 생성](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

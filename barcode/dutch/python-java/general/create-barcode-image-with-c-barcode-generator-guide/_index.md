@@ -35,10 +35,6 @@ title: Barcode-afbeelding maken met C# barcodegenerator – gids
 url: /nl/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak barcode‑afbeelding met C# barcode generator – gids
 
 Als je snel een **barcode‑afbeelding** wilt maken, laat deze gids je zien hoe je dat doet met een C# barcode generator. Je leert meerdere barcodes te genereren, de beeldverhouding aan te passen en elke afbeelding op te slaan als een PNG‑bestand.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Barcode PNG maken – DataMatrix beeldverhouding – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Code 16K barcode beeldverhoudingen aanpassen met Aspose.BarCode voor .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

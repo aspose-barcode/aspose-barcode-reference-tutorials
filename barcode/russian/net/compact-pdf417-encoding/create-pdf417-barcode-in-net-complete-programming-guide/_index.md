@@ -36,10 +36,6 @@ title: Создание штрихкода PDF417 в .NET – Полное ру
 url: /ru/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода PDF417 в .NET – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **create PDF417 barcode** в приложении .NET, но вы не знали, с чего начать? Вы не один — разработчики постоянно спрашивают *how to generate barcode*, который подходит под определённый макет, не увеличивая размер файла.  
@@ -195,8 +191,3 @@ Console.WriteLine($"Barcode saved to: {path}");
 - [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

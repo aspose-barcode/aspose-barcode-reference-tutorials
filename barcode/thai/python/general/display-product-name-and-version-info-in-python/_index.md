@@ -34,10 +34,6 @@ title: แสดงชื่อผลิตภัณฑ์และข้อม�
 url: /th/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงชื่อผลิตภัณฑ์และข้อมูลเวอร์ชันใน Python
 
 หากคุณต้องการ **display product name** จากไลบรารี คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธี **print release date**, **how to get version**, และ **show minor version** ด้วยโค้ด Python ที่กระชับ
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [แสดงชื่อผลิตภัณฑ์โดยใช้ไลบรารี Python barcode – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [วิธีพิมพ์เวอร์ชันของ Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [วิธีสร้างบาร์โค้ดด้วย Aspose.BarCode ใน Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

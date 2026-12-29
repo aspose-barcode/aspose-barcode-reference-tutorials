@@ -35,10 +35,6 @@ title: Hur man sparar PNG från ett streckkodsgeneratorexempel i Python
 url: /sv/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar PNG från ett streckkodsgeneratorexempel i Python
 
 Om du behöver **how to save PNG** från ett streckkodsgeneratorexempel, visar den här guiden exakt hur. Du kommer att lära dig att generera en staplad Omni‑directional DataBar, justera dess bildförhållande och exportera streckkodsbilden som en PNG‑fil.
@@ -193,8 +189,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar streckkodsbilder med Barcode Generator C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Hur man skapar streckkod PNG med ett anpassat bildförhållande i C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα με
 url: /el/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode με κείμενο χρησιμοποιώντας τη μορφή Planet σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε barcode με κείμενο** για ένα σύστημα αποστολών, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε ένα σύντομο, ολοκληρωμένο παράδειγμα που δημιουργεί ένα Planet barcode, ρυθμίζει την ανάλυση και αποθηκεύει το αποτέλεσμα ως εικόνα PNG.
@@ -238,8 +234,3 @@ if __name__ == "__main__":
 - [Πώς να δημιουργήσετε barcode σε Python – πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Δημιουργία barcode PNG σε Python – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Πώς να δημιουργήσετε planet barcode PNG με Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

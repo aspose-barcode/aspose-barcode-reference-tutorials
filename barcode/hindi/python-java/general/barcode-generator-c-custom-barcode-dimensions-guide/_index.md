@@ -51,10 +51,6 @@ title: बारकोड जेनरेटर C# – कस्टम बार
 url: /hi/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर c# – कस्टम बारकोड डाइमेंशन गाइड
 
 क्या आपने कभी सोचा है कि **barcode generator c#** को बिल्कुल वही आकार कैसे बनवाएँ जिसकी आपको ज़रूरत है? आप अकेले नहीं हैं। चाहे आप शॉप फ़्लोर पर प्रोडक्ट लेबल प्रिंट कर रहे हों या इन्वेंटरी सिस्टम के लिए QR‑स्टाइल टैग बना रहे हों, सही डाइमेंशन होना बहुत महत्वपूर्ण है।
@@ -250,8 +246,3 @@ foreach (int h in heights)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

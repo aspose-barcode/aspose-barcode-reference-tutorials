@@ -75,10 +75,6 @@ url: /pl/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy DataMatrix z znakami makro w .NET
 
 ## Wprowadzenie
@@ -205,11 +201,3 @@ A: Jeśli masz pytania lub potrzebujesz wsparcia, możesz odwiedzić forum Aspos
 - [Utwórz kod kreskowy aspose .net - Konfigurowanie tekstu kodu DataMatrix](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode dla .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Konfiguracja Structured Append DataMatrix z Aspose.BarCode dla .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

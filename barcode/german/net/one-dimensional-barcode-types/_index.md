@@ -7,12 +7,7 @@ weight: 25
 url: /de/net/one-dimensional-barcode-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eindimensionale Barcode-Typen
-
 
 ## Einführung
 
@@ -116,10 +111,3 @@ Erfahren Sie, wie Sie Barcode-Parameter in C# mit Aspose.BarCode konfigurieren. 
 Erfahren Sie, wie Sie mit Aspose.BarCode Barcodes aus Bildern in C# auslesen.
 ### [Barcodes aus Bild in C# lesen – Schritt‑für‑Schritt‑Anleitung](./how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.BarCode Barcodes aus Bilddateien in C# auslesen – eine detaillierte Schritt‑für‑Schritt‑Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

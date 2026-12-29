@@ -55,10 +55,6 @@ title: كيفية حفظ الباركود في C# – إنشاء باركود PD
 url: /ar/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود في C# – إنشاء باركود PDF417
 
 هل تساءلت يومًا **كيفية حفظ الباركود** مباشرةً من تطبيق C# الخاص بك؟ ربما تقوم ببناء نظام تذاكر، أو متتبع مخزون، أو تحتاج فقط إلى طريقة سريعة لتضمين البيانات في صيغة قابلة للطباعة. في أي حال، لقد وصلت إلى المكان الصحيح. في هذا الدليل سنستعرض الخطوات الدقيقة لإنشاء باركود PDF417 وحفظه كملف PNG — دون مكتبات غامضة أو حيل مخفية.
@@ -217,8 +213,3 @@ generator.Parameters.Pdf417.Truncate = true;
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

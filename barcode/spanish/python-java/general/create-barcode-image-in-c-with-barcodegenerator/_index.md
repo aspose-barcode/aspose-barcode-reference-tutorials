@@ -52,10 +52,6 @@ title: Crear imagen de código de barras en C# con BarCodeGenerator
 url: /es/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen de código de barras en C# con BarCodeGenerator
 
 Si necesitas **crear una imagen de código de barras** en una aplicación .NET, esta guía te muestra exactamente cómo hacerlo con la clase `BarCodeGenerator`. Ya sea que estés construyendo un sistema POS minorista o una herramienta de seguimiento de inventario, aprenderás a generar símbolos DataBar, controlar el tamaño de la imagen del código de barras y producir varios códigos de barras en una sola ejecución.
@@ -220,8 +216,6 @@ Si la altura no refleja el valor que estableciste, verifica:
 
 A continuación se muestra el programa completo que incorpora todos los pasos desde la inicialización hasta la verificación. Copia el código en un nuevo proyecto de consola y ejecútalo.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -229,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Generar imagen de código de barras – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

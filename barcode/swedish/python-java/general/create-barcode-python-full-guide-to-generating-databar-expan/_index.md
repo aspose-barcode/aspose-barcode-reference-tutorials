@@ -60,10 +60,6 @@ title: Skapa streckkod i Python – Fullständig guide för att generera Databar
 url: /sv/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Barcode Python – Fullständig guide för att generera Databar Expanded Stacked
 
 Har du någonsin behövt **create barcode python** men varit osäker på vilket bibliotek du ska välja eller hur API:et fungerar? Du är inte ensam—många utvecklare stöter på samma problem när de för första gången försöker bädda in maskinläsbara symboler i sina appar.  
@@ -269,7 +265,6 @@ Varje ämne knyter naturligt an till våra sekundära nyckelord som **how to gen
 
 Du har nu en solid grund för att **create barcode python**
 
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -277,8 +272,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man genererar barcode java: Skapa en exakt streckkodbild](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Hur man skapar code128 barcode Java och sätter stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Hur man genererar Aztec barcode med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

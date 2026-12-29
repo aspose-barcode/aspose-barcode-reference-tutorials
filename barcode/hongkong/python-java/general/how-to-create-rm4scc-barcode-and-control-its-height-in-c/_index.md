@@ -56,10 +56,6 @@ title: 如何在 C# 中建立 rm4scc 條碼並控制其高度
 url: /zh-hant/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 rm4scc 條碼並控制其高度
 
 如果您需要為郵件系統 **建立 rm4scc 條碼**，本指南將完整說明如何產生郵政條碼並設定精確的條紋高度。您將看到預設（自動調整）方式與明確設定高度的技巧，讓您可以選擇符合設計需求的方法。
@@ -248,8 +244,3 @@ namespace PostalBarcodeDemo
 - [如何在 C# 中以自訂尺寸產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [如何在 C# 中建立 planet 條碼 PNG – 步驟指南](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [如何設定寬度並在 C# 中產生 Planet 條碼](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

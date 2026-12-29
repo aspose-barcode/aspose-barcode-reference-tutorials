@@ -60,10 +60,6 @@ title: Создание PNG‑штрихкода в C# с помощью Aspose�
 url: /ru/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация PNG штрих‑кода в C# с Aspose – пошаговое руководство
 
 Если вам нужно **создать PNG штрих‑кода** в .NET‑приложении, это руководство покажет, как сделать это с помощью Aspose.BarCode. Вы узнаете, как **создать код C# для изображения штрих‑кода**, настроить размеры, указать количество столбцов и сохранить результат в файл PNG.
@@ -251,8 +247,3 @@ return File(pngBytes, "image/png");
 - [Как сгенерировать набор штрих‑кодов пользовательского размера и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Изображение штрих‑кода PNG в C# — генерация штрих‑кодов, изменение высоты](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [Как создать PNG штрих‑кода в C# с использованием Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

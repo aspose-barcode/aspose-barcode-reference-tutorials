@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中自定义 databar stacked omnidirectional 纵横比
 
 在条码领域，精度和定制是实现期望结果的关键。在本教程中，您将学习如何使用 Aspose.BarCode for .NET **自定义 databar stacked omnidirectional 纵横比**。我们将把过程拆分为一步步的小步骤，解释每个设置为何重要，并准确展示如何生成最终图像。让我们开始吧！
@@ -141,10 +137,3 @@ gen.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /fr/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment corriger le code‑barres flou en définissant le DPI en Java
 
 ## Introduction
@@ -202,17 +198,8 @@ En suivant ces étapes, vous savez maintenant **comment corriger le code‑barre
 **Testé avec :** Aspose.BarCode for Java 24.10  
 **Auteur :** Aspose  
 
-
-
 ## Tutoriels associés
 
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Custom Barcode Size Java – Advanced Settings and Optimization](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

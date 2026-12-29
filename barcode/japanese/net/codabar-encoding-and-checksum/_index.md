@@ -59,10 +59,6 @@ url: /ja/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabarバーコード画像の作成 – スタート/ストップ とチェックサム
 
 .NET開発者で、図書館、血液銀行、物流などで確実に読み取れる **create codabar barcode image** ファイルを作成する必要がある方は、正しい場所に来ました。このチュートリアルでは、スタート/ストップ記号が必須である理由、Aspose.BarCode for .NET がチェックサム処理を簡単にする方法、そして業界標準に準拠したバーコードを保つベストプラクティス設定について説明します。
@@ -153,10 +149,3 @@ A: ライブラリは .NET Framework 4.6+、.NET Core 3.1+、および .NE
 - [Aspose.BarCode for .NET でスタート/ストップ文字付き Codabar バーコードを生成する](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET を使用して Codabar バーコードにチェックサムを追加する方法](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET の包括的なチュートリアルとサンプル](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

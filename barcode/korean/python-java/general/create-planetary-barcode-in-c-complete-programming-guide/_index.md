@@ -46,10 +46,6 @@ title: C#로 행성 바코드 만들기 – 완전 프로그래밍 가이드
 url: /ko/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 행성 바코드 생성 – 완전 프로그래밍 가이드
 
 행성 바코드를 **create planetary barcode** 해야 했지만 어떤 속성을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; Planet 심볼은 실제로 볼 때까지 약간 신비롭게 느껴질 수 있습니다. 이 가이드에서는 **generate planet barcode** 객체를 만들고, **custom barcode height**를 조정하며, 최종적으로 모든 우편 워크플로와 호환되는 **export barcode image** 파일을 생성합니다.
@@ -228,8 +224,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET를 사용해 맞춤 종횡비로 Aztec 바코드 생성하는 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [바코드 이미지 생성 C# – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

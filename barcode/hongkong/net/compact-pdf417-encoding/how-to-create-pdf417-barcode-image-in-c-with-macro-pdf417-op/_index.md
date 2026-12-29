@@ -63,10 +63,6 @@ title: 如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像
 
 如果您需要在 C# 中**建立 PDF417 條碼圖像**，本指南將向您展示如何使用**BarcodeGenerator 類別**完成。無論您是構建文件追蹤系統還是編碼大型檔案，以下逐步說明涵蓋了從設定 Macro PDF417 選項到儲存最終 PNG 的全部內容。
@@ -237,8 +233,3 @@ namespace Pdf417BarcodeDemo
 - [在 C# 中建立 PDF417 條碼 – 完整逐步指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [在 C# 中建立 PDF417 條碼中繼資料 – 完整逐步指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [產生帶文字的條碼 – 完整 PDF417 Macro 指南](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

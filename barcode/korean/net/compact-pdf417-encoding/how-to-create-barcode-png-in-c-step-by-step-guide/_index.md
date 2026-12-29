@@ -54,10 +54,6 @@ title: C#에서 바코드 PNG 만들기 – 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 PNG 만들기 – 단계별 가이드
 
 C# 코드에서 **바코드 PNG** 파일을 만들어야 한다면, 이 튜토리얼은 몇 줄만으로 완전한 솔루션을 보여줍니다. 열 설정 방법, 모듈 크기 조정, 그리고 컴팩트 PDF417 바코드를 PNG 이미지로 저장하는 방법을 한 번에 확인할 수 있습니다—간단하고 읽기 쉬운 예제로 제공됩니다.
@@ -276,8 +272,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [C#에서 PDF417 바코드 생성 및 PNG로 저장하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [C#에서 PDF417 바코드 생성 및 크기 설정 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [C#에서 컴팩트 모드로 PDF417 바코드 생성하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

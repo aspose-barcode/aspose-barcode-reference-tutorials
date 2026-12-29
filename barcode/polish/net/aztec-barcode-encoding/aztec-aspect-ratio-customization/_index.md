@@ -57,10 +57,6 @@ url: /pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET
 
 W tym samouczku dowiesz się, jak **generować obrazy kodu kreskowego Aztec** i precyzyjnie dostroić ich współczynnik proporcji, aby spełniały wymagania projektowe Twojej aplikacji .NET. Niezależnie od tego, czy potrzebujesz idealnie kwadratowego kodu na identyfikator, czy szerszego układu na bilet mobilny, Aspose.BarCode dla .NET upraszcza proces, zapewniając niezawodność i szybkość.
@@ -204,15 +200,8 @@ O: Aspose.BarCode w pełni obsługuje Unicode. Przykład `"Åspóse.Barcóde©"`
 **Testowane z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Kodowanie tekstu Aztec przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak utworzyć kod kreskowy Aztec z korekcją błędów w .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Mistrzostwo trybu symboli Aztec z Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /nl/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Codabar Barcode Afbeelding – Start/Stop & Controlesom
 
 Als je een .NET‑ontwikkelaar bent die **codabar barcode‑afbeeldingsbestanden** moet maken die betrouwbaar scannen in bibliotheken, bloedbanken of logistiek, ben je hier op het juiste adres. Deze tutorial legt uit waarom start/stop‑symbolen verplicht zijn, hoe Aspose.BarCode voor .NET het omgaan met controlesommen moeiteloos maakt, en welke best‑practice‑instellingen je barcodes conform de industriestandaarden houden.
@@ -156,11 +152,3 @@ A: De bibliotheek werkt met .NET Framework 4.6+, .NET Core 3.1+, en .NET�
 - [Genereer Codabar Barcode met Start/Stop‑tekens in Aspose.BarCode voor .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Hoe een controlesom toe te voegen aan Codabar‑barcodes met Aspose.BarCode voor .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Uitgebreide tutorials en voorbeelden van Aspose.BarCode voor .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

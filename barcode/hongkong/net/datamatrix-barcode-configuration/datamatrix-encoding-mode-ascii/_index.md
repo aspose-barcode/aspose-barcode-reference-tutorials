@@ -55,10 +55,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-asci
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode for .NET 於 ASCII 模式建立 DataMatrix 條碼
 
 ## 介紹
@@ -199,11 +195,6 @@ A5: 您可於 Aspose 官方網站的 [此處](https://purchase.aspose.com/buy) �
 - [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -227,6 +218,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, "Aspo
     gen.Save($"{path}DataMatrixEncodeModeASCII.png", BarCodeImageFormat.Png);
 }
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

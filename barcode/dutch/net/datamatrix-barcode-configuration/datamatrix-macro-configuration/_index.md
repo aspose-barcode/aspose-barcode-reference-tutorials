@@ -75,10 +75,6 @@ url: /nl/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DataMatrix-barcode met macro‑tekens te maken in .NET
 
 ## Introductie
@@ -205,11 +201,3 @@ A: Als je vragen hebt of ondersteuning nodig hebt, kun je het Aspose.BarCode voo
 - [Barcode maken aspose .net - DataMatrix‑code tekst configureren](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix Structured Append‑configuratie met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET का उपयोग करके कस्टम पहलू अनुपात के साथ Aztec बारकोड कैसे जनरेट करें
 
 इस ट्यूटोरियल में आप सीखेंगे कि **Aztec बारकोड** इमेजेज़ कैसे जनरेट करें और उनके पहलू अनुपात को आपके .NET एप्लिकेशन की डिज़ाइन आवश्यकताओं के अनुसार कैसे फाइन‑ट्यून करें। चाहे आपको बैज के लिए पूरी तरह से वर्गाकार बारकोड चाहिए या मोबाइल टिकट के लिए विस्तृत लेआउट चाहिए, Aspose.BarCode for .NET प्रक्रिया को सरल, विश्वसनीय और तेज़ बनाता है।
@@ -197,15 +193,8 @@ A5: यदि आपको परीक्षण या मूल्यांक
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.BarCode for .NET के साथ Aztec कोड टेक्स्ट एन्कोडिंग](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Mastering Aztec Symbol Mode with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ title: Vonalkód kép létrehozása C#‑ban a BarCodeGenerator‑rel
 url: /hu/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód kép létrehozása C#-ban a BarCodeGenerator segítségével
 
 Ha .NET alkalmazásban **vonalkód képet** kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg a `BarCodeGenerator` osztállyal. Akár kiskereskedelmi POS rendszert, akár készletkövető eszközt építesz, megtanulod, hogyan generálj DataBar szimbólumokat, szabályozd a vonalkód kép méretét, és több vonalkódot állíts elő egy futtatás során.
@@ -218,8 +214,6 @@ Ha a magasság nem egyezik a beállított értékkel, ellenőrizd:
 
 Az alábbiakban a teljes program látható, amely magában foglalja az összes lépést az inicializálástól az ellenőrzésig. Másold a kódot egy új konzol projektbe és futtasd.
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -227,8 +221,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Vonalkód kép generálása – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

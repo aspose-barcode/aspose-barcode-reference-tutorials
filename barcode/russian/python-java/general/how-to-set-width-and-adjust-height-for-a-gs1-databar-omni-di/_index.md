@@ -59,10 +59,6 @@ title: Как задать ширину и отрегулировать высо
 url: /ru/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить ширину и настроить высоту штрих‑кода GS1 DataBar Omni‑Directional в C#
 
 Установка ширины штрих‑кода GS1 DataBar Omni‑Directional — частая задача, когда требуется точный размер для сканирующего оборудования. В этом руководстве вы также узнаете **как изменить высоту**, чтобы штрих‑код идеально вписался в ваш макет. Руководство проведёт вас через весь процесс, от настройки проекта до полностью готового примера кода.
@@ -242,8 +238,3 @@ namespace BarcodeDemo
 - [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Пример генератора штрих‑кода в C# – установка ширины и высоты](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Как использовать генератор штрих‑кода C# для создания штрих‑кодов DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

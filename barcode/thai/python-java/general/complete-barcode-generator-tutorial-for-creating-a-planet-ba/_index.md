@@ -55,10 +55,6 @@ title: บทแนะนำการสร้างเครื่องสร�
 url: /th/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการสร้างบาร์โค้ดแบบสมบูรณ์สำหรับการสร้าง Planet barcode ด้วย Python
 
 หากคุณต้องการ **barcode generator tutorial** ที่อธิบายขั้นตอนการสร้าง Planet barcode คู่มือฉบับนี้ให้โซลูชันที่พร้อมใช้งาน คุณจะได้เรียนรู้วิธีสร้าง Planet barcode ตั้งค่าความกว้างของบาร์ กำหนดบาร์เปล่า และบันทึกผลลัพธ์เป็นภาพ PNG — ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -194,8 +190,3 @@ if __name__ == "__main__":
 - [วิธีสร้าง planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [วิธีสร้างบาร์โค้ดใน Python – คู่มือขั้นตอนเต็ม](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [วิธีสร้าง planet barcode ด้วยบาร์เต็มและบาร์เปล่า](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

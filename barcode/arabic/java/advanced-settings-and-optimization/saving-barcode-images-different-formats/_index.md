@@ -78,10 +78,6 @@ url: /ar/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي code128 بلغة Java باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -222,10 +218,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [كيفية إنشاء رمز شريطي code128 Java وتعيين ارتفاع الخط](/barcode/java/barcode-configuration/setting-bars-height/)
 - [كيفية إنشاء رمز شريطي Aspose Java - ضبط جودة الصورة](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [كيفية تلوين صور الرموز الشريطية في Java باستخدام Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

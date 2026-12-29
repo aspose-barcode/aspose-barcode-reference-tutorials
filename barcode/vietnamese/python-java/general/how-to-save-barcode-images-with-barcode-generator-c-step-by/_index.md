@@ -62,10 +62,6 @@ title: Cách lưu hình ảnh mã vạch với Barcode Generator C# – hướng
 url: /vi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu hình ảnh mã vạch với Barcode Generator C# – hướng dẫn từng bước
 
 Nếu bạn cần **cách lưu mã vạch** từ một ứng dụng .NET, hướng dẫn này sẽ cho bạn đoạn mã chính xác để sao chép‑dán. Dù bạn đang xây dựng hệ thống gửi thư, quầy thanh toán bán lẻ, hay bảng điều khiển logistics, bạn sẽ thấy cách tạo mã vạch Planetary và RM4SCC cho thư và lưu chúng dưới dạng file PNG trên đĩa.
@@ -266,8 +262,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

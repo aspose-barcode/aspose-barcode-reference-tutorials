@@ -54,10 +54,6 @@ title: C# में MacroPdf417 का उपयोग करके बारक
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में MacroPdf417 के साथ बारकोड इमेज कैसे जनरेट करें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड इमेज जनरेट** करनी है, तो यह गाइड आपको **Aspose.BarCode for .NET** के साथ यह कैसे करना है दिखाएगा। हम **MacroPdf417 बारकोड** बनाने, उसके मेटाडाटा को कॉन्फ़िगर करने, और परिणाम को PNG फ़ाइल के रूप में सहेजने की प्रक्रिया से गुजरेंगे।
@@ -182,8 +178,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 1. **Visual inspection** – बारकोड को स्टैक्ड कॉलम्स की श्रृंखला के साथ एक क्वाइट ज़ोन (सफ़ेद मार्जिन) के साथ दिखना चाहिए।  
 2. **Decoding test** – किसी बारकोड स्कैनर ऐप या Aspose.BarCode `BarCodeReader` क्लास का उपयोग करके इमेज को फिर से पढ़ें और पुष्टि करें कि सभी मेटाडाटा फ़ील्ड सही ढंग से एम्बेड हैं।  
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -191,8 +185,3 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 - [C# में Aspose.BarCode के साथ PDF417 बारकोड इमेज जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम टेक्स्ट के साथ बारकोड कैसे जनरेट करें](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [C# में Aspose.BarCode के साथ इमेज से बारकोड पढ़ें – चरण‑दर‑चरण गाइड](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

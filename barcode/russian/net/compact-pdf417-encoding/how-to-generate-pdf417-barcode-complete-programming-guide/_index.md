@@ -30,10 +30,6 @@ title: Как сгенерировать штрих‑код PDF417 – полн
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код PDF417 – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **как сгенерировать PDF417** штрих‑коды, которые правильно обрабатывают символы Unicode? Вы не одиноки. Во многих системах учёта, билетирования или отслеживания документов вам понадобится Macro PDF417 штрих‑код, который поддерживает **barcode UTF8 encoding**, иначе специальные символы превратятся в абракадабру.
@@ -197,8 +193,3 @@ dotnet run
 - [Как сгенерировать PDF417 штрих‑коды — компактное кодирование PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как сгенерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

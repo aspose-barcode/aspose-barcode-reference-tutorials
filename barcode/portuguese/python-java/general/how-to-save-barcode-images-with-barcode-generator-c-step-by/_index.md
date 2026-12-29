@@ -64,10 +64,6 @@ title: Como salvar imagens de código de barras com o Barcode Generator C# – g
 url: /pt/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar imagens de código de barras com Barcode Generator C# – guia passo a passo
 
 Se você precisa **how to save barcode** arquivos de um aplicativo .NET, este guia mostra o código exato que você pode copiar‑colar. Seja construindo um sistema de correspondência, um checkout de varejo ou um painel de logística, você verá como gerar códigos de barras postais planetary e RM4SCC e armazená‑los como arquivos PNG no disco.
@@ -266,8 +262,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como gerar códigos DataMatrix usando Aspose.BarCode para .NET – Guia passo a passo](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Como gerar código Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Como gerar e ajustar a altura do código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Så skapar du en streckkodbild med Aspose.Barcode – steg‑för‑steg�
 url: /sv/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här skapar du streckkodbild med Aspose.Barcode – steg‑för‑steg‑guide
 
 Om du behöver **skapa streckkodbild** programmässigt visar den här handledningen exakt hur du gör. Du lär dig att **ändra streckkodens storlek**, ange **streckkodens modulbredd** och **generera poststreckkod** som uppfyller poststandarder.
@@ -218,8 +214,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

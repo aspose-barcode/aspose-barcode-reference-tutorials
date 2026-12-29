@@ -8,10 +8,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One‑Dimensional Databar のバーコード高さの調整方法
 
 自動ラベリングの世界では、**バーコードの高さ**を調整することが、スキャン成功と失敗の分かれ目になります。Aspose.BarCode for .NET を使用すれば、バーの高さを含むすべての要素をピクセル単位で正確に制御できます。このチュートリアルでは、One‑Dimensional Databar のバーコード高さ（ピクセル単位）を変更する手順を詳しく解説します。パッケージング、印刷、UI の要件に合わせて出力を調整しましょう。さっそく始めましょう！
@@ -125,10 +121,3 @@ gen.Save($"{path}DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 **最終更新日:** 2026-02-28  
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

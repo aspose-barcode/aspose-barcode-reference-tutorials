@@ -59,10 +59,6 @@ title: إنشاء رمز شريطي micro PDF417 بلغة C# – دليل خطو
 url: /ar/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود micro PDF417 في C# – دليل خطوة‑بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود micro PDF417** في C#، يوضح لك هذا الدليل الطريقة بالضبط. سنستعرض كيفية تهيئة **مولد الباركود**، ضبط **بعد X**، اختيار عدد الأعمدة، وحفظ النتيجة كملف PNG.
@@ -238,8 +234,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

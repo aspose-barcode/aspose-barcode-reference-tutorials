@@ -36,10 +36,6 @@ title: 'Aspose générer QR : créer un code QR multilingue avec ECI en Python'
 url: /fr/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR : créer un code QR multilingue avec ECI en Python
 
 Si vous avez besoin de **aspose generate qr** images contenant plus d'une langue, ce guide vous montre comment le faire en quelques lignes de Python. Vous apprendrez comment ajouter des segments ECI (Extended Channel Identifier), combiner du texte brut et encodé, et enfin produire un code‑barcode QR à partir d’une chaîne qui affiche à la fois des caractères anglais et russes.
@@ -195,7 +191,6 @@ Ensuite, explorez d’autres fonctionnalités Aspose telles que les couleurs per
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -203,8 +198,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer une image de code QR en Python avec Aspose.Barcode – Guide complet](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [utiliser extcodetextbuilder aspose : générer des codes QR avec texte ECI mixte](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [Comment générer un code‑barcode avec ECI en utilisant Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

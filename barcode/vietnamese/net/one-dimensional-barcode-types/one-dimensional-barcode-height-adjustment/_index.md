@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Độ Cao Tùy Chỉnh Cho Mã Vạch – Mã Vạch Một Chiều
 
 Khi bạn cần **create barcode custom height** trong một ứng dụng .NET, Aspose.BarCode for .NET cung cấp cho bạn toàn quyền kiểm soát giao diện của mã vạch một chiều. Dù bạn đang tạo nhãn kho, biên lai điểm bán hàng, hay thẻ vận chuyển, khả năng tinh chỉnh độ cao của mã vạch giúp đảm bảo hiệu suất quét tối ưu và vẻ ngoài chuyên nghiệp. Trong hướng dẫn từng bước này, chúng tôi sẽ trình bày mọi thứ bạn cần biết để điều chỉnh độ cao của mã vạch một chiều bằng Aspose.BarCode for .NET.
@@ -117,10 +113,3 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có thêm câu hỏi, hãy t
 **Cập nhật lần cuối:** 2026-02-22  
 **Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

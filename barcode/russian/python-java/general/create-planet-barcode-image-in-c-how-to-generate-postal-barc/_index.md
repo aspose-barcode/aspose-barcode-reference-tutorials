@@ -68,10 +68,6 @@ title: Создание изображения штрихкода Planet в C# 
 url: /ru/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрихкода Planet в C# – Как сгенерировать почтовый штрихкод
 
 Когда‑нибудь вам нужно было **создать изображение штрихкода Planet** в проекте .NET, но вы не знали, с чего начать? Вы не одиноки. В этом руководстве мы пройдемся по **генерации почтового штрихкода** с использованием Aspose.BarCode, а затем покажем, **как сохранить изображение штрихкода** на диск в виде PNG‑файла.  
@@ -284,8 +280,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Как создать тихую зону штрихкода для Code 16K с использованием Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Генерация изображения штрихкода – Code 93 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

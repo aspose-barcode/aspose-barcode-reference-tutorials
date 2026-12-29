@@ -35,10 +35,6 @@ title: كيفية إنشاء باركود Micro PDF417 في C# – دليل خط
 url: /ar/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود micro pdf417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود micro pdf417** في تطبيق .NET، فإن هذا الدرس يوضح لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية ضبط أبعاد X للباركود، اختيار عدد الأعمدة، وتصدير النتيجة كصورة PNG—كل ذلك باستخدام مكتبة Aspose.BarCode C#.
@@ -215,8 +211,3 @@ class Program
 - [دورة مولد الباركود: كيفية إنشاء باركود PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [كيفية حفظ الباركود في C# – إنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

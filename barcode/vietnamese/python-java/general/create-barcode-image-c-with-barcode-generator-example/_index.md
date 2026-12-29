@@ -30,10 +30,6 @@ title: Tạo hình ảnh mã vạch C# với ví dụ trình tạo mã vạch
 url: /vi/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch C# với ví dụ trình tạo mã vạch
 
 Nếu bạn cần **create barcode image C#** cho việc dán nhãn sản phẩm, theo dõi tồn kho hoặc quét bằng điện thoại di động, hướng dẫn này sẽ cung cấp một giải pháp hoàn chỉnh. Bạn sẽ thấy một **barcode generator example C#** cấu hình độ rộng mô-đun, chiều cao thanh và lưu các tệp PNG chỉ trong vài dòng mã.
@@ -193,8 +189,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Ví dụ Trình tạo Mã vạch trong C# – Đặt Cột, Hàng & Xuất Ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Ví dụ Trình tạo Mã vạch – Xây dựng Hình ảnh DataBar trong C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

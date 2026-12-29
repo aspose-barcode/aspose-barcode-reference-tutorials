@@ -52,10 +52,6 @@ url: /pt/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como decodificar códigos de barras em Java com Aspose.BarCode rapidamente
 
 ## Introdução
@@ -175,10 +171,3 @@ Você agora aprendeu **como decodificar códigos de barras** em Java usando Aspo
 - [Ler código de barras Java: Leitor de código de barras de alto desempenho para processamento de imagem mais rápido](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Ler código de barras a partir de imagem – Dominando a extração de região de código de barras em Java com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Obtendo a qualidade de reconhecimento de código de barras em porcentagem](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

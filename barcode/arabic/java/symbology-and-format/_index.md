@@ -15,10 +15,6 @@ url: /ar/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز QR Java – الرموز والتنسيق
 
 ## مقدمة
@@ -118,10 +114,3 @@ weight: 26
 **آخر تحديث:** 2026-04-29  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

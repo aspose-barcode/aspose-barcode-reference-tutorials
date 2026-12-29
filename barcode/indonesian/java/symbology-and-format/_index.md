@@ -16,10 +16,6 @@ url: /id/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat QR Code Java – Simbologi dan Format
 
 ## Pendahuluan
@@ -119,10 +115,3 @@ A: Tentu – perpustakaan dapat mengiterasi setiap halaman PDF dan mengekstrak b
 **Terakhir Diperbarui:** 2026-04-29  
 **Diuji Dengan:** Aspose.BarCode for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

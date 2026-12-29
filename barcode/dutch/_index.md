@@ -54,10 +54,6 @@ url: /nl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar‑streepjescode maken met Aspose.Barcode – generator‑ en lezer‑API
 
 In deze uitgebreide gids leer je hoe je **codabar‑streepjescode maken** afbeeldingen maakt met Aspose.Barcode voor .NET en Java. Of je nu een point‑of‑sale‑terminal, een bibliotheekbeheersysteem of een logistiek‑volgsysteem bouwt, de tutorial leidt je door de generator, de lezer en de belangrijkste aanpassingsopties die je nodig hebt om betrouwbare streepjescode‑workflows te leveren.
@@ -91,9 +87,8 @@ Om een Codabar‑streepjescode te genereren gebruik je de `BarcodeGenerator`‑k
 > **Pro tip:** Wanneer je **configure pdf417 barcode**‑parameters moet instellen (bijv. foutcorrectieniveau of rijen/kolommen), biedt dezelfde `BarcodeGenerator`‑klasse toegewijde eigenschappen onder `Pdf417EncodeMode`.
 
 ## Aspose.Barcode voor .NET‑tutorials
-{{% alert color="primary" %}}
-Begin aan een programmeerreis om Aspose.Barcode onder de knie te krijgen, de ultieme generator‑ en lezer‑API, met onze uitgebreide tutorials. Of je nu een ervaren ontwikkelaar bent of net begint, onze gids leidt je door het installatieproces, ontrafelt de complexiteit van barcode‑creatie, en stelt je in staat je barcodes moeiteloos aan te passen. Leer optimalisatietechnieken om de prestaties te verbeteren, zodat je applicaties naadloos draaien. Verhoog vandaag nog je programmeervaardigheden en ontgrendel het volledige potentieel van Aspose.Barcode, waardoor barcode‑generatie en -scanning een kunst worden die je in een mum van tijd beheerst.
-{{% /alert %}}
+> [!NOTE]
+> Begin aan een programmeerreis om Aspose.Barcode onder de knie te krijgen, de ultieme generator‑ en lezer‑API, met onze uitgebreide tutorials. Of je nu een ervaren ontwikkelaar bent of net begint, onze gids leidt je door het installatieproces, ontrafelt de complexiteit van barcode‑creatie, en stelt je in staat je barcodes moeiteloos aan te passen. Leer optimalisatietechnieken om de prestaties te verbeteren, zodat je applicaties naadloos draaien. Verhoog vandaag nog je programmeervaardigheden en ontgrendel het volledige potentieel van Aspose.Barcode, waardoor barcode‑generatie en -scanning een kunst worden die je in een mum van tijd beheerst.
 
 Dit zijn links naar enkele nuttige bronnen:
  
@@ -112,9 +107,8 @@ Dit zijn links naar enkele nuttige bronnen:
 - [DotCode‑barcode‑configuratie](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode voor Java‑tutorials
-{{% alert color="primary" %}}
-Duik in de dynamische wereld van Java‑programmeren met uitgebreide tutorials & voorbeelden van Aspose.BarCode voor Java. Of je nu een ervaren ontwikkelaar bent die zijn vaardigheden wil verbeteren of een nieuwkomer die de wereld van barcode‑integratie wil verkennen, deze reeks tutorials biedt een holistische gids. Van de fundamentele [Barcode Basics](./java/barcode-basics/) tot geavanceerde onderwerpen zoals [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), elke tutorial is ontworpen om je te voorzien van de kennis die nodig is voor naadloze integratie, aanpassing en herkenning van barcodes in Java‑applicaties. Verhoog je programmeerreis en ontgrendel het enorme potentieel van Aspose.BarCode, door de kunst van barcode‑manipulatie te beheersen met stapsgewijze begeleiding en praktische voorbeelden.
-{{% /alert %}}
+> [!NOTE]
+> Duik in de dynamische wereld van Java‑programmeren met uitgebreide tutorials & voorbeelden van Aspose.BarCode voor Java. Of je nu een ervaren ontwikkelaar bent die zijn vaardigheden wil verbeteren of een nieuwkomer die de wereld van barcode‑integratie wil verkennen, deze reeks tutorials biedt een holistische gids. Van de fundamentele [Barcode Basics](./java/barcode-basics/) tot geavanceerde onderwerpen zoals [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), elke tutorial is ontworpen om je te voorzien van de kennis die nodig is voor naadloze integratie, aanpassing en herkenning van barcodes in Java‑applicaties. Verhoog je programmeerreis en ontgrendel het enorme potentieel van Aspose.BarCode, door de kunst van barcode‑manipulatie te beheersen met stapsgewijze begeleiding en praktische voorbeelden.
 
 Dit zijn links naar enkele nuttige bronnen:
 
@@ -157,10 +151,3 @@ A: Het vergeten opnemen van de vereiste start/stop‑symbolen (A, B, C of D) maa
 **Laatst bijgewerkt:** 2026-09-18  
 **Getest met:** Aspose.Barcode 24.11 for .NET & Java  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

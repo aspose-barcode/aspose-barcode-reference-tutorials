@@ -37,10 +37,6 @@ title: บทเรียนการลงทะเบียนลิขสิ�
 url: /th/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทเรียนการให้สิทธิ์ Aspose barcode – ตั้งค่าและตรวจสอบใบอนุญาตของคุณใน Python
 
 หากคุณต้องการ **aspose barcode licensing tutorial** คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องโหลดใบอนุญาตจากไฟล์อย่างไร และหากต้องการ สามารถโหลดจากสตรีมได้ การให้สิทธิ์ที่ถูกต้องจะป้องกันลายน้ำ “Trial version” และเปิดใช้งานคุณสมบัติทั้งหมดของบาร์โค้ด
@@ -193,8 +189,3 @@ def apply_aspose_license(path_or_stream):
 - [วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [วิธีแสดงเวอร์ชันของ Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

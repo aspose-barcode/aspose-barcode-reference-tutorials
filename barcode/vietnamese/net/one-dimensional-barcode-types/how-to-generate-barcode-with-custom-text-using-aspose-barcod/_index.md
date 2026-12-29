@@ -61,10 +61,6 @@ title: Cách tạo mã vạch với văn bản tùy chỉnh bằng Aspose.BarCod
 url: /vi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với văn bản tùy chỉnh bằng Aspose.BarCode cho .NET
 
 Việc tạo mã vạch với văn bản tùy chỉnh là một yêu cầu thường gặp khi bạn cần nhúng các định danh, dấu thời gian hoặc các siêu dữ liệu khác trực tiếp vào một mã hình ảnh. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch Macro PDF417 chứa văn bản tùy chỉnh và một bộ siêu dữ liệu đầy đủ, sử dụng thư viện **Aspose.BarCode** cho .NET.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Tạo mã vạch từ văn bản bằng Aspose.BarCode – Hướng dẫn C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Cách sử dụng Aspose.BarCode để tạo văn bản mã DataMatrix trong .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /zh/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.BarCode 生成小型条形码标签
 
 ## 介绍
@@ -204,17 +200,8 @@ javax.imageio.ImageIO.write(bb.generateBarCodeImage(), "PNG", new java.io.File(d
 **测试环境：** Aspose.BarCode 24.12 for Java  
 **作者：** Aspose  
 
-
-
 ## 相关教程
 
 - [自定义条形码尺寸 Java - 使用 Aspose.BarCode 配置精确尺寸](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java：使用尺寸单位创建 CODE_128 条形码](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [生成条形码 Java – 使用 Aspose.BarCode 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

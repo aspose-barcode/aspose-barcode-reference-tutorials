@@ -52,10 +52,6 @@ title: Cómo crear una imagen de código de barras con Aspose Barcode PDF417
 url: /es/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen de código de barras con Aspose Barcode PDF417
 
 Si necesita **crear una imagen de código de barras** en una aplicación .NET, Aspose.BarCode hace el trabajo sencillo. Esta guía lo lleva a través de un **tutorial completo del generador de códigos de barras** que produce un código de barras Macro PDF417, lo guarda como PNG y le permite ajustar todos los metadatos relevantes.
@@ -227,7 +223,6 @@ Este tutorial le mostró cómo **crear una imagen de código de barras** usando 
 
 Desde aquí puede explorar tutoriales adicionales de **barcode generator tutorial**
 
-
 ## ¿Qué debería aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
@@ -235,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear código de barras PDF417 en C# usando Aspose.BarCode – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [Cómo crear una imagen de código de barras PDF417 en C# con opciones Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Cómo leer códigos de barras desde una imagen usando C# con Aspose.BarCode – guía paso a paso](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

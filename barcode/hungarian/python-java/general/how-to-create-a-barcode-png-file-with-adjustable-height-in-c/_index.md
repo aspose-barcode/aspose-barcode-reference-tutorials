@@ -47,10 +47,6 @@ title: Hogyan készítsünk állítható magasságú vonalkód PNG fájlt C#-ban
 url: /hu/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egy barcode PNG fájlt állítható magassággal C#-ban
 
 Ha C#-ban **barcode PNG fájlt** kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely bemutatja, **hogyan generáljunk barcode** képeket, és hogyan **állítható a barcode magassága** különböző felhasználási esetekhez.
@@ -212,8 +208,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk és állítsunk be barcode magasságot egy dimenziós Databar használatával az Aspose.BarCode for .NET-hez](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan generáljunk barcode - Egy dimenziós barcode típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan generáljunk Aztec barcode-ot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

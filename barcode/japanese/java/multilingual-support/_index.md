@@ -13,10 +13,6 @@ url: /ja/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多言語 PDF417 バーコード Java
 
 ## はじめに
@@ -82,10 +78,3 @@ A: はい、Aspose.BarCode for Java は Android Studio プロジェクトで、�
 **最終更新日:** 2026-04-23  
 **テスト環境:** Aspose.BarCode for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

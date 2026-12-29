@@ -65,10 +65,6 @@ title: Come creare un codice a barre in C# con Aspose.BarCode
 url: /it/python-java/general/how-to-create-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un barcode in C# con Aspose.BarCode  
 
 Se hai bisogno di **creare barcode c#** progetti rapidamente, Aspose.BarCode fornisce un'API fluida che gestisce il lavoro pesante. In questo tutorial vedrai un **esempio di generatore di barcode** completo, imparerai **come regolare l'altezza del barcode**, e potrai esportare il risultato come file PNG.  
@@ -271,8 +267,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare e regolare l'altezza del barcode per Databar unidimensionale usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Come creare un file PNG di barcode con altezza regolabile in C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
 - [Come generare barcode in C# – Guida completa Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

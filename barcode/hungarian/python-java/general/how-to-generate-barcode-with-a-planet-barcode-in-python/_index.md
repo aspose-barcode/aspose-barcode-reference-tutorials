@@ -61,10 +61,6 @@ title: Hogyan generáljunk vonalkódot Planet vonalkóddal Pythonban
 url: /hu/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot Planet vonalkóddal Pythonban
 
 Ha szeretnéd megtudni, **hogyan generálj vonalkódot** Pythonban, ez az útmutató végigvezet a teljes folyamaton. Megmutatjuk, hogyan **hozhatsz létre Planet vonalkódot** testreszabható méretekkel és üres vonalakkal, majd hogyan mentheted el az eredményt PNG képként.
@@ -240,8 +236,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre Planet vonalkód PNG‑t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hogyan hozzunk létre szöveges vonalkódot a Planet formátummal Pythonban](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [Hogyan hozzunk létre Planet vonalkódot kitöltött és üres vonalakkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

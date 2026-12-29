@@ -33,10 +33,6 @@ title: Hur man använder streckkodsgeneratorn C# för Planet‑streckkod
 url: /sv/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du barcode generator C# för Planet-streckkod
 
 Om du behöver en **barcode generator C#** som kan producera en Planet-streckkod, ger den här guiden dig en komplett lösning. Du kommer att lära dig **hur man genererar streckkod** data, anpassa utseendet och **exportera streckkodsbild** som en PNG-fil med bara några rader kod.
@@ -187,8 +183,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Barcode generator C# – generera streckkodsbild](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator‑exempel i C# – Ställ in kolumner, rader och exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

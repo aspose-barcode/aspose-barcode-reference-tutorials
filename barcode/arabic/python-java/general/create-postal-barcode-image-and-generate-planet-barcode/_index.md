@@ -33,10 +33,6 @@ title: إنشاء صورة باركود بريدي وتوليد باركود ك�
 url: /ar/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود بريدي وتوليد باركود بلانيت
 
 إنشاء صورة باركود بريدي في C# باستخدام مكتبة Aspose.BarCode. إذا كنت بحاجة إلى توليد باركود بلانيت أو باركود RM4SCC لتطبيقات البريد، فإن هذا الدليل يوفر حلاً كاملاً وجاهزًا للتنفيذ.
@@ -166,8 +162,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 انسخ الشيفرة أدناه إلى مشروع C# جديد من نوع console. يتوافق مع .NET 6.0 وينتج جميع صور الباركود الأربعة تلقائيًا.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -175,8 +169,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [كيفية إنشاء صورة باركود بريدي بارتفاعات مخصصة في C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [كيفية إنشاء باركود RM4SCC وتوليد باركود بلانيت في C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

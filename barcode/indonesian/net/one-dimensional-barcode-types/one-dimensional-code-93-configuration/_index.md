@@ -9,10 +9,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan gambar barcode – Kode 93 Satu Dimensi dengan Aspose.BarCode
 
 ## Pendahuluan
@@ -129,10 +125,3 @@ A: Anda dapat menemukan forum komunitas untuk dukungan dan diskusi di [Aspose.Ba
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

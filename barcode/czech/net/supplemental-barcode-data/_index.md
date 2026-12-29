@@ -10,10 +10,6 @@ url: /cs/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu EAN-2 pomocí Aspose.BarCode pro .NET
 
 ## Úvod
@@ -107,10 +103,3 @@ A: Ověřte, že `SupplementSpace` je alespoň 2 X‑Dimension jednotky a že 
 **Poslední aktualizace:** 2026-03-07  
 **Testováno s:** Aspose.BarCode pro .NET 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

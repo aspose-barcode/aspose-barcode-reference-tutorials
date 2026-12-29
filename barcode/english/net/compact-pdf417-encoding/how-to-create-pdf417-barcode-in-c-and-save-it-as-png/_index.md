@@ -33,10 +33,6 @@ title: How to create PDF417 barcode in C# and save it as PNG
 url: /net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode in C# and save it as PNG
 
 If you need to **create PDF417 barcode** in a C# application, this tutorial shows you the exact steps. You’ll see how a barcode generator C# library can turn any string into a scannable PDF417 image and how to save PNG files without extra tools.
@@ -186,17 +182,10 @@ You now have a complete, production‑ready solution for **create PDF417 barcode
 
 Feel free to experiment with different column/row settings, colors, or even other barcode formats. If you run into any issues, revisit the **how to generate PDF417** section or explore the library’s documentation for advanced features. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

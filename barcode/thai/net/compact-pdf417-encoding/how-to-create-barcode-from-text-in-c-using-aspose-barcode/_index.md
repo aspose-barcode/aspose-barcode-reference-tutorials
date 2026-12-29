@@ -34,10 +34,6 @@ title: วิธีสร้างบาร์โค้ดจากข้อค�
 url: /th/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดจากข้อความใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างบาร์โค้ดจากข้อความ** ในแอปพลิเคชัน .NET คำแนะนำนี้จะให้โซลูชันที่พร้อมใช้งาน คุณจะได้เห็นวิธี **สร้างภาพบาร์โค้ด PDF417** ควบคุมความกว้างของโมดูล จำนวนคอลัมน์ และเปิดใช้งานโหมดคอมแพคโดยไม่ต้องออกจาก IDE ของคุณ
@@ -214,8 +210,3 @@ namespace Pdf417Demo
 - [Generate PDF417 Barcode in C# – Create PDF417 Barcode C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [How to generate PDF417 barcode with Aspose.BarCode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

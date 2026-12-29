@@ -36,10 +36,6 @@ title: Οδηγός εικόνας barcode PNG – δημιουργία ταχυ
 url: /el/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαίδευση εικόνας barcode png – δημιουργία ταχυδρομικών barcode με C#
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μια ακολουθία αριθμών σε μια καθαρή **barcode image png** χρησιμοποιώντας C#; Δεν είστε οι μόνοι. Είτε δημιουργείτε σύστημα ετικετών αποστολής είτε χρειάζεστε γρήγορο τρόπο για να οπτικοποιήσετε ταχυδρομικούς κώδικες, η δημιουργία μιας **barcode image png** είναι μια χρήσιμη δεξιότητα. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία — από τον ορισμό του μεγέθους pixel μέχρι τη δημιουργία ενός Planet barcode και ενός RM4SCC barcode — ώστε να μπορείτε να παράγετε ταχυδρομικές εικόνες barcode σε λίγα λεπτά.
@@ -262,8 +258,3 @@ catch (Exception ex)
 - [Δημιουργία Barcode PNG – Αναλογία Διάστασης DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Δημιουργία barcode image C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

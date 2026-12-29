@@ -34,10 +34,6 @@ title: Barcode-Generator-Beispiel in C# – Breite und Höhe festlegen
 url: /de/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-Generator-Beispiel in C# – Breite und Höhe festlegen
 
 Wenn Sie ein **Barcode-Generator-Beispiel** in C# benötigen, zeigt Ihnen dieser Leitfaden, wie Sie die X‑Dimension‑Breite festlegen, die Balkenhöhe ändern und eine Barcode‑Bilddatei erzeugen. Sie sehen ein vollständiges, ausführbares Programm, das zwei PNG‑Dateien mit unterschiedlichen Höhen erzeugt.
@@ -216,8 +212,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcodes generiert – Ein‑dimensional‑Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Wie man den Rand für ITF‑14‑Barcode‑Anpassung festlegt](/barcode/english/net/itf-14-barcode-customization/)
 - [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

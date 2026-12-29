@@ -48,10 +48,6 @@ url: /zh/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 Java 中设置自定义条码尺寸
 
 ## 介绍
@@ -209,10 +205,3 @@ A: 可以，得益于其流式架构避免将整个图像加载到内存中，AP
 - [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 维度](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何在 Java 中生成条码：创建并设置整幅图像的尺寸](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [如何使用 Aspose.BarCode 在 Java 中创建小型条码标签](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

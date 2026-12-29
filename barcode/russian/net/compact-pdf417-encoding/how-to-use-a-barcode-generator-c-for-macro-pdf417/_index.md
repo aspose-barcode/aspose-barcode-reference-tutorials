@@ -35,10 +35,6 @@ title: Как использовать генератор штрихкодов C
 url: /ru/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генератор штрих‑кодов C# для Macro PDF417
 
 Если вам нужен **генератор штрих‑кодов C#**, способный создавать символ Macro PDF417 с метаданными уровня файла, это руководство предоставляет готовое решение, готовое к запуску. Вы увидите, как настроить внешний вид штрих‑кода, внедрить макро‑информацию, такую как идентификатор файла и количество сегментов, и, наконец, сохранить результат в виде PNG‑изображения.
@@ -212,17 +208,10 @@ namespace MacroPdf417Demo
 
 * **Кешировать генератор** –
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как считывать штрих‑коды из PDF на Java с помощью Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Создание штрих‑кода Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

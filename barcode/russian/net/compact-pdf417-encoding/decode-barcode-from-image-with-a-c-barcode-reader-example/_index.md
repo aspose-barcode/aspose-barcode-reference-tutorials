@@ -48,10 +48,6 @@ title: Декодировать штрих‑код из изображения 
 url: /ru/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Декодировать штрих‑код с изображения с помощью примера считывателя штрих‑кодов на C#
 
 Если вам нужно **декодировать штрих‑код с изображения**, это руководство покажет, как сделать это на C#. С помощью компактного **примера считывателя штрих‑кодов на C#** вы сможете прочитать данные Macro PDF417 всего в несколько строк кода.
@@ -218,17 +214,10 @@ namespace BarcodeDemo
 
 Следуя этому **примеру считывателя штрих‑кодов на C#**, вы получили надёжный способ **декодировать штрих‑код с изображения** и извлекать богатую информацию Macro PDF417. Экспериментируйте с различными значениями `DecodeType`, комбинируйте эту логику с наблюдателями файловой системы или внедряйте её в мобильные бек‑энды — ваши возможности по обработке штрих‑кодов готовы к масштабированию.
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

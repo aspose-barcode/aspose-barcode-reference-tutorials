@@ -35,10 +35,6 @@ title: Wie man Barcode-Bilder speichert und das Seitenverhältnis in C# festlegt
 url: /de/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode‑Bilder speichert und das Seitenverhältnis in C# festlegt
 
 Wenn Sie wissen möchten, **wie man Barcode**‑Bilder in C# speichert, zeigt Ihnen dieser Leitfaden die genauen Schritte. Wir behandeln außerdem **wie man das Seitenverhältnis** für DataBar Stacked Omnidirectional Barcodes festlegt, sodass Sie die visuelle Dichte der erzeugten Symbole steuern können. Am Ende des Tutorials haben Sie zwei PNG‑Dateien – jede mit einem anderen Seitenverhältnis – in einem Ordner Ihrer Wahl gespeichert.
@@ -213,8 +209,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode‑Bild in C# mit DataBar Stacked Omni‑Directional erzeugt](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Wie man Barcode‑Bild erstellt und das Seitenverhältnis in C# anpasst](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Wie man Barcode‑Bilder in C# mit der BarcodeGenerator‑API speichert](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

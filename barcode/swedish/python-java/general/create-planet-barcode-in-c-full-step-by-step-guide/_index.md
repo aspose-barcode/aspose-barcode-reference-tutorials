@@ -53,10 +53,6 @@ title: Skapa Planet Barcode i C# – Fullständig steg‑för‑steg‑guide
 url: /sv/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Planet-streckkod i C# – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin behövt **create planet barcode** bilder men var osäker på vilka egenskaper som ska justeras? Du är inte ensam. Många utvecklare stöter på problem när de förifyllda staplarna inte är vad specifikationen kräver, eller när stapelbredden måste matcha en skrivarens DPI.  
@@ -272,8 +268,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa streckkod med Aspose – Ställ in X‑ och Y‑dimensioner i Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hur man skapar code128‑streckkods bilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hur man skapar code128‑streckkod i Java och ställer in stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

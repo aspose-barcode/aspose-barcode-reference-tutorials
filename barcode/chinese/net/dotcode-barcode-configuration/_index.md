@@ -36,10 +36,6 @@ url: /zh/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何生成 DotCode 条形码 – 配置指南
 
 ## 介绍
@@ -154,8 +150,3 @@ A: 最多 **1 200** 个数字或 **800** 个字母数字字符，具体取决�
 - [使用 Aspose.BarCode for .NET 自定义 DotCode 纵横比](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [使用 Aspose.BarCode for .NET 的 DotCode 扩展代码文本配置](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [在 Aspose.BarCode for .NET 中的 DotCode 编码模式（自动）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

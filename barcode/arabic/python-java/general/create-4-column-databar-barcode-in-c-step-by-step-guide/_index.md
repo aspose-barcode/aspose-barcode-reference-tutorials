@@ -50,10 +50,6 @@ title: إنشاء باركود داتابار بأربع أعمدة في C# – 
 url: /ar/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود DataBar بأربعة أعمدة في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود DataBar بأربعة أعمدة** في C#، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. سنستعرض عملية إنشاء باركود DataBar Expanded Stacked، وضبط أربعة أعمدة، وحفظ النتيجة كصورة PNG.
@@ -234,8 +230,3 @@ class FullExample
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [إنشاء صورة باركود c# – تكوين صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [كيفية إنشاء نص رمزي موسع لـ dotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

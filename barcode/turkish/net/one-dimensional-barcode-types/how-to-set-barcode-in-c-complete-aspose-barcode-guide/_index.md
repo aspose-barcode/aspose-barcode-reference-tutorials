@@ -33,10 +33,6 @@ title: C#'de barkod nasıl ayarlanır – tam Aspose.BarCode rehberi
 url: /tr/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod nasıl ayarlanır – tam Aspose.BarCode rehberi
 
 .NET uygulamasında **barkod nasıl ayarlanır** ihtiyacınız varsa, bu öğretici Aspose.BarCode kullanarak tam adımları gösterir. Makro karakterleri nasıl değiştireceğinizi, görsel parametreleri nasıl ayarlayacağınızı ve doğrudan diske kaydedilebilen **C# barcode image oluşturma** dosyalarını göreceksiniz.
@@ -155,8 +151,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Code 16K için Aspose.BarCode kullanarak barkod sessiz bölgesi oluşturma](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni oluşturma](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

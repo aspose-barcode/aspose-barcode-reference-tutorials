@@ -32,10 +32,6 @@ title: C# में PDF417 बारकोड बनाएं – बारक�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड जनरेट करें – बारकोड जेनरेटर गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जनरेट** करना है, तो यह गाइड आपको बिल्कुल बताता है कैसे। Aspose.BarCode लाइब्रेरी का उपयोग करके आप बाइनरी डेटा एन्कोड कर सकते हैं, PDF417 एन्कोडर को बाइनरी मोड में स्विच कर सकते हैं, और कुछ ही C# लाइनों में हाई‑रेज़ोल्यूशन PNG इमेज आउटपुट कर सकते हैं।
@@ -95,8 +91,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## Step 4: बारकोड जेनरेटर को इनिशियलाइज़ करें और PDF417 को बाइनरी मोड के लिए कॉन्फ़िगर करें
 
-
-
 ## आप आगे क्या सीख सकते हैं?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -104,8 +98,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [कैसे जनरेट करें PDF417 बारकोड – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
 - [कैसे जनरेट करें Aztec बारकोड कस्टम एस्पेक्ट रेशियो के साथ Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /sv/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man åtgärdar suddig streckkod genom att ställa in DPI i Java
 
 ## Introduktion
@@ -205,10 +201,3 @@ Genom att följa dessa steg vet du nu **hur man åtgärdar suddig streckkod** n�
 - [Hur man skapar streckkod Aspose Java - Justera bildkvalitet](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hur man skapar code128 streckkods bilder i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Anpassad streckkodsstorlek Java – Avancerade inställningar och optimering](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

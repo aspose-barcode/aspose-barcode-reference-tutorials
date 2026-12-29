@@ -62,10 +62,6 @@ url: /ko/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec 바코드 인코딩
 
 Aztec 바코드 인코딩의 세계에 뛰어들 준비가 되셨나요? Aspose.BarCode for .NET을 사용하여 **Aztec 바코드 생성** 이미지를 만드는 방법을 배워보세요. 이 라이브러리는 크기, 오류 수정, 데이터 표현에 대한 완전한 제어를 제공하므로 모바일 티켓팅부터 재고 추적까지 모든 용도에 이상적입니다.
@@ -167,15 +163,8 @@ A: 테스트용으로는 무료 평가 라이선스를 사용할 수 있으며, 
 **테스트 환경:** Aspose.BarCode 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.BarCode for .NET을 사용하여 맞춤 종횡비로 Aztec 바코드 생성하는 방법](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [barcode generator .net을 사용한 Aztec 바이트 인코딩](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [.NET에서 오류 수정을 포함한 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

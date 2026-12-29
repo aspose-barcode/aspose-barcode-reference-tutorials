@@ -31,10 +31,6 @@ title: Hur man skapar en streckkod‑PNG med ett anpassat bildförhållande i C#
 url: /sv/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkod PNG med ett anpassat bildförhållande i C#
 
 Om du behöver **skapa streckkod PNG** i C#, visar den här guiden **hur du ställer in bildförhållandet** 15 för en staplad DataBar omnidirektionell streckkod. Vi går igenom varje API‑anrop, förklarar varför bildförhållandet är viktigt, och ger dig ett komplett, körbart exempel som du kan lägga in i vilket .NET‑projekt som helst.
@@ -176,8 +172,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar databar PNG‑bilder med C# och Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Hur man skapar staplad databar‑streckkod i C# med Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Anpassa staplad omnidirektionell databar‑aspect ratio i .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

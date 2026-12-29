@@ -78,10 +78,6 @@ title: Δημιουργία εικόνας barcode πλανήτη – Οδηγό
 url: /el/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode Planet – Πλήρες Tutorial C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε planet barcode** για σύστημα αλληλογραφίας ή εφαρμογή logistics; Δεν είστε ο πρώτος που σκεφτόταν το ίδιο. Σε αυτό το tutorial θα περάσουμε από όλα όσα χρειάζεστε για να **δημιουργήσετε εικόνες barcode Planet**, από τα βασικά της κλάσης `BarcodeGenerator` μέχρι τη ρύθμιση της X‑διάστασης και την αντικατάσταση των γεμιστών γραμμών με κενές.
@@ -306,8 +302,3 @@ namespace PlanetBarcodeDemo
 - [Δημιουργία εικόνας barcode DotCode – σειρές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Δημιουργία εικόνας barcode C# – Ρύθμιση Codablock F Σειρές & Στήλες](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

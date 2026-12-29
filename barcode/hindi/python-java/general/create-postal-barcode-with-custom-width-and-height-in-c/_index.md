@@ -34,10 +34,6 @@ title: C# में कस्टम चौड़ाई और ऊँचाई �
 url: /hi/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम चौड़ाई और ऊँचाई के साथ पोस्टल बारकोड बनाएं
 
 यदि आपको C# में **create postal barcode** छवियों की आवश्यकता है, तो यह गाइड आपको Planet और RM4SCC बारकोड सटीक आयामों के साथ बनाने का तरीका दिखाता है। पहले दो वाक्यों के अंत तक आप **set width** और **change barcode height** के लिए सटीक API कॉल्स जान जाएंगे, जिससे आप स्कैन करने योग्य बारकोड बना सकते हैं जो पोस्टल सर्विस की विशिष्टताओं से मेल खाते हों।
@@ -201,8 +197,3 @@ Both postal barcodes have been saved.
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

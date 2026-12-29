@@ -55,10 +55,6 @@ title: วิธีบันทึกภาพบาร์โค้ดใน C# 
 url: /th/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกภาพบาร์โค้ดใน C# ด้วย BarcodeGenerator API
 
 หากคุณต้องการ **how to save barcode** ไฟล์จากแอปพลิเคชัน .NET คู่มือนี้จะแสดงขั้นตอนที่ชัดเจน คุณจะได้เห็น **barcode generator example** ที่สมบูรณ์ซึ่งสร้างบาร์โค้ด DataBar Stacked Omnidirectional ปรับอัตราส่วนภาพ และบันทึกเป็นไฟล์ PNG สองไฟล์
@@ -242,8 +238,3 @@ Aspose.BarCode รองรับหลายแพลตฟอร์ม โค�
 
 - [วิธีสร้างภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [วิธีใช้ barcode generator C# เพื่อสร้างบาร์โค้ด DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

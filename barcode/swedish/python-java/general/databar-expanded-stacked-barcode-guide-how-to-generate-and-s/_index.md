@@ -72,10 +72,6 @@ title: Databar expanded staplad streckkodsguide – hur man genererar och anpass
 url: /sv/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked streckkod – Komplett C#-handledning
 
 Har du någonsin undrat hur man genererar en **databar expanded stacked** streckkod utan att gräva igenom ändlösa API‑dokument? Du är inte ensam. Oavsett om du bygger ett detaljhandelskassasystem eller en logistik‑etikettprinter, kan behärskning av den här streckkodstypen spara dig timmar av trial‑and‑error.
@@ -296,8 +292,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Generera streckkod bild – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Hur man genererar streckkod Java – Komplett konfigurationsguide](/barcode/english/java/barcode-configuration/)
 - [Skapa streckkod med Aspose – Ställ in X- & Y-dimensioner i Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

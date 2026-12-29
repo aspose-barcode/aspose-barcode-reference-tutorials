@@ -36,10 +36,6 @@ title: Как создать изображение штрих‑кода с п�
 url: /ru/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода с Aspose.Barcode – пошаговое руководство
 
 Если вам нужно **create barcode image** программно, этот учебник покажет вам, как это сделать. Вы узнаете, как **change barcode size**, установить **barcode module width** и **generate postal barcode**, соответствующий почтовым стандартам.
@@ -215,8 +211,3 @@ class Program
 - [Как создать изображение штрихкода с Aspose.Barcode на C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Как сгенерировать штрихкод с пользовательским размером и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

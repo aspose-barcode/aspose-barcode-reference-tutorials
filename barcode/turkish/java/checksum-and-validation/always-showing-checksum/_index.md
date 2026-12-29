@@ -34,10 +34,6 @@ url: /tr/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode ile Java'da barkod kontrol toplamı oluşturma
 
 ## Giriş
@@ -151,15 +147,8 @@ A: Geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) al
 **Test Edilen Versiyon:** Aspose.BarCode for Java latest version  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.BarCode ile Java'da code128 barkodu oluştur](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Java'da checksum ile codabar barkod görüntüsü oluşturma](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Aspose.BarCode kullanarak Java PDF belgesine barkod ekleme](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

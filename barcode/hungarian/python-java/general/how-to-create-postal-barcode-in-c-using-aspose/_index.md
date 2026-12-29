@@ -36,10 +36,6 @@ title: Hogyan készítsünk postai vonalkódot C#-ban az Aspose használatával
 url: /hu/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre postai vonalkódot C#-ban az Aspose használatával
 
 Ha **postai vonalkódot** kell létrehoznia egy levelezési munkafolyamathoz, ez az útmutató pontos lépéseket mutat be. Meg fogja látni, hogyan konfiguráljon egy barcode generator C# objektumot, állítsa be a méreteket, és állítson elő egy PNG képet, amely megfelel a postai szabványoknak.
@@ -160,8 +156,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode oktatóanyagok](/barcode/english/net/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát .NET-ben a Code 16K-hoz az Aspose.BarCode használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

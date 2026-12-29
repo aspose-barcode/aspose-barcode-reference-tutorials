@@ -55,10 +55,6 @@ title: Hoe een barcode te genereren met Python, kolommen en rijen instellen
 url: /nl/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode genereren met Python, kolommen en rijen instellen
 
 Als je **hoe een barcode te genereren** in een Python‑applicatie nodig hebt, laat deze gids je de volledige workflow zien. Je ziet hoe je kolommen instelt, hoe je rijen instelt, en hoe je het resultaat exporteert als een PNG‑bestand met behulp van een populaire barcode‑generatorbibliotheek.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode‑afbeeldingen te genereren in Python met Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Hoe PNG op te slaan vanuit een barcode‑generator voorbeeld in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ko/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode Java를 사용하여 바코드 품질 백분율 검색
 
 ## 소개
@@ -173,8 +169,6 @@ A5: 예, 공식 문서에 포괄적인 코드 샘플이 제공됩니다. 자세�
 **테스트 환경:** Aspose.Barcode Java 24.11  
 **작성자:** Aspose  
 
-
-
 ## 관련 튜토리얼
 
 - [이미지에서 바코드 읽기 – Aspose.BarCode와 Java를 사용한 바코드 영역 추출 마스터링](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
@@ -206,10 +200,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

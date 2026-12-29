@@ -32,10 +32,6 @@ title: إنشاء شيفرة باركود Databar Expanded في جافا – د�
 url: /ar/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شريط بيانات موسع (databar) في Java – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء شريط بيانات موسع (databar) barcode** في Java، فإن هذا الدرس يوضح لك بالضبط **كيفية إنشاء صور databar** باستخدام مكتبة Aspose.BarCode. ستتعلم أيضًا كيفية تكوين **صفوف مولد الباركود** و **تصدير صورة الباركود** بصيغة PNG.
@@ -169,8 +165,3 @@ public class DatabarExpandedDemo {
 - [كيفية إنشاء باركود في Java: إنشاء صورة باركود دقيقة](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [دليل شريط بيانات موسع مكدس – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [كيفية إنشاء باركود Databar متعدد الاتجاهات في C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk le vonalkódokat meghatározott sorrendben Java-val
 
 ## Bevezetés
@@ -163,10 +159,3 @@ Látogasd meg a támogatási fórumot [itt](https://forum.aspose.com/c/barcode/1
 **Legutóbb frissítve:** 2026-04-08  
 **Tesztelve a következővel:** Aspose.BarCode 24.10 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

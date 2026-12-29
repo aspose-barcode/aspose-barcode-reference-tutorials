@@ -10,10 +10,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tek Boyutlu Geniş‑İnce Oranı Yapılandırması
 
 .NET uygulamalarınızda **how to generate barcode**'ı zahmetsizce oluşturmak mı istiyorsunuz? Aspose.BarCode for .NET, barcode oluşturmayı Visual Studio projelerinde basit ve güçlü kılar. Bu öğreticide, özel bir geniş‑ince oranı ile tek‑boyutlu barkodlar oluşturmayı adım adım inceleyecek, oranının neden önemli olduğunu açıklayacak ve farklı tarama ortamları için nasıl ayarlayabileceğinizi göstereceğiz.
@@ -145,10 +141,3 @@ C: Evet, `WideNarrowRatio` özelliği geniş ve ince elemanları destekleyen tü
 **Son Güncelleme:** 2026-03-02  
 **Test Edilen:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

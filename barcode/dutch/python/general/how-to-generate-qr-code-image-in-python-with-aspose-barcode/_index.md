@@ -64,10 +64,6 @@ title: Hoe een QR‑code afbeelding te genereren in Python met Aspose.Barcode �
 url: /nl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids
 
 Heb je je ooit afgevraagd **hoe je een QR‑code‑afbeelding** in Python kunt genereren zonder tientallen bibliotheken te moeten doorzoeken? Je bent niet de enige. Veel ontwikkelaars hebben een betrouwbare manier nodig om meertalige tekst—denk aan Russisch, Arabisch of emoji’s—in een QR‑code te embedden, en de ingebouwde bibliotheken schieten vaak tekort.
@@ -298,17 +294,10 @@ Het logo wordt over de QR gelegd terwijl de scanbaarheid behouden blijft (Aspose
 
 Nu je **weet hoe je een QR‑code genereert**
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Metinle barkod oluştur – Tam PDF417 Makro Rehberi
 url: /tr/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin ile barkod oluşturma – Tam PDF417 Makro Rehberi
 
 PDF417 **nasıl oluşturulur** barkodlarını aynı zamanda özel metin ekleyerek oluşturmayı hiç merak ettiniz mi? Bu öğreticide Aspose.BarCode for .NET kullanarak **metin ile barkod oluşturma** işlemini tam olarak göreceksiniz ve bir Macro PDF417 sembolü için gereken tüm ayarları adım adım inceleyeceğiz. Gereksiz ayrıntı yok, sadece projenize hemen ekleyebileceğiniz eksiksiz, çalıştırılabilir bir örnek.
@@ -236,8 +232,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili
 - [PDF417 Barkodları Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET ile DataMatrix barkodu nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

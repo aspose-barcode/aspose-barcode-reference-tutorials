@@ -67,10 +67,6 @@ url: /ar/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين الباركود مع القطاعات في جافا
 
 في عالمنا الرقمي السريع اليوم، **كيفية إنشاء باركود مقسم جافا** بفعالية هو سؤال شائع لمطوري جافا. تجعل Aspose.BarCode لجافا هذه المهمة بسيطة، حيث تتيح لك إنشاء باركود متطور ببيانات مقسمة في بضع أسطر من الشيفرة فقط. يرافقك هذا الدليل خطوة بخطوة من إعداد البيئة إلى حفظ الصورة النهائية—لتتمكن من إضافة وظائف الباركود بثقة إلى أي تطبيق جافا.
@@ -185,15 +181,8 @@ generator.save(dataDir + "6segments.png");
 **تم الاختبار مع:** Aspose.BarCode Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء باركود جافا – دليل التكوين الكامل](/barcode/java/barcode-configuration/)
 - [إنشاء باركود جافا: حفظ إلى تدفقات مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [مكتبة باركود جافا – إضافة باركود إلى PDF باستخدام Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

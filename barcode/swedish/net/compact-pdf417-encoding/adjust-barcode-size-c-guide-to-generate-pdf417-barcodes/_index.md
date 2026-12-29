@@ -36,10 +36,6 @@ title: justera streckkodsstorlek – C#‑guide för att generera PDF417‑strec
 url: /sv/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # justera streckkodsstorlek – Fullständig C#‑handledning för att generera PDF417‑streckkoder
 
 Har du någonsin försökt **adjust barcode size** och fått suddiga eller oläsliga bilder? Du är inte ensam. I många projekt—oavsett om det är ett biljettsystem, en lageretikett‑skrivare eller en mobilapp—kan rätt dimensioner för en PDF417‑streckkod göra hela skillnaden för användarupplevelsen.
@@ -222,8 +218,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

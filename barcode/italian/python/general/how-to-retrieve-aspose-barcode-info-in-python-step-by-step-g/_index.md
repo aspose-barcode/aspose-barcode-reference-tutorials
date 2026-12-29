@@ -37,10 +37,6 @@ title: Come recuperare le informazioni di Aspose.Barcode in Python – guida pas
 url: /it/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperare le informazioni di Aspose.Barcode in Python – guida completa
 
 Se hai bisogno di recuperare le informazioni di Aspose.Barcode in Python, questo articolo ti mostra esattamente come farlo. Alla fine della guida vedrai il nome del prodotto, la versione dell'assembly, la versione del file, i numeri major e minor, e la data di rilascio stampati sulla console.
@@ -167,8 +163,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come stampare la versione della libreria in Python usando Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Come visualizzare le informazioni da una libreria barcode in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Come impostare la licenza in Aspose.BarCode per Python – Guida completa](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

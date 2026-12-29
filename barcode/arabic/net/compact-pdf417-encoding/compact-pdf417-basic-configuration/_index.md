@@ -57,10 +57,6 @@ url: /ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود – Compact PDF417 مع Aspise.BarCode لـ .NET
 
 ## مقدمة
@@ -187,15 +183,8 @@ gen.Save($"{path}CompactPdf417Basic.png", BarCodeImageFormat.Png);
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس شاملة وأمثلة على Aspose.BarCode لـ .NET](/barcode/net/)
 - [ترميز نص كود Aztec باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [كيفية إنشاء منطقة هادئة للباركود Code 16K باستخدام Aspose.BarCode لـ .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

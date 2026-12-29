@@ -33,10 +33,6 @@ title: Barkod oluşturucu C# – barkod resmi oluştur
 url: /tr/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – barkod resmi oluşturma
 
 DataBar Expanded Stacked için barkod resmi oluşturabilen bir barcode generator C#'a ihtiyacınız varsa, bu kılavuz sizi tam süreç boyunca yönlendirecek. Sütun ve satır ayarlarını nasıl yapılandıracağınızı, sonucu PNG olarak nasıl kaydedeceğinizi ve kodu diğer sembolojilere nasıl uyarlayacağınızı öğreneceksiniz.
@@ -208,17 +204,10 @@ Bu genişletmeler, envanter, lojistik veya perakende uygulamaları için tam öz
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

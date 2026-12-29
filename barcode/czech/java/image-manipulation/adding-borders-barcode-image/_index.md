@@ -16,10 +16,6 @@ url: /cs/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v Javě – Přidat rámeček pomocí Aspose
 
 Vytváření obrázků čárových kódů v Javě je běžná potřeba a mnoho vývojářů se ptá, **jak přidat rámeček**, aby čárový kód vynikl na tištěných dokumentech nebo obrazovkách. V tomto průvodci **vytvoříte obrázek čárového kódu v Javě** a naučíte se, jak **generovat čárový kód s rámečkem** pomocí knihovny Aspose.BarCode, která vám poskytuje plnou kontrolu nad stylem, šířkou, barvou a okraji.
@@ -175,10 +171,3 @@ Nyní máte kompletní, end‑to‑end řešení pro **vytváření obrázku č�
 **Poslední aktualizace:** 2026-04-12  
 **Testováno s:** Aspose.BarCode 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

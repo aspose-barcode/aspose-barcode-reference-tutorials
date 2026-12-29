@@ -33,10 +33,6 @@ title: Jak vytvořit obrázky planetárních čárových kódů v C# pomocí Bar
 url: /cs/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázky planetových čárových kódů v C# s BarcodeGenerator
 
 Pokud potřebujete **vytvořit planet barcode** jako obrázky v .NET aplikaci, tento tutoriál vám ukáže přesné kroky. Naučíte se, jak vygenerovat jak vyplněný, tak prázdný Planet čárový kód, upravit šířku čáry a exportovat výsledky jako PNG soubory—vše pomocí knihovny Aspose.BarCode pro .NET.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – vytvořit Planet barcode a RM4SCC příklad](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

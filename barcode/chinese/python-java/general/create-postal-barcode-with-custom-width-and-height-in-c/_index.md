@@ -31,10 +31,6 @@ title: 在 C# 中创建自定义宽度和高度的邮政条形码
 url: /zh/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建自定义宽高的邮政条形码
 
 如果您需要在 C# 中**创建邮政条形码**图像，本指南将展示如何生成 Planet 和 RM4SCC 条形码并精确控制尺寸。阅读前两句话后，您将了解用于**设置宽度**和**更改条形码高度**的确切 API 调用，从而生成符合邮政服务规范的可扫描条形码。
@@ -198,8 +194,3 @@ Both postal barcodes have been saved.
 - [在 C# 中创建邮政条形码图像 – 完整分步指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [C# 条形码生成器示例 – 设置宽度和高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

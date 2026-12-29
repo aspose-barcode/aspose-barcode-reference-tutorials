@@ -59,10 +59,6 @@ url: /zh-hant/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Codabar 條碼影像 – 起始/停止 符號與校驗碼
 
 如果您是需要在圖書館、血庫或物流領域建立能可靠掃描的 **create codabar barcode image** 檔案的 .NET 開發人員，恭喜您來對地方了。本教學說明為何必須使用起始/停止符號、Aspose.BarCode for .NET 如何讓校驗碼處理變得輕鬆，以及哪些最佳實踐設定能確保您的條碼符合行業標準。
@@ -154,10 +150,3 @@ A: 此函式庫支援 .NET Framework 4.6+、.NET Core 3.1+ 以及 .NET 5
 - [在 Aspose.BarCode for .NET 中產生帶有起始/停止字元的 Codabar 條碼](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [如何使用 Aspose.BarCode for .NET 為 Codabar 條碼加入校驗碼](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

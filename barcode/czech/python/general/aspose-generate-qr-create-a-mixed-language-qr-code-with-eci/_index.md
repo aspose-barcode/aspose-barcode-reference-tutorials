@@ -34,10 +34,6 @@ title: 'Aspose generuje QR: vytvořte QR kód s více jazyky pomocí ECI v Pytho
 url: /cs/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR: vytvořte QR kód s více jazyky a ECI v Pythonu
 
 Pokud potřebujete **aspose generate qr** obrázky, které obsahují více než jeden jazyk, tento návod vám ukáže, jak to provést pomocí několika řádků v Pythonu. Naučíte se přidávat segmenty ECI (Extended Channel Identifier), kombinovat prostý a kódovaný text a nakonec vytvořit QR čárový kód ze řetězce, který zobrazuje jak anglické, tak ruské znaky.
@@ -193,7 +189,6 @@ Dále prozkoumejte další funkce Aspose, jako jsou vlastní barvy, vkládání 
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
@@ -201,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vygenerovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [použijte extcodetextbuilder aspose: Generování QR kódů s kombinovaným ECI textem](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [Jak vygenerovat čárový kód s ECI pomocí Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

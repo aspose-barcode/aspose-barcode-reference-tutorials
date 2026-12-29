@@ -64,10 +64,6 @@ url: /tr/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sınırı nasıl değiştirilir – ITF-14 barkod sınır tipi oluşturma
 
 Bu öğreticide Aspose.BarCode for .NET ile ITF‑14 barkodları için **sınırın nasıl değiştirileceğini** keşfedeceksiniz. İster bir paketleme‑etiketleme sistemi oluşturuyor olun ister belirli baskı standartlarını karşılamanız gereksin, sınır tipini kontrol etmek çok önemlidir. **C# kullanarak barkod oluşturmayı** gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz, böylece ITF‑14 barkodlarını tam istediğiniz gibi oluşturabilirsiniz.
@@ -200,10 +196,3 @@ Uygulama sırasında herhangi bir sorunuz olursa veya sorunlarla karşılaşırs
 - [Aspose.BarCode .NET ile ITF-14 Barkod Sınırını Özelleştirme](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [ITF-14 Barkod Özelleştirmesi için Sınır Nasıl Ayarlanır](/barcode/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET Kullanarak ITF-14 İçin Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Skapa poststreckkodsbild i C# – Fullständig steg‑för‑steg‑guide
 url: /sv/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkodbild i C# – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa poststreckkodbild** i C#, men varit osäker på vilka egenskaper du ska justera? Du är inte ensam. Oavsett om du bygger ett system för postetiketter eller bara experimenterar med post‑symbologier, gör det att behärska rätt API‑anrop hela processen till en barnlek.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod – Endimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

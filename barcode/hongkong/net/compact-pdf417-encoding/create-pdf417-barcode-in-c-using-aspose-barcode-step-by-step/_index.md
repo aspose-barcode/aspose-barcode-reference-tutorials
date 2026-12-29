@@ -29,10 +29,6 @@ title: 使用 Aspose.BarCode 在 C# 中建立 PDF417 條碼 – 步驟指南
 url: /zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 使用 Aspose.BarCode 建立 PDF417 條碼 – 步驟說明指南
 
 如果您需要在 .NET 應用程式中 **建立 PDF417 條碼**，本教學將逐步帶您完成整個流程。您將會看到如何產生基本條碼、啟用緊湊模式、加入宏資料，以及產生微型變體——全部提供清晰說明與可執行的程式碼。
@@ -230,8 +226,3 @@ namespace Pdf417Demo
 - [如何在 C# 建立 pdf417 條碼 – 步驟說明指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 使用緊湊模式建立 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [如何在 C# 使用 Aspose.BarCode 建立 macro PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Python ile Barkod Oluşturma – Databar Expanded Stacked Oluşturma Tam 
 url: /tr/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Barkod Oluşturma – Databar Expanded Stacked Üretimi İçin Tam Kılavuz
 
 Hiç **create barcode python** ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinizi ya da API'nin nasıl çalıştığını bilmiyor muydunuz? Yalnız değilsiniz—birçok geliştirici, uygulamalarına makine tarafından okunabilir semboller eklemeye ilk kez çalıştıklarında bu engelle karşılaşıyor.  
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java ile barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Java’da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [.NET için Aspose.BarCode ile özelleştirilmiş en-boy oranına sahip Aztec barkod kodlaması](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

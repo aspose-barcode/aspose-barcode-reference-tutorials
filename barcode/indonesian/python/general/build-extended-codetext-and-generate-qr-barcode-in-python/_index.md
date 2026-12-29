@@ -33,10 +33,6 @@ title: Membangun teks kode yang diperluas dan menghasilkan barcode QR di Python
 url: /id/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat codetext diperluas dan menghasilkan barcode QR di Python
 
 Jika Anda perlu **membangun codetext diperluas** di Python, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan menemukan **cara menambahkan data ECI** dan **menghasilkan barcode QR dengan Python** menggunakan pustaka Aspose.BarCode.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cara menghasilkan barcode dengan Aspose.BarCode di Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

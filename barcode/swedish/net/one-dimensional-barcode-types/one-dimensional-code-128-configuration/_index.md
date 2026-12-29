@@ -10,10 +10,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # En-dimensionell Code 128-konfiguration – streckkod med kontrollsiffra
 
 Om du är en .NET‑utvecklare som letar efter ett kraftfullt verktyg för att generera **barcode with checksum**, är Aspose.BarCode för .NET din självklara lösning. Denna guide visar dig hur du skapar en‑dimensionella Code 128‑streckkoder, förklarar varför kontrollsiffran är viktig och visar hur samma tillvägagångssätt passar in i **barcode generation .NET Core**‑projekt och **inventory barcode .NET**‑scenarier. Oavsett om du bygger ett lagerhanteringssystem eller en enkel etikettprinter, kommer du att se hur enkelt det är att lägga till pålitliga, standardkompatibla streckkoder i din applikation.
@@ -138,10 +134,3 @@ A: Du kan söka hjälp och dela dina erfarenheter på Aspose.BarCode för .NET�
 **Senast uppdaterad:** 2026-02-25  
 **Testad med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

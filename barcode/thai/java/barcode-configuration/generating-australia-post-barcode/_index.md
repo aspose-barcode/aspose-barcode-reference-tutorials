@@ -65,10 +65,6 @@ url: /th/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดใน Java – การสร้างบาร์โค้ด Australia Post ใน Java
 
 ## บทนำ
@@ -193,11 +189,3 @@ A: คุณสามารถรับไลเซนส์ชั่วคร�
 - [วิธีสร้างบาร์โค้ด Java – คู่มือการตั้งค่าครบถ้วน](/barcode/java/barcode-configuration/)
 - [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

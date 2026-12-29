@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: Jak dekódovat čárové kódy PDF417 v C# – kompletní průvodce
 url: /cs/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak dekódovat PDF417 čárové kódy v C# – kompletní průvodce
 
@@ -258,8 +254,3 @@ Když potřebujete detekovat jen jeden typ čárového kódu, nahraďte `DecodeT
 Metoda `ReadBarCodes()` vrací `BarCodeResultCollection`. I když obrázek obsahuje jen jeden PDF417 symbol, kolekce stále funguje, což znamená, že můžete vždy psát kód, který **čte více čárových kódů** bez dalších podmínek. Pro obrázky, které kombinují různé symbologie (např. PDF417 + QR), stejná smyčka odhalí každý z nich a můžete filtrovat podle `result.CodeTypeName`.
 
 ### Příklad filtru pro
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

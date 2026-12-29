@@ -51,10 +51,6 @@ title: วิธีอ่านบาร์โค้ดจากภาพด้�
 url: /th/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านบาร์โค้ดจากภาพ c# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **read barcode from image c#**, คู่มือนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์และสามารถรันได้ คุณจะได้เรียนรู้วิธีถอดรหัสบาร์โค้ด PDF417, เข้าถึงข้อมูลแมโครที่ขยาย, และพิมพ์ผลลัพธ์ไปยังคอนโซล
@@ -253,8 +249,3 @@ class Program
 - [วิธีอ่าน PDF417 ใน C# – ตัวอย่างบาร์โค้ดเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [วิธีอ่าน PDF417 ใน C# – ตัวอย่างเครื่องอ่านบาร์โค้ดเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

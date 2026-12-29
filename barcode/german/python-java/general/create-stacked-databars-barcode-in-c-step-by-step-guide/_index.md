@@ -39,10 +39,6 @@ title: Erstellen Sie einen gestapelten Databarcode in C# – Schritt‑für‑Sc
 url: /de/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestapelte Databar-Codes in C# – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **gestapelte Databar-Codes** in einem .NET‑Projekt erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen, wie Sie die X‑Dimension konfigurieren, das Seitenverhältnis ändern und das Ergebnis als PNG‑Dateien speichern – alles mit der Aspose.BarCode‑Bibliothek.
@@ -203,8 +199,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Gestapelte Databar-Barcode in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [Gestapelte omnidirektionale Databar-Barcode in C# – Komplett‑Leitfaden](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Wie man Databar‑PNG‑Bilder mit C# und Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

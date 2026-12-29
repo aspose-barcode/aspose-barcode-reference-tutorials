@@ -12,10 +12,6 @@ url: /zh/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中为条形码图像添加边框
 
 ## 介绍
@@ -88,10 +84,3 @@ A: 虽然 Aspose.BarCode 能生成旋转的静态图像，但若要创建动画�
 **最后更新：** 2026-04-12  
 **测试环境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Criar código de barras omnidirecional em C# – Guia passo a passo
 url: /pt/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # criar código de barras omni‑directional em C# – Guia passo a passo
 
 Já se perguntou como gerar um código de barras C# que esteja em conformidade com a simbologia GS1 DataBar Omni‑Directional? Você não está sozinho. Neste tutorial, vamos **criar código de barras omni‑directional** do zero, ajustar a X‑dimension e brincar com a altura das barras — tudo usando a biblioteca Aspose.BarCode.
@@ -225,8 +221,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Como criar zona silenciosa de código de barras para Code 16K usando Aspose.BarCode para .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

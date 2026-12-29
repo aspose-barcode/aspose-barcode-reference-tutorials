@@ -35,10 +35,6 @@ title: Hoe barcode‑afbeeldingen op te slaan en de beeldverhouding in C# in te 
 url: /nl/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑afbeeldingen op te slaan en de beeldverhouding in te stellen in C#
 
 Als je wilt weten **hoe je barcode**‑afbeeldingen in C# opslaat, laat deze gids je de exacte stappen zien. We behandelen ook **hoe je de beeldverhouding** instelt voor DataBar Stacked Omnidirectional barcodes, zodat je de visuele dichtheid van de gegenereerde symbolen kunt beheersen. Aan het einde van de tutorial heb je twee PNG‑bestanden—elk met een andere beeldverhouding—opgeslagen in een map naar keuze.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

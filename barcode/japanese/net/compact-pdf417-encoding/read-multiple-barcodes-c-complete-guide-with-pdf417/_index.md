@@ -58,10 +58,6 @@ title: C# で PDF417 をデコードし、複数のバーコードを読み取�
 url: /ja/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 をデコードし、C# で複数のバーコードを読み取る方法
 
 単一の画像から **read multiple barcodes C#** を読み取る方法を考えたことはありますか？ たとえば出荷ラベルのバッチやチケットのコラージュ、あるいは複数のコードが1枚の画像に詰め込まれた PDF417 文書などです。私の日常業務でもまさにこの壁にぶつかっていましたが、Aspose.BarCode の `BarCodeReader` を見つけたことで解決しました。このチュートリアルでは、画像内のすべてのバーコードをデコードし、各 PDF417 がコンパクト（トランケート）モードかどうかを判定し、結果をきれいに処理する方法をステップバイステップで解説します。
@@ -262,10 +258,3 @@ A: ライセンスファイルは複数サーバーで共有可能です。た�
 **最終更新日:** 2026-10-04  
 **テスト環境:** Aspose.BarCode 23.9 for .NET  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

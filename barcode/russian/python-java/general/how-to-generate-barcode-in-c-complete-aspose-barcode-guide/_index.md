@@ -36,10 +36,6 @@ title: Как генерировать штрих‑код в C# – Полно�
 url: /ru/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑коды в C# – Полное руководство Aspose.BarCode
 
 Когда‑то задумывались **как генерировать штрих‑коды** в .NET‑приложении, не вдаваясь в низкоуровневый код изображений? Вы не одиноки. Во многих корпоративных проектах нам нужно **создавать штрих‑коды с Aspose** для счетов‑фактур, транспортных этикеток или учёта запасов, и библиотека делает это удивительно просто.
@@ -250,8 +246,3 @@ dotnet run
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

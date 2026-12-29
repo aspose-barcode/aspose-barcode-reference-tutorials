@@ -37,10 +37,6 @@ title: Barkod boyutunu ayarlama – PDF417 barkodları oluşturmak için C# rehb
 url: /tr/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barkod boyutunu ayarla – PDF417 Barkodları Oluşturmak için Tam C# Öğreticisi
 
 Hiç **barkod boyutunu ayarlamaya** çalışıp bulanık ya da okunamaz görüntülerle mi karşılaştınız? Yalnız değilsiniz. Bir biletleme sistemi, bir depo etiket yazıcısı ya da bir mobil uygulama olsun, PDF417 barkodu için doğru boyutları elde etmek kullanıcı deneyimini ya iyileştirir ya da bozar.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

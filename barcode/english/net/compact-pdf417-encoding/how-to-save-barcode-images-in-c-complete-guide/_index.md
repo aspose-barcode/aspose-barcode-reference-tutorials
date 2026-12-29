@@ -55,10 +55,6 @@ title: How to save barcode images in C# – complete guide
 url: /net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save barcode images in C# – complete guide
 
 If you need to **how to save barcode** images in a .NET application, this tutorial shows you a ready‑to‑run solution. You’ll learn how to generate PDF417 barcodes, apply Code 128 emulation, and write the resulting PNG files to disk.
@@ -221,17 +217,10 @@ You now know **how to save barcode** images in C# using Aspose.BarCode, how to *
 
 Next, explore related topics such as **embedding barcodes in PDF documents**, **creating QR codes with custom colors**, or **integrating barcode generation into ASP.NET Core APIs**. These extensions build on the same principles covered here and let you automate a wide range of scanning workflows.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

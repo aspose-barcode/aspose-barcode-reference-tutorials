@@ -53,10 +53,6 @@ title: Hur man avkodar PDF417‑streckkoder i C# och läser streckkodsbilder i C
 url: /sv/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så avkodar du PDF417-streckkoder i C# och läser streckkodsbilder i C#
 
 Om du behöver **how to decode pdf417** i en .NET‑applikation, ger den här guiden dig en färdig‑att‑köra‑lösning. Du kommer att se exakt hur du **read barcode image c#** med Aspose.BarCode‑biblioteket, extraherar macro‑PDF417‑fält och visar dem i konsolen.
@@ -227,8 +223,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man avkodar PDF417 i C# med ett streckkodsläsare‑exempel](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Hur man läser streckkod från bild c# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

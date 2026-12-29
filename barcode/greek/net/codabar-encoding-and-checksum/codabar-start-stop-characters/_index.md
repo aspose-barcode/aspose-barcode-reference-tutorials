@@ -59,10 +59,6 @@ url: /el/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμωτού κώδικα Codabar με χαρακτήρες Έναρξης/Τερματισμού στο Aspose.BarCode για .NET
 
 ## Εισαγωγή
@@ -211,11 +207,3 @@ gen.Save($"{path}CodabarStartDStopD.png", BarCodeImageFormat.Png);
 - [Codabar Start Stop Characters and Checksum](/barcode/net/codabar-encoding-and-checksum/)
 - [Πώς να Προσθέσετε Checksum σε Γραμμωτούς Κώδικες Codabar Χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Πλήρη Μαθήματα και Παραδείγματα του Aspose.BarCode για .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

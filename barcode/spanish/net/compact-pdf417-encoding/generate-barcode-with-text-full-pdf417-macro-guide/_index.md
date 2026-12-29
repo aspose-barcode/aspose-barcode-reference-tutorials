@@ -32,10 +32,6 @@ title: Generar código de barras con texto – Guía completa de macro PDF417
 url: /es/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras con texto – Guía completa de Macro PDF417
 
 ¿Alguna vez te has preguntado **cómo generar PDF417** códigos de barras que también incorporen texto personalizado? En este tutorial verás exactamente cómo **generar código de barras con texto** usando Aspose.BarCode para .NET, y repasaremos cada configuración que necesitas para un símbolo Macro PDF417. Sin rodeos, solo un ejemplo completo y ejecutable que puedes incorporar a tu proyecto hoy.
@@ -218,8 +214,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacta](/barcode/english/net/compact-pdf417-encoding/)
 - [Cómo generar código de barras DataMatrix con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

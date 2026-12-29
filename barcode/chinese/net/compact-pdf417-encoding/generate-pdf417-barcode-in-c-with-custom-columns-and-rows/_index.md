@@ -45,10 +45,6 @@ title: 在 C# 中使用自定义列和行生成 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中生成 pdf417 条形码 – 完整编程指南
 
 如果您需要在 .NET 应用程序中 **生成 pdf417 条形码**，本指南将向您展示如何仅用几行代码实现。您将看到一个实际示例，配置列数和行数，然后将结果保存为 PNG 图像。相同的方法适用于任何您想要编码的文本，因此您可以将其用于发票、票据或身份证等场景。
@@ -217,8 +213,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 中保存条形码 – 生成 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [如何生成 PDF417 条形码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

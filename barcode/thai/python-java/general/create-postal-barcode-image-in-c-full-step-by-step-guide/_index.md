@@ -56,10 +56,6 @@ title: สร้างภาพบาร์โค้ดไปรษณีย์�
 url: /th/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือเต็มขั้นตอน
 
 เคยต้อง **สร้างภาพบาร์โค้ดไปรษณีย์** ใน C# แต่ไม่แน่ใจว่าจะปรับคุณสมบัติใดบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างระบบป้ายส่งจดหมายหรือแค่ทดลองกับสัญลักษณ์ไปรษณีย์ การเชี่ยวชาญการเรียก API ที่ถูกต้องทำให้ทุกอย่างง่ายดายเหมือนเค้ก
@@ -231,7 +227,6 @@ namespace PostalBarcodeDemo
 |------|-----------|--------|--------------|
 | `PlanetDefault.png` | Planet | Automatic (≈ 50 px) | Thin
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -239,8 +234,3 @@ namespace PostalBarcodeDemo
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

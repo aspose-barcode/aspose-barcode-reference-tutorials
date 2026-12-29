@@ -51,10 +51,6 @@ title: Hur man skapar en omnidirektionell Databar‑streckkod i C#
 url: /sv/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en omnidirektionell Databar streckkod i C#
 
 Om du behöver **skapa en omnidirektionell Databar streckkod** i en .NET-applikation, visar den här guiden de exakta stegen. Du kommer att se hur du initierar en DataBar stacked omnirectional streckkod, konfigurerar dess X‑dimension, ändrar bildförhållandet och genererar PNG‑bilder med Aspose.BarCode.
@@ -186,8 +182,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man använder en streckkodsgenerator C# för att skapa DataBar Omni‑directional streckkoder](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional streckkod i C# – Komplett guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Hur man genererar streckkod i C# – skapa streckkodsbild c# med DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

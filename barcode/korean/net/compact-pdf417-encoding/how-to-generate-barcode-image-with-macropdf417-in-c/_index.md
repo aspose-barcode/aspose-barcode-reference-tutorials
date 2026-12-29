@@ -54,10 +54,6 @@ title: C#에서 MacroPdf417로 바코드 이미지 생성하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 MacroPdf417로 바코드 이미지 생성하는 방법
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면, 이 가이드는 **Aspose.BarCode for .NET**을 사용하여 정확히 수행하는 방법을 보여줍니다. **MacroPdf417 바코드**를 만들고, 메타데이터를 구성한 뒤, 결과를 PNG 파일로 저장하는 과정을 단계별로 안내합니다.
@@ -182,8 +178,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 1. **Visual inspection** – 바코드는 주변에 조용한 영역(흰 여백)이 있는 일련의 쌓인 열로 표시되어야 합니다.  
 2. **Decoding test** – 바코드 스캐너 앱이나 Aspose.BarCode `BarCodeReader` 클래스를 사용해 이미지를 다시 읽고 모든 메타데이터 필드가 올바르게 삽입되었는지 확인합니다.  
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -191,8 +185,3 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 - [C#에서 Aspose.BarCode로 PDF417 바코드 이미지 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Aspose.BarCode for .NET을 사용해 사용자 정의 텍스트로 바코드 생성 방법](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [C#와 Aspose.BarCode로 이미지에서 바코드 읽기 – 단계별 가이드](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

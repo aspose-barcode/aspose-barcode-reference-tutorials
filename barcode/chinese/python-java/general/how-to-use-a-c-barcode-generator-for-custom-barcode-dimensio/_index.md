@@ -32,10 +32,6 @@ title: 如何使用 C# 条码生成器自定义条码尺寸
 url: /zh/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 条码生成器自定义条码尺寸
 
 如果您需要一个 **c# barcode generator**，能够随时 **change barcode size**，本指南将精确演示如何操作。我们将生成一个 DataBar Expanded Stacked 条码，通过设置自定义列和行来调整其宽度和高度，并保存三个示例图像。
@@ -243,7 +239,6 @@ namespace BarcodeDemo
 
 Happy coding!
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -251,8 +246,3 @@ Happy coding!
 - [如何使用 Aspose.BarCode for .NET 生成和调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [如何使用 Aspose.BarCode for .NET 调整 Codablock F 条码尺寸 – 纵横比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

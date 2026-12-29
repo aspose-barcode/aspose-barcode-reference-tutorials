@@ -72,10 +72,6 @@ title: Przewodnik po kodzie kreskowym Databar Expanded Stacked – jak go wygene
 url: /pl/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś, jak wygenerować **databar expanded stacked** kod kreskowy, nie przeszukując niekończących się dokumentacji API? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz system kasowy w handlu detalicznym, czy drukarkę etykiet logistycznych, opanowanie tego typu kodu może zaoszczędzić Ci godziny prób i błędów.
@@ -289,17 +285,10 @@ Tak. Użyj `generator.Parameters.Barcode.BarcodeImageFormat = BarCodeImageFormat
 | 1️⃣ | Zainstaluj Aspose.BarCode | `dotnet add package Aspose.BarCode` |
 | 2️⃣ | Utwórz generator dla **databar expanded stacked** | `new BarcodeGenerator(EncodeTypes.DatabarExpandedStacked, "your`
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

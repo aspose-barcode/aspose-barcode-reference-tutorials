@@ -37,10 +37,6 @@ title: Jak použít generátor čárových kódů v C# k vytvoření DataBar omn
 url: /cs/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít generátor čárových kódů C# k vytvoření DataBar Omni‑directional čárových kódů
 
 Pokud potřebujete **barcode generator C#**, který dokáže vytvářet vysoce kvalitní PNG obrázky, tento průvodce vám pomůže. Naučíte se, jak generovat PNG soubory čárových kódů, vytvořit DataBar Omni‑directional čárový kód a upravit výšku čárového kódu, aniž byste opustili své IDE.
@@ -199,8 +195,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

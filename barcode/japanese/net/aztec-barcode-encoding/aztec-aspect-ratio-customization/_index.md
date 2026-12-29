@@ -55,10 +55,6 @@ url: /ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用してカスタムアスペクト比で Aztec バーコードを生成する方法
 
 このチュートリアルでは、**generate Aztec barcode** 画像を作成し、デザイン要件に合わせてアスペクト比を微調整する方法を学びます。バッジ用の完全に正方形のバーコードが必要な場合や、モバイルチケット用に横長のレイアウトが必要な場合でも、Aspose.BarCode for .NET を使用すれば、プロセスはシンプルで信頼性が高く、迅速に行えます。
@@ -201,15 +197,8 @@ A: Aspose.BarCode は Unicode を完全にサポートしています。サン�
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.BarCode for .NET を使用した Aztec コードテキストエンコーディング](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [.NET でエラー訂正付き Aztec バーコードを作成する方法](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Aspose.BarCode for .NET で Aztec シンボルモードをマスターする](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ title: C#에서 PDF417 바코드 메타데이터 만들기 – 완전한 단계�
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 메타데이터 생성 – 완전 단계별 가이드
 
 C#에서 **PDF417 바코드 메타데이터**를 생성해야 했지만 어떤 속성을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 파일 ID, 세그먼트 수, 맞춤 타임스탬프와 같은 사양 요구사항에 부딪히는 경우가 많습니다.
@@ -286,10 +282,3 @@ A: Aspose.BarCode는 단일 Macro PDF417 스트림에서 최대 10 MB의 원�
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

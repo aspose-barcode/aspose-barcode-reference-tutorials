@@ -33,10 +33,6 @@ title: C#에서 마이크로 PDF417 바코드를 생성하고 PNG로 변환하�
 url: /ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마이크로 PDF417 바코드를 생성하고 PNG로 변환하는 방법
 
 .NET 애플리케이션에서 **마이크로 PDF417 바코드 생성**이 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 표준 마이크로 PDF417 바코드와 GS1‑준수 버전을 모두 생성하고, 이후 **바코드를 PNG로 변환**하여 인쇄나 웹 표시와 같은 다운스트림 사용에 활용하는 완전하고 실행 가능한 예제를 확인할 수 있습니다.
@@ -188,8 +184,3 @@ Barcode generation complete.
 - [C#에서 마이크로 pdf417 바코드를 생성하고 PNG로 저장하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [C#에서 바코드 PNG 생성 – GS1 마이크로 PDF417 전체 가이드](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [C#에서 마이크로 PDF417 바코드 생성 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.Bar
 url: /vi/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode
 
 Nếu bạn cần **tạo mã vạch bưu chính** dưới dạng hình ảnh trong dự án .NET, hướng dẫn này cung cấp một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách tạo mã vạch Planet và RM4SCC, chuyển đổi giữa các thanh đầy và trống, và lưu kết quả dưới dạng tệp PNG — chỉ với vài dòng mã C#.
@@ -249,8 +245,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Cách tạo mã vạch RM4SCC và tạo mã vạch planet trong C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

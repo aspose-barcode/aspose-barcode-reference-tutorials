@@ -34,10 +34,6 @@ title: Hur man skapar en streckkodbild med PDF417 med Aspose.BarCode i C#
 url: /sv/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du skapar streckkodbild med PDF417 med Aspose.BarCode i C#
 
 Om du behöver **skapa streckkodbild** för en produktetikett, biljett eller ett inventariesystem, visar den här guiden de exakta stegen. Vi kommer att generera en PDF417‑streckkod, justera antalet kolumner och aktivera trunkering så att bilden förblir kompakt. I slutet har du en färdig‑att‑använda PNG‑fil som du kan bädda in var som helst.
@@ -207,8 +203,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Hur du skapar PDF417‑streckkodbild i C# – komplett guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Hur du skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

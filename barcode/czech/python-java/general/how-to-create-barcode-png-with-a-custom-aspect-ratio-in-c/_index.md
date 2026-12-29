@@ -31,10 +31,6 @@ title: Jak vytvořit PNG čárového kódu s vlastním poměrem stran v C#
 url: /cs/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PNG čárového kódu s vlastním poměrem stran v C#
 
 Pokud potřebujete **vytvořit PNG čárového kódu** v C#, tento průvodce vám ukáže **jak nastavit poměr stran** 15 pro vrstvený DataBar omnidirekcionální čárový kód. Provedeme vás každým voláním API, vysvětlíme, proč je poměr stran důležitý, a poskytneme vám kompletní, spustitelný příklad, který můžete vložit do libovolného .NET projektu.
@@ -174,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit PNG obrázky databar s C# a Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Jak vytvořit vrstvený databar čárový kód v C# s Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Přizpůsobení poměru stran vrstveného omnidirekcionálního databar v .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

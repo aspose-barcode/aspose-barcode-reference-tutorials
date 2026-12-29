@@ -60,10 +60,6 @@ url: /sv/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa Code 16K streckkodens bildförhållanden med Aspose.BarCode för .NET
 
 Att skapa streckkoder programatiskt kan kännas överväldigande, men med rätt **barcode generator tutorial c#** kommer du igång på några minuter. I den här guiden lär du dig hur du **create custom barcode .net** lösningar som genererar Code 16K streckkoder med vilket bildförhållande du behöver. Oavsett om du bygger ett skrivbordsinventariesystem eller en webb‑baserad märkningslösning, ger stegen nedan dig full kontroll över bredd‑till‑höjd‑förhållanden, vilket säkerställer pålitlig skanning och ett professionellt utseende.
@@ -190,9 +186,3 @@ I den här guiden har vi demonstrerat en praktisk **barcode generator tutorial c
 - [Hur man anpassar streckkod – Code 16K kodning med .NET](/barcode/net/code-16k-encoding/)
 - [Hur man skapar tyst zon för Code 16K streckkod med Aspose.BarCode för .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man genererar Aztec-streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

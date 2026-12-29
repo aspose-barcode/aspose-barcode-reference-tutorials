@@ -47,10 +47,6 @@ url: /sv/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man renderar en streckkodbild i Java med Aspose.BarCode
 
 ## Introduktion
@@ -158,10 +154,3 @@ A: Ja, en tillfällig licens kan erhållas på [temporary license page](https://
 - [Hur man genererar streckkod Java: Spara till strömmar med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Hur man skapar streckkodbild Java – Lägg till ram med Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

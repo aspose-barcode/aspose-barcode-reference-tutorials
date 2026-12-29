@@ -72,10 +72,6 @@ url: /cs/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení čitelnosti čárových kódů pomocí poměru široko‑úzký CODE_128
 
 ## Úvod
@@ -188,15 +184,8 @@ A: Navštivte komunitní fórum Aspose.BarCode na [Aspose.BarCode community foru
 **Testováno s:** Aspose.BarCode for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Generovat čárový kód v Javě – Nastavit rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Detekovat orientaci čárového kódu v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Jak vytvořit obrázky code128 čárových kódů v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

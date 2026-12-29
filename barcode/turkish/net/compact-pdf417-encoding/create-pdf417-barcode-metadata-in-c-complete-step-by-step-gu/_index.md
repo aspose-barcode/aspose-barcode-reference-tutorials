@@ -64,10 +64,6 @@ title: C#'te PDF417 Barkod Metaverisini Oluşturma – Tam Adım‑Adım Kılavu
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 barkod meta verilerini oluşturma – Tam adım‑adım kılavuz
 
 Ever needed to **create PDF417 barcode metadata** in C# but weren't sure which properties to tweak? You're not the only one—developers often hit a wall when the spec demands things like file IDs, segment counts, or custom timestamps.  
@@ -280,7 +276,6 @@ The following tutorials cover closely related topics that build on the technique
 
 ---
 
-
 **Son Güncelleme:** 2026-09-28  
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose
@@ -290,11 +285,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Barcode ile Pdf417 Barkod Oluşturma Adım Adım Kılavuzu](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Örneği C'de Macro Pdf417 Oluşturma](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركودات Patch Code باستخدام Aspose.BarCode لـ .NET
 
 في هذا الدرس ستتعلم **كيفية إنشاء باركودات Patch Code باستخدام Aspose.BarCode .NET**. تُعد رموز Patch Code رموزًا ثنائية الأبعاد تساعد في تنظيم واسترجاع المستندات في الأرشيفات الكبيرة. بنهاية هذا الدليل ستتمكن من إضافة باركودات Patch Code إلى أي تطبيق .NET ببضع أسطر من الشيفرة فقط.
@@ -138,10 +134,3 @@ Aspose.BarCode لـ .NET هي مكتبة قوية تسمح لمطوري .NET ب�
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Come creare un PNG di barcode planet con C# – guida passo passo
 url: /it/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare barcode planet PNG con C# – guida passo‑passo
 
 Se hai bisogno di **creare file PNG di barcode planet** in C#, questa guida ti mostra i passaggi esatti. Che tu stia costruendo un'integrazione per il servizio postale o un cruscotto logistico, imparerai **come generare immagini di barcode planet** con barre sia riempite che vuote usando la libreria Aspose.BarCode.
@@ -229,8 +225,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea immagine barcode Planet in C# – Come generare barcode postale](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Crea barcode Planet in C# – Guida completa passo‑passo](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Genera barcode PNG con Aspose.BarCode per .NET: Barre unidimensionali riempite](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

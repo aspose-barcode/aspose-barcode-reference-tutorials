@@ -44,10 +44,6 @@ title: كيفية استخدام BarCodeReader في C# لقراءة البارك
 url: /ar/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام BarCodeReader في C# لقراءة الباركود من الصور
 
 إذا كنت بحاجة إلى **كيفية استخدام BarCodeReader** لإجراء مسح سريع للباركود، فإن هذا الدليل يوضح لك ذلك بالضبط. سواءً كنت تبني نظام نقاط بيع أو تقوم بأتمتة إدخال المستندات، ستتعلم كيفية قراءة الباركود من صور في مشاريع C# ببضع أسطر من الشيفرة.
@@ -245,8 +241,3 @@ class Program
 - [دليل قارئ الباركود C# – قراءة باركود Macro PDF417 خطوة بخطوة باستخدام GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by-step-using-groupdocs-barcode)
 - [كيفية استخدام مولد باركود C# لـ Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [قراءة باركود من صورة C# – دليل كامل مع Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

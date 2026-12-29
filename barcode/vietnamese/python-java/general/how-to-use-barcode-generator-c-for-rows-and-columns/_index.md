@@ -64,10 +64,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho các hàng và cột
 url: /vi/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng barcode generator C# cho hàng và cột
 
 Nếu bạn cần một **barcode generator C#** cho phép kiểm soát bố cục hình ảnh của mã vạch Databar Expanded Stacked, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ học **cách đặt hàng** và **cách đặt cột** để hình ảnh tạo ra khớp với thiết kế chính xác mà bạn yêu cầu.
@@ -241,8 +237,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Ví dụ Barcode Generator trong C# – Đặt Cột, Hàng & Xuất Hình Ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

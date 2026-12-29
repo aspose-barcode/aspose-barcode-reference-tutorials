@@ -33,10 +33,6 @@ title: Cómo crear un código QR y exportarlo como imagen en C#
 url: /es/python-java/general/how-to-create-qr-barcode-and-export-it-as-an-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un código de barras QR y exportarlo como una imagen en C#
 
 Si necesitas **create QR barcode** para una campaña de marketing, un sistema de inventario o un flujo de autenticación, esta guía te muestra exactamente cómo hacerlo. Recorreremos la generación de una imagen de código QR, la habilitación de ECI para caracteres UTF‑8 y la exportación del resultado a un archivo PNG, todo con la clase **BarcodeGenerator** de la biblioteca Aspose.BarCode.
@@ -207,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate QR code java using Aspose.BarCode library](/barcode/english/java/barcode-rendering-techniques/)
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ja/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チェックサムと検証
 
 最新の Java アプリケーションでは、**generating a codabar barcode** と同時にチェックサムが有効であることを確認することが、データの完全性と信頼できるスキャンのために不可欠です。このチュートリアルは Aspose.BarCode for Java を使用し、Codabar バーコードの作成方法、チェックサムの表示方法、結果の検証方法を示し、ソフトウェアを堅牢で安全、かつ本番環境に適した状態に保ちます。
@@ -145,10 +141,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

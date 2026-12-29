@@ -9,10 +9,6 @@ url: /id/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi Barcode ITF-14
 
 Jika Anda mencari panduan komprehensif tentang **how to set border** untuk barcode ITF-14 dan menyesuaikan aspek visual lainnya, Anda berada di tempat yang tepat. Dalam artikel ini kami akan membahas cara menyesuaikan ketebalan border, memilih tipe border yang berbeda, dan mengonfigurasi quiet zone menggunakan Aspose.BarCode untuk .NET. Baik Anda baru dalam pembuatan barcode maupun seorang profesional berpengalaman, tutorial langkah‑demi‑langkah ini akan mempermudah proses dan membantu kemasan Anda menonjol.
@@ -92,10 +88,3 @@ A: Semua fitur tersedia di Aspose.BarCode untuk .NET 24.x dan yang lebih baru.
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.BarCode untuk .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -92,10 +92,6 @@ title: วิธีใช้ไบต์ QR ของเครื่องสร
 url: /th/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ barcode generator QR bytes ใน C#
 
 หากคุณต้องการทำงานกับข้อมูลไบต์ดิบในบาร์โค้ด QR, วิธี **barcode generator QR bytes** จะช่วยให้คุณเข้ารหัสได้ตรงกับข้อมูลที่คุณให้ไว้ tutorial นี้จะพาคุณผ่านการสร้าง QR code จากอาร์เรย์ไบต์และ **customizing QR code size** ใน C#.
@@ -243,8 +239,3 @@ namespace QrBytesExample
 - [วิธีเข้ารหัส Aztec Bytes ด้วย Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [วิธีใช้การสร้างบาร์โค้ด Aspose เพื่อปรับขนาดบาร์โค้ดใน C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [บทแนะนำ Barcode generator: สร้างและปรับแต่งบาร์โค้ด](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 23
 url: /nl/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 barcodecodering
-
 
 ## Invoering
 In de snelle wereld van zakendoen en commercie van vandaag is de behoefte aan efficiënte en nauwkeurige barcodecodering belangrijker dan ooit. GS1-barcodes zijn de standaard voor productidentificatie en traceerbaarheid, en het beheersen van de creatie ervan is een waardevolle vaardigheid. Als u zich wilt verdiepen in de wereld van GS1-barcodes, bent u hier aan het juiste adres.
@@ -74,10 +69,3 @@ Leer hoe u met Aspose.BarCode een GS1-barcode genereert in een ASP.NET-toepassin
 
 ### [Hoe een barcode-afbeelding te maken in C# met GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Leer hoe u een barcode-afbeelding genereert in C# met GS1 MicroPDF417 via Aspose.BarCode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

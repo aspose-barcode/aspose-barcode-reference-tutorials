@@ -62,10 +62,6 @@ url: /tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix Barkodunu Bayt Modunda Aspose.BarCode for .NET ile Oluşturma
 
 ## Hızlı Yanıtlar
@@ -190,10 +186,3 @@ C: Evet, Aspose.BarCode for .NET için geçici bir lisansı [buradan](https://pu
 - [ASCII ile DataMatrix Kodlamasını Aspose.BarCode for .NET ile Öğrenin](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [DataMatrix barkodunu C# ile Oku – DataMatrix Modunu (Otomatik) Oluştur](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

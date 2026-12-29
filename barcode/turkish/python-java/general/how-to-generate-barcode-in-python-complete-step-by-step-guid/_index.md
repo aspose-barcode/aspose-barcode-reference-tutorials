@@ -69,10 +69,6 @@ title: Python’da barkod nasıl oluşturulur – eksiksiz adım adım rehber
 url: /tr/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da barkod nasıl oluşturulur – adım adım tam kılavuz
 
 Bir Python uygulamasında **barkod nasıl oluşturulur** öğrenmek istiyorsanız, bu öğretici tam olarak ihtiyacınız olan kodu gösterir. **Veriden barkod oluşturma**, görünümünü ayarlama ve **barkod görüntüsünü PNG dosyası olarak dışa aktarma** işlemlerini on satırın altında nasıl yapacağınızı öğreneceksiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

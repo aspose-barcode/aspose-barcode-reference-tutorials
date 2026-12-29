@@ -52,10 +52,6 @@ title: Hoe maak je een barcode‑afbeelding in C# met verstelbare hoogte
 url: /nl/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te maken in C# met verstelbare hoogte
 
 Als je een barcode‑afbeelding in C# moet maken voor een point‑of‑sale‑systeem of een voorraadtracker, laat deze gids je de volledige workflow zien. Je ziet hoe je barcode‑parameters instelt, de barcode‑hoogte wijzigt en barcode‑PNG‑bestanden genereert die aan visuele eisen voldoen.
@@ -212,17 +208,10 @@ Je weet nu hoe je **barcode‑afbeelding maakt** in C#, **hoe je barcode‑dimen
 
 Vervolgens kun je gerelateerde onderwerpen verkennen zoals **barcode‑hoogte dynamisch aanpassen** op basis van gebruikersinvoer, barcodes in PDF‑rapporten embedden met Aspose.PDF, of overschakelen naar QR‑code‑generatie met `EncodeTypes.QR`. Experimenteer met verschillende symbologieën en uitvoerformaten om barcode‑creatie in C# volledig onder de knie te krijgen.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

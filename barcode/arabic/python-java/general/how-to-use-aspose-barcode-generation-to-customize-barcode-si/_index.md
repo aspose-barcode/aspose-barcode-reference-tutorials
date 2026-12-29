@@ -33,10 +33,6 @@ title: كيفية استخدام توليد الباركود من Aspose لتخ�
 url: /ar/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام توليد الباركود من Aspose لتخصيص حجم الباركود في C#
 
 إذا كنت بحاجة إلى تنفيذ توليد باركود Aspose والتحكم في الحجم الدقيق للناتج، يوضح لك هذا الدليل العملية بالكامل. ستتعرف على كيفية ضبط عرض الوحدة، تغيير ارتفاع الشريط، وحفظ النتيجة كصورة PNG—كل ذلك في بضع خطوات مختصرة.
@@ -169,8 +165,3 @@ namespace BarcodeDemo
 - [كيفية تخصيص أبعاد الباركود في Java باستخدام Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [كيفية ضبط حجم باركود مخصص في Java باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [ضبط هوامش الباركود في Java – تعديل تباعد صورة الباركود باستخدام Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

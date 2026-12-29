@@ -33,10 +33,6 @@ title: C#에서 PDF417 바코드를 생성하고 크기를 설정하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드를 생성하고 크기를 설정하는 방법
 
 C#에서 **PDF417 바코드**를 **생성**해야 할 때, 이 가이드는 바코드를 생성하고, 크기를 제어하며, 결과를 이미지 파일로 저장하는 방법을 보여줍니다. 티켓 발행 시스템, 물류 라벨, 보안 자격 증명 등 어떤 용도이든 PDF417 형식을 마스터하면 대용량 데이터를 컴팩트한 시각 형태로 인코딩할 수 있습니다.
@@ -227,17 +223,10 @@ class Program
 
 이미지 뷰어로 열어 보면 특징적인 스택 형태를 확인할 수 있습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 연관 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

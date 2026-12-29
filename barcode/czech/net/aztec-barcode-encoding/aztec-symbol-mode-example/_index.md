@@ -39,10 +39,6 @@ url: /cs/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání režimu symbolu Aztec s Aspose.BarCode pro .NET
 
 Pokud chcete **create aztec barcode .net** rychle a spolehlivě, Aspose.BarCode pro .NET vám poskytuje plnohodnotné API, které funguje na .NET Framework, .NET Core a .NET 5/6+. V tomto tutoriálu prozkoumáme čtyři režimy symbolu Aztec — Auto, FullRange, Compact a Rune — a ukážeme vám přesně, jak mezi nimi přepínat a výsledek uložit jako obrázek. Na konci budete schopni vložit Aztec čárové kódy do jakékoli .NET aplikace pomocí několika řádků kódu.
@@ -173,15 +169,8 @@ Pokud máte jakékoli otázky nebo potřebujete další pomoc, neváhejte se obr
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Kódování textu Aztec pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Kódování bajtů Aztec pomocí generátoru čárových kódů .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

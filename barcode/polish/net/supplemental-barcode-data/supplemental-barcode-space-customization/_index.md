@@ -9,10 +9,6 @@ url: /pl/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować obraz kodu kreskowego z dostosowaniem przestrzeni dodatkowej przy użyciu Aspose.BarCode
 
 W dzisiejszych dynamicznych środowiskach detalicznych i logistycznych możliwość **generowania obrazów kodów kreskowych** spełniających dokładne wymagania układu jest niezbędna. Niezależnie od tego, czy musisz **utworzyć etykiety kodu kreskowego EAN13** dla linii produktów, czy precyzyjnie dostroić odstępy wizualne dla danych dodatkowych, Aspose.BarCode dla .NET daje pełną kontrolę. W tym samouczku przeprowadzimy Cię przez cały proces – od konfiguracji generatora po **regulację szerokości kodu kreskowego** i w końcu **zapis obrazu kodu kreskowego PNG** – abyś w kilka minut mógł uzyskać idealnie dopasowane kody kreskowe.
@@ -116,13 +112,6 @@ O: Tak, Aspose.BarCode dla .NET nadaje się zarówno do użytku prywatnego, jak 
 
 ## Podsumowanie
 Masz już kompletny, praktyczny przewodnik, jak **generować obrazy kodów kreskowych** z niestandardowym X‑Dimension i przestrzenią dodatkową przy użyciu Aspose.BarCode dla .NET. Dostosowując szerokość i odstęp dodatkowy, możesz spełnić praktycznie każde wymaganie etykietowania – niezależnie od tego, czy potrzebujesz **utworzyć kod kreskowy EAN13**, **regulować szerokość kodu kreskowego**, czy **zapisać kod kreskowy PNG** do sieci lub druku. Zachęcamy do eksperymentowania z innymi typami kodów i formatami obrazu, aby rozbudować tę bazę.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

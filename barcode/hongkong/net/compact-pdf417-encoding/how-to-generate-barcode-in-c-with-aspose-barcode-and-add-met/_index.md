@@ -76,10 +76,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 產生條碼並加入元資料
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 產生條碼並加入中繼資料
 
 如果您需要在物流或庫存系統中 **在 C# 中產生條碼**，本指南將為您展示一個完整、可投入生產的解決方案。您將看到如何建立 Macro PDF417 條碼、附加豐富的中繼資料，並設定精確的時間戳記——全部使用 Aspose.BarCode 函式庫。
@@ -264,8 +260,3 @@ A: Aspose.BarCode 並未為 Macro PDF417 開放任意使用者欄位。若需額
 - [如何在 C# 中產生條碼 – 完整 Aspose.BarCode 指南](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [如何產生 PDF417 條碼 – 完整程式設計指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

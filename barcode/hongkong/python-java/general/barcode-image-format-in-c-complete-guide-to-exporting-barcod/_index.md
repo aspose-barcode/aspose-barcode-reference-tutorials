@@ -33,10 +33,6 @@ title: C# 中的條碼圖像格式 – 匯出條碼完整指南
 url: /zh-hant/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的條碼圖像格式 – 完整的條碼匯出指南
 
 有沒有想過為什麼有些條碼圖像看起來模糊，而有些則銳利如刀？**條碼圖像格式**是決定掃描器是否能一次讀取代碼或拋出錯誤的隱藏杠桿。在本教學中，我們將回答**如何從 C# 匯出條碼**檔案，並讓您完整掌控**自訂條碼尺寸**，尤其是許多開發者常忽略的**條碼像素高度**。
@@ -213,8 +209,3 @@ namespace BarcodeDemo
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [建立 DotCode 條碼圖像 – 行列設定 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

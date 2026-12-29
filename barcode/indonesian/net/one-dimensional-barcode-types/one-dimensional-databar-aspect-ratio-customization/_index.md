@@ -10,10 +10,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan rasio aspek databar stacked omnidirectional di .NET
 
 Di dunia barcode, presisi dan penyesuaian adalah kunci untuk mencapai hasil yang diinginkan. Dalam tutorial ini Anda akan belajar cara **menyesuaikan rasio aspek databar stacked omnidirectional** menggunakan Aspose.BarCode untuk .NET. Kami akan memecah proses menjadi langkah‑langkah kecil, menjelaskan mengapa setiap pengaturan penting, dan menunjukkan secara tepat cara menghasilkan gambar akhir. Jadi, mari kita mulai!
@@ -141,10 +137,3 @@ Untuk pendalaman lebih lanjut, lihat **[dokumentasi lengkap](https://reference.a
 **Terakhir Diperbarui:** 2026-02-25  
 **Diuji Dengan:** Aspose.BarCode 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

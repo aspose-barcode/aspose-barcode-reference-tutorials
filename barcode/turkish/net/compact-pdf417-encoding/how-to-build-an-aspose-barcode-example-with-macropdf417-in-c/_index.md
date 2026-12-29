@@ -34,10 +34,6 @@ title: C#'ta MacroPdf417 ile Aspose barkod örneği nasıl oluşturulur
 url: /tr/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile MacroPdf417 Aspose barkod örneği nasıl oluşturulur
 
 MacroPdf417 barkodu oluşturan ve gömülü meta verilerini okuyan bir **aspose barcode example**'a ihtiyacınız varsa, bu rehber size tam iş akışını gösterir. Üreteci nasıl yapılandıracağınızı, dosya‑seviyesi bilgileri nasıl gömeceğinizi, görüntüyü nasıl kaydedeceğinizi ve ardından aynı verileri `BarCodeReader` ile nasıl çözeceğinizi göreceksiniz.
@@ -215,8 +211,3 @@ Değerler Adım 2'de ayarladıklarınızla eşleşiyorsa, **aspose barcode exa
 Artık MacroPdf417 barkodu oluşturan, zengin **barcode metadata** gömen, görüntüyü kaydeden ve verileri `BarCodeReader` ile geri okuyan tam işlevsel bir **aspose barcode example**'a sahipsiniz. Yukarıdaki adımları izleyerek kodu farklı dosya kimliklerine, zaman damgalarına veya Aspose tarafından desteklenen diğer barkod türlerine uyarlayabilirsiniz.
 
 Ek meta veri alanlarıyla denemeler yapmaktan, görüntü formatını değiştirmekten veya üreteciyi daha büyük bir uygulamaya entegre etmekten çekinmeyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

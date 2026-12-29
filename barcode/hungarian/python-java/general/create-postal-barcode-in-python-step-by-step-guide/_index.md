@@ -31,10 +31,6 @@ title: Postai vonalkód létrehozása Pythonban – lépésről‑lépésre útm
 url: /hu/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód létrehozása Pythonban – lépésről‑lépésre útmutató
 
 Ha **postai vonalkódot** kell létrehoznod küldemény‑alkalmazásokhoz, ez az útmutató pontosan megmutatja, hogyan teheted meg Pythonban. Egy tömör, futtatható példát láthatsz, amely egy egyszerű karakterláncot magas minőségű PNG‑képpé alakít a RM4SCC szimbólum segítségével.  
@@ -201,8 +197,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

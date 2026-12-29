@@ -31,10 +31,6 @@ title: Tạo hình ảnh mã vạch GS1 trong C# – Cách tạo mã vạch C# n
 url: /vi/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh Mã Vạch GS1 trong C# – How to Generate Barcode C#
 
 Bạn đã bao giờ **create gs1 barcode images** cho nhãn bao bì nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, bạn sẽ thấy chính xác **how to generate barcode c#** để tạo ra các hình ảnh GS1‑MicroPDF417 chỉ trong vài phút.
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

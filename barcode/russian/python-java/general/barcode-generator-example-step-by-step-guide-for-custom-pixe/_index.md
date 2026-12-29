@@ -79,10 +79,6 @@ title: пример генератора штрихкода — пошагово
 url: /ru/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрихкода – пошаговое руководство по пользовательским размерам пикселей
 
 Если вам нужен **barcode generator example**, позволяющий контролировать каждый пиксель, это руководство покажет, как это сделать. Вы научитесь задавать ширину модуля, определять фиксированную высоту полосы и генерировать штрихкоды Planet и RM4SCC с предсказуемыми размерами.
@@ -279,8 +275,3 @@ namespace BarcodeDemo
 - [Как генерировать штрихкод Java: создать точное изображение штрихкода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Как генерировать штрихкод в Java: создать и задать размер для полного изображения штрихкода](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Как создать штрихкод Code128 в Java и задать высоту полос](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

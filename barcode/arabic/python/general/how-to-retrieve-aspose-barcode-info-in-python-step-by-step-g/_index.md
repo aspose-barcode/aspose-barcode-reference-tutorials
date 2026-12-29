@@ -36,10 +36,6 @@ title: كيفية استرجاع معلومات Aspose.Barcode في بايثون
 url: /ar/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع معلومات Aspose.Barcode في بايثون – دليل كامل
 
 إذا كنت بحاجة إلى استرجاع معلومات Aspose.Barcode في بايثون، فإن هذه المقالة توضح لك بالضبط كيفية القيام بذلك. في نهاية الدليل ستظهر لك اسم المنتج، إصدار التجميع (assembly version)، إصدار الملف، الأرقام الرئيسية والفرعية، وتاريخ الإصدار مطبوعًا في وحدة التحكم.
@@ -168,8 +164,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

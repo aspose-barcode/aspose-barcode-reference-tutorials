@@ -75,10 +75,6 @@ url: /tr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix barkodunu makro karakterlerle .NET'te nasıl oluşturulur
 
 ## Giriş
@@ -205,11 +201,3 @@ C: Herhangi bir sorunuz varsa veya desteğe ihtiyacınız varsa, [destek forumun
 - [Barkod oluşturma aspose .net - DataMatrix Kod Metnini yapılandırma](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Structured Append Yapılandırması](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

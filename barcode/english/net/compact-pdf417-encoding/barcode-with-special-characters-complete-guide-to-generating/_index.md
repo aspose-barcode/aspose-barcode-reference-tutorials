@@ -63,10 +63,6 @@ title: Barcode with Special Characters – Complete Guide to Generating PDF417 U
 url: /net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode with Special Characters – Complete Guide to Generating PDF417 Using Aspose
 
 Ever wondered how to create a **barcode with special characters** that includes accents, symbols, or even copyright marks? You're not alone. Many developers hit a wall when their data contains characters like “Å”, “é”, or “©”, and standard examples rarely show how to handle them. In this tutorial we’ll walk through a concrete example that not only solves that problem but also demonstrates **how to generate PDF417** barcodes using the Aspose.BarCode library.
@@ -239,17 +235,10 @@ You now have a solid, end‑to‑end recipe for creating a **barcode with specia
 
 Ready for the next step? Try swapping the image format to SVG, experiment with larger payloads
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

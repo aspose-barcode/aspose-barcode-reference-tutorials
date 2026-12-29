@@ -53,10 +53,6 @@ title: C#でバーコードPNGを作成する方法 – ステップバイステ
 url: /ja/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード PNG を作成する方法 – ステップバイステップガイド
 
 C# のコードから **バーコード PNG** ファイルを作成する必要がある場合、このチュートリアルでは数行のコードで完結する完全なソリューションをご紹介します。列数の設定、モジュールサイズの調整、コンパクトな PDF417 バーコードを PNG 画像として保存する方法を、シンプルで読みやすい例を通じて学べます。
@@ -277,8 +273,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

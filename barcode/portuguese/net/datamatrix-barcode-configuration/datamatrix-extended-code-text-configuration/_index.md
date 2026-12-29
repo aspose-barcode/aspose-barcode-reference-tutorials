@@ -72,10 +72,6 @@ url: /pt/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar Aspose.BarCode para criar texto de código DataMatrix em .NET
 
 Integrar códigos de barras em aplicações .NET modernas não é mais uma tarefa de nicho — é um requisito central para inventário, logística e soluções de digitalização móvel. Neste guia você **aprenderá como usar Aspose.BarCode** para configurar um código de barras DataMatrix com texto de código estendido, gerar a imagem e verificá‑la programaticamente. Você verá por que essa abordagem é ideal para criar códigos de barras para inventário e como ela se encaixa em projetos .NET Core ou .NET 6.
@@ -215,10 +211,3 @@ A5: O fórum oficial do Aspose.BarCode é o melhor lugar para buscar ajuda: **[A
 - [Como gerar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guia passo a passo](/barcode/net/datamatrix-barcode-configuration/)
 - [Gerar um código de barras DataMatrix em modo ASCII com Aspose.BarCode para .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Gerar código de barras Aztec com codificação de texto usando Aspose.BarCode para .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ja/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java のバーコードテキスト位置設定 – テキストとスタイリングのカスタマイズ
 
 Aspose.BarCode ライブラリを使用した **position barcode text java** に関する包括的なガイドへようこそ。小売のレジシステム、倉庫管理アプリ、またはバーコードを印刷するあらゆるソリューションを構築している場合でも、バーコードシンボルに付随する人間が読めるテキストの正確な配置、色、フォント、キャプションの制御方法を学ぶことができます。
@@ -162,11 +158,3 @@ Aspose.BarCode を使用して Java でバーコードを簡単に生成しま�
 - [Java でデータマトリックスバーコードを作成し、コードテキストの位置を設定](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Aspose.BarCode を使用して Java でバーコードテキストの色を設定する方法](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Aspose.BarCode を使用して Java でバーコードにキャプションを追加する方法](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

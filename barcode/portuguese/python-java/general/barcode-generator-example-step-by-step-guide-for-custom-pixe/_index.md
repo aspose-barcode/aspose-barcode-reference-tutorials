@@ -80,10 +80,6 @@ title: exemplo de gerador de código de barras – guia passo a passo para taman
 url: /pt/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exemplo de gerador de código de barras – guia passo a passo para tamanhos de pixel personalizados
 
 Se você precisa de um **barcode generator example** que permita controlar cada pixel, este guia mostra exatamente como fazer isso. Você aprenderá a definir a largura do módulo, especificar uma altura fixa das barras e gerar códigos de barras Planet e RM4SCC com dimensões previsíveis.
@@ -290,8 +286,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

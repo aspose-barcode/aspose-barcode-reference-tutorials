@@ -52,10 +52,6 @@ title: Aspose Barcode PDF417로 바코드 이미지 생성 방법
 url: /ko/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode PDF417 로 바코드 이미지 만들기
 
 .NET 애플리케이션에서 **바코드 이미지 생성**이 필요하다면 Aspose.BarCode가 작업을 간단하게 처리합니다. 이 가이드는 Macro PDF417 바코드를 생성하고 PNG 형식으로 저장하며 관련 메타데이터를 모두 조정하는 **바코드 생성 튜토리얼**을 단계별로 안내합니다.
@@ -234,8 +230,3 @@ namespace BarcodeDemo
 - [C#에서 Aspose.BarCode를 사용해 PDF417 바코드 만들기 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [Macro PDF417 옵션으로 C#에서 PDF417 바코드 이미지 만들기](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [C#와 Aspose.BarCode를 사용해 이미지에서 바코드 읽기 – 단계별 가이드](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

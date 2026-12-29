@@ -53,10 +53,6 @@ title: Python으로 바코드 생성하기, 열과 행 설정
 url: /ko/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 바코드 생성하기, 열 및 행 설정
 
 Python 애플리케이션에서 **바코드 생성 방법**이 필요하다면, 이 가이드는 전체 워크플로우를 보여줍니다. 열을 설정하는 방법, 행을 설정하는 방법, 그리고 인기 있는 barcode‑generator 라이브러리를 사용해 결과를 PNG 파일로 내보내는 방법을 확인할 수 있습니다.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [Python에서 Aspose.BarCode를 사용해 바코드 이미지 생성하기](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Python에서 바코드 생성기 예제로 PNG 저장하기](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Python에서 Aspose.Barcode로 QR 코드 이미지 생성하기 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

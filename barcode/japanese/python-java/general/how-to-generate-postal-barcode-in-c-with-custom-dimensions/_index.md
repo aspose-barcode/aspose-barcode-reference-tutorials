@@ -31,10 +31,6 @@ title: C#でカスタムサイズの郵便バーコードを生成する方法
 url: /ja/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でカスタム寸法の郵便バーコードを生成する方法
 
 C#で郵便バーコードを生成する必要がある場合、このガイドでは完全なワークフローを示します。バーの高さの制御方法、バーコードのXディメンションの調整方法、適切なバーコード画像フォーマットの選択方法が分かります。
@@ -229,8 +225,3 @@ class Program
 - [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode を使用した Code 93 のバーコード画像生成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Aspose.BarCode for .NET を使用した カスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

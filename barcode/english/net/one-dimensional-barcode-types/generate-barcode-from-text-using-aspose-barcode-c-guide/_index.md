@@ -57,10 +57,6 @@ title: Generate barcode from text using Aspose.BarCode – C# Guide
 url: /net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode from text using Aspose.BarCode – C# Guide
 
 Generate barcode from text using Aspose.BarCode is surprisingly simple. In this tutorial we’ll walk through **how to generate barcode**, tweak the column layout, and finally **save barcode image** as a PNG file. Whether you’re building a ticketing system, a warehouse label printer, or just experimenting with QR‑style codes, the steps below will get you there quickly.
@@ -226,17 +222,10 @@ Absolutely. Just swap `EncodeTypes.MicroPdf417` with any other value from the `E
 
 You now know exactly **how to generate barcode from text** with Aspose.BarCode, how to **change column count**, and the proper way to **save barcode image** as PNG. The complete, runnable example above demonstrates a clean, production‑ready
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

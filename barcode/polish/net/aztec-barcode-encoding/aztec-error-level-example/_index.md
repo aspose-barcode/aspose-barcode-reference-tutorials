@@ -37,10 +37,6 @@ url: /pl/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy Aztec .net z korekcją błędów
 
 W tym samouczku krok po kroku dowiesz się, jak **create aztec barcode .net** obrazy zawierające różne poziomy korekcji błędów przy użyciu biblioteki Aspose.BarCode dla .NET. Niezależnie od tego, czy potrzebujesz solidnego kodu kreskowego do pakowania, biletowania czy skanowania mobilnego, kontrolowanie poziomu korekcji pomaga zrównoważyć pojemność danych i odporność na uszkodzenia. Przejdziemy przez każdą opcję konfiguracji, pokażemy dokładny kod, którego potrzebujesz, i wyjaśnimy, dlaczego każde ustawienie ma znaczenie.
@@ -180,11 +176,3 @@ Jeśli napotkasz jakiekolwiek problemy, społeczność jest aktywna na [forum As
 - [Kodowanie tekstu Aztec przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Mistrzostwo trybu symbolu Aztec z Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

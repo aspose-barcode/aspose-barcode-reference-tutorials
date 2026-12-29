@@ -55,10 +55,6 @@ title: Cách lưu hình ảnh mã vạch trong C# bằng API BarcodeGenerator
 url: /vi/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu ảnh mã vạch trong C# bằng API BarcodeGenerator
 
 Nếu bạn cần **cách lưu mã vạch** từ một ứng dụng .NET, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ thấy một **ví dụ tạo mã vạch** hoàn chỉnh tạo mã DataBar Stacked Omnidirectional, điều chỉnh tỷ lệ khung hình và lưu hai tệp PNG.
@@ -240,13 +236,7 @@ Chúc lập trình vui vẻ, và để ứng dụng của bạn nhanh chóng cun
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

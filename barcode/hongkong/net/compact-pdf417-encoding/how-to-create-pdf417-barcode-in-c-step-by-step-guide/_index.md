@@ -29,10 +29,6 @@ title: 如何在 C# 中建立 PDF417 條碼 – 步驟指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 pdf417 條碼 – 步驟指南
 
 如果您需要在 .NET 應用程式中**建立 pdf417 條碼**，本教學將完整示範操作步驟。您將看到如何使用 Aspose.BarCode 函式庫在 C# 中產生 pdf417 條碼影像，最終得到可直接使用的 PNG 檔案。
@@ -189,8 +185,3 @@ A: 產生 PNG 後，可使用 PDF 函式庫（如 iText7 或 Aspose.PDF）載入
 - [在 C# 中建立 PDF417 條碼中繼資料 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [如何在 C# 中讀取 PDF417 – 完整條碼範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [在 C# 中建立 PDF417 條碼 – 完整程式設計指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

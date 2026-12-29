@@ -30,10 +30,6 @@ title: Cách tạo hình ảnh mã vạch và xuất chúng trong C#
 url: /vi/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch và xuất chúng trong C#
 
 Nếu bạn cần **cách tạo mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn các bước chính xác để tạo mã vạch Planet và RM4SCC và sau đó **cách xuất mã vạch** dưới dạng tệp PNG. Bạn sẽ nhận được một mẫu mã sẵn sàng chạy, mô tả từng thiết lập và các mẹo cho những lỗi thường gặp.
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Tạo hình ảnh mã GS1 trong C# – Cách tạo mã vạch C# nhanh chóng](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: .NET에서 PDF417 바코드 생성 – 완전 프로그래밍 가이드
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 PDF417 바코드 생성 – 완전 프로그래밍 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 특정 레이아웃에 맞으면서 파일 크기를 크게 하지 않는 *바코드 생성 방법*을 지속적으로 묻습니다.  
@@ -195,8 +191,3 @@ Console.WriteLine($"Barcode saved to: {path}");
 - [바코드 생성 방법 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET를 사용해 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET를 사용해 DataMatrix 바코드(ECC 200) 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

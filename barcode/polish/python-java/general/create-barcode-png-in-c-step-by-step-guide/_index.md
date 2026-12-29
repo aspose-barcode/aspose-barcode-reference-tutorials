@@ -54,10 +54,6 @@ title: Tworzenie pliku PNG z kodem kreskowym w C# – przewodnik krok po kroku
 url: /pl/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PNG z kodem kreskowym w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć plik PNG z kodem kreskowym** w C#, ten poradnik pokaże Ci dokładnie, jak to zrobić. Wygenerujesz stosowany omnidirectional DataBar, zapiszesz go jako plik PNG i dowiesz się **jak zmienić współczynnik proporcji**, aby dopasować go do różnych środowisk skanowania.
@@ -206,8 +202,3 @@ Poniższe poradniki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz plik PNG z kodem kreskowym – Współczynnik proporcji DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak dostosować kod kreskowy – Współczynnik proporcji Codablock F z Aspose.BarCode dla .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

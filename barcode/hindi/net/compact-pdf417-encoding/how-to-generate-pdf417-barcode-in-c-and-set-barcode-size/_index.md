@@ -32,10 +32,6 @@ title: C# में PDF417 बारकोड कैसे बनाएं औ�
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे जनरेट करें और बारकोड आकार सेट करें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जनरेट** करने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप देखेंगे कि Aspose.BarCode के साथ **PDF417 कैसे जनरेट करें**, **बारकोड आकार सेट** कैसे समायोजित करें, और एक कॉम्पैक्ट PNG बनाएं जिसे रिपोर्ट या मोबाइल ऐप्स में एम्बेड किया जा सकता है।
@@ -193,8 +189,3 @@ namespace Pdf417Demo
 - [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

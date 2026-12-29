@@ -34,10 +34,6 @@ title: 빈 행성 바코드 만들기, C#로 우편 바코드 생성
 url: /ko/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 플래닛 바코드 생성 및 C#에서 우편 바코드 생성
 
 메일링 시스템을 위해 **빈 플래닛 바코드**를 생성해야 하는 경우, 이 가이드는 Aspose.BarCode for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 **우편 바코드** 이미지를 생성하는 방법(예: Planet 및 RM4SCC), 바 너비 맞춤 및 filled‑bars 옵션 제어 방법도 배울 수 있습니다.
@@ -137,8 +133,3 @@ RM4SCC는 같은 데이터를 더 높은 밀도로 인코딩하는 최신 USPS �
 - [C#로 플래닛 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 완전 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Aspose.BarCode를 사용한 C# 우편 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα χρ
 url: /el/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode χρησιμοποιώντας το Aspose.Barcode σε C#
 
 Αν χρειάζεστε **how to generate barcode** για εφαρμογή desktop ή web, το Aspose.Barcode παρέχει ένα απλό API. Αυτό το tutorial σας δείχνει ακριβώς πώς να δημιουργήσετε ένα MicroPdf417 barcode, να προσαρμόσετε τις διαστάσεις του και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PNG. Θα δείτε επίσης πώς να **create barcode with Aspose** για άλλες μορφές χωρίς να φύγετε από το IDE.
@@ -251,8 +247,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg, 90);
 - [Πώς να δημιουργήσετε barcode PDF417 με το Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε barcode DataMatrix χρησιμοποιώντας το Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.BarCode σε C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Générer une image de code-barres pour la symbologie Planet en Java
 url: /fr/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer une image de code-barres pour la symbologie Planet en Java
 
 Si vous devez **générer une image de code-barres** pour la symbologie Planet, ce guide vous accompagne tout au long du processus complet. Que vous construisiez un système d'automatisation postale ou une solution de suivi personnalisée, vous apprendrez comment **créer un planet barcode** avec des **dimensions de code-barres personnalisées** et des barres en contour (vides).
@@ -197,8 +193,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un planet barcode avec des barres pleines et vides](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Créer une image de planet barcode – Guide étape par étape](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Comment générer un code-barres en Java : créer une image de code-barres exacte](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

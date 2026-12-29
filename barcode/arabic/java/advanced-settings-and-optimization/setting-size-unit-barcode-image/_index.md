@@ -75,10 +75,6 @@ url: /ar/java/advanced-settings-and-optimization/setting-size-unit-barcode-image
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء code128 barcode java: تعيين وحدة الحجم لصورة الباركود
 
 ## المقدمة
@@ -209,15 +205,8 @@ bb.save(dataDir + "barcode-size-unit.jpg");
 **تم الاختبار مع:** Aspose.BarCode for Java 24.12 (الأحدث وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء باركود Java – تعيين دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [كيفية إنشاء ملصقات باركود صغيرة في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [حجم باركود مخصص Java - ضبط الأبعاد الدقيقة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

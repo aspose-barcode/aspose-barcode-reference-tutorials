@@ -70,10 +70,6 @@ title: Как создать учебник по генератору штрих
 url: /ru/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать учебник по генератору штрихкодов на C#, который создает компактные штрихкоды PDF417
 
 Если вы ищете **barcode generator tutorial**, который проведет вас через каждую строку кода, вы попали по адресу. Это руководство показывает, как **generate PDF417 barcode** изображения, **create compact barcode** файлы и демонстрирует лучшие практики для сценариев **c# generate pdf417**.
@@ -236,8 +232,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Как сгенерировать PDF417 штрихкод в C# с пользовательскими размерами](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Генерация PDF417 штрихкода с компактными настройками в C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

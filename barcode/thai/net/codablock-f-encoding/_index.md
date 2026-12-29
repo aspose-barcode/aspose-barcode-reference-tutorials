@@ -62,10 +62,6 @@ url: /th/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด 2D ASP.NET ด้วยการเข้ารหัส Codablock F
 
 ## คำตอบอย่างรวดเร็ว
@@ -142,14 +138,8 @@ Aspose.BarCode มี **API แบบเต็มสแตก** พร้อม 
 **Tested With:** Aspose.BarCode for .NET 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีปรับแต่งบาร์โค้ด - อัตราส่วน Codablock F ด้วย Aspose.BarCode for .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [สร้างภาพบาร์โค้ด c# – กำหนดค่าแถวและคอลัมน์ Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [บทเรียนและตัวอย่างครบวงจรของ Aspose.BarCode for .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

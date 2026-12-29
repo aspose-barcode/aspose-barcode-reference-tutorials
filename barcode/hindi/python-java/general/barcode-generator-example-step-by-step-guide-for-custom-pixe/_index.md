@@ -77,10 +77,6 @@ title: बारकोड जेनरेटर उदाहरण – कस्
 url: /hi/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode generator example – कस्टम पिक्सेल आकारों के लिए चरण‑दर‑चरण गाइड
 
 यदि आपको एक **barcode generator example** चाहिए जो आपको प्रत्येक पिक्सेल को नियंत्रित करने की अनुमति देता है, तो यह गाइड बिल्कुल दिखाता है कि इसे कैसे किया जाए। आप मॉड्यूल की चौड़ाई सेट करना, एक निश्चित बार ऊँचाई निर्धारित करना, और Planet तथा RM4SCC दोनों बारकोड को पूर्वानुमेय आयामों के साथ जेनरेट करना सीखेंगे।
@@ -280,7 +276,6 @@ namespace BarcodeDemo
 * **Embedding barcodes in PDFs** – बारकोड को सीधे इनवॉइस टेम्पलेट पर रखने के लिए Aspose.BarCode को Aspose.PDF के साथ संयोजित करें।
 * **Dynamic barcode size based on user input** – गणना करें
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
@@ -288,8 +283,3 @@ namespace BarcodeDemo
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

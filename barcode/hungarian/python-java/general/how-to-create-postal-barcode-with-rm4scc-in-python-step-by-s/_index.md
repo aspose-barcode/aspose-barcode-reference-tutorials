@@ -36,10 +36,6 @@ title: Hogyan készítsünk postai vonalkódot RM4SCC-vel Pythonban – lépésr
 url: /hu/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre postai vonalkódot RM4SCC-vel Pythonban – lépésről‑lépésre útmutató
 
 Ha **postai vonalkódot** kell létrehoznod egy levelezési rendszerhez, ez az útmutató pontosan megmutatja, hogyan generálj RM4SCC vonalkódot Pythonban. Megtanulod, hogyan állítsd be az X dimenziót, egyedi vonalmagasságot, és hogyan mentsd el az eredményt PNG képként – mindezt egyetlen, önálló szkript segítségével.
@@ -200,8 +196,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

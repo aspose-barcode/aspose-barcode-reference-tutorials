@@ -14,10 +14,6 @@ url: /ko/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 빈 바가 있는 Code128 바코드 생성 방법
 
 ## 소개
@@ -140,10 +136,3 @@ A: 예 – 루프 내부에서 새로운 `BarcodeGenerator`를 인스턴스화�
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.BarCode for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

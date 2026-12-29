@@ -10,10 +10,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Одномерная конфигурация Code 128 – barcode with checksum
 
 Если вы разработчик .NET и ищете мощный инструмент для генерации **barcode with checksum**, Aspose.BarCode for .NET — ваше решение. Это руководство проведёт вас через создание одноразмерных штрих‑кодов Code 128, объяснит, почему контрольная сумма важна, и покажет, как тот же подход вписывается в проекты **barcode generation .NET Core** и сценарии **inventory barcode .NET**. Независимо от того, создаёте ли вы систему управления складом или простой принтер этикеток, вы увидите, насколько просто добавить надёжные, соответствующие стандартам штрих‑коды в ваше приложение.
@@ -138,10 +134,3 @@ gen.Save($"{path}OneCSCode128ShowChecksum.png", BarCodeImageFormat.Png);
 **Последнее обновление:** 2026-02-25  
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

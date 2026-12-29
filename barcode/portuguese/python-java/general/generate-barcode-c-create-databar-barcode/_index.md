@@ -52,10 +52,6 @@ title: Gerar código de barras C# – Criar código de barras DataBar
 url: /pt/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar código de barras C# – Criar código de barras DataBar
 
 Quer **gerar código de barras C#** sem ter que percorrer uma infinidade de documentos? Você está no lugar certo. Neste guia vamos percorrer a criação de um **código de barras DataBar**, ajustar suas dimensões e, finalmente, **exportar a imagem do código de barras**—tudo com apenas algumas linhas de C#.
@@ -216,17 +212,10 @@ Cada um desses tópicos se baseia no mesmo objeto `BarcodeGenerator`, então voc
 
 **Em resumo**: agora você sabe como **gerar código de barras C#**, **personalizar o tamanho do código de barras**, **alterar as dimensões do código de barras** e **exportar a imagem do código de barras** com o Aspose.BarCode. Brinque com os valores de coluna/linha, troque os formatos de imagem e integre o código ao seu sistema de inventário ou POS. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용하여 2D 매트릭스 바코드 생성 방법
 
 ## 소개
@@ -223,11 +219,3 @@ A: 최신 Aspose.BarCode 릴리스는 .NET 8과 호환됩니다; 적절한 NuGet
 - [Aspose.BarCode를 사용한 DotCode 바코드 .NET (자동 모드) 생성](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET을 사용한 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET으로 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

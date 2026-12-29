@@ -33,10 +33,6 @@ title: c# barkod okuyucu öğretici – Macro PDF417 barkodlarını adım adım 
 url: /tr/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# barkod okuyucu öğreticisi – Macro PDF417 barkodlarını adım adım okuyun
 
 Eğer **c# barkod okuyucu öğreticisi** arıyorsanız ve Macro PDF417 sembollerini gerçekten çözen bir örnek istiyorsanız doğru yerdesiniz. Bu kılavuz, bir `BarCodeReader` örneği oluşturmayı, her Macro PDF417 alanını çıkarmayı ve gerçek dünya tarama projelerinde karşılaşacağınız kenar durumlarını nasıl yöneteceğinizi adım adım gösterir.
@@ -189,8 +185,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [C#'ta PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose.Barcode kullanarak C#'ta macro PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Macro‑PDF417 ayarlarıyla C#'ta PDF417 barkodu nasıl üretilir](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

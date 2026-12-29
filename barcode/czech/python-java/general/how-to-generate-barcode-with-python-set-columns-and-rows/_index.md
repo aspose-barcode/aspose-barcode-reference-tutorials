@@ -55,10 +55,6 @@ title: Jak generovat čárový kód v Pythonu, nastavit sloupce a řádky
 url: /cs/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód v Pythonu, nastavit sloupce a řádky
 
 Pokud potřebujete **jak generovat čárový kód** v aplikaci Python, tento návod vám ukáže kompletní workflow. Uvidíte, jak nastavit sloupce, jak nastavit řádky a jak exportovat výsledek jako PNG soubor pomocí populární knihovny pro generování čárových kódů.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat obrázky čárových kódů v Pythonu pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Jak generovat QR kód obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

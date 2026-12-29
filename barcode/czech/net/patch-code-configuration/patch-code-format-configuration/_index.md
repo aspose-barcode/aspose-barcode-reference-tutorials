@@ -10,10 +10,6 @@ url: /cs/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření čárových kódů Patch Code pomocí Aspose.BarCode pro .NET
 
 V tomto tutoriálu se naučíte **jak generovat čárové kódy Patch Code pomocí aspose barcode .net**. Patch Code jsou dvourozměrné symboly, které pomáhají organizovat a vyhledávat dokumenty ve velkých archivech. Na konci tohoto průvodce budete schopni přidat čárové kódy Patch Code do jakékoli .NET aplikace během několika řádků kódu.
@@ -139,10 +135,3 @@ V tomto tutoriálu jsme prozkoumali, jak generovat čárové kódy Patch Code po
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

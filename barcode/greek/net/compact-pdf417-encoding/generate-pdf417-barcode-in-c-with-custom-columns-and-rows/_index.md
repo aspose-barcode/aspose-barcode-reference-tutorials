@@ -48,10 +48,6 @@ title: Δημιουργία barcode pdf417 σε C# με προσαρμοσμέν
 url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία pdf417 barcode σε C# – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε pdf417 barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με λίγες γραμμές κώδικα. Θα δείτε ένα πρακτικό παράδειγμα που ρυθμίζει τον αριθμό των στηλών και των γραμμών, και στη συνέχεια αποθηκεύει το αποτέλεσμα ως εικόνα PNG. Η ίδια προσέγγιση λειτουργεί για οποιοδήποτε κείμενο θέλετε να κωδικοποιήσετε, ώστε να το προσαρμόσετε σε τιμολόγια, εισιτήρια ή κάρτες ταυτότητας.
@@ -220,8 +216,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [Πώς να δημιουργήσετε PDF417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Πώς να αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Πώς να δημιουργήσετε PDF417 Barcode – Πλήρης προγραμματιστικός οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: วิธีตั้งค่า Barcode – คู่มือ C# ฉ�
 url: /th/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า barcode – คู่มือ C# ฉบับสมบูรณ์
 
 หากคุณกำลังมองหา **how to set barcode** parameters ในโครงการ .NET นี้ บทแนะนำจะแสดงขั้นตอนที่คุณต้องการอย่างชัดเจน คุณจะได้เรียนรู้ **how to generate barcode** images, สร้าง Databar barcode, และควบคุมความสูงของบาร์พิกเซลต่อพิกเซล — ทั้งหมดด้วยโค้ด C# ที่สะอาดและพร้อมใช้งานในสภาพแวดล้อมการผลิต
@@ -227,8 +223,3 @@ Aspose.Barcode มีคลาส `PdfGenerator` หลังจากสร้�
 - [วิธีสร้าง DataMatrix Barcode (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [วิธีสร้าง Aztec barcode ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้าง Barcode – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

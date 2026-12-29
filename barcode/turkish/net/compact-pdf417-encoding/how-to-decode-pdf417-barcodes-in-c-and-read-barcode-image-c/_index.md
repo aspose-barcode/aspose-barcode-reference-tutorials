@@ -55,10 +55,6 @@ title: C#'ta PDF417 barkodlarını nasıl çözer ve barkod görüntüsünü oku
 url: /tr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 barkodlarını nasıl çözümleyeceğiniz ve barkod görüntüsünü nasıl okuyacağınız
 
 Bir .NET uygulamasında **how to decode pdf417**'e ihtiyacınız varsa, bu kılavuz size çalıştırmaya hazır bir çözüm sunar. Aspose.BarCode kütüphanesini kullanarak **read barcode image c#**'i nasıl yapacağınızı, macro‑PDF417 alanlarını nasıl çıkaracağınızı ve bunları konsolda nasıl görüntüleyeceğinizi adım adım göreceksiniz.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta PDF417'ı bir barkod okuyucu örneği ile nasıl çözümleyeceğiniz](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Aspose.BarCode ile C#'ta PDF417 barkodları nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Aspose.BarCode kullanarak C#'ta görüntüden barkod nasıl okunur](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

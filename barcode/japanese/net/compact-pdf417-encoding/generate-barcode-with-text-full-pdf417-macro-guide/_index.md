@@ -29,10 +29,6 @@ title: テキスト付きバーコード生成 – 完全PDF417マクロガイ�
 url: /ja/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキスト付きバーコード生成 – 完全な PDF417 マクロガイド
 
 PDF417 バーコードを生成し、カスタムテキストも埋め込む方法を考えたことはありますか？このチュートリアルでは、Aspose.BarCode for .NET を使用して **テキスト付きバーコードを生成** する方法を正確に示し、Macro PDF417 シンボルに必要なすべての設定を順に解説します。余計な説明は省き、すぐにプロジェクトに組み込める完全な実行可能サンプルをご紹介します。
@@ -233,8 +229,3 @@ The following tutorials cover closely related topics that build on the technique
 - [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

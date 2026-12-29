@@ -39,10 +39,6 @@ url: /ko/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 체크섬이 있는 Codabar 바코드 생성 (Aspose.BarCode .NET)
 
 Codabar는 물류, 도서관, 의료 분야에서 널리 사용되는 선형 바코드 심볼입니다. **체크섬이 있는 Codabar 바코드 생성**은 전사 오류를 사전에 포착하여 데이터 무결성을 크게 향상시킵니다. 이 튜토리얼에서는 Aspose.BarCode for .NET으로 *Codabar 바코드 생성* 시 체크섬을 추가하는 방법을 배우고, Mod10 및 Mod16 체크섬 모드를 실제로 확인할 수 있습니다.
@@ -143,8 +139,6 @@ A: `BarcodeGenerator`를 하나만 인스턴스화하고 각 반복마다 `CodeT
 **테스트 대상:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,8 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode for .NET에서 시작/종료 문자와 함께 Codabar 바코드 생성](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET의 포괄적인 튜토리얼 및 예제](/barcode/net/)
 - [DataMatrix 바코드 생성 – Aspose.BarCode와 함께하는 전문가 가이드](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

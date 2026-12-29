@@ -43,10 +43,6 @@ title: 如何使用 C# 條碼產生器範例調整條碼大小
 url: /zh-hant/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用條碼產生器範例（C#）調整條碼大小
 
 如果您需要在 .NET 專案中 **調整條碼** 圖片大小，本指南提供完整解決方案。您將看到一個簡潔的 **條碼產生器範例 C#**，將條碼高度由 30 px 調整為 60 px，並將每個版本儲存為 PNG 檔案。
@@ -242,8 +238,3 @@ foreach (int h in heights)
 - [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [使用 Aspose.BarCode 在 C# 中調整條碼大小 – 步驟說明](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [使用條碼產生器 C# 儲存條碼圖像 – 步驟說明](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

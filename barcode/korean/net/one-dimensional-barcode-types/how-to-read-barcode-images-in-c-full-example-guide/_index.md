@@ -58,10 +58,6 @@ title: C#에서 바코드 이미지 읽는 방법 – 전체 예제 가이드
 url: /ko/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 읽는 방법 – 전체 예제 가이드
 
 .NET 애플리케이션에서 이미지에서 **바코드 읽는 방법**이 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. Macro‑PDF417 심볼을 지원하고 **하나의 사진에서 여러 바코드**를 **읽을 수 있는** 완전한 **c# barcode reader example**을 확인할 수 있습니다.
@@ -252,17 +248,10 @@ Terminator:END
 * **Dispose early:** The `using` statement ensures that native resources (e.g., image buffers) are released promptly. In long‑running services, release the reader as soon as you finish processing each image.  
 * **Batch processing
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

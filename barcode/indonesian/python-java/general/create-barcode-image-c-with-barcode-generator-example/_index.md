@@ -30,10 +30,6 @@ title: Buat gambar barcode C# dengan contoh generator barcode
 url: /id/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode C# dengan contoh generator barcode
 
 Jika Anda perlu **create barcode image C#** untuk pelabelan produk, pelacakan inventaris, atau pemindaian seluler, panduan ini menunjukkan solusi lengkap. Anda akan melihat **barcode generator example C#** yang mengonfigurasi lebar modul, tinggi bar, dan menyimpan file PNG hanya dalam beberapa baris kode.
@@ -195,8 +191,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Contoh Generator Barcode – Bangun Gambar DataBar di C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

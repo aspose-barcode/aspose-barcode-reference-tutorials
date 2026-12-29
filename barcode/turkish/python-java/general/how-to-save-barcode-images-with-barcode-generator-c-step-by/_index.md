@@ -62,10 +62,6 @@ title: Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım
 url: /tr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım kılavuz
 
 Bir .NET uygulamasından **how to save barcode** dosyalarına ihtiyacınız varsa, bu kılavuz tam olarak kopyalayıp yapıştırabileceğiniz kodu gösterir. İster bir posta sistemi, ister perakende ödeme, ister lojistik kontrol paneli oluşturuyor olun, planetary ve RM4SCC posta barkodlarını nasıl oluşturacağınızı ve bunları disk üzerinde PNG dosyaları olarak nasıl saklayacağınızı göreceksiniz.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.BarCode for .NET kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Nasıl Oluşturur ve Ayarlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

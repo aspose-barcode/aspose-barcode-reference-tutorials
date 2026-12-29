@@ -52,10 +52,6 @@ url: /pl/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw czytelność kodów kreskowych dzięki niestandardowym wymiarom w Javie
 
 ## Wprowadzenie
@@ -241,10 +237,3 @@ A: Absolutnie. Użyj `BarCodeImageFormat.Png` i ustaw kolor tła na przezroczyst
 - [Ustawianie rozdzielczości obrazu kodu kreskowego](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Ustawianie jednostki rozmiaru obrazu kodu kreskowego](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Konfigurowanie niestandardowego rozmiaru kodu kreskowego](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

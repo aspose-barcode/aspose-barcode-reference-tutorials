@@ -35,10 +35,6 @@ title: Python에서 Planet 형식을 사용해 텍스트가 포함된 바코드 
 url: /ko/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Planet 형식을 사용하여 텍스트가 포함된 바코드 생성 방법
 
 If you need to **create barcode with text** for a mailing system, this tutorial shows you exactly how to do it. You’ll see a concise, end‑to‑end example that generates a Planet barcode, adjusts the resolution, and saves the result as a PNG image.
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

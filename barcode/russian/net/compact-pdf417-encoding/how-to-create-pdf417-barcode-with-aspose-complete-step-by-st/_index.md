@@ -45,10 +45,6 @@ title: Как создать штрих‑код PDF417 с помощью Aspose
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код PDF417 с помощью Aspose – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались **как создать PDF417** штрих‑код с помощью Aspose, не просеивая разбросанную документацию? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно вложить обширные метаданные в символ Macro PDF417 и в итоге пишут код методом проб и ошибок, который никогда не работает должным образом.
@@ -256,8 +252,3 @@ class Program
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как создать зону тишины штрих‑кода для Code 16K с использованием Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Создать штрих‑код PNG – соотношение сторон DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

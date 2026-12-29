@@ -64,10 +64,6 @@ title: Cara menggunakan generator barcode C# untuk baris dan kolom
 url: /id/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan barcode generator C# untuk baris dan kolom
 
 Jika Anda membutuhkan **barcode generator C#** yang memungkinkan Anda mengontrol tata letak visual barcode Databar Expanded Stacked, tutorial ini memberikan solusi lengkap yang dapat dijalankan. Anda akan belajar **cara mengatur baris** dan **cara mengatur kolom** sehingga gambar yang dihasilkan sesuai dengan desain tepat yang Anda butuhkan.
@@ -241,8 +237,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [panduan barcode databar expanded stacked – cara menghasilkan dan mengukurnya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Contoh Barcode Generator di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

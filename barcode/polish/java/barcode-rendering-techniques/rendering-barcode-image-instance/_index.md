@@ -49,10 +49,6 @@ url: /pl/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode
 
 ## Wprowadzenie
@@ -160,11 +156,3 @@ A: Tak, licencję tymczasową można uzyskać na [stronie licencji tymczasowej](
 - [Jak generować kod kreskowy w Javie: zapisywanie do strumieni z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Generowanie kodu kreskowego w Javie – ustawianie rozdzielczości obrazu z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Jak stworzyć obraz kodu kreskowego w Javie – dodawanie obramowania z Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

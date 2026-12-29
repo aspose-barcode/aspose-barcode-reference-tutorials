@@ -35,10 +35,6 @@ title: C#에서 바코드 이미지 형식 – 바코드 내보내기 완전 가
 url: /ko/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 포맷 – 바코드 내보내기 완전 가이드
 
 바코드 이미지가 흐릿하게 보이는 경우와 날카롭게 보이는 경우가 왜 다른지 궁금하셨나요? **barcode image format**은 스캐너가 첫 번째 시도에 코드를 읽을지 오류를 발생시킬지를 결정하는 숨은 레버입니다. 이 튜토리얼에서는 C#에서 **how to export barcode** 파일을 내보내는 방법을 답하고, 특히 많은 개발자가 간과하는 **barcode pixel height**를 포함한 **custom barcode dimensions**에 대한 완전한 제어권을 제공합니다.
@@ -215,8 +211,3 @@ Happy coding, and may your scans always be green!
 - [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성하기](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [C#에서 바코드 이미지 만들기 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

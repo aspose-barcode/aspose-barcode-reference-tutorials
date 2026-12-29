@@ -53,10 +53,6 @@ title: AsposeでPDF417バーコードを生成する方法 – 完全ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose で PDF417 バーコードを生成する方法 – 完全ガイド
 
 Aspose を使って **PDF417 バーコードを生成する方法** を、膨大な API ドキュメントを調べずに知りたくありませんか？ あなただけではありません。チケットシステム、出荷ラベル、あるいは機密文書を作成する場合でも、**PDF417 の生成方法** をマスターしておくことは、すべての .NET 開発者にとって便利なスキルです。
@@ -242,8 +238,3 @@ X ディメンション (`generator.Parameters.Barcode.XDimension.Pixels`) を�
 - [バーコードの作成方法 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix バーコードを生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

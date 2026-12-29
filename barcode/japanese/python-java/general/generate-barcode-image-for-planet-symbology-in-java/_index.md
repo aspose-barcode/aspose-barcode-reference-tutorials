@@ -30,10 +30,6 @@ title: JavaでPlanetシンボロジー用のバーコード画像を生成する
 url: /ja/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPlanetシンボロジーのバーコード画像を生成する
 
 Planetシンボロジーの**バーコード画像を生成**する必要がある場合、このガイドはプロセス全体を案内します。郵便自動化システムやカスタム追跡ソリューションを構築しているかどうかに関わらず、**カスタムバーコード寸法**とアウトライン（空白）バーを使用した**planetバーコードの作成**方法を学べます。
@@ -193,8 +189,3 @@ public class PlanetBarcodeDemo {
 - [塗りつぶしバーと空バーで planet バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [planet バーコード画像の作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Java でバーコードを生成する方法: 正確なバーコード画像の作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre codabar vonalkód java képet ellenőrzőösszeggel
 
 ## Bevezetés
@@ -159,10 +155,3 @@ A: Igen, a funkciókat ingyenes próba verzióval is kipróbálhatod innen: [her
 **Legutóbb frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.BarCode for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

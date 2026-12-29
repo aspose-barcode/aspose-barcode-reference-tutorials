@@ -66,10 +66,6 @@ title: 如何在 Python 中生成條碼 – 完整逐步指南
 url: /zh-hant/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中產生條碼 – 完整逐步指南
 
 如果您需要在 Python 應用程式中 **產生條碼**，本教學會展示您所需的完整程式碼。您將學會 **從資料建立條碼**、調整其外觀，並將 **匯出條碼影像** 為 PNG 檔案——全部只需不到十行程式碼。
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

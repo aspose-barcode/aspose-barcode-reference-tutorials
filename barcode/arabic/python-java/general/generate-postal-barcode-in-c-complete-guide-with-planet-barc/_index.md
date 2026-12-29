@@ -51,10 +51,6 @@ title: إنشاء باركود بريدي في C# – دليل شامل مع Pla
 url: /ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود بريدي في C# – دليل كامل مع Planet Barcode
 
 هل احتجت يوماً إلى **إنشاء باركود بريدي** في مشروع .NET لكن لم تكن متأكدًا أي API تختار؟ لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عند بناء حلول البريد، خاصة عندما تتطلب خدمة البريد رموز **Planet** محددة.  
@@ -246,8 +242,3 @@ namespace PostalBarcodeDemo
 - [كيفية إنشاء باركود جافا – باركود البريد الأسترالي باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [إنشاء صورة باركود – Code 93 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [كيفية إنشاء باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: C#でカスタムアスペクト比のバーコードPNGを作成する�
 url: /ja/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタムアスペクト比のバーコード PNG を作成する方法
 
 C# で **バーコード PNG を作成** したい場合、このガイドではスタック型 DataBar オムニディレクショナルバーコードのアスペクト比を 15 に設定する方法を示します。各 API 呼び出しを順に解説し、アスペクト比が重要な理由を説明し、任意の .NET プロジェクトにそのまま組み込める完全な実行可能サンプルを提供します。
@@ -174,8 +170,3 @@ class Program
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

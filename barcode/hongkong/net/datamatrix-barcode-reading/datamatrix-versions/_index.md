@@ -47,10 +47,6 @@ url: /zh-hant/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼
 
 如果您需要在 .NET 應用程式中可靠地嵌入機器可讀的符號，**如何產生 DataMatrix** 條碼是一項常見需求。Aspose.BarCode for .NET 提供完整管理的 API，處理從選擇正確的 DataMatrix 版本到微調錯誤更正層級的每一步，且不需外部工具。在本教學中，我們將示範完整範例，說明每個設定的意義，並展示如何將結果儲存為 PNG 或 JPEG 圖片。
@@ -206,10 +202,3 @@ A: 前往臨時授權頁面取得臨時授權：[temporary license page](https:/
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix ECC 000-140 條碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

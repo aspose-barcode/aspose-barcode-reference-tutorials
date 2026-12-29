@@ -9,10 +9,6 @@ url: /cs/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření více čárových kódů – Přizpůsobení sady Patch Code
 
 V tomto tutoriálu **vytvoříte více čárových kódů** pomocí Aspose.BarCode for .NET, se zaměřením na rodinu Patch Code. Ať už budujete systém pro správu dokumentů nebo potřebujete označovat majetek, generování několika obrázků čárových kódů najednou šetří čas a snižuje chyby. Provedeme vás předpoklady, importem potřebných jmenných prostorů a poté ukážeme krok‑za‑krokem příklad, který vám umožní **přizpůsobit hodnoty patch čárového kódu** a **uložit soubory PNG** čárových kódů na disk.
@@ -156,10 +152,3 @@ Ano, můžete vyhledat podporu a zapojit se do diskusí na fóru Aspose.BarCode 
 **Poslední aktualizace:** 2026-03-02  
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

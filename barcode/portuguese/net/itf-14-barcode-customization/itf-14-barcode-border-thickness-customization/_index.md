@@ -76,10 +76,6 @@ url: /pt/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar código de barras de etiqueta de produto com borda ITF-14 em .NET
 
 Neste tutorial você aprenderá como **criar código de barras de etiqueta de produto** personalizando a borda de um código de barras ITF‑14 usando Aspose.BarCode para .NET. Vamos percorrer a definição do tipo de borda, ajustar sua espessura e salvar o resultado como uma imagem PNG de alta qualidade — perfeita para etiquetas de produto, etiquetas de envio ou qualquer fluxo de trabalho de gerenciamento de inventário.
@@ -210,11 +206,3 @@ Para detalhes mais aprofundados, explore a documentação oficial [Aspose.BarC
 - [Como criar código de barras ITF-14 .NET – Tutoriais abrangentes do Aspose.BarCode](/barcode/net/)
 - [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Gerar código de barras PNG com Aspose.BarCode para .NET: Barras preenchidas unidimensionais](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

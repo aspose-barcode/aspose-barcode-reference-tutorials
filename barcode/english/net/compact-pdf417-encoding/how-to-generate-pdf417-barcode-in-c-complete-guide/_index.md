@@ -34,10 +34,6 @@ title: How to generate PDF417 barcode in C# – complete guide
 url: /net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate PDF417 barcode in C# – complete guide
 
 If you need to **generate PDF417 barcode** in a .NET application, this tutorial shows you a ready‑to‑run solution. You’ll see how to configure the barcode size, column count, and compact mode, then save the result as a high‑quality PNG file.
@@ -159,17 +155,10 @@ You now know how to **generate PDF417 barcode** in C# using Aspose.BarCode, conf
 
 Next, try the **pdf417 barcode generator C#** advanced settings like error correction and color customization, or integrate the barcode into a PDF report with Aspose.PDF. Experiment with different `XDimension` values and column counts to find the optimal balance between size and scan reliability for your specific use case. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate PDF417 barcode in C# – complete guide with compact layout](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [Aspose barcode example: generate Macro PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /pl/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić obramowanie – generowanie typu obramowania kodu kreskowego ITF-14
 
 W tym tutorialu odkryjesz **jak zmienić obramowanie** kodów kreskowych ITF‑14 przy użyciu Aspose.BarCode for .NET. Niezależnie od tego, czy budujesz system pakowania‑etykietowania, czy musisz spełnić określone standardy drukowania, kontrolowanie typu obramowania jest niezbędne. Przeprowadzimy Cię przez kompletny, uruchamialny przykład, który pokazuje **generowanie kodów kreskowych przy użyciu C#**, abyś mógł generować kody ITF‑14 dokładnie tak, jak potrzebujesz.
@@ -208,11 +204,3 @@ Jeśli masz jakiekolwiek pytania lub napotkasz problemy podczas implementacji, �
 - [Dostosuj obramowanie kodu kreskowego ITF-14 przy użyciu Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Jak ustawić obramowanie dla dostosowywania kodu ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Jak utworzyć strefę ciszy kodu kreskowego ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

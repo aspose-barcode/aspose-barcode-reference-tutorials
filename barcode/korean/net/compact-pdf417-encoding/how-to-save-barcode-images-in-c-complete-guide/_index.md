@@ -55,10 +55,6 @@ title: C#에서 바코드 이미지를 저장하는 방법 – 완전 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지를 저장하는 방법 – 완전 가이드
 
 .NET 애플리케이션에서 **바코드 이미지를 저장하는 방법**이 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 보여줍니다. PDF417 바코드 생성, Code 128 에뮬레이션 적용, 그리고 결과 PNG 파일을 디스크에 쓰는 방법을 배울 수 있습니다.
@@ -228,8 +224,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [PDF417 바코드 생성 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
 - [Aspose.BarCode를 사용한 DataMatrix C40으로 PNG 저장](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [바코드 생성 – 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

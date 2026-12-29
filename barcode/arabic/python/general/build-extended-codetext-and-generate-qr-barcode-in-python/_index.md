@@ -31,10 +31,6 @@ title: إنشاء نص شفري موسع وتوليد رمز QR في بايثو�
 url: /ar/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بناء نص رمزي موسع وتوليد باركود QR في بايثون
 
 إذا كنت بحاجة إلى **إنشاء نص رمزي موسع** في بايثون، يوضح لك هذا الدليل بالضبط كيفية ذلك. ستكتشف أيضًا **كيفية إضافة بيانات ECI** و**توليد باركود QR باستخدام بايثون** باستخدام مكتبة Aspose.BarCode.
@@ -225,8 +221,3 @@ ABC123Привет
 - [كيفية توليد باركود مع ECI باستخدام Aspose.Barcode بايثون](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [كيفية توليد صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [كيفية توليد باركود باستخدام Aspose.BarCode في بايثون](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 在 Python 中顯示產品名稱與版本資訊
 url: /zh-hant/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中顯示產品名稱與版本資訊
 
 如果您需要 **顯示套件的產品名稱**，本指南將一步步教您如何做到。您亦會學會 **列印發佈日期**、**取得版本號**，以及 **顯示次要版本** 的簡潔 Python 程式寫法。
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - [使用 Python barcode 套件顯示產品名稱 – 步驟說明指南](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [如何在 Python 中列印 Aspose.Barcode 版本](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [如何在 Python 中使用 Aspose.BarCode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

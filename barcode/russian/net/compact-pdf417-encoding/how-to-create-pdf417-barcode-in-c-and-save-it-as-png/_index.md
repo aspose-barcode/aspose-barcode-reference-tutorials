@@ -35,10 +35,6 @@ title: Как создать штрих‑код PDF417 в C# и сохрани�
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF417 barcode в C# и сохранить его как PNG
 
 Если вам нужно **create PDF417 barcode** в приложении C#, этот учебник покажет вам точные шаги. Вы увидите, как библиотека barcode generator C# может преобразовать любую строку в сканируемое изображение PDF417 и как сохранить PNG‑файлы без дополнительных инструментов.
@@ -195,8 +191,3 @@ namespace Pdf417Demo
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как генерировать штрих‑код PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Как создать Quiet Zone для штрих‑кода ITF-14 с использованием Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

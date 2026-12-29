@@ -49,10 +49,6 @@ title: 如何在 ASP.NET 中使用 Aspose.BarCode 建立 GS1 條碼
 url: /zh-hant/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 ASP.NET 中使用 Aspose.BarCode 建立 GS1 條碼
 
 如果你需要在 ASP.NET 應用程式中 **建立 GS1 條碼**，本指南會向你展示完整步驟。你將會看到如何從字串產生條碼、設定視覺外觀，並將結果儲存為 PNG 圖片。
@@ -233,8 +229,3 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 - [如何使用 Aspose.BarCode 建立帶 GS1 的 Code 128 條碼](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [如何使用 Aspose.BarCode for .NET 建立 ITF-14 條碼的靜默區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何建立 ITF-14 條碼（.NET）– 完整 Aspose.BarCode 教學](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

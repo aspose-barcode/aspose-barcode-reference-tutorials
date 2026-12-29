@@ -32,10 +32,6 @@ title: 如何在 C# 中建立 PDF417 條碼圖像 – 完整指南
 url: /zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 PDF417 條碼影像 – 完整指南
 
 如果您需要在 .NET 應用程式中 **建立 PDF417 條碼影像**，您來對地方了。無論是列印登機證標籤、編碼庫存資料，或是建置行動票務系統，PDF417 都能提供高容量的二維條碼。本指南將示範如何使用 Aspose.BarCode 產生影像，並說明如何設定欄位（Columns）以讓條碼盡可能緊湊。
@@ -230,10 +226,3 @@ dotnet add package Aspose.BarCode
 - [使用 Aspose 完整指南建立 Pdf417 條碼](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [如何在 C 中使用 Aspose 產生 Pdf417 條碼影像](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [在 C 中建立 Pdf417 條碼的逐步指南](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

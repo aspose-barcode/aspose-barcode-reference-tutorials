@@ -32,10 +32,6 @@ title: Wie man Barcode‑Bilder erzeugt und sie in C# exportiert
 url: /de/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode‑Bilder generiert und sie in C# exportiert
 
 Wenn Sie **wie man Barcodes generiert** Bilder in einer .NET‑Anwendung benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte zum Erstellen von Planet‑ und RM4SCC‑Barcodes und anschließend **wie man Barcodes exportiert** Dateien als PNG‑Dateien. Sie erhalten ein sofort einsatzbereites Code‑Beispiel, eine Beschreibung jeder Einstellung und Tipps zu häufigen Fallstricken.
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
 - [GS1‑Barcode‑Bilder in C# erstellen – Wie man Barcodes in C# schnell generiert](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Wie man Barcode‑Bilder mit Aspose.BarCode in C# generiert](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

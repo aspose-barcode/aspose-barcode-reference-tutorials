@@ -54,10 +54,6 @@ url: /sv/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa codabar‑streckkod med Aspose.Barcode – generator‑ och läsar‑API
 
 I den här omfattande guiden kommer du att lära dig hur du **skapar codabar‑streckkod**‑bilder med Aspose.Barcode för .NET och Java. Oavsett om du bygger en kassa‑terminal, ett bibliotekshanteringssystem eller en logistikspårningslösning, guidar tutorialen dig genom generatorn, läsaren och de viktigaste anpassningsalternativen du behöver för att leverera pålitliga streckkodarbetsflöden.
@@ -91,9 +87,8 @@ För att generera en Codabar‑streckkod använder du klassen `BarcodeGenerator`
 > **Pro tip:** När du behöver **configure pdf417 barcode**‑parametrar (t.ex. felkorrigeringsnivå eller rader/kolumner) erbjuder samma `BarcodeGenerator`‑klass dedikerade egenskaper under `Pdf417EncodeMode`.
 
 ## Aspose.Barcode för .NET‑handledningar
-{{% alert color="primary" %}}
-Påbörja en kodningsresa för att bemästra Aspose.Barcode, den ultimata generator‑ och läsar‑API:n, med våra omfattande handledningar. Oavsett om du är en erfaren utvecklare eller precis har börjat, kommer vår guide att leda dig genom installationsprocessen, avtäcka komplexiteten i streckkodsskapande och ge dig möjlighet att enkelt anpassa dina streckkoder. Lär dig optimeringstekniker för att förbättra prestanda, så att dina applikationer körs sömlöst. Höj dina kodningskunskaper idag och lås upp hela potentialen i Aspose.Barcode, så att streckkodsgenerering och -skanning blir en konstart som behärskas på nolltid.
-{{% /alert %}}
+> [!NOTE]
+> Påbörja en kodningsresa för att bemästra Aspose.Barcode, den ultimata generator‑ och läsar‑API:n, med våra omfattande handledningar. Oavsett om du är en erfaren utvecklare eller precis har börjat, kommer vår guide att leda dig genom installationsprocessen, avtäcka komplexiteten i streckkodsskapande och ge dig möjlighet att enkelt anpassa dina streckkoder. Lär dig optimeringstekniker för att förbättra prestanda, så att dina applikationer körs sömlöst. Höj dina kodningskunskaper idag och lås upp hela potentialen i Aspose.Barcode, så att streckkodsgenerering och -skanning blir en konstart som behärskas på nolltid.
 
 Det här är länkar till några användbara resurser:
  
@@ -112,9 +107,8 @@ Det här är länkar till några användbara resurser:
 - [DotCode‑streckkodskonfiguration](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode för Java‑handledningar
-{{% alert color="primary" %}}
-Dyka ner i den dynamiska världen av Java‑kodning med omfattande handledningar och exempel för Aspose.BarCode för Java. Oavsett om du är en erfaren utvecklare som vill förbättra dina färdigheter eller en nybörjare som är ivrig att utforska streckkodsintegration, erbjuder denna serie handledningar en helhetsguide. Från de grundläggande [Streckkod Grunder](./java/barcode-basics/) till avancerade ämnen som [Avancerade Inställningar och Optimering](./java/advanced-settings-and-optimization/), är varje handledning utformad för att ge dig kunskapen som behövs för sömlös integration, anpassning och igenkänning av streckkoder i Java‑applikationer. Höj din kodningsresa och lås upp den stora potentialen i Aspose.BarCode, bemästra konsten att manipulera streckkoder med steg‑för‑steg‑vägledning och praktiska exempel.
-{{% /alert %}}
+> [!NOTE]
+> Dyka ner i den dynamiska världen av Java‑kodning med omfattande handledningar och exempel för Aspose.BarCode för Java. Oavsett om du är en erfaren utvecklare som vill förbättra dina färdigheter eller en nybörjare som är ivrig att utforska streckkodsintegration, erbjuder denna serie handledningar en helhetsguide. Från de grundläggande [Streckkod Grunder](./java/barcode-basics/) till avancerade ämnen som [Avancerade Inställningar och Optimering](./java/advanced-settings-and-optimization/), är varje handledning utformad för att ge dig kunskapen som behövs för sömlös integration, anpassning och igenkänning av streckkoder i Java‑applikationer. Höj din kodningsresa och lås upp den stora potentialen i Aspose.BarCode, bemästra konsten att manipulera streckkoder med steg‑för‑steg‑vägledning och praktiska exempel.
 
 Det här är länkar till några användbara resurser:
 
@@ -157,10 +151,3 @@ A: Att glömma att inkludera de obligatoriska start‑/stopp‑symbolerna (A, B,
 **Senast uppdaterad:** 2026-09-18  
 **Testad med:** Aspose.Barcode 24.11 for .NET & Java  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

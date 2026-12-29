@@ -33,10 +33,6 @@ title: كيفية إنشاء صورة باركود في C# باستخدام GS1 
 url: /ar/net/gs1-barcode-encoding/how-to-create-barcode-image-in-c-with-gs1-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود في C# باستخدام GS1 MicroPDF417
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في C#، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. سترى **كيفية توليد بيانات باركود** تتبع معيار GS1، وتكوين المولد، وتصدير ملف PNG عالي الجودة.
@@ -218,8 +214,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

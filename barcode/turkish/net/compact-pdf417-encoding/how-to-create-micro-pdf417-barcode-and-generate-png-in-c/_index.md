@@ -33,10 +33,6 @@ title: C#'ta mikro PDF417 barkod nasıl oluşturulur ve PNG nasıl üretilir
 url: /tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta micro pdf417 barkod oluşturma ve PNG üretme
 
 Bir biletleme sistemi, envanter etiketi veya mobil uygulama için **micro pdf417 barkod oluşturmanız** gerektiğinde, bu kılavuz **barkod PNG'si nasıl oluşturulur** konusunu C# ile adım adım gösterir. Tam çalışan bir program, her yapılandırma seçeneğinin açıklaması ve yaygın kenar durumlarını ele alma ipuçları bulacaksınız.
@@ -173,8 +169,3 @@ Her şey doğru yapılandırıldıysa şu çıktıyı görürsünüz:
 * **Aspose.BarCode ile QR kod nasıl oluşturulur** – benzer iş akışı, farklı semboloji.
 * **HTML e‑postada barkod PNG gömme** – görüntüyü base64‑kodlayıp `<img src="data:image/png;base64,…">` içine ekleyin.
 * **Barkod PDF'leri oluşturma** – PNG'yi bir PDF kütüphanesi ile birleştirin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

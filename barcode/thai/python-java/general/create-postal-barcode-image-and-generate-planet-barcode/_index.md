@@ -33,10 +33,6 @@ title: สร้างภาพบาร์โค้ดไปรษณีย์�
 url: /th/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดไปรษณีย์และสร้างบาร์โค้ด Planet
 
 สร้างภาพบาร์โค้ดไปรษณีย์ใน C# โดยใช้ไลบรารี Aspose.BarCode หากคุณต้องการสร้างบาร์โค้ด Planet หรือบาร์โค้ด RM4SCC สำหรับการใช้งานส่งจดหมาย บทแนะนำนี้ให้โซลูชันที่สมบูรณ์พร้อมใช้งาน
@@ -166,8 +162,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 คัดลอกโค้ดด้านล่างไปยังโปรเจกต์คอนโซล C# ใหม่ โค้ดจะคอมไพล์ด้วย .NET 6.0 และสร้างภาพบาร์โค้ดสี่ภาพโดยอัตโนมัติ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -175,8 +169,3 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 - [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ด้วยความสูงกำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [วิธีสร้างบาร์โค้ด RM4SCC และสร้างบาร์โค้ด Planet ใน C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือทีละขั้นตอน](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

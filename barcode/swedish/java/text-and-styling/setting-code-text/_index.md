@@ -51,10 +51,6 @@ url: /sv/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Code128-streckkod i Java – Ställ in kodtext med Aspose.BarCode
 
 I den här handledningen kommer du att lära dig hur du **skapar Code128-streckkod i Java** med hjälp av Aspose.BarCode Java‑biblioteket. Oavsett om du bygger ett lagersystem, en dokumentspårningslösning eller någon applikation som behöver streckkoder, guidar vi dig genom varje steg—från att instansiera en **Code128**-streckkod till att anpassa kodtexten och finjustera stapelbredden. I slutet har du en färdig bild som du kan bädda in var du än behöver den.
@@ -147,18 +143,11 @@ Aspose.BarCode för Java erbjuder ett omfattande funktionspaket som förenklar s
 **Testad med:** Aspose.BarCode 24.12 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa data matrix-streckkod och ställ in kodtextens placering i Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Hur man ställer in streckkodstextens färg i Java med Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Generera streckkod i Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

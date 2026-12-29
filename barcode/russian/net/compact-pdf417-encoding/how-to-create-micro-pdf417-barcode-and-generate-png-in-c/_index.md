@@ -34,10 +34,6 @@ title: Как создать микро‑PDF417 штрих‑код и сген
 url: /ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать микро pdf417 штрих‑код и сгенерировать PNG на C#
 
 Если вам нужно **создать микро pdf417 штрих‑код** для системы билетов, этикетки инвентаризации или мобильного приложения, это руководство покажет вам точно **как сгенерировать PNG штрих‑кода** с помощью C#. Вы получите полностью готовую исполняемую программу, объяснение каждой опции конфигурации и советы по работе с типичными краевыми случаями.
@@ -174,8 +170,3 @@ dotnet run
 * **Как создать QR‑коды с Aspose.BarCode** — аналогичный рабочий процесс, другая символьность.  
 * **Встраивание PNG штрих‑кода в HTML‑email** — закодируйте изображение в base64 и вставьте его в `<img src="data:image/png;base64,…">`.  
 * **Генерация PDF‑документов со штрих‑кодами** — комбинируйте PNG с библиотекой PDF, такой как
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

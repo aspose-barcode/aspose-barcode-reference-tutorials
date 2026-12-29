@@ -56,10 +56,6 @@ title: 'C# 바코드 생성기: 맞춤형 DataBar 바코드 만들기'
 url: /ko/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 바코드 생성기: 맞춤 DataBar 바코드 만들기
 
 DataBar Expanded Stacked 심볼을 생성할 수 있는 **c# barcode generator**가 필요하다면, 이 가이드는 맞춤 행과 열을 사용하여 바코드 이미지를 생성하는 방법을 정확히 보여줍니다. databar 매개변수를 구성하고, 바코드 크기를 조정하며, 결과를 PNG 파일로 저장하는 방법을 배울 수 있습니다.
@@ -242,8 +238,3 @@ class Program
 - [Aspose.BarCode for .NET을 사용하여 1차원 Databar의 바코드 높이 생성 및 조정 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode .NET API를 사용하여 1차원 Databar 2D 바코드 생성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [.NET API를 사용하여 Aspose.BarCode Databar 바코드 생성 – 행 및 열 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

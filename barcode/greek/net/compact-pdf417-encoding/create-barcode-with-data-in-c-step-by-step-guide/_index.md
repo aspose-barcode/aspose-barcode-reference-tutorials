@@ -45,10 +45,6 @@ title: Δημιουργία γραμμωτού κώδικα με δεδομέν�
 url: /el/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode με δεδομένα σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε barcode με δεδομένα** σε μια εφαρμογή .NET αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είστε μόνοι. Είτε ετικετοποιείτε αποθέματα, εκτυπώνετε εισιτήρια, είτε ενσωματώνετε πληροφορίες σε μια κινητή σάρωση, η δημιουργία barcode είναι μια χρήσιμη δεξιότητα για κάθε προγραμματιστή C#.
@@ -220,8 +216,3 @@ namespace BarcodeDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

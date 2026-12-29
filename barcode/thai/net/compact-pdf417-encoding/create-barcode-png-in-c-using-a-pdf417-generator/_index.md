@@ -59,10 +59,6 @@ title: สร้างบาร์โค้ด PNG ด้วย C# โดยใ�
 url: /th/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ barcode png ใน C# ด้วยตัวสร้าง PDF417
 
 หากคุณต้องการ **สร้างไฟล์ barcode png** จากโค้ด C# บทเรียนนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะสร้าง PDF417 barcode อย่างไรและบันทึกเป็นภาพ PNG ไม่ว่าคุณจะกำลังสร้างระบบตั๋ว, เครื่องพิมพ์ฉลากคลังสินค้า, หรือแอปสแกนบนมือถือ คุณจะได้ตัวอย่างที่พร้อมใช้งานซึ่งสร้าง barcode PNG ที่สะอาด
@@ -232,8 +228,3 @@ foreach (var val in values)
 - [วิธีสร้าง PDF417 barcode ใน C# และบันทึกเป็น PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [วิธีสร้าง PDF417 barcode ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [วิธีสร้าง micro pdf417 barcode ใน C# และบันทึกเป็น PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

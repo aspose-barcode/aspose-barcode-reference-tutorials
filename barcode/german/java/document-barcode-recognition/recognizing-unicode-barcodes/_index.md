@@ -9,10 +9,6 @@ url: /de/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen von Unicode-Barcodes in Java
 
 ## Einleitung
@@ -160,10 +156,3 @@ Herzlichen Glückwunsch! Sie haben nun **how to read barcode image** in Java mit
 **Zuletzt aktualisiert:** 2025-12-21  
 **Getestet mit:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

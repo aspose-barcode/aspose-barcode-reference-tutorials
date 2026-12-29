@@ -8,10 +8,6 @@ url: /net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/
 date: 2026-02-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # One-Dimensional Code 39 Configuration
 
 ## Introduction
@@ -122,10 +118,3 @@ By following these simple steps, you can **generate barcode** images in .NET wit
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Aspose.BarCode for .NET 中的 Codablock F 行與列
 
 在本步驟教學中，您將透過設定 Aspose.BarCode for .NET 的 Codablock F 行與列來 **create barcode image c#**。Codablock F 是一種高密度 2D 條碼，廣泛用於 **generate shipping label barcode** 應用，例如包裹追蹤、倉庫庫存及貨運文件。我們將逐一示範每個範例，說明各設定的意義，並示範如何將條碼尺寸匹配至您的標籤規格。
@@ -189,15 +185,8 @@ A: 官方文件提供更多範例與進階情境。請參閱文件 [here](https:
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何自訂條碼 - 使用 Aspose.BarCode for .NET 的 Codablock F 長寬比](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [建立 DotCode 條碼圖像 – 行與列 (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -34,10 +34,6 @@ title: Generovat obrázek čárového kódu pro planetární symboliku v Javě
 url: /cs/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu pro Planet symbologii v Javě
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** pro Planet symbologii, tento návod vás provede celým procesem. Ať už budujete poštovní automatizační systém nebo vlastní sledovací řešení, naučíte se **vytvořit Planet čárový kód** s **vlastními rozměry čárového kódu** a obrysy (prázdnými) pruhy.
@@ -192,17 +188,10 @@ Nyní víte, jak **vytvořit obrázek čárového kódu** pro Planet symbologii 
 
 Šťastné programování!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

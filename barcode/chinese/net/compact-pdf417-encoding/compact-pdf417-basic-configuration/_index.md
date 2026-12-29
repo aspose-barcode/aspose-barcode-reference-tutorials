@@ -56,10 +56,6 @@ url: /zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspise.BarCode for .NET 创建条形码 – 紧凑型 PDF417
 
 ## 简介
@@ -194,15 +190,8 @@ gen.Save($"{path}CompactPdf417Basic.png", BarCodeImageFormat.Png);
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose.BarCode for .NET 的综合教程和示例](/barcode/net/)
 - [使用 Aspose.BarCode for .NET 的 Aztec 编码文本](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [如何使用 Aspose.BarCode for .NET 为 Code 16K 创建条码安静区](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

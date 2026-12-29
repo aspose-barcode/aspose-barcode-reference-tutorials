@@ -52,10 +52,6 @@ title: C#でPDF417バーコードを読み取る方法 – 完全バーコード
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを読み取る方法 – 完全なバーコードリーダーガイド
 
 .NET アプリケーションで **PDF417 バーコードの読み取り方法** が必要な場合、このガイドではすぐに実行できるソリューションを示します。人気のバーコードライブラリを使用して **C# で画像からバーコードを読み取る** 方法と、追加ツールなしで Macro PDF417 のすべての属性を取得する方法が分かります。
@@ -243,8 +239,3 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 - [C# で PDF417 を読み取る方法 – 完全なバーコードリーダーガイド](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [C# で PDF417 をデコードする方法 – バーコードリーダー例付き](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

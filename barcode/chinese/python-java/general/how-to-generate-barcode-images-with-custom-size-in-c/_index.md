@@ -29,10 +29,6 @@ title: 如何在 C# 中生成自定义尺寸的条形码图像
 url: /zh/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成自定义尺寸的条形码图片
 
 如果您需要 **生成条形码** 用于邮政自动化、库存跟踪或活动票务，本指南将为您展示一个完整、可直接运行的 C# 解决方案。您还将学习 **如何更改条形码尺寸** 并 **导出 PNG 格式的条形码图片**，无需离开 IDE。
@@ -186,8 +182,3 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何为一维 Databar 条形码生成并调整高度 – Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

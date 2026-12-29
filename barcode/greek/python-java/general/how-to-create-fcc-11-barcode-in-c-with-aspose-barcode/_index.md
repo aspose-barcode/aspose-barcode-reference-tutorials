@@ -55,10 +55,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα FCC�
 url: /el/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε το barcode FCC 11 σε C# με Aspose.BarCode
 
 Αν χρειάζεστε **να δημιουργήσετε το barcode FCC 11** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει τον ακριβή κώδικα που απαιτείται. Θα δείτε πώς να διαμορφώσετε τις διαστάσεις του barcode, να επιλέξετε τον κατάλληλο πίνακα κωδικοποίησης και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PNG.
@@ -243,7 +239,6 @@ class Program
         fcc11
 ```
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -251,8 +246,3 @@ class Program
 - [Πώς να δημιουργήσετε barcode java – Barcode Australia Post με Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Δημιουργία One-Dimensional Databar κωδικοποίησης GS1 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Πώς να δημιουργήσετε quiet zone barcode .NET για Code 16K χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

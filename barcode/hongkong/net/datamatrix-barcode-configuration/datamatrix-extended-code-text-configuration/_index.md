@@ -69,10 +69,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/datamatrix-extended-code-text
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用 Aspose.BarCode 建立 DataMatrix 條碼文字
 
 將條碼整合到現代 .NET 應用程式已不再是小眾任務——它是庫存、物流與行動掃描解決方案的核心需求。在本指南中，您將 **學習如何使用 Aspose.BarCode** 來設定帶有擴展條碼文字的 DataMatrix 條碼、產生圖像，並以程式方式驗證。您將了解此方法為庫存條碼建立的理想選擇，以及它如何適用於 .NET Core 或 .NET 6 專案。
@@ -203,10 +199,3 @@ A5: 官方的 Aspose.BarCode 論壇是最佳的求助管道：**[Aspose.BarCode 
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟教學](/barcode/net/datamatrix-barcode-configuration/)
 - [使用 Aspose.BarCode for .NET (C#) 於 ASCII 模式產生 DataMatrix 條碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [使用 Aspose.BarCode for .NET 產生帶文字編碼的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

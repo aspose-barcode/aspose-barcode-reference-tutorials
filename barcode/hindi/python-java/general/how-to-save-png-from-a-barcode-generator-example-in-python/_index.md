@@ -35,10 +35,6 @@ title: Python में बारकोड जेनरेटर के उद�
 url: /hi/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बारकोड जेनरेटर उदाहरण से PNG कैसे सहेजें
 
 यदि आपको **how to save PNG** की आवश्यकता है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप सीखेंगे कि कैसे एक stacked Omni‑directional DataBar जेनरेट करें, उसका aspect ratio समायोजित करें, और बारकोड इमेज को PNG फ़ाइल के रूप में एक्सपोर्ट करें।
@@ -193,8 +189,3 @@ else:
 - [बारकोड इमेज को Barcode Generator C# के साथ कैसे सहेजें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [C# में कस्टम aspect ratio के साथ बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [C# में बारकोड सेट को कस्टम साइज में जेनरेट करें और इमेज सहेजें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

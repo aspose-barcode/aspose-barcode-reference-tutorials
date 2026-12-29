@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 1d 条形码 – 使用 Aspose.BarCode for .NET 的异常处理
 
 条形码是零售、物流以及众多其他行业的无声主力。当您在 .NET 应用程序中 **生成 1d 条形码** 图像时，您希望该过程可靠，尤其是在用户提供意外数据时。本教程将一步步演示如何使用 Aspose.BarCode for .NET 生成 1d 条形码图像，并优雅地处理错误——让您的应用在 Visual Studio 项目中保持稳健。
@@ -133,10 +129,3 @@ Aspose.BarCode for .NET 是一款功能强大的库，帮助 .NET 开发者在�
 **最后更新：** 2026-02-22  
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

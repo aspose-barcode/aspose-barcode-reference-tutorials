@@ -36,10 +36,6 @@ title: วิธีสร้างภาพบาร์โค้ดใน C# ด
 url: /th/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน C# ด้วย DataBar Stacked Omni‑Directional
 
 หากคุณต้องการ **วิธีสร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET นี้ บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีสร้างบาร์โค้ด DataBar Stacked Omni‑Directional ปรับอัตราส่วนภาพ และส่งออกผลลัพธ์เป็นไฟล์ PNG
@@ -206,8 +202,3 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

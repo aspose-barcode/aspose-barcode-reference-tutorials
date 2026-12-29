@@ -33,10 +33,6 @@ title: C# में PDF417 को डिकोड कैसे करें – 
 url: /hi/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 को C# में डिकोड कैसे करें – बारकोड रीडर उदाहरण
 
 यदि आपको .NET एप्लिकेशन में **PDF417 को डिकोड करने का तरीका** चाहिए, तो यह ट्यूटोरियल एक पूर्ण, तैयार‑चलाने योग्य समाधान प्रदान करता है। आप Aspose.BarCode लाइब्रेरी का उपयोग करके C# में बारकोड इमेज कैसे पढ़ें, विस्तारित PDF417 मैक्रो जानकारी प्राप्त करें, और प्रत्येक संबंधित फ़ील्ड को प्रदर्शित करें, यह देखेंगे।
@@ -251,8 +247,3 @@ MacroPdf417Terminator: False
 - [C# में PDF417 पढ़ने का तरीका – पूर्ण बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose के साथ PDF417 बारकोड बनाना – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [C# में PDF417 बारकोड पढ़ें – बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /th/java/barcode-rendering-techniques/rendering-barcode-printer/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดด้วย Java และพิมพ์บาร์โค้ดด้วย Aspose
 
 ## บทนำ
@@ -154,10 +150,3 @@ f.setVisible(true);
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบด้วย:** Aspose.BarCode 24.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

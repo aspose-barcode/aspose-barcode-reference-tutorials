@@ -75,10 +75,6 @@ url: /de/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dotcode-Barcode-Zeilen & -Spalten mit Aspose.BarCode erstellen
 
 ## Einführung
@@ -221,11 +217,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [DotCode-Barcode .NET (Auto‑Modus) mit Aspose.BarCode erstellen](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Wie man erweiterten Dotcode‑Codetext mit Aspose.BarCode für .NET erstellt](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Dotcode-Barcode .NET erstellen – Structured Append mit Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

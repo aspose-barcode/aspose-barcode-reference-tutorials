@@ -63,10 +63,6 @@ title: Как сохранять изображения штрихкодов с 
 url: /ru/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранять изображения штрих‑кодов с Barcode Generator C# – пошаговое руководство
 
 Если вам нужно **how to save barcode** файлы из .NET‑приложения, это руководство покажет точный код, который можно скопировать‑вставить. Независимо от того, создаёте ли вы систему рассылки, кассу в розничной торговле или панель управления логистикой, вы увидите, как генерировать планетарные и почтовые штрих‑коды RM4SCC и сохранять их как PNG‑файлы на диск.
@@ -265,8 +261,3 @@ All barcode images have been saved successfully.
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

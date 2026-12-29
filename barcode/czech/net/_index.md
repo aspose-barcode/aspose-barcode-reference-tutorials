@@ -52,10 +52,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód ITF-14 v .NET – Komplexní tutoriály Aspose.BarCode
 
 V tomto průvodci se dozvíte, jak **vytvořit ITF-14 čárový kód v .NET** projekty pomocí Aspose.BarCode pro .NET. Ať už budujete řešení balení, systém řízení skladu nebo jakoukoli aplikaci, která potřebuje spolehlivé 14‑ciferné GTIN‑14 čárové kódy, provedeme vás základními koncepty, možnostmi přizpůsobení a tipy na osvědčené postupy. Získáte jasnou představu o tom, proč je ITF‑14 průmyslovým standardem pro přepravní kontejnery a jak Aspose.BarCode usnadňuje implementaci.
@@ -169,15 +165,8 @@ A: Rozhodně. Nastavte `ImageResolution.DpiX` a `DpiY` na 300 nebo vyšší, aby
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Generování typu okraje ITF-14 čárového kódu](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [tutorial generátoru čárových kódů c# – Přizpůsobení poměru stran Code 16K čárového kódu s Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

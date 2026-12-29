@@ -34,10 +34,6 @@ title: Δημιουργία εικόνας barcode και αποθήκευση �
 url: /el/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode και αποθήκευση σε μορφή PNG σε C#
 
 Αν χρειάζεστε **δημιουργία εικόνας barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός δείχνει πώς να δημιουργήσετε ένα Macro PDF417 barcode και **αποθηκεύσετε την εικόνα σε μορφή PNG** χρησιμοποιώντας το Aspose.BarCode. Θα λάβετε ένα πλήρες, εκτελέσιμο παράδειγμα και εξήγηση κάθε ρύθμισης ώστε να προσαρμόσετε τον κώδικα στις δικές σας απαιτήσεις.
@@ -205,8 +201,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Πώς να δημιουργήσετε εικόνα PDF417 barcode σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Πώς να διαβάσετε barcodes από εικόνα χρησιμοποιώντας C# με Aspose.BarCode – οδηγός βήμα‑βήμα](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

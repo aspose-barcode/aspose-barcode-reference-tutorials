@@ -35,10 +35,6 @@ title: Hogyan generáljunk postai vonalkódot C#-ban egyedi méretekkel
 url: /hu/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk postai vonalkódot C#-ban egyedi méretekkel
 
 Ha C#-ban kell postai vonalkódot generálni, ez az útmutató bemutatja a teljes munkafolyamatot. Megmutatja, hogyan szabályozhatja a vonal magasságát, állíthatja a vonalkód X-dimenzióját, és választhatja ki a megfelelő vonalkód képformátumot.
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Vonalkód kép generálása – Code 93 az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

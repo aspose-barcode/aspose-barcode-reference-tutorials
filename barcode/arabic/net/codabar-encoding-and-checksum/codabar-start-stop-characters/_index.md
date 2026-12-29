@@ -57,10 +57,6 @@ url: /ar/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Codabar مع أحرف البداية/النهاية في Aspose.BarCode لـ .NET
 
 ## مقدمة
@@ -207,11 +203,3 @@ gen.Save($"{path}CodabarStartDStopD.png", BarCodeImageFormat.Png);
 - [أحرف البداية والنهاية وChecksum لـ Codabar](/barcode/net/codabar-encoding-and-checksum/)
 - [كيفية إضافة Checksum إلى باركودات Codabar باستخدام Aspose.BarCode لـ .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [دروس وأمثلة شاملة لـ Aspose.BarCode لـ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

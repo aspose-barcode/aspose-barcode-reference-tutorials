@@ -34,10 +34,6 @@ title: C# में बारकोड जेनरेटर का उपयो
 url: /hi/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर के साथ बारकोड इमेज कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **बारकोड इमेज** फ़ाइलें बनानी हैं, तो यह गाइड आपको C# में एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। बारकोड जेनरेटर का उपयोग करके आप **बारकोड पिक्सेल आकार**, **बारकोड ऊँचाई समायोजित**, और **कस्टम बारकोड डाइमेंशन** को बिना अपने IDE से बाहर निकले नियंत्रित कर सकते हैं।
@@ -217,8 +213,3 @@ class Program
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

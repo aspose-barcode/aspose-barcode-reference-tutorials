@@ -37,10 +37,6 @@ url: /vi/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch Aztec .NET với sửa lỗi
 
 Trong hướng dẫn từng bước này, bạn sẽ học cách **tạo mã vạch aztec .NET** hình ảnh bao gồm các mức sửa lỗi khác nhau bằng cách sử dụng thư viện Aspose.BarCode cho .NET. Cho dù bạn cần một mã vạch mạnh mẽ cho bao bì, vé, hoặc quét di động, việc kiểm soát mức sửa lỗi giúp bạn cân bằng dung lượng dữ liệu và khả năng chịu hư hỏng. Chúng tôi sẽ hướng dẫn từng tùy chọn cấu hình, cho bạn mã chính xác cần thiết, và giải thích lý do mỗi thiết lập quan trọng.
@@ -182,11 +178,3 @@ Nếu bạn gặp bất kỳ khó khăn nào, cộng đồng hoạt động tíc
 - [Mã hoá Văn bản Mã Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Làm chủ Chế độ Symbol Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: สร้าง PDF417 Barcode Metadata ใน C# – คู่มือ�
 url: /th/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเมตาดาต้า PDF417 barcode ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **สร้างเมตาดาต้า PDF417 barcode** ใน C# แต่ไม่แน่ใจว่าต้องปรับคุณสมบัติใดบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อสเปคต้องการอย่างเช่นไฟล์ ID, จำนวนเซกเมนต์, หรือ timestamp ที่กำหนดเอง. ข่าวดีคือ Aspose.BarCode ทำให้เรื่องนี้ง่ายเหมือนการตัดเค้ก. ในบทแนะนำนี้เราจะสร้าง `BarcodeGenerator` สำหรับ **Macro PDF417**, เติมเมตาดาต้าที่สำคัญทั้งหมด, และบันทึกผลลัพธ์เป็นภาพ PNG. เมื่อเสร็จคุณจะได้บาร์โค้ดที่เต็มคุณสมบัติพร้อมใช้ในระบบซัพพลายเชนหรือการจัดการเอกสารใด ๆ.
@@ -282,10 +278,3 @@ A: Aspose.BarCode สามารถจัดการไฟล์ขนาด�
 - [สร้าง Pdf417 Barcode ด้วย Aspose Barcode คู่มือขั้นตอนเต็ม](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [ตัวอย่าง Aspose Barcode สร้าง Macro Pdf417 ใน C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [วิธีสร้างภาพ Pdf417 Barcode ใน C ด้วย Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

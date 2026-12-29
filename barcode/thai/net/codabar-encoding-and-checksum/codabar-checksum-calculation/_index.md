@@ -39,10 +39,6 @@ url: /th/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Codabar พร้อมตรวจสอบผลรวม (Aspose.BarCode .NET)
 
 Codabar เป็นสัญลักษณ์บาร์โค้ดเชิงเส้นที่ได้รับการยอมรับอย่างกว้างขวางในอุตสาหกรรมโลจิสติกส์, ห้องสมุด, และการดูแลสุขภาพ. **การสร้างบาร์โค้ด Codabar พร้อมตรวจสอบผลรวม** ช่วยปรับปรุงความสมบูรณ์ของข้อมูลอย่างมากโดยการจับข้อผิดพลาดในการถอดข้อมูลก่อนที่มันจะก่อให้เกิดปัญหา. ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีเพิ่มผลรวมเมื่อคุณ *สร้างบาร์โค้ด Codabar* ด้วย Aspose.BarCode สำหรับ .NET, และคุณจะได้เห็นโหมดผลรวม Mod10 และ Mod16 ทำงาน.
@@ -134,8 +130,6 @@ A: สร้างอินสแตนซ์ `BarcodeGenerator` เพียง
 **ทดสอบกับ:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -170,8 +164,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [สร้างบาร์โค้ด Codabar พร้อมอักขระเริ่มต้น/สิ้นสุดใน Aspose.BarCode สำหรับ .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [บทแนะนำและตัวอย่างอย่างครบถ้วนของ Aspose.BarCode สำหรับ .NET](/barcode/net/)
 - [สร้างบาร์โค้ด DataMatrix – คู่มือระดับมืออาชีพกับ Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

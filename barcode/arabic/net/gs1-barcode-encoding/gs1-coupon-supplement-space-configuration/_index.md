@@ -80,10 +80,6 @@ url: /ar/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين مساحة ملحق القسيمة GS1
 
 في هذا البرنامج التعليمي ستقوم **بإنشاء مساحة مخصصة للباركود** لمساحة ملحق القسيمة GS1 باستخدام Aspose.BarCode for .NET. تعديل مساحة الملحق أمر أساسي عندما تحتاج إلى **زيادة قابلية قراءة الباركود** على الماسحات منخفضة الدقة أو الامتثال لهوامش يفرضها المتاجر. في نهاية هذا الدليل ستفهم لماذا تعتبر مساحة الملحق مهمة، وكيفية ضبطها برمجياً، وكيفية إنشاء صور بقيم بكسل مختلفة.
@@ -197,10 +193,3 @@ A: نعم، اطلب ترخيص تجريبي من [موقع ترخيص Aspose ا
 
 - [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode for .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

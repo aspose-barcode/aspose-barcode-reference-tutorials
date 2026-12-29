@@ -74,10 +74,6 @@ url: /net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configu
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose.BarCode to create DataMatrix code text in .NET
 
 Integrating barcodes into modern .NET applications is no longer a niche task—it’s a core requirement for inventory, logistics, and mobile scanning solutions. In this guide you’ll **learn how to use Aspose.BarCode** to configure a DataMatrix barcode with extended code text, generate the image, and verify it programmatically. You’ll see why this approach is ideal for creating barcode for inventory and how it fits into .NET Core or .NET 6 projects.
@@ -217,11 +213,3 @@ A5: The official Aspose.BarCode forum is the best place to seek help: **[Aspose.
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/net/datamatrix-barcode-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Generate Aztec Barcode with Text Encoding using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: PDF417-Barcode mit kompakten Einstellungen in C# generieren
 url: /de/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-Barcode mit kompakten Einstellungen in C# generieren
 
 Wenn Sie in einer .NET‑Anwendung **PDF417‑Barcode generieren** müssen, zeigt Ihnen dieses Handbuch, wie Sie dies mit Aspose.Barcode für .NET erledigen. Wir führen Sie durch das Erstellen des Generators, das Konfigurieren von Spalten, X‑Dimension und das Aktivieren des kompakten Modus, sodass das resultierende Symbol so klein wie möglich wird.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcode generiert – Kompakte PDF417‑Kodierung](/barcode/english/net/compact-pdf417-encoding/)
 - [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Wie man PDF417‑Barcode mit Aspose generiert – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

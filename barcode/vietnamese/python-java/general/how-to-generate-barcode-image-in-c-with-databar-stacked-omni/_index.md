@@ -36,10 +36,6 @@ title: Cách tạo hình ảnh mã vạch trong C# với DataBar Stacked Omni‑
 url: /vi/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch trong C# với DataBar Stacked Omni‑Directional
 
 Nếu bạn cần **cách tạo hình ảnh mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ thấy cách tạo mã vạch DataBar Stacked Omni‑Directional, điều chỉnh tỷ lệ khung hình và xuất kết quả dưới dạng tệp PNG.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [hướng dẫn mã vạch databar mở rộng xếp chồng – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

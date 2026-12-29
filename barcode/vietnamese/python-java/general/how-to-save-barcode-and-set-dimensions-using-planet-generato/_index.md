@@ -53,10 +53,6 @@ title: Cách lưu mã vạch và đặt kích thước bằng trình tạo Plane
 url: /vi/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch và thiết lập kích thước bằng trình tạo Planet
 
 **How to save barcode** là một nhiệm vụ phổ biến mỗi khi bạn tạo mã vạch một cách lập trình. Trong hướng dẫn này, bạn sẽ học **cách thiết lập kích thước** và **tạo hình ảnh mã vạch Planet** bằng Aspose.BarCode Python API, sau đó lưu chúng dưới dạng tệp PNG trên đĩa.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Cách tạo PNG mã vạch planet với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Cách tạo mã vạch có văn bản sử dụng định dạng Planet trong Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

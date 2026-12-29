@@ -15,10 +15,6 @@ url: /es/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar subtítulo a un código de barras en Java usando Aspose.Barcode Java
 
 ## Introducción
@@ -140,10 +136,3 @@ El foro de la comunidad Aspose.BarCode es un excelente lugar para soporte y disc
 **Última actualización:** 2026-05-04  
 **Probado con:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

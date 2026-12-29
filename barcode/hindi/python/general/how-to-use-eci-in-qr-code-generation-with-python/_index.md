@@ -35,10 +35,6 @@ title: Python के साथ QR कोड जनरेशन में ECI क
 url: /hi/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ QR कोड जनरेशन में ECI का उपयोग कैसे करें
 
 यदि आपको QR कोड बनाते समय **how to use eci** की आवश्यकता है, तो यह गाइड सटीक चरण दिखाता है। आप देखेंगे कि टेक्स्ट से QR कैसे जनरेट करें, बिल्डर को कैसे साफ़ करें, और अंत में QR इमेज कैसे सेव करें—सिर्फ कुछ पंक्तियों के Python कोड से।
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [Aspose.Barcode Python का उपयोग करके ECI के साथ बारकोड कैसे जनरेट करें](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode के साथ Python में QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Python में बारकोड कैसे जनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

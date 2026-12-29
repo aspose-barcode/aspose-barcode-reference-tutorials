@@ -32,10 +32,6 @@ title: كيفية فك تشفير PDF417 في C# باستخدام مثال قا�
 url: /ar/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فك تشفير PDF417 في C# مع مثال قارئ الباركود
 
 إذا كنت بحاجة إلى فك تشفير PDF417 في C#، يوضح لك هذا الدليل بالضبط كيفية فك تشفير PDF417 من ملف صورة. ستتعلم كيفية قراءة الباركود من الصورة، الوصول إلى حقول Macro PDF417 الموسعة، ودمج الحل في أي مشروع .NET.
@@ -230,8 +226,3 @@ Decoding complete.
 - [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [قراءة باركود من صورة – مثال قارئ باركود C#](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

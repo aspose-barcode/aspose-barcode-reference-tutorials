@@ -71,10 +71,6 @@ url: /pt/java/barcode-rendering-techniques/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar código QR java e outros códigos de barras com Aspose.BarCode
 
 Neste guia, você aprenderá como **gerar código QR java** e muitas outras imagens de códigos de barras usando Aspose.BarCode, uma biblioteca pura‑Java que suporta mais de 50 simbologias. Seja para desenhar diretamente em um canvas, salvar um arquivo PNG/JPEG, imprimir diretamente do Java ou transmitir a imagem a partir de um servlet, este tutorial cobre todas as principais técnicas de renderização e explica por que a biblioteca é a escolha ideal para projetos de inventário, bilhetagem e faturamento.
@@ -193,11 +189,3 @@ A: A biblioteca funciona com Java 8 até Java 17.
 - [Aspose Barcode Java: Criar objeto gráfico de código de barras](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)
 - [Como criar imagem de código de barras Java – Adicionar borda com Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
 - [Gerar código de barras Java – Definir resolução da imagem com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

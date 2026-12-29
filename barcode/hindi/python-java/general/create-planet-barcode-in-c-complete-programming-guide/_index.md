@@ -34,10 +34,6 @@ title: C# में प्लैनेट बारकोड बनाएं –
 url: /hi/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Planet बारकोड बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको C# में **Planet बारकोड बनाना** है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आप यह भी जानेंगे **बारकोड के आयाम कैसे सेट करें** ताकि बार्स आपकी आवश्यक सटीक चौड़ाई पर प्रदर्शित हों।
@@ -214,8 +210,3 @@ class Program
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

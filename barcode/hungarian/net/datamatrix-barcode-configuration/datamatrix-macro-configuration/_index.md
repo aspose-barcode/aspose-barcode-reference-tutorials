@@ -76,10 +76,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre DataMatrix vonalkódot makró karakterekkel .NET-ben
 
 ## Bevezetés
@@ -206,11 +202,3 @@ A: Ha kérdése van vagy támogatásra van szüksége, felkeresheti az Aspose.Ba
 - [Vonalkód létrehozása aspose .net - DataMatrix kódszöveg konfigurálása](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix Structured Append konfiguráció az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

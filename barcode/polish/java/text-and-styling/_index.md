@@ -64,10 +64,6 @@ url: /pl/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozycjonowanie tekstu kodu kreskowego Java – Dostosowywanie tekstu i stylu
 
 Witamy w naszym kompleksowym przewodniku po **position barcode text java** przy użyciu biblioteki Aspose.BarCode. Niezależnie od tego, czy tworzysz system kasowy dla detalistów, aplikację do śledzenia magazynu, czy jakiekolwiek rozwiązanie drukujące kody kreskowe, dowiesz się, jak kontrolować dokładne położenie, kolor, czcionkę i podpis tekstu czytelnego dla człowieka, który towarzyszy Twoim symbolom kodu kreskowego.
@@ -168,11 +164,3 @@ Generuj kody kreskowe bez wysiłku w Javie przy użyciu Aspose.BarCode. Postępu
 - [Utwórz kod Data Matrix i ustaw lokalizację tekstu kodu w Javie](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Jak ustawić kolor tekstu kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Jak dodać podpis do kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

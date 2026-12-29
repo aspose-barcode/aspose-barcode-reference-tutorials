@@ -48,10 +48,6 @@ title: C# と Aspose.BarCode でテキストからバーコードを作成する
 url: /ja/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode を使用してテキストからバーコードを作成する方法
 
 .NET アプリケーションで **テキストからバーコードを作成** する必要がある場合、このガイドが全工程を案内します。**PDF417 バーコードを生成** する実行可能なサンプルを確認でき、コンパクトレイアウトで **PDF417 バーコードを生成する方法** についても解説します。
@@ -191,8 +187,3 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 - [C# で PDF417 バーコードを生成する – コンパクト例](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [C# でコンパクトモードで PDF417 バーコードを作成する](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [C# で PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

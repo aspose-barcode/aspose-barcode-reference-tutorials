@@ -64,10 +64,6 @@ url: /ru/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить границу – генерация типа границы штрих‑кода ITF-14
 
 В этом руководстве вы узнаете **как изменить границу** штрих‑кода ITF‑14 с помощью Aspose.BarCode для .NET. Независимо от того, разрабатываете ли вы систему упаковки‑маркировки или должны соответствовать определённым стандартам печати, управление типом границы имеет решающее значение. Мы пройдём через полностью готовый пример, демонстрирующий **генерацию штрих‑кода с использованием C#**, чтобы вы могли создавать штрих‑коды ITF‑14 точно так, как вам нужно.
@@ -207,10 +203,3 @@ gen.Save($"{path}ITF14BorderFrameOut.png", BarCodeImageFormat.Png);
 - [Настроить границу штрих‑кода для ITF-14 с Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Как установить границу для настройки штрих‑кода ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode для .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

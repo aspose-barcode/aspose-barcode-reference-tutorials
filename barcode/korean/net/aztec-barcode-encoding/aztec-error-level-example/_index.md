@@ -37,10 +37,6 @@ url: /ko/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aztec 바코드 .net를 오류 보정과 함께 생성하는 방법
 
 이 단계별 튜토리얼에서는 Aspose.BarCode for .NET 라이브러리를 사용하여 다양한 오류 보정 수준을 포함하는 **aztec barcode .net 생성** 이미지를 만드는 방법을 배웁니다. 포장, 티켓 발행 또는 모바일 스캔을 위한 견고한 바코드가 필요하든, 오류 수준을 제어하면 데이터 용량과 손상에 대한 복원력을 균형 있게 조정할 수 있습니다. 각 구성 옵션을 살펴보고 필요한 정확한 코드를 보여드리며, 각 설정이 왜 중요한지 설명합니다.
@@ -178,10 +174,3 @@ A: 예. 각 스레드가 자체 `BarcodeGenerator` 인스턴스를 사용한다�
 - [Aspose.BarCode for .NET를 사용한 Aztec 코드 텍스트 인코딩](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET를 사용해 사용자 정의 종횡비로 Aztec 바코드 생성하는 방법](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET와 함께 Aztec Symbol Mode 마스터하기](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

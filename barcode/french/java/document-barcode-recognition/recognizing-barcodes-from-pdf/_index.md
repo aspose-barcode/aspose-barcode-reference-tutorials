@@ -14,10 +14,6 @@ url: /fr/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lire le code-barres à partir d'un PDF en Java
 
 ## Introduction
@@ -157,10 +153,3 @@ Félicitations ! Vous avez appris comment **lire un code‑barres à partir d'
 **Dernière mise à jour :** 2026-04-08  
 **Testé avec :** Aspose.BarCode pour Java 24.12, Aspose.PDF pour Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

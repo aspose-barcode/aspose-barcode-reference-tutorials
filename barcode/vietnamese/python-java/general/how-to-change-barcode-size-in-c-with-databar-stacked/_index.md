@@ -63,10 +63,6 @@ title: Cách thay đổi kích thước mã vạch trong C# với DataBar Stacke
 url: /vi/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước mã vạch trong C# với DataBar Stacked
 
 Nếu bạn cần **cách thay đổi kích thước mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn các bước chính xác bằng cách sử dụng trình tạo mã vạch DataBar Stacked Omni‑Directional. Bạn sẽ thấy cách kiểm soát kích thước X‑dimension tính bằng pixel, điều chỉnh tỷ lệ khung hình của mã vạch, và lưu kết quả dưới dạng file PNG.
@@ -206,8 +202,3 @@ Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

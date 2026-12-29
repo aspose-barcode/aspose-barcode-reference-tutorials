@@ -47,10 +47,6 @@ title: Genereer pdf417-barcode in C# met aangepaste kolommen en rijen
 url: /nl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer pdf417 barcode in C# – volledige programmeergids
 
 Als je een **pdf417 barcode genereren** moet in een .NET‑applicatie, laat deze gids je zien hoe je dat doet met een paar regels code. Je ziet een praktisch voorbeeld dat het aantal kolommen en rijen configureert, en vervolgens het resultaat opslaat als een PNG‑afbeelding. Dezelfde aanpak werkt voor elke tekst die je wilt coderen, zodat je het kunt aanpassen voor facturen, tickets of ID‑kaarten.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417 barcode te genereren in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hoe barcode op te slaan in C# – PDF417 barcodes genereren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Hoe PDF417 barcode te genereren – volledige programmeergids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

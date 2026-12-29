@@ -36,10 +36,6 @@ title: C# BarcodeGenerator ile barkod sütunlarını ve satırlarını nasıl ay
 url: /tr/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# BarcodeGenerator ile barkod sütunlarını ve satırlarını nasıl ayarlarsınız
 
 Bir C# uygulamasında barkod sütunlarını ayarlamanız gerekiyorsa, bu öğretici gerekli adımları tam olarak gösterir. DataBar Expanded Stacked barkodu için hem sütunları hem de satırları nasıl yapılandıracağınızı görecek ve sonucu bir PNG görüntüsü olarak kaydedeceksiniz.
@@ -180,17 +176,10 @@ Artık **BarcodeGenerator** sınıfını kullanarak C#’ta barkod sütunların�
 
 Sonraki adımda **barkod renklerini özelleştirme**, **insan‑okunur metin ekleme** ve **barkodları PDF belgelerine gömme** gibi konuları keşfedin. Bu uzantıların tümü, burada gösterilen aynı yapılandırma desenine dayanır ve .NET uygulamanız için tam özellikli barkod çözümleri oluşturmanıza olanak tanır.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

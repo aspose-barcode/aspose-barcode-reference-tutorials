@@ -47,10 +47,6 @@ title: C#에서 바코드를 생성하고 PDF417 바코드를 커스터마이징
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성 및 PDF417 바코드 사용자 정의 방법
 
 .NET 애플리케이션에서 **how to generate barcode**가 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. PDF417 바코드 차원을 사용자 정의하고, 열 수를 선택하며, 마지막으로 **create barcode image C#** 프로젝트에 직접 삽입할 수 있는 방법을 배웁니다.
@@ -222,8 +218,3 @@ namespace BarcodeDemo
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

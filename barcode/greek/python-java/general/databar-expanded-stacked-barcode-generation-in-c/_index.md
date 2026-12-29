@@ -36,10 +36,6 @@ title: Δημιουργία γραμμωτού κώδικα Databar Expanded Sta
 url: /el/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode Databar Expanded Stacked σε C#
 
 Αν χρειάζεστε να δημιουργήσετε ένα **Databar Expanded Stacked** barcode σε C#, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε εικόνες barcode** με προσαρμοσμένες σειρές και στήλες. Θα δείτε **πώς να ορίσετε σειρές**, πώς να ορίσετε στήλες, και **πώς να δημιουργήσετε αρχεία εικόνας barcode** χρησιμοποιώντας την κλάση Aspose.BarCode `BarcodeGenerator`.
@@ -189,8 +185,3 @@ using (var generator = new BarcodeGenerator(...))
 - [Πώς να ορίσετε στήλες για ένα barcode Databar Expanded Stacked – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Πώς να αλλάξετε το μέγεθος του barcode σε C# με DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: δημιουργία εικόνας barcode σε C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

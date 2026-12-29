@@ -28,10 +28,6 @@ title: 如何產生 PDF417 條碼 – 完整程式設計指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何產生 PDF417 條碼 – 完整程式指南
 
 有沒有想過 **如何產生 PDF417** 條碼以正確處理 Unicode 字元？你並不孤單。在許多庫存、票務或文件追蹤系統中，你需要一個遵守 **barcode UTF8 encoding** 的 Macro PDF417 條碼，否則特殊字元會變成亂碼。
@@ -195,8 +191,3 @@ dotnet run
 - [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/english/net/compact-pdf417-encoding/)
 - [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何產生 DataMatrix 條碼（ECC 200）使用 Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

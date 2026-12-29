@@ -63,10 +63,6 @@ title: Создание PNG‑штрихкода в Python – пошагов�
 url: /ru/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG штрих‑кода в Python – пошаговое руководство
 
 Если вам нужно **создавать PNG‑файлы штрих‑кода** из вашего Python‑приложения, этот учебник покажет, как это сделать. Мы пройдемся по **созданию изображения штрих‑кода** с помощью Aspose.BarCode и конкретно **создадим штрих‑код Planet** с пользовательскими размерами.
@@ -255,8 +251,3 @@ except Exception as e:
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

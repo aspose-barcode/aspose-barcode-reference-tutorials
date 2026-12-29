@@ -53,10 +53,6 @@ title: Δημιουργία πολυκατευθυντικής εικόνας ba
 url: /el/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εικόνας Ομοκατεύθυντου Barcode με Aspose – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε εικόνα ομοκατεύθυντου barcode** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε οι μόνοι. Σε πολλά έργα λογιστικής και λιανικής, η μορφή DataBar Stacked Omnidirectional είναι το μυστικό συστατικό για συμπαγή, υψηλής πυκνότητας κωδικοποίηση.
@@ -287,8 +283,3 @@ catch (ArgumentException ex)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε Barcode Aspose Java - Ρύθμιση Ποιότητας Εικόνας](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Πώς να δημιουργήσετε Εικόνα Barcode σε Java με το Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 建立 RM4SCC 條碼 C# 並設定條碼高度
 url: /zh-hant/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 RM4SCC 條碼 C# 並設定條碼高度
 
 快速使用 Aspose.BarCode 函式庫建立 RM4SCC 條碼 C#。本教學說明 **如何設定條碼高度** 以及自訂其他視覺屬性，讓條碼精確符合您的版面配置。
@@ -139,8 +135,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 將以下程式碼複製到 `Program.cs`。建置並執行專案後，三個 PNG 檔案會出現在 `GeneratedBarcodes` 資料夾中。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -148,8 +142,3 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 - [如何在 Java 中建立 Code128 條碼並設定條碼高度](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [如何在 .NET 中使用 Aspose.BarCode 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

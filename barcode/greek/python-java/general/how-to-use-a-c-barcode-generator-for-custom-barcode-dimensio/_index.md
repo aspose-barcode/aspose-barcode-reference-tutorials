@@ -37,10 +37,6 @@ title: Πώς να χρησιμοποιήσετε έναν δημιουργό γ
 url: /el/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για προσαρμοσμένες διαστάσεις barcode
 
 Αν χρειάζεστε έναν **c# barcode generator** που σας επιτρέπει να **αλλάζετε το μέγεθος του barcode** εν κινήσει, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δημιουργήσουμε ένα barcode DataBar Expanded Stacked, θα ρυθμίσουμε το πλάτος και το ύψος του ορίζοντας προσαρμοσμένες στήλες και σειρές, και θα αποθηκεύσουμε τρεις παραδείγματα εικόνων.
@@ -255,8 +251,3 @@ namespace BarcodeDemo
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Πώς να προσαρμόσετε το μέγεθος του Barcode – Αναλογία διαστάσεων Codablock F με το Aspose.BarCode για .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

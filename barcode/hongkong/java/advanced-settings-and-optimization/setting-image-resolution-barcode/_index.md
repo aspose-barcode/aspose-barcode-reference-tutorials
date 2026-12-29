@@ -49,10 +49,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/setting-image-resolution-b
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何透過設定 DPI 於 Java 中修復模糊條碼
 
 ## 介紹
@@ -198,17 +194,8 @@ A: 保持 DPI 在 200 或以上，且避免對已儲存的影像進行縮放�
 **測試環境：** Aspose.BarCode for Java 24.10  
 **作者：** Aspose  
 
-
-
 ## 相關教學
 
 - [如何在 Aspose Java 中建立條碼 – 調整影像品質](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [自訂條碼尺寸 Java – 進階設定與最佳化](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

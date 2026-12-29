@@ -66,10 +66,6 @@ title: วิธีสร้างบาร์โค้ด Databar Expanded Stac
 url: /th/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด databar expanded stacked ใน C#
 
 หากคุณต้องการสร้างบาร์โค้ด **databar expanded stacked** ใน C# คู่มือนี้จะแสดงวิธีทำ สัญลักษณ์ databar expanded stacked เหมาะสำหรับการเข้ารหัสข้อมูลจำนวนมากในรูปแบบที่กะทัดรัด และคุณสามารถสร้างภาพได้ด้วยเพียงไม่กี่บรรทัดของโค้ด คุณยังจะได้เรียนรู้วิธี **generate barcode image** ในรูปแบบต่าง ๆ และปรับแถวหรือคอลัมน์ให้เหมาะกับสภาพแวดล้อมการสแกนของคุณ
@@ -303,8 +299,3 @@ namespace DatabarExpandedStackedDemo
 - [วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked – คู่มือ C# ฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [วิธีสร้างตัวอย่างโปรแกรมสร้างบาร์โค้ดใน C# ด้วย DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [คู่มือบาร์โค้ด databar expanded stacked – วิธีสร้างและกำหนดขนาดใน C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

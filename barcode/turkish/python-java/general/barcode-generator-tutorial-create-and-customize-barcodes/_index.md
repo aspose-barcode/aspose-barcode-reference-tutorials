@@ -34,10 +34,6 @@ title: 'Barkod oluşturucu öğreticisi: barkodları oluşturun ve özelleştiri
 url: /tr/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod oluşturucu öğreticisi: barkod oluşturma ve özelleştirme
 
 Bir **barcode generator tutorial**'a ihtiyacınız varsa, bu kılavuz size metinden barkod oluşturma, görünümünü özelleştirme ve bir görüntü olarak dışa aktarma sürecinin tamamını adım adım gösterir. Bir gönderi etiketi sistemi ya da bir ürün envanteri aracı oluşturuyor olsanız da, sadece birkaç satır kodla barkod boyutlarını, renklerini ve dosya formatını nasıl özelleştireceğinizi göreceksiniz.
@@ -186,8 +182,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java'da Aspose.BarCode ile Barkod Metni Oluşturma ve Konumlandırma – Metni ve Stili Özelleştirme](/barcode/english/java/text-and-styling/)
 - [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java'da Aspose.BarCode ile Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

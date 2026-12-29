@@ -50,10 +50,6 @@ title: كيفية قراءة PDF417 في C# – مثال كامل على الب�
 url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة PDF417 في C# – مثال كامل للباركود
 
 هل تساءلت يومًا **كيف تقرأ باركود PDF417** في تطبيق C# دون أن تفقد أعصابك؟ أنت لست الوحيد. سواء كنت تبني ماسحًا لوجستيًا، أو جهاز تحقق من التذاكر، أو فقط تحتاج إلى استخراج البيانات من هوية مشفرة بـ PDF417، قد يبدو العملية غامضة في البداية.  
@@ -259,8 +255,3 @@ Decoding complete. Press any key to exit.
 - [كيفية إنشاء باركودات PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

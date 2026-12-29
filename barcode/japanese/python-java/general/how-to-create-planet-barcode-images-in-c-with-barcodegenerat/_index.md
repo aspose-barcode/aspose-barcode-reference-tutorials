@@ -31,10 +31,6 @@ title: C# と BarcodeGenerator で惑星バーコード画像を作成する方�
 url: /ja/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と BarcodeGenerator を使用してプラネットバーコード画像を作成する方法
 
 .NET アプリケーションで **planet barcode** 画像を作成する必要がある場合、このチュートリアルでは正確な手順を示します。塗りつぶしの Planet バーコードと空の Planet バーコードの両方の生成方法、バー幅の調整、結果を PNG ファイルとしてエクスポートする方法を、Aspose.BarCode for .NET ライブラリですべて学べます。
@@ -208,8 +204,3 @@ class PlanetBarcodeDemo
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

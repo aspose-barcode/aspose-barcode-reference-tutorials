@@ -37,10 +37,6 @@ title: Criar imagem de código de barras com gerador de código de barras C# –
 url: /pt/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem de código de barras com gerador de código de barras C# – guia
 
 Se você precisa **criar imagem de código de barras** rapidamente, este guia mostra como fazer isso com um gerador de código de barras C#. Você aprenderá a gerar múltiplos códigos de barras, alterar a proporção e salvar cada imagem como um arquivo PNG.
@@ -218,8 +214,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar Barcode PNG – Proporção do DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [tutorial de gerador de barcode c# – Personalizar proporções de código 16K com Aspose.BarCode para .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

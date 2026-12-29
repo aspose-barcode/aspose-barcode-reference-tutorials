@@ -36,10 +36,6 @@ url: /ar/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط جودة صورة الباركود في جافا باستخدام Aspose.BarCode
 
 ## إجابات سريعة
@@ -156,11 +152,3 @@ bb.save(dataDir + "barcode-image-quality.jpg");
 - [إنشاء باركود جافا – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [قارئ باركود عالي الأداء: معالجة صور أسرع للتعرف على الباركود في جافا باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [كيفية إنشاء باركود في جافا: إنشاء صورة باركود دقيقة](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

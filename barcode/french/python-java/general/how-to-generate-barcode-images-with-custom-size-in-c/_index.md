@@ -35,10 +35,6 @@ title: Comment générer des images de code‑barres avec une taille personnalis
 url: /fr/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer des images de code‑barres avec une taille personnalisée en C#
 
 Si vous avez besoin de **comment générer un code‑barres** pour l’automatisation postale, le suivi d’inventaire ou les billets d’événement, ce guide vous montre une solution complète, prête à l’emploi en C#. Vous apprendrez également **comment modifier la taille du code‑barres** et **exporter l’image du code‑barres** au format PNG sans quitter votre IDE.
@@ -192,8 +188,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer des codes‑barres DataMatrix avec Aspose.BarCode pour .NET – Guide étape par étape](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Comment générer et ajuster la hauteur du code‑barres pour One‑Dimensional Databar avec Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

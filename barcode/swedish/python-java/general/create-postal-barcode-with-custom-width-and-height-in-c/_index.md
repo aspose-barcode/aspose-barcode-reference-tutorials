@@ -33,10 +33,6 @@ title: Skapa poststreckkod med anpassad bredd och höjd i C#
 url: /sv/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkod med anpassad bredd och höjd i C#
 
 Om du behöver **skapa poststreckkod**-bilder i C# visar den här guiden hur du genererar Planet- och RM4SCC-streckkoder med exakta mått. Efter de två första meningarna vet du exakt vilka API‑anrop som används för att **ange bredd** och **ändra streckkodens höjd**, så att du kan producera läsbara streckkoder som matchar posttjänstens specifikationer.
@@ -200,8 +196,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa poststreckkod bild i C# – Fullständig steg‑för‑steg‑guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Skapa poststreckkod i C# – Fullt generator‑exempel](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Streckkodsgenerator‑exempel i C# – ange bredd och höjd](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

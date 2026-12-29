@@ -68,10 +68,6 @@ title: Hur man sparar streckkod i C# – komplett guide till streckkodsgenerator
 url: /sv/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkod i C# – komplett guide för streckkodsgenerator
 
 Att spara streckkodsbilder i C# är ett vanligt krav när du behöver bädda in poststreckkoder i fakturor, fraktetiketter eller lageretiketter. Denna guide går igenom ett praktiskt **c# barcode generator**‑arbetsflöde, från att skapa en Planet‑streckkod till att exportera både fyllda‑staplar och tomma‑staplar PNG‑filer.
@@ -255,8 +251,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

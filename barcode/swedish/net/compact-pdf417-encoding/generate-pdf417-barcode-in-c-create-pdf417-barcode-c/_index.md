@@ -73,10 +73,6 @@ title: Generera PDF417‑streckkod i C# – Skapa PDF417‑streckkod i C#
 url: /sv/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera PDF417‑streckkod i C# – Komplett programmeringsgenomgång
 
 Har du någonsin funderat på hur man **genererar PDF417‑streckkod** i en C#‑applikation utan att rota runt i ändlösa forumtrådar? Du är inte ensam. Oavsett om du bygger ett biljettsystem, ett säkert ID‑kort eller bara behöver ett snabbt sätt att bädda in data i ett utskrivbart format, kan behärskning av PDF417‑formatet spara dig timmar av trial‑and‑error.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Efter sparandet kan du öppna PNG‑filen i någon bildvisare. För att dubbelkolla att streckkoden kodar den avsedda datan, använd Asposes `BarCodeReader`:
 
-
-
 > **Vanlig fråga:** *Kommer inaktivering av Truncate att bryta befintliga läsare?*  
 > Vanligtvis inte. De flesta moderna läsare förstår både full‑storlek och kompakt PDF417. Om du däremot riktar dig mot äldre hårdvara, låt `Truncate` vara `false`.
 
@@ -221,8 +215,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Lägg till streckkod i PDF med Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

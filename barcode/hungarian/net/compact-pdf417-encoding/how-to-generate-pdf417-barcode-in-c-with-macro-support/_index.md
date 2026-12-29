@@ -52,10 +52,6 @@ title: Hogyan generáljunk PDF417 vonalkódot C#-ban makró támogatással
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása C#-ban makró támogatással
 
 Ha C#-ban kell PDF417 vonalkódot generálni, ez az útmutató egy komplett, azonnal futtatható megoldást mutat be. Akár logisztikai címkelrendszert építesz, akár nagy adatblokkokat kódolsz, megtudod, hogyan konfigurálhatod a PDF417 vonalkód beállításait, hogyan hozhatsz létre makró PDF417 vonalkódot, és hogyan mentheted az eredményt PNG képként.
@@ -207,8 +203,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk PDF417 vonalkódokat C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Hogyan hozzunk létre makró PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Hogyan mentsünk vonalkódot és generáljunk PDF417-et az Aspose segítségével C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

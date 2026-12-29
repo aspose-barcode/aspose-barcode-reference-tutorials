@@ -9,10 +9,6 @@ url: /tr/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create EAN-2 Barcode with Aspose.BarCode for .NET
 
 ## Introduction
@@ -106,10 +102,3 @@ C: Verify that the `SupplementSpace` is at least 2 X‑Dimension units and tha
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.BarCode for .NET 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

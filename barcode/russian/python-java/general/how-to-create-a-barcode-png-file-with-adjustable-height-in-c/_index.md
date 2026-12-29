@@ -45,10 +45,6 @@ title: Как создать PNG‑файл штрих‑кода с регул�
 url: /ru/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG‑файл штрих‑кода с регулируемой высотой в C#
 
 Если вам нужно создать **PNG‑файл штрих‑кода** в C#, это руководство покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, демонстрирующий **генерацию изображений штрих‑кода** и **регулировку высоты штрих‑кода** для разных сценариев.
@@ -212,8 +208,3 @@ class Program
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

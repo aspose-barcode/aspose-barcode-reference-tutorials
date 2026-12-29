@@ -35,10 +35,6 @@ title: Comment créer un code‑barres PDF417 et définir sa taille en C#
 url: /fr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code-barres PDF417 et définir sa taille en C#
 
 Si vous devez **créer un code-barres PDF417** en C#, ce guide vous montre comment générer le code-barres, contrôler ses dimensions et enregistrer le résultat sous forme de fichier image. Que vous construisiez un système de billetterie, une étiquette logistique ou un justificatif sécurisé, maîtriser le format PDF417 vous permet d'encoder de grandes quantités de données sous une forme visuelle compacte.
@@ -236,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Comment définir le niveau d'erreur dans le code-barres PDF417 – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Créer les métadonnées du code-barres PDF417 en C# – Guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

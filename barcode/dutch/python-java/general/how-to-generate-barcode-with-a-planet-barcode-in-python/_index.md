@@ -60,10 +60,6 @@ title: Hoe een barcode genereren met een Planet‑barcode in Python
 url: /nl/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode genereren met een Planet-barcode in Python
 
 Als je wilt weten **hoe je een barcode kunt genereren** in Python, leidt deze gids je door het volledige proces. We laten je ook zien hoe je **een planet-barcode kunt maken** met aanpasbare afmetingen en lege balken, en vervolgens het resultaat opslaat als een PNG‑afbeelding.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een planet‑barcode PNG te maken met Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hoe een barcode met tekst te maken met het Planet‑formaat in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [Hoe een planet‑barcode te maken met gevulde en lege balken](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

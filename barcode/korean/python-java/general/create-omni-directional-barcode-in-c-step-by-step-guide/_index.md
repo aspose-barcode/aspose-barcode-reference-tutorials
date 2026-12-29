@@ -56,10 +56,6 @@ title: C#에서 전방위 바코드 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 전방향 바코드 만들기 – 단계별 가이드
 
 GS1 DataBar Omni‑Directional 심볼을 준수하는 바코드를 C#으로 생성하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 이번 튜토리얼에서는 **전방향 바코드** 이미지를 처음부터 만들고, X‑Dimension을 조정하며, 바 높이를 변경하는 과정을 Aspose.BarCode 라이브러리를 사용해 단계별로 살펴보겠습니다.
@@ -223,8 +219,3 @@ namespace OmniDirectionalDemo
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

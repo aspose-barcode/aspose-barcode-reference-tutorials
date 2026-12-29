@@ -31,10 +31,6 @@ title: Cách tạo PNG mã vạch với tỷ lệ khung hình tùy chỉnh trong
 url: /vi/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PNG mã vạch với tỷ lệ khung hình tùy chỉnh trong C#
 
 Nếu bạn cần **tạo PNG mã vạch** trong C#, hướng dẫn này sẽ chỉ cho bạn **cách đặt tỷ lệ khung hình** 15 cho mã DataBar xếp chồng đa hướng. Chúng tôi sẽ đi qua từng lời gọi API, giải thích tại sao tỷ lệ khung hình lại quan trọng, và cung cấp cho bạn một ví dụ hoàn chỉnh, có thể chạy được mà bạn có thể chèn vào bất kỳ dự án .NET nào.
@@ -171,14 +167,8 @@ Tiếp theo, bạn có thể khám phá **cách đặt tỷ lệ khung hình** c
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

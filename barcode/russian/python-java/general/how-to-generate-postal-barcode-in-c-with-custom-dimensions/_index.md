@@ -36,10 +36,6 @@ title: Как сгенерировать почтовый штрих‑код в
 url: /ru/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать почтовый штрих‑код в C# с пользовательскими размерами
 
 Если вам нужно генерировать почтовый штрих‑код в C#, это руководство покажет вам полный процесс. Вы увидите, как управлять высотой полос, регулировать X‑размер штрих‑кода и выбирать подходящий формат изображения штрих‑кода.
@@ -234,8 +230,3 @@ class Program
 - [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Создать изображение штрих‑кода – Code 93 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Как генерировать штрих‑код Aztec с пользовательским соотношением сторон с использованием Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

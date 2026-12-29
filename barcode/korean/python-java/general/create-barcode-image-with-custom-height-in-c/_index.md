@@ -35,10 +35,6 @@ title: C#에서 사용자 지정 높이로 바코드 이미지 만들기
 url: /ko/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 높이로 바코드 이미지 만들기
 
 바코드 이미지를 **생성**하고 크기를 제어해야 할 때, 이 가이드는 정확한 방법을 알려줍니다. Aspose.BarCode .NET 라이브러리를 사용하면 GS1‑Databar Omni‑Directional 바코드를 생성하고, **높이 조정 방법**을 통해 레이아웃 요구 사항을 충족할 수 있습니다.
@@ -220,8 +216,3 @@ namespace BarcodeHeightDemo
 - [C#에서 바코드 높이 변경하기 – 완전 가이드](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [바코드 생성기 예제 – Planet 및 RM4SCC 바코드를 사용자 지정 높이로 만들기](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [C#에서 rm4scc 바코드 생성 및 높이 제어 방법](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách tạo hình ảnh mã vạch bưu chính với chiều cao tùy ch�
 url: /vi/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch bưu chính với chiều cao tùy chỉnh trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch bưu chính** cho nhãn gửi thư, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách tạo mã vạch Planet, điều chỉnh chiều cao thanh, và lưu kết quả dưới dạng tệp PNG — tất cả đều sử dụng thư viện Aspose.BarCode cho .NET.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo hình ảnh mã vạch bưu chính trong C# – hướng dẫn chi tiết](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Tạo hình ảnh mã vạch bưu chính – Thay đổi chiều cao mã vạch một cách dễ dàng](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar
 url: /id/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Generator Barcode dalam C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara membuat **barcode generator example** dalam C# yang memungkinkan Anda mengatur kolom, baris, dan kemudian mengekspor hasilnya sebagai gambar? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan cara cepat untuk menghasilkan barcode DataBar Expanded Stacked dengan opsi tata letak khusus. Dalam tutorial ini kami akan menyelesaikan masalah tersebut langkah demi langkah, menunjukkan **cara mengatur kolom**, **cara mengatur baris**, dan akhirnya **mengekspor file gambar barcode**—semua dengan kode yang bersih dan siap produksi.
@@ -279,8 +275,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

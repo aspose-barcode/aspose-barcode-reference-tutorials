@@ -53,10 +53,6 @@ url: /pl/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja wierszy i kolumn Codablock F w Aspose.BarCode dla .NET
 
 W tym samouczku krok po kroku **create barcode image c#** skonfigurujesz wiersze i kolumny Codablock F przy użyciu Aspose.BarCode dla .NET. Codablock F jest wysokiej gęstości kodem 2D szeroko stosowanym w aplikacjach **generate shipping label barcode**, takich jak śledzenie paczek, inwentaryzacja magazynowa i dokumentacja przewozowa. Przejdziemy przez każdy przykład, wyjaśnimy, dlaczego każde ustawienie ma znaczenie, i pokażemy, jak dopasować rozmiar kodu kreskowego do specyfikacji etykiety.
@@ -192,14 +188,8 @@ A: Oficjalna dokumentacja zawiera dodatkowe przykłady i zaawansowane scenariusz
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dostosować kod kreskowy – proporcje Codablock F przy użyciu Aspose.BarCode dla .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Kompleksowe samouczki i przykłady Aspose.BarCode dla .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

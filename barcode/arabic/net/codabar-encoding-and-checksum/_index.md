@@ -60,10 +60,6 @@ url: /ar/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود Codabar – البداية/النهاية والاختبار الرقمي
 
 إذا كنت مطور .NET يحتاج إلى **create codabar barcode image** التي يتم مسحها reliably في المكتبات، بنوك الدم، أو الخدمات اللوجستية، فأنت في المكان الصحيح. يشرح هذا الدرس لماذا رموز البداية/النهاية إلزامية، وكيف تجعل Aspose.BarCode for .NET معالجة الاختبار الرقمي سهلة، وأي إعدادات أفضل الممارسات تحافظ على توافق الباركود مع معايير الصناعة.
@@ -153,10 +149,3 @@ A: تعمل المكتبة مع .NET Framework 4.6+، .NET Core 3.1+، و 
 - [إنشاء باركود Codabar مع أحرف البداية/النهاية في Aspose.BarCode لـ .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [كيفية إضافة اختبار رقمي إلى باركودات Codabar باستخدام Aspose.BarCode لـ .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [دروس شاملة وأمثلة على Aspose.BarCode لـ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -32,10 +32,6 @@ title: Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataB
 url: /vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng barcode generator C# để tạo mã vạch DataBar
 
 Nếu bạn cần một **barcode generator C#** để tạo các mã vạch chất lượng cao, hướng dẫn này sẽ chỉ cho bạn cách **generate barcode PNG** và **create DataBar barcodes** với các hàng và cột tùy chỉnh. Dù bạn đang xây dựng hệ thống quản lý tồn kho bán lẻ hay nền tảng bán vé, các bước dưới đây cho phép bạn tạo một mã vạch DataBar Expanded Stacked trong một ví dụ duy nhất, tự chứa.
@@ -196,8 +192,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

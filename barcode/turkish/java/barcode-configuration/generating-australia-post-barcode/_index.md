@@ -66,10 +66,6 @@ url: /tr/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da barkod oluşturma – Avustralya Postası Barkodu Oluşturma
 
 ## Giriş
@@ -193,11 +189,3 @@ Artık Aspose.BarCode kullanarak **how to generate barcode java** konusunda uzma
 - [Java'da Barkod Oluşturma – Tam Konfigürasyon Kılavuzu](/barcode/java/barcode-configuration/)
 - [Java'da Aspose.BarCode ile Barkod Görüntüsü Oluşturma](/barcode/java/barcode-rendering-techniques/)
 - [Java'da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

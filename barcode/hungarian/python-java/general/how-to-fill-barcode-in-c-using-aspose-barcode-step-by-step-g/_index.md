@@ -50,10 +50,6 @@ title: Hogyan töltsünk ki vonalkódot C#-ban az Aspose.BarCode használatával
 url: /hu/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk ki vonalkódot C#-ban az Aspose.BarCode használatával
 
 Ha **hogyan töltsünk ki vonalkódot** kell egy .NET alkalmazásban, ez a bemutató a teljes folyamatot mutatja be. Létrehozhat egy postai Planet vonalkódot szilárd vonalakkal, majd ugyanabból a vonalkódból egy üres‑vonallal rendelkező változatot, mindezt egyetlen kódsor módosításával.
@@ -213,8 +209,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Hogyan hozzunk létre planet vonalkódot kitöltött és üres vonalakkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

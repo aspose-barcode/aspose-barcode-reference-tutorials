@@ -47,10 +47,6 @@ title: C# में ग्रहों का बारकोड बनाएं
 url: /hi/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में planetary barcode बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **create planetary barcode** बनाने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन सी प्रॉपर्टी बदलनी है? आप अकेले नहीं हैं; Planet symbology थोड़ा रहस्यमय लग सकता है जब तक आप इसे कार्रवाई में नहीं देखते। इस गाइड में हम **generate planet barcode** ऑब्जेक्ट्स बनाएँगे, एक **custom barcode height** सेट करेंगे, और अंत में **export barcode image** फ़ाइलें बनाएँगे जो किसी भी पोस्टल वर्कफ़्लो के साथ काम करती हैं।
@@ -231,8 +227,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#와 바코드 생성기를 사용하여 우편 바코드 만드는 방�
 url: /ko/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 바코드 생성기를 사용하여 우편 바코드 생성하기
 
 메일링 시스템을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 전체 워크플로우를 보여줍니다. 바코드를 생성하고, 바 높이를 설정하며, C# 바코드 생성기를 사용해 결과 PNG 파일을 저장하는 방법을 확인할 수 있습니다.
@@ -204,8 +200,3 @@ class Program
 - [C#에서 Aspose.BarCode를 사용하여 우편 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [맞춤 크기와 PNG 출력으로 C#에서 우편 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [우편 바코드 이미지 생성 – 바코드 높이 쉽게 변경](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

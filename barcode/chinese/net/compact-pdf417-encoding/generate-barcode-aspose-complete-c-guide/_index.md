@@ -33,10 +33,6 @@ title: 如何生成 pdf417 – 完整的 C# 指南
 url: /zh/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何生成 pdf417 – 完整 C# 指南
 
 如果您需要为 MacroPdf417 符号 **生成 pdf417**，本教程将带您完成整个过程。您将看到如何配置宏特定选项、嵌入自定义 Unicode 文本，并将条形码保存为 PNG 图像。指南结束时，您将拥有一个可直接使用的 C# 代码片段，可嵌入任何 .NET 项目，无论是控制台应用、Windows 服务，还是基于云的微服务。
@@ -279,9 +275,3 @@ A: 使用 Aspose.PDF 将生成的 PNG 或 SVG 图像插入 PDF 页面，或使�
 - [使用 Aspose Barcode C 创建宏 PDF417 条码](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [调整条码大小 C 指南：生成 PDF417 条码](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [从图像读取条码 C 完整指南：使用宏 PDF417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

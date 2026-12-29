@@ -35,10 +35,6 @@ title: كيفية تشغيل برنامج تعليمي ترخيص aspose.barcode
 url: /ar/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل برنامج تعليمي لتراخيص aspose.barcode في بايثون
 
 إذا كنت تبحث عن **دليل ترخيص aspose.barcode**، فقد وصلت إلى المكان الصحيح. يشرح هذا الدليل كيفية تحميل وتطبيق ملف ترخيص Aspose.BarCode حتى تتمكن من بدء إنشاء الباركود دون قيود التقييم.
@@ -182,8 +178,3 @@ license_stream.close()
 - [كيفية تطبيق الترخيص في Aspose.BarCode لـ Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [كيفية طباعة نسخة المكتبة في بايثون باستخدام Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

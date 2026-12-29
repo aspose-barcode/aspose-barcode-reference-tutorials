@@ -31,10 +31,6 @@ title: Hur man genererar streckkodsbilder och exporterar dem i C#
 url: /sv/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du streckkodsbilder och exporterar dem i C#
 
 Om du behöver **how to generate barcode** bilder i en .NET‑applikation, visar den här guiden de exakta stegen för att skapa Planet‑ och RM4SCC‑streckkoder och sedan **how to export barcode** filer som PNG‑filer. Du får ett färdigt kodexempel, en beskrivning av varje inställning och tips för vanliga fallgropar.
@@ -198,8 +194,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Skapa GS1‑streckkodsbilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [hur man genererar streckkodsbilder med Aspose.BarCode i C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

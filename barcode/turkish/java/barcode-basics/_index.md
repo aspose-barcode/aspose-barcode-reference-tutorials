@@ -66,10 +66,6 @@ url: /tr/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da barkod oluşturma ve PDF'ye ekleme
 
 ## Giriş
@@ -195,11 +191,3 @@ Aspose.BarCode for Java kullanarak Java uygulamalarınızı barkod tanıma ile g
 - [Java'da PDF'den barkod okuma (Aspose.BarCode kullanarak)](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Java'da Aspose.BarCode ile Barkod Oluşturma – Semboloji Belirleme](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Java'da Barkod Oluşturma: Tam Görüntünün Oluşturulması ve Boyutunun Ayarlanması](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

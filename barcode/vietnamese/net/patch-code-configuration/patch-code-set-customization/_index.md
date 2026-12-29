@@ -9,10 +9,6 @@ url: /vi/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Nhiều Mã Vạch – Tùy Chỉnh Bộ Mã Patch
 
 Trong hướng dẫn này bạn sẽ **tạo nhiều mã vạch** bằng Aspose.BarCode cho .NET, tập trung vào họ mã Patch Code. Dù bạn đang xây dựng hệ thống quản lý tài liệu hay cần gắn nhãn tài sản, việc tạo đồng thời nhiều hình ảnh mã vạch sẽ tiết kiệm thời gian và giảm lỗi. Chúng tôi sẽ hướng dẫn các yêu cầu trước, nhập các namespace cần thiết, và sau đó trình bày ví dụ từng bước cho phép bạn **tùy chỉnh giá trị mã vạch patch** và **lưu các tệp PNG** của mã vạch vào đĩa.
@@ -156,10 +152,3 @@ Có, bạn có thể tìm kiếm hỗ trợ và tham gia thảo luận trên di�
 **Cập nhật lần cuối:** 2026-03-02  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

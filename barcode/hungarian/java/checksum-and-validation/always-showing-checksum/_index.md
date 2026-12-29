@@ -35,10 +35,6 @@ url: /hu/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkód ellenőrzőösszeget Java-ban az Aspose.BarCode használatával
 
 ## Bevezetés
@@ -152,15 +148,8 @@ A: Ideiglenes licencet kaphat [itt](https://purchase.aspose.com/temporary-licens
 **Tesztelve ezzel:** Aspose.BarCode for Java latest version  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Készítsen code128 vonalkódot Java-val az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Hogyan hozzunk létre codabar vonalkód képet ellenőrzőösszeggel Java-ban](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Hogyan hozzunk létre PDF Java dokumentumot vonalkóddal az Aspose.BarCode használatával](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

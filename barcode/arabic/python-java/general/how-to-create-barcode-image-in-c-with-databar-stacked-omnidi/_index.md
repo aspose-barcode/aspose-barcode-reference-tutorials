@@ -31,10 +31,6 @@ title: كيفية إنشاء صورة باركود في C# باستخدام Data
 url: /ar/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود في C# باستخدام DataBar مكدس متعدد الاتجاهات
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية استخدام واجهة **Barcode Generator C#** API لإنتاج DataBar مكدس متعدد الاتجاهات، وهو التنسيق الذي يغطيه استعلام *how to generate databar*.
@@ -201,8 +197,3 @@ namespace BarcodeDemo
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

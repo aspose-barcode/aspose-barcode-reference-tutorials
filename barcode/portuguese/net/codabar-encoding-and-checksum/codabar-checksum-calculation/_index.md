@@ -39,10 +39,6 @@ url: /pt/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar código de barras Codabar com soma de verificação (Aspose.BarCode .NET)
 
 Codabar é uma simbologia de código de barras linear amplamente adotada, usada em logística, bibliotecas e saúde. **Gerar um código de barras Codabar com soma de verificação** melhora drasticamente a integridade dos dados ao detectar erros de transcrição antes que causem problemas. Neste tutorial você aprenderá como adicionar uma soma de verificação ao *gerar código de barras Codabar* com Aspose.BarCode para .NET, e verá os modos de soma de verificação Mod10 e Mod16 em ação.
@@ -143,8 +139,6 @@ Se você encontrar algum desafio, a comunidade Aspose.BarCode está pronta para 
 **Testado com:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,8 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Gerar código de barras Codabar com caracteres de início/fim no Aspose.BarCode para .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Tutoriais abrangentes e exemplos do Aspose.BarCode para .NET](/barcode/net/)
 - [Gerar código de barras DataMatrix – Guia profissional com Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

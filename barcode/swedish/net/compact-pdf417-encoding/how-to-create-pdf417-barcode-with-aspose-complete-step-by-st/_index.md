@@ -45,10 +45,6 @@ title: Hur man skapar PDF417-streckkod med Aspose – Komplett steg‑för‑ste
 url: /sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du PDF417-streckkod med Aspose – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man skapar PDF417**-streckkod med Aspose utan att leta igenom spridda dokument? Du är inte ensam. Många utvecklare stöter på problem när de behöver bädda in rik metadata i en Macro PDF417-symbol och slutar med att skriva trial‑and‑error‑kod som aldrig riktigt fungerar.
@@ -256,8 +252,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man skapar tyst zon för streckkod för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

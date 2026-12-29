@@ -35,10 +35,6 @@ title: How to use a barcode generator C# for Macro PDF417
 url: /net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use a barcode generator C# for Macro PDF417
 
 If you need a **barcode generator C#** that can emit a Macro PDF417 symbol with file‑level metadata, this guide provides a complete, ready‑to‑run solution. You’ll see how to configure the barcode appearance, embed macro information such as file ID and segment count, and finally save the result as a PNG image.
@@ -212,17 +208,10 @@ Running the program creates a file named **MacroPdf417.png** in the project’s 
 
 * **Cache the generator** –
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

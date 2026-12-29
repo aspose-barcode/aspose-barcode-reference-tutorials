@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode με PDF417 �
 url: /el/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode με PDF417 χρησιμοποιώντας Aspose.BarCode σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα barcode** για ετικέτα προϊόντος, εισιτήριο ή σύστημα αποθεμάτων, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δημιουργήσουμε ένα barcode PDF417, θα ρυθμίσουμε τον αριθμό των στηλών και θα ενεργοποιήσουμε την περικοπή ώστε η εικόνα να παραμείνει συμπαγής. Στο τέλος θα έχετε ένα έτοιμο αρχείο PNG που μπορείτε να ενσωματώσετε οπουδήποτε.
@@ -211,8 +207,3 @@ Barcode image saved to: C:/Barcodes/CompactPdf417.png
 
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

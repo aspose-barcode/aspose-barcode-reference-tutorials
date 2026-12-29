@@ -36,10 +36,6 @@ title: pdf417 nasıl oluşturulur – tam C# rehberi
 url: /tr/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf417 nasıl oluşturulur – tam C# rehberi
 
 MacroPdf417 sembolü için **pdf417 oluşturmanız** gerekiyorsa, bu öğretici sizi tüm süreç boyunca yönlendirecek. Makro‑özel seçenekleri nasıl yapılandıracağınızı, özel Unicode metnini nasıl gömeceğinizi ve barkodu PNG görüntüsü olarak nasıl kaydedeceğinizi göreceksiniz. Kılavuzun sonunda, herhangi bir .NET projesine (konsol uygulaması, Windows hizmeti veya bulut‑tabanlı mikro‑servis olsun) ekleyebileceğiniz, kullanıma hazır bir C# kod parçacığına sahip olacaksınız.
@@ -307,8 +303,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose Barcode C ile Macro Pdf417 Barkodu Oluşturma](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [C Rehberi ile Barkod Boyutunu Ayarlama – Pdf417 Barkodları Oluşturma](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [C ile Görüntüden Barkod Okuma – Macro Pdf417 Tam Kılavuzu](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

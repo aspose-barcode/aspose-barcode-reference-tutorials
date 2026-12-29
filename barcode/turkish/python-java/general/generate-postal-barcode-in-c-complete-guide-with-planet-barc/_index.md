@@ -52,10 +52,6 @@ title: C#'ta Posta Barkodu Oluşturma – Planet Barcode ile Tam Rehber
 url: /tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz
 
 Bir .NET projesinde **posta barkodu oluşturma** ihtiyacı duyup hangi API'yi seçeceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici, özellikle posta servisi belirli bir **Planet** sembolojisi talep ettiğinde, gönderi çözümleri geliştirirken bu engelle karşılaşıyor.  
@@ -240,17 +236,10 @@ Artık **C#** kullanarak güvenilir bir **c# barcode generator** ile **posta bar
 
 Deneyin, çubuk genişliğini ayarlayın, renklerle oynayın; .NET ortamınızda posta barkodu oluşturmayı çabucak ustalaşacaksınız. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

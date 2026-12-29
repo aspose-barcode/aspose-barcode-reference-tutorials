@@ -33,10 +33,6 @@ title: Generate PDF417 barcode and create barcode PNG in C#
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate PDF417 barcode and create barcode PNG in C#
 
 If you need to **generate PDF417 barcode** for a boarding pass, ticket, or inventory tag, this guide shows you exactly how to do it in C#. In the first few lines you’ll see a complete, runnable example that creates a PDF417 barcode and saves it as a PNG image. You’ll also learn **how to create PDF417** with a custom layout so the barcode fits the exact size you require.
@@ -228,17 +224,10 @@ The text will be rendered automatically when you save the image.
 
 You now know how to **generate PDF417 barcode** in C# and **create barcode PNG** files with a custom layout. The complete example covers initialization, layout configuration, error‑correction tuning, image resolution, and file saving. Optional sections
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Create a PDF417 barcode with custom layout in C# using Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [How to generate PDF417 barcode in C# – compact example](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

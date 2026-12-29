@@ -53,10 +53,6 @@ title: كيفية إنشاء الباركود باستخدام Aspose في C#
 url: /ar/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود باستخدام Aspose في C#
 
 إنشاء الباركود في C# سهل عندما تستخدم مكتبة Aspose.BarCode. يوضح هذا الدليل كيفية **إنشاء باركود باستخدام Aspose** خطوة بخطوة، مع تغطية تنسيق MacroPdf417، إعدادات المظهر الشائعة، وكيفية حفظ النتيجة كصورة PNG.
@@ -274,8 +270,3 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

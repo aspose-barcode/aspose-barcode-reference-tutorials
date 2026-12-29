@@ -53,10 +53,6 @@ title: C# में Aspose के साथ बारकोड कैसे ब�
 url: /hi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ C# में बारकोड कैसे जनरेट करें
 
 जब आप Aspose.BarCode लाइब्रेरी का उपयोग करते हैं तो C# में बारकोड जनरेट करना सीधा है। यह ट्यूटोरियल आपको **Aspose के साथ बारकोड बनाना** चरण‑दर‑चरण दिखाता है, जिसमें MacroPdf417 फ़ॉर्मेट, सामान्य दिखावट सेटिंग्स, और परिणाम को PNG इमेज के रूप में सहेजना शामिल है।
@@ -274,8 +270,3 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose के साथ C# में PDF417 बारकोड इमेज कैसे जनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

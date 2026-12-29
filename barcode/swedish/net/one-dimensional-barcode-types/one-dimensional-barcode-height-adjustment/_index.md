@@ -9,10 +9,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassad höjd för streckkod – Endimensionella streckkoder
 
 När du behöver **create barcode custom height** i en .NET-applikation, ger Aspose.BarCode for .NET dig full kontroll över det visuella utseendet på endimensionella streckkoder. Oavsett om du bygger lageretiketter, kassa‑kvitton eller fraktsedlar, gör möjligheten att finjustera streckkodens höjd att skanningen blir optimal och utseendet polerat. I den här steg‑för‑steg‑guiden går vi igenom allt du behöver veta för att justera höjden på en endimensionell streckkod med Aspose.BarCode for .NET.
@@ -117,10 +113,3 @@ Om du stöter på problem eller har ytterligare frågor, tveka inte att kontakta
 **Senast uppdaterad:** 2026-02-22  
 **Testat med:** Aspose.BarCode 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何在 C# 中建立條碼 – 逐步指南
 url: /zh-hant/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立條碼 – 步驟說明
 
 如果您需要在 .NET 應用程式中 **how to create barcode**，本教學將向您展示一個簡潔、可投入生產的解決方案。您將學習如何 **generate barcode C#** 程式碼、設定 **custom barcode height**，以及在不離開 IDE 的情況下動態 **change barcode height**。
@@ -175,8 +171,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [如何在 C# 中建立可調整高度的條碼影像](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [如何在 C# 中變更條碼高度 – 完整指南](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [如何在 C# 中使用條碼產生器建立 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

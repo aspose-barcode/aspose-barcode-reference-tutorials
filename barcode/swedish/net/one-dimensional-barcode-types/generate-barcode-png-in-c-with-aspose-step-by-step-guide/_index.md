@@ -59,10 +59,6 @@ title: Generera streckkod PNG i C# med Aspose – steg‑för‑steg‑guide
 url: /sv/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkod PNG i C# med Aspose – steg‑för‑steg guide
 
 Om du behöver **generera streckkod PNG** i en .NET‑applikation visar den här guiden hur du gör det med Aspose.BarCode. Du kommer att lära dig att **skapa streckkodsbild C#** kod, justera dimensioner, ange kolumner och spara resultatet som en PNG‑fil.
@@ -250,8 +246,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Barcode image PNG in C# generate barcodes, change height](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [How to create barcode PNG in C# using Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

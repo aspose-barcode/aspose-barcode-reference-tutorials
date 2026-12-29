@@ -54,10 +54,6 @@ title: Hogyan készítsünk PDF417 vonalkód képet C#‑ban – lépésről lé
 url: /hu/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet PDF417 használatával C#‑ban – lépésről‑lépésre útmutató
 
 Ha .NET alkalmazásban **vonalkód képet** kell létrehozni, ez az útmutató pontosan megmutatja, **hogyan generáljunk PDF417 vonalkódot** egy egyedi elrendezéssel, és mentjük PNG fájlként. Megtekintheted a teljes, futtatható kódot, megértheted, miért fontos minden beállítás, és megismerheted a gyakori buktatókat, hogy a vonalkód megbízhatóan működjön a termelésben.
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,8 +63,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -74,10 +74,6 @@ tags:
 title: Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# – πλήρης οδηγός
 url: /el/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να αποκωδικοποιήσετε τους κωδικούς PDF417 σε C# – πλήρης οδηγός
 
@@ -257,8 +253,3 @@ class Program
 Η μέθοδος `ReadBarCodes()` επιστρέφει ένα `BarCodeResultCollection`. Ακόμη και αν η εικόνα περιέχει μόνο ένα σύμβολο PDF417, η συλλογή λειτουργεί, πράγμα που σημαίνει ότι μπορείτε πάντα να γράψετε κώδικα που **διαβάζει πολλαπλούς κωδικούς** χωρίς επιπλέον συνθήκες. Για εικόνες που συνδυάζουν διαφορετικές συμβολές (π.χ. PDF417 + QR), ο ίδιος βρόχος θα εμφανίσει καθένα, και μπορείτε να φιλτράρετε με βάση το `result.CodeTypeName`.
 
 ### Παράδειγμα φίλτρου για
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /tr/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.BarCode ile barkod görüntüsü nasıl oluşturulur
 
 ## Giriş
@@ -157,10 +153,3 @@ C: Evet, geçici bir lisans [temporary license page](https://purchase.aspose.com
 - [Java'da Barkod Oluşturma: Aspose.BarCode ile Akışlara Kaydetme](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Barkod Java – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Java'da Barkod Görüntüsü Oluşturma – Aspose ile Kenarlık Ekleme](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

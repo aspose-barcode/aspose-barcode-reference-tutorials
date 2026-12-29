@@ -52,10 +52,6 @@ title: Générer un code‑barres C# – Créer un code‑barres DataBar
 url: /fr/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code‑barres C# – Créer un code‑barres DataBar
 
 Vous cherchez à **générer un code‑barres C#** sans vous perdre dans une infinité de documents ? Vous êtes au bon endroit. Dans ce guide, nous allons créer un **code‑barres DataBar**, ajuster ses dimensions, puis **exporter l’image du code‑barres**—le tout en quelques lignes de C#.
@@ -216,17 +212,10 @@ Chacune de ces thématiques s’appuie sur le même objet `BarcodeGenerator`, vo
 
 **En résumé** : vous savez maintenant comment **générer un code‑barres C#**, **personnaliser la taille du code‑barres**, **modifier les dimensions du code‑barres** et **exporter l’image du code‑barres** avec Aspose.BarCode. Expérimentez avec les valeurs de colonnes/rangées, changez les formats d’image, et intégrez le code dans votre système d’inventaire ou de point de vente. Bon codage !
 
-
 ## Qu’allez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

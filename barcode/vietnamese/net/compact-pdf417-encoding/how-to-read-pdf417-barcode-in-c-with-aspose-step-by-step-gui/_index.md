@@ -76,10 +76,6 @@ title: Cách đọc mã vạch PDF417 trong C# với Aspose – hướng dẫn t
 url: /vi/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch PDF417 trong C# với Aspose – hướng dẫn từng bước
 
 Nếu bạn cần **cách đọc mã vạch PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách đọc mã vạch PDF417 trong C# bằng thư viện Aspose.BarCode. Dù bạn đang xử lý tài liệu quét, ảnh chụp từ thiết bị di động, hay các hình ảnh được nhập hàng loạt, đoạn mã dưới đây sẽ giải mã mã vạch và trích xuất mọi thuộc tính Macro PDF417 mà bạn có thể cần.
@@ -302,14 +298,8 @@ A: Trường `MacroPdf417Checksum` chứa giá trị CRC‑16 thô. Bạn có th
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

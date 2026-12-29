@@ -33,10 +33,6 @@ title: Как считывать штрихкоды PDF417 в C# — полно�
 url: /ru/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать штрихкоды PDF417 в C# – полное руководство
 
 Если вам нужно **как читать PDF417** штрихкоды в приложении .NET, этот учебник предоставляет готовое решение. Вы узнаете, как считывать несколько штрихкодов с одного изображения, извлекать полный набор данных MacroPdf417 и выводить их в консоль. Подход работает с библиотекой Aspose.BarCode for .NET и требует всего несколько строк кода.
@@ -220,14 +216,8 @@ namespace Pdf417ReaderDemo
 
 ## Что изучать дальше?
 
-
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Read PDF417 Barcodes with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [How to Use Aspose for PDF417 Barcode (Chinese) in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

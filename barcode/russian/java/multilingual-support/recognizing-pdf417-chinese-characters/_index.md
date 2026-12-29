@@ -14,10 +14,6 @@ url: /ru/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание PDF417 штрихкода с китайскими символами в Java
 
 ## Введение
@@ -131,10 +127,3 @@ A: Aspose.BarCode оптимизирован для скорости, но дл�
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

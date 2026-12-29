@@ -61,10 +61,6 @@ title: 在 Python 中配置 Databar 条码布局 – 步骤指南
 url: /zh/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中配置 Databar 条形码布局 – 步骤指南
 
 如果您需要在 Python 中**配置 Databar 条形码布局**，本指南将带您完成整个过程。您将看到如何为 Databar Expanded Stacked 条形码设置列数或行数，以及如何通过一次调用条形码生成库来保存生成的图像。
@@ -244,8 +240,3 @@ print(f"Row layout saved to {row_path}")
 - [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [创建条形码图像 C# – 配置 Codablock F 行与列](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [一维 Databar 条形码高度调整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 'Barcodegenerator tutorial: maak en pas barcodes aan'
 url: /nl/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator tutorial: maak en pas barcodes aan
 
 Als je een **barcode generator tutorial** nodig hebt, leidt deze gids je door het volledige proces van het maken van een barcode vanuit tekst, het aanpassen van het uiterlijk en het exporteren ervan als afbeelding. Of je nu een verzendlabel‑systeem of een productinventarisatietool bouwt, je ziet hoe je barcode‑dimensies, kleuren en bestandsformaat kunt aanpassen in slechts een paar regels code.
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Leer hoe je barcode‑tekst genereert en positioneert in Java met Aspose.BarCode – Tekst en styling aanpassen](/barcode/english/java/text-and-styling/)
 - [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

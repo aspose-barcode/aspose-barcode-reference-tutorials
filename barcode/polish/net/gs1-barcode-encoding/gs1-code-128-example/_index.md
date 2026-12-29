@@ -85,10 +85,6 @@ url: /pl/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy Code 128 z GS1 przy użyciu Aspose.BarCode
 
 W tym samouczku dowiesz się, jak **utworzyć kod kreskowy Code 128**, który spełnia standard GS1, używając biblioteki Aspose.BarCode dla .NET. Niezależnie od tego, czy potrzebujesz kodu kreskowego do inwentaryzacji, wysyłki czy punktu sprzedaży, ten przewodnik przeprowadzi Cię przez każdy krok — od skonfigurowania środowiska programistycznego po zapisanie ostatecznego obrazu — abyś mógł zacząć generować niezawodne kody kreskowe w kilka minut.
@@ -203,10 +199,3 @@ A: Aspose oferuje modele licencjonowania wieczystego, subskrypcyjnego oraz opart
 
 - [Jak utworzyć kod kreskowy ITF-14 .NET – Kompleksowe samouczki Aspose.BarCode](/barcode/net/)
 - [Generuj jednowymiarowe kody Databar 2D przy użyciu Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

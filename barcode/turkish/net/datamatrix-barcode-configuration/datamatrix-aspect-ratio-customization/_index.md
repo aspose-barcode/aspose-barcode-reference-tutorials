@@ -60,10 +60,6 @@ url: /tr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode
 
 DataMatrix en‑boy oranı özelleştirilmiş bir **barcode PNG** oluşturmak, belirli düzen kısıtlamalarına uyan **barcode PNG** dosyaları oluşturmanız gerektiğinde yaygın bir gereksinimdir. Bu öğreticide Aspose.BarCode for .NET kullanarak **barcode PNG** dosyaları oluşturma adımlarını, en‑boy oranını neden ayarlamak isteyebileceğinizi ve çıktıyı uygulamanıza göre nasıl ince ayar yapacağınızı göstereceğiz.
@@ -173,15 +169,8 @@ Daha derin bir keşif için resmi [belgelere](https://reference.aspose.com/barco
 **Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [DataMatrix Barkod Oluştur – Aspose.BarCode ile Pro Kılavuz](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET ile ASCII'de DataMatrix Kodlamasını Ustalaştırma](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

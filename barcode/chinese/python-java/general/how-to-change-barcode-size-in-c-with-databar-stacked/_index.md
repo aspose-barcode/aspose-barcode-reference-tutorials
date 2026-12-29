@@ -61,10 +61,6 @@ title: 如何在 C# 中使用 DataBar Stacked 更改条形码大小
 url: /zh/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 DataBar Stacked 更改条形码尺寸
 
 如果您需要在 .NET 应用程序中 **如何更改条形码尺寸**，本指南将展示使用 DataBar Stacked Omni‑Directional 条形码生成器的完整步骤。您将了解如何以像素为单位控制 X 维度、调整条形码的宽高比，并将结果保存为 PNG 文件。
@@ -204,8 +200,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [如何调整条形码尺寸 – Codablock F 宽高比自定义（Aspose.BarCode for .NET）](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何为一维 Databar 条形码生成并调整高度（Aspose.BarCode for .NET）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C#에서 우편 플래닛 바코드 만드는 방법
 url: /ko/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 플래닛 바코드 생성 방법
 
 .NET 애플리케이션에서 **우편 플래닛 바코드**를 **생성**해야 할 경우, 이 가이드는 Aspose.BarCode 라이브러리를 사용해 **플래닛 바코드**를 **생성하는 방법**을 정확히 보여줍니다. X‑dimension 설정, 채워진 바와 빈 바 전환, PNG 형식으로 이미지 저장하는 방법을 확인할 수 있습니다.
@@ -246,8 +242,3 @@ Use the `GenerateBarCodeImage` method to obtain a `System.Drawing.Image` object,
 - [C#에서 빈 플래닛 바코드 생성 및 우편 바코드 생성](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [C#에서 폭을 설정하고 플래닛 바코드 생성 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C#에서 우편 바코드 생성 – 플래닛 바코드 완전 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

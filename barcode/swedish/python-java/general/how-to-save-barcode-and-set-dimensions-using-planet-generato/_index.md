@@ -53,10 +53,6 @@ title: Hur man sparar streckkod och ställer in dimensioner med Planet‑generat
 url: /sv/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du streckkod och ställer in dimensioner med Planet‑generatorn
 
 **Hur man sparar streckkod** är en vanlig uppgift när du genererar streckkoder programmässigt. I den här handledningen lär du dig **hur man ställer in dimensioner** och **skapar Planet‑streckkod**‑bilder med Aspose.BarCode Python‑API, och sedan lagrar dem som PNG‑filer på disk.
@@ -232,8 +228,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

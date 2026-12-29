@@ -57,10 +57,6 @@ url: /el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET
 
 Σε αυτό το tutorial θα μάθετε πώς να **δημιουργήσετε γραμμωτό κώδικα Aztec** εικόνες και να ρυθμίσετε ακριβώς την αναλογία διαστάσεων τους ώστε να ταιριάζουν με τις απαιτήσεις σχεδίασης της .NET εφαρμογής σας. Είτε χρειάζεστε έναν τέλεια τετράγωνο κώδικα για ένδειξη είτε μια πιο ευρεία διάταξη για κινητό εισιτήριο, το Aspose.BarCode για .NET κάνει τη διαδικασία απλή, αξιόπιστη και γρήγορη.
@@ -205,15 +201,8 @@ gen.Save($"{path}AztecAspectRatio0.5.png", BarCodeImageFormat.Png);
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κωδικοποίηση Κειμένου Aztec Code με Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με διόρθωση σφαλμάτων σε .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Κατακτώντας τη Λειτουργία Συμβόλου Aztec με Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -33,10 +33,6 @@ title: Как установить штрих‑код — полное руко
 url: /ru/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать штрих‑код – полное руководство на C#
 
 Если вы ищете **как задать параметры штрих‑кода** в проекте .NET, это руководство покажет точные шаги, которые вам нужны. Вы узнаете, **как генерировать изображения штрих‑кода**, создать штрих‑код Databar и управлять высотой полосы пиксель‑за‑пикселем — все с чистым, готовым к продакшну кодом на C#.
@@ -228,8 +224,3 @@ Aspose.Barcode предоставляет класс `PdfGenerator`. После 
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

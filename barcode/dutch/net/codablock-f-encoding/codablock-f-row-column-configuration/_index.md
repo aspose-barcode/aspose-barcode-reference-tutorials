@@ -52,10 +52,6 @@ url: /nl/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer Codablock F rijen en kolommen in Aspose.BarCode voor .NET
 
 In deze stapsgewijze tutorial zult u **create barcode image c#** configureren van Codablock F rijen en kolommen met Aspose.BarCode voor .NET. Codablock F is een high‑density 2D barcode die veel wordt gebruikt voor **generate shipping label barcode** toepassingen zoals pakkettracking, magazijninventaris en vrachtdocumentatie. We lopen elk voorbeeld door, leggen uit waarom elke instelling belangrijk is, en laten zien hoe u de barcodegrootte kunt afstemmen op uw labelspecificaties.
@@ -196,14 +192,8 @@ A: De officiële documentatie biedt extra voorbeelden en geavanceerde scenario's
 **Getest met:** Aspose.BarCode 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe barcode aanpassen - Codablock F beeldverhouding met Aspose.BarCode voor .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode barcode afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Uitgebreide tutorials en voorbeelden van Aspose.BarCode voor .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

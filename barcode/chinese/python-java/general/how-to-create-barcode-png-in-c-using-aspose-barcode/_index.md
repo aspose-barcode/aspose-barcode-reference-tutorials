@@ -43,10 +43,6 @@ title: 如何使用 Aspose.Barcode 在 C# 中创建条形码 PNG
 url: /zh/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Barcode 在 C# 中创建条形码 PNG
 
 如果您需要从 C# 代码 **创建条形码 PNG** 文件，本指南将准确展示如何操作。无论您是在构建邮件标签系统还是销售点应用程序，您都将学习一个完整的 **条形码生成器示例**，它可以生成 Planet 条形码，允许您 **自定义条形码大小**，并将结果保存为 PNG 图像。
@@ -228,8 +224,3 @@ dotnet run
 - [如何在 C# 中创建条形码 PNG – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [如何在 C# 中使用自定义宽高比创建条形码 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [如何使用 C# 条形码生成器创建 Planet 条形码](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

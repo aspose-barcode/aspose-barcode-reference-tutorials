@@ -76,10 +76,6 @@ url: /vi/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất mã vạch tới servlet trong Java
 
 ## Giới thiệu
@@ -239,11 +235,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách **tạo servlet mã
 - [Cách tạo mã vạch Java và in mã vạch với Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [Kỹ thuật kết xuất mã vạch](/barcode/java/barcode-rendering-techniques/)
 - [Tạo mã vạch Code128 và đặt văn bản mã với Aspose.BarCode cho Java](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

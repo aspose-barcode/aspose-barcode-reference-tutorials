@@ -34,10 +34,6 @@ title: Comment créer un code‑barres postal RM4SCC en Python – guide étape 
 url: /fr/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code‑barres postal avec RM4SCC en Python – guide étape par étape
 
 Si vous devez **créer un code‑barres postal** pour un système d’envoi, ce guide vous montre exactement comment générer un code‑barres RM4SCC en Python. Vous verrez comment configurer la dimension X, définir une hauteur de barre personnalisée et enregistrer le résultat sous forme d’image PNG — le tout avec un script autonome.
@@ -198,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

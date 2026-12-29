@@ -55,10 +55,6 @@ title: Jak wygenerować kod kreskowy w Pythonie, ustawić kolumny i wiersze
 url: /pl/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy w Pythonie, ustawiać kolumny i wiersze
 
 Jeśli potrzebujesz **jak generować kod kreskowy** w aplikacji Python, ten przewodnik pokaże Ci pełny przepływ pracy. Zobaczysz, jak ustawiać kolumny, jak ustawiać wiersze oraz jak wyeksportować wynik jako plik PNG przy użyciu popularnej biblioteki do generowania kodów kreskowych.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować obrazy kodów kreskowych w Pythonie przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

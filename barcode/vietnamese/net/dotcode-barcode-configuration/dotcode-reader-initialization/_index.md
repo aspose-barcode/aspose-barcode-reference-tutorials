@@ -64,10 +64,6 @@ url: /vi/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo DotCode với Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -188,10 +184,3 @@ A5: Có, bạn có thể tải phiên bản dùng thử miễn phí tại [trang
 - [Cách tạo mã vạch DotCode – Hướng dẫn cấu hình](/barcode/net/dotcode-barcode-configuration/)
 - [Tạo mã vạch DotCode .NET (Chế độ tự động) với Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Cách đọc mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

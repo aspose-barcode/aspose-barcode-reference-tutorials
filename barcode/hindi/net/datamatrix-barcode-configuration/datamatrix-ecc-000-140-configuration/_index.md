@@ -52,10 +52,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटामैट्रिक्स बारकोड अस्पोज़ कैसे बनाएं Aspose.BarCode के साथ
 
 आधुनिक सप्लाई‑चेन सॉफ़्टवेयर में, आपको अक्सर **create datamatrix barcode aspose** जल्दी और भरोसेमंद तरीके से बनाने की आवश्यकता होती है। यह ट्यूटोरियल आपको Aspose.BarCode for .NET के साथ DataMatrix ECC 000‑140 सिम्बल जेनरेट करने की प्रक्रिया दिखाता है, एक लाइब्रेरी जो एन्कोडिंग, एरर करेक्शन, और इमेज रेंडरिंग का काम संभालती है। गाइड के अंत तक आपके पास एक तैयार‑उपयोग C# स्निपेट होगा जिसे किसी भी .NET इन्वेंटरी‑मैनेजमेंट प्रोजेक्ट में डाला जा सकता है।
@@ -170,11 +166,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, "Åsp
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET के साथ ASCII में DataMatrix एन्कोडिंग में महारत हासिल करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak ustawić licencję Aspose w Pythonie – przykład ładowania licencj
 url: /pl/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić licencję Aspose w Python – przykład ładowania licencji przy użyciu io
 
 Jeśli potrzebujesz **jak ustawić licencję Aspose** dla biblioteki Aspose.BarCode w Pythonie, ten samouczek dostarczy Ci gotowego rozwiązania. Zobaczysz, jak ustawić licencję Aspose i **załadować licencję przy użyciu io**, gdy plik licencyjny jest osadzony, pobrany lub w inny sposób dostarczony jako strumień.
@@ -213,8 +209,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

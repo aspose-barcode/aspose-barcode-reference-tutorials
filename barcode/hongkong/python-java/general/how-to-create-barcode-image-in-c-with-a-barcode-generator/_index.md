@@ -32,10 +32,6 @@ title: 如何使用條碼產生器在 C# 中建立條碼圖像
 url: /zh-hant/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用條碼產生器建立條碼圖像
 
 如果您需要以程式方式 **建立條碼圖像** 檔案，本指南將向您展示一個完整、可直接執行的 C# 解決方案。透過使用條碼產生器，您可以控制 **條碼像素大小**、**調整條碼高度**，以及在不離開 IDE 的情況下定義 **自訂條碼尺寸**。
@@ -204,8 +200,3 @@ class Program
 - [如何在 C# 中建立可調整高度的條碼圖像](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [如何在 C# 中產生自訂尺寸的條碼集合並儲存圖像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [使用條碼產生器範例在 C# 中建立條碼圖像](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

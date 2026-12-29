@@ -9,10 +9,6 @@ url: /ja/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一次元 Code 128 設定 – チェックサム付きバーコード
 
 .NET 開発者で、**チェックサム付きバーコード** を生成する強力なツールを探しているなら、Aspose.BarCode for .NET が最適なソリューションです。このガイドでは一次元 Code 128 バーコードの作成方法を説明し、チェックサムが重要な理由を解説し、同じアプローチが **barcode generation .NET Core** プロジェクトや **inventory barcode .NET** シナリオにどのように適合するかを示します。倉庫管理システムやシンプルなラベルプリンターを構築する場合でも、アプリケーションに信頼性が高く、標準準拠のバーコードを簡単に追加できることがわかります。
@@ -140,10 +136,3 @@ A: Aspose.BarCode for .NET フォーラム [here](https://forum.aspose.com/c/bar
 **最終更新日:** 2026-02-25  
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

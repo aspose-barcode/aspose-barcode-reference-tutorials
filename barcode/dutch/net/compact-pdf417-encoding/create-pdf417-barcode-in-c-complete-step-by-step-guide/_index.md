@@ -51,10 +51,6 @@ title: PDF417‑barcode maken in C# – Complete stapsgewijze handleiding
 url: /nl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-barcode maken in C# – Complete stapsgewijze gids
 
 Heb je ooit **pdf417 barcode maken** nodig gehad maar wist je niet welke bibliotheek of instellingen je moet kiezen? Je bent niet alleen—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst met GS1‑Micro‑PDF417 spelen. Het goede nieuws is dat je met een paar regels C# een perfect opgemaakte barcode kunt genereren, het uiterlijk kunt aanpassen en de afbeelding direct naar schijf kunt wegschrijven.
@@ -201,8 +197,3 @@ Probeer het, pas de instellingen aan, en je hebt een robuuste barcode‑engine k
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

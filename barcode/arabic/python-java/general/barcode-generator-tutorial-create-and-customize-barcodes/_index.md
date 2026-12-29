@@ -34,10 +34,6 @@ title: 'دليل مولد الباركود: إنشاء وتخصيص البارك
 url: /ar/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل إنشاء وتخصيص الباركود
 
 إذا كنت تحتاج إلى **دليل إنشاء باركود**، فإن هذا الشرح يرافقك خطوة بخطوة في عملية إنشاء باركود من نص، تخصيص مظهره، وتصديره كصورة. سواءً كنت تبني نظام ملصقات شحن أو أداة جرد منتجات، ستتعرف على كيفية تخصيص أبعاد الباركود، ألوانه، وصيغة الملف في بضع أسطر من الشيفرة.
@@ -188,8 +184,3 @@ class Program
 - [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/english/java/text-and-styling/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

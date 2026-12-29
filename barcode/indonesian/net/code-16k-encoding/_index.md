@@ -36,10 +36,6 @@ url: /id/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyesuaikan Barcode – Pengkodean Code 16K dengan .NET
 
 ## Pendahuluan
@@ -113,14 +109,8 @@ A: Gunakan metode `Validate` Aspose.BarCode atau verifier barcode pihak ketiga m
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [tutorial generator barcode c# – Sesuaikan Aspect Ratio Barcode Code 16K dengan Aspose.BarCode untuk .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Cara membuat quiet zone barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

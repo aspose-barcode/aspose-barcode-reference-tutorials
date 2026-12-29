@@ -34,10 +34,6 @@ title: 'Barkod oluşturucu öğretici: C#''ta geçersiz kodları yakala'
 url: /tr/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod oluşturucu öğreticisi – C#'ta geçersiz kodları yakalama
 
 Eğer sadece bir **barcode generator tutorial** oluşturmakla kalmayıp aynı zamanda uygulamanızı hatalı girdiden koruyan bir **barcode generator tutorial** arıyorsanız, doğru yerdesiniz. Bu rehber, kütüphaneyi kurmaktan, doğrulamayı yapılandırmaya, görüntüyü oluşturmaya ve kod metni geçersiz olduğunda istisna yakalamaya kadar tam süreci adım adım anlatıyor.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.BarCode kullanarak Ekstra Boşluk Özelleştirmeli Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Aspose.BarCode for .NET kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

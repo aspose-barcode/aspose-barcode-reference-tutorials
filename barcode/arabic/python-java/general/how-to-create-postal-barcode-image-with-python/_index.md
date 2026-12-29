@@ -51,10 +51,6 @@ title: كيفية إنشاء صورة باركود بريدي باستخدام �
 url: /ar/python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود بريدي باستخدام Python
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بريدي** لنظام المراسلات، فإن هذا الدليل يشرح لك العملية بالكامل. سترى كيفية **إنشاء باركود بالبيانات**، وضبط المعلمات البصرية، وأخيرًا حفظ ملف PNG عالي الجودة.
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء باركود بريدي في Python باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [كيفية إنشاء باركود planet PNG باستخدام Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية إنشاء صورة باركود في Python باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: C# में Aspose.BarCode का उपयोग करके इमे
 url: /hi/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode का उपयोग करके इमेज से बारकोड पढ़ने का तरीका
 
 यदि आपको .NET एप्लिकेशन में **how to read barcode from image** की आवश्यकता है, तो यह गाइड Aspose.BarCode के साथ सटीक चरण दिखाता है। चाहे आप स्कैन किए गए दस्तावेज़, रसीदें, या इन्वेंट्री टैग प्रोसेस कर रहे हों, आप देखेंगे कि बारकोड कैसे पढ़ें, Macro PDF417 मेटाडाटा कैसे प्राप्त करें, और सामान्य किनारी मामलों को कैसे संभालें।
@@ -299,8 +295,3 @@ dotnet run
 - [इमेज से बारकोड पढ़ें C# – मैक्रो PDF417 के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [C# में Aspose.BarCode का उपयोग करके मैक्रो PDF417 बारकोड कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [PDF417 बारकोड C# में कैसे पढ़ें – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

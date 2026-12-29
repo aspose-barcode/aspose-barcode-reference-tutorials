@@ -35,10 +35,6 @@ title: Come leggere il codice a barre da un'immagine C# con Aspose.BarCode
 url: /it/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere un codice a barre da un'immagine C# con Aspose.BarCode
 
 Se hai bisogno di **leggere un codice a barre da un'immagine C#**, questo tutorial ti mostra una soluzione pronta all'uso. Imparerai come caricare un file PNG, invocare l'Aspose.BarCode `BarCodeReader` e estrarre i metadati Macro PDF417 su cui si basano molti sistemi di spedizione e inventario.
@@ -216,8 +212,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come leggere un codice a barre macro PDF417 in C# con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [Come decodificare codici a barre PDF417 in C# e leggere l'immagine del codice a barre C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Genera un'immagine di codice a barre PDF417 con Aspose.BarCode in C# – guida passo‑passo](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

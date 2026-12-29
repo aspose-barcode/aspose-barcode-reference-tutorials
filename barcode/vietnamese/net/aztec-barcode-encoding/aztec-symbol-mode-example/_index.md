@@ -38,10 +38,6 @@ url: /vi/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ Chế độ Symbol Aztec với Aspose.BarCode cho .NET
 
 Nếu bạn đang muốn **create aztec barcode .net** nhanh chóng và đáng tin cậy, Aspose.BarCode cho .NET cung cấp cho bạn một API đầy đủ tính năng hoạt động trên .NET Framework, .NET Core và .NET 5/6+. Trong hướng dẫn này, chúng tôi sẽ khám phá bốn Chế độ Symbol Aztec — Auto, FullRange, Compact và Rune — cho bạn thấy cách chuyển đổi giữa chúng và lưu kết quả dưới dạng hình ảnh. Khi kết thúc, bạn sẽ có thể nhúng mã vạch Aztec vào bất kỳ ứng dụng .NET nào chỉ với vài dòng code.
@@ -167,15 +163,8 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, đừn
 **Kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Mã hoá Văn bản Aztec với Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Mã hoá Byte Aztec bằng barcode generator .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Cách tạo mã vạch Aztec với sửa lỗi trong .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

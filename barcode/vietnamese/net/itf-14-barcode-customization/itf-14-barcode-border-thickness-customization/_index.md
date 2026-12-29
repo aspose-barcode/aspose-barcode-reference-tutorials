@@ -74,10 +74,6 @@ url: /vi/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch nhãn sản phẩm với viền ITF-14 trong .NET
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo mã vạch nhãn sản phẩm** bằng cách tùy chỉnh viền của mã vạch ITF‑14 sử dụng Aspose.BarCode cho .NET. Chúng tôi sẽ hướng dẫn cách đặt loại viền, điều chỉnh độ dày của nó, và lưu kết quả dưới dạng ảnh PNG chất lượng cao — hoàn hảo cho nhãn sản phẩm, thẻ vận chuyển, hoặc bất kỳ quy trình quản lý tồn kho nào.
@@ -208,10 +204,3 @@ Bây giờ bạn đã có một hướng dẫn đầy đủ, từng bước đ�
 - [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode Tutorials](/barcode/net/)
 - [Cách tạo vùng yên tĩnh cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Tạo mã vạch PNG với Aspose.BarCode cho .NET: Các thanh một chiều đã được điền](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

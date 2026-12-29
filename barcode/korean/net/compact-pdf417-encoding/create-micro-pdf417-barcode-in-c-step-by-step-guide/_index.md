@@ -58,10 +58,6 @@ title: C#에서 마이크로 PDF417 바코드 만들기 – 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드
 
 C#에서 **마이크로 PDF417 바코드**를 **생성**해야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. 바코드 생성기 초기화, **X‑dimension** 설정, 열 개수 선택, PNG 파일로 저장하는 과정을 단계별로 안내합니다.
@@ -237,8 +233,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: RM4SCC vonalkód létrehozása C#‑ban – lépésről lépésre útmuta
 url: /hu/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RM4SCC vonalkód C# – lépésről‑lépésre útmutató
 
 Ha gyorsan **create RM4SCC barcode C#** kell, ez az útmutató egy teljes, futtatható példát mutat. Emellett egy **barcode generator example C#** is látható, amely bemutatja, **hogyan generáljunk Planet barcode** ugyanabban a projektben.
@@ -215,8 +211,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Barcode generator C# – Planet vonalkód és RM4SCC példa létrehozása](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [RM4SCC vonalkód létrehozása C#-ban és a vonalkód magasság beállítása](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [Planet vonalkód létrehozása C#-ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

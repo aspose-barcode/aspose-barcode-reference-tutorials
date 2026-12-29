@@ -43,10 +43,6 @@ url: /id/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Membuat gambar barcode dengan simbol start/stop
 
 ## Pendahuluan
@@ -200,11 +196,3 @@ Anda kini telah mempelajari cara **create barcode image java** dan secara tepat 
 - [Validasi Checksum dan Buat Barcode Codabar di Java dengan Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

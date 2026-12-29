@@ -13,10 +13,6 @@ url: /ko/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.BarCode를 사용하여 바코드 이미지 색상 지정 방법
 
 ## 소개
@@ -160,10 +156,3 @@ bb.save(dataDir + "colorizeBarcode.png");
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.BarCode 24.11 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

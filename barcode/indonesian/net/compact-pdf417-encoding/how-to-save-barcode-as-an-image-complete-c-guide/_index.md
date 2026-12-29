@@ -36,10 +36,6 @@ title: Cara menyimpan barcode sebagai gambar – panduan lengkap C#
 url: /id/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan barcode – panduan lengkap C#
 
 Jika Anda perlu **cara menyimpan barcode** dalam aplikasi .NET, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan menghasilkan barcode MicroPDF417, menyesuaikan dimensinya, memilih jumlah kolom, dan akhirnya menulis gambar ke disk sebagai file PNG. Pada akhir panduan Anda akan memahami mengapa setiap pengaturan penting dan bagaimana menghasilkan gambar barcode siap produksi hanya dengan beberapa baris C#.
@@ -217,7 +213,6 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 
 ---
 
-
 **Terakhir Diperbarui:** 2026-10-09  
 **Diuji Dengan:** Aspose.BarCode 24.10 untuk .NET  
 **Penulis:** Aspose
@@ -227,11 +222,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Buat Barcode PNG di C Panduan Langkah demi Langkah](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Cara Menghasilkan Gambar Barcode di C Panduan Micropdf417](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Sesuaikan Ukuran Barcode C Panduan Untuk Menghasilkan Barcode Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

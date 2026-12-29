@@ -30,10 +30,6 @@ title: สร้างภาพบาร์โค้ดไปรษณีย์ 
 url: /th/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดไปรษณีย์ – ปรับความสูงของบาร์โค้ดได้ง่าย
 
 เคยต้อง **สร้างภาพบาร์โค้ดไปรษณีย์** แต่ไม่แน่ใจว่าจะควบคุมความสูงของบาร์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องทำงานกับบาร์โค้ด Planet หรือ RM4SCC ข่าวดีคือคุณสามารถปรับความสูงได้ด้วยการเปลี่ยนแปลงคุณสมบัติบางอย่างเท่านั้น—ไม่ต้องค้นหาในเอกสารที่ซับซ้อน
@@ -216,8 +212,3 @@ class Program
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

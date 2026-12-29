@@ -36,10 +36,6 @@ title: Utwórz kod kreskowy planety w C# – Przewodnik krok po kroku
 url: /pl/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy Planet w C# – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć kod kreskowy Planet**, ale nie wiedziałeś, od czego zacząć? W tym samouczku zobaczysz dokładnie **jak wygenerować kod kreskowy Planet** przy użyciu biblioteki Aspose.Barcode, zarówno z domyślną, jak i niestandardową wysokością.
@@ -212,8 +208,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować kod kreskowy Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak wygenerować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

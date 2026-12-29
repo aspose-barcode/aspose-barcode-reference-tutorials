@@ -67,10 +67,6 @@ url: /zh/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 创建 Java 补丁条码
 
 ## 介绍
@@ -224,10 +220,3 @@ public static void generateWholePage() throws IOException {
 - [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 维度](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [生成 Java 条码 – 使用 Aspose.BarCode 设置图像分辨率](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 创建 code128 条码图像](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

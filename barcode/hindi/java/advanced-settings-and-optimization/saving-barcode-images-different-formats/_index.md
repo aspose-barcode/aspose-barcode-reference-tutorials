@@ -78,10 +78,6 @@ url: /hi/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ कोड128 बारकोड जावा कैसे बनाएं
 
 ## परिचय
@@ -224,10 +220,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [कोड128 बारकोड जावा कैसे बनाएं और बार की ऊँचाई सेट करें](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Aspose जावा में बारकोड कैसे बनाएं - इमेज क्वालिटी समायोजित करें](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Aspose.BarCode के साथ जावा में बारकोड इमेज को कलराइज़ कैसे करें](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /ru/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить размытый штрих‑код, установив DPI в Java
 
 ## Введение
@@ -206,10 +202,3 @@ bb.save(dataDir + "barcode-image-resolution.jpg");
 - [Как создать штрих‑код Aspose Java — настройка качества изображения](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Как создать изображения штрих‑кода code128 в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Пользовательский размер штрих‑кода Java — расширенные настройки и оптимизация](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

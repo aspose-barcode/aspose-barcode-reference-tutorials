@@ -14,10 +14,6 @@ url: /hu/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk keretet a vonalkód képekhez Java-ban
 
 ## Bevezetés
@@ -84,10 +80,3 @@ Tanulja meg, hogyan forgassa a vonalkód képeket Java-ban könnyedén az Aspose
 **Legutóbb frissítve:** 2026-04-12  
 **Tesztelve ezzel:** Aspose.BarCode for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

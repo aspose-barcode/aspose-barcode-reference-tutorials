@@ -77,10 +77,6 @@ title: Jak odczytać kod kreskowy PDF417 w C# z użyciem Aspose – przewodnik k
 url: /pl/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać kod kreskowy PDF417 w C# przy użyciu Aspose – przewodnik krok po kroku
 
 Jeśli potrzebujesz **jak odczytać kod kreskowy PDF417** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie, jak odczytać kod PDF417 w C# przy użyciu biblioteki Aspose.BarCode. Niezależnie od tego, czy przetwarzasz zeskanowane dokumenty, zdjęcia mobilne czy obrazy importowane partiami, poniższy kod dekoduje kod kreskowy i wyodrębnia wszystkie właściwości Macro PDF417, które mogą być potrzebne.
@@ -301,17 +297,10 @@ A: Pole `MacroPdf417Checksum` zawiera surową wartość CRC‑16. Możesz ponown
 * **Combine multiple segments** – after reading all segments, order them by `MacroPdf417SegmentID` and concatenate `CodeText` to reconstruct the original payload.  
 * **Performance tuning** – for high‑throughput scenarios, reuse a single `BarCodeReader` instance across many images and
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

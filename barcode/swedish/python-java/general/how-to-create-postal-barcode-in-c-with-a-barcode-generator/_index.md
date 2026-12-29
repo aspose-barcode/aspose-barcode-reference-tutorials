@@ -33,10 +33,6 @@ title: Hur man skapar poststreckkod i C# med en streckkodsgenerator
 url: /sv/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar poststreckkod i C# med en streckkodsgenerator
 
 Om du behöver **skapa poststreckkod** för ett postningssystem visar den här guiden hela arbetsflödet. Du får se hur du genererar streckkoden, ställer in stapelhöjden och sparar de resulterande PNG‑filerna med en C#‑streckkodsgenerator.
@@ -204,8 +200,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

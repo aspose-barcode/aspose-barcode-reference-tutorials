@@ -35,10 +35,6 @@ title: كيفية إنشاء باركود PDF417 في C# باستخدام إعد
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 في C# باستخدام إعدادات Macro‑PDF417
 
 إذا كنت بحاجة إلى **كيفية إنشاء باركود PDF417** لتدفق عمل المستندات، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية تكوين معلمات Macro‑PDF417، ضبط أبعاد الباركود، وتصدير النتيجة كصورة PNG — كل ذلك في برنامج C# واحد قابل للتنفيذ.
@@ -206,8 +202,3 @@ namespace Pdf417MacroDemo
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

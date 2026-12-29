@@ -32,10 +32,6 @@ title: إنشاء صورة شريط بيانات وشيفرة شريطية مت�
 url: /ar/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Omni-directional Databar وصورة الباركود في Python
 
 إذا كنت بحاجة إلى **create omni directional databar** في مشروع Python، يوضح لك هذا الدليل كيفية القيام بذلك وأيضًا كيفية **create barcode image python** باستخدام مكتبة Aspose.BarCode. ستحصل على برنامج جاهز للتنفيذ ينتج ملفين PNG بأبعاد نسبية مختلفة.
@@ -210,8 +206,3 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 - [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [كيفية إنشاء صورة باركود وعرضها في Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

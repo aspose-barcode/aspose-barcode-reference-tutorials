@@ -33,10 +33,6 @@ title: How to create PDF417 barcode in C# with compact mode
 url: /net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode in C# with compact mode
 
 If you need to **create PDF417 barcode** in a .NET application, this guide shows you exactly how to do it. You’ll see how to **enable compact mode**, set the number of columns, and save the result as a PNG image using the BarcodeGenerator C# library.
@@ -182,17 +178,10 @@ You can verify the barcode with any PDF417 scanner app (many free Android/iOS ap
 
 You now know how to **create PDF417 barcode** in C# while **enabling compact mode**, controlling **how to set columns**, and using the **barcode generator C#** API to **generate a barcode** that meets real‑world size constraints. Apply these steps to any .NET project that needs compact, high‑density barcodes, and extend the pattern to other barcode formats as required. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

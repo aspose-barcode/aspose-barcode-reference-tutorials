@@ -37,10 +37,6 @@ title: Πώς να χρησιμοποιήσετε έναν δημιουργό ba
 url: /el/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για δημιουργία DataBar Omni‑directional barcode
 
 Αν χρειάζεστε έναν **barcode generator C#** που μπορεί να παράγει εικόνες PNG υψηλής ποιότητας, αυτός ο οδηγός καλύπτει τις ανάγκες σας. Θα μάθετε πώς να δημιουργείτε αρχεία PNG barcode, να δημιουργείτε ένα DataBar Omni‑directional barcode και να ρυθμίζετε το ύψος του barcode χωρίς να αφήσετε το IDE σας.
@@ -199,8 +195,3 @@ foreach (var gtin in gtins)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

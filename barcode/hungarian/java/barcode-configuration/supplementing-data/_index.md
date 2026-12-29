@@ -70,10 +70,6 @@ url: /hu/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk kiegészítőt a vonalkód generálásakor Java-ban
 
 ## Bevezetés
@@ -224,11 +220,3 @@ Licencet vásárolhat a **[Aspose purchase page](https://purchase.aspose.com/buy
 - [Hogyan generáljunk vonalkódot Java – Teljes konfigurációs útmutató](/barcode/java/barcode-configuration/)
 - [Ellenőrzőösszeg érvényesítés alkalmazása Java – Aspose.BarCode útmutató](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Hogyan adjunk feliratot a vonalkódhoz Java-ban az Aspose.Barcode Java használatával](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

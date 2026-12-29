@@ -75,10 +75,6 @@ url: /zh/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DotCode（字节）在 .NET 中生成 Aspose 条形码
 
 ## 简介
@@ -212,12 +208,6 @@ A: 在控制器操作中实例化生成器，将图像生成到 `MemoryStream`�
 **测试环境：** Aspose.BarCode 24.10 for .NET  
 **作者：** Aspose  
 
-
-
-
-
-
-
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 ```
@@ -227,11 +217,3 @@ gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);
 - [使用 Aspose.BarCode 创建 DotCode 条形码 .NET（自动模式）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [使用 Aspose.BarCode for .NET 在字节模式下生成 DataMatrix 条形码](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

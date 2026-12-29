@@ -15,10 +15,6 @@ url: /hi/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Barcode Java का उपयोग करके बारकोड में कैप्शन कैसे जोड़ें
 
 ## परिचय
@@ -140,10 +136,3 @@ Aspose.BarCode कम्युनिटी फ़ोरम समर्थन �
 **अंतिम अपडेट:** 2026-05-04  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

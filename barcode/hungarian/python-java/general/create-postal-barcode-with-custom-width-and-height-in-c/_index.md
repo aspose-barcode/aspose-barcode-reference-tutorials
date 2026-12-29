@@ -34,10 +34,6 @@ title: Postai vonalkód létrehozása egyedi szélességgel és magassággal C#�
 url: /hu/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód létrehozása egyedi szélességgel és magassággal C#‑ban
 
 Ha **postai vonalkód** képeket kell létrehozni C#‑ban, ez az útmutató megmutatja, hogyan generálhat Planet és RM4SCC vonalkódokat pontos méretekkel. Az első két mondat végére már tudni fogja, hogy melyik API‑hívással **állíthatja be a szélességet** és **módosíthatja a vonalkód magasságát**, így olyan beolvasható vonalkódokat készíthet, amelyek megfelelnek a postai szolgáltatások előírásainak.
@@ -201,8 +197,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen
 - [Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Vonalkód generátor példa C#‑ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

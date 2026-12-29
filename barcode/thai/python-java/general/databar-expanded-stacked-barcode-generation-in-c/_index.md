@@ -34,10 +34,6 @@ title: การสร้างบาร์โค้ด Databar Expanded Stacked
 url: /th/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างบาร์โค้ด Databar Expanded Stacked ใน C#
 
 หากคุณต้องการสร้างบาร์โค้ด **Databar Expanded Stacked** ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน **วิธีสร้างบาร์โค้ด** ด้วยภาพที่กำหนดแถวและคอลัมน์เอง คุณจะได้เห็น **วิธีตั้งค่าแถว**, วิธีตั้งค่าคอลัมน์, และ **วิธีสร้างไฟล์ภาพบาร์โค้ด** โดยใช้คลาส Aspose.BarCode `BarcodeGenerator`
@@ -189,8 +185,3 @@ using (var generator = new BarcodeGenerator(...))
 - [วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked – คู่มือ C# ฉบับเต็ม](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [วิธีเปลี่ยนขนาดบาร์โค้ดใน C# ด้วย DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: สร้างภาพบาร์โค้ดใน C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

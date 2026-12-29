@@ -35,10 +35,6 @@ title: Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu
 url: /cs/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu
 
 Pokud potřebujete **how to save PNG** z příkladu generátoru čárových kódů, tento návod vám přesně ukáže, jak na to. Naučíte se generovat vrstvený Omni‑directional DataBar, upravit jeho poměr stran a exportovat obrázek čárového kódu jako soubor PNG.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Jak vytvořit PNG čárového kódu s vlastním poměrem stran v C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Jak vygenerovat sadu čárových kódů s vlastním rozměrem a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

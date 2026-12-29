@@ -52,10 +52,6 @@ url: /vi/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra tổng và xác thực
 
 Trong các ứng dụng Java hiện đại, **tạo mã vạch codabar** đồng thời đảm bảo checksum hợp lệ là điều cần thiết cho tính toàn vẹn dữ liệu và việc quét đáng tin cậy. Hướng dẫn này, được hỗ trợ bởi Aspose.BarCode cho Java, chỉ cho bạn cách tạo một mã vạch Codabar, hiển thị checksum của nó và xác thực kết quả để phần mềm của bạn luôn mạnh mẽ, an toàn và sẵn sàng cho môi trường sản xuất.
@@ -136,27 +132,14 @@ A: Bất kỳ IDE nào hỗ trợ Java 8 hoặc mới hơn—IntelliJ IDEA, 
 **Kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 [How to create Codabar barcode image with checksum in Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
 [How to create barcode with checksum in Java](/barcode/java/checksum-and-validation/always-showing-checksum/)  
 [Generate Barcode Java – Comprehensive Aspose.BarCode Tutorials](/barcode/java/)
 
-
-
-
-
 ```java
 BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#");
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

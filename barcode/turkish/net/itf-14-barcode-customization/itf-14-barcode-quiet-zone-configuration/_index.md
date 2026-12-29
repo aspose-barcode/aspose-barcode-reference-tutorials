@@ -10,10 +10,6 @@ url: /tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barkod Sessiz Bölge Yapılandırması
 
 ## Giriş
@@ -141,10 +137,3 @@ Yukarıdaki adımları izleyerek, Aspose.BarCode for .NET kullanarak bir ITF‑1
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /ar/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء فحص المجموع الاختباري للباركود في Java باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -150,15 +146,8 @@ CODE_BLOCK_PLACEHOLDER_5_END
 **تم الاختبار مع:** Aspose.BarCode for Java أحدث إصدار  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء باركود code128 في Java باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [كيفية إنشاء صورة باركود codabar مع فحص المجموع الاختباري في Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [كيفية إنشاء مستند PDF في Java مع باركود باستخدام Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

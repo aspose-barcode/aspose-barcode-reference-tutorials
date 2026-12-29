@@ -52,10 +52,6 @@ url: /th/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความสามารถในการอ่านบาร์โค้ดด้วยขนาดที่กำหนดเองใน Java
 
 ## บทนำ
@@ -248,10 +244,3 @@ A: แน่นอน. ใช้ `BarCodeImageFormat.Png` และตั้ง�
 - [ตั้งค่าความละเอียดภาพบาร์โค้ด](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [ตั้งค่าหน่วยขนาดภาพบาร์โค้ด](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [กำหนดขนาดที่กำหนดเองสำหรับบาร์โค้ด](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

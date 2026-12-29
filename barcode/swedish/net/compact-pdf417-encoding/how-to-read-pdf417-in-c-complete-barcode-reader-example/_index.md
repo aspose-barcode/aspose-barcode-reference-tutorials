@@ -55,10 +55,6 @@ title: Hur man läser PDF417 i C# – Komplett exempel på streckkodsläsare
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser PDF417 i C# – Komplett Barcode Reader‑exempel
 
 Har du någonsin undrat **hur man läser PDF417** i ett .NET‑projekt utan att leta igenom ändlösa dokument? Du är inte ensam. Oavsett om du skannar körkort, boardingkort eller anpassade lageretiketter, är det ett verkligt behov att extrahera den datan på ett pålitligt sätt.  
@@ -274,8 +270,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

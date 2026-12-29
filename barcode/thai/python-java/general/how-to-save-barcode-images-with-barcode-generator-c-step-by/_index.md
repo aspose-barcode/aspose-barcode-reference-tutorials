@@ -61,10 +61,6 @@ title: วิธีบันทึกรูปภาพบาร์โค้ด�
 url: /th/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **how to save barcode** ไฟล์จากแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงโค้ดที่คุณสามารถคัดลอก‑วางได้อย่างแม่นยำ ไม่ว่าคุณจะกำลังสร้างระบบส่งจดหมาย, ระบบชำระเงินในร้านค้า, หรือแดชบอร์ดโลจิสติกส์ คุณจะได้เห็นวิธีสร้างบาร์โค้ดแบบ planetary และ RM4SCC สำหรับไปรษณีย์และบันทึกเป็นไฟล์ PNG บนดิสก์
@@ -263,8 +259,3 @@ All barcode images have been saved successfully.
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างและปรับความสูงของบาร์โค้ด One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

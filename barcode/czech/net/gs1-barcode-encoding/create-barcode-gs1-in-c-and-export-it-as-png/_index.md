@@ -37,10 +37,6 @@ title: Vytvořte GS1 čárový kód v C# a exportujte jej jako PNG
 url: /cs/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte čárový kód GS1 v C# a exportujte jej jako PNG
 
 Pokud potřebujete **vytvořit čárový kód GS1** v .NET aplikaci, tento návod vám přesně ukáže, jak na to. Uvidíte stručné řešení, které generuje PNG obrázek čárového kódu a exportuje obrázek čárového kódu na disk, vše pomocí třídy Aspose.BarCode `BarcodeGenerator`.
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte obrázky GS1 čárových kódů v C# – Jak rychle generovat čárový kód v C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Vytvořte PNG čárového kódu v C# – krok za krokem průvodce](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Vytvořte obrázek čárového kódu v C# – kompletní programovací průvodce](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

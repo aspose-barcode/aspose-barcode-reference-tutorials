@@ -51,10 +51,6 @@ url: /th/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าแถวและคอลัมน์ของ Codablock F ใน Aspose.BarCode สำหรับ .NET
 
 ในบทแนะนำแบบทีละขั้นตอนนี้ คุณจะ **สร้างภาพบาร์โค้ด c#** โดยกำหนดค่าแถวและคอลัมน์ของ Codablock F ด้วย Aspose.BarCode สำหรับ .NET. Codablock F เป็นบาร์โค้ด 2D ความหนาแน่นสูงที่ใช้กันอย่างแพร่หลายสำหรับการ **สร้างบาร์โค้ดป้ายจัดส่ง** เช่น การติดตามพัสดุ, การจัดการสินค้าคงคลังในคลัง, และเอกสารขนส่ง. เราจะเดินผ่านแต่ละตัวอย่าง, อธิบายว่าการตั้งค่าแต่ละอย่างสำคัญอย่างไร, และแสดงวิธีการปรับขนาดบาร์โค้ดให้ตรงกับสเปคของป้ายของคุณ.
@@ -192,14 +188,8 @@ A: เอกสารอย่างเป็นทางการมีตั�
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีปรับแต่งบาร์โค้ด - อัตราส่วนภาพ Codablock F ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [บทแนะนำและตัวอย่างอย่างครบถ้วนของ Aspose.BarCode สำหรับ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

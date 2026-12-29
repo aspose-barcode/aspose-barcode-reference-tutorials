@@ -62,10 +62,6 @@ title: باركود مع أحرف خاصة – الدليل الكامل لإن�
 url: /ar/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الباركود مع الأحرف الخاصة – دليل كامل لإنشاء PDF417 باستخدام Aspose
 
 هل تساءلت يوماً كيف تنشئ **باركود مع أحرف خاصة** يتضمن لهجات، رموز، أو حتى علامات حقوق النشر؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما تحتوي بياناتهم على أحرف مثل “Å”، “é”، أو “©”، ونادرًا ما تُظهر الأمثلة القياسية كيفية التعامل معها. في هذا الدرس سنستعرض مثالًا عمليًا لا يحل هذه المشكلة فحسب، بل يوضح **كيفية إنشاء باركود PDF417** باستخدام مكتبة Aspose.BarCode.
@@ -245,8 +241,3 @@ namespace BarcodeSpecialCharsDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: كيفية قراءة باركود PDF417 c# – دليل خطوة بخط
 url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة باركود PDF417 c# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيفية قراءة PDF417** من صورة باستخدام C#؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحتاجون إلى استخراج حقول Macro‑PDF417 الموسعة من مستند ممسوح ضوئيًا. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **قراءة باركود PDF417 c#**، فك تشفير عدة باركودات في نفس الصورة، والحصول على كل خاصية مخفية تقدمها المواصفة.
@@ -333,8 +329,3 @@ namespace Pdf417ReaderDemo
 - [كيفية إنشاء صورة باركود Pdf417 في C باستخدام Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)  
 - [إنشاء باركود Pdf417 باستخدام Aspose Barcode دليل خطوة بخطوة](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)  
 - [قراءة عدة باركودات C دليل كامل مع Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

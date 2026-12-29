@@ -34,10 +34,6 @@ title: Generátor čárových kódů C# – vytvořit obrázek čárového kódu
 url: /cs/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generátor čárových kódů C# – generování obrázku čárového kódu
 
 Pokud potřebujete generátor čárových kódů C#, který dokáže vytvořit obrázek čárového kódu pro DataBar Expanded Stacked, tento průvodce vás provede celým procesem. Naučíte se, jak nastavit sloupce a řádky, uložit výsledek jako PNG a přizpůsobit kód pro další symbologie.
@@ -209,17 +205,10 @@ Tyto rozšíření vám umožní postavit plnohodnotné řešení čárových k�
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

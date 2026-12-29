@@ -39,10 +39,6 @@ title: Comment ajuster la hauteur des barres du code‑barres dans le générate
 url: /fr/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajuster la hauteur des barres du code‑barres dans le générateur DataBar Omni‑Directional
 
 Si vous devez **ajuster la hauteur des barres du code‑barres** pour un code‑barres DataBar Omni‑Directional, ce guide vous montre exactement comment faire. Vous verrez un exemple complet et exécutable en Python qui change la hauteur des barres de 30 px à 60 px tout en conservant la X‑dimension et le format d’image.
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la largeur et ajuster la hauteur d’un code‑barres GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Créer un databar omni‑directionnel et une image de code‑barres en Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – changer la hauteur du code‑barres](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Регулировка размера штрихкода – руково
 url: /ru/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регулировка размера штрихкода – Полный учебник C# по генерации PDF417 штрихкодов
 
 Когда‑нибудь пытались **регулировать размер штрихкода** и получали размытые или нечитаемые изображения? Вы не одиноки. Во многих проектах — будь то система билетирования, принтер этикеток для склада или мобильное приложение — правильные размеры PDF417 штрихкода могут решить, будет ли пользовательский опыт успешным.
@@ -221,8 +217,3 @@ namespace BarcodeDemo
 - [Как создать штрихкод – компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как сгенерировать Aztec‑штрихкод с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как сгенерировать штрихкод – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

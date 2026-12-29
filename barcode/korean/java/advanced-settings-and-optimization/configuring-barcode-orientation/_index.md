@@ -54,10 +54,6 @@ title: Java에서 Aspose.BarCode를 사용하여 바코드 방향을 감지하�
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.BarCode를 사용한 바코드 방향 감지 방법
 
 ## 소개
@@ -191,10 +187,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [이미지에서 바코드 읽기 – Aspose.BarCode를 사용한 Java 바코드 영역 추출 마스터](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java 바코드 읽기: 빠른 이미지 처리를 위한 고성능 바코드 리더](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Aspose.BarCode를 사용한 Java에서 1D 바코드 읽는 방법](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

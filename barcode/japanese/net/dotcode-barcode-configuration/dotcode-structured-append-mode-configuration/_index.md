@@ -77,10 +77,6 @@ url: /ja/net/dotcode-barcode-configuration/dotcode-structured-append-mode-config
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した dotcode バーコード .NET の作成 – 構造化追加
 
 ## 概要
@@ -246,11 +242,3 @@ gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode を使用した DotCode バーコード .NET（自動モード）の作成](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET を使用した DotCode エンコーディングモード（バイト）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-bytes/)
 - [Aspose.BarCode for .NET を使用した dotcode 拡張コードテキストの作成方法](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

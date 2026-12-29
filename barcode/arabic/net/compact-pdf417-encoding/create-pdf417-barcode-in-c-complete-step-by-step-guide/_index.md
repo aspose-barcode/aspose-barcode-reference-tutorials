@@ -50,10 +50,6 @@ title: إنشاء رمز شريطي PDF417 في C# – دليل خطوة بخط�
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود PDF417 في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **إنشاء باركود pdf417** لكن لم تكن متأكدًا من المكتبة أو الإعدادات التي يجب اختيارها؟ لست وحدك—العديد من المطورين يواجهون هذا التحدي عندما يبدأون بالعمل مع GS1‑Micro‑PDF417. الخبر السار هو أنه ببضع أسطر من C# يمكنك إنشاء باركود بتنسيق مثالي، تعديل مظهره، وحفظ الصورة مباشرة على القرص.
@@ -208,8 +204,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

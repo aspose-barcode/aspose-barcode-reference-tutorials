@@ -34,10 +34,6 @@ title: วิธีตั้งค่าคอลัมน์สำหรับ�
 url: /th/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked – คู่มือ C# ฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีตั้งค่าคอลัมน์** สำหรับบาร์โค้ด Databar Expanded Stacked, บทแนะนำนี้จะแสดงขั้นตอนที่แน่นอน ไม่ว่าคุณจะกำลังสร้างระบบติดฉลากสำหรับร้านค้าปลีกหรือแอปพลิเคชันโลจิสติกส์ การควบคุมคอลัมน์และแถวจะช่วยให้คุณปรับขนาดบาร์โค้ดและความน่าเชื่อถือในการสแกนได้อย่างละเอียด นอกจากนี้คุณยังจะได้เห็น **วิธีสร้างภาพบาร์โค้ด**, ปรับจำนวนแถว, และ **บันทึกไฟล์บาร์โค้ด** ไปยังดิสก์อย่างถูกต้อง
@@ -213,8 +209,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

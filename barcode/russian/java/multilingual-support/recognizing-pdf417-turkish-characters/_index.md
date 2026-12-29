@@ -15,10 +15,6 @@ url: /ru/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать PDF417 штрихкоды с турецкими символами в Java
 
 ## Введение
@@ -123,10 +119,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 **Последнее обновление:** 2026-04-23  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Считывание штрихкода с изображения – п
 url: /ru/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Считывание штрихкода с изображения – пример считывателя штрихкода на C#
 
 Нужно **считать штрихкод с изображения** в приложении на C#? Вы попали по адресу. В этом руководстве мы пройдем полный *пример считывателя штрихкода на C#*, использующий библиотеку Aspose.BarCode for .NET для декодирования штрихкода Macro PDF417 и извлечения всей расширенной информации, предоставляемой стандартом.
@@ -275,8 +271,3 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 - [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

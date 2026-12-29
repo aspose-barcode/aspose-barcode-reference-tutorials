@@ -61,10 +61,6 @@ title: Πώς να ορίσετε το πλάτος και να ρυθμίσετ
 url: /el/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το πλάτος και να προσαρμόσετε το ύψος για ένα GS1 DataBar Omni‑Directional barcode σε C#
 
 Η ρύθμιση του πλάτους ενός GS1 DataBar Omni‑Directional barcode είναι μια συχνή εργασία όταν χρειάζεστε ακριβείς διαστάσεις για τον εξοπλισμό σάρωσης. Σε αυτό το σεμινάριο θα μάθετε επίσης **πώς να αλλάξετε το ύψος** ώστε το barcode να ταιριάζει τέλεια στη διάταξή σας. Ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία, από την εγκατάσταση του έργου μέχρι ένα πλήρως εκτελέσιμο παράδειγμα κώδικα.
@@ -244,8 +240,3 @@ namespace BarcodeDemo
 - [Πώς να αλλάξετε το ύψος του barcode σε C# – Πλήρης οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Παράδειγμα δημιουργού barcode σε C# – ορισμός πλάτους και ύψους](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar Omni‑directional barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Python'da genişletilmiş kod metni oluştur ve QR barkod üret
 url: /tr/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzatılmış kod metni oluşturma ve Python’da QR barkod üretme
 
 Python’da **uzatılmış kod metni** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca **ECI** verisini nasıl ekleyeceğinizi ve **QR barkod Python** tarzında nasıl oluşturacağınızı Aspose.BarCode kütüphanesiyle keşfedeceksiniz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [Aspose.Barcode Python ile ECI kullanarak barkod nasıl oluşturulur](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode ile Python’da QR Code Görüntüsü Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.BarCode ile Python’da barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

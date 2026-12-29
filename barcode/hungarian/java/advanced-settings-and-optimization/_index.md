@@ -52,10 +52,6 @@ url: /hu/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javítsa a vonalkód olvashatóságát egyedi méretekkel Java-ban
 
 ## Bevezetés
@@ -240,10 +236,3 @@ A: Teljesen. Használja a `BarCodeImageFormat.Png`-t és állítsa a háttérsz�
 - [Képfelbontás beállítása vonalkódhoz](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Méret egység beállítása vonalkód képhez](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Egyedi méret beállítása vonalkódhoz](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

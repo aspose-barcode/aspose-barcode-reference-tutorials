@@ -66,10 +66,6 @@ url: /ko/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 이미지 생성 – GS1 쿠폰 UPC‑A Databar
 
 ## 소개
@@ -192,11 +188,3 @@ Aspose.BarCode for .NET은 **바코드 .net 생성** 작업을 간소화하여 �
 - [문자열에서 바코드 생성 – GS1 쿠폰 UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Aspose.BarCode Databar 바코드 .NET API 사용 – 행 및 열 구성](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [One-Dimensional Databar 바코드 높이 조정 방법 – Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

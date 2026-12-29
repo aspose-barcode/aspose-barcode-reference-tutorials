@@ -50,10 +50,6 @@ url: /ru/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить пользовательский размер штрихкода java с Aspose.BarCode
 
 ## Введение
@@ -209,11 +205,3 @@ A: Да, API обрабатывает тысячи штрихкодов в ми�
 - [Создать штрихкод с Aspose — установить размеры X и Y в Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Как сгенерировать штрихкод в Java: создание и установка размера для полного изображения](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Как создать небольшие этикетки со штрихкодом в Java с помощью Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

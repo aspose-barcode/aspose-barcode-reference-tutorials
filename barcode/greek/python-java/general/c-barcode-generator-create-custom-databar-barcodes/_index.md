@@ -58,10 +58,6 @@ title: 'Γεννήτρια barcode C#: δημιουργία προσαρμοσμ
 url: /el/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barcode generator: δημιουργία προσαρμοσμένων DataBar barcode
 
 Αν χρειάζεστε μια **c# barcode generator** που μπορεί να παράγει σύμβολα DataBar Expanded Stacked, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε εικόνες barcode με προσαρμοσμένες γραμμές και στήλες. Θα μάθετε να διαμορφώνετε τις παραμέτρους databar, να προσαρμόζετε το μέγεθος του barcode και να αποθηκεύετε το αποτέλεσμα ως αρχεία PNG.
@@ -244,8 +240,3 @@ class Program
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Δημιουργία One-Dimensional Databar 2D Barcode χρησιμοποιώντας Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Δημιουργία Aspose.BarCode Databar barcode χρησιμοποιώντας .NET API – Διαμόρφωση Γραμμής & Στήλης](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

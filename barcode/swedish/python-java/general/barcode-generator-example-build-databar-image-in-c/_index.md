@@ -38,10 +38,6 @@ title: Exempel på streckkodsgenerator – Skapa DataBar-bild i C#
 url: /sv/python-java/general/barcode-generator-example-build-databar-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator‑exempel – Skapa DataBar‑bild i C#
 
 Har du någonsin behövt ett **barcode generator example** som faktiskt skriver ut en riktig streckkod utan att dra i håret? Du är inte ensam. De flesta utvecklare stöter på problem när de försöker lista ut **hur man ställer in dimensioner** för en DataBar Stacked Omni‑Directional streckkod, särskilt när dokumentationen är begravd under lager av jargong.
@@ -201,8 +197,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Skapa streckkodsbilder i C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

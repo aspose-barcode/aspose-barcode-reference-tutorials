@@ -60,10 +60,6 @@ title: Δημιουργία γραμμωτού κώδικα από κείμεν�
 url: /el/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode από κείμενο χρησιμοποιώντας Aspose.BarCode – Οδηγός C#
 
 Η δημιουργία barcode από κείμενο χρησιμοποιώντας Aspose.BarCode είναι εκπληκτικά απλή. Σε αυτό το tutorial θα δούμε **πώς να δημιουργήσουμε barcode**, θα προσαρμόσουμε τη διάταξη των στηλών και τελικά θα **αποθηκεύσουμε την εικόνα barcode** ως αρχείο PNG. Είτε δημιουργείτε σύστημα έκδοσης εισιτηρίων, εκτυπωτή ετικετών αποθήκης, είτε απλώς πειραματίζεστε με κώδικες τύπου QR, τα παρακάτω βήματα θα σας οδηγήσουν γρήγορα.
@@ -234,8 +230,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

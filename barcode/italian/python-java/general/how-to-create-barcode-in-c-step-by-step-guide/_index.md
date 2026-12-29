@@ -39,10 +39,6 @@ title: Come creare un codice a barre in C# – guida passo passo
 url: /it/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre in C# – guida passo‑passo
 
 Se hai bisogno di **come creare un codice a barre** in un'applicazione .NET, questo tutorial ti mostra una soluzione concisa e pronta per la produzione. Imparerai a **generare barcode C#**, configurare un'**altezza personalizzata del barcode** e **modificare l'altezza del barcode** dinamicamente senza uscire dal tuo IDE.
@@ -184,8 +180,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un'immagine di barcode in C# con altezza regolabile](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Come cambiare l'altezza del barcode in C# – Guida completa](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Come creare un barcode PDF417 in C# con un generatore di barcode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

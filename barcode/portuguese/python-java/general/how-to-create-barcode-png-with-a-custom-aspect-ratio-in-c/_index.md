@@ -32,10 +32,6 @@ title: Como criar um PNG de código de barras com proporção personalizada em C
 url: /pt/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar barcode PNG com uma proporção de aspecto personalizada em C#
 
 Se você precisa **criar barcode PNG** em C#, este guia mostra **como definir a proporção de aspecto** 15 para um barcode DataBar empilhado omnidirecional. Vamos percorrer cada chamada de API, explicar por que a proporção de aspecto importa e fornecer um exemplo completo e executável que você pode inserir em qualquer projeto .NET.
@@ -177,8 +173,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar imagens databar PNG com C# e Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Como criar barcode databar empilhado em C# com Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Personalizar a proporção de aspecto do databar empilhado omnidirecional no .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

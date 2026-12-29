@@ -51,10 +51,6 @@ title: How to create barcode image in C# with adjustable height
 url: /hi/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में समायोज्य ऊँचाई के साथ बारकोड इमेज कैसे बनाएं
 
 यदि आपको पॉइंट‑ऑफ़‑सेल सिस्टम या इन्वेंटरी ट्रैकर के लिए C# में बारकोड इमेज बनानी है, तो यह गाइड आपको पूरा वर्कफ़्लो दिखाएगा। आप देखेंगे कि बारकोड पैरामीटर कैसे सेट करें, बारकोड की ऊँचाई कैसे बदलें, और ऐसे बारकोड PNG फ़ाइलें कैसे जनरेट करें जो दृश्य आवश्यकताओं को पूरा करती हों।
@@ -218,8 +214,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

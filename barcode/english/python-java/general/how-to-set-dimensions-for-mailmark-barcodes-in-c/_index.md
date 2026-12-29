@@ -35,10 +35,6 @@ title: How to set dimensions for Mailmark barcodes in C#
 url: /python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set dimensions for Mailmark barcodes in C#
 
 If you need to **how to set dimensions** for a Mailmark barcode in C#, this guide shows the exact steps. You’ll see how to configure the X‑dimension and bar height, then save the barcode as a PNG image without extra tooling.
@@ -171,17 +167,10 @@ From here you can experiment with different dimension values, integrate the code
 
 *Next steps*: explore the **BarcodeGenerator dimensions** for QR codes, or read the Aspose.BarCode documentation on **setting DPI** for high‑resolution prints. If you need to embed the barcode in a PDF, combine this approach with the **Aspose.PDF** library for a complete end‑to‑end solution.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

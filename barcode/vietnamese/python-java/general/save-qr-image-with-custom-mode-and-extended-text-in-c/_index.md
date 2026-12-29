@@ -62,10 +62,6 @@ title: Lưu hình ảnh QR với chế độ tùy chỉnh và văn bản mở r�
 url: /vi/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu ảnh QR với chế độ tùy chỉnh và văn bản mở rộng trong C#
 
 Nếu bạn cần **lưu ảnh QR** đồng thời kiểm soát chế độ mã hoá, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách đặt chế độ QR, tùy chỉnh giao diện mã vạch, và tạo một mã QR mở rộng kết hợp nhiều bộ ký tự — bao gồm cả văn bản UTF‑8.
@@ -237,8 +233,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to save barcode as an image – complete C# guide](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

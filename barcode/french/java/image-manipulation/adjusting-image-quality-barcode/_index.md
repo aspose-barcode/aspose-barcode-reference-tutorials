@@ -37,10 +37,6 @@ url: /fr/java/image-manipulation/adjusting-image-quality-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster la qualité de l'image du code-barres en Java avec Aspose.BarCode
 
 ## Réponses rapides
@@ -157,11 +153,3 @@ Répétez ces étapes selon les besoins, en modifiant des paramètres tels que l
 - [Générer un code-barres Java – définir la résolution d'image avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Lecteur de code-barres haute performance : traitement d'image plus rapide pour la reconnaissance de code-barres en Java avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Comment générer un code-barres en Java : créer une image de code-barres exacte](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

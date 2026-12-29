@@ -33,10 +33,6 @@ title: C#でPDF417バーコードを生成する – ステップバイステッ
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを生成する – ステップバイステップ ガイド
 
 .NET アプリケーションで **PDF417 バーコードを生成** したい場合、このチュートリアルで具体的な手順を示します。コンパクトな PDF417 バーコードを作成し、サイズをカスタマイズし、PNG ファイルとして保存する、完全に実行可能なプログラムをご覧いただけます。
@@ -216,8 +212,3 @@ Happy coding!
 - [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [バーコード作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET でカスタムアスペクト比の Aztec バーコードを生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

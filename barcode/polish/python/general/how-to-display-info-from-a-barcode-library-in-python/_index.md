@@ -64,10 +64,6 @@ title: Jak wyświetlić informacje z biblioteki kodów kreskowych w Pythonie
 url: /pl/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyświetlić informacje z biblioteki kodów kreskowych w Pythonie
 
 Jeśli potrzebujesz **jak wyświetlić informacje** z biblioteki kodów kreskowych, ten przewodnik pokaże Ci dokładnie, jak pobrać i wydrukować nazwę produktu, numery wersji, wersję zestawu oraz datę wydania. Rozwiązanie działa ze standardowym pakietem `barcode` i wymaga tylko kilku linii kodu, więc możesz je dodać do dowolnego skryptu od razu.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [wyświetlanie nazwy produktu przy użyciu biblioteki Python barcode – przewodnik krok po kroku](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Jak wygenerować obraz kodu QR w Pythonie przy użyciu Aspose.Barcode – pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Jak wygenerować kod kreskowy w C# – kompletny przewodnik Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

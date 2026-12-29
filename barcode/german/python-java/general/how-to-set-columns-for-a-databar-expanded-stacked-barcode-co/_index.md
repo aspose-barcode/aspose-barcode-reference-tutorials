@@ -38,10 +38,6 @@ title: Wie man Spalten für einen Databar Expanded Stacked Barcode festlegt – 
 url: /de/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Spalten für einen Databar Expanded Stacked Barcode festlegt – vollständige C#‑Anleitung
 
 Wenn Sie **wie man Spalten festlegt** für einen Databar Expanded Stacked Barcode benötigen, zeigt Ihnen dieses Tutorial die genauen Schritte. Egal, ob Sie ein Einzelhandelskennzeichnungssystem oder eine Logistikanwendung erstellen, das Steuern von Spalten und Zeilen ermöglicht es Ihnen, die Barcode‑Größe und die Scan‑Zuverlässigkeit fein abzustimmen. Zusätzlich sehen Sie **wie man Barcode generiert** Bilder, die Anzahl der Zeilen anzupassen und **Barcode‑Datei speichern** korrekt auf die Festplatte.
@@ -217,8 +213,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

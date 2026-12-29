@@ -30,10 +30,6 @@ title: مولد الباركود C# – إنشاء مثال لباركود Plane
 url: /ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مولد الباركود C# – إنشاء مثال لباركود Planet و RM4SCC
 
 إذا كنت بحاجة إلى **barcode generator C#** يمكنه إنتاج رموز بريدية محددة، يوضح لك هذا الدليل بالضبط كيفية **إنشاء صور باركود Planet** باستخدام Aspose.BarCode. ستتعرف على كيفية ضبط البُعد X، وإنشاء باركود RM4SCC مطابق، وحفظ كليهما كملفات PNG—كل ذلك في بضع خطوات مختصرة.
@@ -201,8 +197,3 @@ class Program
 - [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [دروس مولد الباركود C# – تخصيص نسب أبعاد Code 16K Barcode مع Aspose.BarCode لـ .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

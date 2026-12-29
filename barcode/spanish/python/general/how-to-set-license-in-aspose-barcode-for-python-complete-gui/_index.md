@@ -67,10 +67,6 @@ title: Cómo establecer la licencia en Aspose.BarCode para Python – Guía comp
 url: /es/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia en Aspose.BarCode para Python – Guía completa
 
 ¿Alguna vez te has preguntado **cómo establecer la licencia** para Aspose.BarCode cuando estás programando en Python .NET? No estás solo; muchos desarrolladores se topan con un problema en el momento en que intentan ejecutar su primer script de generación de códigos de barras porque la biblioteca se niega a funcionar sin una licencia válida.  
@@ -228,8 +224,6 @@ Este enfoque es útil para contenedores Docker o pipelines CI donde no deseas un
 
 Uniendo todo, aquí tienes un script único que puedes ejecutar de inmediato. Instala el paquete (si es necesario), aplica la licencia, la verifica y finalmente crea una imagen sencilla de código QR.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -237,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Crear código de barras con Aspose - Establecer dimensiones X & Y en Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C#'ta bir barkod oluşturucu örneğiyle barkodu yeniden boyutlandırma
 url: /tr/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta bir barkod jeneratörü örneği ile barkodu yeniden boyutlandırma
 
 Bir .NET projesinde **barkodu yeniden boyutlandırma** (how to resize barcode) ihtiyacınız varsa, bu kılavuz tam çözümü gösterir. **C# barkod jeneratörü örneği** (barcode generator example C#) ile çubuk yüksekliğini 30 px'den 60 px'e değiştirip her sürümü PNG dosyası olarak kaydettiğini göreceksiniz.
@@ -237,17 +233,10 @@ Bu desen, ürün kataloglarının toplu işlenmesi için iyi ölçeklenir.
 2. Görüntüleri %100 ölçekle yazdırın.  
 3. El tipi bir barkod tarayıcı veya mobil uygulama ile tarayın. Çözülmüş veri şu olmalı
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

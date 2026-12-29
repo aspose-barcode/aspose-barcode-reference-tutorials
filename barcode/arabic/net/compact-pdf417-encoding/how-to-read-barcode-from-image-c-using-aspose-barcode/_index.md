@@ -51,10 +51,6 @@ title: كيفية قراءة الباركود من صورة باستخدام C# 
 url: /ar/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود من صورة c# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **قراءة الباركود من صورة c#**، فإن هذا الدليل يشرح لك حلاً كاملاً وقابلاً للتنفيذ. ستتعلم كيفية فك تشفير باركود PDF417، والوصول إلى بيانات الماكرو الموسعة الخاصة به، وطباعة النتائج على وحدة التحكم.
@@ -253,8 +249,3 @@ class Program
 - [كيفية قراءة PDF417 في C# – مثال كامل للباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

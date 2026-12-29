@@ -61,10 +61,6 @@ title: Как декодировать PDF417 и считывать нескол
 url: /ru/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как декодировать PDF417 и считывать несколько штрихкодов в C#
 
 Когда‑нибудь задавались вопросом, как **read multiple barcodes C#** из одного изображения? Возможно, у вас есть партия транспортных этикеток, коллаж билетов или документ PDF417, в котором несколько кодов упакованы в одну картинку. В своей повседневной работе я сталкивался именно с такой проблемой — пока не открыл для себя `BarCodeReader` из Aspose.BarCode. В этом руководстве мы пройдем процесс декодирования каждого штрихкода на изображении, определим, находится ли каждый PDF417 в компактном (усечённом) режиме, и корректно обработаем результаты.
@@ -267,10 +263,3 @@ license.SetLicense("Aspose.BarCode.lic");
 **Last Updated:** 2026-10-04  
 **Tested With:** Aspose.BarCode 23.9 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

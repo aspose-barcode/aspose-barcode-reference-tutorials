@@ -54,10 +54,6 @@ title: Comment générer un code‑barres avec Aspose.BarCode en Python
 url: /fr/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code‑barres avec Aspose.BarCode en Python
 
 Vous vous êtes déjà demandé **comment générer un code‑barres** dans un projet Python sans vous battre avec des bibliothèques d’image de bas niveau ? Vous n’êtes pas le seul. Que vous construisiez un système d’étiquettes d’expédition, une plateforme de billetterie, ou que vous ayez simplement besoin d’un QR code rapide pour une démo, maîtriser la génération de codes‑barres peut vous faire gagner des heures de tâtonnements.
@@ -245,17 +241,10 @@ Tous ces sujets renvoient également à nos mots‑clés secondaires : *genera
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, ou à partager vos propres variantes. Bonne création de codes‑barres !
 
-
 ## Qu’allez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to Colorize Barcode Images in Java with Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

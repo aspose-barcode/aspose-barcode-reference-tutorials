@@ -13,10 +13,6 @@ url: /zh-hant/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 條碼庫建立 Data Matrix 條碼並設定代碼文字位置
 
 ## 簡介
@@ -141,10 +137,3 @@ A：使用 `generator.getParameters().getBarcode().getCodeTextParameters().setFo
 **最後更新：** 2026-05-04  
 **測試環境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

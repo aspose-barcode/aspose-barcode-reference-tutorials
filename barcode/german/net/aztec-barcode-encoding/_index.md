@@ -63,10 +63,6 @@ url: /de/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Barcode-Kodierung
 
 Sind Sie bereit, in die Welt der Aztec Barcode‑Kodierung einzutauchen und zu lernen, wie Sie **Aztec‑Barcode erstellen** Bilder mit Aspose.BarCode für .NET? Diese Bibliothek gibt Ihnen volle Kontrolle über Größe, Fehlerkorrektur und Datenrepräsentation und ist ideal für alles von mobilem Ticketing bis zur Bestandsverfolgung.
@@ -168,15 +164,8 @@ A: Eine kostenlose Evaluierungslizenz ist für Tests verfügbar; eine kommerziel
 **Getestet mit:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec‑Bytes‑Kodierung mit Barcode‑Generator .NET](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Wie man Aztec‑Barcode mit Fehlerkorrektur in .NET erstellt](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

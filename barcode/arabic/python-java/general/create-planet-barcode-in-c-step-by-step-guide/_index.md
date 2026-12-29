@@ -35,10 +35,6 @@ title: إنشاء باركود كوكب في C# – دليل خطوة بخطوة
 url: /ar/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود كوكب في C# – دليل خطوة‑بخطوة
 
 هل احتجت يوماً إلى **إنشاء باركود كوكب** لكن لم تكن متأكدًا من أين تبدأ؟ في هذا الدرس ستتعرف بالضبط على **كيفية إنشاء باركود كوكب** باستخدام مكتبة Aspose.Barcode، مع خيارات الارتفاع الافتراضي والمخصص.
@@ -209,8 +205,3 @@ static void VerifyBarcodes()
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركودات DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

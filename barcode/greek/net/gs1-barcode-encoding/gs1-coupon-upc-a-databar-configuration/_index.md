@@ -68,10 +68,6 @@ url: /el/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode – GS1 Coupon UPC‑A Databar
 
 ## Εισαγωγή
@@ -194,11 +190,3 @@ A: Επισκεφθείτε το [φόρουμ υποστήριξης Aspose.Bar
 - [Δημιουργία barcode από συμβολοσειρά – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Δημιουργία barcode Aspose.BarCode Databar χρησιμοποιώντας .NET API – Διαμόρφωση Γραμμής & Στήλης](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

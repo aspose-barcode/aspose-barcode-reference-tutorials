@@ -32,10 +32,6 @@ title: 如何在 C# 中创建邮政 Planet 条码——一步一步的指南
 url: /zh/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建邮政 Planet 条形码 – 步骤指南
 
 如果您需要在 .NET 应用程序中 **创建邮政 Planet 条形码** 图像，本教程提供了一个可直接运行的解决方案。无论您是在构建邮件标签系统还是地址验证工具，您都将看到如何使用 Aspose.Barcode 的 `BarcodeGenerator` 类生成填充条和空条两种变体。
@@ -176,8 +172,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [在 C# 中创建 Planet 条形码图像 – 如何生成邮政条形码](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [C# 条形码生成器 – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [在 C# 中创建 Planet 条形码 – 完整步骤指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

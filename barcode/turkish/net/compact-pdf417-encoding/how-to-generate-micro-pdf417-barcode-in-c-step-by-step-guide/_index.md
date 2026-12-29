@@ -35,10 +35,6 @@ title: C#'ta micro PDF417 barkodu nasıl oluşturulur – adım adım rehber
 url: /tr/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta micro pdf417 barkod nasıl oluşturulur – adım adım rehber
 
 Bir .NET uygulamasında **micro pdf417 barkod oluşturmanız** gerekiyorsa, bu öğretici size hazır‑çalıştır çözümünü gösterir. Barkodun X‑boyutunu nasıl yapılandıracağınızı, sütun sayısını nasıl seçeceğinizi ve sonucu bir PNG görüntüsü olarak nasıl dışa aktaracağınızı göreceksiniz—hepsi Aspose.BarCode C# kütüphanesi ile.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Barkod Üreteci Öğreticisi: C#'ta PDF417 Barkod Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [C#'ta Barkodu Kaydetme – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

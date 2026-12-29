@@ -48,10 +48,6 @@ title: Hur man fyller i streckkod i C# med Aspose.BarCode – steg‑för‑steg
 url: /sv/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fyller i streckkod i C# med Aspose.BarCode
 
 Om du behöver **fylla i streckkod** i en .NET-applikation visar den här handledningen hela processen. Du kommer att generera en post‑Planet‑streckkod med solida staplar, och sedan skapa en version med tomma staplar av samma streckkod, allt med en enda kodradändring.
@@ -206,17 +202,10 @@ Härifrån kan du utforska ytterligare funktioner som att lägga till mänskligt
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa tom planet‑streckkod, generera poststreckkod i C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

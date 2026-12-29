@@ -50,10 +50,6 @@ title: C#에서 4열 데이터바 바코드 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 4열 데이터바 바코드 만들기 – 단계별 가이드
 
 C#에서 **4열 데이터바 바코드**를 만들어야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. DataBar Expanded Stacked 바코드를 생성하고, 네 개의 열을 구성하며, 결과를 PNG 이미지로 저장하는 과정을 단계별로 안내합니다.
@@ -232,8 +228,3 @@ ASP.NET Core, Windows Forms, Xamarin 프로젝트에 코드를 자유롭게 적�
 - [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [C# 바코드 이미지 만들기 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Aspose.BarCode for .NET으로 DotCode 확장 코드 텍스트 만들기](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

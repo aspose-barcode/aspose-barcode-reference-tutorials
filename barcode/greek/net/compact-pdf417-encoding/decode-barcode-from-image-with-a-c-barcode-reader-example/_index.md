@@ -48,10 +48,6 @@ title: Αποκωδικοποίηση γραμμωτού κώδικα από ε�
 url: /el/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκωδικοποίηση barcode από εικόνα με παράδειγμα αναγνώστη barcode C#
 
 Αν χρειάζεστε **decode barcode from image**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C#. Χρησιμοποιώντας ένα συμπαγές **C# barcode reader example**, θα διαβάσετε δεδομένα Macro PDF417 με λίγες μόνο γραμμές κώδικα.
@@ -225,8 +221,3 @@ namespace BarcodeDemo
 - [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Πώς να δημιουργήσετε Barcode PDF417 με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

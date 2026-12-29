@@ -37,10 +37,6 @@ title: Crea codice a barre macro PDF417 con Aspose.BarCode (C#)
 url: /it/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un codice a barre macro PDF417 con Aspose.BarCode (C#)
 
 Se hai bisogno di **creare un codice a barre macro PDF417** in un'applicazione .NET, questo tutorial ti mostra esattamente come farlo con Aspose.BarCode. Vedrai un esempio completo e eseguibile che **genera il codice a barre con Aspose**, configura tutti i campi specifici della macro e salva il risultato come immagine PNG.
@@ -204,8 +200,6 @@ Questo snippet dimostra come leggere nuovamente i metadati macro programmaticame
 
 Di seguito trovi il programma completo che puoi copiare, incollare ed eseguire senza modifiche (supponendo che il pacchetto NuGet sia installato).
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -213,8 +207,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Esempio di codice a barre Aspose: genera Macro PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Crea metadati del codice a barre PDF417 in C# – Guida completa passo‑passo](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Come generare l'immagine del codice a barre PDF417 in C# con Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

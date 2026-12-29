@@ -33,10 +33,6 @@ title: Crear imagen de código de barras en C# con ejemplo de generador de códi
 url: /es/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen de código de barras C# con ejemplo de generador de códigos de barras
 
 Si necesitas **create barcode image C#** para el etiquetado de productos, el seguimiento de inventario o el escaneo móvil, esta guía muestra una solución completa. Verás un **barcode generator example C#** que configura el ancho del módulo, la altura de la barra y guarda archivos PNG en solo unas pocas líneas de código.
@@ -198,8 +194,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Ejemplo de generador de códigos de barras en C# – Establecer columnas, filas y exportar imagen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Crear imagen de código de barras C# – Ejemplo de GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Ejemplo de generador de códigos de barras – Construir imagen DataBar en C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

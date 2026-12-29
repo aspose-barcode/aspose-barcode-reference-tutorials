@@ -30,10 +30,6 @@ title: Hur man genererar PDF417‑streckkod – komplett programmeringsguide
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417‑streckkod – Komplett programmeringsguide
 
 Har du någonsin undrat **hur man genererar PDF417**‑streckkoder som korrekt hanterar Unicode‑tecken? Du är inte ensam. I många lager-, biljett- eller dokumentspårningssystem behöver du en Macro PDF417‑streckkod som respekterar **barcode UTF8 encoding**, annars blir specialtecken till nonsens.
@@ -197,8 +193,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

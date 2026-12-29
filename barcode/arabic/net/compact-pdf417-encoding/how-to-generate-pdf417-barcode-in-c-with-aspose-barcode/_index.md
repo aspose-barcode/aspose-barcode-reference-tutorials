@@ -55,10 +55,6 @@ title: كيفية إنشاء باركود PDF417 في C# باستخدام Aspose
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً مختصراً وشاملاً من البداية إلى النهاية. سترى كيفية إنشاء الباركود، ضبط حجمه بدقة، وكتابة النتيجة إلى ملف PNG—كل ذلك باستخدام مكتبة Aspose.BarCode.
@@ -223,8 +219,3 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 - [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 - [كيفية إنشاء باركود PDF417 وعرضه كملف PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [كيفية إنشاء باركود PDF417 في C# وتحديد حجم الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe PNG op te slaan vanuit een barcodegenerator‑voorbeeld in Python
 url: /nl/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PNG op te slaan vanuit een barcode‑generatorvoorbeeld in Python
 
 Als je **hoe PNG op te slaan** vanuit een barcode‑generatorvoorbeeld nodig hebt, laat deze gids je precies zien hoe. Je leert een gestapelde Omni‑directional DataBar te genereren, de beeldverhouding aan te passen en de barcode‑afbeelding als PNG‑bestand te exporteren.
@@ -189,17 +185,10 @@ Je weet nu **hoe PNG op te slaan** vanuit een barcode‑generatorvoorbeeld, hoe 
 
 Veel programmeerplezier, en geniet van de flexibiliteit van programmatische barcode‑creatie!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

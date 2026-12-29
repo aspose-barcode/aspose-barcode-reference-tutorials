@@ -57,10 +57,6 @@ title: Cómo usar un generador de códigos de barras C# para códigos de barras 
 url: /es/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar un generador de códigos de barras C# para códigos de barras Planet y RM4SCC
 
 Si necesitas un **barcode generator C#** que te permita generar imágenes de códigos de barras Planet y controlar la altura exacta de las barras, este tutorial te muestra exactamente cómo hacerlo. Verás tanto técnicas de dimensionado automático como de altura fija, además del razonamiento detrás de cada configuración.
@@ -243,8 +239,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer el ancho y generar un código de barras Planet en C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Ejemplo de generador de códigos de barras en C# – establecer ancho y altura](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Cómo guardar imágenes de códigos de barras con Barcode Generator C# – guía paso a paso](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: إنشاء صورة micro PDF417 في C# – دليل خطوة بخطوة
 url: /ar/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة micro PDF417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صورة micro PDF417** في تطبيق .NET، فإن هذا الدليل يوضح لك كيفية القيام بذلك ببضع أسطر من C#. سترى الشيفرة الدقيقة لتوليد باركود PDF417 باستخدام C# وكيفية ضبط الحجم، عدد الأعمدة، وتنسيق الملف.
@@ -215,8 +211,3 @@ BarcodeHelper.CreateMicroPdf417Image(
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية توليد باركودات PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

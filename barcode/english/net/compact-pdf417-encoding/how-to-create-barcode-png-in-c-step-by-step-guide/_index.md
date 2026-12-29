@@ -55,10 +55,6 @@ title: How to create barcode PNG in C# – step‑by‑step guide
 url: /net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode PNG in C# – step‑by‑step guide
 
 If you need to **create barcode PNG** files from C# code, this tutorial shows you a complete solution in just a few lines. You’ll see how to set columns, adjust the module size, and save a compact PDF417 barcode as a PNG image—all with a single, easy‑to‑read example.
@@ -272,17 +268,10 @@ You now have a ready‑to‑run snippet that you can integrate into invoice gene
 
 Happy coding, and enjoy the simplicity of programmatically generating crisp barcode PNGs in C#!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

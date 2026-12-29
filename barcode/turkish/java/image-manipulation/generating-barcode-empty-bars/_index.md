@@ -14,10 +14,6 @@ url: /tr/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Boş Çubuklu Code128 Barkod Oluşturma
 
 ## Giriş
@@ -144,10 +140,3 @@ A: Evet – döngünüz içinde yeni bir `BarcodeGenerator` örneği oluşturabi
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen:** Aspose.BarCode for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

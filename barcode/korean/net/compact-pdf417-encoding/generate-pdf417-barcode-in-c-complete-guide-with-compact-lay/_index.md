@@ -51,10 +51,6 @@ title: C#에서 PDF417 바코드 생성 – 컴팩트 레이아웃 완전 가이
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 완전 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 튜토리얼에서 정확한 방법을 보여줍니다. 간결하고 프로덕션 수준의 예제로, 컴팩트 PDF417 바코드를 만들고 X‑dimension을 커스터마이즈하며 결과를 PNG 이미지로 저장하는 과정을 확인할 수 있습니다.
@@ -242,8 +238,3 @@ generator = new BarcodeGenerator(EncodeTypes.Pdf417, base64);
 - [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode를 사용한 보조 공간 맞춤 설정으로 바코드 이미지 생성](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [.NET용 Aspose.BarCode를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

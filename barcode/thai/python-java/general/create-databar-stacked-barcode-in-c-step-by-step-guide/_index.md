@@ -35,10 +35,6 @@ title: สร้างบาร์โค้ด Databar แบบซ้อนใ�
 url: /th/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด databar stacked ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างบาร์โค้ด databar stacked** ใน C# คู่มือนี้จะแสดงวิธีทำโดยใช้ไลบรารี Aspose.BarCode คุณจะได้เรียนรู้การตั้งค่า X dimension, การเปลี่ยนอัตราส่วนของบาร์โค้ด, และการบันทึกผลลัพธ์เป็นไฟล์ PNG – ทั้งหมดในไม่กี่ขั้นตอนสั้น ๆ
@@ -185,8 +181,3 @@ X dimension ควบคุมความกว้างของบาร์�
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Özel Karakterli Barkod – Aspose Kullanarak PDF417 Oluşturma Tam Kıla
 url: /tr/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Karakterli Barkod – Aspose Kullanarak PDF417 Oluşturma Tam Kılavuzu
 
 Aksanlar, semboller veya hatta telif hakkı işaretleri içeren **özel karakterli bir barkod** nasıl oluşturulur hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, verileri “Å”, “é” veya “©” gibi karakterler içerdiğinde bir çıkmaza giriyor ve standart örnekler bunların nasıl ele alınacağını nadiren gösteriyor. Bu öğreticide, sadece bu sorunu çözmekle kalmayıp Aspose.BarCode kütüphanesini kullanarak **PDF417 nasıl oluşturulur** gösteren somut bir örnek üzerinden ilerleyeceğiz.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Java'da Çince Karakterli PDF417 Barkod Tanıma](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Java'da Türkçe Karakterli PDF417 Barkod Tanıma](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

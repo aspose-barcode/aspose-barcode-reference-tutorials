@@ -36,10 +36,6 @@ title: 'Tutoriel de générateur de codes-barres : détecter les codes invalides
 url: /fr/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel générateur de code-barres – gérer les codes invalides en C#
 
 Si vous recherchez un **barcode generator tutorial** qui non seulement crée une image de code-barres mais protège également votre application contre les mauvaises entrées, vous êtes au bon endroit. Ce guide vous accompagne à travers le flux complet : installation de la bibliothèque, configuration de la validation, génération de l’image et gestion de l’exception lorsque le texte du code est invalide.
@@ -248,8 +244,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer une image de code-barres avec personnalisation de l’espace supplémentaire en utilisant Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Comment générer des codes‑DataMatrix en utilisant Aspose.BarCode pour .NET – Guide étape par étape](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Comment générer un code‑Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

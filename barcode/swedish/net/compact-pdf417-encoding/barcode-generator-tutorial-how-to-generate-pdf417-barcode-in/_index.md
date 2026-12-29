@@ -34,10 +34,6 @@ title: 'Streckkodsgeneratorhandledning: Hur man genererar PDF417-streckkod i C#'
 url: /sv/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator Tutorial – Generera PDF417-streckkod i C#
 
 Har du någonsin undrat hur man omvandlar en sträng med grekiska bokstäver till en läsbar PDF417-streckkod? I den här **barcode generator tutorial** går vi igenom allt du behöver veta, från att installera biblioteket till att spara bilden på disk. I slutet har du ett fullt fungerande C#-program som **generates PDF417 barcode** med korrekt ECI-kodning.
@@ -201,8 +197,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

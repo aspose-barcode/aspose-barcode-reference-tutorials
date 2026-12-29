@@ -40,10 +40,6 @@ url: /de/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar-Barcode mit Prüfsumme generieren (Aspose.BarCode .NET)
 
 Codabar ist eine weit verbreitete lineare Barcode‑Symbologie, die in Logistik, Bibliotheken und im Gesundheitswesen verwendet wird. **Das Generieren eines Codabar‑Barcodes mit Prüfsumme** verbessert die Datenintegrität erheblich, indem Transkriptionsfehler erkannt werden, bevor sie Probleme verursachen. In diesem Tutorial lernen Sie, wie Sie eine Prüfsumme hinzufügen, wenn Sie einen *Codabar‑Barcode* mit Aspose.BarCode für .NET *generieren*, und Sie sehen beide Prüfsummenmodi Mod10 und Mod16 in Aktion.
@@ -142,8 +138,6 @@ Wenn Sie auf Probleme stoßen, steht Ihnen die Aspose.BarCode‑Community im [As
 **Getestet mit:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -178,8 +172,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Codabar-Barcode mit Start/Stop‑Zeichen in Aspose.BarCode für .NET generieren](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Umfassende Tutorials und Beispiele für Aspose.BarCode für .NET](/barcode/net/)
 - [DataMatrix-Barcode generieren – Profi‑Leitfaden mit Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

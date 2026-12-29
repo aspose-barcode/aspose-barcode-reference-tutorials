@@ -36,10 +36,6 @@ title: Wie man die Abmessungen für Mailmark‑Barcodes in C# festlegt
 url: /de/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Abmessungen für Mailmark‑Barcodes in C# festlegt
 
 Wenn Sie **wie man Abmessungen festlegt** für einen Mailmark‑Barcode in C# benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie sehen, wie Sie die X‑Dimension und die Balkenhöhe konfigurieren und den Barcode anschließend als PNG‑Bild speichern, ohne zusätzliche Werkzeuge.
@@ -174,14 +170,8 @@ Ab hier können Sie mit verschiedenen Dimensionswerten experimentieren, den Code
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

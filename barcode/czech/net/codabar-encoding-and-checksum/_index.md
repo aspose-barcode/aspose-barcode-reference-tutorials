@@ -61,10 +61,6 @@ url: /cs/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit obrázek čárového kódu Codabar – Start/Stop a kontrolní součet
 
 Pokud jste vývojář .NET a potřebujete **vytvořit obrázek čárového kódu codabar**, který se spolehlivě načítá v knihovnách, krevních bankách nebo logistice, jste na správném místě. Tento tutoriál vysvětluje, proč jsou start/stop symboly povinné, jak Aspose.BarCode pro .NET usnadňuje práci s kontrolním součtem a jaká nastavení podle osvědčených postupů udržují vaše čárové kódy v souladu s průmyslovými standardy.
@@ -156,11 +152,3 @@ A: Knihovna funguje s .NET Framework 4.6+, .NET Core 3.1+, a .NET 5/6/7.
 - [Generate Codabar Barcode with Start/Stop Characters in Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [How to Add Checksum to Codabar Barcodes Using Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

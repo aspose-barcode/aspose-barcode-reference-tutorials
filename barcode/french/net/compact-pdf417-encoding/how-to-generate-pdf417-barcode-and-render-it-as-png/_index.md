@@ -47,10 +47,6 @@ title: Comment générer un code‑barres PDF417 et le rendre en PNG
 url: /fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres PDF417 et le rendre en PNG
 
 Si vous devez **générer un code-barres PDF417** dans une application .NET, ce tutoriel vous montre exactement comment faire. Vous verrez comment définir la taille du code-barres, configurer la mise en page, et **rendre le code-barres en image** avec seulement quelques lignes de code C#.
@@ -176,8 +172,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code‑barres PDF417 en C# – guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Comment générer un micro PDF417 en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Comment définir le niveau d’erreur dans le code‑barres PDF417 – guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

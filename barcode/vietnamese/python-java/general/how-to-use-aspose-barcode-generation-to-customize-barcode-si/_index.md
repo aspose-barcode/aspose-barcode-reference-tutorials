@@ -35,10 +35,6 @@ title: Cách sử dụng Aspose để tạo mã vạch và tùy chỉnh kích th
 url: /vi/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose barcode generation để tùy chỉnh kích thước mã vạch trong C#
 
 Nếu bạn cần thực hiện Aspose barcode generation và kiểm soát kích thước chính xác của kết quả, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh. Bạn sẽ thấy cách đặt độ rộng mô-đun, thay đổi chiều cao thanh, và lưu kết quả dưới dạng ảnh PNG — tất cả trong vài bước ngắn gọn.
@@ -169,8 +165,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tùy chỉnh kích thước mã vạch trong Java với Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cách đặt kích thước mã vạch tùy chỉnh trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Đặt lề cho mã vạch Java – Điều chỉnh khoảng cách ảnh mã vạch với Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

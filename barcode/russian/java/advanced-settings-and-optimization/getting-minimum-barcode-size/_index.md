@@ -80,10 +80,6 @@ url: /ru/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать небольшие этикетки со штрих‑кодом в Java с Aspose.BarCode
 
 ## Введение
@@ -215,10 +211,3 @@ A: Да, вы можете скачать полностью функциона�
 - [Настройка пользовательского размера штрих‑кода Java — указание точных размеров с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: Создание штрих‑кода CODE_128 с единицей измерения размера](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Генерация штрих‑кода Java — установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

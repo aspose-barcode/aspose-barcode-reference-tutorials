@@ -33,10 +33,6 @@ title: How to use Aspose barcode generation to customize barcode size in C#
 url: /python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose barcode generation to customize barcode size in C#
 
 If you need to perform Aspose barcode generation and control the exact size of the output, this guide shows you the complete process. You’ll see how to set the module width, change the bar height, and save the result as a PNG image—all in a few concise steps.
@@ -162,17 +158,10 @@ You now have a complete guide to Aspose barcode generation that covers how to **
 
 Ready to explore more? Try changing the `EncodeTypes` to create QR codes, or experiment with background colors and margins using the `Parameters` object. The Aspose.BarCode API offers extensive options for fine‑tuning every visual aspect of a barcode. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

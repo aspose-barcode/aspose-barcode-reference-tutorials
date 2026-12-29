@@ -48,10 +48,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中创建条形码图像
 url: /zh/python-java/general/how-to-create-barcode-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中创建条形码图像
 
 如果您需要快速 **创建条形码图像 C#**，本指南将带您完成一个完整且可运行的示例。无论您是在构建运输标签系统还是库存扫描器，下面的步骤都精确演示了如何配置 DataBar Stacked Omnidirectional 条码、调整其视觉参数，并将结果保存为 PNG 文件。
@@ -208,8 +204,3 @@ namespace BarcodeDemo
 - [如何使用 Aspose.Barcode 在 C# 中创建条码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [C# 中的条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [如何使用 Aspose.BarCode 在 C# 中创建邮政条码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cara menghasilkan barcode PDF417 di C# – panduan lengkap langkah demi l
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode PDF417 di C# – panduan lengkap langkah demi langkah
 
 Pernah perlu **menghasilkan barcode PDF417** tetapi tidak yakin pengaturan mana yang harus diubah? Anda tidak sendirian—banyak pengembang mengalami kebuntuan yang sama saat pertama kali bermain dengan barcode 2‑D. Kabar baik? Dengan beberapa baris kode C# Anda dapat mengubah string apa pun menjadi gambar PDF417 yang dapat dipindai, mengontrol ukuran tepatnya, dan bahkan menentukan tata letak kolom‑baris khusus.
@@ -222,11 +218,6 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 **Diuji dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -236,11 +227,3 @@ dotnet add package Aspose.BarCode
 - [Panduan C Menyesuaikan Ukuran Barcode untuk Menghasilkan Barcode Pdf417](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Contoh Aspose Barcode Menghasilkan Macro Pdf417 di C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Menghasilkan Barcode Micro Pdf417 di C Panduan Lengkap](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

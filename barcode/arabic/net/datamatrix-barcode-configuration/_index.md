@@ -56,10 +56,6 @@ url: /ar/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود DataMatrix – دليل محترف مع Aspose.BarCode
 
 مرحبًا بكم في سلسلة الدروس الشاملة حول **إنشاء باركود DataMatrix** باستخدام Aspose.BarCode لـ .NET. سواء كنت مطورًا متمرسًا يقوم بضبط مخرجات الباركود أو مبتدئًا حريصًا على فهم الأساسيات، فإن هذا الدليل يرافقك في كل خطوة — من الإعداد الأساسي إلى تقنيات الترميز المتقدمة — لتتمكن من تقديم باركود موثوق وجاهز للمسح في أي تطبيق .NET.
@@ -198,11 +194,3 @@ ECC 200 هو الوضع الأكثر انتشارًا لباركود DataMatri
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [إتقان ترميز DataMatrix في ASCII باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [إنشاء PNG للباركود – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

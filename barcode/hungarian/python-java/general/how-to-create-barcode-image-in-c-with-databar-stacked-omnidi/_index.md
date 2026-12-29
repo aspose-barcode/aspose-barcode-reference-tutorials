@@ -34,10 +34,6 @@ title: Hogyan hozhatunk létre vonalkód képet C#-ban DataBar stacked omnidirec
 url: /hu/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk vonalkód képet C#-ban DataBar stacked omnidirectional segítségével
 
 Ha **vonalkód képet** kell létrehoznod egy .NET alkalmazásban, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Pontosan megmutatjuk, hogyan használhatod a **Barcode Generator C#** API-t egy stacked omnidirectional DataBar előállításához, amely a *how to generate databar* lekérdezés által lefedett formátum.
@@ -202,8 +198,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [Hogyan használjunk egy barcode generator C#-t DataBar Omni‑directional vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [Hogyan hozzunk létre databar stacked vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

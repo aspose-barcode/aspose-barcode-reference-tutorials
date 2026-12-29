@@ -7,12 +7,7 @@ weight: 25
 url: /id/net/one-dimensional-barcode-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jenis Barcode Satu Dimensi
-
 
 ## Perkenalan
 
@@ -115,9 +110,3 @@ Pelajari cara menghasilkan barcode PNG di C# menggunakan Aspose.BarCode dengan c
 Dalam seri tutorial ini, kita telah mempelajari dunia tipe barcode satu dimensi, dengan fokus pada konfigurasi dan penyesuaiannya. Dengan Aspose.BarCode untuk .NET, prosesnya menjadi sederhana, memastikan bahwa Anda dapat membuat kode batang yang disesuaikan dengan kebutuhan Anda. Jadi, apakah Anda seorang pengembang berpengalaman atau baru memulai, tutorial ini akan memberdayakan Anda untuk memanfaatkan kekuatan kode batang satu dimensi dalam proyek .NET Anda. Mulailah sekarang dan keluarkan potensi teknologi barcode!
 
 Dengan artikel ini, Anda tidak hanya akan memperoleh pengetahuan tentang berbagai jenis barcode satu dimensi tetapi juga memiliki kepercayaan diri untuk menerapkannya dalam proyek Anda. Selamat membuat kode!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

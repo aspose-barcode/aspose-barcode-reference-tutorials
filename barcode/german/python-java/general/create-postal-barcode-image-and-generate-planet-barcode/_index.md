@@ -34,10 +34,6 @@ title: Post-Barcode-Bild erstellen und Planet-Barcode generieren
 url: /de/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postal-Barcode-Bild erstellen und Planet-Barcode generieren
 
 Erstellen Sie ein postal barcode Bild in C# mit der Aspose.BarCode Bibliothek. Wenn Sie planet barcode oder RM4SCC Barcodes für Versand‑Anwendungen generieren müssen, bietet dieses Tutorial eine vollständige, sofort ausführbare Lösung.
@@ -167,8 +163,6 @@ Wenn ein Bild verzerrt aussieht, prüfen Sie Folgendes:
 
 Kopieren Sie den untenstehenden Code in ein neues C#‑Konsolenprojekt. Es kompiliert mit .NET 6.0 und erzeugt automatisch alle vier Barcode‑Bilder.
 
-
-
 ## Was Sie als Nächstes lernen sollten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -176,8 +170,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein postal barcode Bild mit benutzerdefinierten Höhen in C# erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Wie man einen RM4SCC barcode erstellt und einen planet barcode in C# generiert](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Postal barcode Bild in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

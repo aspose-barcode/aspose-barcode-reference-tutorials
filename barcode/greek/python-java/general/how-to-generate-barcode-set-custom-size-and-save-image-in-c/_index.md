@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε σύνολο barcode προσαρ�
 url: /el/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode προσαρμοσμένου μεγέθους και να αποθηκεύσετε την εικόνα σε C#
 
 Αν χρειάζεστε **πώς να δημιουργήσετε barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας παρουσιάζει μια πλήρη λύση. Θα δείτε πώς να ρυθμίσετε το **προσαρμοσμένο μέγεθος barcode** και να **αποθηκεύσετε την εικόνα barcode** με μόνο μερικές γραμμές κώδικα C#.
@@ -203,8 +199,3 @@ Saved DatabarAspectRatio15.jpg
 - [Πώς να δημιουργήσετε DataMatrix Barcodes χρησιμοποιώντας Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Πώς να δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /vi/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Ảnh Mã Vạch Java – Thêm Viền với Aspose
 
 Việc tạo hình ảnh mã vạch trong Java là một yêu cầu phổ biến, và nhiều nhà phát triển thắc mắc **cách thêm viền** để làm cho mã vạch nổi bật trên tài liệu in hoặc màn hình. Trong hướng dẫn này, bạn sẽ **tạo hình ảnh mã vạch java** và học cách **tạo mã vạch có viền** bằng thư viện Aspose.BarCode, cung cấp cho bạn toàn quyền kiểm soát về kiểu, độ rộng, màu sắc và lề.
@@ -173,10 +169,3 @@ Bạn giờ đã có một giải pháp toàn diện, từ đầu đến cuối 
 **Cập nhật lần cuối:** 2026-04-12  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

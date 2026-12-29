@@ -13,10 +13,6 @@ url: /hi/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में बारकोड इमेजेज़ में बॉर्डर कैसे जोड़ें
 
 ## परिचय
@@ -83,10 +79,3 @@ Aspose.BarCode का उपयोग करके Java में बारक�
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

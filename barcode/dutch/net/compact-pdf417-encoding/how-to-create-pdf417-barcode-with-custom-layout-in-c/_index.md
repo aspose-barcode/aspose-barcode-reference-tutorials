@@ -45,10 +45,6 @@ title: Hoe maak je een PDF417-barcode met aangepaste lay-out in C#
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode te maken met aangepaste lay-out in C#
 
 Als je een **pdf417 barcode** moet maken voor een ticketsysteem, voorraadlabel of mobiele‑app scan, laat deze tutorial het volledige proces zien. Je ziet hoe je PDF417 snel kunt genereren en hoe je PDF417‑instellingen zoals kolommen en rijen kunt aanpassen, zodat de barcode past binnen je ontwerpbeperkingen.
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417 barcode te genereren in C# – stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hoe barcode te genereren en PDF417 barcode aan te passen in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Hoe PDF417 barcode te maken en PNG te exporteren in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

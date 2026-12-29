@@ -54,10 +54,6 @@ title: Comment générer un code‑barres avec Aspose en C#
 url: /fr/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code‑barres avec Aspose en C#
 
 Générer un code‑barres en C# est simple lorsque vous utilisez la bibliothèque Aspose.BarCode. Ce tutoriel vous montre comment **créer un code‑barres avec Aspose** étape par étape, en couvrant le format MacroPdf417, les paramètres d’apparence courants et la façon d’enregistrer le résultat sous forme d’image PNG.
@@ -275,8 +271,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

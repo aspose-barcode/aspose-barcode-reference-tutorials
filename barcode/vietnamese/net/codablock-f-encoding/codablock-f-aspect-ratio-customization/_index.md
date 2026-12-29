@@ -59,10 +59,6 @@ url: /vi/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh tỷ lệ khung hình Codablock F với Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -179,10 +175,3 @@ A: Tài liệu chính thức của Aspose.BarCode cung cấp nhiều mẫu mã c
 - [Cách tùy chỉnh mã vạch - Mã hoá Codablock F với Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Tùy chỉnh tỷ lệ khung hình DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

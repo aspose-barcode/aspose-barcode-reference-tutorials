@@ -29,10 +29,6 @@ title: C#でPDF417バーコードを生成し、バーコードのサイズを�
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを生成し、バーコードサイズを設定する方法
 
 If you need to **generate PDF417 barcode** in a .NET application, this guide walks you through the complete process. You’ll see exactly **how to generate PDF417** with Aspose.BarCode, adjust the **set barcode size**, and produce a compact PNG that can be embedded in reports or mobile apps.
@@ -214,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [バーコードの作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

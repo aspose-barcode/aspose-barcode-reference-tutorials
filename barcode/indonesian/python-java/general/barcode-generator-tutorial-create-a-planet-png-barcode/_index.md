@@ -35,10 +35,6 @@ title: Tutorial generator barcode – buat barcode Planet PNG
 url: /id/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial generator barcode – buat barcode Planet PNG
 
 Jika Anda mencari **tutorial generator barcode**, panduan ini menunjukkan secara tepat cara menghasilkan barcode Planet (POSTNET), mengubah ukuran barcode, dan menyimpannya sebagai gambar PNG menggunakan Python. Baik Anda membutuhkan barcode untuk label surat atau pelacakan inventaris, Anda akan mendapatkan contoh lengkap yang dapat dijalankan dalam beberapa langkah saja.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat planet barcode PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Tutorial lengkap generator barcode untuk membuat Planet barcode dalam Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Cara menyimpan PNG dari contoh generator barcode dalam Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: RM4SCC vonalkód létrehozása C#‑ban és a vonalkód magasságának be
 url: /hu/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RM4SCC vonalkód létrehozása C#-ban és a vonalkód magasságának beállítása
 
 Hozzon létre RM4SCC vonalkódot C#-ban gyorsan az Aspose.BarCode könyvtár segítségével. Ez a bemutató **bemutatja, hogyan állítható be a vonalkód magassága**, valamint más vizuális tulajdonságok testreszabása, hogy a vonalkód pontosan illeszkedjen a layouthoz.
@@ -144,8 +140,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Másolja az alábbi kódot a `Program.cs` fájlba. Építse fel és futtassa a projektet; három PNG fájl fog megjelenni a `GeneratedBarcodes` mappában.
 
-
-
 ## Mi következik?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -153,8 +147,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre code128 vonalkódot Java‑ban és állítsuk be a vonalmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Hogyan állítsuk be a csendes zónát .NET‑ben a Code 16K‑hoz az Aspose.BarCode használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET‑vel](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

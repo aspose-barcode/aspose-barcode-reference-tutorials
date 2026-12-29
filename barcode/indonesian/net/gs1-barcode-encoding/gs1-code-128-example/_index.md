@@ -85,10 +85,6 @@ url: /id/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat kode batang code 128 dengan GS1 menggunakan Aspose.BarCode
 
 Dalam tutorial ini Anda akan belajar cara **membuat kode batang code 128** yang mematuhi standar GS1 menggunakan pustaka Aspose.BarCode untuk .NET. Baik Anda memerlukan kode batang untuk inventaris, pengiriman, atau point‑of‑sale, panduan ini akan memandu Anda melalui setiap langkah—dari menyiapkan lingkungan pengembangan hingga menyimpan gambar akhir—sehingga Anda dapat mulai menghasilkan kode batang yang handal dalam hitungan menit.
@@ -203,11 +199,3 @@ A: Aspose menawarkan model lisensi perpetual, berlangganan, dan berbasis cloud. 
 
 - [Cara Membuat ITF-14 Barcode .NET – Tutorial Komprehensif Aspose.BarCode](/barcode/net/)
 - [Hasilkan Barcode Databar 2D Satu Dimensi Menggunakan Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

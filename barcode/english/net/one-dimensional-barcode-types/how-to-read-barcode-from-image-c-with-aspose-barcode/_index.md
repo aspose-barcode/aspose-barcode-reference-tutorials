@@ -31,10 +31,6 @@ title: How to decode barcode from image C# with Aspose.BarCode
 url: /net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to decode barcode from image C# with Aspose.BarCode
 
 If you need to **read barcode from image C#**, this tutorial shows you a ready‑to‑run solution. You’ll learn how to load a PNG file, invoke the Aspose.BarCode `BarCodeReader`, and extract the Macro PDF417 metadata that many shipping and inventory systems rely on.
@@ -204,17 +200,10 @@ You now know how to **read barcode from image C#** using Aspose.BarCode, configu
 
 Next, explore related topics like **C# barcode decoding** for QR codes, DataMatrix, or Code128 by changing the `DecodeType` enumeration. You can also integrate this logic into ASP.NET Core APIs to provide on‑the‑fly barcode scanning services for mobile apps or web portals. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

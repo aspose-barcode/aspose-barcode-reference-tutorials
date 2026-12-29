@@ -50,10 +50,6 @@ title: Как считывать PDF417 в C# – полное руководс
 url: /ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать PDF417 в C# – полное руководство по считыванию штрихкодов
 
 Если вам нужно **как читать PDF417** в приложении .NET, это руководство предоставляет готовое к запуску решение. Вы увидите, как считывать PNG‑изображение со штрихкодом, обрабатывать несколько штрихкодов на одном изображении и извлекать расширенные поля PDF417, которые скрывают многие сканеры.
@@ -196,8 +192,6 @@ public class Pdf417Metadata
 
 Populate the model:
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в своих проектах.
@@ -205,8 +199,3 @@ Populate the model:
 - [Как читать DataMatrix штрихкоды с помощью Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Чтение DataMatrix штрихкода C# – Генерация режима DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

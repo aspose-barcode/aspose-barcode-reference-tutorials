@@ -33,10 +33,6 @@ title: C# में RM4SCC बारकोड कैसे बनाएं औ�
 url: /hi/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में RM4SCC बारकोड कैसे बनाएं और प्लैनेट बारकोड जनरेट करें
 
 यदि आपको पोस्टल एप्लिकेशन के लिए **RM4SCC बारकोड बनाना** है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी सीखेंगे कि कैसे **प्लैनेट बारकोड** को स्वचालित और निश्चित ऊँचाई दोनों के साथ जनरेट किया जाए, ताकि एक ही कोड किसी भी पोस्टल सिम्बोलॉजी के लिए काम करे।
@@ -217,8 +213,3 @@ class Program
 - [C# में RM4SCC बारकोड बनाएं – ऊँचाई सेट करने के लिए पूर्ण गाइड](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [बारकोड जेनरेटर C# – प्लैनेट बारकोड और RM4SCC उदाहरण बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C# में पोस्टल बारकोड जनरेट करें – प्लैनेट बारकोड के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

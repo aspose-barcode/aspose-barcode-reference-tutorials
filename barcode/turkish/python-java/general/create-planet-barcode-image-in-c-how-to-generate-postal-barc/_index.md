@@ -66,10 +66,6 @@ title: C# ile Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Ol
 url: /tr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Gezegen Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Oluşturulur
 
 Bir .NET projesinde **create planet barcode image** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Bu rehberde Aspose.BarCode kullanarak **how to generate postal barcode** adımını gösterecek ve ardından **how to save barcode image**'i disk üzerine PNG dosyası olarak kaydetmeyi anlatacağız.  
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [DataMatrix C40 ile PNG Kaydetme Nasıl Yapılır – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Barkod görüntüsü oluşturma – Code 93 Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

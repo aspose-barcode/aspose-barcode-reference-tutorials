@@ -61,10 +61,6 @@ title: วิธีเปลี่ยนขนาดบาร์โค้ดใ�
 url: /th/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเปลี่ยนขนาดบาร์โค้ดใน C# ด้วย DataBar Stacked
 
 หากคุณต้องการ **วิธีการเปลี่ยนขนาดบาร์โค้ด** ในแอปพลิเคชัน .NET คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอนโดยใช้ตัวสร้างบาร์โค้ด DataBar Stacked Omni‑Directional คุณจะได้เห็นวิธีควบคุมมิติ X ในหน่วยพิกเซล ปรับอัตราส่วนของบาร์โค้ด และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -204,8 +200,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

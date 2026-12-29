@@ -47,10 +47,6 @@ title: Hogyan készítsünk planet barcode PNG-t C#-ban – lépésről lépésr
 url: /hu/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre planet vonalkód PNG-t C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban **planet vonalkód PNG** fájlokat kell létrehoznod, ez az útmutató pontos lépéseket mutat. Akár postai szolgáltatás integrációt, akár logisztikai műszerfalat építesz, megtanulod, **hogyan generálj planet vonalkód** képeket kitöltött és üres sávokkal az Aspose.BarCode könyvtár segítségével.
@@ -227,8 +223,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [PNG vonalkód generálása Aspose.BarCode for .NET‑tel: Egy‑dimenziós kitöltött sávok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

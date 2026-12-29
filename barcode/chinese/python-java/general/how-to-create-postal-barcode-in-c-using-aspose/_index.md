@@ -32,10 +32,6 @@ title: 如何使用 Aspose 在 C# 中创建邮政条形码
 url: /zh/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 创建邮政条码
 
 如果您需要为邮件工作流 **创建邮政条码**，本指南将展示完整步骤。您将看到如何配置条码生成器 C# 对象、调整尺寸，并生成符合邮政标准的 PNG 图像。
@@ -156,8 +152,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [如何在 .NET 中创建 ITF-14 条码 – 完整的 Aspose.BarCode 教程](/barcode/english/net/)
 - [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何在 .NET 中为 Code 16K 创建条码静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

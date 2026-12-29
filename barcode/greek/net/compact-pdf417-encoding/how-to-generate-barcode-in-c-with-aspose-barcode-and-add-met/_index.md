@@ -81,10 +81,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα σε
 url: /el/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode σε C# με Aspose.BarCode και να προσθέσετε μεταδεδομένα
 
 Αν χρειάζεστε **να δημιουργήσετε barcode σε C#** για σύστημα logistics ή αποθεμάτων, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη για παραγωγή λύση. Θα δείτε πώς να δημιουργήσετε ένα Macro PDF417 barcode, να προσθέσετε πλούσια μεταδεδομένα και να ορίσετε ακριβή χρονική σήμανση — όλα με τη βιβλιοθήκη Aspose.BarCode.
@@ -271,8 +267,3 @@ A: Το Aspose.BarCode δεν εκθέτει αυθαίρετα πεδία χρ�
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

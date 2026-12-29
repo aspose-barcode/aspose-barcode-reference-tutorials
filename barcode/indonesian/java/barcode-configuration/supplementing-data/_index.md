@@ -69,10 +69,6 @@ url: /id/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan suplemen saat menghasilkan barcode di Java
 
 ## Pendahuluan
@@ -223,11 +219,3 @@ Anda dapat membeli lisensi **[halaman pembelian Aspose](https://purchase.aspose.
 - [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/java/barcode-configuration/)
 - [Terapkan Validasi Checksum Java – Panduan Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Cara Menambahkan Caption ke Barcode di Java Menggunakan Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

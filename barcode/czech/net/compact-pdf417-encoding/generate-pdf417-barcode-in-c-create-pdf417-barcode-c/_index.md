@@ -73,10 +73,6 @@ title: Generovat čárový kód PDF417 v C# – Vytvořit čárový kód PDF417 
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF417 čárového kódu v C# – Kompletní programový průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit PDF417 čárový kód** v aplikaci C# bez nekonečného prohledávání fór? Nejste v tom sami. Ať už budujete systém pro vstupenky, zabezpečenou identifikační kartu nebo jen potřebujete rychlý způsob, jak vložit data do tisknutelného formátu, ovládnutí formátu PDF417 vám může ušetřit hodiny pokus‑a‑chyba.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Po uložení můžete PNG otevřít v libovolném prohlížeči obrázků. Pro dvojitou kontrolu, že čárový kód kóduje požadovaná data, použijte `BarCodeReader` od Aspose:
 
-
-
 ## Co se naučíte dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -218,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak vygenerovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Přidat čárový kód do PDF pomocí Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

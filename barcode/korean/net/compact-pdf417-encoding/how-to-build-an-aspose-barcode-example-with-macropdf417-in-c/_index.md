@@ -34,10 +34,6 @@ title: C#에서 MacroPdf417를 사용한 Aspose 바코드 예제 만드는 방�
 url: /ko/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 MacroPdf417를 사용한 Aspose barcode example 만드는 방법
 
 MacroPdf417 바코드를 생성하고 포함된 메타데이터를 읽는 **aspose barcode example**이 필요하다면, 이 가이드는 전체 워크플로우를 보여줍니다. 생성기를 구성하고, 파일 수준 정보를 삽입하고, 이미지를 저장한 뒤 `BarCodeReader`로 동일한 데이터를 디코딩하는 방법을 확인할 수 있습니다.
@@ -217,8 +213,3 @@ Terminator: Set
 이제 MacroPdf417 바코드를 생성하고 풍부한 **barcode metadata**를 삽입하며 이미지를 저장하고 `BarCodeReader`로 데이터를 다시 읽어오는 완전한 **aspose barcode example**을 보유하게 되었습니다. 위 단계를 따라 하면 파일 ID, 타임스탬프, 혹은 Aspose가 지원하는 다른 바코드 유형에 맞게 코드를 쉽게 변형할 수 있습니다.
 
 추가 메타데이터 필드를 실험해 보거나 이미지 형식을 변경하고, 생성기를 더 큰 애플리케이션에 통합해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Jak ustawić szerokość i dostosować wysokość kodu kreskowego GS1 Dat
 url: /pl/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić szerokość i dostosować wysokość dla kodu kreskowego GS1 DataBar Omni‑Directional w C#
 
 Ustawienie szerokości kodu kreskowego GS1 DataBar Omni‑Directional jest częstym zadaniem, gdy potrzebujesz dokładnych wymiarów dla urządzeń skanujących. W tym samouczku dowiesz się również **jak zmienić wysokość**, aby kod kreskowy idealnie pasował do Twojego układu. Poradnik przeprowadzi Cię przez cały proces, od konfiguracji projektu po w pełni działający przykład kodu.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

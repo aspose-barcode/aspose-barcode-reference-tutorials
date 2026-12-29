@@ -26,9 +26,7 @@ Make sure to keep dash and hyphen.
 
 Now produce final content with same markdown and shortcodes.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # 產生條碼影像 – 一維 Code 93 使用 Aspose.BarCode
 
@@ -148,10 +146,3 @@ catch (Exception e)
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

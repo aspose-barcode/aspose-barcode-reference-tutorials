@@ -50,10 +50,6 @@ title: Jak v Pythonu generovat DataMatrix čárový kód pomocí Aspose.BarCode
 url: /cs/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat DataMatrix čárový kód v Pythonu s Aspose.BarCode
 
 Pokud potřebujete **vygenerovat DataMatrix čárový kód** v Pythonu a **zakódovat ruský text**, tento návod vám ukáže přesné kroky. Uvidíte kompletní, spustitelný příklad, který vytvoří rozšířený kódový text, nakonfiguruje čárový kód a uloží obrázek v jediném skriptu.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ja/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for DataMatrix を使用した .NET のバーコード画像作成
 
 このチュートリアルでは、Aspose.BarCode を使用して DataMatrix コードを生成および読み取る **create barcode image .NET** アプリケーションの作成方法を学びます。製造ラベルにバーコードを埋め込む必要がある場合や在庫管理を自動化したい場合でも、このガイドはプロジェクトのセットアップからバーコードの読み取りまでのすべての手順を案内し、迅速に信頼できるソリューションを実装できるようにします。
@@ -208,11 +204,3 @@ A: はい、.NET Framework 4.0 以降、.NET Core 2.0 以降、そして .NET 
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/net/datamatrix-barcode-reading/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как использовать генерацию штрихкодов A
 url: /ru/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать генерацию штрих‑кодов Aspose для настройки размера штрих‑кода в C#
 
 Если вам нужно выполнить генерацию штрих‑кода Aspose и точно контролировать размер результата, это руководство покажет полный процесс. Вы увидите, как задать ширину модуля, изменить высоту полосы и сохранить результат в виде PNG‑изображения — всё в нескольких лаконичных шагах.
@@ -172,8 +168,3 @@ namespace BarcodeDemo
 - [Как настроить размеры штрих‑кода в Java с Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Как задать пользовательский размер штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Установка отступов штрих‑кода в Java – регулировка расстояния изображения штрих‑кода с Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

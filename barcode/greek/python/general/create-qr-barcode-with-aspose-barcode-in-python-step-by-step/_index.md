@@ -55,10 +55,6 @@ title: Δημιουργία QR barcode με το Aspose.BarCode σε Python – 
 url: /el/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία QR barcode με Aspose.BarCode σε Python – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε QR barcode** σε Python, αυτό το tutorial σας καθοδηγεί σε όλη τη διαδικασία χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Είτε κωδικοποιείτε IDs προϊόντων, πολυγλωσσικό κείμενο ή προσαρμοσμένα δεδομένα, θα δείτε πώς να δημιουργήσετε ένα εκτεταμένο codetext, να ρυθμίσετε τις οπτικές παραμέτρους και να αποθηκεύσετε την τελική εικόνα σε ένα ενιαίο, εκτελέσιμο script.
@@ -261,8 +257,3 @@ print(f"Barcode saved to {output_file}")
 - [Πώς να δημιουργήσετε dotcode extended codetext με Aspose.BarCode για .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Δημιουργία barcode aspose .net - Διαμόρφωση κειμένου DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Πώς να δημιουργήσετε Quiet Zone για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

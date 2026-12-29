@@ -35,10 +35,6 @@ title: Παράδειγμα δημιουργού barcode σε C# – ορισμ�
 url: /el/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα δημιουργού barcode σε C# – ορισμός πλάτους και ύψους
 
 Αν χρειάζεστε ένα **barcode generator example** σε C#, αυτός ο οδηγός σας δείχνει πώς να ορίσετε το πλάτος της διάστασης X, πώς να αλλάξετε το ύψος των γραμμών, και πώς να δημιουργήσετε ένα αρχείο εικόνας barcode. Θα δείτε ένα πλήρες, εκτελέσιμο πρόγραμμα που παράγει δύο αρχεία PNG με διαφορετικά ύψη.
@@ -219,8 +215,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

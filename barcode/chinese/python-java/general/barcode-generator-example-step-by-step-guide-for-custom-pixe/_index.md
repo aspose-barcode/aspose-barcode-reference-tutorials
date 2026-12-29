@@ -74,10 +74,6 @@ title: 条形码生成器示例——自定义像素尺寸的逐步指南
 url: /zh/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器示例 – 自定义像素尺寸的分步指南
 
 如果你需要一个 **条形码生成器示例**，能够控制每个像素，本指南将完整演示如何实现。你将学习设置模块宽度、定义固定条码高度，并生成 Planet 和 RM4SCC 条码，确保尺寸可预测。
@@ -284,8 +280,3 @@ namespace BarcodeDemo
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

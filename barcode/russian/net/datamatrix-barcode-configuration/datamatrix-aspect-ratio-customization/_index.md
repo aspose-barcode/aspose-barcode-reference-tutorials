@@ -60,10 +60,6 @@ url: /ru/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PNG штрих‑кода – Соотношение сторон DataMatrix – Aspose.BarCode
 
 Создание **barcode PNG** с пользовательским соотношением сторон DataMatrix является распространённым требованием, когда необходимо **create barcode PNG** файлы, соответствующие определённым ограничениям макета. В этом руководстве мы пройдём точные шаги по **create barcode PNG** файлам с использованием Aspose.BarCode для .NET, объясним, почему может потребоваться изменить соотношение сторон, и покажем, как точно настроить вывод для вашего приложения.
@@ -178,14 +174,8 @@ A: Absolutely – PNG, JPEG, BMP, GIF, TIFF, SVG, and PDF are all supported out 
 **Тестировано с:** Aspose.BarCode 24.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать штрих‑код DataMatrix – Профессиональное руководство с Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
 - [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Освоить кодирование DataMatrix в ASCII с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

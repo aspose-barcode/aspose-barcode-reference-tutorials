@@ -51,10 +51,6 @@ title: Mã vạch databar xếp chồng đa hướng trong C# – Hướng dẫn
 url: /vi/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional barcode in C# – Complete Guide
 
 Bạn đã bao giờ tự hỏi làm thế nào để thiết lập tỷ lệ khía cạnh khi **databar stacked omnidirectional barcode** trong C# chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi tinh chỉnh các mã vạch này cho nhãn bán lẻ hoặc logistics, và tài liệu thường hơi mỏng.  
@@ -227,17 +223,10 @@ Hãy chạy thử mã, thay đổi các số, và xem máy quét “nhảy múa�
 
 Happy coding, and may your labels always scan on the first try!
 
-
 ## What Should You Learn Next?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tùy chỉnh Aspect Ratio của databar stacked omnidirectional trong .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [Điều chỉnh chiều cao Databar một chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Tạo ảnh mã vạch – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Como salvar código de barras e gerar PDF417 com Aspose em C#
 url: /pt/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar código de barras e gerar PDF417 com Aspose em C#
 
 Salvar código de barras usando Aspose.BarCode em C# é uma necessidade comum quando você precisa incorporar dados em um arquivo de imagem. Este guia orienta você através do processo completo de geração de um código de barras PDF417 com macro‑metadata e salvamento do resultado como uma imagem PNG. Ao final, você saberá **como gerar PDF417**, **como definir opções do PDF417** e, mais importante, **como salvar arquivos de código de barras** programaticamente.
@@ -190,8 +186,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como gerar código de barras PDF417 com Aspose – Guia completo](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Como gerar imagem de código de barras PDF417 em C# com Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Como gerar código de barras em C# com Aspose.BarCode e adicionar metadados](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

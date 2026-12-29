@@ -44,10 +44,6 @@ title: C# ile konsol barkod tarayıcısı oluştur – PDF417 barkod örneği
 url: /tr/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konsol barkod tarayıcısı oluşturma C# – PDF417 barkod okuma örneği
 
 `BarCodeReader` Aspose.BarCode'un çekirdek sınıfıdır ve görüntülerden barkodları çözer ve ayrıntılı meta verileri döndürür. Bir görüntüden PDF417 barkod verilerini okumanız gerekiyorsa, bu kılavuz C#'ta **BarCodeReader** sınıfını nasıl kullanacağınızı gösterir. **Konsol barkod tarayıcısı oluşturma** örneğini öğrenecek ve aynı zamanda macro PDF417'ı da işleyip tek bir görüntüde birden fazla barkodu okuyabileceksiniz.
@@ -254,11 +250,3 @@ E: Hasar veya gürültüye karşı dayanıklılığı artırmak için `reader.Re
 - [C'de Pdf417 Okuma – Tam Barkod Okuyucu Örneği](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Pdf417 ile C'de Birden Fazla Barkod Okuma – Tam Kılavuz](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Bir Görüntüden Barkod Çözme – C Barkod Okuyucu Örneği](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

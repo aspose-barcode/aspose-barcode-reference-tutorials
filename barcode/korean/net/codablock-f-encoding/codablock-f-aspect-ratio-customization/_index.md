@@ -57,10 +57,6 @@ url: /ko/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codablock F 종횡비를 Aspose.BarCode for .NET으로 사용자 정의하기
 
 ## 소개
@@ -177,9 +173,3 @@ A: 공식 Aspose.BarCode 문서에는 크기, 색상, 텍스트 등 다양한 �
 - [How to Customize Barcode - Codablock F Encoding with Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Customize DotCode Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

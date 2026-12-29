@@ -45,10 +45,6 @@ title: Créer un code‑barres avec des données en C# – Guide étape par éta
 url: /fr/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code‑barres avec des données en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un code‑barres avec des données** dans une application .NET mais vous ne saviez pas quelles appels d'API utiliser ? Vous n'êtes pas seul. Que vous étiquetiez des stocks, imprimiez des billets ou intégriez des informations dans une numérisation mobile, maîtriser la création de codes‑barres est une compétence pratique pour tout développeur C#.
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Créer un code‑barres PNG – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как создать штрих‑код из текста в C# с по
 url: /ru/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код из текста в C# с помощью Aspose.BarCode
 
 Если вам нужно **создать штрих‑код из текста** в .NET‑приложении, это руководство предоставляет готовое решение. Вы увидите, как **генерировать изображения штрих‑кода PDF417**, управлять шириной модуля, количеством колонок и включать компактный режим, не выходя из IDE.
@@ -216,8 +212,3 @@ namespace Pdf417Demo
 - [Generate PDF417 Barcode in C# – Create PDF417 Barcode C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
 - [How to generate PDF417 barcode with Aspose.BarCode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
 - [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ schemas:
     answer: Yes, you can decode from a byte array or stream.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix Structured Append Configuration with Aspose.BarCode for .NET
 
 If you're a developer looking for **how to read datamatrix** using structured append in your .NET applications, Aspose.BarCode for .NET is your go‑to solution. In this step‑by‑step guide, we’ll walk through generating and decoding DataMatrix barcodes that are split across multiple symbols. By the end of this tutorial you’ll be comfortable creating, configuring, and reading DataMatrix structured append barcodes with Aspose.BarCode for .NET.
@@ -169,9 +165,3 @@ A5: Yes, Aspose.BarCode for .NET supports a wide range of barcode types, includi
 - [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Generate DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Master DataMatrix Macro Configuration with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

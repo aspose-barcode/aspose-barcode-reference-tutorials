@@ -31,10 +31,6 @@ title: C# 條碼閱讀器教學 – 逐步讀取 Macro PDF417 條碼
 url: /zh-hant/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 條碼閱讀器教學 – 逐步讀取 Macro PDF417 條碼
 
 如果你需要一個實際能解碼 Macro PDF417 符號的 **c# barcode reader tutorial**，你來對地方了。本指南將帶你建立 `BarCodeReader` 實例、提取每個 Macro PDF417 欄位，並處理在實務掃描專案中會遇到的邊緣情況。
@@ -187,8 +183,3 @@ Scanning complete. Press any key to exit.
 - [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [如何使用 Aspose.BarCode 在 C# 中建立 Macro PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [如何在 C# 中使用 Macro‑PDF417 設定產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Vytvoření poštovního čárového kódu v C# – Kompletní příklad 
 url: /cs/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření poštovního čárového kódu v C# – Kompletní příklad generátoru
 
 Už jste se někdy zamýšleli, jak **vytvořit poštovní čárový kód** v projektu .NET, aniž byste prohledávali nekonečné dokumentace? Nejste v tom sami. Ať už budujete systém štítků pro poštu nebo automatizujete hromadné poštovné, generování čistého PNG souboru s čárovým kódem je nezbytná dovednost. V tomto tutoriálu projdeme kompletním **příkladem generátoru čárových kódů**, který ukazuje přesně, jak **exportovat soubory s obrázkem čárového kódu** ve **formátu PNG**.
@@ -265,7 +261,6 @@ Každé z těchto rozšíření následuje stejný vzor, který byl předveden v
 
 You
 
-
 ## Co se naučíte dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -273,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

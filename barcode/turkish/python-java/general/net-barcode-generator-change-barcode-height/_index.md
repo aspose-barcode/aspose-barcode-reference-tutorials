@@ -58,10 +58,6 @@ title: .NET barkod oluşturucu – barkod yüksekliğini değiştir
 url: /tr/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – çubuk yüksekliğini değiştir
 
 Hiç **barkod nasıl oluşturulur** diye merak ettiniz mi, onca üçüncü‑taraf aracıyla uğraşmadan? .NET dünyasında bunu yapmanın şaşırtıcı derecede temiz bir yolu var ve ana parça **.net barcode generator**. Sadece birkaç C# satırıyla bir GS1‑Databar Omni‑Directional sembolü oluşturabilir, çubuk yüksekliğini ayarlayabilir ve sonucu bir PNG dosyasına kaydedebilirsiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

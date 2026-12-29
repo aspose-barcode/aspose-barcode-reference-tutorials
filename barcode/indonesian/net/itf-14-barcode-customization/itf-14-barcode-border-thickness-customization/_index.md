@@ -76,10 +76,6 @@ url: /id/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode label produk dengan batas ITF-14 di .NET
 
 Dalam tutorial ini Anda akan belajar cara **membuat barcode label produk** dengan menyesuaikan batas barcode ITF‑14 menggunakan Aspose.BarCode untuk .NET. Kami akan menjelaskan cara mengatur jenis batas, menyesuaikan ketebalannya, dan menyimpan hasilnya sebagai gambar PNG berkualitas tinggi—sempurna untuk label produk, tag pengiriman, atau alur kerja manajemen inventaris apa pun.
@@ -209,10 +205,3 @@ Untuk detail lebih lanjut, jelajahi dokumentasi resmi [Aspose.BarCode for .NET
 - [Cara Membuat Barcode ITF-14 .NET – Tutorial Komprehensif Aspose.BarCode](/barcode/net/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hasilkan Barcode PNG dengan Aspose.BarCode untuk .NET: Bar Dimensi Satu Terisi](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

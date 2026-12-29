@@ -51,10 +51,6 @@ title: 在 C# 中创建 Planet 条形码 – 完整逐步指南
 url: /zh/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建 Planet 条形码 – 完整分步指南
 
 是否曾需要**create planet barcode**图像，但不确定该调整哪些属性？您并不孤单。许多开发者在默认的实心条不符合规范，或条宽必须匹配打印机 DPI 时会遇到障碍。
@@ -270,8 +266,3 @@ catch (Exception ex)
 - [使用 Aspose 创建条形码 - 在 Java 中设置 X 与 Y 维度](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [如何在 Java 中创建 code128 条码并设置条高](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

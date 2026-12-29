@@ -53,10 +53,6 @@ title: Aspose.BarCode を使用して C# で画像からバーコードを読み
 url: /ja/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode を使用して画像からバーコードを読み取る方法
 
 .NET アプリケーションで **画像からバーコードを読み取る方法** が必要な場合、このガイドでは Aspose.BarCode を使用した正確な手順を示します。スキャンした文書、領収書、在庫タグなどを処理する場合でも、バーコードの読み取り、Macro PDF417 メタデータの取得、一般的なエッジケースの処理方法が分かります。
@@ -297,8 +293,3 @@ dotnet run
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to read PDF417 barcode c# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

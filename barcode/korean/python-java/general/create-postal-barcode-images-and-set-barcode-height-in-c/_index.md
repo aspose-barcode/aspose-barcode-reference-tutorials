@@ -30,10 +30,6 @@ title: C#에서 우편 바코드 이미지 생성 및 바코드 높이 설정
 url: /ko/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 이미지 생성 및 바코드 높이 설정
 
 메일링 애플리케이션을 위해 **우편 바코드 이미지 생성**이 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. **바코드 생성기 예제 C#**을 통해 Planet 및 RM4SCC 바코드를 모두 생성하고, 코드를 떠나지 않고 **바코드 높이 변경** 방법을 배울 수 있습니다.
@@ -262,8 +258,3 @@ class PostalBarcodeDemo
 - [C#에서 우편 바코드 생성 – 전체 생성기 예제](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net 바코드 생성기 – 바코드 높이 변경](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [바코드 맞춤 높이 생성 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

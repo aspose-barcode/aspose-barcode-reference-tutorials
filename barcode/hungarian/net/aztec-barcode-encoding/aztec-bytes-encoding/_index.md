@@ -61,10 +61,6 @@ url: /hu/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kódoljuk az Aztec bájtokat a Barcode Generator .NET segítségével
 
 Ebben az átfogó oktatóanyagban megtanulja, **hogyan kódoljuk az Aztec** vonalkódokat a **barcode generator .NET** segítségével, amelyet az Aspose.BarCode biztosít. Kitérünk a könyvtár telepítésére és a névterek importálására, a bájt tömb stringgé alakítására C#-ban, egy 2‑D Aztec vonalkód generálására, a kép mentésére, valamint végül az Aztec vonalkód beolvasására az eredmény ellenőrzéséhez. A végére képes lesz bármilyen bináris payloadot—fájlokat, hash-eket vagy titkosított adatot—közvetlenül egy Aztec szimbólumba ágyazni.
@@ -196,11 +192,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aztec kód szövegkódolás Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

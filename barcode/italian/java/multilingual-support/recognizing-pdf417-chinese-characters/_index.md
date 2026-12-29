@@ -14,10 +14,6 @@ url: /it/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscimento del codice a barre PDF417 con caratteri cinesi in Java
 
 ## Introduzione
@@ -131,10 +127,3 @@ Congratulations! You've learned **how to use Aspose** to recognize PDF417 barcod
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

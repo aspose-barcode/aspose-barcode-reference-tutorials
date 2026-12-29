@@ -37,10 +37,6 @@ title: Cara menghasilkan gambar barcode di C# dengan DataBar Stacked Omni‑Dire
 url: /id/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode di C# dengan DataBar Stacked Omni‑Directional
 
 Jika Anda perlu **cara menghasilkan gambar barcode** dalam aplikasi .NET, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara membuat barcode DataBar Stacked Omni‑Directional, menyesuaikan rasio aspeknya, dan mengekspor hasilnya sebagai file PNG.
@@ -203,8 +199,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk Databar Satu Dimensi menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cara menghasilkan gambar barcode dengan Aspose.BarCode di C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

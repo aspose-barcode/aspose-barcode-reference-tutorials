@@ -36,10 +36,6 @@ title: PDF417 Barkodunu .NET’te Oluşturma – Tam Programlama Rehberi
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 Barkodunu .NET'te Oluşturma – Tam Programlama Rehberi
 
 Hiç .NET uygulamasında **PDF417 barkodu oluşturma** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilmiyor muydunuz? Tek başınıza değilsiniz—geliştiriciler sürekli *barkod nasıl oluşturulur* sorusunu soruyor, belirli bir düzene uyan ve dosya boyutunu şişirmeyen bir barkod istiyorlar.  
@@ -199,8 +195,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF417 Compact PDF417 Oluşturma – Aspose.BarCode ile Nasıl Yapılır](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET ile özelleştirilmiş en‑boy oranına sahip Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

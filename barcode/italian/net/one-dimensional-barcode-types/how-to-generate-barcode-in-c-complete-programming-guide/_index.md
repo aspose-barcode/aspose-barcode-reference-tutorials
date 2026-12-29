@@ -54,10 +54,6 @@ title: Come generare un codice a barre in C# – Guida completa alla programmazi
 url: /it/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre in C# – Guida completa di programmazione
 
 Ti sei mai chiesto **come generare un codice a barre** in C# senza lottare con librerie criptiche? Non sei l'unico. Che tu abbia bisogno di una piccola etichetta di inventario o di un elegante QR per un biglietto, creare un codice a barre programmaticamente può far risparmiare davvero tempo. In questo tutorial percorreremo ogni passaggio—**come impostare le dimensioni**, regolare il layout e infine esportare un **generatore di codici a barre per immagini PNG**.
@@ -272,8 +268,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare un codice a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
 - [Come generare un codice a barre – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

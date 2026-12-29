@@ -34,10 +34,6 @@ title: إنشاء رمز شريطي PDF417 كملف PNG في C# – دليل خ�
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شيفرة PDF417 كصورة PNG في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء شيفرة PDF417** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية إنشاء الشيفرة وحفظها كصورة PNG. ستتعلم كيفية تكوين تخطيط الشيفرة، وتحديد عدد الأعمدة والصفوف، وإنتاج ملف يمكن استخدامه في إدارة المخزون، أو التذاكر، أو سيناريوهات المسح عبر الهاتف المحمول.
@@ -180,8 +176,3 @@ class Program
 - [كيفية إنشاء شيفرة PDF417 – دليل برمجة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [كيفية إنشاء شيفرة PDF417 في C# وتحديد حجم الشيفرة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [كيفية إنشاء شيفرة PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

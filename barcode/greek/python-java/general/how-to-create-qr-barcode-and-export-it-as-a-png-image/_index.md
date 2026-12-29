@@ -55,10 +55,6 @@ title: Πώς να δημιουργήσετε κωδικό QR και να τον
 url: /el/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε QR barcode και να το εξάγετε ως εικόνα PNG
 
 Αν χρειάζεστε **να δημιουργήσετε QR barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε QR** κώδικες, να ρυθμίσετε μια **Micro QR** έκδοση, και **να δημιουργήσετε αρχεία QR image** που μπορούν να χρησιμοποιηθούν σε αναφορές, κινητές εφαρμογές ή έντυπο υλικό. Η λύση λειτουργεί με την πιο πρόσφατη έκδοση του Aspose.BarCode για .NET (v23.9) και απαιτεί μόνο λίγες γραμμές κώδικα C#.
@@ -235,8 +231,3 @@ QR barcode saved to QRVersionM4.png
 - [Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Δημιουργία εικόνας barcode και αποθήκευση σε μορφή PNG σε C# με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Πώς να δημιουργήσετε micro pdf417 barcode και να δημιουργήσετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

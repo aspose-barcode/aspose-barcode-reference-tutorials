@@ -58,10 +58,6 @@ title: Aspose.BarCode kullanarak metinden barkod oluşturma – C# Rehberi
 url: /tr/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metinden barkod oluşturma Aspose.BarCode – C# Kılavuzu
 
 Aspose.BarCode kullanarak metinden barkod oluşturmak şaşırtıcı derecede basittir. Bu öğreticide **barkod nasıl oluşturulur** adımını, sütun düzenini ayarlamayı ve sonunda **barkod görüntüsünü** PNG dosyası olarak kaydetmeyi göstereceğiz. Biletleme sistemi, depo etiket yazıcısı oluşturuyor ya da sadece QR‑stil kodlarla deneme yapıyor olun, aşağıdaki adımlar sizi hızlıca hedefe ulaştıracak.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Barkod Nasıl Oluşturulur – Code 39 Konfigürasyonu Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Barkod Görüntüsü Oluşturma – Code 93 Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur Aspose.BarCode for .NET ile](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

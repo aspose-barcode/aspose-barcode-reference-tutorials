@@ -31,10 +31,6 @@ title: Cách tạo hình ảnh mã vạch với kích thước tùy chỉnh tron
 url: /vi/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch với kích thước tùy chỉnh trong C#
 
 Nếu bạn cần **cách tạo mã vạch** cho tự động hoá bưu chính, theo dõi tồn kho, hoặc vé sự kiện, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy trong C#. Bạn cũng sẽ học **cách thay đổi kích thước mã vạch** và **xuất tệp hình ảnh mã vạch** ở định dạng PNG mà không rời khỏi IDE của mình.
@@ -188,8 +184,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo Mã DataMatrix Bằng Aspose.BarCode cho .NET – Hướng Dẫn Từng Bước](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Cách tạo mã Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách Tạo và Điều Chỉnh Chiều Cao Mã Vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

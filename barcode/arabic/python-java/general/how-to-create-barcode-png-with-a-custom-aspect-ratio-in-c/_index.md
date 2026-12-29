@@ -31,10 +31,6 @@ title: كيفية إنشاء باركود PNG بنسبة أبعاد مخصصة �
 url: /ar/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة PNG للباركود بنسبة عرض إلى ارتفاع مخصصة في C#
 
 إذا كنت بحاجة إلى **create barcode PNG** في C#، يوضح لك هذا الدليل **how to set aspect ratio** 15 لباركود DataBar مكدس متعدد الاتجاهات. سنستعرض كل استدعاء API، نشرح لماذا نسبة العرض إلى الارتفاع مهمة، ونقدم لك مثالًا كاملاً قابلاً للتنفيذ يمكنك إضافته إلى أي مشروع .NET.
@@ -176,8 +172,3 @@ class Program
 - [كيفية إنشاء صور PNG للباركود databar باستخدام C# و Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [كيفية إنشاء باركود databar مكدس في C# باستخدام Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [تخصيص نسبة العرض إلى الارتفاع لباركود databar مكدس متعدد الاتجاهات في .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: C#でPDF417バーコードを読み取る方法 – 完全ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを読む方法 – 完全ガイド
 
 .NET アプリケーションで **PDF417 の読み取り方法** が必要な場合、このチュートリアルはすぐに実行できるソリューションを提供します。単一画像から複数のバーコードを読み取り、完全な MacroPdf417 データセットを抽出し、コンソールに表示する方法を学びます。このアプローチは Aspose.BarCode for .NET ライブラリで動作し、数行のコードだけで実装できます。
@@ -222,8 +218,3 @@ namespace Pdf417ReaderDemo
 - [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [Java でトルコ文字を含む PDF417 バーコードを読む方法](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Java で Aspose を使用した PDF417 バーコード（中国語）](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

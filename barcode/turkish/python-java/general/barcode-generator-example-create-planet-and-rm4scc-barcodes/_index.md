@@ -50,10 +50,6 @@ title: Barkod oluşturucu örneği – Özel yükseklikte Planet ve RM4SCC barko
 url: /tr/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator example – create Planet and RM4SCC barcodes with custom height
 
 Eğer bir **barcode generator example** arıyorsanız, bu kılavuz size tamamen çalıştırılabilir bir çözüm sunar. **Planet barkod** görüntülerinin nasıl oluşturulacağını, **barkod yüksekliğinin nasıl ayarlanacağını** öğrenecek ve otomatik ile manuel boyutlandırma arasındaki küçük farkları anlayacaksınız.
@@ -222,17 +218,10 @@ Bu **barcode generator example**, hem **planet barkodunun nasıl oluşturulacağ
 
 Senaryoyu uyarlamaktan, sonuçlarınızı paylaşmaktan ve bir sonraki ekleyeceğiniz barkod türlerini bize bildirmekten çekinmeyin!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode PDF417 (Enkoding PDF417 Kompak)
 
 ## Introduction
@@ -77,38 +73,27 @@ Aspose.BarCode memungkinkan Anda mengatur properti `ErrorLevel` (0‑8). Level y
 ## Compact PDF417 Encoding Tutorials
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](./generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 
-
 ### [How to create micro pdf417 barcode and generate PNG in C#](./how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
 
 ### [Cara membuat barcode micro PDF417 di C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
 ### [Cara membuat barcode micro PDF417 di C# dan menghasilkan gambar barcode](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
 
-
 ### [How to read PDF417 barcode in C# – full barcode reader guide](./how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-
 
 ### [Cara membaca barcode PDF417 di C# – panduan pemrograman lengkap](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
 
-
 ### [Cara membaca barcode PDF417 di C# dengan Aspose – panduan langkah‑demi‑step‑by‑step](./how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
 
 ### [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [Create PDF417 barcode in C# using Aspose.BarCode – step‑by‑step guide](./create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
 
 ### [How to generate PDF417 barcode in C# – complete programming guide](./how-to-generate-pdf417-barcode-in-c-complete-programming-gui/)
 
-
 ### [How to generate PDF417 barcode in C# – complete programming guide](./how-to-generate-pdf417-barcode-in-c-complete-programming-guide/)
-
 
 ### [Creating Compact PDF417 Barcodes](./compact-pdf417-basic-configuration/)
 Pelajari cara menghasilkan barcode Compact PDF417 menggunakan Aspose.BarCode untuk .NET. Panduan komprehensif dengan instruksi langkah‑demi‑step‑by‑step dan contoh kode.
@@ -226,13 +211,6 @@ A: Tidak diperlukan font eksternal; pustaka menangani semua rendering secara int
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [How to create PDF417 barcodes with Aspose.BarCode in C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 

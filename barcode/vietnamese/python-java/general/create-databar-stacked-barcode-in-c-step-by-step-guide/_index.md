@@ -36,10 +36,6 @@ title: Tạo mã vạch Databar xếp chồng trong C# – hướng dẫn từng
 url: /vi/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch databar stacked trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch databar stacked** dưới dạng hình ảnh trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng cách sử dụng thư viện Aspose.BarCode. Bạn sẽ học cách đặt kích thước X, thay đổi tỷ lệ khung hình của mã vạch và lưu kết quả dưới dạng tệp PNG—tất cả trong một vài bước ngắn gọn.
@@ -186,8 +182,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

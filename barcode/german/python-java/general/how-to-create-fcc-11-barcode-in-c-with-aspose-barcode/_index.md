@@ -55,10 +55,6 @@ title: Wie man einen FCC‑11-Barcode in C# mit Aspose.BarCode erstellt
 url: /de/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen FCC 11‑Barcode in C# mit Aspose.BarCode erstellt
 
 Wenn Sie einen **FCC 11‑Barcode** in einer .NET‑Anwendung **erstellen** müssen, zeigt Ihnen diese Anleitung den genauen Code, der dafür erforderlich ist. Sie sehen, wie Sie die Barcode‑Abmessungen konfigurieren, die richtige Codierungstabelle auswählen und das Ergebnis als PNG‑Datei speichern.
@@ -224,8 +220,6 @@ Diese praxisnahen Tipps stammen aus realen Einsätzen von Post‑Barcode‑Lösu
 
 Unten finden Sie ein eigenständiges Programm, das Sie in ein neues Konsolenprojekt (`dotnet new console`) kopieren und ohne Änderungen ausführen können.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -233,8 +227,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Barcode in Java generiert – Australia Post Barcode mit Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Ein‑dimensionalen Databar GS1‑Codierung mit Aspose.BarCode erstellen](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Wie man die Quiet‑Zone für Code 16K in .NET mit Aspose.BarCode erstellt](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية استخدام مولد الباركود Aspose بلغة C# ل
 url: /ar/net/compact-pdf417-encoding/how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose Barcode Generator C# لإنشاء شيفرة MacroPdf417
 
 إذا كنت بحاجة إلى إنشاء شيفرة MacroPdf417 في C#، فإن **Aspose Barcode Generator C#** توفر واجهة برمجة تطبيقات مختصرة تتعامل مع كل من صورة الشيفرة والبيانات الوصفية للماكرو المطلوبة. يوضح لك هذا الدليل بالضبط كيفية إضافة معلومات الماكرو وتوليد صورة شيفرة PDF417 في بضع خطوات فقط.
@@ -209,8 +205,3 @@ namespace MacroPdf417Demo
 - [كيفية إنشاء شيفرة macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [كيفية توليد شيفرة PDF417 في C# باستخدام Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
 - [مثال Aspose barcode: توليد Macro PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

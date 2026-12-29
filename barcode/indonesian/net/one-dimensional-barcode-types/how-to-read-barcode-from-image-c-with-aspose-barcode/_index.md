@@ -34,10 +34,6 @@ title: Cara membaca barcode dari gambar C# dengan Aspose.BarCode
 url: /id/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membaca barcode dari gambar C# dengan Aspose.BarCode
 
 Jika Anda perlu **membaca barcode dari gambar C#**, tutorial ini menunjukkan solusi siap‑jalan. Anda akan belajar cara memuat file PNG, memanggil `BarCodeReader` Aspose.BarCode, dan mengekstrak metadata Macro PDF417 yang banyak digunakan oleh sistem pengiriman dan inventaris.
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [Cara mendekode barcode PDF417 di C# dan membaca gambar barcode C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Hasilkan gambar barcode PDF417 dengan Aspose.BarCode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

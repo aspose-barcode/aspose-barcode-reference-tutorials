@@ -34,10 +34,6 @@ title: Tạo hình ảnh micro PDF417 trong C# – hướng dẫn từng bước
 url: /vi/net/compact-pdf417-encoding/create-micro-pdf417-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh micro PDF417 trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo hình ảnh micro PDF417** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chỉ với vài dòng C#. Bạn sẽ thấy mã chính xác để tạo mã vạch PDF417 bằng C# và cách điều chỉnh kích thước, số cột và định dạng tệp.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách Tạo Mã Vạch PDF417 – Mã Hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

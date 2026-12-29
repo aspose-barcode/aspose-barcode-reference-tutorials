@@ -34,10 +34,6 @@ title: Barkod Nasıl Ayarlanır – Tam C# Rehberi
 url: /tr/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Ayarlama – Tam C# Rehberi
 
 Eğer bir .NET projesinde **how to set barcode** parametrelerini ayarlamayı arıyorsanız, bu öğretici tam olarak ihtiyacınız olan adımları gösterir. **how to generate barcode** görüntülerini nasıl oluşturacağınızı, bir Databar barkodu nasıl yaratacağınızı ve çubuk yüksekliğini piksel‑piksel nasıl kontrol edeceğinizi — temiz, üretime hazır C# kodu ile öğreneceksiniz.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET ile Özel En‑Boy Oranı Kullanarak Aztec Barkod Nasıl Oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

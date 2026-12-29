@@ -54,10 +54,6 @@ url: /vi/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch java – thêm mã vạch vào PDF bằng Aspose
 
 ## Giới thiệu
@@ -191,10 +187,3 @@ Bạn giờ đã biết **how to generate barcode Java** và nhúng nó vào tà
 - [Thêm Mã Vạch vào PDF – Cơ Bản về Mã Vạch](/barcode/java/barcode-basics/)
 - [Cách Tạo Hình Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Tạo Mã Vạch Java: Lưu vào Luồng với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

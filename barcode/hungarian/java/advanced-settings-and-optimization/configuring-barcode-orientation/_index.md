@@ -57,10 +57,6 @@ title: Hogyan lehet felismerni a barcode tájolását Java‑ban az Aspose.BarCo
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet felismerni a vonalkód tájolását Java-ban az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -194,10 +190,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java-ban az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Vonalkód olvasása Java: Nagy teljesítményű vonalkód olvasó a gyorsabb képfeldolgozáshoz](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Hogyan olvassunk 1D vonalkódokat Java-ban az Aspose.BarCode használatával](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

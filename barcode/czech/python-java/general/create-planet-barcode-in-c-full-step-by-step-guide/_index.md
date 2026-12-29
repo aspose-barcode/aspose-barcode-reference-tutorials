@@ -53,10 +53,6 @@ title: Vytvořte Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce
 url: /cs/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Planet čárového kódu v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit planet čárový kód** obrázky, ale nebyli jste si jisti, které vlastnosti upravit? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výchozí plně vyplněné pruhy nesplňují požadavky specifikace, nebo když šířka pruhu musí odpovídat DPI tiskárny.  
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

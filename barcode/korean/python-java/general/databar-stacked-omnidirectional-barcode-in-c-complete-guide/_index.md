@@ -49,10 +49,6 @@ title: C#에서 데이터바 스택형 전방향 바코드 – 완전 가이드
 url: /ko/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 databar stacked omnidirectional 바코드 – 완전 가이드
 
 C#에서 **databar stacked omnidirectional 바코드**의 종횡비를 설정하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 소매 또는 물류 라벨용 바코드를 미세 조정하려다 막히곤 하는데, 문서가 다소 부족하게 느껴질 때가 많습니다.  
@@ -232,8 +228,3 @@ C#에서 **databar stacked omnidirectional** 바코드를 생성하는 것은 �
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

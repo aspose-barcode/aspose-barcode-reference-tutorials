@@ -73,10 +73,6 @@ title: Genera codice a barre PDF417 in C# – Crea codice a barre PDF417 C#
 url: /it/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera codice a barre PDF417 in C# – Guida completa di programmazione
 
 Ti sei mai chiesto come **generare un codice a barre PDF417** in un'applicazione C# senza dover setacciare infinite discussioni nei forum? Non sei il solo. Che tu stia costruendo un sistema di biglietteria, una carta d'identità sicura, o semplicemente abbia bisogno di un modo rapido per incorporare dati in un formato stampabile, padroneggiare il formato PDF417 può farti risparmiare ore di tentativi ed errori.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Dopo il salvataggio, puoi aprire il PNG con qualsiasi visualizzatore di immagini. Per verificare che il codice a barre codifichi i dati desiderati, usa il `BarCodeReader` di Aspose:
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -218,8 +212,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Libreria barcode Java – Aggiungere un codice a barre a PDF usando Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

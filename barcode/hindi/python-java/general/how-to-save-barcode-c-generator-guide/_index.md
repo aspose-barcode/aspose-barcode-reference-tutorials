@@ -35,10 +35,6 @@ title: बारकोड को कैसे सहेजें – C# जे�
 url: /hi/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड कैसे सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **बारकोड कैसे सहेजें** फ़ाइलें सीधे अपने C# ऐप से? आप अकेले नहीं हैं—डेवलपर्स को लगातार एक भरोसेमंद तरीका चाहिए DataBar जेनरेट करने का और फिर उस बारकोड इमेज को इनवॉइस, टिकट या प्रोडक्ट लेबल के लिए एक्सपोर्ट करने का। इस गाइड में हम एक संक्षिप्त, एंड‑टू‑एंड समाधान दिखाएंगे जो **BarcodeGenerator** क्लास का उपयोग करता है, ताकि आप DataBar जेनरेट कर सकें, aspect ratio को समायोजित कर सकें, और अंत में कुछ ही कोड लाइनों में बारकोड इमेज को एक्सपोर्ट कर सकें।
@@ -239,8 +235,3 @@ namespace BarcodeDemo
 - [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET के साथ कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [बारकोड कैसे जेनरेट करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

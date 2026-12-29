@@ -34,10 +34,6 @@ title: Jak vygenerovat čárový kód PDF417 v C# – kompletní průvodce krok 
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PDF417 čárový kód v C# – kompletní průvodce krok za krokem
 
 Ever needed to **generate PDF417 barcode** but weren’t sure which settings to tweak? You’re not the only one—many developers hit the same wall when they first play with 2‑D barcodes. The good news? With a few lines of C# you can turn any string into a scannable PDF417 image, control its exact size, and even define a custom column‑row layout.
@@ -224,11 +220,6 @@ The following tutorials cover closely related topics that build on the technique
 **Tested with:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Generate Micro Pdf417 Barcode In C Complete Guide](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

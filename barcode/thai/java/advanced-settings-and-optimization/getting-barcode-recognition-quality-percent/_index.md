@@ -48,10 +48,6 @@ url: /th/java/advanced-settings-and-optimization/getting-barcode-recognition-qua
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงเปอร์เซ็นต์คุณภาพบาร์โค้ดโดยใช้ Aspose.Barcode Java
 
 ## บทนำ
@@ -160,8 +156,6 @@ A5: มี, ตัวอย่างโค้ดที่ครอบคลุ�
 **ทดสอบด้วย:** Aspose.Barcode Java 24.11  
 **ผู้เขียน:** Aspose  
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [อ่านบาร์โค้ดจากภาพ – เชี่ยวชาญการสกัดข้อมูลส่วนของบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
@@ -193,10 +187,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     System.out.println("Percent: " + percent);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cara membuat barcode planet PNG dengan Python
 url: /id/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat planet barcode PNG dengan Python
 
 Jika Anda perlu **membuat planet barcode PNG**, tutorial ini akan memandu Anda melalui proses lengkap menggunakan Python. Anda juga akan belajar **cara menghasilkan planet barcode** langkah demi langkah, mengonfigurasi tampilannya, dan menyimpan hasilnya sebagai gambar PNG berkualitas tinggi.
@@ -183,8 +179,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat barcode png di Python – Panduan Lengkap Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Buat barcode PNG di Python – panduan langkah demi langkah](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Cara membuat planet barcode dengan bar terisi dan kosong](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

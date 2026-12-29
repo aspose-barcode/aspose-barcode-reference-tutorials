@@ -53,10 +53,6 @@ title: C# 條碼產生器範例 – 設定欄、列及匯出圖像
 url: /zh-hant/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 條碼產生器範例 – 完整教學
 
 有沒有想過如何在 C# 中建立 **barcode generator example**，讓你可以調整欄位、列，然後將結果匯出為影像？你並不孤單。許多開發者在需要快速產生支援自訂版面配置的 DataBar Expanded Stacked 條碼時，常會卡住。於本教學中，我們將一步一步解決此問題，示範 **how to set columns**、**how to set rows**，最後 **export barcode image** 檔案——全部使用乾淨、可投入生產的程式碼。
@@ -275,8 +271,3 @@ static void Main(string[] args)
 - [建立 DotCode 條碼影像 – 列與欄 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [建立條碼影像 C# – 設定 Codablock F 列與欄](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

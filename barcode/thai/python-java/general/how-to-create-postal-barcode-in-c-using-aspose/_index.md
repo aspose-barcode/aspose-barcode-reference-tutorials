@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose
 
 หากคุณต้องการ **สร้างบาร์โค้ดไปรษณีย์** สำหรับกระบวนการส่งจดหมาย คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีการกำหนดค่าอ็อบเจ็กต์สร้างบาร์โค้ด C# ปรับขนาด และสร้างภาพ PNG ที่ตรงตามมาตรฐานไปรษณีย์
@@ -157,8 +153,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทเรียน Aspose.BarCode อย่างครอบคลุม](/barcode/english/net/)
 - [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [วิธีสร้าง Quiet Zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

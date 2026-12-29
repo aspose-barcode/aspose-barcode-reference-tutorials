@@ -52,10 +52,6 @@ title: 如何在 Java 中使用 Aspose.BarCode 偵測條碼方向
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.BarCode 偵測條碼方向
 
 ## 介紹
@@ -187,8 +183,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [從影像讀取條碼 – 精通 Java 中的條碼區域提取 (Aspose.BarCode)](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Read Barcode Java: 高效能條碼讀取器加速影像處理](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [如何使用 Aspose.BarCode 在 Java 中讀取 1D 條碼](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

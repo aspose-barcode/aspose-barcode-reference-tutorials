@@ -34,10 +34,6 @@ title: Membuat barcode RM4SCC C# – panduan langkah demi langkah
 url: /id/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode RM4SCC C# – panduan langkah demi langkah
 
 Jika Anda perlu **create RM4SCC barcode C#** dengan cepat, panduan ini menunjukkan contoh lengkap yang dapat dijalankan. Anda juga akan melihat **barcode generator example C#** yang mendemonstrasikan **how to generate Planet barcode** dalam proyek yang sama.  
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Generator barcode C# – buat contoh barcode Planet dan RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Buat barcode RM4SCC C# dan atur tinggi barcode](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [Buat Barcode Planet di C# – Panduan Langkah demi Langkah Lengkap](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

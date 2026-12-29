@@ -65,10 +65,6 @@ url: /ar/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود جافا – إنشاء باركود أستراليا بوست في جافا
 
 ## مقدمة
@@ -191,11 +187,3 @@ generator.save(dataDir + "australiaPostBarcode.png");
 - [كيفية إنشاء باركود جافا – دليل التكوين الكامل](/barcode/java/barcode-configuration/)
 - [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [إنشاء باركود جافا – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

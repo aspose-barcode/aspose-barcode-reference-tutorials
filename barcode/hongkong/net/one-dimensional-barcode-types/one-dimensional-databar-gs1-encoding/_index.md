@@ -8,10 +8,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-enco
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 建立一維 Databar GS1 編碼
 
 在本教學中，您將 **create one-dimensional databar** 條碼，符合 GS1 標準，使用 .NET 的 Aspose.BarCode 函式庫。無論您需要嚴格的 GS1 驗證或較彈性的條碼，我們都會逐步說明——從安裝函式庫到處理編碼例外——讓您能在自己的應用程式中產生可靠的條碼。
@@ -127,10 +123,3 @@ GS1 編碼是一種標準化的方式，用於在條碼內結構化資料（例�
 **最後更新：** 2026-03-07  
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ko/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용한 Java 패치 바코드 생성
 
 ## 소개
@@ -226,10 +222,3 @@ A: [Aspose.BarCode for Java documentation](https://reference.aspose.com/barcode/
 - [Aspose로 바코드 생성 - Java에서 X 및 Y 차원 설정](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Aspose.BarCode를 사용하여 Java에서 code128 바코드 이미지 생성 방법](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ title: C#에서 Aspose를 사용하여 바코드 생성하는 방법
 url: /ko/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 C#에서 바코드 생성 방법
 
 C#에서 바코드를 생성하는 방법은 Aspose.BarCode 라이브러리를 사용하면 간단합니다. 이 튜토리얼에서는 **Aspose로 바코드 생성**을 단계별로 보여주며, MacroPdf417 형식, 일반적인 외관 설정 및 결과를 PNG 이미지로 저장하는 방법을 다룹니다.
@@ -266,7 +262,6 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 
 You now know **how to generate barcode** in C# using Aspose.BarCode and, specifically, how to **create barcode with Aspose** for the MacroPdf417 symbology. The tutorial covered installation, configuration of appearance and macro‑specific fields
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -274,8 +269,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose를 사용하여 C#에서 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose.BarCode for .NET를 사용하여 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

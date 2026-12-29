@@ -32,10 +32,6 @@ title: Cách đọc mã vạch PDF417 trong C# – hướng dẫn đầy đủ
 url: /vi/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch PDF417 trong C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách đọc PDF417** trong một ứng dụng .NET, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ học cách đọc nhiều mã vạch từ một hình ảnh duy nhất, trích xuất toàn bộ bộ dữ liệu MacroPdf417, và hiển thị chúng trên console. Cách tiếp cận này hoạt động với thư viện Aspose.BarCode cho .NET và chỉ yêu cầu vài dòng mã.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch PDF417 – Mã hóa PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Cách đọc mã vạch PDF417 với ký tự Thổ Nhĩ Kỳ trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Cách sử dụng Aspose cho mã vạch PDF417 (Tiếng Trung) trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

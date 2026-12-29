@@ -29,10 +29,6 @@ title: C#でGS1バーコード画像を作成 – バーコードをC#で素早�
 url: /ja/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でGS1バーコード画像を作成 – バーコードC#の生成方法
 
 Ever needed to **gs1バーコード画像を作成** for a packing label but weren’t sure where to start? You’re not alone. In this tutorial you’ll see exactly **バーコードC#の生成方法** code that produces GS1‑MicroPDF417 images in a matter of minutes.
@@ -188,8 +184,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーンの作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーンの作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode を使用したバーコード生成 – Code 39 の設定方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

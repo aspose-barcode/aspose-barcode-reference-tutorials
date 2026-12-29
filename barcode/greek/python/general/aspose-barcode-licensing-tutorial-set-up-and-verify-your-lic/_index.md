@@ -39,10 +39,6 @@ title: Οδηγός αδειοδότησης barcode Aspose – ρυθμίστε
 url: /el/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose barcode licensing tutorial – ρύθμιση και επαλήθευση της άδειας σας σε Python
 
 Αν χρειάζεστε ένα **aspose barcode licensing tutorial**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να φορτώσετε την άδεια από ένα αρχείο και, προαιρετικά, από ένα ρεύμα. Η σωστή αδειοδότηση αποτρέπει το υδατογράφημα “Trial version” και ενεργοποιεί όλες τις δυνατότητες barcode.
@@ -195,8 +191,3 @@ def apply_aspose_license(path_or_stream):
 - [Πώς να ορίσετε την άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Πώς να εκτυπώσετε την έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

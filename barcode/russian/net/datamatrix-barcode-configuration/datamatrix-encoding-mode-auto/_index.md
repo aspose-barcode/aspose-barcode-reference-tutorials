@@ -47,10 +47,6 @@ url: /ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать DataMatrix штрих‑код C# – Авто режим
 
 В современном быстро меняющемся цифровом мире **how to read datamatrix** быстро и надёжно является ключевым для учёта запасов, безопасного обращения с документами и множества других корпоративных сценариев. В этом руководстве мы покажем, как сгенерировать DataMatrix штрих‑код в режиме *Auto* с помощью Aspose.BarCode для .NET, а затем как считать этот штрих‑код в C#. Независимо от того, следуете ли вы руководству по штрих‑коду или вам нужен готовый пример кода, вы получите готовое к продакшн‑использованию решение, которое можно добавить в любой проект .NET.
@@ -164,10 +160,3 @@ A: Aspose.BarCode поддерживает UTF‑8, ASCII и другие код
 - [Как считывать DataMatrix штрих‑коды с помощью Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Конфигурация Structured Append для DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Программирование чтения DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ title: Tạo mã vạch PDF417 trong .NET – Hướng dẫn lập trình đầy
 url: /vi/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch PDF417 trong .NET – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo mã vạch PDF417** trong một ứng dụng .NET nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi *cách tạo mã vạch* sao cho phù hợp với bố cục cụ thể mà không làm tăng kích thước tệp.
@@ -196,8 +192,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

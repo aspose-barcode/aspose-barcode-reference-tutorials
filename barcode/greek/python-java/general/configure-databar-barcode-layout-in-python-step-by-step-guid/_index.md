@@ -65,10 +65,6 @@ title: Διαμόρφωση διάταξης κωδικού Databar σε Python 
 url: /el/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση διάταξης barcode Databar σε Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **διαμόρφωση διάταξης barcode Databar σε Python**, αυτός ο οδηγός σας καθοδηγεί σε όλη τη διαδικασία. Θα δείτε πώς να ορίσετε τον αριθμό των στηλών ή των γραμμών για ένα barcode Databar Expanded Stacked και πώς να αποθηκεύσετε την προκύπτουσα εικόνα με μία μόνο κλήση στη βιβλιοθήκη δημιουργίας barcode.
@@ -248,8 +244,3 @@ print(f"Row layout saved to {row_path}")
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

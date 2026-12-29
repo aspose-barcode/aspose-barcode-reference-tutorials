@@ -34,10 +34,6 @@ title: जावा में डेटाबार एक्सपैंडे�
 url: /hi/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में डेटाबार एक्सपैंडेड बारकोड बनाएं – पूर्ण गाइड
 
 यदि आपको जावा में **डेटाबार एक्सपैंडेड बारकोड** बनाना है, तो यह ट्यूटोरियल आपको बिल्कुल **डेटाबार** इमेजेज़ जनरेट करने का तरीका Aspose.BarCode लाइब्रेरी का उपयोग करके दिखाता है। आप यह भी सीखेंगे कि **बारकोड जेनरेटर रोज़** को कैसे कॉन्फ़िगर करें और **बारकोड इमेज** फ़ाइलें PNG फ़ॉर्मेट में कैसे एक्सपोर्ट करें।
@@ -171,8 +167,3 @@ public class DatabarExpandedDemo {
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

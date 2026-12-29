@@ -51,10 +51,6 @@ title: Cách tạo mã vạch Databar đa hướng trong C#
 url: /vi/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch Databar đa hướng trong C#
 
 Nếu bạn cần **tạo mã vạch Databar đa hướng** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách khởi tạo một mã vạch DataBar stacked omnidirectional, cấu hình kích thước X‑dimension, thay đổi tỷ lệ khung hình, và tạo ảnh PNG bằng Aspose.BarCode.
@@ -181,17 +177,10 @@ Tiếp theo, khám phá các chủ đề liên quan như **generate barcode imag
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách sử dụng barcode generator C# để tạo mã vạch DataBar đa hướng](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [databar stacked omnidirectional barcode trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Cách tạo barcode trong C# – tạo ảnh barcode c# với DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

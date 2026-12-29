@@ -59,10 +59,6 @@ title: Esempio di generatore di codici a barre in C# – Imposta colonne, righe 
 url: /it/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esempio di Generatore di Codici a Barre in C# – Guida Completa
 
 Ti sei mai chiesto come creare un **esempio di generatore di codici a barre** in C# che ti permetta di modificare colonne, righe e poi esportare il risultato come immagine? Non sei solo. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un modo rapido per generare codici DataBar Expanded Stacked con opzioni di layout personalizzate. In questo tutorial risolveremo il problema passo‑passo, mostrandoti **come impostare le colonne**, **come impostare le righe** e infine **esportare le immagini del codice a barre**—tutto con codice pulito, pronto per la produzione.
@@ -274,7 +270,6 @@ Hai domande su come creare programmi C# per immagini di codici a barre, o ti ser
 
 ---
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -282,8 +277,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

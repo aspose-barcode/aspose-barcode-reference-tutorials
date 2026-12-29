@@ -56,10 +56,6 @@ url: /ar/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود DotCode .NET (الوضع التلقائي) مع Aspose.BarCode
 
 عند الحديث عن توليد الباركود في .NET، يبرز Aspose.BarCode لـ .NET كأداة متعددة الاستخدامات وقوية تتيح لك **create dotcode barcode .net** بسرعة وموثوقية. سواء كنت مطورًا متمرسًا أو مبتدئًا، فإن هذا الدرس يشرح لك وضع الترميز التلقائي خطوة بخطوة، حتى تتمكن من إنشاء رموز DotCode عالية الجودة دون عناء.
@@ -175,15 +171,9 @@ gen.Parameters.Barcode.DotCode.ECIEncoding = ECIEncodings.UTF8;
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس ذات صلة
 
 - [تخصيص نسبة أبعاد DotCode مع Aspose.BarCode لـ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [تهيئة قارئ DotCode مع Aspose.BarCode لـ .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

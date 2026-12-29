@@ -81,10 +81,6 @@ url: /ja/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用して GS1 のコード 128 バーコードを作成する方法
 
 このチュートリアルでは、.NET 用 Aspose.BarCode ライブラリを使用して **コード 128 バーコードを作成** し、GS1 標準に準拠させる方法を学びます。在庫管理、出荷、POS など、さまざまな用途にバーコードが必要な場合でも、開発環境の設定から最終画像の保存までの手順をすべて解説するので、数分で信頼性の高いバーコードの生成を開始できます。
@@ -199,10 +195,3 @@ gen.Save($"{path}GS1Code128Example.png", BarCodeImageFormat.Png);
 
 - [ITF-14 バーコードの作成方法 .NET – 包括的な Aspose.BarCode チュートリアル](/barcode/net/)
 - [Aspose.BarCode .NET API を使用した 1 次元 Databar 2D バーコードの生成](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

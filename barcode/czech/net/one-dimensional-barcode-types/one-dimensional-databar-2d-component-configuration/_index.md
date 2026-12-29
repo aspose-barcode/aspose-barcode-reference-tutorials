@@ -10,10 +10,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace jednorozměrné komponenty Databar 2D
 
 V tomto tutoriálu **vytvoříte generátor čárových kódů Aspose** pro jednorozměrnou komponentu Databar 2D pomocí knihovny Aspose.BarCode .NET. Ať už vytváříte maloobchodní etikety, inventární štítky nebo jakoukoli aplikaci, která potřebuje kompaktní, vysoce hustá data, tento průvodce vás provede každým krokem – od nastavení projektu až po uložení finálních PNG obrázků.
@@ -140,10 +136,3 @@ A: Zvyšte hodnotu `XDimension` a zajistěte dostatečný kontrast mezi čárov�
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.BarCode 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

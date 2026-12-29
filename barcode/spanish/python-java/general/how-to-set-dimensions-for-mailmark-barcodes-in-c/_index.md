@@ -36,10 +36,6 @@ title: Cómo establecer dimensiones para códigos de barras Mailmark en C#
 url: /es/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer dimensiones para códigos de barras Mailmark en C#
 
 Si necesitas **cómo establecer dimensiones** para un código de barras Mailmark en C#, esta guía muestra los pasos exactos. Verás cómo configurar la X‑dimension y la altura de la barra, y luego guardar el código de barras como una imagen PNG sin herramientas adicionales.
@@ -179,8 +175,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer borde para la personalización del código de barras ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Cómo configurar códigos Patch con Aspose.BarCode para .NET](/barcode/english/net/patch-code-configuration/)
 - [Cómo generar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

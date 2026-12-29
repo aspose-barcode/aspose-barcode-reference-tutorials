@@ -31,10 +31,6 @@ title: 如何在 C# 中使用條碼產生器建立郵政條碼
 url: /zh-hant/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用條碼產生器建立郵政條碼
 
 如果您需要為郵件系統 **建立郵政條碼**，本指南將展示完整的工作流程。您將看到如何產生條碼、設定條碼高度，並使用 C# 條碼產生器將產生的 PNG 檔案儲存下來。
@@ -202,8 +198,3 @@ class Program
 - [如何在 C# 中使用 Aspose.BarCode 建立郵政條碼影像](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [如何在 C# 中使用自訂尺寸與 PNG 輸出建立郵政條碼](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [建立郵政條碼影像 – 輕鬆變更條碼高度](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

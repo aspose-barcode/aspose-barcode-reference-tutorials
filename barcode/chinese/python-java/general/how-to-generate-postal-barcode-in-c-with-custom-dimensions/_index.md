@@ -31,10 +31,6 @@ title: 如何在 C# 中生成自定义尺寸的邮政条码
 url: /zh/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自定义尺寸生成邮政条码
 
 如果您需要在 C# 中生成邮政条码，本指南将展示完整的工作流程。您将了解如何控制条码高度、调整条码 X 维度以及选择合适的条码图像格式。
@@ -229,8 +225,3 @@ class Program
 - [如何使用 Aspose.BarCode for .NET 生成和调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [生成条码图像 – 使用 Aspose.BarCode 的 Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

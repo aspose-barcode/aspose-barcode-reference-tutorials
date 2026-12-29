@@ -52,10 +52,6 @@ title: Hogyan készítsünk GS1 vonalkódot ASP.NET‑ben az Aspose.BarCode seg�
 url: /hu/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk GS1 vonalkódot ASP.NET-ben az Aspose.BarCode használatával
 
 Ha **hogyan készítsünk GS1 vonalkódot** egy ASP.NET alkalmazásban, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan generáljon vonalkódot egy karakterláncból, hogyan konfigurálja a megjelenést, és hogyan mentse el PNG képként.
@@ -238,8 +234,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan készítsünk Code 128 vonalkódot GS1 használatával az Aspose.BarCode segítségével](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan készítsünk ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode tutorialok](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

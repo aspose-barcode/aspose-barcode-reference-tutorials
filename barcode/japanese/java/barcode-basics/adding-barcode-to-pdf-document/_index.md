@@ -53,10 +53,6 @@ url: /ja/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでバーコードを生成 – Asposeを使用してPDFにバーコードを追加
 
 ## はじめに
@@ -190,10 +186,3 @@ A: はい、[release page](https://releases.aspose.com/) から無料トライ�
 - [PDF にバーコードを追加 – バーコードの基本](/barcode/java/barcode-basics/)
 - [Aspose.BarCode を使用した Java でのバーコード画像生成方法](/barcode/java/barcode-rendering-techniques/)
 - [Java でバーコードを生成: Aspose.BarCode でストリームに保存](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hogyan hozhatunk létre PDF417 vonalkódot C#-ban kompakt móddal
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása C#-ban kompakt móddal
 
 Ha **PDF417 vonalkódot** kell létrehoznod egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan teheted ezt. Meg fogod látni, hogyan **kapcsolhatod be a kompakt módot**, állíthatod be az oszlopok számát, és mentheted az eredményt PNG képként a BarcodeGenerator C# könyvtár segítségével.
@@ -188,8 +184,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [PDF417 vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Hogyan állítsd be a hibaszintet PDF417 vonalkódban – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Hogyan mentsd el a vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

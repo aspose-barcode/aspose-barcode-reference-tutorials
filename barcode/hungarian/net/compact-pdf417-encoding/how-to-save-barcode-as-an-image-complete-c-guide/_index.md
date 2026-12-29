@@ -36,10 +36,6 @@ title: Hogyan menthetünk vonalkódot képként – teljes C# útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menteni vonalkódot – teljes C# útmutató
 
 Ha **hogyan menteni a vonalkódot** kell egy .NET alkalmazásban, ez a bemutató pontos lépéseket mutat. Létrehozza a MicroPDF417 vonalkódot, finomhangolja annak méreteit, kiválasztja az oszlopszámot, és végül PNG fájlként írja a lemezre. A útmutató végére megérti, miért fontos minden beállítás, és hogyan állíthat elő egy termelésre kész vonalkód képet néhány C# sorral.
@@ -222,7 +218,6 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 ---
 
-
 **Last Updated:** 2026-10-09  
 **Tested With:** Aspose.BarCode 24.10 for .NET  
 **Author:** Aspose
@@ -232,11 +227,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Vonalkód PNG létrehozása C-ben lépésről lépésre útmutató](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [Hogyan generáljon vonalkód képet C-ben Micropdf417 útmutató](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Vonalkód méretének beállítása C útmutató PDF417 vonalkódok generálásához](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

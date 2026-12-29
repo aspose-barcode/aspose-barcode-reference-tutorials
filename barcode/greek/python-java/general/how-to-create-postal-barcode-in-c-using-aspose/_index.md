@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό γραμμ�
 url: /el/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# χρησιμοποιώντας το Aspose
 
 Αν χρειάζεστε **να δημιουργήσετε ταχυδρομικό barcode** για μια διαδικασία αποστολής, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να διαμορφώσετε ένα αντικείμενο barcode generator σε C#, να προσαρμόσετε τις διαστάσεις και να παραγάγετε μια εικόνα PNG που πληροί τα ταχυδρομικά πρότυπα.
@@ -160,8 +156,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

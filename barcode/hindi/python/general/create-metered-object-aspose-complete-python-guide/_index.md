@@ -48,10 +48,6 @@ title: Aspose में मीटर्ड ऑब्जेक्ट बनाए
 url: /hi/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Metered Object Aspose – Complete Python Guide
 
 क्या आपने कभी सोचा है कि **create metered object aspose** को Python प्रोजेक्ट में कैसे बनाते हैं? शायद आप एक बारकोड स्कैनर का प्रोटोटाइप बना रहे हैं और लाइसेंसिंग स्टेप आपको परेशान कर रहा है। अच्छी खबर यह है कि सही कॉल्स जानने के बाद मीटरड लाइसेंस सेट करना बहुत आसान है। इस ट्यूटोरियल में हम वह सटीक कोड देखेंगे जो आपको **set public private keys** करने के लिए चाहिए, प्रत्येक लाइन का महत्व समझाएंगे, और यह दिखाएंगे कि लाइसेंस सक्रिय है या नहीं, इसे कैसे वेरिफाई करें।
@@ -304,8 +300,3 @@ Happy coding, and may your barcode projects be ever error‑free!
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

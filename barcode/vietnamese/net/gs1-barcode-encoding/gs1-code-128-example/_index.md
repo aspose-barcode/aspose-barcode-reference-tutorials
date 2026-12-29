@@ -85,10 +85,6 @@ url: /vi/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch code 128 với GS1 bằng Aspose.BarCode
 
 Trong tutorial này, bạn sẽ học cách **tạo mã vạch code 128** tuân thủ tiêu chuẩn GS1 bằng thư viện Aspose.BarCode cho .NET. Cho dù bạn cần mã vạch cho quản lý tồn kho, vận chuyển, hoặc điểm bán hàng, hướng dẫn này sẽ dẫn bạn qua mọi bước — từ thiết lập môi trường phát triển đến lưu ảnh cuối cùng — để bạn có thể bắt đầu tạo mã vạch đáng tin cậy trong vài phút.
@@ -201,10 +197,3 @@ A: Aspose cung cấp các mô hình cấp phép vĩnh viễn, thuê bao và dự
 
 - [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode Tutorials](/barcode/net/)
 - [Tạo mã vạch Databar 2D một chiều bằng Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

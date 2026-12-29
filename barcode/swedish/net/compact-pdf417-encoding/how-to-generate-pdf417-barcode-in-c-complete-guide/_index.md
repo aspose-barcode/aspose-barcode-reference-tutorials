@@ -35,10 +35,6 @@ title: Hur man genererar PDF417-streckkod i C# – komplett guide
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417-streckkod i C# – komplett guide
 
 Om du behöver **generera PDF417-streckkod** i en .NET-applikation visar den här handledningen en färdig‑att‑köra lösning. Du får se hur du konfigurerar streckkodens storlek, kolumnantal och kompakt läge, och sedan sparar resultatet som en högkvalitativ PNG‑fil.
@@ -167,8 +163,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera PDF417-streckkod i C# – komplett guide med kompakt layout](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
 - [Aspose barcode‑exempel: generera Macro PDF417 i C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

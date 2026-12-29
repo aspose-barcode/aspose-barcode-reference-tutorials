@@ -14,10 +14,6 @@ url: /vi/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tô màu ảnh mã vạch trong Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -161,10 +157,3 @@ Bằng cách thực hiện các bước trên, bạn đã có nền tảng vữn
 **Cập nhật lần cuối:** 2026-04-12  
 **Đã kiểm tra với:** Aspose.BarCode 24.11 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

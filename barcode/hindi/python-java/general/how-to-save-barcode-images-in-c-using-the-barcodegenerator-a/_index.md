@@ -55,10 +55,6 @@ title: C# में BarcodeGenerator API का उपयोग करके ब
 url: /hi/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में BarcodeGenerator API का उपयोग करके बारकोड इमेज कैसे सहेजें
 
 यदि आपको .NET एप्लिकेशन से **बारकोड कैसे सहेजें** फ़ाइलें सहेजनी हैं, तो यह गाइड सटीक कदम दिखाता है। आप एक पूर्ण **बारकोड जेनरेटर उदाहरण** देखेंगे जो DataBar Stacked Omnidirectional बारकोड बनाता है, उसके aspect ratio को समायोजित करता है, और दो PNG फ़ाइलें सहेजता है।
@@ -242,8 +238,3 @@ Aspose.BarCode क्रॉस‑प्लेटफ़ॉर्म है। व
 
 - [C# में बारकोड इमेज कैसे बनाएं और उसका aspect ratio कैसे समायोजित करें](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

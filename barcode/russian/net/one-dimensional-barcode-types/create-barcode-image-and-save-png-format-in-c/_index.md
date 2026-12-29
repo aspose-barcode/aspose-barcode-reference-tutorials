@@ -35,10 +35,6 @@ title: Создать изображение штрих‑кода и сохра
 url: /ru/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать изображение штрихкода и сохранить в формате PNG в C#
 
 Если вам нужно **создать изображение штрихкода** в .NET‑приложении, это руководство покажет, как сгенерировать Macro PDF417 штрихкод и **сохранить изображение в формате PNG** с помощью Aspose.BarCode. Вы получите полностью готовый пример и объяснение каждой настройки, чтобы вы могли адаптировать код под свои требования.
@@ -206,8 +202,3 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [Как создать изображение штрихкода с помощью Aspose.Barcode в C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Как создать изображение PDF417 штрихкода в C# с параметрами Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Как считывать штрихкоды с изображения с помощью C# и Aspose.BarCode – пошаговое руководство](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /el/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Κώδικες PDF417 (Συμπαγής Κωδικοποίηση PDF417)
 
 ## Εισαγωγή
@@ -86,7 +80,6 @@ weight: 29
 
 ## Συμμετοχικά Σεμινάρια Συμπαγούς PDF417
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
-
 
 ### [How to create barcode PNG in C# – step‑by‑step guide](./how-to-create-barcode-png-in-c-step-by-step-guide/)
 
@@ -289,10 +282,3 @@ weight: 29
 ### [How to generate PDF417 barcode in C# – step‑by‑step guide](./how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 
 ### [Πώς να δημιουργήσετε εικόνα barcode με PDF417 χρησιμοποιώντας το Aspose.BarCode σε C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

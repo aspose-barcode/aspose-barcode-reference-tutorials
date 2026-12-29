@@ -48,10 +48,6 @@ title: Tạo Đối Tượng Định Mức Aspose – Hướng Dẫn Python Toà
 url: /vi/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Đối Tượng Metered Aspose – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo đối tượng metered aspose** trong một dự án Python chưa? Có thể bạn đang thử nghiệm một máy quét mã vạch và bước cấp phép luôn gây rắc rối. Tin tốt là việc thiết lập giấy phép metered khá đơn giản một khi bạn biết các lệnh cần gọi. Trong hướng dẫn này, chúng ta sẽ đi qua đoạn mã chính xác mà bạn cần để **đặt khóa công khai và riêng tư**, giải thích lý do mỗi dòng quan trọng, và chỉ cho bạn cách xác minh rằng giấy phép đã hoạt động.
@@ -299,14 +295,8 @@ Chúc lập trình vui vẻ, và hy vọng các dự án mã vạch của bạn 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

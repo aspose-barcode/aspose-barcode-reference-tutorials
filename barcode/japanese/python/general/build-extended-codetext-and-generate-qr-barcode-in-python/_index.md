@@ -30,10 +30,6 @@ title: Pythonで拡張コードテキストを作成し、QRコードを生成�
 url: /ja/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで拡張コードテキストを構築し、QRバーコードを生成する
 
 If you need to **build extended codetext** in Python, this guide shows you exactly how. You’ll also discover **how to add ECI** data and **generate QR barcode Python** style using the Aspose.BarCode library.
@@ -254,8 +250,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Barcode PythonでECIを使用したバーコード生成方法](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcodeを使用したPythonでのQRコード画像生成 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [PythonでAspose.BarCodeを使用してバーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

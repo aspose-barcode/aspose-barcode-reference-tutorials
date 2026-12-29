@@ -37,10 +37,6 @@ title: C# में स्टैक्ड डेटाबार्स बार�
 url: /hi/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में स्टैक्ड डेटाबार्स बारकोड बनाना – स्टेप‑बाय‑स्टेप गाइड
 
 यदि आपको .NET प्रोजेक्ट में **स्टैक्ड डेटाबार्स बारकोड बनाना** है, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि कैसे। आप देखेंगे कि X‑डायमेंशन को कैसे कॉन्फ़िगर करें, एस्पेक्ट रेशियो बदलें, और परिणाम को PNG फ़ाइलों के रूप में सहेजें—सभी Aspose.BarCode लाइब्रेरी के साथ।
@@ -201,8 +197,3 @@ namespace StackedDataBarDemo
 - [C# में डेटाबार स्टैक्ड बारकोड बनाना – स्टेप‑बाय‑स्टेप गाइड](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [C# में डेटाबार स्टैक्ड ओम्निडायरेक्शनल बारकोड – पूर्ण गाइड](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C# और Aspose.BarCode के साथ डेटाबार PNG इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /cs/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat doplněk při generování čárového kódu v Javě
 
 ## Úvod
@@ -223,11 +219,3 @@ Licenci si můžete zakoupit na **[Aspose purchase page](https://purchase.aspose
 - [Jak generovat čárový kód v Javě – Kompletní průvodce konfigurací](/barcode/java/barcode-configuration/)
 - [Použít kontrolu součtu v Javě – Průvodce Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Jak přidat popisek k čárovému kódu v Javě pomocí Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

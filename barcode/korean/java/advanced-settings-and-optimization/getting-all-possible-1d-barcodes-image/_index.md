@@ -51,10 +51,6 @@ url: /ko/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.BarCode를 사용하여 바코드를 빠르게 디코딩하는 방법
 
 ## 소개
@@ -174,10 +170,3 @@ A: 예 – [Aspose releases page](https://releases.aspose.com/)에서 체험 버
 - [바코드 Java 읽기: 빠른 이미지 처리를 위한 고성능 바코드 리더](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [이미지에서 바코드 읽기 – Aspose.BarCode와 함께 Java에서 바코드 영역 추출 마스터](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 바코드 인식 품질을 백분율로 얻기](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

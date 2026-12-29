@@ -56,10 +56,6 @@ title: Jak vygenerovat obrázek čárového kódu pomocí MacroPdf417 v C#
 url: /cs/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat obrázek čárového kódu pomocí MacroPdf417 v C#
 
 Pokud potřebujete **vygenerovat obrázek čárového kódu** v .NET aplikaci, tento průvodce vám přesně ukáže, jak to provést pomocí **Aspose.BarCode for .NET**. Provedeme vás vytvořením **čárového kódu MacroPdf417**, nastavením jeho metadat a uložením výsledku jako PNG soubor.
@@ -184,8 +180,6 @@ Velikost souboru obrázku bude přibližně 30‑40 KB, v závislosti na zvole
 1. **Vizální kontrola** – Čárový kód by měl zobrazovat sérii naskládaných sloupců s tichou zónou (bílý okraj) kolem něj.  
 2. **Test dekódování** – Použijte aplikaci pro skenování čárových kódů nebo třídu Aspose.BarCode `BarCodeReader` k načtení obrázku a potvrďte, že všechna metadata jsou správně vložena.  
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -193,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vygenerovat obrázek PDF417 čárového kódu pomocí Aspose.BarCode v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Jak vygenerovat čárový kód s vlastním textem pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Jak číst čárové kódy z obrázku pomocí C# s Aspose.BarCode – krok za krokem průvodce](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

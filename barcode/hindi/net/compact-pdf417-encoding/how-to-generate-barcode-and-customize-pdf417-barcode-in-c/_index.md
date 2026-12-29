@@ -49,10 +49,6 @@ title: C# में बारकोड कैसे जनरेट करें
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे जेनरेट करें और PDF417 बारकोड को कस्टमाइज़ करें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड कैसे जेनरेट करें** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप सीखेंगे कि PDF417 बारकोड के आयाम कैसे कस्टमाइज़ करें, कॉलम की संख्या कैसे चुनें, और अंत में **बारकोड इमेज C#** बनाएं जिसे प्रोजेक्ट सीधे एम्बेड कर सकें।
@@ -226,8 +222,3 @@ namespace BarcodeDemo
 - [C# में Aspose के साथ PDF417 बारकोड इमेज कैसे जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose के साथ PDF417 बारकोड कैसे बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [C# में बारकोड को कैसे सेव करें – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

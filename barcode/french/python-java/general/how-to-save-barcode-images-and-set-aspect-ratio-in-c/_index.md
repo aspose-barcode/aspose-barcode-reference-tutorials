@@ -37,10 +37,6 @@ title: Comment enregistrer des images de code-barres et définir le rapport d’
 url: /fr/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer des images de code‑barres et définir le ratio d’aspect en C#
 
 Si vous devez savoir **comment enregistrer des images de code‑barres** en C#, ce guide vous montre les étapes exactes. Nous aborderons également **comment définir le ratio d’aspect** pour les codes‑barres DataBar Stacked Omnidirectional, afin que vous puissiez contrôler la densité visuelle des symboles générés. À la fin du tutoriel, vous disposerez de deux fichiers PNG — chacun avec un ratio d’aspect différent — enregistrés dans le dossier de votre choix.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

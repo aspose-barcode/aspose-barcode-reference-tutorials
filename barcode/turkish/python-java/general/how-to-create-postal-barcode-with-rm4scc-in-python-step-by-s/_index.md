@@ -34,10 +34,6 @@ title: Python'da RM4SCC ile posta barkodu nasıl oluşturulur – adım adım re
 url: /tr/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da RM4SCC ile posta barkodu oluşturma – adım adım kılavuz
 
 Bir posta sistemi için **postal barkod oluşturmanız** gerekiyorsa, bu kılavuz size Python’da bir RM4SCC barkodu nasıl oluşturacağınızı tam olarak gösterir. X boyutunu nasıl yapılandıracağınızı, özel bir çubuk yüksekliği ayarlamayı ve sonucu PNG görüntüsü olarak kaydetmeyi göreceksiniz—hepsi tek bir, bağımsız betik ile.
@@ -198,8 +194,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Como Definir a Licença no Aspose.BarCode para Python – Guia Completo
 url: /pt/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir Licença no Aspose.BarCode para Python – Guia Completo
 
 Já se perguntou **como definir licença** para o Aspose.BarCode quando você está programando em Python .NET? Você não está sozinho—muitos desenvolvedores encontram um obstáculo no momento em que tentam executar seu primeiro script de geração de código de barras porque a biblioteca se recusa a funcionar sem uma licença válida.  
@@ -222,8 +218,6 @@ Essa abordagem é útil para contêineres Docker ou pipelines CI onde você não
 
 Juntando tudo, aqui está um script único que você pode executar imediatamente. Ele instala o pacote (se necessário), aplica a licença, verifica-a e, finalmente, cria uma imagem simples de QR code.
 
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -231,8 +225,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Gerar Imagem de Código de Barras em Java com Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Gerar Código de Barras Java - Definir Texto do Código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Criar Código de Barras com Aspose - Definir Dimensões X & Y em Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

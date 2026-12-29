@@ -53,10 +53,6 @@ title: 如何创建 QR 条码并导出为 PNG 图像
 url: /zh/python-java/general/how-to-create-qr-barcode-and-export-it-as-a-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 QR 条码并导出为 PNG 图像
 
 如果您需要在 .NET 应用程序中 **创建 QR 条码**，本指南将向您展示 **如何生成 QR** 码、配置 **Micro QR** 版本以及 **创建 QR 图像** 文件，以便在报表、移动应用或印刷材料中使用。该方案适用于最新的 Aspose.BarCode for .NET（v23.9），仅需几行 C# 代码。
@@ -226,7 +222,6 @@ QR barcode saved to QRVersionM4.png
 
 欢迎尝试更大的模块、其他格式或动态数据源。如有疑问，Aspose.BarCode 文档和社区论坛提供了丰富的示例和故障排除技巧。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
@@ -234,8 +229,3 @@ QR barcode saved to QRVersionM4.png
 - [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
 - [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

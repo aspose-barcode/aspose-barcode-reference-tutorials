@@ -58,10 +58,6 @@ title: Cách tạo mã vạch macro PDF417 bằng Aspose.BarCode trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo macro PDF417 barcode với Aspose.BarCode trong C#
 
 Nếu bạn cần **tạo macro PDF417 barcode** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy cách cấu hình siêu dữ liệu đặc thù cho macro, điều chỉnh các thiết lập hiển thị, và lưu kết quả dưới dạng tệp PNG.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

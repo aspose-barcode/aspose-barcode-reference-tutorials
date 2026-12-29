@@ -46,10 +46,6 @@ title: Как использовать BarCodeReader в C# для чтения �
 url: /ru/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать BarCodeReader в C# для чтения штрихкодов с изображений
 
 Если вам нужно **как использовать BarCodeReader** для быстрой проверки штрихкода, это руководство покажет именно это. Независимо от того, создаёте ли вы систему точек продаж или автоматизируете приём документов, вы узнаете, как считывать штрихкоды из изображений в проектах C# всего в несколько строк кода.
@@ -242,17 +238,10 @@ class Program
 
 Экспериментируйте с различными типами штрихкодов и источниками изображений. Приятного кодинга!
 
-
 ## What Should You Learn Next?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [c# barcode reader tutorial – read Macro PDF417 barcodes step by step using GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [How to use a barcode generator C# for Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Streckkodsgeneratorhandledning – skapa en Planet PNG‑streckkod
 url: /sv/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streckkodsgeneratorhandledning – skapa en Planet PNG-streckkod
 
 Om du letar efter en **barcode generator tutorial**, visar den här guiden exakt hur du genererar en Planet (POSTNET) streckkod, ändrar streckkodens storlek och sparar den som en PNG‑bild med Python. Oavsett om du behöver streckkoder för postetiketter eller lagerhantering får du ett komplett, körbart exempel på bara några steg.
@@ -217,8 +213,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar planet streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Fullständig streckkodsgeneratorhandledning för att skapa en Planet‑streckkod i Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Hur man sparar PNG från ett streckkodsgenerator‑exempel i Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

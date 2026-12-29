@@ -63,10 +63,6 @@ title: كيفية إنشاء الباركود باستخدام Aspose.Barcode ف
 url: /ar/net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود باستخدام Aspose.Barcode في C#
 
 إذا كنت بحاجة إلى **كيفية إنشاء الباركود** لتطبيق سطح مكتب أو ويب، فإن Aspose.Barcode توفر واجهة برمجة تطبيقات بسيطة. يوضح هذا الدليل بالضبط كيفية إنشاء باركود MicroPdf417، وتخصيص أبعاده، وحفظ النتيجة كملف PNG. سترى أيضًا كيفية **إنشاء باركود مع Aspose** لتنسيقات أخرى دون مغادرة بيئة التطوير المتكاملة.
@@ -248,8 +244,3 @@ MicroPdf417 يمكنه تخزين ما يصل إلى 1 KB من البيانا�
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

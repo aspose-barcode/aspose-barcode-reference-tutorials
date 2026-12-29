@@ -56,10 +56,6 @@ url: /ko/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix 바코드 생성 – Aspose.BarCode 전문가 가이드
 
 Aspose.BarCode for .NET를 사용하여 **generate datamatrix barcode**에 대한 포괄적인 튜토리얼 시리즈에 오신 것을 환영합니다. 숙련된 개발자이든 바코드 출력을 미세 조정하고 있든, 기본 구성부터 고급 인코딩 기술까지 모든 단계를 안내하여 .NET 애플리케이션에서 신뢰할 수 있고 스캔 준비된 바코드를 제공할 수 있도록 도와드립니다.
@@ -208,8 +204,3 @@ A: 물론입니다 – 이 라이브러리는 .NET Framework, .NET Core 및 최�
 - [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET와 함께 ASCII 모드에서 DataMatrix 인코딩 마스터](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

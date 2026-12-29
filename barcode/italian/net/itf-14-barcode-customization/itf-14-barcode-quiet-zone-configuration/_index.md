@@ -11,10 +11,6 @@ url: /it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione della zona silenziosa del codice a barre ITF-14
 
 ## Introduzione
@@ -140,10 +136,3 @@ Seguendo i passaggi sopra, ora sai come **creare le impostazioni della zona sile
 **Ultimo aggiornamento:** 2026-02-22  
 **Testato con:** Aspose.BarCode 24.12 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

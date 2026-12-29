@@ -61,10 +61,6 @@ url: /hu/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar vonalkód kép létrehozása – Kezdő/Stop szimbólumok és ellenőrzőösszeg
 
 Ha .NET fejlesztő vagy, akinek **codabar vonalkód képet** kell létrehoznia, amely megbízhatóan beolvasásra kerül könyvtárakban, vérbankokban vagy logisztikában, jó helyen jársz. Ez az oktatóanyag elmagyarázza, miért kötelezőek a start/stop szimbólumok, hogyan könnyíti meg az Aspose.BarCode for .NET az ellenőrzőösszeg kezelését, és melyik legjobb gyakorlat beállítások tartják a vonalkódjaidat az ipari szabványoknak megfelelően.
@@ -154,10 +150,3 @@ V: A könyvtár .NET Framework 4.6+, .NET Core 3.1+, és .NET 5/6/7‑te
 - [Codabar vonalkód generálása start/stop karakterekkel az Aspose.BarCode for .NET‑ben](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Hogyan adhatunk hozzá ellenőrzőösszeget a Codabar vonalkódokhoz az Aspose.BarCode for .NET‑ben](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Átfogó oktatóanyagok és példák az Aspose.BarCode for .NET‑hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,8 +60,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -71,10 +71,6 @@ tags:
 title: كيفية فك تشفير باركود PDF417 في C# – دليل كامل
 url: /ar/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية فك تشفير باركود PDF417 في C# – دليل كامل
 
@@ -254,8 +250,3 @@ class Program
 طريقة `ReadBarCodes()` تُعيد `BarCodeResultCollection`. حتى إذا احتوت الصورة على رمز PDF417 واحد فقط، تظل المجموعة صالحة، مما يعني أنه يمكنك دائمًا كتابة كود **قراءة عدة باركودات** دون شروط إضافية. بالنسبة للصور التي تجمع بين رموز مختلفة (مثال: PDF417 + QR)، ستظهر الحلقة كل واحدة، ويمكنك تصفية النتائج حسب `result.CodeTypeName`.
 
 ### Example filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

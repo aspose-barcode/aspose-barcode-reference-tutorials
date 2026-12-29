@@ -46,10 +46,6 @@ title: كيفية إنشاء باركود Databar مكدس في C# باستخد�
 url: /ar/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود Databar مكدس في C# باستخدام Aspose.Barcode
 
 إذا كنت بحاجة إلى **إنشاء باركود Databar مكدس** في تطبيق .NET، فإن هذا الدليل يزودك بحل كامل وجاهز للتنفيذ. سترى بالضبط كيفية ضبط عدد الأعمدة، تعديل الصفوف، وحفظ النتيجة كملف PNG—كل ذلك باستخدام مكتبة Aspose.Barcode لـ .NET.
@@ -242,8 +238,3 @@ class Program
 - [مولد الباركود C# – إنشاء صور DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

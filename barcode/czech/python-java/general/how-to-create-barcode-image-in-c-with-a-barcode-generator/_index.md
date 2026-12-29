@@ -37,10 +37,6 @@ title: Jak vytvořit obrázek čárového kódu v C# pomocí generátoru čárov
 url: /cs/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu v C# pomocí generátoru čárových kódů
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** soubory programově, tento průvodce vám ukáže kompletní, připravené řešení v C#. Pomocí generátoru čárových kódů můžete řídit **velikost pixelu čárového kódu**, **upravit výšku čárového kódu** a definovat **vlastní rozměry čárového kódu** bez opuštění IDE.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Vytvořit obrázek čárového kódu v C# s příkladem generátoru čárových kódů](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

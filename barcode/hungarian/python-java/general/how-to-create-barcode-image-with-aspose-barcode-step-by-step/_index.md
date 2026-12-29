@@ -38,10 +38,6 @@ title: Hogyan készítsünk vonalkód képet az Aspose.Barcode segítségével �
 url: /hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével – lépésről‑lépésre útmutató
 
 Ha programozott módon **vonalkód kép létrehozása** szükséges, ez a bemutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **vonalkód méretének módosítása**, a **vonalkód modul szélesség** beállítása, valamint a **postai vonalkód generálása** olyan kimenettel, amely megfelel a postai szabványoknak.
@@ -219,8 +215,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével C#‑ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Postai vonalkód kép létrehozása C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cách tạo mã vạch rm4scc và kiểm soát chiều cao của nó tron
 url: /vi/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch rm4scc và điều chỉnh chiều cao trong C#
 
 Nếu bạn cần **tạo mã vạch rm4scc** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch bưu chính và đặt chiều cao thanh một cách chính xác. Bạn sẽ thấy cả cách mặc định (tự động điều chỉnh) và kỹ thuật đặt chiều cao cố định, để bạn có thể chọn phương pháp phù hợp với yêu cầu thiết kế.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

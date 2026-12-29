@@ -52,10 +52,6 @@ title: Aspose ile Çok Yönlü Barkod Görüntüsü Oluşturma – Tam Kılavuz
 url: /tr/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile Çok Yönlü Barkod Görüntüsü Oluşturma – Tam Kılavuz
 
 Hiç **çok yönlü barkod görüntüsü oluşturmanız** gerektiğinde hangi kütüphaneyi seçeceğinizden emin olmadınız mı? Tek başınıza değilsiniz. Birçok lojistik ve perakende projesinde, DataBar Stacked Omnidirectional formatı, kompakt ve yüksek yoğunluklu kodlama için gizli sos gibidir.  
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

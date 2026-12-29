@@ -35,10 +35,6 @@ title: Hogyan hozzunk létre postai vonalkód képet egyedi magasságokkal C#‑
 url: /hu/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre postai vonalkód képet egyedi magasságokkal C#-ban
 
 Ha **postai vonalkód képet** kell létrehoznia címkékhez, ez a bemutató pontos lépéseket mutat. Megtanulja, hogyan generáljon Planet vonalkódot, állítsa be a vonal magasságát, és mentse az eredményt PNG fájlként – mindezt az Aspose.BarCode .NET könyvtárral.
@@ -214,8 +210,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Postai vonalkód kép létrehozása C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Postai vonalkód képek létrehozása – A vonalkód magasságának egyszerű módosítása](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Hogyan generáljunk postai vonalkódot C#‑ban egyedi méretekkel](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

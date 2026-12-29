@@ -68,10 +68,6 @@ url: /th/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มส่วนเสริมเมื่อสร้างบาร์โค้ดใน Java
 
 ## บทนำ
@@ -220,10 +216,3 @@ Aspose.BarCode for Java ถูกออกแบบให้ทำงานก�
 - [วิธีสร้างบาร์โค้ด Java – คู่มือการตั้งค่าแบบครบถ้วน](/barcode/java/barcode-configuration/)
 - [ใช้การตรวจสอบ Checksum ใน Java – คู่มือ Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [วิธีเพิ่มคำบรรยายให้บาร์โค้ดใน Java ด้วย Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

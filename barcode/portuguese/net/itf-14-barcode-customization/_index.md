@@ -10,10 +10,6 @@ url: /pt/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalização de Código de Barras ITF-14
 
 Se você está procurando um guia completo sobre **como definir a borda** para códigos de barras ITF-14 e ajustar outros aspectos visuais, está no lugar certo. Neste artigo vamos percorrer a personalização da espessura da borda, a escolha de diferentes tipos de borda e a configuração da zona silenciosa usando Aspose.BarCode for .NET. Seja você novo na geração de códigos de barras ou um profissional experiente, esses tutoriais passo a passo simplificarão o processo e ajudarão sua embalagem a se destacar.
@@ -95,10 +91,3 @@ A: Todos os recursos estão disponíveis no Aspose.BarCode for .NET 24.x e poste
 **Última atualização:** 2026-02-20  
 **Testado com:** Aspose.BarCode for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

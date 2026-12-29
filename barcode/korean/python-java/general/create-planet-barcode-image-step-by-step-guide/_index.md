@@ -76,10 +76,6 @@ title: 행성 바코드 이미지 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # planet 바코드 이미지 생성 – 완전 C# 튜토리얼
 
 메일링 시스템이나 물류 앱을 위해 **planet barcode**를 생성하는 방법이 궁금하셨나요? 여러분만 그런 고민을 하는 것이 아닙니다. 이 튜토리얼에서는 `BarcodeGenerator` 클래스의 기본부터 X‑dimension을 조정하고 채워진 막대를 빈 막대로 교체하는 방법까지, **planet 바코드 이미지** 파일을 만드는 데 필요한 모든 것을 단계별로 안내합니다.
@@ -304,8 +300,3 @@ namespace PlanetBarcodeDemo
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [C# 바코드 이미지 생성 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

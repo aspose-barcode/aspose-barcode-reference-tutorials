@@ -57,10 +57,6 @@ title: كيفية تعيين ترخيص Aspose في بايثون للباركو�
 url: /ar/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين ترخيص Aspose في Python للباركود
 
 إذا كنت تتساءل **كيفية تعيين ترخيص Aspose** في مشروع Python، فأنت في المكان الصحيح. يوضح هذا الدليل الخطوات الدقيقة لتحميل ترخيص Aspose.BarCode من ملف أو من تدفق بحيث تعمل المكتبة بدون قيود التقييم. بنهاية الدليل ستكون قادرًا على إنشاء الباركود بثقة، سواءً شغلت الكود محليًا أو داخل خدمة ويب.
@@ -227,8 +223,3 @@ Barcode generated successfully – license is active.
 - [دروس ترخيص Aspose للباركود – إعداد والتحقق من الترخيص في Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [كيفية تعيين ترخيص Aspose في Python – تحميل الترخيص باستخدام مثال io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [كيفية إنشاء صور باركود في Python باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

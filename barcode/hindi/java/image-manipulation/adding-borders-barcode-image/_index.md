@@ -16,10 +16,6 @@ url: /hi/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड इमेज बनाना – Aspose के साथ बॉर्डर जोड़ें
 
 जावा में बारकोड इमेज बनाना एक सामान्य आवश्यकता है, और कई डेवलपर्स यह जानना चाहते हैं **कैसे बॉर्डर जोड़ें** ताकि बारकोड प्रिंटेड दस्तावेज़ों या स्क्रीन पर अधिक स्पष्ट दिखे। इस गाइड में आप **barcode image java** बनाएँगे और Aspose.BarCode लाइब्रेरी का उपयोग करके **generate barcode with border** करना सीखेंगे, जिससे आप शैली, चौड़ाई, रंग और मार्जिन पर पूर्ण नियंत्रण रख सकेंगे।
@@ -175,10 +171,3 @@ bb.save(dataDir + "barcode-image-borders.jpg");
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षण किया गया:** Aspose.BarCode 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

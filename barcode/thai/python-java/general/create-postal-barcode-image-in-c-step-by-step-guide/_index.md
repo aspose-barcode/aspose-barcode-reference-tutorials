@@ -32,10 +32,6 @@ title: สร้างภาพบาร์โค้ดไปรษณีย์�
 url: /th/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ดไปรษณีย์** ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด เราจะครอบคลุม **วิธีสร้างบาร์โค้ดไปรษณีย์**, **วิธีตั้งค่าขนาดบาร์โค้ด**, และ **วิธีสร้างบาร์โค้ด Planet** สำหรับมาตรฐานไปรษณีย์ทั่วไป
@@ -198,8 +194,3 @@ Barcodes/
 - [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างบาร์โค้ด java – บาร์โค้ด Australia Post ด้วย Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

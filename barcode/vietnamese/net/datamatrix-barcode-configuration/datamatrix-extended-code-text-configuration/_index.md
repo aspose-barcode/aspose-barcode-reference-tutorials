@@ -72,10 +72,6 @@ url: /vi/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose.BarCode để tạo văn bản mã DataMatrix trong .NET
 
 Việc tích hợp mã vạch vào các ứng dụng .NET hiện đại không còn là một nhiệm vụ hẹp nữa — nó là yêu cầu cốt lõi cho quản lý tồn kho, logistics và các giải pháp quét di động. Trong hướng dẫn này, bạn sẽ **học cách sử dụng Aspose.BarCode** để cấu hình mã vạch DataMatrix với văn bản mã mở rộng, tạo hình ảnh và xác minh nó bằng chương trình. Bạn sẽ thấy tại sao cách tiếp cận này lý tưởng cho việc tạo mã vạch cho tồn kho và cách nó phù hợp với .NET Core hoặc .NET 6.
@@ -215,11 +211,3 @@ A5: Diễn đàn chính thức của Aspose.BarCode là nơi tốt nhất để 
 - [Cách tạo mã vạch DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/net/datamatrix-barcode-configuration/)
 - [Tạo mã vạch DataMatrix ở chế độ ASCII với Aspose.BarCode cho .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Tạo mã vạch Aztec với mã hoá văn bản bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

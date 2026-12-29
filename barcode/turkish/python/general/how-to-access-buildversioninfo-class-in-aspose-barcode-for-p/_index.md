@@ -70,10 +70,6 @@ title: Aspose.Barcode for Python'da BuildVersionInfo sınıfına nasıl erişili
 url: /tr/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode for Python'da BuildVersionInfo sınıfına nasıl erişilir
 
 Aspose.Barcode Python SDK'sında **BuildVersionInfo sınıfına erişmeniz** gerektiğinde, bu kılavuz size tam, çalıştırılabilir bir çözüm sunar. Ürün adını, sürüm numaralarını ve yayın tarihini bilmek, doğru kütüphane sürümünün dağıtıldığını doğrulamanıza yardımcı olur; bu da sorun giderme ve uyumluluk için kritiktir.
@@ -245,8 +241,3 @@ Bu konuların her biri, **kütüphane sürüm bilgisini alma** yeteneği üzerin
 Artık Aspose.Barcode Python SDK'sında **BuildVersionInfo sınıfına nasıl erişileceğini**, ürün adını, ana/yan sürüm numarasını ve yayın tarihini nasıl alacağınızı ve yaygın kenar durumlarını nasıl yöneteceğinizi biliyorsunuz. Bu meta veriyi loglara ya da UI bileşenlerine dahil etmek, doğru SDK sürümünün kullanıldığından emin olmanızı sağlar; bu da hata ayıklama, uyumluluk ve otomatik testler için hayati öneme sahiptir.
 
 Örnek kodu kendi CI boru hatlarınıza uyarlamaktan, daha karmaşık sürüm kontrolleri eklemekten ya da çıktıyı diğer Aspose.Barcode özellikleriyle birleştirmekten çekinmeyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

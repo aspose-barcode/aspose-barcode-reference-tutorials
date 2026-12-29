@@ -61,10 +61,6 @@ title: Cara mendekode PDF417 dan membaca beberapa barcode dalam C#
 url: /id/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendekode PDF417 dan membaca beberapa barcode dalam C#
 
 ## Jawaban Cepat
@@ -263,10 +259,3 @@ When you integrate this into a larger service, replace `Console.WriteLine` with 
 **Terakhir Diperbarui:** 2026-10-04  
 **Diuji Dengan:** Aspose.BarCode 23.9 for .NET  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

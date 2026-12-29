@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์โค้ดไปรษณีย์ด้วย RM4SCC ใน Python – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **สร้างรหัสบาร์โค้ดไปรษณีย์** สำหรับระบบการส่งจดหมาย คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่า如何สร้างรหัสบาร์โค้ด RM4SCC ใน Python คุณจะได้เรียนรู้วิธีกำหนดค่า X dimension, ตั้งความสูงของบาร์แบบกำหนดเอง, และบันทึกผลลัพธ์เป็นภาพ PNG — ทั้งหมดด้วยสคริปต์เดียวที่ทำงานอิสระ
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [วิธีสร้างรหัสบาร์โค้ดไปรษณีย์ใน Python ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [สร้าง barcode PNG ใน Python – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [วิธีสร้าง planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -94,10 +94,6 @@ title: C# में बारकोड जेनरेटर QR बाइट्�
 url: /hi/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर QR बाइट्स का उपयोग कैसे करें
 
 यदि आपको QR बारकोड में रॉ बाइट डेटा के साथ काम करना है, तो **बारकोड जेनरेटर QR बाइट्स** दृष्टिकोण आपको ठीक वही एन्कोड करने देता है जो आप प्रदान करते हैं। यह ट्यूटोरियल आपको बाइट एरे से QR कोड बनाने और **QR कोड आकार को कस्टमाइज़ करने** की प्रक्रिया से परिचित कराता है।
@@ -251,8 +247,3 @@ namespace QrBytesExample
 - [How to Encode Aztec Bytes Using Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to use Aspose barcode generation to customize barcode size in C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Barcode generator tutorial: create and customize barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

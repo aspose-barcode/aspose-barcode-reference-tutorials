@@ -59,10 +59,6 @@ title: Создать PNG‑штрих‑код в C# с использован�
 url: /ru/net/compact-pdf417-encoding/create-barcode-png-in-c-using-a-pdf417-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG штрихкода в C# с помощью генератора PDF417
 
 Если вам нужно **создать PNG штрихкода** из кода C#, этот учебник покажет, как точно сгенерировать штрихкод PDF417 и сохранить его как PNG‑изображение. Независимо от того, создаёте ли вы систему билетов, принтер этикеток для склада или мобильное приложение сканирования, вы получите готовый пример, который генерирует чистый PNG‑штрихкод.
@@ -232,8 +228,3 @@ foreach (var val in values)
 - [Как создать PDF417 штрихкод в C# и сохранить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Как сгенерировать PDF417 штрихкод в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как создать micro PDF417 штрихкод в C# и сохранить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: สร้างบาร์โค้ด PNG ด้วย C# – คู่
 url: /th/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PNG ของบาร์โค้ดใน C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัยไหมว่าจะ **create barcode PNG** อย่างไรจาก C# โดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการ GS1‑Micro‑PDF417 สำหรับป้ายจัดส่งหรือ QR code ง่าย ๆ สำหรับใบปลิวการตลาด การเชี่ยวชาญ **c# barcode generator** ทำให้กระบวนการทั้งหมดเป็นเรื่องง่ายเหมือนเค้ก
@@ -228,8 +224,3 @@ class Program
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีบันทึก PNG ด้วย DataMatrix C40 ด้วย Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

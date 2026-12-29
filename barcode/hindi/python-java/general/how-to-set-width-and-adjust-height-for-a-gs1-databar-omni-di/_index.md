@@ -59,10 +59,6 @@ title: C# में GS1 DataBar Omni‑Directional बारकोड की च
 url: /hi/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में GS1 DataBar Omni‑Directional बारकोड की चौड़ाई सेट करने और ऊँचाई समायोजित करने का तरीका
 
 GS1 DataBar Omni‑Directional बारकोड की चौड़ाई सेट करना एक सामान्य कार्य है जब आपको स्कैनिंग उपकरणों के लिए सटीक आकार चाहिए। इस ट्यूटोरियल में आप **ऊँचाई कैसे बदलें** यह भी सीखेंगे ताकि बारकोड आपके लेआउट में पूरी तरह फिट हो सके। यह गाइड प्रोजेक्ट सेटअप से लेकर पूरी तरह चलने वाले कोड सैंपल तक की पूरी प्रक्रिया को दर्शाता है।
@@ -242,8 +238,3 @@ namespace BarcodeDemo
 - [C# में बारकोड ऊँचाई बदलने का पूरा गाइड](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड बनाना](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

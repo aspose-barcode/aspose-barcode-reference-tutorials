@@ -44,10 +44,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 ด้วย�
 url: /th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 ด้วยการจัดวางแบบกำหนดเองใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด pdf417** สำหรับระบบตั๋ว, ป้ายสินค้าคงคลัง, หรือการสแกนในแอปมือถือ, บทเรียนนี้จะแสดงกระบวนการทั้งหมด คุณจะได้เห็นวิธีการสร้าง PDF417 อย่างรวดเร็วและวิธีการปรับแต่งการตั้งค่า PDF417 เช่น จำนวนคอลัมน์และแถว เพื่อให้บาร์โค้ดพอดีกับข้อจำกัดการออกแบบของคุณ
@@ -249,8 +245,3 @@ Pdf417Helper.CreatePdf417(
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [วิธีสร้างบาร์โค้ดและปรับแต่งบาร์โค้ด PDF417 ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [วิธีสร้างบาร์โค้ด PDF417 และส่งออกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

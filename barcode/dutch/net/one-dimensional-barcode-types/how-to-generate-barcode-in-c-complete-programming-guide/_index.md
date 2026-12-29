@@ -54,10 +54,6 @@ title: Hoe een barcode te genereren in C# – Complete programmeergids
 url: /nl/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode te genereren in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd **hoe je een barcode** in C# kunt genereren zonder te worstelen met cryptische bibliotheken? Je bent niet de enige. Of je nu een klein voorraadlabel of een strak ticket‑QR nodig hebt, een barcode programmatisch maken kan een echte tijdsbesparing zijn. In deze tutorial lopen we elke stap door—**hoe je afmetingen instelt**, de lay‑out aanpast, en uiteindelijk een **barcode‑generator voor PNG**‑afbeeldingen exporteert.
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hoe een barcode te genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

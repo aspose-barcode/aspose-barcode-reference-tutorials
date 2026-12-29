@@ -14,10 +14,6 @@ url: /vi/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng mã vạch PDF417 có ký tự Trung Quốc trong Java
 
 ## Giới thiệu
@@ -130,10 +126,3 @@ Chúc mừng! Bạn đã học được **how to use Aspose** để nhận dạn
 **Cập nhật lần cuối:** 2026-04-29  
 **Kiểm tra với:** Aspose.BarCode for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

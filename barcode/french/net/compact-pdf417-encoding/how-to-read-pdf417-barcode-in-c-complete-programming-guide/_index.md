@@ -60,10 +60,6 @@ title: Comment lire le code‑barres PDF417 en C# – guide complet de programma
 url: /fr/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le code‑barres PDF417 en C# – guide complet de programmation
 
 Si vous avez besoin de **comment lire un code‑barres pdf417** à partir d'une image, ce guide vous montre les étapes exactes. En utilisant Aspose.BarCode pour .NET, vous pouvez décoder un code‑barres PDF417 en un seul appel de méthode, et le guide vous accompagne à travers chaque ligne de code requise.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment lire le code‑barres macro PDF417 en C# avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [Comment lire le code‑barres PDF417 en C# – guide complet du lecteur de codes‑barres](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 - [Comment créer un code‑barres PDF417 avec Aspose – guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

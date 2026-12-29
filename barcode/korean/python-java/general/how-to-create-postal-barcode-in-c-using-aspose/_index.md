@@ -34,10 +34,6 @@ title: Aspose를 사용하여 C#에서 우편 바코드 생성하는 방법
 url: /ko/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose를 사용하여 우편 바코드 생성 방법
 
 우편 작업 흐름을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. 바코드 생성기 C# 객체를 구성하고, 크기를 조정하며, 우편 표준을 충족하는 PNG 이미지를 만드는 방법을 확인할 수 있습니다.
@@ -151,17 +147,10 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 더 탐색하고 싶나요? 동일한 문서에 QR 코드를 추가하거나 `System.Net.Mail` API를 사용해 생성된 PNG를 이메일 템플릿에 통합해 보세요. 동일한 **barcode generator c#** 패턴이 모든 지원 심볼로지에 적용돼 향후 프로젝트를 위한 유연한 기반을 제공합니다.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

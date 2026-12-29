@@ -63,10 +63,6 @@ url: /hu/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec vonalkód kódolás
 
 Készen állsz, hogy belemerülj az Aztec vonalkód kódolás világába, és megtanuld, hogyan **hozz létre Aztec vonalkód** képeket az Aspose.BarCode for .NET segítségével? Ez a könyvtár teljes irányítást biztosít a méret, hibajavítás és adatábrázolás felett, így ideális mindenhez a mobil jegykiadástól a készletkövetésig.
@@ -168,15 +164,8 @@ A: Egy ingyenes értékelő licenc elérhető teszteléshez; a termelési körny
 **Tesztelve a következővel:** Aspose.BarCode 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan generálj Aztec vonalkódot egyedi oldalaránnyal az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec bájtok kódolása a barcode generator .net használatával](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Hogyan hozz létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

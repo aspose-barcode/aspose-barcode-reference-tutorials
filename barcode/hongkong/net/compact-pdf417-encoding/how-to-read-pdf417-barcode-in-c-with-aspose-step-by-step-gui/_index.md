@@ -73,10 +73,6 @@ title: 如何在 C# 中使用 Aspose 讀取 PDF417 條碼 – 步驟教學
 url: /zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 讀取 PDF417 條碼 – 步驟指南
 
 如果您需要 **如何讀取 PDF417 條碼** 在 .NET 應用程式中，本指南將向您展示如何使用 Aspose.BarCode 函式庫在 C# 中讀取 PDF417 條碼。無論您是處理掃描文件、行動裝置捕獲，或批次匯入的影像，以下程式碼皆可解碼條碼並提取您可能需要的所有 Macro PDF417 屬性。
@@ -304,8 +300,3 @@ A: `MacroPdf417Checksum` 欄位包含原始 CRC‑16 值。您可以在重建檔
 - [如何在 C# 中讀取 PDF417 – 完整條碼範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [如何使用 Aspose.BarCode 在 C# 中建立 macro PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [從影像讀取條碼 C# – 含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

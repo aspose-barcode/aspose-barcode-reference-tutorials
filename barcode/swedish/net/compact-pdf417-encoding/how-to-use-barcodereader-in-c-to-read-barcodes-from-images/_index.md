@@ -46,10 +46,6 @@ title: Hur man använder BarCodeReader i C# för att läsa streckkoder från bil
 url: /sv/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder BarCodeReader i C# för att läsa streckkoder från bilder
 
 Om du behöver **how to use BarCodeReader** för en snabb streckkodsskanning, visar den här guiden exakt det. Oavsett om du bygger ett kassasystem eller automatiserar dokumentintag, kommer du att lära dig hur du läser streckkoder från bild‑C#‑projekt med bara några rader kod.
@@ -247,8 +243,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [c# streckkodsläsarhandledning – läs Macro PDF417‑streckkoder steg för steg med GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Hur man använder en streckkodsgenerator C# för Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

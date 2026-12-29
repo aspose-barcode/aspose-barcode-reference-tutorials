@@ -57,10 +57,6 @@ title: Пример генератора штрихкодов на C# – уст
 url: /ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрихкодов на C# – Полный разбор
 
 Когда‑нибудь задумывались, как создать **пример генератора штрихкодов** на C#, который позволяет менять количество столбцов, строк и затем экспортировать результат в виде изображения? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен быстрый способ генерировать DataBar Expanded Stacked штрихкоды с пользовательскими параметрами макета. В этом руководстве мы решим эту задачу шаг за шагом, покажем, **как задать столбцы**, **как задать строки** и, наконец, **как экспортировать изображения штрихкода** — всё с чистым, готовым к продакшну кодом.
@@ -272,17 +268,10 @@ static void Main(string[] args)
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

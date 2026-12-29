@@ -54,10 +54,6 @@ title: Jak vytvořit čárový kód FCC 11 v C# s Aspose.BarCode
 url: /cs/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit FCC 11 čárový kód v C# s Aspose.BarCode
 
 Pokud potřebujete **vytvořit FCC 11 čárový kód** v .NET aplikaci, tento návod vám ukáže přesný potřebný kód. Uvidíte, jak nastavit rozměry čárového kódu, vybrat správnou kódovací tabulku a uložit výsledek jako PNG soubor.
@@ -221,8 +217,6 @@ Tyto praktické tipy vycházejí z reálných nasazení poštovních čárových
 
 Níže je samostatný program, který můžete zkopírovat do nového konzolového projektu (`dotnet new console`) a spustit bez úprav.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -230,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Vytvořit jednorozměrný Databar GS1 kódování s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

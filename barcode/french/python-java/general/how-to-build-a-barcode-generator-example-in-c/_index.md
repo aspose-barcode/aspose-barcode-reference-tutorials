@@ -35,10 +35,6 @@ title: Comment créer un exemple de générateur de code‑barres en C#
 url: /fr/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de générateur de code‑barres en C# – guide complet de programmation
 
 Si vous avez besoin d’un **exemple de générateur de code‑barres** pour un projet .NET, ce guide vous montre exactement comment créer, configurer et enregistrer un code‑barres DataBar Omni‑Directional en C#. Vous apprendrez comment modifier la hauteur, ajuster les dimensions du code‑barres et générer une image PNG de haute qualité — le tout dans une seule application console exécutable.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exemple de générateur de code‑barres – créer une image DataBar en C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Comment générer et ajuster la hauteur du code‑barres pour Databar unidimensionnel avec Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

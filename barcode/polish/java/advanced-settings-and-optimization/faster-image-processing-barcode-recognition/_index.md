@@ -84,10 +84,6 @@ url: /pl/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz tryb wysokiej wydajności, aby szybko odczytywać kody kreskowe w Javie
 
 W nowoczesnych aplikacjach Java **włącz tryb wysokiej wydajności**, gdy potrzebujesz szybko i niezawodnie odczytywać kody kreskowe, szczególnie w stacjach skanowania o wysokim przepustowości lub przy przetwarzaniu dużych partii obrazów. Aspose.BarCode for Java udostępnia **czytnik kodów kreskowych o wysokiej wydajności**, który pozwala przełączyć się na zoptymalizowaną konfigurację, precyzyjnie dostroić ustawienia jakości i utrzymać maksymalną dokładność rozpoznawania. Ten przewodnik przeprowadzi Cię przez dokładne kroki, wyjaśni, dlaczego przyspieszenie ma znaczenie, oraz pokaże, jak rozwiązywać typowe problemy z wykrywaniem.
@@ -217,10 +213,3 @@ O: Odwiedź oficjalne [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/
 - [Odczyt kodu kreskowego z obrazu – opanowanie wyodrębniania regionu kodu w Javie z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – uzyskiwanie jakości rozpoznawania kodu kreskowego w procentach](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Generowanie kodu kreskowego w Javie – ustawianie rozdzielczości obrazu z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

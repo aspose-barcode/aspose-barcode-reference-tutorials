@@ -52,10 +52,6 @@ url: /tr/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Özel Boyutlarla Barkod Okunabilirliğini Artırma
 
 ## Giriş
@@ -233,10 +229,3 @@ Kalite yüzdesi metriğiyle barkod okunabilirliğini ölçün.
 - [Barkod Görüntü Çözünürlüğü Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Barkod Görüntüsü Boyut Birimini Ayarlama](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Özel Boyutlu Barkod Yapılandırması](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

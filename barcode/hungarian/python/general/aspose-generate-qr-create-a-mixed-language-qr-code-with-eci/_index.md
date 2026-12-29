@@ -36,10 +36,6 @@ title: 'Aspose QR generálás: vegyes nyelvű QR kód létrehozása ECI-vel Pyth
 url: /hu/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-eci/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose generate QR: keverék nyelvű QR kód létrehozása ECI-vel Pythonban
 
 Ha **aspose generate qr** képekre van szüksége, amelyek több nyelvet tartalmaznak, ez az útmutató megmutatja, hogyan lehet ezt néhány Python sorral megvalósítani. Megtanulja, hogyan adjon hozzá ECI (Extended Channel Identifier) szegmenseket, kombinálja a sima és a kódolt szöveget, és végül egy QR vonalkódot generáljon karakterláncból, amely mind angol, mind orosz karaktereket jelenít meg.
@@ -202,8 +198,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [extcodetextbuilder aspose használata: QR kódok generálása kevert ECI szöveggel](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
 - [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python segítségével](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

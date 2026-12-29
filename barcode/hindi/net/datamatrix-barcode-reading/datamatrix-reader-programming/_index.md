@@ -66,10 +66,6 @@ url: /hi/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा मैट्रिक्स के लिए Aspose.BarCode के साथ .NET में बारकोड इमेज बनाएं
 
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे Aspose.BarCode का उपयोग करके DataMatrix कोड जेनरेट और पढ़ने वाले **create barcode image .NET** एप्लिकेशन बनाएं। चाहे आपको मैन्युफैक्चरिंग लेबल में बारकोड एम्बेड करने हों या इन्वेंटरी ट्रैकिंग को ऑटोमेट करना हो, यह गाइड आपको प्रोजेक्ट सेटअप से लेकर बारकोड को पढ़ने तक हर चरण में ले जाता है—ताकि आप जल्दी से एक विश्वसनीय समाधान लागू कर सकें।
@@ -197,11 +193,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.DataMatrix,
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/net/datamatrix-barcode-reading/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [बारकोड PNG बनाएं – DataMatrix आस्पेक्ट रेशियो – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

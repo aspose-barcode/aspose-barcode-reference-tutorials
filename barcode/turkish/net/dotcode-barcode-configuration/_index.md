@@ -37,10 +37,6 @@ url: /tr/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode Barkodları Nasıl Oluşturulur – Yapılandırma Kılavuzu
 
 ## Giriş
@@ -149,8 +145,3 @@ Aspose.BarCode for .NET ile DotCode Yapılandırılmış Ek Modu'nu yapılandır
 - [Aspose.BarCode for .NET ile DotCode Aspect Ratio'ı Özelleştir](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile DotCode Genişletilmiş Kod Metni Yapılandırması](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET'te DotCode Kodlama Modu (Auto)](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

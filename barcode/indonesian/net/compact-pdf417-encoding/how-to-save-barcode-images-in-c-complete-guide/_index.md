@@ -56,10 +56,6 @@ title: Cara menyimpan gambar barcode di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan gambar barcode di C# – panduan lengkap
 
 Jika Anda perlu **how to save barcode** gambar dalam aplikasi .NET, tutorial ini menunjukkan solusi siap‑jalankan. Anda akan belajar cara menghasilkan barcode PDF417, menerapkan emulasi Code 128, dan menulis file PNG yang dihasilkan ke disk.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Barcode PDF417 – Pengkodean PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
 - [Cara Menyimpan PNG menggunakan DataMatrix C40 dengan Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

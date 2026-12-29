@@ -36,10 +36,6 @@ title: Vytvořte databar stacked čárový kód v C# – průvodce krok po kroku
 url: /cs/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření databar stacked čárového kódu v C# – krok za krokem
 
 Pokud potřebujete **vytvořit databar stacked čárový kód** v C#, tento průvodce vám ukáže přesně, jak na to pomocí knihovny Aspose.BarCode. Naučíte se nastavit X‑rozměr, změnit poměr stran čárového kódu a uložit výsledek jako PNG soubory – vše během několika stručných kroků.
@@ -186,8 +182,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Nastavení výšky jednorozměrného Databar čárového kódu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generování obrázku čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

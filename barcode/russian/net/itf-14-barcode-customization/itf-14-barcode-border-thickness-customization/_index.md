@@ -76,10 +76,6 @@ url: /ru/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих‑код этикетки продукта с границей ITF-14 в .NET
 
 В этом руководстве вы узнаете, как **создать штрих‑код этикетки продукта** путем настройки границы штрих‑кода ITF‑14 с помощью Aspose.BarCode для .NET. Мы пройдём процесс установки типа границы, регулировки её толщины и сохранения результата в виде изображения PNG высокого качества — идеально подходит для этикеток продуктов, транспортных ярлыков или любого рабочего процесса управления запасами.
@@ -209,10 +205,3 @@ A: Запросите пробную лицензию [запросить вр
 - [Как создать штрих‑код ITF-14 в .NET – Полные руководства Aspose.BarCode](/barcode/net/)
 - [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode для .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Генерация PNG‑штрих‑кода с Aspose.BarCode для .NET: Одномерные заполненные полосы](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

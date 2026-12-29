@@ -63,10 +63,6 @@ title: Python में बारकोड लाइब्रेरी से �
 url: /hi/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बारकोड लाइब्रेरी से जानकारी कैसे प्रदर्शित करें
 
 यदि आपको **how to display info** बारकोड लाइब्रेरी से चाहिए, तो यह गाइड आपको ठीक‑ठीक बताता है कि उत्पाद नाम, संस्करण संख्या, असेंबली संस्करण और रिलीज़ तिथि कैसे प्राप्त करें और प्रिंट करें। समाधान मानक `barcode` पैकेज के साथ काम करता है और केवल कुछ लाइनों के कोड की आवश्यकता होती है, इसलिए आप इसे तुरंत किसी भी स्क्रिप्ट में जोड़ सकते हैं।
@@ -270,8 +266,3 @@ print("Python:", sys.version.split()[0])
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

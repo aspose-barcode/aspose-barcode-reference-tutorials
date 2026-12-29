@@ -31,10 +31,6 @@ title: C#のバーコードジェネレーターを使ってDataBarバーコー�
 url: /ja/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータを使用して DataBar バーコードを作成する方法
 
 高品質なバーコードを作成するための **barcode generator C#** が必要な場合、本ガイドでは **barcode PNG** ファイルの生成方法と、カスタム行・列で **DataBar バーコード** を作成する方法を示します。小売在庫システムやチケットプラットフォームを構築する場合でも、以下の手順で単一の自己完結型例として DataBar Expanded Stacked バーコードを生成できます。
@@ -195,8 +191,3 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 - [C# でバーコードを生成 – DataBar バーコードを作成](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [バーコードジェネレータ例 – C# で DataBar 画像を構築](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [C# のバーコードジェネレータ例 – 列・行を設定して画像をエクスポート](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

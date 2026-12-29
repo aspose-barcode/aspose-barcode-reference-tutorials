@@ -44,10 +44,6 @@ title: Buat pemindai kode batang konsol di C# – contoh membaca kode batang PDF
 url: /id/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat pemindai kode batang konsol di C# – contoh membaca kode batang PDF417
 
 `BarCodeReader` adalah kelas inti Aspose.BarCode yang mendekode kode batang dari gambar dan mengembalikan metadata terperinci. Jika Anda perlu membaca data kode batang PDF417 dari sebuah gambar, panduan ini menunjukkan cara melakukannya dengan kelas **BarCodeReader** di C#. Anda akan mempelajari contoh **membuat pemindai kode batang konsol** yang juga menangani macro PDF417 dan dapat membaca beberapa kode batang dalam satu gambar.
@@ -256,11 +252,3 @@ J: Aktifkan opsi koreksi kesalahan seperti `reader.RecognitionOptions.CorrectErr
 - [How To Read Pdf417 In C Complete Barcode Reader Example](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Read Multiple Barcodes C Complete Guide With Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Decode Barcode From Image With A C Barcode Reader Example](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

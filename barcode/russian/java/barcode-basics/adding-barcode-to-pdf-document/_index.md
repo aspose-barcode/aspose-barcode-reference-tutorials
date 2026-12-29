@@ -55,10 +55,6 @@ url: /ru/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрихкода Java – добавление штрихкода в PDF с помощью Aspose
 
 ## Введение
@@ -189,17 +185,8 @@ mender.close();
 **Тестировано с:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
 **Автор:** Aspose  
 
-
-
 ## Связанные руководства
 
 - [Добавить штрихкод в PDF – основы штрихкодов](/barcode/java/barcode-basics/)
 - [Как сгенерировать изображение штрихкода в Java с Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Генерация штрихкода Java: сохранение в потоки с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

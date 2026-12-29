@@ -49,10 +49,6 @@ title: Cara mengubah ukuran barcode di C# dengan Aspose.BarCode – panduan lang
 url: /id/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah ukuran barcode di C# dengan Aspose.BarCode – panduan langkah demi langkah
 
 Jika Anda perlu **cara mengubah ukuran barcode** dalam aplikasi .NET, tutorial ini menunjukkan kode tepat yang dapat Anda salin‑tempel dan jalankan hari ini. Anda akan belajar cara **menghasilkan barcode C#**, menyesuaikan tinggi bar, dan **mengekspor gambar barcode** tanpa meninggalkan IDE Anda.
@@ -247,14 +243,8 @@ Selamat coding, dan nikmati fleksibilitas yang ditawarkan oleh pembuatan barcode
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

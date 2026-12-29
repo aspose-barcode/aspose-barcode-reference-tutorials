@@ -78,10 +78,6 @@ title: Создать изображение штрихкода планеты 
 url: /ru/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # создать planet barcode image – Полный учебник C#
 
 Ever wondered **how to generate planet barcode** for a mailing system or a logistics app? You're not the first one scratching their head over that. In this tutorial we’ll walk through everything you need to **create planet barcode image** files, from the basics of the `BarcodeGenerator` class to tweaking the X‑dimension and swapping filled bars for empty ones.
@@ -306,8 +302,3 @@ namespace PlanetBarcodeDemo
 - [Создать изображение штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Создать изображение штрихкода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Создать изображение штрихкода c# – настройка строк и столбцов Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

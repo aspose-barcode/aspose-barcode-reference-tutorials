@@ -53,10 +53,6 @@ title: Jak zapisać kod kreskowy i ustawić wymiary przy użyciu generatora Plan
 url: /pl/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać kod kreskowy i ustawić wymiary przy użyciu generatora Planet
 
 **How to save barcode** jest powszechnym zadaniem za każdym razem, gdy generujesz kody kreskowe programowo. W tym samouczku nauczysz się **jak ustawić wymiary** i **tworzyć obrazy kodów kreskowych Planet** przy użyciu Aspose.BarCode Python API, a następnie zapisywać je jako pliki PNG na dysku.
@@ -230,8 +226,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Jak stworzyć PNG kodu kreskowego Planet w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Jak stworzyć kod kreskowy z tekstem używając formatu Planet w Pythonie](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

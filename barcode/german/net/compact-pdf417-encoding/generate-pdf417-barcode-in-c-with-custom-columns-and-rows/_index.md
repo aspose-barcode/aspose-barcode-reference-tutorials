@@ -48,10 +48,6 @@ title: PDF417-Barcode in C# mit benutzerdefinierten Spalten und Zeilen generiere
 url: /de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417-Barcode in C# generieren – vollständiger Programmierleitfaden
 
 Wenn Sie in einer .NET‑Anwendung **pdf417‑Barcode generieren** müssen, zeigt Ihnen dieser Leitfaden, wie Sie dies mit wenigen Codezeilen erledigen. Sie sehen ein praktisches Beispiel, das die Anzahl der Spalten und Zeilen konfiguriert und das Ergebnis als PNG‑Bild speichert. Der gleiche Ansatz funktioniert für beliebigen zu codierenden Text, sodass Sie ihn an Rechnungen, Tickets oder Ausweise anpassen können.
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcode in C# – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Wie man Barcode in C# speichert – PDF417‑Barcodes generieren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Wie man PDF417‑Barcode generiert – Vollständiger Programmierleitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /hi/net/datamatrix-barcode-reading/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix बारकोड कैसे पढ़ें
 
 यदि आपको .NET वातावरण में **DataMatrix को कैसे पढ़ें** की आवश्यकता है, तो यह गाइड आपको पढ़ने, स्ट्रक्चर्ड अपेंड को कॉन्फ़िगर करने, और Aspose.BarCode for .NET के साथ DataMatrix बारकोड जनरेट करने की चरण‑दर‑चरण प्रक्रिया प्रदान करता है। आप देखेंगे कि यह लाइब्रेरी क्यों शीर्ष विकल्प है, आपको पहले क्या तैयार करना चाहिए, और सबसे उपयोगी कोड स्निपेट्स कहाँ मिलेंगे।
@@ -132,11 +128,3 @@ Aspose.BarCode for .NET का उपयोग करके .NET में DataM
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix अपेंड कैसे पढ़ें](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [Aspose.BarCode for .NET (C#) के साथ ASCII मोड में DataMatrix बारकोड जनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: C#에서 바코드 높이 변경 방법 – 완전 가이드
 url: /ko/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 높이 변경하기 – 완전 가이드
 
 C#에서 바코드 높이를 변경하는 것은 특정 라벨이나 포장 디자인에 맞는 바코드가 필요할 때 흔히 마주치는 어려움입니다. 이 튜토리얼에서는 바코드를 생성하고, 바 높이를 조정하며, PNG 이미지로 저장하는 과정을 **barcode generator C#** 라이브러리를 사용해 단계별로 안내합니다.
@@ -228,8 +224,3 @@ namespace BarcodeHeightDemo
 - [테두리 변경 방법 – ITF-14 바코드 테두리 유형 생성](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET을 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

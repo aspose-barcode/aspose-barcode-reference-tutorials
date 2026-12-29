@@ -78,10 +78,6 @@ url: /vi/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch code128 bằng Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -222,10 +218,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [Cách tạo mã vạch code128 Java và đặt chiều cao thanh](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Cách tạo Barcode Aspose Java - Điều chỉnh chất lượng hình ảnh](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cách tô màu ảnh mã vạch trong Java với Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

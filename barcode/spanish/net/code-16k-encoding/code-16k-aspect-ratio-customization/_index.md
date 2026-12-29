@@ -60,10 +60,6 @@ url: /es/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personaliza las proporciones de código de barras Code 16K con Aspose.BarCode para .NET
 
 Crear códigos de barras programáticamente puede parecer intimidante, pero con el **barcode generator tutorial c#** adecuado estarás listo en minutos. En esta guía aprenderás a **create custom barcode .net** soluciones que generan códigos de barras Code 16K con cualquier relación de aspecto que necesites. Ya sea que estés construyendo un sistema de inventario de escritorio o una solución de etiquetado basada en web, los pasos a continuación te dan control total sobre las relaciones ancho‑alto, garantizando un escaneo fiable y un aspecto profesional.
@@ -190,8 +186,3 @@ En esta guía hemos demostrado un práctico **barcode generator tutorial c#** qu
 - [Cómo personalizar códigos de barras – Codificación Code 16K con .NET](/barcode/net/code-16k-encoding/)
 - [Cómo crear zona silenciosa de código de barras para Code 16K usando Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -31,10 +31,6 @@ title: バーコードジェネレーター C# – DataBar Expanded Stacked 画�
 url: /ja/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# – DataBar Expanded Stacked 完全ガイド
 
 数秒で鮮明でスキャン可能な画像を出力する **barcode generator c#** の使い方、気になったことはありませんか？空のプロジェクトを見つめ、列や行の配置が分からず、頭を悩ませながら *generate barcode image* ファイルを作成する方法が分からない…そんな方は正しい場所に来ました。このチュートリアルでは、 tiny console app をセットアップし、DataBar Expanded Stacked バーコードを生成し、レイアウトを調整し、結果を PNG として保存します—すべて **barcode generator c#** ライブラリを使用します。
@@ -242,8 +238,3 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

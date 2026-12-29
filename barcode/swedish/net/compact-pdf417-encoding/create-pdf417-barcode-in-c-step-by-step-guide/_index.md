@@ -54,10 +54,6 @@ title: Skapa PDF417‑streckkod i C# – steg‑för‑steg‑guide
 url: /sv/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF417-streckkod i C# – steg‑för‑steg‑guide
 
 Om du behöver **skapa PDF417-streckkod** i en .NET-applikation, visar den här guiden exakt hur du genererar en PDF417-streckkod och hur du sparar streckkodens bild som en PNG‑fil. Du får en kompakt bild som fungerar utmärkt för mobilsökning, biljettsystem eller etikettprinter.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

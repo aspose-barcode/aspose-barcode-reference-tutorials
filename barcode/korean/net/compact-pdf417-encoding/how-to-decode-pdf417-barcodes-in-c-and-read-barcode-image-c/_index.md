@@ -53,10 +53,6 @@ title: C#에서 PDF417 바코드를 디코딩하고 바코드 이미지를 읽�
 url: /ko/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드를 디코딩하고 바코드 이미지 C#을 읽는 방법
 
 .NET 애플리케이션에서 **how to decode pdf417**이 필요하다면, 이 가이드는 바로 실행 가능한 솔루션을 제공합니다. Aspose.BarCode 라이브러리를 사용해 **read barcode image c#**하는 방법을 정확히 확인하고, 매크로‑PDF417 필드를 추출한 뒤 콘솔에 표시하는 과정을 보여드립니다.
@@ -231,8 +227,3 @@ namespace Pdf417Decoder
 - [C#에서 바코드 리더 예제로 PDF417 디코딩하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Aspose.BarCode를 사용해 C#에서 PDF417 바코드 생성하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Aspose.BarCode를 이용해 C#에서 이미지에서 바코드 읽는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#でバーコードPNGを作成する – ステップバイステップ
 url: /ja/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード PNG を作成 – 完全プログラミング解説
 
 C# で **バーコード PNG** ファイルを作成したいけど、どうすればいいか悩んでいませんか？ あなた一人ではありません。出荷ラベル用の GS1‑Micro‑PDF417 でも、マーケティングチラシ用のシンプルな QR コードでも、**c# barcode generator** をマスターすれば、作業はとても簡単になります。
@@ -226,8 +222,3 @@ C# で **バーコード PNG** ファイルを作成するための、実践的�
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)  
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

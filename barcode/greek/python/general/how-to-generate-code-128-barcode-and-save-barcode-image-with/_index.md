@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα Code
 url: /el/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γραμμωτό κώδικα Code 128 και να αποθηκεύσετε την εικόνα του γραμμωτού κώδικα με το Aspose.BarCode
 
 Αν χρειάζεστε **δημιουργία γραμμωτού κώδικα Code 128** και **αποθήκευση εικόνας γραμμωτού κώδικα** σε ένα έργο Python, αυτό το tutorial δείχνει τα ακριβή βήματα. Χρησιμοποιώντας το `ExtCodetextBuilder` του Aspose.BarCode μπορείτε να ενσωματώσετε απλό κείμενο και τμήματα Unicode σε ένα ενιαίο payload, και στη συνέχεια να αποδώσετε το αποτέλεσμα ως αρχείο PNG.
@@ -168,8 +164,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [Δημιουργία γραμμωτού κώδικα Code128 με Aspose.Barcode Python – Πλήρης Οδηγός](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα σε Python – πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

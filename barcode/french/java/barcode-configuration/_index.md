@@ -54,10 +54,6 @@ url: /fr/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres java avec l'API Aspose.BarCode
 
 Dans ce guide complet, vous apprendrez à générer des codes-barres java avec Aspose.BarCode, la bibliothèque de codes-barres java la plus riche en fonctionnalités du marché. Que vous construisiez une imprimante d'étiquettes de bureau, un système d'inventaire web, ou une chaîne de traitement par lots automatisée, les étapes ci‑dessous vous donnent un contrôle total sur le choix de la symbologie, les dimensions visuelles et les options avancées telles que les codes patch. À la fin du tutoriel, vous serez capable de créer des codes-barres de haute qualité conformes aux spécifications industrielles et adaptés à une production à grande échelle.
@@ -166,11 +162,3 @@ R : Dans des cas d’utilisation typiques, la génération d’un code‑barre
 - [Comment créer un code‑barres code128 Java et définir la hauteur des barres](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Créer un code‑barres avec Aspose – définir les dimensions X & Y en Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

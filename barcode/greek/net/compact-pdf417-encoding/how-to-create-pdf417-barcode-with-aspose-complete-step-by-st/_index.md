@@ -46,10 +46,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF417 γραμμωτό κώδικα με το Aspose – Πλήρης οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **how to create PDF417** γραμμωτό κώδικα με το Aspose χωρίς να ψάχνετε σε διάσπαρτη τεκμηρίωση; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να ενσωματώσουν πλούσια μεταδεδομένα σε ένα σύμβολο Macro PDF417 και καταλήγουν να γράφουν κώδικα δοκιμής‑και‑σφάλματος που ποτέ δεν λειτουργεί σωστά.
@@ -257,8 +253,3 @@ class Program
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε ζώνη σιωπής (quiet zone) για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Δημιουργία Barcode PNG – Αναλογία Διαστάσεων DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak v C# generovat poštovní čárový kód pomocí Aspose.BarCode
 url: /cs/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat poštovní čárový kód v C# s Aspose.BarCode
 
 Pokud potřebujete **generovat poštovní čárový kód** pro poštovní aplikace, tento průvodce vám přesně ukáže, jak generovat čárový kód pomocí knihovny Aspose.BarCode. Uvidíte kompletní, spustitelný příklad, který vytváří jak Planet čárový kód (výška vypočítána automaticky), tak RM4SCC čárový kód s explicitní výškou čáry.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

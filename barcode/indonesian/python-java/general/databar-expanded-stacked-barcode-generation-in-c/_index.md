@@ -36,10 +36,6 @@ title: Pembuatan barcode Databar Expanded Stacked dalam C#
 url: /id/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generasi barcode Databar Expanded Stacked dalam C#
 
 Jika Anda perlu menghasilkan **Databar Expanded Stacked** barcode dalam C#, panduan ini menunjukkan secara tepat **cara membuat barcode** dengan gambar baris dan kolom yang dapat disesuaikan. Anda akan melihat **cara mengatur baris**, cara mengatur kolom, dan **cara menghasilkan file gambar barcode** menggunakan kelas Aspose.BarCode `BarcodeGenerator`.
@@ -191,8 +187,3 @@ Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang dit
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

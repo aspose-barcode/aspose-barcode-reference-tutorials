@@ -45,10 +45,6 @@ title: Как создать штрих‑код PDF417 с пользовате�
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код PDF417 с пользовательским макетом на C#
 
 Если вам нужно **создать pdf417 barcode** для системы билетов, бирки инвентаря или сканирования в мобильном приложении, этот учебник покажет полный процесс. Вы увидите, как быстро сгенерировать PDF417 и как настроить параметры PDF417, такие как столбцы и строки, чтобы штрих‑код соответствовал ограничениям вашего дизайна.
@@ -250,8 +246,3 @@ Pdf417Helper.CreatePdf417(
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate barcode and customize PDF417 barcode in C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [How to create PDF417 barcode and export PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

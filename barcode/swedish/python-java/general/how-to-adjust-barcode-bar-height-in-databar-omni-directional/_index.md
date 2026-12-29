@@ -36,10 +36,6 @@ title: Hur man justerar stapelhöjden på streckkoden i DataBar Omni‑Direction
 url: /sv/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man justerar stapelhöjden för streckkoden i DataBar Omni‑Directional generator
 
 Om du behöver **justera stapelhöjden för streckkoden** för en DataBar Omni‑Directional streckkod, visar den här guiden exakt hur du gör. Du får se ett komplett, körbart Python‑exempel som ändrar stapelhöjden från 30 px till 60 px samtidigt som X‑dimensionen och bildformatet förblir oförändrade.
@@ -204,8 +200,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Hur man ställer in bredd och justerar höjd för en GS1 DataBar Omni‑Directional streckkod](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Skapa omni‑directional databar och streckkodsbild i Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net streckkodsgenerator – ändra streckkodshöjd](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barcode Quiet Zone Configuration
 
 ## Introduction
@@ -137,10 +133,3 @@ By following the steps above you now know how to **create barcode quiet zone** s
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

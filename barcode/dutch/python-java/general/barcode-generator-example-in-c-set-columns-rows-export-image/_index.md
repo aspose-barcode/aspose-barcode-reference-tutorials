@@ -57,10 +57,6 @@ title: Barcodegenerator‑voorbeeld in C# – Stel kolommen, rijen in & exportee
 url: /nl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator Voorbeeld in C# – Volledige Uitleg
 
 Ever wondered how to create a **barcode generator example** in C# that lets you tweak columns, rows, and then export the result as an image? You're not alone. Many developers hit a wall when they need a quick way to generate DataBar Expanded Stacked barcodes with custom layout options. In this tutorial we’ll solve that problem step‑by‑step, showing you **how to set columns**, **how to set rows**, and finally **export barcode image** files—all with clean, production‑ready code.
@@ -279,8 +275,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

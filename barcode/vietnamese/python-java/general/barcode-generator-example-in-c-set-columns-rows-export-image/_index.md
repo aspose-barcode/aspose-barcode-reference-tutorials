@@ -55,10 +55,6 @@ title: Ví dụ Trình tạo Mã vạch trong C# – Đặt Cột, Hàng & Xuấ
 url: /vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Trình tạo Mã vạch trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao để tạo một **barcode generator example** trong C# cho phép bạn tùy chỉnh cột, hàng và sau đó xuất kết quả ra hình ảnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một cách nhanh chóng để tạo mã vạch DataBar Expanded Stacked với các tùy chọn bố cục tùy chỉnh. Trong tutorial này, chúng ta sẽ giải quyết vấn đề đó từng bước, chỉ cho bạn **cách đặt cột**, **cách đặt hàng**, và cuối cùng **xuất file ảnh mã vạch** — tất cả bằng mã sạch, sẵn sàng cho môi trường production.
@@ -277,8 +273,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

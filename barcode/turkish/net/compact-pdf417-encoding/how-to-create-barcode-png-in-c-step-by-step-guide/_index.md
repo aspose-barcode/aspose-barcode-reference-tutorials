@@ -57,10 +57,6 @@ title: C#'te barkod PNG nasıl oluşturulur – adım adım rehber
 url: /tr/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod PNG nasıl oluşturulur – adım adım rehber
 
 C# kodundan **create barcode PNG** dosyaları oluşturmanız gerekiyorsa, bu öğretici sadece birkaç satırda eksiksiz bir çözüm gösterir. Sütunları nasıl ayarlayacağınızı, modül boyutunu nasıl düzenleyeceğinizi ve kompakt bir PDF417 barkodunu PNG görüntüsü olarak nasıl kaydedeceğinizi göreceksiniz — tek bir, okunması kolay örnekle.
@@ -279,8 +275,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [C#'ta PDF417 barkodu oluşturma ve boyutunu ayarlama](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [C#'ta kompakt modda PDF417 barkodu oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

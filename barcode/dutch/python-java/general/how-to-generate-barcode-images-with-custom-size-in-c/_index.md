@@ -32,10 +32,6 @@ title: Hoe barcode‑afbeeldingen met aangepaste grootte te genereren in C#
 url: /nl/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑afbeeldingen met aangepaste grootte te genereren in C#
 
 Als je **hoe barcode te genereren** nodig hebt voor postautomatisering, voorraadbeheer of evenemententickets, laat deze gids je een complete, kant‑klaar oplossing zien in C#. Je leert ook **hoe je de barcode‑grootte kunt wijzigen** en **barcode‑afbeeldingsbestanden** in PNG‑formaat kunt exporteren zonder je IDE te verlaten.
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode voor .NET – Stap‑voor‑stap‑gids](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hoe Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hoe barcode‑hoogte te genereren en aan te passen voor One‑Dimensional Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C# बारकोड जेनरेटर का उपयोग कर
 url: /hi/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# बारकोड जेनरेटर का उपयोग करके कस्टम कॉलम और रो के साथ DataBar बारकोड बनाना
 
 यदि आपको एक **c# barcode generator** चाहिए जो सटीक कॉलम और रो कॉन्फ़िगरेशन के साथ DataBar बारकोड बना सके, तो यह ट्यूटोरियल आपको बिल्कुल दिखाएगा कि कैसे। आप देखेंगे कि कॉलम और रो को समायोजित करना क्यों महत्वपूर्ण है, और आपको एक पूर्ण, तैयार‑चलाने योग्य उदाहरण मिलेगा जो 4‑कॉलम और 3‑रो DataBar Expanded Stacked बारकोड बनाता है।
@@ -254,8 +250,3 @@ namespace DatabarDemo
 - [C# BarcodeGenerator के साथ बारकोड कॉलम और रो कैसे सेट करें](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [C# बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

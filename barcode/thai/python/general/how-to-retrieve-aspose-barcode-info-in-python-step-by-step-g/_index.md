@@ -35,10 +35,6 @@ title: วิธีดึงข้อมูล Aspose.Barcode ใน Python – 
 url: /th/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูล Aspose.Barcode ใน Python – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการดึงข้อมูล Aspose.Barcode ใน Python บทความนี้จะแสดงวิธีทำอย่างละเอียด เมื่อจบคู่มือคุณจะเห็นชื่อผลิตภัณฑ์, เวอร์ชันแอสเซมบลี, เวอร์ชันไฟล์, หมายเลขเมเจอร์และไมเนอร์, และวันที่ปล่อยเวอร์ชันที่แสดงบนคอนโซล
@@ -167,8 +163,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [How to display info from a barcode library in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

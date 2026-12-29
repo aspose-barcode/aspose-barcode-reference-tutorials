@@ -36,10 +36,6 @@ url: /zh-hant/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何產生 DotCode 條碼 – 設定指南
 
 ## 簡介
@@ -156,8 +152,3 @@ A: 最高可容納 **1 200** 個數字或 **800** 個英數字元，視所選�
 - [使用 Aspose.BarCode for .NET 自訂 DotCode 比例](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [使用 Aspose.BarCode for .NET 的 DotCode 延伸文字配置](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET 中的 DotCode 編碼模式（自動）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

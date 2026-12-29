@@ -47,10 +47,6 @@ title: C# में Aspose.Barcode के साथ डेटाबार स्
 url: /hi/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Barcode के साथ डेटाबार स्टैक्ड बारकोड कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **डेटाबार स्टैक्ड बारकोड बनाएं** है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान प्रदान करता है। आप देखेंगे कि कॉलम की संख्या कैसे कॉन्फ़िगर करें, पंक्तियों को समायोजित करें, और परिणाम को PNG फ़ाइल के रूप में कैसे सहेजें—सभी Aspose.Barcode for .NET लाइब्रेरी के साथ।
@@ -243,8 +239,3 @@ class Program
 - [बारकोड जेनरेटर C# – DataBar Expanded Stacked इमेज बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [डेटाबार एक्सपैंडेड स्टैक्ड बारकोड गाइड – C# में इसे कैसे जेनरेट और साइज करें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak vygenerovat čárový kód PDF417 a vykreslit jej jako PNG
 url: /cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat čárový kód PDF417 a vykreslit jej jako PNG
 
 Pokud potřebujete **vygenerovat čárový kód PDF417** v .NET aplikaci, tento tutoriál vám ukáže přesně jak. Uvidíte, jak nastavit velikost čárového kódu, nakonfigurovat rozvržení a **vykreslit čárový kód do obrázku** pomocí několika řádků C# kódu.
@@ -177,8 +173,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to generate PDF417 barcode in C# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

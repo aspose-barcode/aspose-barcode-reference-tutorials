@@ -71,10 +71,6 @@ url: /pl/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kodu kreskowego Patch w Javie z Aspose.BarCode
 
 ## Wprowadzenie
@@ -224,11 +220,3 @@ A: Dokumentacja jest dostępna pod adresem [Aspose.BarCode for Java documentatio
 - [Utwórz kod kreskowy z Aspose – ustaw wymiary X i Y w Javie](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Generuj kod kreskowy w Javie – ustaw rozdzielczość obrazu z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Jak stworzyć obrazy kodu 128 w Javie z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

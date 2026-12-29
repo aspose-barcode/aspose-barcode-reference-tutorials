@@ -51,10 +51,6 @@ title: Databar Stacked Omnidirectional штрих‑код в C# – Полн�
 url: /ru/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional barcode в C# – Полное руководство
 
 Задумывались ли вы когда‑нибудь, как задать соотношение сторон при работе с **databar stacked omnidirectional barcode** в C#? Вы не одиноки. Многие разработчики сталкиваются с трудностями, пытаясь точно настроить эти штрих‑коды для розничных или логистических этикеток, а документация часто оставляет желать лучшего.  
@@ -232,8 +228,3 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 - [Настроить соотношение сторон databar stacked omnidirectional в .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [Регулировка высоты одностороннего Databar штрих‑кода](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Создать изображение штрих‑кода – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

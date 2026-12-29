@@ -37,10 +37,6 @@ title: Wie man die Balkenhöhe des Barcodes im DataBar Omni‑Directional‑Gene
 url: /de/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Balkenhöhe eines Barcodes im DataBar Omni‑Directional‑Generator anpasst
 
 Wenn Sie die **Balkenhöhe eines Barcodes** für einen DataBar Omni‑Directional‑Barcode anpassen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen ein vollständiges, ausführbares Python‑Beispiel, das die Balkenhöhe von 30 px auf 60 px ändert, während X‑Dimension und Bildformat konsistent bleiben.
@@ -205,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Breite setzt und Höhe für einen GS1 DataBar Omni‑Directional‑Barcode anpasst](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Omni‑Directional‑Databar und Barcode‑Bild in Python erstellen](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – barcode height ändern](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

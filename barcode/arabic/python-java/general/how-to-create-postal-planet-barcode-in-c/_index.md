@@ -47,10 +47,6 @@ title: كيفية إنشاء باركود بوستال بلانت في C#
 url: /ar/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود Postal Planet في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود Postal Planet** في تطبيق .NET، يوضح لك هذا الدليل بالضبط **كيفية توليد باركود Planet** باستخدام مكتبة Aspose.BarCode. ستتعرف على كيفية ضبط البُعد X، التبديل بين الأشرطة المملوءة والفارغة، وحفظ الصور بصيغة PNG.
@@ -246,8 +242,3 @@ planetEmpty.Parameters.Barcode.BackColor = System.Drawing.Color.LightGray;
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

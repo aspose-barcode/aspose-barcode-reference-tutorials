@@ -58,10 +58,6 @@ url: /cs/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte čárový kód Codabar se start/stop znaky v Aspose.BarCode pro .NET
 
 ## Úvod
@@ -210,12 +206,3 @@ A: Připojte se ke komunitě na [fóru podpory Aspose.BarCode pro .NET](https://
 - [Codabar Start Stop znaky a kontrolní součet](/barcode/net/codabar-encoding-and-checksum/)
 - [Jak přidat kontrolní součet k čárovým kódům Codabar pomocí Aspose.BarCode pro .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -34,10 +34,6 @@ title: C# 中的 Databar Expanded Stacked 條碼產生
 url: /zh-hant/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中產生 Databar Expanded Stacked 條碼
 
 如果您需要在 C# 中產生 **Databar Expanded Stacked** 條碼，本指南將向您展示 **如何建立條碼** 圖片，並可自訂列與欄位。您將看到 **如何設定列**、如何設定欄位，以及如何使用 Aspose.BarCode `BarcodeGenerator` 類別 **產生條碼圖像** 檔案。
@@ -189,8 +185,3 @@ using (var generator = new BarcodeGenerator(...))
 - [如何為 Databar Expanded Stacked 條碼設定欄位 – 完整 C# 教學](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [如何在 C# 中使用 DataBar Stacked 調整條碼大小](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked：在 C# 中產生條碼圖像](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

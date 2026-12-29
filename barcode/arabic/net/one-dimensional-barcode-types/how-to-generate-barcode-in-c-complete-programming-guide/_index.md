@@ -52,10 +52,6 @@ title: كيفية إنشاء الباركود في C# – دليل برمجي ك
 url: /ar/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود في C# – دليل برمجة شامل
 
 هل تساءلت يوماً **كيف تُنشئ باركود** في C# دون التعامل مع مكتبات معقدة؟ لست وحدك. سواء كنت بحاجة إلى بطاقة جرد صغيرة أو رمز QR أنيق لتذكرة، فإن إنشاء باركود برمجياً يمكن أن يوفر الكثير من الوقت. في هذا الدرس سنستعرض كل خطوة—**كيفية ضبط الأبعاد**، تعديل التخطيط، وأخيراً تصدير **مولد باركود بصيغة PNG**.
@@ -274,8 +270,3 @@ class BatchGenerator
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

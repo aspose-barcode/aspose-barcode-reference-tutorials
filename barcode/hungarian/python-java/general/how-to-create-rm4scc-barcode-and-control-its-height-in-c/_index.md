@@ -59,10 +59,6 @@ title: Hogyan készítsünk rm4scc vonalkódot, és szabályozzuk a magasságát
 url: /hu/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre rm4scc vonalkódot és állíthatjuk be a magasságát C#‑ban
 
 Ha **rm4scc vonalkódot** kell létrehoznod egy levelezési rendszerhez, ez az útmutató pontosan megmutatja, hogyan generálj postai vonalkódokat és állíts be egy meghatározott vonalmagasságot. Megismerheted az alapértelmezett (automatikus méretezésű) megközelítést és a kifejezett magasság technikát, így kiválaszthatod a tervezési igényeidnek leginkább megfelelő módszert.
@@ -251,8 +247,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

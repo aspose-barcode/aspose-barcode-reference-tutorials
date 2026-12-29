@@ -35,10 +35,6 @@ title: Wie man Barcode in C# generiert – Barcode‑Bild in C# mit DataBar Expa
 url: /de/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode in C# generiert – Barcode‑Bild in C# mit DataBar Expanded erstellen
 
 Wie man Barcode in C# generiert, ist ein häufiges Bedürfnis, wenn Sie maschinenlesbare Daten in Ihre Anwendungen einbetten müssen. Dieser Leitfaden zeigt Ihnen, wie Sie mit der Aspose.BarCode‑Bibliothek ein Barcode‑Bild in C# erstellen, die 2‑D‑Composite‑Komponente deaktivieren und das Ergebnis als PNG‑Datei speichern.
@@ -230,14 +226,8 @@ Sie wissen nun, wie man Barcode in C# generiert und ein Barcode‑Bild in C# mit
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

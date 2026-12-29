@@ -34,10 +34,6 @@ title: 條碼產生器 C# 教學：DataBar 全向
 url: /zh-hant/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條碼產生器 C# 教學 – 建立 DataBar 全向條碼
 
 如果你在尋找 **barcode generator C# tutorial**，恭喜你來對地方了。本指南將帶領你建立 DataBar 全向條碼、以像素設定 XDimension，並調整條碼高度以產生 PNG 圖片。
@@ -181,8 +177,3 @@ namespace BarcodeDemo
 - [如何設定 GS1 DataBar 全向條碼的寬度與調整高度](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [如何設定條碼高度、在 C# 中產生 DataBar 條碼](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [如何在 C# 中建立全向 Databar 條碼](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

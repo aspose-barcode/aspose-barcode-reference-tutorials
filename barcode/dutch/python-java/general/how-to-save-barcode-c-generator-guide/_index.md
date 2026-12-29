@@ -35,10 +35,6 @@ title: Hoe barcode op te slaan – C# generatorgids
 url: /nl/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Barcode op te slaan – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **how to save barcode** bestanden direct vanuit je C# app kunt opslaan? Je bent niet de enige—ontwikkelaars hebben voortdurend een betrouwbare manier nodig om een DataBar te genereren en vervolgens die barcode‑afbeelding te exporteren voor facturen, tickets of productetiketten. In deze gids lopen we een beknopte, end‑to‑end oplossing door die de **BarcodeGenerator**‑klasse gebruikt, zodat je een DataBar kunt genereren, de beeldverhouding kunt aanpassen en uiteindelijk de barcode‑afbeelding kunt exporteren met slechts een paar regels code.
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PNG op te slaan met DataMatrix C40 met Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hoe Barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 如何在 Python 中显示条形码库的信息
 url: /zh/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中显示条形码库的信息
 
 如果你需要 **如何显示信息** 来自条形码库，本指南将向你展示如何准确获取并打印产品名称、版本号、程序集版本以及发布日期。该解决方案适用于标准的 `barcode` 包，仅需几行代码，便可立即添加到任何脚本中。
@@ -266,8 +262,3 @@ print("Python:", sys.version.split()[0])
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

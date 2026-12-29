@@ -64,10 +64,6 @@ title: Как сгенерировать штрих‑код с пользова
 url: /ru/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код с пользовательским текстом с помощью Aspose.BarCode для .NET
 
 Генерация штрих‑кода с пользовательским текстом часто требуется, когда необходимо встроить идентификаторы, метки времени или другие метаданные непосредственно в визуальный код. В этом руководстве показано, как создать штрих‑код Macro PDF417, содержащий пользовательский текст и полный набор метаданных, используя библиотеку **Aspose.BarCode** для .NET.
@@ -243,8 +239,3 @@ catch (Exception ex)
 - [Как создать PDF417 штрих‑код с Aspose – Полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Генерация штрих‑кода из текста с помощью Aspose.BarCode – Руководство C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [Как использовать Aspose.BarCode для создания текста DataMatrix кода в .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

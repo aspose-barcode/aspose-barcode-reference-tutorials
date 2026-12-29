@@ -14,10 +14,6 @@ keywords:
   - recognize barcode in java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create QR Code Java – Symbology and Format
 
 ## Introduction
@@ -117,10 +113,3 @@ A: Absolutely – the library can iterate through each page of a PDF and extract
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

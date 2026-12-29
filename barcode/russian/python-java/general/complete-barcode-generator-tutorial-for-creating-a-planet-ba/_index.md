@@ -54,10 +54,6 @@ title: Полный учебник по генерации штрихкода Pl
 url: /ru/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Полный учебник по генерации штрихкода для создания Planet штрихкода на Python
 
 Если вам нужен **barcode generator tutorial**, который пошагово покажет, как создать Planet штрихкод, это руководство предоставляет готовое к запуску решение. Вы узнаете, как создать Planet штрихкод, установить ширину полос, настроить пустые полосы и сохранить результат в виде PNG‑изображения — всё за несколько лаконичных шагов.
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [Как создать planet barcode PNG с помощью Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Как генерировать штрихкод в Python – полный пошаговый гид](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Как создать planet barcode со сплошными и пустыми полосами](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

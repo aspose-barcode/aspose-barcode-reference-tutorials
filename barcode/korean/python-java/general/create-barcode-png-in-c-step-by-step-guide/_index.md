@@ -53,10 +53,6 @@ title: C#에서 바코드 PNG 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 PNG 만들기 – 단계별 가이드
 
 C#에서 **바코드 PNG**를 만들어야 한다면, 이 튜토리얼이 정확히 방법을 보여줍니다. 스택형 전방향 DataBar 바코드를 생성하고 PNG 파일로 저장하며, 다양한 스캔 환경에 맞게 **종횡비를 변경하는 방법**을 배웁니다.
@@ -207,8 +203,3 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 - [바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [.NET용 Aspose.BarCode로 Codablock F 종횡비 맞춤 설정 방법](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

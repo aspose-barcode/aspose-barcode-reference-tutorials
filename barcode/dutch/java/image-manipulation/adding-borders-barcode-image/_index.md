@@ -16,10 +16,6 @@ url: /nl/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding maken in Java – Rand toevoegen met Aspose
 
 Het maken van barcode‑afbeeldingen in Java is een veelvoorkomende behoefte, en veel ontwikkelaars vragen zich af **hoe ze een rand kunnen toevoegen** zodat de barcode beter opgedrukt of op schermen opvalt. In deze gids **maak je barcode image java** en leer je **barcode met rand genereren** met behulp van de Aspose.BarCode‑bibliotheek, waardoor je volledige controle krijgt over stijl, breedte, kleur en marges.
@@ -175,10 +171,3 @@ Je hebt nu een complete end‑to‑end‑oplossing voor **creating barcode image
 **Laatst bijgewerkt:** 2026-04-12  
 **Getest met:** Aspose.BarCode 24.11 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

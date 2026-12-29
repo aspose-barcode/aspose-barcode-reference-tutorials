@@ -54,10 +54,6 @@ title: Barcode-PNG in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 url: /de/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-PNG in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Barcode-PNG** in C# **erstellen** müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie generieren einen gestapelten omnidirektionalen DataBar‑Barcode, speichern ihn als PNG‑Datei und lernen **wie man das Seitenverhältnis ändert**, um unterschiedliche Scan‑Umgebungen zu berücksichtigen.
@@ -203,14 +199,8 @@ Ab hier können Sie weitere Barcode‑Typen erkunden, mit Farben experimentieren
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

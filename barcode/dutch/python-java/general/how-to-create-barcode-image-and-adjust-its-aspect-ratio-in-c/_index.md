@@ -64,10 +64,6 @@ title: Hoe een barcode‑afbeelding te maken en de beeldverhouding aan te passen
 url: /nl/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te maken en de beeldverhouding aan te passen in C#
 
 Als je programmatically **barcode‑afbeelding wilt maken**, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet precies **hoe je de beeldverhouding kunt aanpassen** voor een DataBar stacked omni‑directional barcode, een vereiste die vaak voorkomt in retail‑ en logistieke toepassingen.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een databar stacked barcode te maken in C# met Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Hoe een barcode‑afbeelding te maken met Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Hoe de barcode‑grootte aan te passen – Codablock F beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

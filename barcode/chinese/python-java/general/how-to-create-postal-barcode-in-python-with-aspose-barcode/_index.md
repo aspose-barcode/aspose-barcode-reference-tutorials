@@ -55,10 +55,6 @@ title: 如何使用 Aspose.BarCode 在 Python 中创建邮政条形码
 url: /zh/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.BarCode 创建邮政条形码
 
 如果您需要为邮件系统 **创建邮政条形码**，本指南将向您展示如何在 Python 中实现。只需几行代码，您就能看到如何生成条形码、调整其尺寸，并将条形码保存为 PNG 文件。
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - [如何在 Python 中使用 Aspose.BarCode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [如何在 Python 中使用 Aspose.BarCode 生成条形码](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [如何使用 Python 创建 Planet 条形码 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

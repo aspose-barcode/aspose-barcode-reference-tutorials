@@ -34,10 +34,6 @@ title: Jak nastavit sloupce a řádky čárového kódu pomocí C# BarcodeGenera
 url: /cs/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit sloupce a řádky čárových kódů pomocí C# BarcodeGenerator
 
 Pokud potřebujete nastavit sloupce čárových kódů v aplikaci C#, tento tutoriál ukazuje přesné kroky, které jsou potřeba. Uvidíte, jak nakonfigurovat jak sloupce, tak řádky pro čárový kód DataBar Expanded Stacked, a poté výsledek uložit jako PNG obrázek.
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Průvodce čárovým kódem DataBar Expanded Stacked – jak jej generovat a nastavit velikost v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

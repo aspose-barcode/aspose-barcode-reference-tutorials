@@ -73,10 +73,6 @@ title: PDF417 vonalkód generálása C#‑ban – PDF417 vonalkód létrehozása
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **generálj PDF417 vonalkódot** egy C# alkalmazásban anélkül, hogy végtelen fórumtémákat kellene átböngészni? Nem vagy egyedül. Legyen szó jegyrendszer építéséről, biztonságos személyi igazolványról, vagy egyszerűen csak egy gyors módjáról, hogy adatot ágyazz be nyomtatható formátumba, a PDF417 formátum elsajátítása órákat takaríthat meg a próbálgatásból.
@@ -210,8 +206,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 A mentés után megnyithatod a PNG‑t bármely képnéző programmal. A vonalkód által kódolt adatok ellenőrzéséhez használhatod az Aspose `BarCodeReader`‑ét:
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
@@ -219,8 +213,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑del](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET‑el](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Vonalkód hozzáadása PDF‑hez az Aspose‑dal](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

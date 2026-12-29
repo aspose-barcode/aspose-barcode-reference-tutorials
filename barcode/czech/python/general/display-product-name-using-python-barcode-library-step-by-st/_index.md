@@ -63,10 +63,6 @@ title: Zobrazení názvu produktu pomocí knihovny Python barcode – krok za kr
 url: /cs/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zobrazit název produktu pomocí knihovny Python barcode – krok za krokem průvodce
 
 Už jste někdy potřebovali **display product name** z knihovny barcode, ale nebyli jste si jisti, kde začít? Nejste sami. V mnoha projektech pro správu zásob je první věc, na kterou vývojáři ptají, *jak získat verzi* podrobnosti, aby je mohli zaznamenat nebo zobrazit v uživatelském rozhraní. Tento tutoriál vám přesně ukáže, jak získat a **display product name**, **print version number** a **show release date** pomocí několika řádků Pythonu.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

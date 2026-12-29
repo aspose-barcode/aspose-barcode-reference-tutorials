@@ -69,10 +69,6 @@ title: 데이터바 확장 스택형 바코드 가이드 – C#에서 생성 및
 url: /ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – 완전 C# 튜토리얼
 
 끝없는 API 문서를 뒤져보지 않고도 **databar expanded stacked** 바코드를 생성하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 소매 결제 시스템을 구축하든 물류 라벨 프린터를 만들든, 이 바코드 유형을 마스터하면 수시간의 시행착오를 절약할 수 있습니다.
@@ -275,8 +271,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Java에서 바코드 생성 방법 – 완전 구성 가이드](/barcode/english/java/barcode-configuration/)
 - [Aspose로 바코드 생성 – Java에서 X 및 Y 차원 설정](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

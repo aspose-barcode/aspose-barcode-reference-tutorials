@@ -32,10 +32,6 @@ title: Hur man bygger ett exempel på en streckkodsgenerator i C# med Planet‑s
 url: /sv/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑generatorexempel i C# – generera Planet‑streckkod och skapa streckkodsbild
 
 Om du behöver ett **barcode‑generatorexempel** i C#, visar den här guiden exakt hur du genererar en Planet‑streckkod och skapar en streckkodsbild i C# med bara några rader kod. Du får se en komplett, färdig‑att‑köra lösning som du kan lägga in i vilket .NET‑projekt som helst.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [skapa planet streckkodsbild – steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – skapa Planet‑streckkod och RM4SCC‑exempel](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Skapa streckkodsbild C# med barcode‑generatorexempel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

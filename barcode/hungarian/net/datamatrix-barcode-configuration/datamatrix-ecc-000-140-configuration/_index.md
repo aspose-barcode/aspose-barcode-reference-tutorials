@@ -52,10 +52,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre datamatrix vonalkódot Aspose-szal az Aspose.BarCode használatával
 
 A modern ellátási lánc szoftverekben gyakran szükség van a **datamatrix vonalkód létrehozása aspose** gyorsan és megbízhatóan. Ez az útmutató végigvezet a DataMatrix ECC 000‑140 szimbólum generálásán az Aspose.BarCode for .NET segítségével, egy olyan könyvtárral, amely a kódolás, hibajavítás és képgenerálás nehéz feladatait végzi. A leírás végére egy kész C# kódrészletet kap, amely bármely .NET készletkezelő projektbe beilleszthető.
@@ -170,10 +166,3 @@ V: Természetesen. Használja a `generator.Parameters.Barcode.Color` és `genera
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix kódolás mestersége ASCII-ban az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

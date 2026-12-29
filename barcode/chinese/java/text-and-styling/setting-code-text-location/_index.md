@@ -13,10 +13,6 @@ url: /zh/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 条形码库创建 Data Matrix 条码并设置代码文本位置
 
 ## 介绍
@@ -150,10 +146,3 @@ generator.save(dataDir + "codetextAbove.png");
 **最后更新：** 2026-05-04  
 **测试环境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

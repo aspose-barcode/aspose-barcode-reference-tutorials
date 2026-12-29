@@ -53,10 +53,6 @@ title: PDF417-barcode maken in C# – Complete programmeergids
 url: /nl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417‑streepjescode maken in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd hoe je **een PDF417‑streepjescode** kunt **maken** in een .NET‑project zonder eindeloos door forum‑threads te hoeven zoeken? Je bent niet de enige. Of je nu een ticketsysteem bouwt, een boarding‑pass‑printer, of een beveiligde ID‑kaart, een PDF417‑streepjescode kan veel data in een compact, scanbaar beeld verpakken.
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een streepjescode maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

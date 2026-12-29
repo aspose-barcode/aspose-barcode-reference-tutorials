@@ -48,10 +48,6 @@ title: Jak zmienić rozmiar kodu kreskowego, korzystając z przykładu generator
 url: /pl/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić rozmiar kodu kreskowego przy użyciu przykładu generatora kodów kreskowych w C#
 
 Jeśli potrzebujesz **jak zmienić rozmiar kodu kreskowego** obrazów w projekcie .NET, ten przewodnik pokazuje pełne rozwiązanie. Zobaczysz zwięzły **przykład generatora kodów kreskowych C#**, który zmienia wysokość pasków z 30 px na 60 px i zapisuje każdą wersję jako plik PNG.
@@ -243,8 +239,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

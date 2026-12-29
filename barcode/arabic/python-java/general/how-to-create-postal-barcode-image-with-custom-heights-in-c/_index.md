@@ -32,10 +32,6 @@ title: كيفية إنشاء صورة باركود بريدي بارتفاعات
 url: /ar/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود بريدي بارتفاعات مخصصة في C#
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بريدي** لملصقات البريد، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية توليد باركود Planet، وضبط ارتفاع الخط، وحفظ النتيجة كملف PNG — كل ذلك باستخدام مكتبة Aspose.BarCode لـ .NET.
@@ -211,8 +207,3 @@ class Program
 - [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [إنشاء صور باركود بريدي – تغيير ارتفاع الباركود بسهولة](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [كيفية توليد باركود بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

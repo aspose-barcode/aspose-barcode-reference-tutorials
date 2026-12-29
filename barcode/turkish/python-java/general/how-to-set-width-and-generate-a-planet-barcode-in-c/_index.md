@@ -33,10 +33,6 @@ title: C#'ta genişliği ayarlama ve Planet barkodu oluşturma
 url: /tr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genişliği ayarlama ve C#'ta Planet barkodu oluşturma
 
 Eğer Planet barkodu için **genişliği nasıl ayarlayacağınızı** öğrenmeniz gerekiyorsa, bu kılavuz tam süreci gösterir. Ayrıca **boş çubukları nasıl oluşturacağınızı**, **çubukları nasıl dolduracağınızı** ve Aspose.BarCode for .NET ile **Planet barkodu nasıl oluşturulur** adımlarını göreceksiniz.
@@ -183,8 +179,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

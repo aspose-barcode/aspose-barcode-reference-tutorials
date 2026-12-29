@@ -37,10 +37,6 @@ title: Barcode kép létrehozása egyéni magassággal C#‑ban
 url: /hu/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód kép létrehozása egyedi magassággal C#-ban
 
 Ha **vonalkód képet** kell létrehoznod és a méreteit szabályoznod, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.BarCode .NET könyvtár segítségével generálhatsz egy GS1‑Databar Omni‑Directional vonalkódot, majd **hogyan állítsd be a magasságot**, hogy megfeleljen bármilyen elrendezési követelménynek.
@@ -222,8 +218,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan változtassuk meg a vonalkód magasságát C#-ban – Teljes útmutató](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Vonalkód generátor példa – Planet és RM4SCC vonalkódok létrehozása egyedi magassággal](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Hogyan hozzunk létre rm4scc vonalkódot és szabályozzuk annak magasságát C#-ban](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

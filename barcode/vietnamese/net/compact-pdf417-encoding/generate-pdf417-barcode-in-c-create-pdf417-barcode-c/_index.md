@@ -73,10 +73,6 @@ title: Tạo mã vạch PDF417 trong C# – Tạo mã vạch PDF417 C#
 url: /vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch PDF417 trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **tạo mã vạch PDF417** trong một ứng dụng C# mà không phải lục lọi vô số chủ đề trên diễn đàn? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một hệ thống bán vé, thẻ ID bảo mật, hay chỉ cần một cách nhanh chóng để nhúng dữ liệu vào định dạng có thể in, việc nắm vững định dạng PDF417 có thể tiết kiệm cho bạn hàng giờ thử‑và‑sai.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Sau khi lưu, bạn có thể mở PNG bằng bất kỳ trình xem ảnh nào. Để xác nhận rằng mã vạch đã mã hoá đúng dữ liệu mong muốn, hãy dùng `BarCodeReader` của Aspose:
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -218,8 +212,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

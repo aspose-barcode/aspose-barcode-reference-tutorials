@@ -72,10 +72,6 @@ url: /hi/java/barcode-rendering-techniques/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ QR कोड जावा और अन्य बारकोड उत्पन्न करें
 
 इस गाइड में आप सीखेंगे कि कैसे **generate QR code java** और Aspose.BarCode का उपयोग करके कई अन्य बारकोड इमेजेज़ उत्पन्न करें, जो 50 से अधिक सिम्बोलॉजीज़ को सपोर्ट करने वाला एक शुद्ध‑जावा लाइब्रेरी है। चाहे आपको कैनवास पर सीधे ड्रॉ करना हो, PNG/JPEG फ़ाइल सहेजनी हो, जावा से सीधे प्रिंट करना हो, या सर्वलेट से इमेज स्ट्रिम करनी हो, यह ट्यूटोरियल हर प्रमुख रेंडरिंग तकनीक को कवर करता है और बताता है कि लाइब्रेरी इन्वेंटरी, टिकटिंग और इनवॉइसिंग प्रोजेक्ट्स के लिए क्यों शीर्ष विकल्प है।
@@ -189,10 +185,3 @@ A: लाइब्रेरी Java 8 से लेकर Java 17 तक क
 - [Aspose Barcode Java: बारकोड ग्राफ़िक्स ऑब्जेक्ट बनाएं](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)
 - [Java में बारकोड इमेज कैसे बनाएं – Aspose के साथ बॉर्डर जोड़ें](/barcode/java/image-manipulation/adding-borders-barcode-image/)
 - [Java में बारकोड उत्पन्न करें – Aspose.BarCode के साथ इमेज रिज़ॉल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

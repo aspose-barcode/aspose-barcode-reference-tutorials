@@ -35,10 +35,6 @@ title: How to use a C# barcode generator to create DataBar barcodes with custom 
 url: /python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use a C# barcode generator to create DataBar barcodes with custom columns and rows
 
 If you need a **c# barcode generator** that can produce DataBar barcodes with precise column and row configurations, this tutorial shows you exactly how. You’ll see why adjusting columns and rows matters, and you’ll get a complete, ready‑to‑run example that creates both a 4‑column and a 3‑row DataBar Expanded Stacked barcode.
@@ -247,17 +243,10 @@ Each of these topics builds on the foundation covered here and helps you create 
 
 *Happy coding! If you run into any issues, feel free to leave a comment or check the Aspose.BarCode documentation for deeper API details.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

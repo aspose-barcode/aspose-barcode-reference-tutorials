@@ -52,10 +52,6 @@ url: /sv/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra streckkodsläsbarhet med anpassade dimensioner i Java
 
 ## Introduktion
@@ -239,10 +235,3 @@ A: Absolutely. Use `BarCodeImageFormat.Png` and set the background color to tran
 - [Ställa in bildupplösning för streckkod](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Ställa in storleksenhet för streckkodsbild](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Konfigurera anpassad storlek för streckkod](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

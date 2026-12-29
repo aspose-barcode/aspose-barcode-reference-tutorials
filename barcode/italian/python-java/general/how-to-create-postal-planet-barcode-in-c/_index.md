@@ -49,10 +49,6 @@ title: Come creare il codice a barre Postal Planet in C#
 url: /it/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un codice a barre planetario postale in C#
 
 Se hai bisogno di **creare un codice a barre planetario postale** in un'applicazione .NET, questa guida ti mostra esattamente **come generare un codice a barre planetario** usando la libreria Aspose.BarCode. Vedrai come configurare la dimensione X, passare da barre piene a barre vuote e salvare le immagini in formato PNG.
@@ -246,8 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea codice a barre planetario vuoto, genera codice a barre postale in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Come impostare la larghezza e generare un codice a barre Planet in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Genera codice a barre postale in C# – Guida completa con codice a barre Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: دليل ترخيص الباركود من Aspose – إعداد والت�
 url: /ar/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل ترخيص Aspose barcode – إعداد والتحقق من الترخيص في Python
 
 إذا كنت تحتاج إلى **دليل ترخيص Aspose barcode**، يوضح لك هذا الدليل بالضبط كيفية تحميل الترخيص من ملف، واختياريًا من تدفق. الترخيص الصحيح يمنع علامة “Trial version” المائية ويفعل جميع ميزات الباركود.
@@ -192,8 +188,3 @@ def apply_aspose_license(path_or_stream):
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

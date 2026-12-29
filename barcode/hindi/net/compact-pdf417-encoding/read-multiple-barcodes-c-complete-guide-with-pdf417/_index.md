@@ -61,10 +61,6 @@ title: C# में PDF417 को डिकोड करने और कई ब
 url: /hi/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 को डिकोड करने और C# में कई बारकोड पढ़ने का तरीका
 
 ## त्वरित उत्तर
@@ -261,10 +257,3 @@ license.SetLicense("Aspose.BarCode.lic");
 **अंतिम अपडेट:** 2026-10-04  
 **परीक्षण किया गया:** Aspose.BarCode 23.9 for .NET  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

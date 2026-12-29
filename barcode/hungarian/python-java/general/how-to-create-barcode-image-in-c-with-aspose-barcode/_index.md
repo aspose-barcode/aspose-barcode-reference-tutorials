@@ -34,10 +34,6 @@ title: Hogyan készítsünk vonalkód képet C#-ban az Aspose.BarCode segítség
 url: /hu/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkód képet C#-ban az Aspose.BarCode használatával
 
 Ha **vonalkód képet** kell létrehoznia egy .NET alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulja, hogyan **generáljon vonalkódot**, állítsa be az oszlopszámot, módosítsa a sorok számát, és mentse az eredményeket PNG fájlokként – mindezt az Aspose.BarCode könyvtárral C#-ban.
@@ -226,8 +222,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan állítsuk be a vonalkód oszlopokat és sorokat C# BarcodeGenerator-rel](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Hogyan generáljunk egyéni méretű vonalkódot és mentsük el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode használatával C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

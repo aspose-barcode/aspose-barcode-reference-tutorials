@@ -43,10 +43,6 @@ url: /cs/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Vytvoření obrázku čárového kódu se start/stop symboly
 
 ## Úvod
@@ -201,11 +197,3 @@ Nyní jste se naučili, jak **vytvořit obrázek čárového kódu java** a pře
 - [Ověřit kontrolní součet a vytvořit Codabar čárový kód v Javě s Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Vytvořit čárový kód s Aspose – nastavit X a Y rozměry v Javě](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Jak generovat barcode java: Vytvořit přesný obrázek čárového kódu](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

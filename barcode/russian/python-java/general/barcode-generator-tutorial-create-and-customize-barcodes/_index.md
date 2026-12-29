@@ -35,10 +35,6 @@ title: 'Учебник по генератору штрихкодов: созд�
 url: /ru/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по генератору штрих‑кодов: создание и настройка штрих‑кодов
 
 Если вам нужен **учебник по генератору штрих‑кодов**, это руководство проведет вас через полный процесс создания штрих‑кода из текста, настройки его внешнего вида и экспорта в виде изображения. Независимо от того, создаёте ли вы систему этикеток для доставки или инструмент учёта товаров, вы увидите, как настроить размеры штрих‑кода, цвета и формат файла всего в несколько строк кода.
@@ -187,8 +183,3 @@ class Program
 - [Узнайте, как генерировать и позиционировать текст штрих‑кода в Java с Aspose.BarCode – настройка текста и стилей](/barcode/english/java/text-and-styling/)
 - [Как создавать изображения штрих‑кода code128 в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

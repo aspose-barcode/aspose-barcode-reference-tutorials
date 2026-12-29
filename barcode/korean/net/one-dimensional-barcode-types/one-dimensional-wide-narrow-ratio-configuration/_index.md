@@ -9,10 +9,6 @@ url: /ko/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 일차원 와이드‑내로우 비율 구성
 
 .NET 애플리케이션에서 **바코드 생성 방법**을 손쉽게 찾고 계신가요? Aspose.BarCode for .NET은 바코드 생성 Visual Studio 프로젝트를 간단하고 강력하게 만들어 줍니다. 이 튜토리얼에서는 사용자 정의 와이드‑내로우 비율을 사용한 일차원 바코드 생성 과정을 단계별로 안내하고, 비율이 중요한 이유를 설명하며, 다양한 스캔 환경에 맞게 조정하는 방법을 보여드립니다.
@@ -146,10 +142,3 @@ A: 예, `WideNarrowRatio` 속성은 와이드와 내로우 요소를 지원하�
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

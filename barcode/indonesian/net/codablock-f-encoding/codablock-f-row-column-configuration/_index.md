@@ -52,10 +52,6 @@ url: /id/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Baris & Kolom Codablock F di Aspose.BarCode untuk .NET
 
 Dalam tutorial langkah‑demi‑langkah ini Anda akan **create barcode image c#** dengan mengonfigurasi baris dan kolom Codablock F menggunakan Aspose.BarCode untuk .NET. Codablock F adalah barcode 2D ber‑densitas tinggi yang banyak digunakan untuk aplikasi **generate shipping label barcode** seperti pelacakan paket, inventaris gudang, dan dokumentasi pengiriman. Kami akan membahas setiap contoh, menjelaskan mengapa setiap pengaturan penting, dan menunjukkan cara menyesuaikan ukuran barcode dengan spesifikasi label Anda.
@@ -182,14 +178,8 @@ A: Dokumentasi resmi menyediakan contoh tambahan dan skenario lanjutan. Lihat do
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menyesuaikan Barcode - Rasio Aspek Codablock F dengan Aspose.BarCode untuk .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ title: توليد باركود PDF417 في C# – إنشاء باركود PDF417
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود PDF417 في C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **تولّد باركود PDF417** في تطبيق C# دون البحث عبر سلاسل لا نهائية من المنتديات؟ لست وحدك. سواء كنت تبني نظام تذاكر، بطاقة هوية آمنة، أو تحتاج فقط إلى طريقة سريعة لتضمين البيانات في صيغة قابلة للطباعة، فإن إتقان تنسيق PDF417 يمكن أن يوفر لك ساعات من التجربة والخطأ.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 بعد الحفظ، يمكنك فتح ملف PNG بأي عارض صور. للتحقق مرة أخرى من أن الباركود يشفّر البيانات المطلوبة، استخدم `BarCodeReader` من Aspose:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -218,8 +212,3 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [مكتبة باركود Java – إضافة باركود إلى PDF باستخدام Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

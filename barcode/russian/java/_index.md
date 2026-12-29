@@ -47,10 +47,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода в Java – полное руководство
 
 Если вам нужно **создать изображение штрихкода** в Java быстро и надёжно, вы попали по адресу. Этот центр собирает все учебные материалы Aspose.BarCode for Java, которые вам когда‑либо понадобятся — от базовых концепций до продвинутых техник рендеринга. Независимо от того, хотите ли вы **манипулировать изображениями штрихкодов**, **читать штрихкоды из PDF в Java** или **настраивать символьную схему штрихкода**, мы упаковали знания в небольшие, практические руководства, которые можно выполнять шаг за шагом.
@@ -202,10 +198,3 @@ Aspose.BarCode for Java поддерживает **более 60 символь�
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Custom Barcode Size Java - Configure Exact Dimensions with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [How to Generate Barcode Java: Save to Streams with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

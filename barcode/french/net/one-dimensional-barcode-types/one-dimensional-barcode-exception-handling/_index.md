@@ -10,10 +10,6 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres 1d – Gestion des exceptions avec Aspose.BarCode for .NET
 
 Les codes-barres sont les chevaux de travail silencieux du commerce de détail, de la logistique et de nombreuses autres industries. Lorsque vous **générez des images de code-barres 1d** depuis une application .NET, vous souhaitez que le processus soit fiable, surtout lorsque les utilisateurs fournissent des données inattendues. Ce tutoriel vous montre, étape par étape, comment utiliser Aspose.BarCode for .NET pour générer des images de code-barres 1d tout en gérant les erreurs avec élégance—afin que votre application reste robuste dans les projets Visual Studio.
@@ -127,10 +123,3 @@ Si vous avez des questions ou besoin d'assistance, vous pouvez visiter le forum 
 **Dernière mise à jour :** 2026-02-22  
 **Testé avec :** Aspose.BarCode 24.11 for .NET  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

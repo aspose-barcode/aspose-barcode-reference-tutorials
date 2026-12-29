@@ -37,10 +37,6 @@ url: /ar/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رمز شريطي أزتك .net مع تصحيح الأخطاء
 
 في هذا الدليل خطوة بخطوة، ستتعلم كيفية **إنشاء رمز شريطي أزتك .net** بصور تشمل مستويات مختلفة من تصحيح الأخطاء باستخدام مكتبة Aspose.BarCode لـ .NET. سواء كنت تحتاج إلى رمز شريطي قوي للتعبئة، أو التذاكر، أو المسح الضوئي عبر الهاتف المحمول، فإن التحكم في مستوى الخطأ يساعدك على موازنة سعة البيانات والمرونة ضد الضرر. سنستعرض كل خيار تكوين، نعرض لك الشيفرة الدقيقة التي تحتاجها، ونشرح لماذا كل إعداد مهم.
@@ -178,10 +174,3 @@ gen.Save($"{path}AztecErrorLevel50.png", BarCodeImageFormat.Png);
 - [ترميز نص رمز أزتك باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [كيفية إنشاء رمز أزتك مع نسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [إتقان وضع رمز أزتك باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

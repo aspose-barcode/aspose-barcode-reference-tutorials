@@ -36,10 +36,6 @@ title: adjust barcode size – C# guide to generate PDF417 barcodes
 url: /net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # adjust barcode size – Full C# Tutorial to Generate PDF417 Barcodes
 
 Ever tried to **adjust barcode size** and ended up with blurry or unreadable images? You're not alone. In many projects—whether it's a ticketing system, a warehouse label printer, or a mobile app—getting the right dimensions for a PDF417 barcode can make or break the user experience.
@@ -215,17 +211,10 @@ Each of these topics builds on the core concepts covered here, and the same patt
 
 You’ve just learned how to **adjust barcode size** in C# by setting the X‑dimension and column count, and you now understand **how to generate PDF417** (specifically MicroPdf417) barcodes with Aspose.BarCode. The full, runnable example above produces a crisp PNG image ready for any downstream workflow. Feel free to experiment with the parameters, swap in full‑size PDF417, or integrate the code into a larger application. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

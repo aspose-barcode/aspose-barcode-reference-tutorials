@@ -37,10 +37,6 @@ title: C# में डेटाबार स्टैक्ड बारको�
 url: /hi/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डेटाबार स्टैक्ड बारकोड बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको **डेटाबार स्टैक्ड बारकोड** छवियां C# में बनानी हैं, तो यह गाइड Aspose.BarCode लाइब्रेरी का उपयोग करके इसे ठीक‑ठीक कैसे करें, दिखाता है। आप X डाइमेंशन सेट करना, बारकोड का एस्पेक्ट रेशियो बदलना, और परिणाम को PNG फ़ाइलों के रूप में सहेजना सीखेंगे—सभी कुछ संक्षिप्त चरणों में।
@@ -187,8 +183,3 @@ X डाइमेंशन सबसे छोटे बार (मॉड्य�
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

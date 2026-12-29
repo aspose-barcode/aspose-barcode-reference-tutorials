@@ -35,10 +35,6 @@ title: 'Návod na generátor čárových kódů: Jak generovat PDF417 čárový 
 url: /cs/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generátor čárových kódů – Vytvoření PDF417 čárového kódu v C#
 
 Už jste se někdy zamýšleli, jak převést řetězec řeckých písmen na čitelný PDF417 čárový kód? V tomto **návodu na generátor čárových kódů** projdeme vše, co potřebujete vědět, od instalace knihovny po uložení obrázku na disk. Na konci budete mít plně funkční program v C#, který **generuje PDF417 čárový kód** s správným ECI kódováním.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes kódování pomocí generátoru čárových kódů .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak generovat čárový kód – Konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

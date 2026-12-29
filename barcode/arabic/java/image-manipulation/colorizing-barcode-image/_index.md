@@ -13,10 +13,6 @@ url: /ar/java/image-manipulation/colorizing-barcode-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلوين صور الباركود في Java باستخدام Aspose.BarCode
 
 ## المقدمة
@@ -160,10 +156,3 @@ bb.save(dataDir + "colorizeBarcode.png");
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

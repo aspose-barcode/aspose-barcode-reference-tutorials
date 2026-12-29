@@ -8,10 +8,6 @@ url: /net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuratio
 date: 2026-02-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate Barcode: One-Dimensional Filled Bars
 
 Are you looking to generate professional and customizable barcodes in your .NET applications? If you’re wondering **how to generate barcode** images quickly and reliably, Aspose.BarCode for .NET has you covered. This tutorial walks you through everything from importing the required namespaces to creating one‑dimensional filled bars, saving them as **barcode image png** files, and customizing the output. Let’s dive in!
@@ -123,10 +119,3 @@ A temporary license is available for short‑term projects. Grab one **[temporar
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

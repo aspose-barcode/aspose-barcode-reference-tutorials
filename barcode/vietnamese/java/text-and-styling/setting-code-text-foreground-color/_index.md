@@ -13,10 +13,6 @@ url: /vi/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Màu Văn Bản Mã Vạch trong Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -125,10 +121,3 @@ Bạn đã học cách **đặt màu văn bản mã vạch** trong Java bằng A
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm tra với:** Aspose.BarCode 24.12 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

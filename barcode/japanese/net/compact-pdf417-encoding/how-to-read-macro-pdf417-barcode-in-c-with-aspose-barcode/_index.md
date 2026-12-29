@@ -57,10 +57,6 @@ title: C# と Aspose.BarCode を使用してマクロ PDF417 バーコードを�
 url: /ja/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode でマクロ PDF417 バーコードを読み取る方法
 
 .NET アプリケーションで **マクロ PDF417 バーコードを読み取る** 必要がある場合、このチュートリアルでは、すぐに実行できる完全なソリューションを示します。Aspose.BarCode ライブラリを使用して **C# で画像からバーコードを読み取る** 方法、拡張マクロ PDF417 フィールドのすべてを抽出する方法、そして一般的なエッジケースの対処方法を学べます。
@@ -221,7 +217,6 @@ Finished reading macro PDF417 barcode.
 
 *自分で試してみませんか？リポジトリをクローンし、`ExtPDF417Meta.png` を自分のバーコード画像に置き換えてプログラムを実行してください。問題が発生した場合は、上記のトラブルシューティング表が解決への手がかりとなります。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -229,8 +224,3 @@ Finished reading macro PDF417 barcode.
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to read PDF417 barcode in C# with Aspose – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

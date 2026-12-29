@@ -68,10 +68,6 @@ url: /el/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε τις διαστάσεις του barcode σε Java με το Aspose
 
 Όταν χρειάζεστε **create barcode with Aspose** για ετικέτες, εισιτήρια ή ετικέτες αποθέματος, ο έλεγχος του ακριβούς μεγέθους κάθε γραμμής είναι απαραίτητος. Σε αυτό το tutorial θα μάθετε **how to customize barcode** διαστάσεις — τόσο τη διάσταση X (συμπαγής πλάτος γραμμής) όσο και τη διάσταση Y (συνολικό ύψος γραμμής) — χρησιμοποιώντας το Aspose.BarCode Java API. Στο τέλος θα μπορείτε να **customize barcode**, **generate barcode image java**, και με σιγουριά **create barcode with aspose** για οποιοδήποτε έργο Java.
@@ -212,11 +208,3 @@ A: Ναι, μια προσωρινή άδεια μπορεί να ζητηθεί
 - [Προσαρμοσμένο μέγεθος Barcode Java - Διαμόρφωση ακριβών διαστάσεων με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Πώς να δημιουργήσετε μικρές ετικέτες barcode σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Ορισμός περιθωρίων Barcode Java – Ρύθμιση απόστασης εικόνας Barcode με Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

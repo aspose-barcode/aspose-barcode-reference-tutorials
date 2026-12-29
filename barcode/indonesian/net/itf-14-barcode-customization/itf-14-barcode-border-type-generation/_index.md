@@ -63,10 +63,6 @@ url: /id/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah border – Generasi tipe border barcode ITF-14
 
 In tutorial ini Anda akan menemukan **cara mengubah border** untuk barcode ITF‑14 dengan Aspose.BarCode untuk .NET. Apakah Anda sedang membangun sistem pengemasan‑label atau perlu memenuhi standar pencetakan tertentu, mengontrol tipe border sangat penting. Kami akan memandu contoh lengkap yang dapat dijalankan yang menunjukkan **pembuatan barcode menggunakan C#**, sehingga Anda dapat menghasilkan barcode ITF‑14 persis seperti yang Anda butuhkan.
@@ -208,10 +204,3 @@ Jika Anda memiliki pertanyaan atau mengalami masalah selama implementasi, jangan
 - [Sesuaikan Border Barcode untuk ITF-14 dengan Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Cara Mengatur Border untuk Kustomisasi Barcode ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Cara Membuat Quiet Zone Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

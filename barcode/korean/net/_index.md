@@ -52,10 +52,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 바코드 .NET 생성 방법 – 포괄적인 Aspose.BarCode 튜토리얼
 
 이 가이드에서는 Aspose.BarCode for .NET을 사용하여 **ITF-14 바코드 .NET** 프로젝트를 만드는 방법을 알아봅니다. 포장 솔루션, 창고 관리 시스템 또는 신뢰할 수 있는 14자리 GTIN‑14 바코드가 필요한 모든 애플리케이션을 구축하든, 필수 개념, 맞춤 옵션 및 모범 사례 팁을 단계별로 안내합니다. ITF‑14가 배송 컨테이너의 산업 표준인 이유와 Aspose.BarCode가 구현을 얼마나 간단하게 만드는지 명확히 이해하게 될 것입니다.
@@ -170,15 +166,8 @@ A: 물론입니다. `ImageResolution.DpiX`와 `DpiY`를 300 이상으로 설정�
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [ITF-14 바코드 테두리 유형 생성](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET으로 Code 16K 바코드 종횡비 맞춤 설정](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET을 사용하여 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

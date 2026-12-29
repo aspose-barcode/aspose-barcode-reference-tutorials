@@ -37,10 +37,6 @@ title: Định dạng hình ảnh mã vạch trong C# – Hướng dẫn đầy 
 url: /vi/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hình ảnh mã vạch trong C# – Hướng dẫn đầy đủ về xuất mã vạch
 
 Bạn có bao giờ tự hỏi tại sao một số hình ảnh mã vạch lại mờ trong khi những hình ảnh khác lại sắc nét như dao cạo? **Định dạng hình ảnh mã vạch** là công cụ ẩn quyết định liệu máy quét của bạn có đọc được mã ngay lần đầu hay gặp lỗi. Trong hướng dẫn này, chúng tôi sẽ trả lời **cách xuất mã vạch** từ C# và cung cấp cho bạn toàn quyền kiểm soát **kích thước mã vạch tùy chỉnh**, đặc biệt là **chiều cao pixel của mã vạch** mà nhiều nhà phát triển thường bỏ qua.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /hi/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 कूपन UPC‑A कोड 128 एन्कोडिंग
 
 ## परिचय
@@ -225,11 +221,3 @@ A: `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` सेट �
 - [Aspose.BarCode for .NET का उपयोग करके टेक्स्ट एन्कोडिंग के साथ अजटेक बारकोड उत्पन्न करें](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड उत्पन्न करने का तरीका – चरण‑दर‑चरण गाइड](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode .NET API का उपयोग करके एक-आयामी Databar 2D बारकोड उत्पन्न करें](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

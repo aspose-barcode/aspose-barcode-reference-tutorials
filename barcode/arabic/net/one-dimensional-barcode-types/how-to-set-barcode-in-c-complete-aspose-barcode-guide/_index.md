@@ -32,10 +32,6 @@ title: كيفية تعيين الباركود في C# – دليل Aspose.BarCod
 url: /ar/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الباركود في C# – دليل Aspose.BarCode الكامل
 
 إذا كنت تحتاج إلى **كيفية تعيين الباركود** في تطبيق .NET، فإن هذا الدرس يوضح لك الخطوات الدقيقة باستخدام Aspose.BarCode. ستتعرف على كيفية تغيير أحرف الماكرو، تعديل المعلمات البصرية، و**إنشاء صورة باركود C#** يمكن حفظها مباشرة على القرص.
@@ -154,8 +150,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

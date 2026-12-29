@@ -58,8 +58,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -69,10 +69,6 @@ tags:
 title: 如何在 C# 中解碼 PDF417 條碼 – 完整指南
 url: /zh-hant/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 C# 中解碼 PDF417 條碼 – 完整指南
 
@@ -252,8 +248,3 @@ class Program
 `ReadBarCodes()` 方法會回傳 `BarCodeResultCollection`。即使影像僅包含一個 PDF417 符號，集合仍然可用，這表示您始終可以撰寫能 **read multiple barcodes** 的程式碼，而不需額外條件判斷。對於結合不同符號（例如 PDF417 + QR）的影像，同一個迴圈會列出每個結果，您可依 `result.CodeTypeName` 進行篩選。
 
 ### Example filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

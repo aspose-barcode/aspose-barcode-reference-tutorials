@@ -31,10 +31,6 @@ title: 如何在 C# 中使用條碼產生器產生 Planet 條碼
 url: /zh-hant/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用條碼產生器產生 Planet 條碼
 
 如果您需要一個 **barcode generator C#** 能夠產生 Planet 條碼，本教學將提供完整解決方案。您將學會 **如何產生條碼** 資料、客製化外觀，並 **匯出條碼影像** 為 PNG 檔，只需幾行程式碼。
@@ -187,8 +183,3 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

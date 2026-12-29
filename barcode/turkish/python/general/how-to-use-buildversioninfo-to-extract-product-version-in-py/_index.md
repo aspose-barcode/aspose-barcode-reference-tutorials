@@ -31,10 +31,6 @@ title: Python'da ürün sürümünü çıkarmak için BuildVersionInfo nasıl ku
 url: /tr/python/general/how-to-use-buildversioninfo-to-extract-product-version-in-py/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BuildVersionInfo'ı Python'da ürün sürümünü çıkarmak için nasıl kullanılır
 
 Aspose.BarCode'un meta verilerini okumak için **BuildVersionInfo**'ı kullanmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Öğreticinin sonunda sadece birkaç satır kodla **ürün sürüm** bilgisi, derleme (assembly) sürümü, dosya sürümü ve yayın tarihini çıkarabileceksiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.BarCode for Python’da Lisans Ayarlama – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Python’da barcode png oluşturma – Tam Aspose.Barcode Kılavuzu](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

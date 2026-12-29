@@ -36,10 +36,6 @@ title: Hogyan készítsünk Posta Planet vonalkódot C#‑ban – lépésről l�
 url: /hu/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre postai Planet vonalkódot C#‑ban – lépésről‑lépésre útmutató
 
 Ha **postai Planet vonalkód** képeket kell létrehoznod egy .NET alkalmazásban, ez a bemutató egy kész‑a‑futtatásra megoldást mutat. Akár címke‑generáló rendszert, akár cím‑ellenőrző eszközt építesz, pontosan látni fogod, hogyan generálj kitöltött‑sávos és üres‑sávos változatokat az Aspose.Barcode `BarcodeGenerator` osztállyal.
@@ -180,8 +176,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

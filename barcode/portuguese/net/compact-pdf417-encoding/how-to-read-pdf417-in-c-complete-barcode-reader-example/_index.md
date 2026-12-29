@@ -57,10 +57,6 @@ title: Como ler PDF417 em C# – Exemplo completo de leitor de código de barras
 url: /pt/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler PDF417 em C# – Exemplo Completo de Leitor de Código de Barras
 
 Já se perguntou **como ler PDF417** em um projeto .NET sem precisar vasculhar documentação interminável? Você não está sozinho. Seja escaneando carteiras de motorista, cartões de embarque ou etiquetas de inventário personalizadas, extrair esses dados de forma confiável é uma necessidade real.
@@ -269,7 +265,6 @@ Sinta‑se à vontade para experimentar: altere a imagem, brinque com a flag `De
 
 Bom código, e que seus scans estejam sempre limpos!
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -277,8 +272,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

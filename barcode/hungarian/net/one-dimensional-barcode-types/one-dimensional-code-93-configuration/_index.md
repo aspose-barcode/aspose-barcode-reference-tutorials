@@ -9,10 +9,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód kép generálása – Egy-dimenziós Code 93 az Aspose.BarCode segítségével
 
 ## Bevezetés
@@ -129,10 +125,3 @@ V: Közösségi fórumot talál a támogatáshoz és a megbeszélésekhez itt: [
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود أحادي البعد – معالجة الاستثناءات باستخدام Aspose.BarCode لـ .NET
 
 الباركودات هي العاملون الصامتون في قطاع التجزئة واللوجستيات والعديد من الصناعات الأخرى. عندما **تنشئ صور باركود أحادي البعد** من تطبيق .NET، تريد أن تكون العملية موثوقة، خاصةً عندما يزود المستخدمون ببيانات غير متوقعة. يوضح لك هذا الدليل، خطوة بخطوة، كيفية استخدام Aspose.BarCode لـ .NET لإنشاء صور باركود أحادي البعد مع معالجة الأخطاء بلطف—حتى يبقى تطبيقك قويًا في مشاريع Visual Studio.
@@ -135,10 +131,3 @@ Aspose.BarCode لـ .NET هي مكتبة قوية تمكّن مطوري .NET م�
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

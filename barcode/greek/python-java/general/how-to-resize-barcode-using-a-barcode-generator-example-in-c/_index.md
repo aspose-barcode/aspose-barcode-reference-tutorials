@@ -48,10 +48,6 @@ title: Πώς να αλλάξετε το μέγεθος του barcode χρησ�
 url: /el/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το μέγεθος του barcode χρησιμοποιώντας ένα παράδειγμα δημιουργού barcode σε C#
 
 Αν χρειάζεστε **πώς να αλλάξετε το μέγεθος του barcode** σε ένα έργο .NET, αυτός ο οδηγός παρουσιάζει τη πλήρη λύση. Θα δείτε ένα σύντομο **barcode generator example C#** που αλλάζει το ύψος της γραμμής από 30 px σε 60 px και αποθηκεύει κάθε έκδοση ως αρχείο PNG.
@@ -247,8 +243,3 @@ foreach (int h in heights)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

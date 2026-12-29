@@ -58,10 +58,6 @@ url: /vi/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Codabar với ký tự bắt đầu/kết thúc trong Aspose.BarCode cho .NET
 
 ## Giới thiệu
@@ -208,12 +204,3 @@ A: Tham gia cộng đồng tại [diễn đàn hỗ trợ Aspose.BarCode cho .NE
 - [Ký tự Bắt đầu/Kết thúc và Kiểm tra Codabar](/barcode/net/codabar-encoding-and-checksum/)
 - [Cách Thêm Kiểm tra vào Mã vạch Codabar bằng Aspose.BarCode cho .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Hướng dẫn và Ví dụ toàn diện về Aspose.BarCode cho .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

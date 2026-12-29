@@ -26,9 +26,7 @@ Make sure to keep the URLs unchanged.
 
 Also keep the "## FAQs" etc.
 
-Let's produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final answer.
 
 # Διαμόρφωση Συστατικού One‑Dimensional Databar 2D
 
@@ -156,10 +154,3 @@ A: Αυξήστε την τιμή του `XDimension` και εξασφαλίσ�
 **Τελευταία ενημέρωση:** 2026-02-28  
 **Δοκιμασμένο με:** Aspose.BarCode 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

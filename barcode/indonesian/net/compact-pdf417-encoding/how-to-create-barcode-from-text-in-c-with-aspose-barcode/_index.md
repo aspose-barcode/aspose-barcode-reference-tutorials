@@ -51,10 +51,6 @@ title: Cara membuat barcode dari teks di C# dengan Aspose.BarCode
 url: /id/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode dari teks di C# dengan Aspose.BarCode
 
 Jika Anda perlu **membuat barcode dari teks** dalam aplikasi .NET, panduan ini akan memandu Anda melalui proses lengkap. Anda akan melihat contoh siap‑jalankan yang **menghasilkan barcode PDF417** dan juga menjawab **cara menghasilkan barcode PDF417** dalam tata letak kompak.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghasilkan barcode PDF417 di C# – contoh kompak](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [Cara membuat barcode PDF417 di C# dengan mode kompak](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Cara menghasilkan barcode PDF417 di C# – panduan langkah‑demi‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

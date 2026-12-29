@@ -36,10 +36,6 @@ title: Wie man in C# einen PDF417‑Barcode mit Macro‑PDF417‑Einstellungen g
 url: /de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF417‑Barcode in C# mit Macro‑PDF417‑Einstellungen erzeugt
 
 Wenn Sie **wie man PDF417‑Barcode erzeugt** für einen Dokumenten‑Workflow benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie sehen, wie Sie Macro‑PDF417‑Parameter konfigurieren, Barcode‑Abmessungen festlegen und das Ergebnis als PNG‑Bild exportieren – alles in einem einzigen, ausführbaren C#‑Programm.
@@ -205,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

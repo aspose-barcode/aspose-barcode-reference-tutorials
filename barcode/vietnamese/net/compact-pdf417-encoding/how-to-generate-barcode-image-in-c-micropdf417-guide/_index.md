@@ -49,10 +49,6 @@ title: Cách tạo hình ảnh mã vạch trong C# – Hướng dẫn MicroPdf41
 url: /vi/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Ảnh Mã Vạch trong C# – Hướng Dẫn MicroPdf417
 
 Bạn đã bao giờ tự hỏi **cách tạo hình ảnh mã vạch** trong C# mà không phải lục lọi qua vô số tài liệu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống bán vé, danh mục sản phẩm, hay chỉ cần một mã kiểu QR nhanh, việc nắm vững cách tạo mã vạch có thể tiết kiệm thời gian và giảm đau đầu.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

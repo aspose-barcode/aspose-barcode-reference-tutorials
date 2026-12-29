@@ -36,10 +36,6 @@ title: Tworzenie kodu kreskowego PDF417 w .NET – Kompletny przewodnik programi
 url: /pl/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy PDF417 w .NET – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **utworzyć kod kreskowy PDF417** w aplikacji .NET, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — programiści ciągle pytają *jak wygenerować kod kreskowy*, który pasuje do konkretnego układu bez zwiększania rozmiaru pliku.  
@@ -197,8 +193,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Jak wygenerować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

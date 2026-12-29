@@ -47,10 +47,6 @@ title: Aspose.BarCode를 사용해 C#에서 바코드 채우는 방법 – 단�
 url: /ko/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode를 사용하여 바코드 채우는 방법
 
 If you need to **바코드 채우는 방법** in a .NET application, this tutorial shows the complete process. You will generate a postal Planet barcode with solid bars, then create an empty‑bar version of the same barcode, all with a single line‑of‑code change.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

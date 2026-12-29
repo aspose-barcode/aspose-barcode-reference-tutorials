@@ -31,10 +31,6 @@ title: C#'ta özel en‑boy oranına sahip barkod PNG'si nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel en‑boy oranı ile barkod PNG nasıl oluşturulur
 
 C#'ta **barcode PNG** oluşturmanız gerekiyorsa, bu kılavuz size yığılmış DataBar çok yönlü barkod için **en‑boy oranını** 15 olarak nasıl ayarlayacağınızı gösterir. Her API çağrısını adım adım inceleyecek, en‑boy oranının neden önemli olduğunu açıklayacak ve herhangi bir .NET projesine ekleyebileceğiniz tam, çalıştırılabilir bir örnek sunacağız.
@@ -174,8 +170,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C# ve Aspose.Barcode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [C# ve Aspose.Barcode ile databar yığılmış barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [.NET'te databar yığılmış çok yönlü En‑boy Oranını Özelleştirme](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Как генерировать изображения штрихкодо
 url: /ru/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать изображения штрих‑кодов в C# с помощью Aspose.BarCode
 
 Если вам нужно **how to generate barcode** изображения из строки в приложении .NET, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как генерировать стандартные штрих‑коды Planet и RM4SCC, регулировать ширину полос для читаемости и **create empty barcode** варианты, где полосы не заполнены. Код работает с последней версией Aspose.BarCode для .NET (v.24.10) и запускается на .NET 6 или новее.
@@ -291,8 +287,3 @@ namespace BarcodeDemo
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

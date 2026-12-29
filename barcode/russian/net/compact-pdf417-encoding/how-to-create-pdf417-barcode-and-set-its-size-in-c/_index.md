@@ -34,10 +34,6 @@ title: Как создать штрих‑код PDF417 и задать его �
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код PDF417 и задать его размер в C#
 
 Если вам нужно **создать штрих‑код PDF417** в C#, это руководство покажет, как сгенерировать код, управлять его размерами и сохранить результат в виде изображения. Независимо от того, разрабатываете ли вы систему билетов, этикетку для логистики или защищённые учётные данные, освоение формата PDF417 позволяет кодировать большие объёмы данных в компактной визуальной форме.
@@ -235,8 +231,3 @@ class Program
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Как задать уровень ошибки в штрих‑коде PDF417 – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Создание метаданных штрих‑кода PDF417 в C# – Полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

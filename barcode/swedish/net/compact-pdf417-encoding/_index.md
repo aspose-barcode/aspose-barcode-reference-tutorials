@@ -54,10 +54,6 @@ url: /sv/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417-streckkod – Compact PDF417 kodning
 
 ## Introduktion
@@ -144,115 +140,74 @@ Compact PDF417:s höga datadensitet och robusta felkorrigering gör den lämplig
 
 ### [Generera PDF417‑streckkod och skapa streckkods‑PNG i C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to use BarCodeReader in C# to read barcodes from images](./how-to-use-barcodereader-in-c-to-read-barcodes-from-images/)
-
 
 ### [Generate PDF417 barcode with Aspose Barcode Generator – C# guide](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)
 
-
 ### [How to generate PDF417 barcode in C# with BarcodeGenerator](./how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
 
 ### [Hur du genererar PDF417‑streckkod i C# med Aspose.BarCode](./how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/)
 
-
 ### [How to generate PDF417 barcode and render it as PNG](./how-to-generate-pdf417-barcode-and-render-it-as-png/)
-
 
 ### [How to create micro PDF417 barcode in C#](./how-to-create-micro-pdf417-barcode-in-c/)
 
-
 ### [Hur du skapar micro PDF417‑streckkod i C# och genererar en streckkodsbild](./how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/)
-
 
 ### [How to decode PDF417 in C# – barcode reader example](./how-to-decode-pdf417-in-c-barcode-reader-example/)
 
-
 ### [Hur du avkodar PDF417‑streckkoder i C# och läser streckkodsbild C#](./how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-
 
 ### [c# streckkodsläsarhandledning – läs Macro PDF417‑streckkoder steg för steg](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 
-
 ### [Hur du läser macro PDF417‑streckkod i C# med Aspose.BarCode](./how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-
 
 ### [Hur man genererar streckkodsbild med MacroPdf417 i C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 
-
 ### [How to create PDF417 barcode and save it as PNG in C#](./how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
 
 ### [Hur man skapar PDF417‑streckkod i C# med en streckkodsgenerator](./how-to-create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 
-
 ### [How to generate PDF417 barcode in C# and set barcode size](./how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
 
 ### [Hur genererar PDF417‑streckkod i C# – komplett guide](./how-to-generate-pdf417-barcode-in-c-complete-guide/)
 
-
 ### [Hur du genererar PDF417‑streckkod i C# – en komplett guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
 
 ### [Hur du sparar streckkod och genererar PDF417 med Aspose i C#](./how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 
-
 ### [How to create PDF417 barcode and set its size in C#](./how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-
 
 ### [Hur du skapar streckkodsbild med PDF417 i C# – steg‑för‑steg‑guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
-
 ### [Skapa Compact PDF417‑streckkoder](./compact-pdf417-basic-configuration/)
-
 
 ### [Skapa PDF417‑streckkod med Aspose.BarCode – steg‑för‑steg‑guide](./create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 
-
 ### [Hur man genererar PDF417‑streckkod i C# med Barcode Generator](./how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
 
 ### [Generera PDF417‑streckkod i C# – streckkodsgeneratorguide](./generate-pdf417-barcode-in-c-barcode-generator-guide/)
 
-
 ### [Hur du sparar streckkodsbilder i C# – komplett guide](./how-to-save-barcode-images-in-c-complete-guide/)
-
 
 ### [Skapa PDF417‑streckkodmetadata i C# – Komplett steg‑för‑steg‑guide](./create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 
-
 ### [Generera PDF417‑streckkod i C# – Komplett guide](./generate-pdf417-barcode-in-c-complete-guide/)
-
 
 ### [Generera PDF417‑streckkod i C# – Komplett steg‑för‑steg‑guide](./generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 
-
 ### [Hur man läser streckkod från bild i C# med Aspose.BarCode](./how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
 
 ### [Hur man läser PDF417 i C# – Komplett steg‑för‑steg‑guide](./how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 
-
 ### [Hur du läser PDF417‑streckkoder i C# – komplett steg‑för‑steg‑guide](./how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/)
-
 
 ### [Hur du läser PDF417‑streckkoder i C# – komplett programmeringsguide](./how-to-read-pdf417-barcodes-in-c-complete-programming-guide/)
 
-
 ### [Hur du läser PDF417‑streckkod i C# – komplett programmeringsguide](./how-to-read-pdf417-barcode-in-c-complete-programming-guide/)
-
 
 ### [Hur man skapar streckkodsbild med Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
 
 ### [Hur du avkodar PDF417‑streckkoder i C# – komplett guide](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
 
 ### [Hur du skapar streckkodsbild med PDF417 med Aspose.BarCode i C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

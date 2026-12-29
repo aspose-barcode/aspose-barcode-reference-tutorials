@@ -69,10 +69,6 @@ title: Vytvořte obrázek Planet čárového kódu v C# – Jak generovat pošto
 url: /cs/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku planetárního čárového kódu v C# – Jak vygenerovat poštovní čárový kód
 
 Už jste někdy potřebovali **vytvořit obrázek planetárního čárového kódu** v .NET projektu, ale nevedeli jste, kde začít? Nejste v tom sami. V tomto návodu vás provedeme **tím, jak vygenerovat poštovní čárový kód** pomocí Aspose.BarCode a poté ukážeme **jak uložit obrázek čárového kódu** na disk jako soubor PNG.  
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

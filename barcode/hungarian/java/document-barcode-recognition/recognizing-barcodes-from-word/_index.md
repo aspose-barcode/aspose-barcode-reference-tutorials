@@ -16,10 +16,6 @@ url: /hu/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjük fel a vonalkódot Word dokumentumokból – Java útmutató
 
 ## Bevezetés
@@ -152,10 +148,3 @@ A: Tekintsd meg a részletes dokumentációt [itt](https://reference.aspose.com/
 **Utoljára frissítve:** 2026-04-12  
 **Tesztelve:** Aspose.BarCode 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

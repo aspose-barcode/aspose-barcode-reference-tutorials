@@ -34,10 +34,6 @@ title: Hoe een PDF417 barcode-afbeelding te maken in C# – volledige gids
 url: /nl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcodeafbeelding te maken in C# – volledige gids
 
 Als je een **PDF417 barcode‑afbeelding** moet maken in een .NET‑applicatie, ben je hier op de juiste plek. Of je nu boarding‑pass‑tags afdrukt, voorraadgegevens codeert, of een mobiel‑ticketingsysteem bouwt, PDF417 levert hoge‑capaciteit, tweedimensionale barcodes. Deze gids laat zien hoe je de afbeelding genereert met Aspose.BarCode en hoe je kolommen instelt zodat de barcode zo compact mogelijk blijft.
@@ -232,10 +228,3 @@ dotnet add package Aspose.BarCode
 - [PDF417‑barcode maken met Aspose – volledige gids](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Hoe PDF417‑barcode‑afbeelding te genereren in C met Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [PDF417‑barcode maken in C – stapsgewijze gids](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 创建宏 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 创建宏 PDF417 条形码
 
 如果您需要在 .NET 应用程序中**创建宏 PDF417 条形码**，本教程将展示具体步骤。您将看到如何配置宏特定的元数据、调整视觉设置，并将结果保存为 PNG 文件。
@@ -258,8 +254,3 @@ CCITT‑16 校验和 (`MacroPdf417Checksum`) 提供额外的错误检查层。�
 - [如何在 C# 中使用宏 PDF417 选项创建 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [C# 从图像读取条形码 – 完整指南（含宏 PDF417）](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

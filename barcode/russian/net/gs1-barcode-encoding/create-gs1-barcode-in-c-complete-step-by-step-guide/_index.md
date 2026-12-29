@@ -52,10 +52,6 @@ title: Создание GS1 штрих‑кода в C# – полное по�
 url: /ru/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода GS1 в C# – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, как **создать GS1 barcode** с помощью C# без лишних нервов? Вы не одиноки. Независимо от того, создаёте ли вы систему сканирования склада или нужно внедрить данные о продукте в мобильное приложение, освоение создания штрих‑кода GS1 — это ценное умение для любого разработчика .NET.
@@ -251,8 +247,3 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 - [Создать изображение штрих‑кода c# – Настройка строк и столбцов Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Создать изображение DotCode штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Как создать Quiet Zone для штрих‑кода ITF-14 с помощью Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

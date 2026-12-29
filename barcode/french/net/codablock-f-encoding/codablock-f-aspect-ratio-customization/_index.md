@@ -59,10 +59,6 @@ url: /fr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser le rapport d'aspect Codablock F avec Aspose.BarCode pour .NET
 
 ## Introduction
@@ -177,10 +173,3 @@ R : La documentation officielle d’Aspose.BarCode fournit de nombreux exemple
 - [Comment personnaliser le code‑barres – encodage Codablock F avec Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Comment générer un code‑barres Aztec avec un rapport d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Personnaliser le rapport d’aspect DotCode avec Aspose.BarCode pour .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Tutorial del generador de códigos de barras – crea un código de barra
 url: /es/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de generador de códigos de barras – crear un código de barras Planet PNG
 
 Si buscas un **tutorial de generador de códigos de barras**, esta guía te muestra exactamente cómo generar un código de barras Planet (POSTNET), cambiar el tamaño del código de barras y guardarlo como una imagen PNG usando Python. Ya sea que necesites códigos de barras para etiquetas de envío o seguimiento de inventario, obtendrás un ejemplo completo y ejecutable en solo unos pasos.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

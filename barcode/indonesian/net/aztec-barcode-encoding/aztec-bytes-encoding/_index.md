@@ -60,10 +60,6 @@ url: /id/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengkodekan Byte Aztec Menggunakan Barcode Generator .NET
 
 Dalam tutorial komprehensif ini Anda akan belajar **cara mengkodekan Aztec** barcode dengan **barcode generator .NET** yang disediakan oleh Aspose.BarCode. Kami akan membahas semuanya mulai dari menginstal pustaka dan mengimpor namespace hingga mengonversi array byte menjadi string di C#, menghasilkan barcode Aztec 2‑D, menyimpan gambar, dan akhirnya membaca barcode Aztec untuk memverifikasi hasilnya. Pada akhir tutorial Anda akan dapat menyematkan payload biner apa pun—file, hash, atau data terenkripsi—langsung ke dalam simbol Aztec.
@@ -196,11 +192,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Pengkodean Teks Kode Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cara membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

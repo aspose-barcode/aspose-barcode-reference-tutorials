@@ -54,10 +54,6 @@ title: C#'ta Planet Barkod Oluşturma – Tam Adım Adım Rehber
 url: /tr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Planet Barkod Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **planet barkod** görüntüleri oluşturmanız gerekti, ancak hangi özellikleri ayarlamanız gerektiğinden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, varsayılan dolu çubukların spesifikasyona uymadığı veya çubuk genişliğinin bir yazıcının DPI'sine eşit olması gerektiğinde bir engelle karşılaşıyor.
@@ -273,8 +269,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose ile Barkod Oluşturma - Java'da X & Y Boyutlarını Ayarlama](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java'da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

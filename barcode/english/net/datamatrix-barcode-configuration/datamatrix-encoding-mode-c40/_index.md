@@ -55,10 +55,6 @@ schemas:
       for .NET on the [Aspose forum](https://forum.aspose.com/c/barcode/13).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master DataMatrix Encoding Mode (C40) with Aspose.BarCode for .NET
 
 ## Introduction
@@ -172,17 +168,8 @@ By following this **step‑by‑step barcode** guide, you now know exactly **how
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [DataMatrix Encoding in Bytes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/)
 - [Master DataMatrix Encoding in ASCII with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

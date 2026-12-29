@@ -48,10 +48,6 @@ title: Aspose.BarCode ile C#'ta barkodu yeniden boyutlandırma – adım adım r
 url: /tr/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode’da barkodu yeniden boyutlandırma – adım adım kılavuz
 
 Bir .NET uygulamasında **barkodu yeniden boyutlandırma** ihtiyacınız varsa, bu öğreticide bugün kopyalayıp yapıştırıp çalıştırabileceğiniz tam kodu bulacaksınız. **C# barkod oluşturma** kodunu, çubuk yüksekliğini ayarlamayı ve **barkod görüntüsü dışa aktarma** dosyalarını IDE’nizden çıkmadan nasıl yapacağınızı öğreneceksiniz.
@@ -246,14 +242,8 @@ Buradan itibaren daha fazla özelleştirme keşfedebilirsiniz—farklı simgeler
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

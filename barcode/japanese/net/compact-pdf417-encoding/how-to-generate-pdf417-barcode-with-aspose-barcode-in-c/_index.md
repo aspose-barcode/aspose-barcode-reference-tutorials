@@ -52,10 +52,6 @@ title: C#でAspose.BarCodeを使用してPDF417バーコードを生成する方
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このガイドは完全に実行可能なソリューションを示します。Aspose.BarCode を使用すると、**コンパクト PDF417**、**バーコード XDimension**、および **PDF417 カラム** を細かく制御しながら、プロセスをシンプルに実行できます。
@@ -251,8 +247,3 @@ catch (Exception ex)
 - [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [C# でコンパクト設定を使用して PDF417 バーコードを生成](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
 - [C# で Aspose を使用してバーコードを保存し PDF417 を生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

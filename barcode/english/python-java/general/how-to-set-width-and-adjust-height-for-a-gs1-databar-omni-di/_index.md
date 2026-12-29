@@ -59,10 +59,6 @@ title: How to set width and adjust height for a GS1 DataBar Omni‑Directional b
 url: /python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode in C#
 
 How to set width of a GS1 DataBar Omni‑Directional barcode is a frequent task when you need exact sizing for scanning equipment. In this tutorial you’ll also learn **how to change height** so the barcode fits your layout perfectly. The guide walks you through the complete process, from project setup to a fully runnable code sample.
@@ -235,17 +231,10 @@ From here you can:
 
 Happy coding, and may your barcodes always scan cleanly!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

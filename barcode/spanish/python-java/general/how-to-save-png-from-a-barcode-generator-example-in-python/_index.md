@@ -37,10 +37,6 @@ title: Cómo guardar un PNG de un ejemplo de generador de códigos de barras en 
 url: /es/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PNG desde un ejemplo de generador de códigos de barras en Python
 
 Si necesitas **how to save PNG** desde un ejemplo de generador de códigos de barras, esta guía te muestra exactamente cómo. Aprenderás a generar un DataBar apilado Omni‑directional, ajustar su relación de aspecto y exportar la imagen del código de barras como un archivo PNG.
@@ -197,8 +193,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar imágenes de códigos de barras con Barcode Generator C# – guía paso a paso](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Cómo crear PNG de código de barras con una relación de aspecto personalizada en C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Cómo generar un conjunto de códigos de barras con tamaño personalizado y guardar la imagen en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

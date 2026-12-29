@@ -78,10 +78,6 @@ url: /sv/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar code128 streckkod java med Aspose.BarCode
 
 ## Introduktion
@@ -224,10 +220,3 @@ bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 - [Hur man skapar code128 streckkod Java och ställer in stapelhöjd](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Hur man skapar streckkod Aspose Java - Justera bildkvalitet](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hur man färglägger streckkodsbilder i Java med Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

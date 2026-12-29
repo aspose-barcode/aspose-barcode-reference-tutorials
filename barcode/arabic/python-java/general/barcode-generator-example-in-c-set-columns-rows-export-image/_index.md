@@ -55,10 +55,6 @@ title: مثال مولد الباركود في C# – تعيين الأعمدة 
 url: /ar/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود في C# – شرح كامل
 
 هل تساءلت يومًا كيف تنشئ **مثال مولد باركود** في C# يتيح لك تعديل الأعمدة والصفوف، ثم تصدير النتيجة كصورة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى طريقة سريعة لإنشاء باركود DataBar Expanded Stacked مع خيارات تخطيط مخصصة. في هذا الدرس سنحل هذه المشكلة خطوة بخطوة، موضحين لك **كيفية ضبط الأعمدة**، **كيفية ضبط الصفوف**، وأخيرًا **تصدير صورة الباركود** — كل ذلك باستخدام كود نظيف وجاهز للإنتاج.
@@ -270,7 +266,6 @@ static void Main(string[] args)
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -278,8 +273,3 @@ static void Main(string[] args)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [إنشاء صورة باركود C# – ضبط صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

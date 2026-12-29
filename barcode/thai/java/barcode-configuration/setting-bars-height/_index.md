@@ -66,10 +66,6 @@ url: /th/java/barcode-configuration/setting-bars-height/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าความสูงของบาร์ใน Java
 
 ## บทนำ
@@ -176,15 +172,8 @@ generator.save(dataDir + "barsHeight.jpg");
 **ทดสอบกับ:** Aspose.BarCode for Java 24.12 (latest)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Generate Barcode Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [aspose barcode java: สร้าง CODE_128 barcode ด้วยหน่วยขนาด](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generate Barcode Java - ตั้งค่าข้อความโค้ดด้วย Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

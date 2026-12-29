@@ -38,10 +38,6 @@ title: Hoe de hoogte van de barcodebalk aan te passen in de DataBar Omni‑Direc
 url: /nl/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de balkhoogte van een barcode aan te passen in de DataBar Omni‑Directional generator
 
 Als je de **balkhoogte van een barcode** voor een DataBar Omni‑Directional barcode moet **aanpassen**, laat deze gids je precies zien hoe. Je ziet een volledig, uitvoerbaar Python‑voorbeeld dat de balkhoogte wijzigt van 30 px naar 60 px terwijl de X‑dimension en het afbeeldingsformaat consistent blijven.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe de breedte in te stellen en de hoogte aan te passen voor een GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Omni‑directional databar en barcode‑afbeelding maken in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode‑generator – barcode‑hoogte wijzigen](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Planet vonalkód kép létrehozása C#-ban – Hogyan generáljunk postai
 url: /hu/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet vonalkód kép létrehozása C#-ban – Hogyan generáljunk postai vonalkódot
 
 Valaha szükséged volt **planet vonalkód kép** létrehozására egy .NET projektben, de nem tudtad, hol kezdj? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a **postai vonalkód generálásának** folyamatán az Aspose.BarCode használatával, majd megmutatjuk, **hogyan mentheted el a vonalkód képet** lemezre PNG fájlként.  
@@ -279,8 +275,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentsünk PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K‑hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Vonalkód kép generálása – Code 93 az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

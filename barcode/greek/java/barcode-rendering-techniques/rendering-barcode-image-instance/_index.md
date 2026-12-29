@@ -49,10 +49,6 @@ url: /el/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε μια εικόνα barcode σε Java με Aspose.BarCode
 
 ## Εισαγωγή
@@ -158,11 +154,3 @@ A: Ναι, μια προσωρινή άδεια μπορεί να ληφθεί �
 - [Πώς να δημιουργήσετε Barcode Java: Αποθήκευση σε ροές με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Πώς να δημιουργήσετε εικόνα Barcode Java – Προσθήκη περιγράμματος με Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C# में चौड़ाई सेट करें और प्ल�
 url: /hi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में चौड़ाई सेट करने और Planet बारकोड जेनरेट करने का तरीका
 
 यदि आपको Planet बारकोड के लिए **how to set width** की आवश्यकता है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप **how to make empty** बार, **how to fill bars** देखेंगे, और **generate Planet barcode** के सटीक चरण Aspose.BarCode for .NET के साथ।
@@ -182,8 +178,3 @@ Both barcodes generated successfully.
 - [C# में Planet बारकोड इमेज बनाएं – पोस्टल बारकोड जेनरेट करने का तरीका](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Java में Empty Bars के साथ Code128 बारकोड कैसे बनाएं](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Aspose.BarCode के साथ Java में बारकोड इमेज कैसे जेनरेट करें](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

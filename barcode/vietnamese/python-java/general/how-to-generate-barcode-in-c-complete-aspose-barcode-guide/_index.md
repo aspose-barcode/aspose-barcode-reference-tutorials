@@ -34,10 +34,6 @@ title: Cách tạo mã vạch trong C# – Hướng dẫn đầy đủ Aspose.Ba
 url: /vi/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mã Vạch trong C# – Hướng Dẫn Đầy Đủ Aspose.BarCode
 
 Bạn đã bao giờ tự hỏi **cách tạo mã vạch** trong một ứng dụng .NET mà không phải loay hoay với mã ảnh mức thấp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp, chúng ta cần **tạo mã vạch với Aspose** cho hoá đơn, nhãn vận chuyển hoặc theo dõi tồn kho, và thư viện này làm cho công việc trở nên bất ngờ dễ dàng.
@@ -243,14 +239,8 @@ Có câu hỏi hoặc muốn xem một kiểu mã vạch cụ thể? Hãy để 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách Tùy Chỉnh Tỷ Lệ Khung Hình cho Codablock F bằng Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Cách Tạo Mã Vạch DataMatrix (ECC 200) bằng Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

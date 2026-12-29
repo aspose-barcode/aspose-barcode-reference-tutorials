@@ -10,10 +10,6 @@ url: /hu/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egy-dimenziós széles-szűk arány beállítása
 
 Könnyedén szeretne **how to generate barcode** létrehozni .NET alkalmazásaiban? Az Aspose.BarCode for .NET egyszerűvé és hatékonyá teszi a vonalkódgenerálást a Visual Studio projektekben. Ebben az útmutatóban végigvezetjük a egy‑dimenziós vonalkódok létrehozását egy egyedi széles‑szűk aránnyal, elmagyarázzuk, miért fontos ez az arány, és megmutatjuk, hogyan állíthatja be különböző szkennelési környezetekhez.
@@ -147,10 +143,3 @@ V: Igen, a `WideNarrowRatio` tulajdonság minden 1D szimbólumra vonatkozik, ame
 **Utoljára frissítve:** 2026-03-02  
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

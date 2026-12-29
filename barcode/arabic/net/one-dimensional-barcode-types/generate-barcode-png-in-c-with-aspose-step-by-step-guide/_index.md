@@ -59,10 +59,6 @@ title: إنشاء باركود PNG في C# باستخدام Aspose – دليل 
 url: /ar/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود PNG في C# باستخدام Aspose – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود PNG** في تطبيق .NET، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.BarCode. ستتعلم كيفية **إنشاء صورة باركود C#**، وضبط الأبعاد، وتحديد الأعمدة، وحفظ النتيجة كملف PNG.
@@ -250,8 +246,3 @@ return File(pngBytes, "image/png");
 - [كيفية إنشاء مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [صورة باركود PNG في C# إنشاء باركود، تغيير الارتفاع](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [كيفية إنشاء صورة باركود PNG في C# باستخدام Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

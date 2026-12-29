@@ -47,10 +47,6 @@ title: วิธีสร้างบาร์โค้ดและปรับ�
 url: /th/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดและปรับแต่งบาร์โค้ด PDF417 ใน C#
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** ในแอปพลิเคชัน .NET นี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วนพร้อมรันได้ทันที คุณจะได้เรียนรู้วิธีปรับขนาดบาร์โค้ด PDF417, เลือกจำนวนคอลัมน์, และสุดท้าย **สร้างภาพบาร์โค้ด C#** ที่โครงการของคุณสามารถฝังได้โดยตรง
@@ -224,8 +220,3 @@ namespace BarcodeDemo
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

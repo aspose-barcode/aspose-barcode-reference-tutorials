@@ -66,10 +66,6 @@ url: /ru/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрихкода .NET с Aspose.BarCode для DataMatrix
 
 В этом руководстве вы узнаете, как **создавать изображения штрихкода .NET** в приложениях, генерирующих и считывающих коды DataMatrix с помощью Aspose.BarCode. Независимо от того, нужно ли вам внедрять штрихкоды в производственные этикетки или автоматизировать отслеживание запасов, это руководство проведёт вас через каждый шаг — от настройки проекта до чтения штрихкода обратно — чтобы вы могли быстро реализовать надёжное решение.
@@ -207,11 +203,3 @@ A: Да, она поддерживает .NET Framework 4.0+, .NET Core 2.0+, и
 - [Как считывать штрихкоды DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Как генерировать штрихкоды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Создание PNG‑штрихкода – соотношение сторон DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

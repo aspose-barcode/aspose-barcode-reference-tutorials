@@ -32,10 +32,6 @@ title: 如何将条形码保存为图像 – 完整的 C# 指南
 url: /zh/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保存条形码 – 完整 C# 指南
 
 如果您需要在 .NET 应用程序中 **how to save barcode**，本教程将向您展示具体步骤。您将生成一个 MicroPDF417 条形码，调整其尺寸，选择列数，最终将图像保存为 PNG 文件。通过本指南，您将了解每个设置为何重要，以及如何仅用几行 C# 代码生成可投入生产的条形码图像。
@@ -227,11 +223,3 @@ A: 检查 X‑dimension 和列设置，确保对比度足够，并在可能的�
 - [在 C 中创建条形码 PNG 的逐步指南](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [在 C 中生成条形码图像的 Micropdf417 指南](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [调整条形码尺寸的 C 指南（生成 Pdf417 条形码）](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

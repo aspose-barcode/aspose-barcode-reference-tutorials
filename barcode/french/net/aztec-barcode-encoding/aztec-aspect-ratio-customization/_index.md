@@ -57,10 +57,6 @@ url: /fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET
 
 Dans ce tutoriel, vous apprendrez comment **générer des images de code-barres Aztec** et ajuster finement leur ratio d'aspect pour répondre aux exigences de conception de votre application .NET. Que vous ayez besoin d'un code-barres parfaitement carré pour un badge ou d'une mise en page plus large pour un ticket mobile, Aspose.BarCode pour .NET rend le processus simple, fiable et rapide.
@@ -181,15 +177,8 @@ A : Aspose.BarCode prend pleinement en charge Unicode. L'exemple `"Åspóse.Ba
 **Testé avec :** Aspose.BarCode 24.11 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Encodage du texte du code Aztec avec Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Comment créer un code-barres Aztec avec correction d'erreurs en .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Maîtriser le mode symbole Aztec avec Aspose.BarCode pour .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

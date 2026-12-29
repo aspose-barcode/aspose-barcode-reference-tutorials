@@ -56,10 +56,6 @@ title: C#でPDF417バーコードを読み取る方法 – 完全プログラミ
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを読み取る方法 – 完全プログラミングガイド
 
 画像から **PDF417 バーコードの読み取り方法** が必要な場合、本ガイドでは正確な手順を示します。Aspose.BarCode for .NET を使用すれば、PDF417 バーコードを単一のメソッド呼び出しでデコードでき、必要なコード行をすべて解説します。
@@ -238,8 +234,3 @@ Happy coding, and feel free to adapt the sample to fit your own workflow!
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 - [How to read PDF417 barcode in C# – full barcode reader guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Создание штрих‑кода с данными в C# — по�
 url: /ru/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрих‑кода с данными в C# – Полный пошаговый пример
 
 Когда‑нибудь нужно было **создать штрих‑код с данными** в .NET‑приложении, но не было уверенности, какие вызовы API использовать? Вы не одиноки. Будь то маркировка инвентаря, печать билетов или встраивание информации в мобильный сканер, умение создавать штрих‑коды – полезный навык для любого разработчика C#.
@@ -219,8 +215,3 @@ namespace BarcodeDemo
 - [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Создание изображения штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Создание PNG‑штрих‑кода – соотношение сторон DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

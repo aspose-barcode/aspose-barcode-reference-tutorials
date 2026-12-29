@@ -38,10 +38,6 @@ title: Hoe stel je kolommen in voor een Databar Expanded Stacked barcode – vol
 url: /nl/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe kolommen in te stellen voor een Databar Expanded Stacked barcode – volledige C# gids
 
 Als je **hoe kolommen in te stellen** voor een Databar Expanded Stacked barcode, laat deze tutorial je de exacte stappen zien. Of je nu een retail labelingsysteem of een logistieke applicatie bouwt, het regelen van kolommen en rijen stelt je in staat de barcode‑grootte en scanbetrouwbaarheid fijn af te stemmen. Daarnaast zie je **hoe barcode te genereren** afbeeldingen, het aantal rijen aan te passen, en correct **barcode opslaan bestand** naar schijf.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hoe Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

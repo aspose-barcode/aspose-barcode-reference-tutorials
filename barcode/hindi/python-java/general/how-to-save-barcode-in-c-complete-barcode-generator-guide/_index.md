@@ -68,10 +68,6 @@ title: C# में बारकोड कैसे सहेजें – प�
 url: /hi/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे सहेजें – पूर्ण बारकोड जनरेटर गाइड
 
 C# में बारकोड इमेजेस को सहेजना एक सामान्य आवश्यकता है जब आपको इनवॉइस, शिपिंग लेबल, या इन्वेंटरी टैग में पोस्टल बारकोड एम्बेड करने की जरूरत होती है। यह गाइड आपको व्यावहारिक **c# barcode generator** वर्कफ़्लो के माध्यम से ले जाता है, जिसमें Planet बारकोड बनाना और filled‑bars तथा empty‑bars PNG फ़ाइलें एक्सपोर्ट करना शामिल है।
@@ -255,8 +251,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode के साथ बारकोड जनरेट करें – Code 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

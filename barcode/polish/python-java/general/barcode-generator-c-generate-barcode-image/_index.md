@@ -34,10 +34,6 @@ title: Generator kodów kreskowych C# – generuj obraz kodu kreskowego
 url: /pl/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generator kodów kreskowych C# – generowanie obrazu kodu kreskowego
 
 Jeśli potrzebujesz generatora kodów kreskowych C#, który potrafi generować obraz kodu kreskowego dla DataBar Expanded Stacked, ten przewodnik poprowadzi Cię przez cały proces. Dowiesz się, jak skonfigurować ustawienia kolumn i wierszy, zapisać wynik jako PNG oraz dostosować kod do innych symbologii.
@@ -209,17 +205,10 @@ Te rozszerzenia pozwalają zbudować w pełni funkcjonalne rozwiązanie kodów k
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /cs/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose.BarCode k vytvoření textu DataMatrix kódu v .NET
 
 Integrace čárových kódů do moderních .NET aplikací již není úzký úkol – je to základní požadavek pro inventarizaci, logistiku a mobilní skenovací řešení. V tomto průvodci se **naučíte, jak použít Aspose.BarCode** k nastavení DataMatrix čárového kódu s rozšířeným textem, vygenerování obrázku a jeho programové ověření. Uvidíte, proč je tento přístup ideální pro tvorbu čárových kódů pro inventář a jak zapadá do projektů .NET Core nebo .NET 6.
@@ -214,10 +210,3 @@ A5: Oficiální fórum Aspose.BarCode je nejlepší místo, kde získat pomoc: *
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/net/datamatrix-barcode-configuration/)
 - [Vygenerovat DataMatrix čárový kód v ASCII režimu s Aspose.BarCode pro .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Vygenerovat Aztec čárový kód s textovým kódováním pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cách tạo mã vạch bưu chính trong C# với kích thước tùy ch�
 url: /vi/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh trong C#. Bạn sẽ thấy cách sử dụng thư viện tạo mã vạch C#, điều chỉnh kích thước mô-đun cho **mã vạch kích thước tùy chỉnh**, và xuất kết quả dưới dạng tệp **hình ảnh mã vạch PNG**.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

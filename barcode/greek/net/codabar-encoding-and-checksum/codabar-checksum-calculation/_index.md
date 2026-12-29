@@ -40,10 +40,6 @@ url: /el/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμικού κώδικα Codabar με άθροισμα ελέγχου (Aspose.BarCode .NET)
 
 Το Codabar είναι μια ευρέως υιοθετημένη γραμμική συμβολή barcode που χρησιμοποιείται σε εφοδιαστική, βιβλιοθήκες και υγειονομική περίθαλψη. **Η δημιουργία ενός barcode Codabar με άθροισμα ελέγχου** βελτιώνει δραματικά την ακεραιότητα των δεδομένων εντοπίζοντας σφάλματα μεταγραφής πριν προκαλέσουν προβλήματα. Σε αυτό το tutorial θα μάθετε πώς να προσθέσετε άθροισμα ελέγχου όταν *δημιουργείτε barcode Codabar* με το Aspose.BarCode για .NET, και θα δείτε και τις δύο λειτουργίες άθροισης ελέγχου Mod10 και Mod16 σε δράση.
@@ -135,8 +131,6 @@ A: Δημιουργήστε μία μόνο `BarcodeGenerator`, ενημερώσ
 **Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -171,9 +165,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Δημιουργία Codabar Barcode με χαρακτήρες Έναρξης/Τερματισμού στο Aspose.BarCode για .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Πλήρη Μαθήματα και Παραδείγματα του Aspose.BarCode για .NET](/barcode/net/)
 - [Δημιουργία DataMatrix Barcode – Οδηγός Pro με Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

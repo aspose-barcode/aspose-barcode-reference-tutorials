@@ -35,10 +35,6 @@ title: Jak uložit čárový kód – průvodce generátorem v C#
 url: /cs/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit čárový kód – Kompletní tutoriál C#
 
 Už jste se někdy zamýšleli **jak uložit čárový kód** přímo z vaší C# aplikace? Nejste jediní — vývojáři neustále potřebují spolehlivý způsob, jak vygenerovat DataBar a následně exportovat obrázek čárového kódu pro faktury, vstupenky nebo štítky produktů. V tomto průvodci projdeme stručné, end‑to‑end řešení, které využívá třídu **BarcodeGenerator**, takže můžete vytvořit DataBar, upravit poměr stran a nakonec exportovat obrázek čárového kódu pomocí několika řádků kódu.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

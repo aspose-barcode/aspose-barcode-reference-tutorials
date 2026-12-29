@@ -63,10 +63,6 @@ title: 如何使用 BarcodeGenerator 在 C# 中生成 PDF417 条形码
 url: /zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 BarcodeGenerator 生成 PDF417 条形码
 
 如果您需要在 .NET 应用程序中 **生成 PDF417 条形码**，本指南将一步步演示完整的实现方法。您将看到一个可直接运行的示例，演示如何设置 X‑Dimension、选择列数，并将结果保存为 PNG 图像。
@@ -274,8 +270,3 @@ namespace Pdf417Demo
 - [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

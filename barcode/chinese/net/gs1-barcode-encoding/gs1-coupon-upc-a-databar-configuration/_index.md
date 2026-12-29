@@ -66,10 +66,6 @@ url: /zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成条形码图像 – GS1 Coupon UPC‑A Databar
 
 ## 介绍
@@ -192,11 +188,3 @@ Aspose.BarCode for .NET 简化了 **generate barcode .net** 任务的过程，�
 - [从字符串生成条形码 – GS1 Coupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [使用 .NET API 生成 Aspose.BarCode Databar 条形码 – 行列配置](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成和调整一维 Databar 条形码高度](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

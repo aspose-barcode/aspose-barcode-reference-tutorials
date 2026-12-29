@@ -38,10 +38,6 @@ title: Come eseguire il tutorial di licenza aspose.barcode in Python
 url: /it/python/general/how-to-run-the-aspose-barcode-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire il tutorial di licenza aspose.barcode in Python
 
 Se stai cercando un **aspose.barcode licensing tutorial**, sei nel posto giusto. Questa guida ti accompagna nel caricamento e nell'applicazione di un file di licenza Aspose.BarCode in modo da poter iniziare a generare codici a barre senza restrizioni di valutazione.
@@ -187,8 +183,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

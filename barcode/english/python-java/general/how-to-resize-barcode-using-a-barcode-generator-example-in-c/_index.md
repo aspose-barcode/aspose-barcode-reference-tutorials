@@ -45,10 +45,6 @@ title: How to resize barcode using a barcode generator example in C#
 url: /python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to resize barcode using a barcode generator example in C#
 
 If you need to **how to resize barcode** images in a .NET project, this guide shows the complete solution. You’ll see a concise **barcode generator example C#** that changes the bar height from 30 px to 60 px and saves each version as a PNG file.
@@ -237,17 +233,10 @@ This pattern scales well for batch processing of product catalogs.
 2. Print the images at 100 % scale.  
 3. Scan with a handheld barcode scanner or a mobile app. The decoded data should be
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz niestandardową wysokość kodu kreskowego – kody jednowymiarowe
 
 Kiedy potrzebujesz **create barcode custom height** w aplikacji .NET, Aspose.BarCode for .NET daje pełną kontrolę nad wyglądem wizualnym kodów jednowymiarowych. Niezależnie od tego, czy tworzysz etykiety inwentaryzacyjne, paragony kasowe, czy etykiety wysyłkowe, możliwość precyzyjnego dostosowania wysokości kodu kreskowego zapewnia optymalną wydajność skanowania i estetyczny wygląd. W tym przewodniku krok po kroku przeprowadzimy Cię przez wszystko, co musisz wiedzieć, aby dostosować wysokość jednowymiarowego kodu kreskowego przy użyciu Aspose.BarCode for .NET.
@@ -118,10 +114,3 @@ Jeśli napotkasz jakiekolwiek problemy lub masz dodatkowe pytania, śmiało skon
 **Ostatnia aktualizacja:** 2026-02-22  
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

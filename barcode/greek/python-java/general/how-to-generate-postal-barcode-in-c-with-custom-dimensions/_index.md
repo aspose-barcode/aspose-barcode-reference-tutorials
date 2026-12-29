@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό barcode σ�
 url: /el/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με προσαρμοσμένες διαστάσεις
 
 Αν χρειάζεστε να δημιουργήσετε ταχυδρομικό barcode σε C#, αυτός ο οδηγός σας δείχνει τη πλήρη ροή εργασίας. Θα δείτε πώς να ελέγξετε το ύψος των γραμμών, να προσαρμόσετε τη διάσταση X του barcode και να επιλέξετε τη σωστή μορφή εικόνας barcode.
@@ -236,8 +232,3 @@ class Program
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

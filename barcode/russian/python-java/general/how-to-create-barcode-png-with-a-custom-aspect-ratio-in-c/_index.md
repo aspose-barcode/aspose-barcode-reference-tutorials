@@ -33,10 +33,6 @@ title: Как создать PNG‑изображение штрихкода с 
 url: /ru/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG штрихкода с пользовательским соотношением сторон в C#
 
 Если вам нужно **создать PNG штрихкода** в C#, это руководство покажет, **как установить соотношение сторон** 15 для стека DataBar омнидирекционного штрихкода. Мы пройдем каждый вызов API, объясним, почему соотношение сторон важно, и предоставим полностью готовый пример, который можно вставить в любой проект .NET.
@@ -178,8 +174,3 @@ class Program
 - [Как создать PNG‑изображения DataBar с C# и Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Как создать стековый DataBar штрихкод в C# с Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Настройка соотношения сторон стекового омнидирекционного DataBar в .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

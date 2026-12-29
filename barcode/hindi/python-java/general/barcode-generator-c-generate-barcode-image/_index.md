@@ -33,10 +33,6 @@ title: बारकोड जेनरेटर C# – बारकोड छव
 url: /hi/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – बारकोड इमेज जनरेट करें
 
 यदि आपको DataBar Expanded Stacked के लिए बारकोड इमेज जनरेट करने वाला barcode generator C# चाहिए, तो यह गाइड आपको पूरी प्रक्रिया से गुजारता है। आप सीखेंगे कि कॉलम और रो सेटिंग्स कैसे कॉन्फ़िगर करें, परिणाम को PNG के रूप में सहेजें, और कोड को अन्य symbologies के लिए अनुकूलित करें।
@@ -213,8 +209,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [बारकोड इमेज जनरेट करें – GS1 कूपन UPC-A डेटाबार](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode बारकोड इमेज बनाएं – रो & कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

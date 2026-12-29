@@ -32,10 +32,6 @@ title: Vonalkód generátor C# – Planet vonalkód és RM4SCC példa létrehoz�
 url: /hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – Planet vonalkód és RM4SCC példa létrehozása
 
 Ha szüksége van egy **barcode generator C#**-ra, amely képes postai specifikus szimbólumokat előállítani, ez az útmutató pontosan megmutatja, hogyan **hozzon létre Planet vonalkód** képeket az Aspose.BarCode segítségével. Meg fogja látni, hogyan állítsa be az X‑dimenziót, hogyan generáljon egy megfelelő RM4SCC vonalkódot, és hogyan mentse mindkettőt PNG fájlként – mindezt néhány tömör lépésben.
@@ -201,8 +197,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [PNG mentése DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – Code 16K vonalkód képarányainak testreszabása az Aspose.BarCode for .NET segítségével](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

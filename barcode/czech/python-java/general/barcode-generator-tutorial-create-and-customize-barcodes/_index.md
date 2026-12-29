@@ -35,10 +35,6 @@ title: 'Návod na generátor čárových kódů: vytvořte a přizpůsobte čár
 url: /cs/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na generátor čárových kódů: vytvoření a přizpůsobení čárových kódů
 
 Pokud potřebujete **návod na generátor čárových kódů**, tento průvodce vás provede kompletním procesem vytvoření čárového kódu z textu, úpravou jeho vzhledu a exportem jako obrázku. Ať už budujete systém štítků pro dopravu nebo nástroj pro inventuru produktů, uvidíte, jak v několika řádcích kódu přizpůsobit rozměry čárového kódu, barvy a formát souboru.
@@ -187,8 +183,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [Naučte se generovat a umisťovat text čárového kódu v Javě s Aspose.BarCode – Přizpůsobení textu a stylu](/barcode/english/java/text-and-styling/)
 - [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

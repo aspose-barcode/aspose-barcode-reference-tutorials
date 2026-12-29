@@ -35,10 +35,6 @@ title: c# vonalkódolvasó útmutató – Macro PDF417 vonalkódok lépésről l
 url: /hu/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# vonalkód olvasó oktató – Macro PDF417 vonalkódok lépésről lépésre olvasása
 
 Ha **c# vonalkód olvasó oktató** van szükséged, amely valóban dekódolja a Macro PDF417 szimbólumokat, jó helyen vagy. Ez az útmutató végigvezet a `BarCodeReader` példány létrehozásán, minden Macro PDF417 mező kinyerésén, és a valós világban felmerülő szkennelési projektek során található edge case-ek kezelésén.
@@ -191,8 +187,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkód olvasó példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban Macro‑PDF417 beállításokkal](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

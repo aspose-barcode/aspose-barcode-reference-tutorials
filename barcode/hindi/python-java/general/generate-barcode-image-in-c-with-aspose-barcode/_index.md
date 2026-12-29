@@ -50,10 +50,6 @@ title: Aspose.BarCode के साथ C# में बारकोड छवि
 url: /hi/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode के साथ बारकोड इमेज जेनरेट करें
 
 यदि आपको प्रोग्रामेटिक रूप से **बारकोड इमेज जेनरेट** करनी है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। चाहे आप रिटेल इन्वेंटरी सिस्टम बना रहे हों या लॉजिस्टिक्स ट्रैकिंग पोर्टल, आप डेटाबार ओम्निडायरेक्शनल बारकोड बनाने, उसके आयाम समायोजित करने, और परिणाम को PNG फ़ाइल के रूप में सहेजने की पूरी वर्कफ़्लो देखेंगे।
@@ -220,8 +216,3 @@ namespace BarcodeDemo
 - [बारकोड इमेज जेनरेट करें – GS1 कूपन UPC-A डेटाबार](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Aspose.BarCode for .NET के साथ कस्टम एस्पेक्ट रेशियो वाला Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode के साथ कोड 39 कॉन्फ़िगरेशन – बारकोड कैसे जेनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

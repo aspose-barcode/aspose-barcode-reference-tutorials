@@ -51,10 +51,6 @@ title: Python'da Aspose lisansını nasıl ayarlarsınız – io örneğiyle lis
 url: /tr/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Aspose lisansını nasıl ayarlarsınız – io ile lisans yükleme örneği
 
 Aspose.BarCode kütüphanesi için **Aspose lisansını nasıl ayarlayacağınızı** öğrenmek istiyorsanız, bu öğretici hazır‑çalıştır çözümünü sunar. Lisans dosyası gömülü, indirilmiş veya bir akış (stream) olarak sağlandığında **lisansı io ile yükleme** yöntemini göreceksiniz.
@@ -208,14 +204,8 @@ Bu desenleri, Python .NET destekleyen herhangi bir Aspose ürününde uygulaya
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Wie man einen Post‑Barcode in C# mit Aspose erstellt
 url: /de/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Post‑Barcode in C# mit Aspose erstellt
 
 Wenn Sie **einen Post‑Barcode** für einen Versand‑Workflow benötigen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie ein Barcode‑Generator‑Objekt in C# konfigurieren, die Abmessungen anpassen und ein PNG‑Bild erzeugen, das den Post‑Standards entspricht.
@@ -155,14 +151,8 @@ Bereit, mehr zu entdecken? Versuchen Sie, QR‑Codes zum selben Dokument hinzuzu
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: كيفية إنشاء الباركود في C# باستخدام Aspose.Ba
 url: /ar/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود في C# باستخدام Aspose.BarCode وإضافة البيانات الوصفية
 
 إذا كنت بحاجة إلى **إنشاء باركود في C#** لنظام لوجستي أو مخزون، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للإنتاج. ستتعرف على كيفية إنشاء باركود Macro PDF417، وإرفاق بيانات وصفية غنية، وتعيين طابع زمني دقيق—كل ذلك باستخدام مكتبة Aspose.BarCode.
@@ -268,8 +264,3 @@ byte[] barcodeBytes = System.IO.File.ReadAllBytes("ExtPDF417Meta.png");
 - [كيفية إنشاء باركود في C# – دليل Aspose.BarCode الكامل](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [كيفية إنشاء باركود PDF417 – دليل برمجة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [كيفية حفظ باركود في C# – إنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: QR vonalkód létrehozása az Aspose.BarCode segítségével Pythonban �
 url: /hu/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR vonalkód létrehozása az Aspose.BarCode segítségével Pythonban – lépésről‑lépésre útmutató
 
 Ha **QR vonalkódot** kell létrehoznod Pythonban, ez a tutorial végigvezeti a teljes folyamaton az Aspose.BarCode könyvtár használatával. Akár termékazonosítókat, többnyelvű szöveget vagy egyedi adatot kódolsz, megmutatjuk, hogyan építs fel egy kiterjesztett kódszöveget, állítsd be a vizuális paramétereket, és mentsd el a végleges képet egyetlen, futtatható szkriptben.
@@ -262,8 +258,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

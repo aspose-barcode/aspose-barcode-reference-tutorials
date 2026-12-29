@@ -51,10 +51,6 @@ url: /ar/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين صفوف وأعمدة Codablock F في Aspose.BarCode لـ .NET
 
 في هذا الدرس خطوة بخطوة ستقوم **create barcode image c#** عن طريق تكوين صفوف وأعمدة Codablock F باستخدام Aspose.BarCode لـ .NET. Codablock F هو رمز شريطي ثنائي الأبعاد عالي الكثافة يُستخدم على نطاق واسع لتطبيقات **generate shipping label barcode** مثل تتبع الطرود، جرد المستودعات، ووثائق الشحن. سنستعرض كل مثال، نشرح لماذا كل إعداد مهم، ونظهر لك كيفية مطابقة حجم الرمز الشريطي مع مواصفات الملصق الخاص بك.
@@ -190,14 +186,8 @@ A: الوثائق الرسمية توفر عينات إضافية وسيناري
 **تم الاختبار باستخدام:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تخصيص الرمز الشريطي - نسبة أبعاد Codablock F مع Aspose.BarCode لـ .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [إنشاء صورة رمز شريطي DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [دروس وأمثلة شاملة لـ Aspose.BarCode لـ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

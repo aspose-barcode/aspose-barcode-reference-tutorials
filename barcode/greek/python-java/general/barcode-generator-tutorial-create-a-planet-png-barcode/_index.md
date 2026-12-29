@@ -37,10 +37,6 @@ title: Οδηγός δημιουργίας barcode – δημιουργήστε 
 url: /el/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial δημιουργίας κωδικογράφηματος – δημιουργήστε ένα Planet PNG κωδικογράφημα
 
 Αν ψάχνετε για ένα **tutorial δημιουργίας κωδικογράφηματος**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα κωδικογράφημα Planet (POSTNET), να αλλάξετε το μέγεθος του κωδικογράφηματος και να το αποθηκεύσετε ως εικόνα PNG χρησιμοποιώντας Python. Είτε χρειάζεστε κωδικογραφήματα για ετικέτες αποστολής είτε για παρακολούθηση αποθεμάτων, θα έχετε ένα πλήρες, εκτελέσιμο παράδειγμα σε λίγα μόνο βήματα.
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 - [Πώς να δημιουργήσετε Planet barcode PNG με Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Πλήρες tutorial δημιουργίας κωδικογράφηματος για τη δημιουργία ενός Planet barcode σε Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Πώς να αποθηκεύσετε PNG από παράδειγμα γεννήτριας κωδικογράφηματος σε Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

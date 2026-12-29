@@ -55,10 +55,6 @@ title: Cara menyimpan gambar barcode di C# menggunakan API BarcodeGenerator
 url: /id/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan gambar barcode di C# menggunakan API BarcodeGenerator
 
 Jika Anda perlu **cara menyimpan barcode** file dari aplikasi .NET, panduan ini menunjukkan langkah‑langkah tepat. Anda akan melihat contoh **contoh generator barcode** lengkap yang membuat barcode DataBar Stacked Omnidirectional, menyesuaikan rasio aspeknya, dan menyimpan dua file PNG.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara membuat gambar barcode dan menyesuaikan rasio aspeknya di C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Cara menggunakan generator barcode C# untuk membuat barcode DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

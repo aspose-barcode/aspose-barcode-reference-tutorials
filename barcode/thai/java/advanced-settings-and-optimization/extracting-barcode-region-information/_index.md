@@ -51,10 +51,6 @@ url: /th/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านบาร์โค้ด Java และสกัดพื้นที่จากภาพ
 
 ในแอปพลิเคชัน Java สมัยใหม่, **การอ่านบาร์โค้ดจากภาพ** เป็นความต้องการที่พบบ่อย—ไม่ว่าคุณจะสร้างระบบสินค้าคงคลัง, ตัวตรวจสอบตั๋ว, หรือโซลูชันที่เน้นมือถือ Aspose.BarCode for Java ทำให้ภารกิจนี้ง่ายดาย, ให้คุณสกัดข้อมูลพื้นที่ของบาร์โค้ดได้อย่างแม่นยำด้วยเพียงไม่กี่บรรทัดของโค้ด ในบทแนะนำนี้เราจะเดินผ่าน **ตัวอย่าง java barcode reader** อย่างครบถ้วน, แสดงวิธี **recognize barcode in image**, และอธิบายว่าการสกัดพื้นที่ของบาร์โค้ดมีความสำคัญต่อการประมวลผลต่อไปอย่างไร
@@ -177,10 +173,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

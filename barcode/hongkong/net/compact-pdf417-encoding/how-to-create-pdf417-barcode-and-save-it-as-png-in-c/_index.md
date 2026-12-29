@@ -49,10 +49,6 @@ title: 如何在 C# 中建立 PDF417 條碼並將其儲存為 PNG
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 PDF417 條碼並儲存為 PNG
 
 如果您需要在 .NET 應用程式中 **建立 PDF417 條碼**，本指南將會精確說明操作步驟。您將取得一段可直接使用的 C# 程式碼片段，能產生高品質的 **條碼 PNG** 檔案，並且了解所有影響輸出的設定。
@@ -254,8 +250,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [如何在 C# 中建立 pdf417 條碼 – 步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 中產生 micro pdf417 條碼 – 步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 中使用緊湊模式建立 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

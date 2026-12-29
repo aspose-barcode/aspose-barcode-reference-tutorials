@@ -62,10 +62,6 @@ title: C# में बारकोड इमेज कैसे बनाएं
 url: /hi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेज बनाना और उसका एस्पेक्ट रेशियो समायोजित करना
 
 यदि आपको प्रोग्रामेटिक रूप से **बारकोड इमेज** बनानी है, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। आप बिल्कुल देखेंगे **एस्पेक्ट रेशियो कैसे समायोजित करें** DataBar stacked omni‑directional बारकोड के लिए, जो अक्सर रिटेल और लॉजिस्टिक्स अनुप्रयोगों में आवश्यक होता है।
@@ -207,8 +203,3 @@ foreach (var gtin in gtins)
 - [C# में Aspose.Barcode के साथ डेटाबार स्टैक्ड बारकोड बनाना](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [C# में Aspose.Barcode के साथ बारकोड इमेज बनाना](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [बारकोड आकार समायोजित करना – Codablock F एस्पेक्ट रेशियो Aspose.BarCode for .NET के साथ](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

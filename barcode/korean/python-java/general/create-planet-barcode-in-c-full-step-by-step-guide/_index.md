@@ -52,10 +52,6 @@ title: C#로 플래닛 바코드 만들기 – 전체 단계별 가이드
 url: /ko/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Planet 바코드 만들기 – 전체 단계별 가이드
 
 Planet 바코드 이미지를 **생성**해야 하는데 어떤 속성을 조정해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 기본 채워진 막대가 사양에 맞지 않거나, 막대 너비가 프린터 DPI와 일치해야 할 때 많은 개발자가 막히곤 합니다.  
@@ -264,7 +260,6 @@ C#에서 **Planet 바코드** 이미지를 만들기 위해 알아야 할 모든
 
 문제가 발생하면 아래 댓글을 남기거나 공식 Aspose.BarCode 문서를 참고해 고급 기능을 깊이 파고들어 보세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 설명합니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -272,8 +267,3 @@ C#에서 **Planet 바코드** 이미지를 만들기 위해 알아야 할 모든
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

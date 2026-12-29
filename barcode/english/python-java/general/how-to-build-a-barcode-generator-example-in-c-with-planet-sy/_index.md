@@ -32,10 +32,6 @@ title: How to build a barcode generator example in C# with Planet symbology
 url: /python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator example in C# – generate Planet barcode and create barcode image
 
 If you need a **barcode generator example** in C#, this guide shows you exactly how to generate a Planet barcode and create a barcode image c# in just a few lines of code. You’ll see a complete, ready‑to‑run solution that you can drop into any .NET project.
@@ -204,17 +200,10 @@ This **barcode generator example** demonstrates how to **generate Planet barcode
 
 Next, you might explore other symbologies such as QR, Code128, or DataMatrix—each follows the same pattern of creating a `BarcodeGenerator`, configuring parameters, and calling `Save`. The same principles apply, making it easy to expand your barcode generation capabilities across a wide range of business scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

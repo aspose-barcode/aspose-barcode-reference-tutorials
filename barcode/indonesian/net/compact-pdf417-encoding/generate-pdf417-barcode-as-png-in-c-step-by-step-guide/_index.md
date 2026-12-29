@@ -35,10 +35,6 @@ title: Menghasilkan barcode PDF417 sebagai PNG di C# – panduan langkah demi la
 url: /id/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan kode batang PDF417 sebagai PNG di C# – panduan langkah demi langkah
 
 Jika Anda perlu **generate PDF417 barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara membuat kode batang dan menyimpannya sebagai gambar PNG. Anda akan belajar cara mengonfigurasi tata letak kode batang, mengatur jumlah kolom dan baris, serta menghasilkan file yang dapat digunakan dalam inventaris, tiket, atau skenario pemindaian seluler.
@@ -176,7 +172,6 @@ Dari sini Anda dapat menjelajahi pengaturan tambahan seperti tingkat koreksi kes
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -184,8 +179,3 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

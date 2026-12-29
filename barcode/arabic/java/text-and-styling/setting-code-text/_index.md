@@ -51,10 +51,6 @@ url: /ar/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Code128 في Java – تعيين نص الكود باستخدام Aspose.BarCode
 
 في هذا البرنامج التعليمي، ستتعلم كيفية **إنشاء باركود Code128 Java** باستخدام مكتبة Aspose.BarCode Java. سواءً كنت تبني نظام جرد، أو حل تتبع مستندات، أو أي تطبيق يحتاج إلى باركود، سنرشدك خلال كل خطوة — من إنشاء باركود **Code128** إلى تخصيص نص الكود وضبط عرض الشريط بدقة. في النهاية، ستحصل على صورة جاهزة يمكنك تضمينها في أي مكان تحتاجه.
@@ -155,18 +151,11 @@ generator.save(dataDir + "setCodeText.jpg");
 **تم الاختبار مع:** Aspose.BarCode 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء باركود مصفوفة البيانات وتعيين موقع نص الكود في Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [كيفية تعيين لون نص الباركود في Java باستخدام Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [إنشاء باركود Java – تعيين دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

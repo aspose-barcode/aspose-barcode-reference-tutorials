@@ -10,10 +10,6 @@ url: /tr/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET Kullanarak Patch Code Barkodları Oluşturma
 
 Bu öğreticide **aspose barcode .net ile Patch Code barkodlarını nasıl oluşturacağınızı** öğreneceksiniz. Patch Code'lar, büyük arşivlerde belgeleri düzenlemeye ve geri getirmeye yardımcı olan iki boyutlu sembollerdir. Bu rehberin sonunda, birkaç satır kodla herhangi bir .NET uygulamasına Patch Code barkodları ekleyebileceksiniz.
@@ -139,10 +135,3 @@ Bu öğreticide, **aspose barcode .net** kullanarak Patch Code barkodlarını na
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

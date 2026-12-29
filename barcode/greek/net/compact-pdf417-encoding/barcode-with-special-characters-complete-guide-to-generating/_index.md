@@ -65,10 +65,6 @@ title: Γραμμικός κώδικας με ειδικούς χαρακτήρ�
 url: /el/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode με ειδικούς χαρακτήρες – Πλήρης οδηγός για τη δημιουργία PDF417 με Aspose
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε ένα **barcode με ειδικούς χαρακτήρες** που περιλαμβάνει τόνους, σύμβολα ή ακόμη και σύμβολα πνευματικών δικαιωμάτων; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα δεδομένα τους περιέχουν χαρακτήρες όπως “Å”, “é” ή “©”, και τα τυπικά παραδείγματα σπάνια δείχνουν πώς να τους διαχειριστείτε. Σε αυτόν τον οδηγό θα περάσουμε από ένα συγκεκριμένο παράδειγμα που όχι μόνο λύνει αυτό το πρόβλημα αλλά επίσης δείχνει **πώς να δημιουργήσετε PDF417** barcodes χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode.
@@ -246,8 +242,3 @@ namespace BarcodeSpecialCharsDemo
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Αναγνώριση PDF417 Barcode με Κινέζους χαρακτήρες σε Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Αναγνώριση PDF417 Barcode με Τουρκικούς χαρακτήρες σε Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

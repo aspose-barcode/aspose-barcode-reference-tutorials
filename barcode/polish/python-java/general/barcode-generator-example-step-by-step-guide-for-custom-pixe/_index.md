@@ -79,10 +79,6 @@ title: przykład generatora kodów kreskowych – przewodnik krok po kroku dla n
 url: /pl/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład generatora kodów kreskowych – przewodnik krok po kroku dla niestandardowych rozmiarów pikseli
 
 Jeśli potrzebujesz **przykładu generatora kodów kreskowych**, który pozwala kontrolować każdy piksel, ten przewodnik pokazuje dokładnie, jak to zrobić. Nauczysz się ustawiać szerokość modułu, definiować stałą wysokość pasków oraz generować zarówno kody kreskowe Planet, jak i RM4SCC o przewidywalnych wymiarach.
@@ -281,8 +277,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

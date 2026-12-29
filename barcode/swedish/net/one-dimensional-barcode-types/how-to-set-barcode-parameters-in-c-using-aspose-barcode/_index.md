@@ -32,10 +32,6 @@ title: Hur man ställer in streckkodparametrar i C# med Aspose.BarCode
 url: /sv/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in streckkodparametrar i C# med Aspose.BarCode
 
 Om du behöver **hur man ställer in streckkod**‑alternativ i ett C#‑projekt, visar den här guiden hela processen. Du får lära dig hur du skapar en streckkod, konfigurerar X‑dimensionen, väljer kolumnantal och sparar resultatet som en PNG‑fil – allt med ett enda körbart exempel.
@@ -191,17 +187,10 @@ Du vet nu **hur man ställer in streckkod**‑dimensioner, kolumnantal och utdat
 
 Känn dig fri att experimentera med olika X‑dimensioner, kolumnantal och datapayloads. Streckkodsgenerering är ett kraftfullt verktyg – när du väl behärskar det grundläggande **hur man ställer in streckkod**‑flödet blir det enkelt att anpassa det efter alla affärskrav. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

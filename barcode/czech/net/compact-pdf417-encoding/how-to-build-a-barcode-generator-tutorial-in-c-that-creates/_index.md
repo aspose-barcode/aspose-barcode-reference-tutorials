@@ -70,10 +70,6 @@ title: Jak vytvořit tutoriál generátoru čárových kódů v C#, který vytv�
 url: /cs/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit tutoriál generátoru čárových kódů v C#, který vytváří kompaktní PDF417 čárové kódy
 
 Pokud hledáte **barcode generator tutorial**, který vás provede každým řádkem kódu, jste na správném místě. Tento průvodce vám ukáže, jak **generate PDF417 barcode** obrázky, **create compact barcode** soubory, a představí nejlepší postupy pro scénáře **c# generate pdf417**.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit čárový kód v C# – Generovat PDF417 čárové kódy](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Jak generovat PDF417 čárový kód v C# s vlastními rozměry](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Generovat PDF417 čárový kód s kompaktním nastavením v C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

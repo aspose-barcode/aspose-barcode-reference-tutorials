@@ -56,10 +56,6 @@ title: Jak uložit obrázky čárových kódů v C# pomocí API BarcodeGenerator
 url: /cs/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit obrázky čárových kódů v C# pomocí API BarcodeGenerator
 
 Pokud potřebujete **how to save barcode** soubory z .NET aplikace, tento průvodce ukazuje přesné kroky. Uvidíte kompletní **barcode generator example**, který vytváří DataBar Stacked Omnidirectional čárový kód, upravuje jeho poměr stran a uloží dva PNG soubory.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Jak použít generátor čárových kódů v C# k vytvoření DataBar čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

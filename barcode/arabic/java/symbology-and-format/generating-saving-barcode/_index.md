@@ -13,10 +13,6 @@ url: /ar/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java إنشاء صورة الباركود
 
 ## مقدمة
@@ -148,10 +144,3 @@ con.close();
 **آخر تحديث:** 2026-05-04  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Hur man ställer in Aspose-licens i Python för streckkod
 url: /sv/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in Aspose‑licens i Python för streckkod
 
 Om du undrar **hur man ställer in Aspose‑licens** i ett Python‑projekt, så har du kommit till rätt ställe. Denna handledning visar dig exakt vilka steg som krävs för att ladda en Aspose.BarCode‑licens från en fil eller en ström så att biblioteket fungerar utan utvärderingsrestriktioner. När du är klar med guiden kan du generera streckkoder med självförtroende, oavsett om du kör koden lokalt eller i en webbtjänst.
@@ -227,8 +223,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

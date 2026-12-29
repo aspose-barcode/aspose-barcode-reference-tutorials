@@ -16,10 +16,6 @@ url: /el/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση Barcode Java – Λήψη και Αναγνώριση Barcodes
 
 ## Εισαγωγή
@@ -149,10 +145,3 @@ A: Μπορείτε να αποκτήσετε μια προσωρινή άδει
 **Τελευταία Ενημέρωση:** 2026-04-29  
 **Δοκιμή Με:** Aspose.BarCode for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

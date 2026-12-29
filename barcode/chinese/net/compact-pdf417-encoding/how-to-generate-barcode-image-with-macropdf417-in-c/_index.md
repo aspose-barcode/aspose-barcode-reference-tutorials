@@ -53,10 +53,6 @@ title: 如何在 C# 中使用 MacroPdf417 生成条形码图像
 url: /zh/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 MacroPdf417 生成条形码图像
 
 如果您需要在 .NET 应用程序中**生成条形码图像**，本指南将向您展示如何使用**Aspose.BarCode for .NET**实现。我们将一步步演示创建**MacroPdf417 条形码**、配置其元数据，并将结果保存为 PNG 文件。
@@ -181,8 +177,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 1. **目视检查** – 条形码应显示一系列堆叠的列，并在其周围有安静区（白色边距）。  
 2. **解码测试** – 使用条形码扫描应用或 Aspose.BarCode 的 `BarCodeReader` 类读取图像，确认所有元数据字段均已正确嵌入。  
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在此基础上进一步掌握 API 功能并探索在项目中实现的替代方案。每个资源都包含完整的可运行代码示例和逐步说明。
@@ -190,8 +184,3 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 - [使用 Aspose.BarCode 在 C# 中生成 PDF417 条形码图像 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [使用 Aspose.BarCode for .NET 生成带自定义文本的条形码](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [使用 C# 和 Aspose.BarCode 从图像读取条形码 – 步骤指南](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

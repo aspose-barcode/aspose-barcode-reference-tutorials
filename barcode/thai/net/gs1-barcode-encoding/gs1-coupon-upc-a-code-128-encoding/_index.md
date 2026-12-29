@@ -68,10 +68,6 @@ url: /th/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 Coupon UPC‑A Code 128 การเข้ารหัส
 
 ## บทนำ
@@ -227,11 +223,3 @@ A: ตั้งค่า `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText
 - [สร้างบาร์โค้ด Aztec พร้อมการเข้ารหัสข้อความโดยใช้ Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอนโดยขั้นตอน](/barcode/net/datamatrix-barcode-configuration/)
 - [สร้างบาร์โค้ด One-Dimensional Databar 2D ด้วย Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

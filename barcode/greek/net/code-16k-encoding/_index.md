@@ -36,10 +36,6 @@ url: /el/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε το Barcode – Κωδικοποίηση Code 16K με .NET
 
 ## Εισαγωγή
@@ -112,14 +108,8 @@ A: Χρησιμοποιήστε τη μέθοδο `Validate` του Aspose.BarCo
 **Δοκιμή Με:** Aspose.BarCode 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [tutorial δημιουργού barcode c# – Προσαρμογή Λόγων Διαστάσεων Barcode Code 16K με Aspose.BarCode για .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε ήσυχη ζώνη barcode για Code 16K χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Πλήρη Tutorials και Παραδείγματα του Aspose.BarCode για .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

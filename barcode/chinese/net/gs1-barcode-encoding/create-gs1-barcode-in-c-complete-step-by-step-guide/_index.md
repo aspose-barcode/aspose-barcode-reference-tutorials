@@ -49,10 +49,6 @@ title: 在 C# 中创建 GS1 条码 – 完整的逐步指南
 url: /zh/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建 GS1 条形码 – 完整分步指南
 
 有没有想过如何在 C# 中**创建 GS1 条形码**而不抓狂？你并不是唯一的疑惑者。无论是构建仓库扫描系统，还是需要在移动应用中嵌入产品数据，掌握 GS1 条形码的生成都是每个 .NET 开发者的实用技能。
@@ -252,8 +248,3 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 - [使用 C# 创建条形码图像 – 配置 Codablock F 行与列](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [使用 DotCode 条形码图像 – 行与列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

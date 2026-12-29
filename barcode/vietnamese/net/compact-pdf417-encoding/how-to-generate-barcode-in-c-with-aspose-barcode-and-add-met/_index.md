@@ -78,10 +78,6 @@ title: Cách tạo mã vạch trong C# bằng Aspose.BarCode và thêm siêu d�
 url: /vi/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch trong C# với Aspose.BarCode và thêm siêu dữ liệu
 
 Nếu bạn cần **generate barcode in C#** cho hệ thống logistics hoặc quản lý tồn kho, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng cho môi trường sản xuất. Bạn sẽ thấy cách tạo một mã Macro PDF417, đính kèm siêu dữ liệu phong phú, và đặt một dấu thời gian chính xác — tất cả đều sử dụng thư viện Aspose.BarCode.
@@ -266,8 +262,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

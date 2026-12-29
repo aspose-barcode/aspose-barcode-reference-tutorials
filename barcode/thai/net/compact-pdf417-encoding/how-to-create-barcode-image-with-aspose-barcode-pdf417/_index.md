@@ -50,10 +50,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย 
 url: /th/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วย Aspose Barcode PDF417
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** ในแอปพลิเคชัน .NET, Aspose.BarCode ทำให้การทำงานนี้ง่ายดาย คู่มือนี้จะพาคุณผ่าน **บทเรียนการสร้างบาร์โค้ด** อย่างครบถ้วน ซึ่งสร้างบาร์โค้ด Macro PDF417, บันทึกเป็น PNG, และให้คุณปรับแต่งเมตาดาต้าที่เกี่ยวข้องทั้งหมด
@@ -230,8 +226,3 @@ namespace BarcodeDemo
 - [Create PDF417 barcode in C# using Aspose.BarCode – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /zh/java/multilingual-support/recognizing-pdf417-chinese-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中识别包含中文字符的 PDF417 条码
 
 ## 介绍
@@ -135,10 +131,3 @@ A: Aspose.BarCode 已针对速度进行优化，但对于非常大的图像，�
 **最后更新:** 2026-04-29  
 **测试环境:** Aspose.BarCode for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan olvassuk a PDF417-et C#-ban – teljes vonalkódolvasó útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a PDF417-et C#‑ban – teljes vonalkódolvasó útmutató
 
 Ha **hogyan olvassuk a PDF417-et** egy .NET alkalmazásban, ez az útmutató egy azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan olvassunk be egy vonalkód PNG‑t, hogyan dolgozzunk fel több vonalkódot egy képen, és hogyan nyerjük ki a kiterjesztett PDF417 mezőket, amelyeket sok szkenner elrejt.
@@ -196,8 +192,6 @@ public class Pdf417Metadata
 
 A modell feltöltése:
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -205,8 +199,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

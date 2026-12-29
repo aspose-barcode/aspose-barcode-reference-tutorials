@@ -34,10 +34,6 @@ title: Posta barkod görüntüsü oluştur ve gezegen barkodu üret
 url: /tr/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posta barkod görüntüsü oluşturma ve gezegen barkodu üretme
 
 Aspose.BarCode kütüphanesini kullanarak C#'ta posta barkod görüntüsü oluşturun. Posta uygulamaları için gezegen barkodu veya RM4SCC barkodları oluşturmanız gerekiyorsa, bu öğretici eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar.
@@ -167,8 +163,6 @@ Herhangi bir görüntü bozuk görünüyorsa, aşağıdakileri kontrol edin:
 
 Aşağıdaki kodu yeni bir C# konsol projesine kopyalayın. .NET 6.0 ile derlenir ve dört barkod görüntüsünü otomatik olarak üretir.
 
-
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -176,8 +170,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın 
 - [C#'ta özel yüksekliklerle posta barkod görüntüsü nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [C#'ta RM4SCC barkodu oluşturma ve gezegen barkodu üretme](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [C#'ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

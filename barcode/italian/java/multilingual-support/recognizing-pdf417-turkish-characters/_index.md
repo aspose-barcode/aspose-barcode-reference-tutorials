@@ -15,10 +15,6 @@ url: /it/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere i codici a barre PDF417 con caratteri turchi in Java
 
 ## Introduzione
@@ -121,10 +117,3 @@ Con Aspose.BarCode per Java, **come leggere PDF417** codici a barre che contengo
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

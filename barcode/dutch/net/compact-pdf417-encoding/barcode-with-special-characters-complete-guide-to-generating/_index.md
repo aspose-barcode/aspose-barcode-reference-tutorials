@@ -63,10 +63,6 @@ title: Barcode met speciale tekens – Complete gids voor het genereren van PDF4
 url: /nl/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode met speciale tekens – Complete gids voor het genereren van PDF417 met Aspose
 
 Heb je je ooit afgevraagd hoe je een **barcode met speciale tekens** maakt die accenten, symbolen of zelfs copyright‑tekens bevat? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer hun data tekens bevat zoals “Å”, “é” of “©”, en standaardvoorbeelden laten zelden zien hoe je hiermee omgaat. In deze tutorial lopen we een concreet voorbeeld door dat niet alleen dat probleem oplost, maar ook **hoe je PDF417**‑barcodes genereert met de Aspose.BarCode‑bibliotheek.
@@ -239,17 +235,10 @@ Je hebt nu een solide, end‑to‑end recept voor het maken van een **barcode me
 
 Klaar voor de volgende stap? Probeer het afbeeldingsformaat te wijzigen naar SVG, experimenteer met grotere payloads
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

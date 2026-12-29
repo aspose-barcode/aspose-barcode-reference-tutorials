@@ -55,10 +55,6 @@ title: Hur man sparar streckkodsbilder i C# med BarcodeGenerator‑API
 url: /sv/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkodsbilder i C# med BarcodeGenerator API
 
 Om du behöver **how to save barcode** filer från en .NET-applikation, visar den här guiden de exakta stegen. Du kommer att se ett komplett **barcode generator example** som skapar en DataBar Stacked Omnidirectional streckkod, justerar dess bildförhållande och sparar två PNG-filer.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

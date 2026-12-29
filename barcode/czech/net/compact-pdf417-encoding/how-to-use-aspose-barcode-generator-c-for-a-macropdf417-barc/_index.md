@@ -34,10 +34,6 @@ title: Jak použít Aspose Barcode Generator v C# pro čárový kód MacroPdf417
 url: /cs/net/compact-pdf417-encoding/how-to-use-aspose-barcode-generator-c-for-a-macropdf417-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose Barcode Generator C# pro čárový kód MacroPdf417
 
 Pokud potřebujete v C# vytvořit čárový kód MacroPdf417, **Aspose Barcode Generator C#** poskytuje stručné API, které zpracovává jak obrázek čárového kódu, tak požadovaná makro metadata. Tento tutoriál vám přesně ukáže, jak přidat makro informace a vygenerovat obrázek PDF417 čárového kódu během několika kroků.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit makro PDF417 čárový kód v C# pomocí Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Jak vygenerovat PDF417 čárový kód v C# s Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
 - [Aspose barcode příklad: generovat Macro PDF417 v C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

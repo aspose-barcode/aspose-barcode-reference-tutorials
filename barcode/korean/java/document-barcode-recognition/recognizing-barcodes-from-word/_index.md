@@ -15,10 +15,6 @@ url: /ko/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서에서 바코드 인식 방법 – Java 가이드
 
 ## 소개
@@ -151,10 +147,3 @@ A: 종합 문서는 [here](https://reference.aspose.com/barcode/java/)에서 확
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

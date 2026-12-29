@@ -64,10 +64,6 @@ title: Wie man ein Barcode‑Bild erstellt und das Seitenverhältnis in C# anpas
 url: /de/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Barcode‑Bild erstellt und das Seitenverhältnis in C# anpasst
 
 Wenn Sie programmgesteuert **ein Barcode‑Bild erstellen** müssen, zeigt Ihnen dieser Leitfaden eine komplette, sofort ausführbare Lösung. Sie sehen genau **wie man das Seitenverhältnis** für einen DataBar‑Stacked‑Omni‑Directional‑Barcode anpasst, eine Anforderung, die häufig in Einzelhandels‑ und Logistikanwendungen vorkommt.
@@ -202,17 +198,10 @@ Sie wissen jetzt, wie man **ein Barcode‑Bild** in C# mit Aspose.BarCode erstel
 
 Passen Sie das Beispiel gern an, teilen Sie Ihre Ergebnisse oder stellen Sie Nachfragen in den Kommentaren. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

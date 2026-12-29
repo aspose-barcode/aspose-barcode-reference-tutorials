@@ -48,10 +48,6 @@ title: BarCodeGenerator を使用して C# でバーコード画像を作成す�
 url: /ja/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と BarCodeGenerator を使用してバーコード画像を作成する
 
 .NET アプリケーションで **バーコード画像を作成** する必要がある場合、このガイドでは `BarCodeGenerator` クラスを使って正確に行う方法を示します。小売 POS システムや在庫管理ツールを構築しているかどうかに関わらず、DataBar シンボルの生成、バーコード画像サイズの制御、そして一度の実行で複数のバーコードを生成する方法を学べます。
@@ -214,8 +210,6 @@ foreach (var file in files)
 
 以下は、初期化から検証までのすべてのステップを組み込んだ完全なプログラムです。コードを新しいコンソールプロジェクトにコピーして実行してください。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -223,8 +217,3 @@ foreach (var file in files)
 - [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーンの作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

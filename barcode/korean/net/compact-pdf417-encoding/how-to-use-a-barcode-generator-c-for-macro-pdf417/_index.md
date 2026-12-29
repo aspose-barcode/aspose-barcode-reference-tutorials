@@ -34,10 +34,6 @@ title: Macro PDF417용 C# 바코드 생성기 사용 방법
 url: /ko/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Macro PDF417용 C# 바코드 생성기 사용 방법
 
 파일‑레벨 메타데이터를 포함한 Macro PDF417 심볼을 생성할 수 있는 **barcode generator C#**가 필요하다면, 이 가이드는 완전한 실행 가능한 솔루션을 제공합니다. 바코드 외관을 구성하고, 파일 ID와 세그먼트 수와 같은 매크로 정보를 삽입한 뒤, 최종적으로 PNG 이미지로 저장하는 과정을 확인할 수 있습니다.
@@ -211,17 +207,10 @@ namespace MacroPdf417Demo
 
 * **Cache the generator** –
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다. 이를 통해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

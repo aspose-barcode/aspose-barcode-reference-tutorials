@@ -56,10 +56,6 @@ title: 'Használja az ExtCodeTextBuilder-t az Aspose-ban: QR‑kódok generálá
 url: /hu/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # use extcodetextbuilder aspose – QR kódok építése vegyes ECI szöveggel
 
 Gondolkodtál már azon, hogyan **use extcodetextbuilder aspose**-t használva egyszerre ágyazhatunk be egyszerű angol és cirill karaktereket egyetlen QR kódban? Nem vagy egyedül. Sok fejlesztő akad el, amikor ASCII‑t és nem‑ASCII adatot kell keverni, különösen, ha a célolvasó megfelelő ECI (Extended Channel Interpretation) jelzőket vár.  
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Generálj vonalkódot Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Készíts vonalkódot aspose .net - DataMatrix kódszöveg konfigurálása](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aztec kódszöveg kódolása Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

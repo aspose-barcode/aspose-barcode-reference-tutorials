@@ -33,10 +33,6 @@ title: كيفية إنشاء صور باركود كوكب في C# باستخدا
 url: /ar/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صور باركود كوكب في C# باستخدام BarcodeGenerator
 
 إذا كنت بحاجة إلى **إنشاء صور باركود كوكب** في تطبيق .NET، فإن هذا الدرس يوضح لك الخطوات الدقيقة. ستتعلم كيفية إنشاء كل من باركود كوكب مملوء وفارغ، وضبط عرض الخط، وتصدير النتائج كملفات PNG—كل ذلك باستخدام مكتبة Aspose.BarCode for .NET.
@@ -210,8 +206,3 @@ class PlanetBarcodeDemo
 - [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [مولد باركود C# – إنشاء باركود كوكب ومثال RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [إنشاء باركود بريد في C# – دليل كامل مع باركود كوكب](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

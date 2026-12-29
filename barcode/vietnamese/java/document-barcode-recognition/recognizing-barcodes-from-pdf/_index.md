@@ -14,10 +14,6 @@ url: /vi/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # đọc mã vạch từ PDF Java
 
 ## Giới thiệu
@@ -157,10 +153,3 @@ Chúc mừng! Bạn đã học cách **đọc mã vạch từ PDF trong Java** b
 **Cập nhật lần cuối:** 2026-04-08  
 **Kiểm tra với:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

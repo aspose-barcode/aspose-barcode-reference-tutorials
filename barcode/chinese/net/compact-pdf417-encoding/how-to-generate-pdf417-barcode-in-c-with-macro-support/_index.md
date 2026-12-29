@@ -50,10 +50,6 @@ title: 如何在 C# 中生成支持宏的 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成带宏支持的 PDF417 条码
 
 如果您需要在 C# 中生成 PDF417 条码，本指南提供了一个完整、可直接运行的解决方案。无论您是在构建物流标签系统还是对大块数据进行编码，您都将看到如何配置 PDF417 条码设置、创建宏 PDF417 条码，并将结果保存为 PNG 图像。
@@ -207,8 +203,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

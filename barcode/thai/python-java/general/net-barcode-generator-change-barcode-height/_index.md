@@ -57,10 +57,6 @@ title: .net barcode generator – เปลี่ยนความสูงข�
 url: /th/python-java/general/net-barcode-generator-change-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .net barcode generator – เปลี่ยนความสูงของบาร์โค้ด
 
 เคยสงสัยไหมว่า **วิธีสร้างภาพบาร์โค้ด** อย่างไรโดยไม่ต้องใช้เครื่องมือของบุคคลที่สามหลายสิบเครื่อง? ในโลก .NET มีวิธีที่ค่อนข้างเรียบง่ายและสำคัญคือ **.net barcode generator**. ด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถสร้างสัญลักษณ์ GS1‑Databar Omni‑Directional ปรับความสูงของบาร์ และบันทึกผลลัพธ์เป็นไฟล์ PNG ได้.
@@ -202,8 +198,3 @@ dotnet run
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้าง dotcode พร้อมข้อความโค้ดขยายโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

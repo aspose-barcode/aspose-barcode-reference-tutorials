@@ -62,10 +62,6 @@ title: C# में कस्टम मोड और विस्तारित
 url: /hi/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम मोड और विस्तारित टेक्स्ट के साथ C# में QR इमेज सहेजें
 
 यदि आपको **QR इमेज सहेजनी** है और साथ ही एन्कोडिंग मोड को नियंत्रित करना है, तो यह गाइड आपको बिल्कुल वही दिखाएगा जो करने की आवश्यकता है। आप सीखेंगे कि QR मोड कैसे सेट करें, बारकोड की उपस्थिति को कैसे अनुकूलित करें, और एक विस्तारित QR कोड कैसे बनाएं जो कई कैरेक्टर सेट्स को मिलाता है—जिसमें UTF‑8 टेक्स्ट भी शामिल है।
@@ -237,8 +233,3 @@ Aspose
 - [बारकोड को इमेज के रूप में सहेजें – पूर्ण C# गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [बारकोड इमेज बनाएं और C# में PNG फॉर्मेट में सहेजें Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Python में Aspose.Barcode के साथ QR कोड इमेज जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ko/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용하여 datamatrix 바코드 만들기
 
 현대 공급망 소프트웨어에서는 **create datamatrix barcode aspose**를 빠르고 안정적으로 생성해야 할 때가 많습니다. 이 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 DataMatrix ECC 000‑140 심볼을 생성하는 과정을 안내합니다. 이 라이브러리는 인코딩, 오류 수정 및 이미지 렌더링을 담당합니다. 가이드를 끝내면 .NET 재고 관리 프로젝트에 바로 삽입할 수 있는 C# 코드 조각을 얻게 됩니다.
@@ -168,11 +164,3 @@ A: 물론입니다. `generator.Parameters.Barcode.Color`와 `generator.Parameter
 - [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET와 함께 ASCII에서 DataMatrix 인코딩 마스터하기](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 읽는 방법](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

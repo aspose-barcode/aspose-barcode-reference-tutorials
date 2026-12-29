@@ -44,10 +44,6 @@ title: Tạo console barcode scanner bằng C# – ví dụ đọc PDF417 barcod
 url: /vi/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo trình quét mã vạch console bằng C# – ví dụ đọc mã vạch PDF417
 
 `BarCodeReader` là lớp cốt lõi của Aspose.BarCode, giải mã mã vạch từ hình ảnh và trả về siêu dữ liệu chi tiết. Nếu bạn cần đọc dữ liệu mã vạch PDF417 từ một hình ảnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng lớp **BarCodeReader** trong C#. Bạn sẽ học một ví dụ **tạo trình quét mã vạch console** đồng thời xử lý macro PDF417 và có thể đọc nhiều mã vạch trong một hình ảnh duy nhất.
@@ -256,11 +252,3 @@ A: Bật các tùy chọn sửa lỗi như `reader.RecognitionOptions.CorrectErr
 - [Cách đọc Pdf417 trong C – Ví dụ đầy đủ trình đọc mã vạch](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Đọc nhiều mã vạch C – Hướng dẫn đầy đủ với Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Giải mã mã vạch từ hình ảnh với ví dụ trình đọc mã vạch C](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

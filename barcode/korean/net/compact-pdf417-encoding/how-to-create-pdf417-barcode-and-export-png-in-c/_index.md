@@ -33,10 +33,6 @@ title: C#에서 PDF417 바코드를 생성하고 PNG로 내보내는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 및 PNG 내보내기 방법
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 가이드는 바코드 이미지를 생성하고, 크기를 조정하며, PNG 파일로 저장하는 방법을 보여줍니다. Aspose.BarCode 라이브러리를 사용한 완전한 실행 가능한 예제를 확인할 수 있으므로 코드를 그대로 자신의 프로젝트에 복사해서 사용할 수 있습니다.
@@ -198,8 +194,3 @@ class Program
 - [Aspose를 사용한 C#에서 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose로 PDF417 바코드 생성 – 완전 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [C#에서 바코드 저장 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

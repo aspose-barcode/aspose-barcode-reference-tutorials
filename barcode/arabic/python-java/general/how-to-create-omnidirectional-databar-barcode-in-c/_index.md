@@ -51,10 +51,6 @@ title: كيفية إنشاء باركود Databar متعدد الاتجاهات 
 url: /ar/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود Databar متعدد الاتجاهات في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود Databar متعدد الاتجاهات** في تطبيق .NET، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعرف على كيفية تهيئة باركود DataBar المتراكم متعدد الاتجاهات، ضبط بُعد X، تغيير نسبة العرض إلى الارتفاع، وإنشاء صور PNG باستخدام Aspose.BarCode.
@@ -181,7 +177,6 @@ foreach (var ratio in ratios)
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -189,8 +184,3 @@ foreach (var ratio in ratios)
 - [كيفية استخدام مولد الباركود C# لإنشاء باركود DataBar متعدد الاتجاهات](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [باركود Databar المتراكم متعدد الاتجاهات في C# – دليل كامل](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [كيفية إنشاء باركود في C# – إنشاء صورة باركود C# باستخدام DataBar الموسع](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

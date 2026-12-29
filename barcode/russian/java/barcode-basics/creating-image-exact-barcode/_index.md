@@ -77,10 +77,6 @@ url: /ru/java/barcode-basics/creating-image-exact-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих-код java: Создать точное изображение штрих-кода
 
 Генерация штрих‑кодов программно является распространённой задачей для систем учёта, приложений точек продаж и любых решений, которым требуется надёжная идентификация продуктов. **В этом руководстве вы узнаете, как быстро и надёжно генерировать штрих‑коды java**, пройдёте полный **пример генератора штрих‑кодов java**, и получите готовый к использованию файл **create barcode image java**.
@@ -213,15 +209,8 @@ A5: Чтобы приобрести лицензию, перейдите на [p
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Настройка размера пользовательского штрих‑кода Java - Точные размеры с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Как создать штрих‑код Aspose Java - Регулировка качества изображения](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

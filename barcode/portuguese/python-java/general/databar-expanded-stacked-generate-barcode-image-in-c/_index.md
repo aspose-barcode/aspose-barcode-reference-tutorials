@@ -62,10 +62,6 @@ title: 'Databar expanded stacked: gerar imagem de código de barras em C#'
 url: /pt/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: gerar imagem de código de barras em C#
 
 Se você precisa gerar uma imagem de código de barras **databar expanded stacked** em C#, este guia mostra exatamente **como gerar códigos de barras** com layouts personalizados de colunas e linhas. Você verá como definir colunas, como definir linhas e como salvar as imagens resultantes sem sair da IDE.
@@ -224,17 +220,10 @@ Para personalizações mais avançadas — como alterar a cor das barras, adicio
 
 Seguindo este guia, você dominou o fluxo de trabalho **databar expanded stacked**, aprendeu **como definir colunas**, **como definir linhas** e produziu duas imagens de código de barras distintas prontas para uso em produção. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

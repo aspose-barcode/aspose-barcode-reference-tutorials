@@ -34,10 +34,6 @@ title: Tạo hình ảnh mã vạch và lưu ở định dạng PNG trong C#
 url: /vi/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch và lưu ở định dạng PNG trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch Macro PDF417 và **lưu hình ảnh ở định dạng PNG** bằng cách sử dụng Aspose.BarCode. Bạn sẽ nhận được một ví dụ đầy đủ, có thể chạy được và một giải thích cho mỗi thiết lập để bạn có thể điều chỉnh mã cho các yêu cầu của mình.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Cách tạo hình ảnh mã vạch PDF417 trong C# với tùy chọn Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Cách đọc mã vạch từ hình ảnh bằng C# với Aspose.BarCode – hướng dẫn từng bước](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

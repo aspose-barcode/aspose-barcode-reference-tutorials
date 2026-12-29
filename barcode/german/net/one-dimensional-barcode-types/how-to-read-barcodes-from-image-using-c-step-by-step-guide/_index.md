@@ -54,10 +54,6 @@ title: Wie man Barcodes aus einem Bild mit C# liest – Schritt‑für‑Schritt
 url: /de/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcodes aus einem Bild mit C# liest – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Barcodes aus einem Bild** in einer .NET‑Anwendung lesen müssen, zeigt Ihnen dieses Handbuch genau, wie es geht. Am Ende des Tutorials haben Sie ein vollständiges, ausführbares Programm, das sowohl die grundlegenden Barcode‑Daten als auch die Macro PDF417‑spezifischen Felder extrahiert.
@@ -266,8 +262,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF417‑Barcodes in C# decodiert und Barcode‑Bild in C# liest](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 - [Wie man Barcode aus Bild in C# mit Aspose.BarCode liest](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
 - [Barcode aus Bild in C# lesen – vollständige Anleitung mit Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

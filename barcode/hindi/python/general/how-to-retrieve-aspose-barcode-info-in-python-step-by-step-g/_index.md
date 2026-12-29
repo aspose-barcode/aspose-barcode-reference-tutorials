@@ -37,10 +37,6 @@ title: Python में Aspose.Barcode जानकारी प्राप्�
 url: /hi/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.Barcode जानकारी प्राप्त करें – पूर्ण गाइड
 
 यदि आपको Python में Aspose.Barcode जानकारी प्राप्त करनी है, तो यह लेख आपको ठीक‑ठीक बताता है कि कैसे करना है। गाइड के अंत तक आप उत्पाद का नाम, असेंबली संस्करण, फ़ाइल संस्करण, प्रमुख और गौण संख्या, तथा रिलीज़ तिथि को कंसोल में प्रिंट होते हुए देखेंगे।
@@ -167,8 +163,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [Python में Aspose.Barcode का उपयोग करके लाइब्रेरी संस्करण कैसे प्रिंट करें](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Python में बारकोड लाइब्रेरी से जानकारी कैसे प्रदर्शित करें](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Python के लिए Aspose.BarCode में लाइसेंस कैसे सेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

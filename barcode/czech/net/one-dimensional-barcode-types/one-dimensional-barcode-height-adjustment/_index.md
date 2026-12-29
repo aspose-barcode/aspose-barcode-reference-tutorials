@@ -9,10 +9,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vlastního výšky čárového kódu – jednorozměrné čárové kódy
 
 Když potřebujete **vytvořit vlastní výšku čárového kódu** v .NET aplikaci, Aspose.BarCode pro .NET vám poskytuje plnou kontrolu nad vizuálním vzhledem jednorozměrných čárových kódů. Ať už vytváříte štítky zásob, pokladní účtenky nebo přepravní štítky, možnost jemně doladit výšku čárového kódu zajišťuje optimální výkon skenování a profesionální vzhled. V tomto krok‑za‑krokem průvodci si projdeme vše, co potřebujete vědět k úpravě výšky jednorozměrného čárového kódu pomocí Aspose.BarCode pro .NET.
@@ -117,10 +113,3 @@ Pokud narazíte na jakékoli potíže nebo máte další otázky, neváhejte se 
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.BarCode 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

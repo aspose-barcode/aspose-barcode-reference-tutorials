@@ -51,10 +51,6 @@ title: Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδ
 url: /el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Barcode
 
 Έχετε αναρωτηθεί **πώς να διαβάσετε το barcode PDF417** σε μια εφαρμογή C# χωρίς να τσακώσετε τα μαλλιά σας; Δεν είστε οι μόνοι. Είτε δημιουργείτε έναν σαρωτή λογιστικής, έναν ελεγκτή εισιτηρίων, είτε απλώς χρειάζεστε να εξάγετε δεδομένα από ένα PDF417‑κωδικοποιημένο αναγνωριστικό, η διαδικασία μπορεί αρχικά να φαίνεται μυστηριώδης.
@@ -260,8 +256,3 @@ Decoding complete. Press any key to exit.
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Генерация штрихкода из текста с использ
 url: /ru/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация штрихкода из текста с помощью Aspose.BarCode – Руководство C#
 
 Генерация штрихкода из текста с помощью Aspose.BarCode удивительно проста. В этом руководстве мы пройдёмся по **созданию штрихкода**, настроим расположение колонок и, наконец, **сохраним изображение штрихкода** в файл PNG. Независимо от того, создаёте ли вы систему билетов, принтер этикеток для склада или просто экспериментируете с QR‑подобными кодами, нижеописанные шаги быстро приведут вас к результату.
@@ -235,8 +231,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

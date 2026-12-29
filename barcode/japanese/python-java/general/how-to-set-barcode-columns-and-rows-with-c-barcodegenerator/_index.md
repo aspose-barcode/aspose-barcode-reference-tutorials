@@ -32,10 +32,6 @@ title: C# BarcodeGeneratorでバーコードの列と行を設定する方法
 url: /ja/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# BarcodeGenerator でバーコードの列と行を設定する方法
 
 C# アプリケーションでバーコードの列を設定する必要がある場合、本チュートリアルでは必要な手順を正確に示します。DataBar Expanded Stacked バーコードの列と行の両方を設定し、結果を PNG 画像として保存する方法が分かります。
@@ -183,8 +179,3 @@ class Program
 - [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked バーコードガイド – C# での生成とサイズ設定](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [C# の Barcode Generator 例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

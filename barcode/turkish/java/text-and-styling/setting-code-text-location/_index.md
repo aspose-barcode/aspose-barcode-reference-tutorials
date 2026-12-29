@@ -16,10 +16,6 @@ url: /tr/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Barcode Kütüphanesi ile Data Matrix Barkod Oluşturma ve Kod Metni Konumunu Ayarlama
 
 ## Giriş
@@ -142,10 +138,3 @@ Artık **java barcode library** kullanarak Java’da bir **Data Matrix barkod** 
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

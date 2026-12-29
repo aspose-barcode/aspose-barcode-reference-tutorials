@@ -32,10 +32,6 @@ title: How to set barcode in C# – complete Aspose.BarCode guide
 url: /net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set barcode in C# – complete Aspose.BarCode guide
 
 If you need to **how to set barcode** in a .NET application, this tutorial shows you the exact steps using Aspose.BarCode. You’ll see how to change macro characters, adjust visual parameters, and **create barcode image C#** files that can be saved directly to disk.
@@ -147,17 +143,10 @@ Next, explore other symbologies (`EncodeTypes.QR`, `EncodeTypes.Code128`) or emb
 
 Happy coding, and feel free to experiment with different macro values, dimensions, and output formats!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

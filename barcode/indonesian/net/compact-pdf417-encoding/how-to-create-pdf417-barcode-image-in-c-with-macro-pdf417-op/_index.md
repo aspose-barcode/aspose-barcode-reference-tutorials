@@ -64,10 +64,6 @@ title: Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417
 url: /id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417
 
 Jika Anda perlu **membuat gambar barcode PDF417** di C#, panduan ini menunjukkan secara tepat cara melakukannya menggunakan **kelas BarcodeGenerator**. Baik Anda sedang membangun sistem pelacakan dokumen maupun mengkodekan file berukuran besar, instruksi langkah‑demi‑langkah di bawah ini mencakup semua hal mulai dari menyiapkan opsi Macro PDF417 hingga menyimpan PNG akhir.
@@ -252,8 +248,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Buat Metadata Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Hasilkan barcode dengan teks – Panduan Lengkap PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hoe barcode‑afbeeldingen op te slaan in C# – volledige gids
 url: /nl/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑afbeeldingen op te slaan in C# – volledige gids
 
 Als je **barcode‑afbeeldingen wilt opslaan** in een .NET‑applicatie, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je leert hoe je PDF417‑barcodes genereert, Code 128‑emulatie toepast en de resulterende PNG‑bestanden naar schijf schrijft.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417‑barcodes te genereren – Compacte PDF417‑codering](/barcode/english/net/compact-pdf417-encoding/)
 - [Hoe PNG op te slaan met DataMatrix C40 via Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hoe een barcode te genereren – Eén‑dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε γραμμωτό κώδικα PDF4
 url: /el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF417 barcode και να εξάγετε PNG σε C#
 
 Αν χρειάζεστε **δημιουργήσετε PDF417 barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε μια εικόνα γραμμωτού κώδικα, να προσαρμόσετε τις διαστάσεις του και να την αποθηκεύσετε ως αρχείο PNG. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που χρησιμοποιεί τη βιβλιοθήκη Aspose.BarCode, ώστε να μπορείτε να αντιγράψετε τον κώδικα απευθείας στο δικό σας έργο.
@@ -201,8 +197,3 @@ class Program
 - [Πώς να δημιουργήσετε εικόνα PDF417 Barcode σε C# με Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Πώς να δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Πώς να αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

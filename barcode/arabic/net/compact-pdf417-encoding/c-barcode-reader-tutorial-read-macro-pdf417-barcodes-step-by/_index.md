@@ -33,10 +33,6 @@ title: دليل قراءة الباركود بلغة C# – قراءة بارك�
 url: /ar/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل قارئ الباركود C# – قراءة باركودات Macro PDF417 خطوة بخطوة
 
 إذا كنت بحاجة إلى **دروس قارئ الباركود C#** التي تقوم فعليًا بفك تشفير رموز Macro PDF417، فأنت في المكان الصحيح. يشرح هذا الدليل كيفية إنشاء كائن `BarCodeReader`، واستخراج كل حقل من حقل Macro PDF417، ومعالجة الحالات الخاصة التي قد تواجهها في مشاريع المسح الواقعية.
@@ -189,8 +185,3 @@ Scanning complete. Press any key to exit.
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to generate PDF417 barcode in C# with Macro‑PDF417 settings](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /id/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode .NET dengan Aspose.BarCode untuk DataMatrix
 
 Dalam tutorial ini Anda akan belajar cara **membuat gambar barcode .NET** aplikasi yang menghasilkan dan membaca kode DataMatrix menggunakan Aspose.BarCode. Apakah Anda perlu menyematkan barcode pada label manufaktur atau mengotomatisasi pelacakan inventaris, panduan ini akan memandu Anda melalui setiap langkah—dari penyiapan proyek hingga membaca kembali barcode—sehingga Anda dapat mengimplementasikan solusi yang handal dengan cepat.
@@ -199,11 +195,3 @@ Untuk materi referensi yang lebih mendalam, jelajahi [dokumentasi resmi](https:/
 - [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Создание изображений почтовых штрихкод
 url: /ru/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображений почтовых штрих‑кодов и установка высоты штрих‑кода в C#
 
 Если вам нужно **создавать изображения почтовых штрих‑кодов** для почтовых приложений, это руководство покажет полностью готовое решение, которое можно сразу запустить. Вы увидите **пример генератора штрих‑кодов на C#**, который генерирует как Planet, так и RM4SCC штрих‑коды, и узнаете, как **изменить высоту штрих‑кода** без выхода из кода.
@@ -260,17 +256,10 @@ class PostalBarcodeDemo
 
 Each
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /fr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code-barres DataMatrix en mode Octets avec Aspose.BarCode pour .NET
 
 Dans ce tutoriel, vous apprendrez comment **générer un code-barres DataMatrix** en utilisant le mode d’encodage Octets, puis **lire le code-barres DataMatrix** avec Aspose.BarCode pour .NET. Que vous construisiez un système de gestion d’entrepôt ou une application de billetterie mobile, le guide pas à pas ci‑dessous vous montre exactement comment configurer les paramètres du générateur de code-barres, produire une image de haute qualité et le décoder à nouveau — le tout en quelques lignes de C#.
@@ -192,11 +188,3 @@ R : Oui, vous pouvez obtenir une licence temporaire pour Aspose.BarCode pour .
 - [Maîtriser l’encodage DataMatrix en ASCII avec Aspose.BarCode pour .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Lire le code‑barres DataMatrix C# – Générer le mode DataMatrix (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Comment générer des codes‑barres DataMatrix (ECC 200) avec Aspose.BarCode pour .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hoe een barcode‑afbeelding te maken met Aspose Barcode PDF417
 url: /nl/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een barcode‑afbeelding te maken met Aspose Barcode PDF417
 
 Als je een **barcode‑afbeelding wilt maken** in een .NET‑applicatie, maakt Aspose.BarCode het werk eenvoudig. Deze gids leidt je door een volledige **barcode‑generator‑tutorial** die een Macro PDF417‑barcode genereert, opslaat als PNG, en je alle relevante metadata laat aanpassen.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak PDF417‑barcode in C# met Aspose.BarCode – stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [Hoe een PDF417‑barcode‑afbeelding te maken in C# met Macro PDF417‑opties](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Hoe barcodes uit een afbeelding te lezen met C# en Aspose.BarCode – stap‑voor‑stap gids](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

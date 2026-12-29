@@ -60,10 +60,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode
 
 Egy **barcode PNG** létrehozása egyedi DataMatrix képaránnyal gyakori követelmény, amikor **barcode PNG** fájlokat kell készíteni, amelyek meghatározott elrendezési korlátoknak felelnek meg. Ebben az oktatóanyagról lépésről‑lépésre bemutatjuk, hogyan **hozzunk létre barcode PNG** fájlokat az Aspose.BarCode for .NET segítségével, miért lehet szükség a képarány módosítására, és hogyan finomhangolhatja a kimenetet az alkalmazásához.
@@ -177,15 +173,8 @@ A mélyebb felfedezéshez tekintse meg a hivatalos [dokumentációt](https://ref
 **Tesztelve:** Aspose.BarCode 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode használatával](/barcode/net/datamatrix-barcode-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix kódolás mesterfokon ASCII-val az Aspose.BarCode for .NET használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

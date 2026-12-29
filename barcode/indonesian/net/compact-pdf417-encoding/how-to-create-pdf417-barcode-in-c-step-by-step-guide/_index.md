@@ -31,10 +31,6 @@ title: Cara membuat barcode pdf417 di C# – panduan langkah demi langkah
 url: /id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat pdf417 barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat pdf417 barcode** dalam aplikasi .NET, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara menghasilkan gambar pdf417 barcode di C# menggunakan pustaka Aspose.BarCode, dan Anda akan mendapatkan file PNG siap‑pakai.
@@ -191,8 +187,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Metadata PDF417 Barcode di C# – Panduan Lengkap Langkah‑per‑Langkah](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Cara Membaca PDF417 di C# – Contoh Barcode Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [Buat PDF417 Barcode di C# – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

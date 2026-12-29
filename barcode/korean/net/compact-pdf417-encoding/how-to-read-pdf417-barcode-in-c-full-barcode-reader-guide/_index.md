@@ -54,10 +54,6 @@ title: C#에서 PDF417 바코드 읽는 방법 – 전체 바코드 리더 가�
 url: /ko/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 읽는 방법 – 전체 바코드 리더 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드를 읽는 방법**이 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 보여줍니다. 인기 있는 바코드 라이브러리를 사용하여 **C#에서 이미지에서 바코드 읽기**를 수행하고 추가 도구 없이 모든 Macro PDF417 속성을 얻는 방법을 확인할 수 있습니다.
@@ -245,8 +241,3 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 - [C#에서 PDF417 읽는 방법 – 전체 바코드 리더 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [C#에서 바코드 리더 예제로 PDF417 디코딩하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [C#에서 Macro PDF417 옵션으로 PDF417 바코드 이미지 생성하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

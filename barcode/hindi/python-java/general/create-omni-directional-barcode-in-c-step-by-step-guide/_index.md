@@ -57,10 +57,6 @@ title: C# में सर्वदिशात्मक बारकोड ब�
 url: /hi/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में ओम्नी-डायरेक्शनल बारकोड बनाना – चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते रहे हैं कि C# में ऐसा बारकोड कैसे जेनरेट करें जो GS1 DataBar Omni‑Directional सिम्बोलॉजी के अनुरूप हो? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम **ओम्नी-डायरेक्शनल बारकोड** इमेजेज़ को शून्य से बनाएँगे, X‑डायमेंशन को समायोजित करेंगे, और बार की ऊँचाई के साथ प्रयोग करेंगे—सभी Aspose.BarCode लाइब्रेरी का उपयोग करके।
@@ -224,8 +220,3 @@ namespace OmniDirectionalDemo
 - [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [कोड 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

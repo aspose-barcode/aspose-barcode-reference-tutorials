@@ -63,10 +63,6 @@ title: Hur man skapar streckkod i C# med Aspose.BarCode
 url: /sv/python-java/general/how-to-create-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar streckkod i C# med Aspose.BarCode  
 
 Om du snabbt behöver **create barcode c#**-projekt, erbjuder Aspose.BarCode ett smidigt API som hanterar det tunga arbetet. I den här handledningen kommer du att se ett komplett **barcode generator example**, lära dig **how to adjust bar height**, och exportera resultatet som PNG-filer.  
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hur man skapar en streckkod PNG-fil med justerbar höjd i C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
 - [Hur man genererar streckkod i C# – Komplett Aspose.BarCode-guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Como gerar código de barras micro PDF417 em C# – guia passo a passo
 url: /pt/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar micro pdf417 barcode em C# – guia passo a passo
 
 Se você precisa **gerar micro pdf417 barcode** em uma aplicação .NET, este tutorial mostra uma solução pronta‑para‑usar. Você verá como configurar a X‑dimensão do código de barras, escolher a contagem de colunas e exportar o resultado como uma imagem PNG — tudo com a biblioteca Aspose.BarCode C#.
@@ -216,8 +212,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Tutorial do Gerador de Código de Barras: Como Gerar Código de Barras PDF417 em C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Como Salvar Código de Barras em C# – Gerar Códigos de Barras PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Como Gerar Código de Barras PDF417 – Guia Completo de Programação](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

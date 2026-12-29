@@ -58,10 +58,6 @@ title: كيفية تعيين العرض وضبط الارتفاع لباركود
 url: /ar/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional في C#
 
 ضبط عرض باركود GS1 DataBar Omni‑Directional هو مهمة شائعة عندما تحتاج إلى حجم دقيق لمعدات المسح. في هذا الدرس ستتعلم أيضًا **كيفية تغيير الارتفاع** بحيث يتناسب الباركود مع تخطيطك بشكل مثالي. يوجهك الدليل عبر العملية الكاملة، من إعداد المشروع إلى مثال شفرة قابل للتنفيذ بالكامل.
@@ -241,8 +237,3 @@ namespace BarcodeDemo
 - [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

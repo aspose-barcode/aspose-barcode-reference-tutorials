@@ -34,10 +34,6 @@ title: Maak een postbarcode met aangepaste breedte en hoogte in C#
 url: /nl/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak postbarcode met aangepaste breedte en hoogte in C#
 
 Als je **postbarcode** afbeeldingen in C# moet maken, laat deze gids je zien hoe je Planet- en RM4SCC-barcodes genereert met exacte afmetingen. Aan het einde van de eerste twee zinnen weet je welke API‑aanroepen je moet gebruiken om de **breedte in te stellen** en de **barcode‑hoogte te wijzigen**, zodat je scanbare barcodes kunt produceren die voldoen aan de specificaties van de postdienst.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Postbarcode afbeelding maken in C# – Volledige stap‑voor‑stap‑gids](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Postbarcode maken in C# – Volledig generator‑voorbeeld](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode‑generator voorbeeld in C# – breedte en hoogte instellen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

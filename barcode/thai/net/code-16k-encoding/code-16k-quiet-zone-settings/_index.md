@@ -35,10 +35,6 @@ url: /th/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างโซนเงียบของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode
 
 ## บทนำ
@@ -164,14 +160,8 @@ A: มี, คุณสามารถเข้าถึงการทดลอ
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีปรับแต่งบาร์โค้ด – การเข้ารหัส Code 16K ด้วย .NET](/barcode/net/code-16k-encoding/)
 - [บทแนะนำตัวสร้างบาร์โค้ด c# – ปรับอัตราส่วนของ Code 16K Barcode ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [บทแนะนำและตัวอย่างเชิงลึกของ Aspose.BarCode สำหรับ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

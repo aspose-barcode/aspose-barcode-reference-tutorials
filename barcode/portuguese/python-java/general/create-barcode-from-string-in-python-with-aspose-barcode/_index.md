@@ -50,10 +50,6 @@ title: Criar código de barras a partir de uma string em Python com Aspose.BarCo
 url: /pt/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar código de barras a partir de string em Python com Aspose.BarCode
 
 Se você precisa **criar código de barras a partir de string** em Python, este guia mostra os passos exatos com Aspose.BarCode. Você aprenderá como **gerar código de barras Code 128**, ajustar sua aparência e **salvar o PNG do código de barras** no disco. A solução funciona em qualquer plataforma que suporte Python 3.9+ e requer apenas algumas linhas de código.
@@ -218,8 +214,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como gerar código de barras Code 128 e salvar a imagem do código de barras com Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Como gerar imagem de QR Code em Python com Aspose.Barcode – Guia completo](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Criar PNG de código de barras em Python – Guia completo do Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

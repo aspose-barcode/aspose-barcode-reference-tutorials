@@ -33,10 +33,6 @@ title: C#でバーコードを作成する方法 – ステップバイステッ
 url: /ja/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバーコードを作成する方法 – ステップバイステップガイド
 
 .NETアプリケーションで **how to create barcode** が必要な場合、このチュートリアルでは簡潔で本番環境向けのソリューションを示します。**generate barcode C#** コードの生成方法、**custom barcode height** の設定、IDEを離れずに **change barcode height** を動的に変更する方法を学びます。
@@ -175,8 +171,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [C#で調整可能な高さのバーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [C#でバーコード高さを変更する方法 – 完全ガイド](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C#でバーコードジェネレータを使用して PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

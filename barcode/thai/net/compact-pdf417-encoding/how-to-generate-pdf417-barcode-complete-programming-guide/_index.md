@@ -30,10 +30,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 – คู่�
 url: /th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีสร้าง PDF417** บาร์โค้ดที่จัดการกับอักขระ Unicode อย่างถูกต้อง? คุณไม่ได้เป็นคนเดียว ในระบบสินค้าคงคลัง, การออกตั๋ว, หรือการติดตามเอกสารหลายระบบ คุณจะต้องการบาร์โค้ด Macro PDF417 ที่เคารพ **barcode UTF8 encoding** มิฉะนั้นอักขระพิเศษจะกลายเป็นข้อความไร้ความหมาย
@@ -197,8 +193,3 @@ dotnet run
 - [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส Compact PDF417](/barcode/english/net/compact-pdf417-encoding/)
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

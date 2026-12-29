@@ -34,10 +34,6 @@ title: Δημιουργία εικόνας barcode για τον συμβολι�
 url: /el/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode για σύμβολο Planet σε Java
 
 Αν χρειάζεστε **δημιουργία εικόνας barcode** για το σύμβολο Planet, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία. Είτε χτίζετε σύστημα ταχυδρομικής αυτοματοποίησης είτε μια προσαρμοσμένη λύση παρακολούθησης, θα μάθετε πώς να **δημιουργήσετε barcode Planet** με **προσαρμοσμένες διαστάσεις barcode** και γραμμές (κενές) περιγράμματος.
@@ -199,8 +195,3 @@ public class PlanetBarcodeDemo {
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

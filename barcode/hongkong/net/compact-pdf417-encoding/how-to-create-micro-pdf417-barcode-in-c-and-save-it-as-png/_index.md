@@ -32,10 +32,6 @@ title: 如何在 C# 中建立微型 PDF417 條碼並儲存為 PNG
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立微型 PDF417 條碼並儲存為 PNG
 
 如果您需要為標籤、票證或手機掃描**建立微型 PDF417 條碼**，本指南將完整示範如何在 C# 中實作。您也會學習**如何產生條碼 PNG**檔案，以便嵌入網頁或直接從應用程式列印。
@@ -207,8 +203,3 @@ class Program
 - [在 C# 中建立條碼 PNG – GS1 微型 PDF417 完整指南](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [如何在 C# 中產生微型 PDF417 條碼 – 步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

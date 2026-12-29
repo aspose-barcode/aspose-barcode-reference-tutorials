@@ -49,10 +49,6 @@ title: C# में बारकोड इमेज कैसे जनरेट
 url: /hi/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेज कैसे जेनरेट करें – MicroPdf417 गाइड
 
 क्या आपने कभी **C# में बारकोड इमेज कैसे जेनरेट करें** इस बारे में सोचा है बिना अनगिनत डॉक्यूमेंट्स की खोज किए? आप अकेले नहीं हैं। चाहे आप टिकटिंग सिस्टम बना रहे हों, प्रोडक्ट कैटलॉग, या सिर्फ़ एक त्वरित QR‑स्टाइल कोड चाहिए, बारकोड निर्माण में महारत हासिल करना आपका समय और सिरदर्द बचा सकता है।
@@ -262,8 +258,3 @@ generator.CodeText = "https://example.com";
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

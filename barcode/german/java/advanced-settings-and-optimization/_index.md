@@ -54,10 +54,6 @@ url: /de/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern Sie die Lesbarkeit von Barcodes mit benutzerdefinierten Abmessungen in Java
 
 ## Einführung
@@ -241,10 +237,3 @@ A: Absolut. Verwenden Sie `BarCodeImageFormat.Png` und setzen Sie die Hintergrun
 - [Bildauflösung für Barcode festlegen](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Größe‑Einheit für Barcode‑Bild festlegen](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Benutzerdefinierte Größe für Barcode konfigurieren](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

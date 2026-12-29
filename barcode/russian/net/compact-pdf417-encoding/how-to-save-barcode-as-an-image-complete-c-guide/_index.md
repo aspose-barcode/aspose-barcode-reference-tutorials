@@ -36,10 +36,6 @@ title: Как сохранить штрих‑код как изображени
 url: /ru/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код – полное руководство по C#
 
 Если вам нужно **how to save barcode** в приложении .NET, это руководство покажет точные шаги. Вы сгенерируете штрих‑код MicroPDF417, настроите его размеры, выберете количество колонок и, наконец, запишете изображение на диск в формате PNG. К концу руководства вы поймёте, почему каждый параметр важен, и как получить готовое к производству изображение штрих‑кода всего в несколько строк C#.
@@ -231,10 +227,3 @@ class Program
 - [Create Barcode Png In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/)
 - [How To Generate Barcode Image In C Micropdf417 Guide](/barcode/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

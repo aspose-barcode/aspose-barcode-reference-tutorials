@@ -58,10 +58,6 @@ url: /hu/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódabar vonalkód létrehozása az Aspose.Barcode segítségével – generátor és olvasó API
 
 Ebben az átfogó útmutatóban megtanulja, hogyan **hozzon létre kódabar vonalkód** képeket az Aspose.Barcode .NET és Java verziójával. Akár egy értékesítési terminált, könyvtárkezelő rendszert vagy logisztikai nyomkövető megoldást épít, a tutorial végigvezeti a generátoron, az olvasón és a megbízható vonalkód munkafolyamatokhoz szükséges kulcsfontosságú testreszabási lehetőségeken.
@@ -95,9 +91,8 @@ A Codabar vonalkód generálásához a `BarcodeGenerator` osztályt használja, 
 > **Pro tipp:** Amikor a **configure pdf417 barcode** paramétereket kell beállítania (pl. hibajavítási szint vagy sorok/oszlopok), ugyanaz a `BarcodeGenerator` osztály dedikált tulajdonságokat kínál a `Pdf417EncodeMode` alatt.
 
 ## Aspose.Barcode for .NET tutorialok
-{{% alert color="primary" %}}
-Vágjon bele a kódolásba, és sajátítsa el az Aspose.Barcode‑ot, a legkorszerűbb generátor‑ és olvasó API‑t, átfogó tutorialjaink segítségével. Legyen Ön tapasztalt fejlesztő vagy újonc, útmutatónk végigvezeti a telepítési folyamaton, feltárja a vonalkód létrehozásának részleteit, és egyszerűen testreszabhatóvá teszi a vonalkódokat. Tanulja meg a teljesítményoptimalizálási technikákat, hogy alkalmazásai zökkenőmentesen fussanak. Emelje fejlesztői tudását ma, és nyissa ki az Aspose.Barcode teljes potenciálját, hogy a vonalkód generálás és beolvasás művészete gyorsan mesterszintre emelkedjen.
-{{% /alert %}}
+> [!NOTE]
+> Vágjon bele a kódolásba, és sajátítsa el az Aspose.Barcode‑ot, a legkorszerűbb generátor‑ és olvasó API‑t, átfogó tutorialjaink segítségével. Legyen Ön tapasztalt fejlesztő vagy újonc, útmutatónk végigvezeti a telepítési folyamaton, feltárja a vonalkód létrehozásának részleteit, és egyszerűen testreszabhatóvá teszi a vonalkódokat. Tanulja meg a teljesítményoptimalizálási technikákat, hogy alkalmazásai zökkenőmentesen fussanak. Emelje fejlesztői tudását ma, és nyissa ki az Aspose.Barcode teljes potenciálját, hogy a vonalkód generálás és beolvasás művészete gyorsan mesterszintre emelkedjen.
 
 Ezek hasznos forrásokra mutató hivatkozások:
 
@@ -116,9 +111,8 @@ Ezek hasznos forrásokra mutató hivatkozások:
 - [DotCode vonalkód konfiguráció](./net/dotcode-barcode-configuration/)
 
 ## Aspose.Barcode for Java tutorialok
-{{% alert color="primary" %}}
-Merüljön el a Java kódolás dinamikus világában az Aspose.BarCode for Java átfogó tutorialjaival és példáival. Legyen Ön tapasztalt fejlesztő, aki bővíteni szeretné tudását, vagy újonc, aki felfedezné a vonalkód integráció lehetőségeit, ez a sorozat holisztikus útmutatót kínál. Az alapvető [Barcode Basics](./java/barcode-basics/) résztől a haladó [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/) témákig minden tutorial úgy van felépítve, hogy felhatalmazza Önt a Java alkalmazásokban a vonalkódok zökkenőmentes integrálására, testreszabására és felismerésére. Emelje fejlesztői útját, és nyissa ki az Aspose.BarCode teljes potenciálját, mestere legyen a vonalkód manipuláció művészetének lépésről‑lépésre útmutatók és gyakorlati példák segítségével.
-{{% /alert %}}
+> [!NOTE]
+> Merüljön el a Java kódolás dinamikus világában az Aspose.BarCode for Java átfogó tutorialjaival és példáival. Legyen Ön tapasztalt fejlesztő, aki bővíteni szeretné tudását, vagy újonc, aki felfedezné a vonalkód integráció lehetőségeit, ez a sorozat holisztikus útmutatót kínál. Az alapvető [Barcode Basics](./java/barcode-basics/) résztől a haladó [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/) témákig minden tutorial úgy van felépítve, hogy felhatalmazza Önt a Java alkalmazásokban a vonalkódok zökkenőmentes integrálására, testreszabására és felismerésére. Emelje fejlesztői útját, és nyissa ki az Aspose.BarCode teljes potenciálját, mestere legyen a vonalkód manipuláció művészetének lépésről‑lépésre útmutatók és gyakorlati példák segítségével.
 
 Ezek hasznos forrásokra mutató hivatkozások:
 
@@ -161,10 +155,3 @@ A: Ha elfelejti megadni a kötelező kezdő/álló szimbólumokat (A, B, C vagy 
 **Utoljára frissítve:** 2026-09-18  
 **Tesztelve a következővel:** Aspose.Barcode 24.11 for .NET & Java  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

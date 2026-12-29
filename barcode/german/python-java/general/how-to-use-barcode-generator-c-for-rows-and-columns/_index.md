@@ -64,10 +64,6 @@ title: Wie man den Barcode‑Generator in C# für Zeilen und Spalten verwendet
 url: /de/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Barcode‑Generator C# für Zeilen und Spalten verwendet
 
 Wenn Sie einen **barcode generator C#** benötigen, der Ihnen die visuelle Anordnung eines Databar Expanded Stacked‑Barcodes steuern lässt, bietet Ihnen dieses Tutorial eine vollständige, ausführbare Lösung. Sie lernen **wie man Zeilen festlegt** und **wie man Spalten festlegt**, sodass das erzeugte Bild exakt dem von Ihnen gewünschten Design entspricht.
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

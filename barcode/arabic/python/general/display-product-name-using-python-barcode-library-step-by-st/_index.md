@@ -62,10 +62,6 @@ title: عرض اسم المنتج باستخدام مكتبة الباركود �
 url: /ar/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض اسم المنتج باستخدام مكتبة الباركود Python – دليل خطوة‑بخطوة
 
 هل احتجت يوماً إلى **عرض اسم المنتج** من مكتبة الباركود لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع إدارة المخزون أول ما يسأل عنه المطورون هو *كيفية الحصول على الإصدار* حتى يتمكنوا من تسجيله أو عرضه في واجهة المستخدم. يوضح لك هذا الدرس بالضبط كيفية استرجاع و **عرض اسم المنتج**، **طباعة رقم الإصدار**، و **إظهار تاريخ الإصدار** ببضع أسطر من Python فقط.
@@ -224,8 +220,3 @@ Release date: 2024-03-15
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 바코드 높이 설정 및 C#에서 DataBar 바코드 생성 방법
 url: /ko/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set barcode height, generate DataBar barcode in C#
 
 바코드 **크기 설정 방법**을 프로그래밍 방식으로 지정해야 할 경우, 이 가이드는 정확한 단계들을 보여줍니다. DataBar Omni‑directional 바코드를 생성하고, 높이를 조정하며, 두 버전을 PNG 파일로 저장하는 방법을 배웁니다.
@@ -194,7 +190,6 @@ class Program
 * 동일한 데이터를 여러 크기로 생성할 때 **생성기 캐시**를 활용하세요.  
 * **
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -202,8 +197,3 @@ class Program
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

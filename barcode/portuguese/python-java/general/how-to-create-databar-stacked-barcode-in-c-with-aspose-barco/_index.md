@@ -47,10 +47,6 @@ title: Como criar um código de barras Databar empilhado em C# com Aspose.Barcod
 url: /pt/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar databar stacked barcode em C# com Aspose.Barcode
 
 Se você precisa **criar databar stacked barcode** em uma aplicação .NET, este guia fornece uma solução completa e pronta‑para‑executar. Você verá exatamente como configurar o número de colunas, ajustar linhas e salvar o resultado como um arquivo PNG — tudo com a biblioteca Aspose.Barcode for .NET.
@@ -243,8 +239,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Gerador de Código de Barras C# – Criar Imagens DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [Guia de databar expanded stacked barcode – como gerar e dimensionar em C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Gerar código de barras Aspose.BarCode Databar usando API .NET – Configuração de Linha e Coluna](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

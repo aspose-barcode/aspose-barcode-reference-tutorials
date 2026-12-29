@@ -13,10 +13,6 @@ url: /nl/java/multilingual-support/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meertalige PDF417 Barcode Java
 
 ## Introductie
@@ -85,10 +81,3 @@ A: Ja, Aspose.BarCode voor Java werkt in Android Studio‑projecten met een mini
 **Laatst bijgewerkt:** 2026-04-23  
 **Getest met:** Aspose.BarCode for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

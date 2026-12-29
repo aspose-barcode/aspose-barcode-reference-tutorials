@@ -35,10 +35,6 @@ title: Cách đặt kích thước cho mã vạch Mailmark trong C#
 url: /vi/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước cho mã vạch Mailmark trong C#
 
 Nếu bạn cần **cách đặt kích thước** cho mã vạch Mailmark trong C#, hướng dẫn này sẽ chỉ ra các bước cụ thể. Bạn sẽ thấy cách cấu hình X‑dimension và chiều cao thanh, sau đó lưu mã vạch dưới dạng ảnh PNG mà không cần công cụ bổ sung.
@@ -173,14 +169,8 @@ Từ đây bạn có thể thử nghiệm các giá trị kích thước khác n
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

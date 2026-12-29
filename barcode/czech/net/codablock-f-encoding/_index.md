@@ -63,10 +63,6 @@ url: /cs/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit 2D čárový kód ASP.NET s kódováním Codablock F
 
 V tomto tutoriálu **vytvoříte 2d barcode aspnet** projekty, které používají Codablock F – kompaktní vrstvený lineární formát ideální pro vysokou hustotu dat. Provedeme vás úpravou poměru stran, konfigurací řádků a sloupců a vykreslením čárového kódu jako obrázku, který můžete vložit do libovolného .NET UI. Na konci budete mít připravený snippet připravený pro produkci, který můžete vložit do aplikací ASP.NET Core, MVC nebo WebForms.
@@ -145,14 +141,8 @@ A: Platná licence Aspose.BarCode je povinná pro produkci. Bezplatná zkušebn�
 **Tested With:** Aspose.BarCode for .NET 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přizpůsobit čárový kód – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Vytvořit obrázek čárového kódu c# – Konfigurace řádků a sloupců Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

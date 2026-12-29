@@ -65,10 +65,6 @@ title: Konfigurasikan tata letak kode batang Databar di Python – panduan langk
 url: /id/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan tata letak barcode Databar di Python – panduan langkah demi langkah
 
 Jika Anda perlu **mengonfigurasi tata letak barcode Databar di Python**, panduan ini akan membawa Anda melalui seluruh proses. Anda akan melihat cara mengatur jumlah kolom atau baris untuk barcode Databar Expanded Stacked dan cara menyimpan gambar yang dihasilkan dengan satu panggilan ke pustaka generator barcode.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik ya
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Buat gambar barcode c# – Konfigurasikan Baris & Kolom Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Penyesuaian Tinggi Barcode Databar Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

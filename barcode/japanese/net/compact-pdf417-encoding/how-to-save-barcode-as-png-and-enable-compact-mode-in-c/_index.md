@@ -57,10 +57,6 @@ title: C#でバーコードをPNGとして保存し、コンパクトモード�
 url: /ja/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコードを PNG として保存し、コンパクトモードを有効にする方法
 
 Web や印刷で使用できる形式で **how to save barcode** する必要がある場合、このガイドでは正確な手順を示します。また、Aspose.BarCode ライブラリ for .NET を使用して **enable compact mode**、**adjust columns**、**generate PDF417 barcode** の方法も学べます。
@@ -224,8 +220,3 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 - [C# で Aspose を使用してバーコードを保存し PDF417 を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [C# でコンパクトモード付き PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [C# で PDF417 バーコードを作成し PNG として保存する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

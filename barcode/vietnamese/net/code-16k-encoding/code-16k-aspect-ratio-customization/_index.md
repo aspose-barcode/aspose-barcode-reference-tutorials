@@ -60,10 +60,6 @@ url: /vi/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh tỷ lệ khung hình Code 16K Barcode với Aspose.BarCode cho .NET
 
 Việc tạo mã vạch bằng lập trình có thể cảm thấy khó khăn, nhưng với **barcode generator tutorial c#** phù hợp, bạn sẽ có thể chạy ngay trong vài phút. Trong hướng dẫn này, bạn sẽ học cách **create custom barcode .net** các giải pháp tạo mã vạch Code 16K với bất kỳ tỷ lệ khung hình nào bạn cần. Dù bạn đang xây dựng hệ thống quản lý tồn kho trên máy tính để bàn hay giải pháp dán nhãn dựa trên web, các bước dưới đây sẽ cho bạn kiểm soát đầy đủ mối quan hệ chiều rộng‑chiều cao, đảm bảo quét đáng tin cậy và giao diện chuyên nghiệp.
@@ -183,9 +179,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày một **barcode generato
 - [Cách Tùy chỉnh Mã vạch – Mã hoá Code 16K với .NET](/barcode/net/code-16k-encoding/)
 - [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

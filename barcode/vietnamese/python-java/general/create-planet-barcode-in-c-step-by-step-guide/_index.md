@@ -36,10 +36,6 @@ title: Tạo Mã vạch Planet trong C# – Hướng dẫn từng bước
 url: /vi/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Planet trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo mã vạch planet** nhưng không chắc bắt đầu từ đâu? Trong hướng dẫn này, bạn sẽ thấy chính xác **cách tạo mã vạch planet** bằng thư viện Aspose.Barcode, với cả tùy chọn chiều cao mặc định và tùy chỉnh.
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Cách tạo mã vạch – Compact PDF417 với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

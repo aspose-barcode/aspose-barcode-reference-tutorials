@@ -47,10 +47,6 @@ title: C#でバーコード画像を生成する方法 – MicroPdf417ガイド
 url: /ja/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバーコード画像を生成する方法 – MicroPdf417 ガイド
 
 C#で**バーコード画像を生成する方法**を、膨大なドキュメントを探さずに知りたくありませんか？ あなただけではありません。チケットシステムや製品カタログを作成する場合でも、単にクイックなQRスタイルのコードが必要な場合でも、バーコード作成をマスターすれば時間と手間を大幅に削減できます。
@@ -241,8 +237,3 @@ C# と MicroPdf417 フォーマットを使用して **バーコード画像を�
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [バーコード生成方法 - 1次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

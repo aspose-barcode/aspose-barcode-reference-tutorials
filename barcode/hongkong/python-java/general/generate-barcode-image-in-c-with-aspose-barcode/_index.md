@@ -47,10 +47,6 @@ title: 使用 Aspose.BarCode 在 C# 中產生條碼圖像
 url: /zh-hant/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.BarCode 產生條碼影像
 
 如果您需要以程式方式 **產生條碼影像**，本指南將完整說明操作步驟。無論您是建立零售庫存系統或物流追蹤平台，您都會看到建立 Databar Omnidirectional 條碼、調整其尺寸，並將結果儲存為 PNG 檔案的完整工作流程。
@@ -215,8 +211,3 @@ A: 將 `BarCodeImageFormat.Png` 改為 `BarCodeImageFormat.Jpeg`。亦可設定 
 - [產生條碼影像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何產生條碼 – 使用 Aspose.BarCode 的 Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Πώς να ορίσετε παραμέτρους barcode σε C# χρη�
 url: /el/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε παραμέτρους barcode σε C# χρησιμοποιώντας το Aspose.BarCode
 
 Αν χρειάζεστε **how to set barcode** επιλογές σε ένα έργο C#, αυτός ο οδηγός δείχνει τη πλήρη διαδικασία. Θα μάθετε πώς να δημιουργήσετε barcode, να ρυθμίσετε τη διάσταση X, να επιλέξετε αριθμό στηλών και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PNG—όλα με ένα ενιαίο, εκτελέσιμο παράδειγμα.
@@ -199,8 +195,3 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 - [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Πώς να δημιουργήσετε Aztec barcode με το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

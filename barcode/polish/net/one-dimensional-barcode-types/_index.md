@@ -7,12 +7,7 @@ weight: 25
 url: /pl/net/one-dimensional-barcode-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jednowymiarowe typy kodów kreskowych
-
 
 ## Wstęp
 
@@ -116,9 +111,3 @@ Dowiedz się, jak wygenerować kod kreskowy w formacie PNG w C# przy użyciu Asp
 W tej serii tutoriali zagłębiliśmy się w świat jednowymiarowych typów kodów kreskowych, koncentrując się na ich konfiguracji i dostosowywaniu. Dzięki Aspose.BarCode dla .NET proces jest prosty, zapewniając możliwość tworzenia kodów kreskowych dostosowanych do Twoich potrzeb. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, te samouczki pozwolą Ci wykorzystać moc jednowymiarowych kodów kreskowych w projektach .NET. Zacznij już teraz i uwolnij potencjał technologii kodów kreskowych!
 
 Dzięki temu artykułowi nie tylko zdobędziesz wiedzę na temat różnych typów jednowymiarowych kodów kreskowych, ale także będziesz mieć pewność, że będziesz mógł je wdrożyć w swoich projektach. Miłego kodowania!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

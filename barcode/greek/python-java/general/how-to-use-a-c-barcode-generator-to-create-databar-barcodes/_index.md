@@ -35,10 +35,6 @@ title: Πώς να χρησιμοποιήσετε έναν δημιουργό ba
 url: /el/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar barcode με προσαρμοσμένες στήλες και γραμμές
 
 Αν χρειάζεστε έναν **c# barcode generator** που μπορεί να παράγει DataBar barcode με ακριβείς ρυθμίσεις στηλών και γραμμών, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε γιατί η προσαρμογή των στηλών και των γραμμών είναι σημαντική και θα λάβετε ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που δημιουργεί τόσο ένα DataBar Expanded Stacked barcode με 4 στήλες όσο και ένα με 3 γραμμές.
@@ -254,8 +250,3 @@ namespace DatabarDemo
 - [Πώς να ορίσετε στήλες και γραμμές barcode με C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

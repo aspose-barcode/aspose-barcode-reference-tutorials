@@ -59,10 +59,6 @@ title: Как считать макро‑PDF417 штрих‑код в C# с п
 url: /ru/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать macro PDF417 barcode в C# с Aspose.BarCode
 
 Если вам нужно **читать macro PDF417 barcode** в приложении .NET, этот учебник покажет вам полное готовое решение. Вы увидите, как **читать barcodes from image C#** с помощью библиотеки Aspose.BarCode, извлечь каждое расширенное поле Macro PDF417 и обработать распространённые граничные случаи.
@@ -228,8 +224,3 @@ Finished reading macro PDF417 barcode.
 - [Чтение штрих‑кода из изображения C# – полное руководство с Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Как создать macro PDF417 barcode в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Как читать PDF417 barcode в C# с Aspose – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

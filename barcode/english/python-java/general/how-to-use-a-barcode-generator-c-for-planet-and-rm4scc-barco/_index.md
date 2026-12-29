@@ -54,10 +54,6 @@ title: How to use a barcode generator C# for Planet and RM4SCC barcodes
 url: /python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use a barcode generator C# for Planet and RM4SCC barcodes
 
 If you need a **barcode generator C#** that lets you generate Planet barcode images and control the exact bar height, this tutorial shows you exactly how. You’ll see both automatic sizing and fixed‑height techniques, plus the reasoning behind each setting.
@@ -230,17 +226,10 @@ Next, explore other features of Aspose.BarCode such as:
 
 Experiment with different X‑dimensions, colors, and output formats to tailor the **barcode generator C#** to your project’s exact requirements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

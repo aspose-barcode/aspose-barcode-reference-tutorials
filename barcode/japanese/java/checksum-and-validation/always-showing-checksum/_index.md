@@ -33,10 +33,6 @@ url: /ja/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode を使用した Java のバーコードチェックサムの作成方法
 
 ## はじめに
@@ -148,15 +144,8 @@ A: 一時ライセンスは [here](https://purchase.aspose.com/temporary-license
 **テスト環境:** Aspose.BarCode for Java latest version  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.BarCode を使用した Java の CODE_128 バーコード作成](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Java でチェックサム付き Codabar バーコード画像を作成する方法](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Aspose.BarCode を使用してバーコード付き PDF Java ドキュメントを作成する方法](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

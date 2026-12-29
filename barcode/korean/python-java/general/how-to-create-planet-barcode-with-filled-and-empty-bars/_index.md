@@ -53,10 +53,6 @@ title: 채워진 바와 빈 바가 있는 행성 바코드 만드는 방법
 url: /ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 채워진 바와 빈 바가 있는 플래닛 바코드 생성 방법
 
 C#에서 **플래닛 바코드** 이미지를 생성해야 할 경우, 이 가이드는 채워진 바와 빈 바 버전을 모두 만드는 방법을 정확히 보여줍니다. 바 너비(X‑Dimension)를 설정하고, `FilledBars` 속성을 토글하며, Aspose.Barcode 라이브러리를 사용해 PNG 파일로 저장하는 과정을 확인할 수 있습니다.
@@ -236,8 +232,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

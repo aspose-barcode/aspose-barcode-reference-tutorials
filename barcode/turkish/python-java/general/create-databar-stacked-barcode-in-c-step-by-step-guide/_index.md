@@ -37,10 +37,6 @@ title: C#'ta Databar yığılmış barkod oluşturma – adım adım rehber
 url: /tr/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta databar stacked barcode oluşturma – adım adım rehber
 
 Eğer **databar stacked barcode** görüntüleri oluşturmanız gerekiyorsa, bu rehber Aspose.BarCode kütüphanesini kullanarak bunu nasıl yapacağınızı tam olarak gösterir. X boyutunu ayarlamayı, barkod en-boy oranını değiştirmeyi ve sonucu PNG dosyaları olarak kaydetmeyi birkaç kısa adımda öğreneceksiniz.
@@ -181,16 +177,9 @@ Bu konuların her biri burada ele alınan temel kavramlara dayanır: `BarcodeGen
 
 Bu öğreticide, Aspose.BarCode kullanarak C#'ta **databar stacked barcode** görüntüleri nasıl oluşturulacağını gösterdik. **X dimension**'ı ayarlamayı, **barcode aspect ratio**'yu değiştirmeyi ve sonucu **PNG** dosyaları olarak dışa aktarmayı öğrendiniz. İsteğe bağlı çözümleme adımıyla kodlanan GS1 verisinin doğruluğunu da kontrol edebilirsiniz. Bu desenleri envanter, nakliye veya satış‑noktası uygulamalarınıza uygulayın ve kütüphanenin sunduğu çok sayıda özelleştirme seçeneğini keşfedin. İyi kodlamalar!
 
-
 ## Bir sonraki öğrenmeniz gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

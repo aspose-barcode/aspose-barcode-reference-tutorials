@@ -64,10 +64,6 @@ url: /el/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το περίγραμμα – Δημιουργία τύπου περιγράμματος barcode ITF-14
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να αλλάξετε το περίγραμμα** για τα barcodes ITF‑14 με Aspose.BarCode for .NET. Είτε δημιουργείτε σύστημα συσκευασίας‑ετικετών είτε πρέπει να πληροίτε συγκεκριμένα πρότυπα εκτύπωσης, ο έλεγχος του τύπου περιγράμματος είναι ουσιώδης. Θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που δείχνει **δημιουργία barcode χρησιμοποιώντας C#**, ώστε να μπορείτε να δημιουργήσετε barcodes ITF‑14 ακριβώς όπως τα χρειάζεστε.
@@ -188,10 +184,3 @@ gen.Save($"{path}ITF14BorderFrameOut.png", BarCodeImageFormat.Png);
 - [Προσαρμογή περιγράμματος Barcode για ITF-14 με Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Πώς να ορίσετε περίγραμμα για προσαρμογή Barcode ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

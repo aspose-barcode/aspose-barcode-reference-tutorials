@@ -54,10 +54,6 @@ title: C#'da MacroPdf417 ile barkod resmi nasıl oluşturulur
 url: /tr/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile MacroPdf417 kullanarak barkod resmi nasıl oluşturulur
 
 Bir .NET uygulamasında **barkod resmi oluşturmanız** gerektiğinde, bu kılavuz **Aspose.BarCode for .NET** ile bunu nasıl yapacağınızı adım adım gösterir. **MacroPdf417 barkodu** oluşturmayı, meta verilerini yapılandırmayı ve sonucu PNG dosyası olarak kaydetmeyi ele alacağız.
@@ -182,8 +178,6 @@ Resim dosyasının boyutu, seçilen `XDimension` ve sütun sayısına bağlı ol
 1. **Görsel inceleme** – Barkod, etrafında bir sessiz bölge (beyaz kenar) bulunan yığılmış sütunlar serisi olarak görünmelidir.  
 2. **Kod çözme testi** – Bir barkod tarayıcı uygulaması ya da Aspose.BarCode `BarCodeReader` sınıfını kullanarak resmi geri okuyun ve tüm meta veri alanlarının doğru gömülüp gömülmediğini kontrol edin.  
 
-
-
 ## Bir sonraki öğrenmeniz gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
@@ -191,8 +185,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın 
 - [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [How to generate barcode with custom text using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

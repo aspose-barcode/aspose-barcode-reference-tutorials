@@ -56,10 +56,6 @@ title: 'مولد الباركود C#: إنشاء باركود DataBar مخصص'
 url: /ar/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مولد الباركود C#: إنشاء باركود DataBar مخصص
 
 إذا كنت بحاجة إلى **c# barcode generator** يمكنه إنتاج رموز DataBar Expanded Stacked، فإن هذا الدليل يوضح لك بالضبط كيفية إنشاء صور باركود مع صفوف وأعمدة مخصصة. ستتعلم كيفية تكوين معلمات databar، ضبط حجم الباركود، وحفظ النتيجة كملفات PNG.
@@ -235,7 +231,6 @@ class Program
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -243,8 +238,3 @@ class Program
 - [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [إنشاء باركودات One-Dimensional Databar ثنائية الأبعاد باستخدام Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصفوف والأعمدة](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

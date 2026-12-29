@@ -50,10 +50,6 @@ title: Vonalkód létrehozása karakterláncból Pythonban az Aspose.BarCode seg
 url: /hu/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kód létrehozása karakterláncból Pythonban az Aspose.BarCode segítségével
 
 Ha Pythonban **kódot kell létrehozni karakterláncból** szeretnél, ez az útmutató bemutatja a pontos lépéseket az Aspose.BarCode használatával. Megtanulod, hogyan **generálj Code 128 kódot**, állítsd be a megjelenését, és **mentsd el a barcode PNG-t** lemezre. A megoldás bármely, Python 3.9+‑t támogató platformon működik, és csak néhány sor kódot igényel.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

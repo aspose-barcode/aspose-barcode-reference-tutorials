@@ -34,10 +34,6 @@ title: Buat barcode pos dengan lebar dan tinggi khusus di C#
 url: /id/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode pos dengan lebar dan tinggi khusus dalam C#
 
 Jika Anda perlu **membuat barcode pos** dalam C#, panduan ini menunjukkan cara menghasilkan barcode Planet dan RM4SCC dengan dimensi yang tepat. Pada akhir dua kalimat pertama Anda akan mengetahui panggilan API yang tepat untuk **mengatur lebar** dan **mengubah tinggi barcode**, sehingga Anda dapat menghasilkan barcode yang dapat dipindai dan sesuai dengan spesifikasi layanan pos.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Buat Barcode Pos dalam C# – Contoh Generator Lengkap](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Contoh generator barcode dalam C# – atur lebar dan tinggi](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

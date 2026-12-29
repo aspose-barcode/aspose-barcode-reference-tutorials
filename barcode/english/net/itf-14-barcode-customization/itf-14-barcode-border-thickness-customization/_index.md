@@ -76,10 +76,6 @@ url: /net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customiza
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create product label barcode with ITF-14 border in .NET
 
 In this tutorial you’ll learn how to **create product label barcode** by customizing the border of an ITF‑14 barcode using Aspose.BarCode for .NET. We’ll walk through setting the border type, adjusting its thickness, and saving the result as a high‑quality PNG image—perfect for product labels, shipping tags, or any inventory‑management workflow.
@@ -210,11 +206,3 @@ For deeper details, explore the official documentation [Aspose.BarCode for .NE
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

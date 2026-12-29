@@ -59,10 +59,6 @@ title: Tạo mã vạch PNG trong C# với Aspose – hướng dẫn từng bư�
 url: /vi/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch PNG trong C# với Aspose – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch PNG** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.BarCode. Bạn sẽ học cách **tạo hình ảnh mã vạch C#** code, điều chỉnh kích thước, chỉ định cột, và lưu kết quả dưới dạng tệp PNG.
@@ -250,8 +246,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Barcode image PNG in C# generate barcodes, change height](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [How to create barcode PNG in C# using Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

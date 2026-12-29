@@ -33,10 +33,6 @@ title: كيفية ضبط ارتفاع الباركود، وإنشاء باركو
 url: /ar/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط ارتفاع الباركود، إنشاء باركود DataBar في C#
 
 إذا كنت بحاجة إلى **how to set barcode** أبعاد الباركود برمجياً، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم كيفية إنشاء باركود DataBar Omni‑directional، ضبط ارتفاعه، وحفظ النسختين كملفات PNG.
@@ -199,8 +195,3 @@ class Program
 - [كيفية إنشاء وضبط ارتفاع الباركود لباركود DataBar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية إنشاء صور PNG لباركود DataBar باستخدام C# و Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [كيفية إنشاء باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /pt/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotacionando Imagem de Código de Barras em Java
 
 ## Introdução
@@ -131,10 +127,3 @@ Agora você aprendeu **como girar código de barras** imagens em Java usando Asp
 **Última atualização:** 2026-05-04  
 **Testado com:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

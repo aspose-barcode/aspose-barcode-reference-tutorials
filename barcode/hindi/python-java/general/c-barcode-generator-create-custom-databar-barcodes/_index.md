@@ -58,10 +58,6 @@ title: 'C# बारकोड जेनरेटर: कस्टम DataBar ब
 url: /hi/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# बारकोड जेनरेटर: कस्टम DataBar बारकोड बनाएं
 
 यदि आपको एक **c# barcode generator** चाहिए जो DataBar Expanded Stacked प्रतीक उत्पन्न कर सके, तो यह गाइड आपको बिल्कुल दिखाएगा कि कैसे कस्टम पंक्तियों और कॉलमों के साथ बारकोड छवियां उत्पन्न करें। आप databar पैरामीटर कॉन्फ़िगर करना, बारकोड आकार समायोजित करना, और परिणाम को PNG फ़ाइलों के रूप में सहेजना सीखेंगे।
@@ -244,8 +240,3 @@ class Program
 - [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जेनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode .NET API का उपयोग करके वन‑डायमेंशनल Databar 2D बारकोड जेनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hu/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 kerettel ellátott termékcímke vonalkód létrehozása .NET-ben
 
 Ebben az oktatóanyagról megtanulja, hogyan **hozzon létre termékcímke vonalkódot** az ITF‑14 vonalkód keretének testreszabásával az Aspose.BarCode for .NET segítségével. Lépésről lépésre bemutatjuk a keret típusának beállítását, a vastagság módosítását, és az eredmény mentését magas minőségű PNG képként – tökéletes termékcímkékhez, szállítási címkékhez vagy bármilyen készletkezelési munkafolyamathoz.
@@ -216,11 +212,3 @@ A részletesebb információkért tekintse meg a hivatalos dokumentációt [As
 - [Hogyan hozzunk létre ITF-14 vonalkódot .NET – Átfogó Aspose.BarCode oktatóanyagok](/barcode/net/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [PNG vonalkód generálása Aspose.BarCode for .NET segítségével: egy dimenziós kitöltött sávok](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

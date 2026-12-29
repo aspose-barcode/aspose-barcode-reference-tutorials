@@ -75,10 +75,6 @@ title: Δημιουργία γραμμωτού κώδικα PDF417 σε C# – �
 url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF417 Barcode σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε PDF417 barcode** σε μια εφαρμογή C# χωρίς να ψάχνετε σε ατελείωτες συζητήσεις φόρουμ; Δεν είστε ο μόνος. Είτε χτίζετε ένα σύστημα έκδοσης εισιτηρίων, μια ασφαλή ταυτότητα, είτε απλώς χρειάζεστε έναν γρήγορο τρόπο ενσωμάτωσης δεδομένων σε εκτυπώσιμη μορφή, η εξοικείωση με τη μορφή PDF417 μπορεί να σας εξοικονομήσει ώρες δοκιμών‑και‑σφαλμάτων.
@@ -211,8 +207,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Μετά την αποθήκευση, μπορείτε να ανοίξετε το PNG με οποιονδήποτε προβολέα εικόνων. Για να ελέγξετε ότι το barcode κωδικοποιεί τα επιθυμητά δεδομένα, χρησιμοποιήστε το `BarCodeReader` της Aspose:
 
-
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
@@ -220,8 +214,3 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

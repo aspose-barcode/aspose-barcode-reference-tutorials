@@ -48,10 +48,6 @@ title: Как создать PNG‑изображение планетарног
 url: /ru/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG штрих‑кода Planet с C# – пошаговое руководство
 
 Если вам нужно **создать PNG штрих‑кода Planet** в C#, это руководство покажет вам точные шаги. Независимо от того, создаёте ли вы интеграцию с почтовой службой или панель логистики, вы узнаете **как генерировать изображения штрих‑кода Planet** с заполненными и пустыми полосами, используя библиотеку Aspose.BarCode.
@@ -230,8 +226,3 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 - [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Генерировать PNG штрих‑код с Aspose.BarCode для .NET: Одномерные заполненные полосы](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

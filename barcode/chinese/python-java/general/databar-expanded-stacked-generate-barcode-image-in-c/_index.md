@@ -59,10 +59,6 @@ title: Databar 扩展堆叠：在 C# 中生成条码图像
 url: /zh/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked：在 C# 中生成条码图像
 
 如果您需要在 C# 中生成 **databar expanded stacked** 条码图像，本指南将向您展示如何使用自定义列和行布局 **生成条码** 图像。您将看到如何设置列、如何设置行，以及如何在不离开 IDE 的情况下保存生成的图像。
@@ -228,8 +224,3 @@ namespace DatabarExpandedStackedDemo
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

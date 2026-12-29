@@ -9,10 +9,6 @@ url: /ar/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عدة باركود – تخصيص مجموعة رمز الرقعة
 
 في هذا البرنامج التعليمي ستقوم **بإنشاء عدة باركود** باستخدام Aspose.BarCode لـ .NET، مع التركيز على عائلة رمز الرقعة. سواءً كنت تبني نظام إدارة مستندات أو تحتاج إلى وضع ملصقات للأصول، فإن توليد عدة صور باركود مرة واحدة يوفر الوقت ويقلل الأخطاء. سنستعرض المتطلبات المسبقة، نستورد المساحات الاسمية المطلوبة، ثم نعرض مثالًا خطوة‑بخطوة يتيح لك **تخصيص قيم باركود الرقعة** و**حفظ ملفات PNG للباركود** على القرص.
@@ -156,10 +152,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

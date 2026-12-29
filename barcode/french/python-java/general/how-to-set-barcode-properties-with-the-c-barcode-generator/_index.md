@@ -38,10 +38,6 @@ title: Comment définir les propriétés du code-barres avec le générateur de 
 url: /fr/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir les propriétés du code-barres avec le générateur de code-barres C#
 
 Définir les propriétés d'un code-barres est essentiel lorsque vous avez besoin d'un contrôle précis sur le style visuel d'un code-barres. Ce guide vous montre comment générer un code-barres Planet, ajuster la largeur du module du code-barres et enregistrer l'image du code-barres à l'aide du générateur de code-barres C#.
@@ -182,8 +178,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer un code-barres en C# – Générer des codes-barres PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Tutoriel du générateur de code-barres : comment générer un code-barres PDF417 en C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Comment définir le niveau d’erreur dans le code-barres PDF417 – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

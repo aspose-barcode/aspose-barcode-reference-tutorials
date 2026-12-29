@@ -9,10 +9,6 @@ url: /fr/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code-barres EAN-13 avec données supplémentaires – Aspose.BarCode pour .NET
 
 Dans ce tutoriel pratique, vous allez **créer un code-barres EAN-13** qui inclut des données supplémentaires EAN‑2 ou EAN‑5, et vous verrez comment **générer des fichiers PNG de code-barres** en quelques lignes de C#. Que vous construisiez un système de caisse pour le commerce de détail, une application logistique ou un simple outil d'inventaire, la capacité d'ajouter des informations supplémentaires rend vos codes-barres beaucoup plus utiles.
@@ -154,10 +150,3 @@ Pour aller plus loin, consultez le guide de référence complet : **[documenta
 **Dernière mise à jour :** 2026-03-07  
 **Testé avec :** Aspose.BarCode 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

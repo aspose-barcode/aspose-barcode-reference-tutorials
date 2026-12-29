@@ -58,10 +58,6 @@ title: 'C# vonalkód-generátor: egyedi DataBar vonalkódok létrehozása'
 url: /hu/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# vonalkód generátor: egyedi DataBar vonalkódok létrehozása
 
 Ha **c# barcode generator**-ra van szükséged, amely DataBar Expanded Stacked szimbólumokat tud előállítani, ez az útmutató pontosan megmutatja, hogyan generálj vonalkód képeket egyedi sorokkal és oszlopokkal. Megtanulod, hogyan konfiguráld a databar paramétereket, állítsd be a vonalkód méretét, és mentsd el az eredményt PNG fájlokként.
@@ -237,7 +233,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **hogyan generálj vonalk
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket segítik elő a saját projektjeidben.
@@ -245,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatott technikákhoz, és
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

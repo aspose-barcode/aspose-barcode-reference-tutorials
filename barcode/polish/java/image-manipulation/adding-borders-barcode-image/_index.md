@@ -17,10 +17,6 @@ url: /pl/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego w Javie – Dodaj obramowanie przy użyciu Aspose
 
 Tworzenie obrazów kodów kreskowych w Javie jest powszechnym wymaganiem, a wielu programistów zastanawia się **jak dodać obramowanie**, aby kod wyróżniał się na drukowanych dokumentach lub ekranach. W tym przewodniku **utworzysz obraz kodu kreskowego w Javie** i dowiesz się, jak **generować kod kreskowy z obramowaniem** przy użyciu biblioteki Aspose.BarCode, dając pełną kontrolę nad stylem, szerokością, kolorem i marginesami.
@@ -176,10 +172,3 @@ Masz teraz kompletną, kompleksową metodę **tworzenia obrazu kodu kreskowego w
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

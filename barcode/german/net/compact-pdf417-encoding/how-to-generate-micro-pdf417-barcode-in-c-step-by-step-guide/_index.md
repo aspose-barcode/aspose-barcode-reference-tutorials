@@ -36,10 +36,6 @@ title: Wie man einen Micro‑PDF417‑Barcode in C# generiert – Schritt‑für
 url: /de/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen micro pdf417 Barcode in C# generiert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **einen micro pdf417 Barcode** in einer .NET‑Anwendung **generieren** müssen, zeigt Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie Sie die X‑Dimension des Barcodes konfigurieren, die Spaltenanzahl wählen und das Ergebnis als PNG‑Bild exportieren – alles mit der Aspose.BarCode C#‑Bibliothek.
@@ -209,17 +205,10 @@ Sie wissen jetzt, wie Sie **einen micro pdf417 Barcode** in C# von Anfang bis En
 
 Viel Spaß beim Coden und genießen Sie die Flexibilität, die die Aspose.BarCode‑Bibliothek bei der Barcode‑Erstellung in C# bietet!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Barcode Generator Tutorial: How to Generate PDF417 Barcode in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

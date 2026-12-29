@@ -58,10 +58,6 @@ title: C#でマイクロPDF417バーコードを作成する – ステップバ
 url: /ja/net/compact-pdf417-encoding/create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でマイクロ PDF417 バーコードを作成する – ステップバイステップ ガイド
 
 C# で **マイクロ PDF417 バーコード** を作成する必要がある場合、このガイドで正確な手順を示します。**barcode generator** の初期化、**X‑dimension** の設定、列数の選択、そして結果を PNG ファイルとして保存する方法を順に解説します。
@@ -235,8 +231,3 @@ namespace MicroPdf417Demo
 - [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [ITF-14 のバーコードクワイエットゾーンの作成方法 – Aspose.BarCode for .NET を使用](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Generátor čárových kódů C# – vytvořte příklad čárového kód
 url: /cs/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generátor čárových kódů C# – vytvoření Planet čárového kódu a příklad RM4SCC
 
 Pokud potřebujete **barcode generator C#**, který dokáže vytvářet poštovní specifické symboly, tento návod vám ukáže, jak **vytvořit Planet čárový kód** pomocí Aspose.BarCode. Uvidíte, jak nastavit X‑dimenzi, vygenerovat odpovídající RM4SCC čárový kód a uložit oba jako PNG soubory – vše během několika stručných kroků.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

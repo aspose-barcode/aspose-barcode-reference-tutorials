@@ -63,10 +63,6 @@ url: /sv/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar 2D-streckkod ASP.NET med Codablock F-kodning
 
 I den här handledningen kommer du att **skapa 2d barcode aspnet**-projekt som använder Codablock F – ett kompakt staplat linjärt format som är idealiskt för högdensitetsdata. Vi går igenom hur man justerar bildförhållandet, konfigurerar rader och kolumner och renderar streckkoden som en bild som du kan bädda in i någon .NET UI. I slutet har du ett produktionsklart kodsnutt som du kan lägga in i ASP.NET Core, MVC eller WebForms-applikationer.
@@ -142,14 +138,8 @@ A: En giltig Aspose.BarCode-licens är obligatorisk för produktion. En gratis p
 **Testad med:** Aspose.BarCode for .NET 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man anpassar streckkod - Codablock F bildförhållande med Aspose.BarCode för .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Skapa streckkod bild c# – Konfigurera Codablock F rader och kolumner](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Omfattande handledningar och exempel på Aspose.BarCode för .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ title: كيفية إنشاء نص شفرة موسع في بايثون باستخ
 url: /ar/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء نص رمزي موسع في بايثون باستخدام ExtCodetextBuilder
 
 إذا كنت بحاجة إلى **create extended codetext** لتطبيقات الباركود أو مصفوفة البيانات، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في بايثون. ستتعرف على كيفية دمج النص العادي، إضافة أقسام ECI (Extended Channel Interpretation) للأحرف Unicode، واسترجاع سلسلة واحدة مُنسقة بشكل صحيح جاهزة للترميز.
@@ -272,8 +268,3 @@ def test_extended_codetext():
 3. استرجع السلسلة النهائية ومرّرها إلى مُولّد الباركود الخاص بك.
 
 باتباع النمط أعلاه يمكنك التعامل مع أي مزيج من بيانات ASCII وUnicode، تجنّب الأخطاء الشائعة في الترميز، وإنتاج سلاسل جاهزة للباركود تعمل عبر مجموعة واسعة من القارئات. جرّب قيم ECI مختلفة، دمج الـ builder في خط أنابيب البيانات الخاص بك، وستحصل على أساس صلب لجميع احتياجاتك من النص الرمزي الموسع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Creëer Metered Object Aspose – Complete Python-gids
 url: /nl/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metered Object Aspose maken – Complete Python‑gids
 
 Heb je je ooit afgevraagd hoe je **metered object aspose** kunt **creëren** in een Python‑project? Misschien ben je een barcode‑scanner aan het prototypen en blijft de licentiestap je tegenwerken. Het goede nieuws is dat het instellen van een metered‑licentie best eenvoudig is zodra je de juiste aanroepen kent. In deze tutorial lopen we stap voor stap door de exacte code die je nodig hebt om **public private keys** in te stellen, leggen we uit waarom elke regel belangrijk is, en laten we zien hoe je kunt verifiëren dat de licentie actief is.
@@ -297,17 +293,10 @@ Nu kun je deze licentie‑flow in grotere toepassingen integreren—of het nu ee
 
 Happy coding, en moge je barcode‑projecten altijd fout‑vrij zijn!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
 - [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

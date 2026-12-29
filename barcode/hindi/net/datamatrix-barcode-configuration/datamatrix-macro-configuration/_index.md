@@ -76,10 +76,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में मैक्रो कैरेक्टर्स के साथ DataMatrix बारकोड कैसे बनाएं
 
 ## परिचय
@@ -206,11 +202,3 @@ A: यदि आपके कोई प्रश्न हैं या सप�
 - [बारकोड बनाएं aspose .net - DataMatrix कोड टेक्स्ट कॉन्फ़िगर करना](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET के साथ DataMatrix स्ट्रक्चर्ड अपेंड कॉन्फ़िगरेशन](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

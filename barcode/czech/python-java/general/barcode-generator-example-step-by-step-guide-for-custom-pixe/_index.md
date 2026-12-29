@@ -79,10 +79,6 @@ title: Příklad generátoru čárových kódů – krok za krokem průvodce pro
 url: /cs/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # příklad generátoru čárových kódů – krok za krokem průvodce pro vlastní velikosti pixelů
 
 Pokud potřebujete **příklad generátoru čárových kódů**, který vám umožní ovládat každý pixel, tento průvodce vám přesně ukáže, jak na to. Naučíte se nastavit šířku modulu, definovat pevnou výšku pruhu a generovat jak čárové kódy Planet, tak RM4SCC s předvídatelnými rozměry.
@@ -289,8 +285,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

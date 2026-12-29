@@ -52,10 +52,6 @@ title: Hogyan készítsünk vonalkód PNG-t Python segítségével – lépésr�
 url: /hu/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk barcode PNG-t Python használatával – lépésről‑lépésre útmutató
 
 Ha **create barcode PNG** fájlokat kell létrehoznod tetszőleges karakterláncokból, ez az útmutató egy azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan generálj Code 128 barcode-ot, hogyan konvertálj szöveget barcode képpé, és hogyan tárold az eredményt PNG fájlként – mindezt néhány Python sorral.
@@ -262,8 +258,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Barcode PNG létrehozása Pythonban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Barcode PNG létrehozása Pythonban – Teljes Aspose.Barcode útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Hogyan generáljunk Code 128 barcode-ot és mentsük el a barcode képet az Aspose.BarCode használatával](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Hur man genererar PDF417‑streckkod i C# – steg‑för‑steg‑guide
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417‑streckkod i C# – steg‑för‑steg‑guide
 
 Om du behöver **generera PDF417‑streckkod** i en .NET‑applikation visar den här guiden exakt hur du gör det. Du får se ett kortfattat, färdigt‑att‑köra‑exempel som skapar en PDF417‑streckkod, låter dig kontrollera dess storlek och sparar resultatet som en PNG‑bild.
@@ -253,8 +249,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar PDF417‑streckkod med Aspose – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [justera streckkodens storlek – C#‑guide för att generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /sv/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ITF-14 streckkod .NET – Omfattande Aspose.BarCode-handledningar
 
 I den här guiden kommer du att upptäcka hur du **create ITF-14 barcode .NET** projekt med Aspose.BarCode för .NET. Oavsett om du bygger en förpackningslösning, ett lagerhanteringssystem eller någon applikation som behöver pålitliga 14‑siffriga GTIN‑14 streckkoder, går vi igenom de viktigaste koncepten, anpassningsalternativen och bästa praxis‑tipsen. Du får en tydlig bild av varför ITF‑14 är branschstandard för fraktcontainrar och hur Aspose.BarCode gör implementeringen enkel.
@@ -171,14 +167,8 @@ A: Absolut. Ställ in `ImageResolution.DpiX` och `DpiY` till 300 eller högre f�
 **Testat med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [ITF-14 streckkod kanttypsgenerering](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Anpassa Code 16K streckkodens bildförhållanden med Aspose.BarCode för .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hur man genererar Aztec streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

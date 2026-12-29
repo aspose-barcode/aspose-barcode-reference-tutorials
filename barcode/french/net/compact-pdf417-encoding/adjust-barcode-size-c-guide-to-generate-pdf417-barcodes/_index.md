@@ -37,10 +37,6 @@ title: Ajuster la taille du code‑barres – Guide C# pour générer des codes�
 url: /fr/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ajuster la taille du code-barres – Tutoriel complet C# pour générer des codes-barres PDF417
 
 Vous avez déjà essayé d'**ajuster la taille du code-barres** et vous êtes retrouvé avec des images floues ou illisibles ? Vous n'êtes pas seul. Dans de nombreux projets—qu'il s'agisse d'un système de billetterie, d'une imprimante d'étiquettes d'entrepôt ou d'une application mobile—obtenir les bonnes dimensions pour un code-barres PDF417 peut faire ou défaire l'expérience utilisateur.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Comment générer un code‑barres – Configuration Code 39 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

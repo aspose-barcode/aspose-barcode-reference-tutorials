@@ -45,10 +45,6 @@ title: C#'ta Veri ile Barkod Oluşturma – Adım Adım Rehber
 url: /tr/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta veri ile barkod oluşturma – Tam Programlama Rehberi
 
 Hiç .NET uygulamasında **veri ile barkod oluşturma** ihtiyacı duydunuz mu ama hangi API çağrılarını kullanacağınızdan emin değildiniz? Yalnız değilsiniz. İster envanter etiketlemesi, bilet baskısı, ister mobil taramada bilgi gömmek olsun, barkod oluşturmayı öğrenmek her C# geliştiricisi için kullanışlı bir beceridir.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode barkod görüntüsü oluşturma – satırlar ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Barkod PNG Oluşturma – DataMatrix En Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /vi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các hàng và cột mã vạch dotcode với Aspose.BarCode
 
 ## Giới thiệu
@@ -185,12 +181,6 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc muốn tìm hiểu sâu hơn
 **Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -229,11 +219,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Tạo mã vạch DotCode .NET (Chế độ Tự động) với Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Cách tạo mã văn bản mở rộng dotcode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Tạo mã vạch dotcode .NET – Structured Append với Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

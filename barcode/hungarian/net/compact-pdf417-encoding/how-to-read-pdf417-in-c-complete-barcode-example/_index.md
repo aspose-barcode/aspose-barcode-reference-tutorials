@@ -51,10 +51,6 @@ title: Hogyan olvassuk a PDF417-et C#-ban – Teljes vonalkód példa
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a PDF417-et C#-ban – Teljes vonalkód példa
 
 Gondoltad már valaha, **hogyan olvassunk PDF417** vonalkódot egy C# alkalmazásban anélkül, hogy a haját húznád? Nem vagy egyedül. Akár logisztikai szkenner, jegyellenőrző vagy csak egy PDF417‑kódolt azonosítóból szeretnél adatot kinyerni, a folyamat eleinte kissé titokzatosnak tűnhet.  
@@ -260,8 +256,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkódokat – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

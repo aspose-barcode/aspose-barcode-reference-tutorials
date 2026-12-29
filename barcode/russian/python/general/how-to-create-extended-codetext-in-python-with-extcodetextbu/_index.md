@@ -51,10 +51,6 @@ title: Как создать расширенный кодтекст в Python �
 url: /ru/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать расширенный codetext в Python с помощью ExtCodetextBuilder
 
 Если вам нужно **создать расширенный codetext** для приложений штрих‑кодов или Data‑Matrix, это руководство покажет, как сделать это в Python. Вы увидите, как комбинировать обычный текст, добавлять секции ECI (Extended Channel Interpretation) для символов Unicode и получать одну правильно отформатированную строку, готовую к кодированию.
@@ -272,8 +268,3 @@ def test_extended_codetext():
 3. Получите финальную строку и передайте её вашему генератору штрих‑кодов.
 
 Следуя описанному шаблону, вы сможете работать с любой комбинацией ASCII и Unicode, избегать типичных ошибок кодирования и получать строки, готовые к сканированию широким спектром считывателей. Экспериментируйте с разными ECI, интегрируйте билдер в ваш конвейер данных — и у вас будет надёжная база для всех потребностей в расширенном codetext.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

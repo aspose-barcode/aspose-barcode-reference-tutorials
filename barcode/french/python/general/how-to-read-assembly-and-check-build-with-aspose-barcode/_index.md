@@ -50,10 +50,6 @@ title: Comment lire l'assembly et vérifier la compilation avec Aspose.Barcode
 url: /fr/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire l'assembly et vérifier la build avec Aspose.Barcode
 
 Si vous avez besoin de **comment lire les informations d'assembly** de la bibliothèque Aspose.Barcode, ce guide vous fournit une solution complète. Vous apprendrez également **comment obtenir les détails de version** et **comment vérifier les dates de build**, le tout en quelques lignes de code Python.
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment afficher la version d'Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Comment définir la licence dans Aspose.Barcode pour Python – Guide complet](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Comment générer un code-barres avec Aspose.Barcode en Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

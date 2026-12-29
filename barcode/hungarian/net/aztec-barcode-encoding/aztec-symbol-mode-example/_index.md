@@ -39,10 +39,6 @@ url: /hu/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec szimbólummód elsajátítása az Aspose.BarCode for .NET segítségével
 
 Ha gyorsan és megbízhatóan szeretne **create aztec barcode .net**-t készíteni, az Aspose.BarCode for .NET egy teljes körű API-t biztosít, amely a .NET Framework, a .NET Core és a .NET 5/6+ platformokon működik. Ebben az útmutatóban felfedezzük az Aztec négy szimbólummódját – Auto, FullRange, Compact és Rune – és megmutatjuk, hogyan válthat közöttük, valamint hogyan mentheti az eredményt képként. A végére képes lesz Aztec vonalkódokat beágyazni bármely .NET alkalmazásba néhány sor kóddal.
@@ -173,15 +169,8 @@ Ha kérdése van vagy további segítségre van szüksége, ne habozzon felkeres
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Aztec kódszöveg kódolás Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aztec bájtok kódolása barcode generator .net használatával](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ title: إنشاء باركود داتابار مكدس متعدد الاتجاه
 url: /ar/python-java/general/create-databar-stacked-omnidirectional-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي Databar مكدس متعدد الاتجاهات في بايثون
 
 هل احتجت يوماً إلى **إنشاء رمز شريطي databar مكدس متعدد الاتجاهات** في بايثون لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه الصعوبة عندما يتعاملون لأول مرة مع الفئة `BarcodeGenerator`. الخبر السار هو أن العملية بأكملها بسيطة إلى حد كبير بمجرد أن تفهم الخصائص الأساسية.
@@ -208,8 +204,3 @@ print("✅ Two PNG files created – AR15 and AR30")
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

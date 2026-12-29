@@ -32,10 +32,6 @@ title: 如何使用 C# 條碼產生器建立 DataBar 全向條碼
 url: /zh-hant/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 barcode generator C# 產生 DataBar Omni‑directional 條碼
 
 如果你需要一個 **barcode generator C#** 能產生高品質 PNG 圖像，本指南將為你提供完整說明。你將學習如何產生 barcode PNG 檔案、建立 DataBar Omni‑directional 條碼，並在不離開 IDE 的情況下調整條碼高度。
@@ -194,8 +190,3 @@ foreach (var gtin in gtins)
 - [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [使用 Aspose.BarCode .NET API 產生一維 Databar 2D 條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ru/java/barcode-rendering-techniques/rendering-barcode-graphics-object/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java: создание графики штрих‑кода Java
 
 В современных Java‑приложениях часто требуется **create barcode graphics java** для маркировки, учёта или систем билетов. С помощью **aspose barcode java** вы можете генерировать изображение штрих‑кода непосредственно в памяти и отрисовывать его на любом Java `Canvas` — без промежуточных файлов. Этот учебник проведёт вас через весь процесс, от настройки среды разработки до отображения штрих‑кода на Java `Canvas`.
@@ -209,17 +205,8 @@ class MyBarCode extends java.awt.Canvas {
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
 
-
 ## Связанные руководства
 
 - [Как создать изображение штрих‑кода и отобразить его в Java](/barcode/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
 - [Как создать изображения штрих‑кода code128 в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Создание QR‑кода Java с Aspose.BarCode – генерация нескольких штрих‑кодов в одном изображении](/barcode/java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

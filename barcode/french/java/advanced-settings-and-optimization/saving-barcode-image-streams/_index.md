@@ -49,10 +49,6 @@ url: /fr/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement d'une image de code-barres dans des flux en Java avec Aspose.BarCode
 
 Dans ce tutoriel, vous apprendrez **how to generate barcode java** et stockerez l'image résultante directement dans un flux mémoire. Enregistrer dans un flux évite les fichiers temporaires, réduit la surcharge d'E/S et facilite l'intégration du code-barres dans les réponses HTTP, les PDF ou les bases de données. Aspose.BarCode pour Java prend en charge plus de 30 symbologies de code-barres et peut rendre des images jusqu'à 10 000 × 10 000 pixels, vous offrant les performances et la qualité nécessaires aux scénarios d'entreprise à haut volume.
@@ -159,11 +155,3 @@ Aspose.BarCode pour Java offre une solution puissante et flexible pour les tâch
 - [Générer une image de code-barres Java et l'enregistrer dans une base de données](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Enregistrement d'images de code-barres dans différents formats](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Comment générer un code-barres Java et imprimer le code-barres avec Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

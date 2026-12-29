@@ -53,10 +53,6 @@ url: /id/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode java menggunakan API Aspose.BarCode
 
 Dalam panduan komprehensif ini Anda akan belajar cara menghasilkan barcode java dengan Aspose.BarCode, perpustakaan barcode java paling kaya fitur di pasar. Baik Anda membangun printer label desktop, sistem inventaris berbasis web, atau pipeline pemrosesan batch otomatis, langkah‑langkah di bawah ini memberi Anda kontrol penuh atas pemilihan simbol, dimensi visual, dan opsi lanjutan seperti patch code. Pada akhir tutorial Anda akan dapat membuat barcode berkualitas tinggi yang memenuhi spesifikasi industri dan dapat dijalankan secara skala.
@@ -165,10 +161,3 @@ A: Dalam kasus penggunaan umum, menghasilkan barcode Code128 berukuran 300 ×�
 - [Cara membuat barcode code128 Java dan mengatur tinggi bar](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

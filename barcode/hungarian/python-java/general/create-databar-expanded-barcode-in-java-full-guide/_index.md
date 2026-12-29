@@ -34,10 +34,6 @@ title: Databar Expanded vonalkód létrehozása Java-ban – teljes útmutató
 url: /hu/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded vonalkód létrehozása Java-ban – teljes útmutató
 
 Ha Java-ban **databar expanded vonalkódot** kell létrehoznod, ez a bemutató pontosan megmutatja, **hogyan generálj databar** képeket az Aspose.BarCode könyvtár segítségével. Emellett megtanulod, hogyan konfiguráld a **vonalkód generátor sorait** és **exportáld a vonalkód képet** PNG formátumban.
@@ -171,8 +167,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Hogyan hozzunk létre omnidirekcionális Databar vonalkódot C#-ban](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: C#에서 GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 �
 url: /ko/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 높이 조정 방법
 
 GS1 DataBar Omni‑Directional 바코드의 너비를 설정하는 것은 스캔 장비에 정확한 크기가 필요할 때 자주 수행하는 작업입니다. 이 튜토리얼에서는 **높이 변경 방법**도 배워 바코드가 레이아웃에 완벽히 맞도록 할 수 있습니다. 이 가이드는 프로젝트 설정부터 완전하게 실행 가능한 코드 샘플까지 전체 과정을 단계별로 안내합니다.
@@ -241,8 +237,3 @@ namespace BarcodeDemo
 - [C#에서 바코드 높이 변경 방법 – 완전 가이드](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C# 바코드 생성기 예제 – 너비 및 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [C# 바코드 생성기를 사용하여 DataBar Omni‑directional 바코드 생성하는 방법](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

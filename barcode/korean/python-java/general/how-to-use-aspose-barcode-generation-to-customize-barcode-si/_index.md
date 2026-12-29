@@ -33,10 +33,6 @@ title: C#에서 Aspose 바코드 생성으로 바코드 크기를 맞춤 설정�
 url: /ko/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose 바코드 생성을 사용하여 바코드 크기 맞춤하기
 
 Aspose 바코드 생성을 수행하고 출력의 정확한 크기를 제어해야 한다면, 이 가이드는 전체 과정을 보여줍니다. 모듈 너비 설정, 바 높이 변경, 결과를 PNG 이미지로 저장하는 방법을 몇 단계만에 확인할 수 있습니다.
@@ -167,8 +163,3 @@ namespace BarcodeDemo
 - [Aspose를 사용한 Java에서 바코드 차원 맞춤 방법](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Aspose.BarCode를 사용한 Java에서 사용자 정의 바코드 크기 설정](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Java에서 바코드 여백 설정 – Aspose로 바코드 이미지 간격 조정](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

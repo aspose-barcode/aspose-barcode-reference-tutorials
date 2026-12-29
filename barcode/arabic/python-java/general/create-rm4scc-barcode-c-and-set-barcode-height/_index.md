@@ -31,10 +31,6 @@ title: إنشاء باركود RM4SCC بـ C# وتحديد ارتفاع البا
 url: /ar/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي RM4SCC بلغة C# وتعيين ارتفاع الرمز الشريطي
 
 أنشئ رمزًا شريطيًا RM4SCC بلغة C# بسرعة باستخدام مكتبة Aspose.BarCode. يوضح هذا البرنامج التعليمي **كيفية تعيين ارتفاع الرمز الشريطي** وتخصيص الخصائص البصرية الأخرى بحيث يتناسب الرمز الشريطي مع تخطيطك بدقة.
@@ -143,8 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 انسخ الشيفرة التالية إلى `Program.cs`. قم ببناء المشروع وتشغيله؛ ستظهر ثلاثة ملفات PNG في مجلد `GeneratedBarcodes`.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -152,8 +146,3 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 - [كيفية إنشاء رمز شريطي code128 بلغة Java وتعيين ارتفاع الشريط](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [كيفية إنشاء منطقة صمت للرمز الشريطي .NET لـ Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [كيفية إنشاء رمز شريطي Aztec باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

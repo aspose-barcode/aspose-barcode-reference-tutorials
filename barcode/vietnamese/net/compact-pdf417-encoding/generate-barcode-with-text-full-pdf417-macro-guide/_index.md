@@ -30,10 +30,6 @@ title: Tạo mã vạch với văn bản – Hướng dẫn đầy đủ PDF417 
 url: /vi/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch với văn bản – Hướng dẫn đầy đủ PDF417 Macro
 
 Bạn đã bao giờ tự hỏi **cách tạo PDF417** mã vạch mà cũng nhúng văn bản tùy chỉnh chưa? Trong hướng dẫn này, bạn sẽ thấy chính xác cách **tạo mã vạch với văn bản** bằng Aspose.BarCode cho .NET, và chúng tôi sẽ hướng dẫn qua mọi cài đặt cần thiết cho một ký hiệu Macro PDF417. Không có phần thừa, chỉ có một ví dụ hoàn chỉnh, có thể chạy được mà bạn có thể đưa vào dự án ngay hôm nay.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
 - [Cách tạo mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

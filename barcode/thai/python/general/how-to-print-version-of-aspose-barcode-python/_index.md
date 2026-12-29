@@ -45,10 +45,6 @@ title: วิธีพิมพ์เวอร์ชันของ Aspose.Barco
 url: /th/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีพิมพ์เวอร์ชันของ Aspose.Barcode (Python)
 
 เคยสงสัย **วิธีพิมพ์เวอร์ชัน** ของไลบรารี Aspose.Barcode ขณะคุณกำลังดีบักหรือกำหนดค่าพายป์ไลน์ CI หรือไม่? มันเป็นขั้นตอนเล็กๆ แต่การข้ามขั้นตอนนี้อาจทำให้เกิดบั๊กลึกลับเมื่อไลบรารีบนเซิร์ฟเวอร์แตกต่างจากสำเนาในเครื่องของคุณ ในคู่มือนี้เราจะอธิบาย **วิธีรับเวอร์ชัน** และแม้กระทั่งครอบคลุม **วิธีตรวจสอบเวอร์ชัน** ความเข้ากันได้ก่อนที่คุณจะเริ่มสร้างบาร์โค้ด
@@ -248,8 +244,3 @@ Happy coding, and may your barcode scans always be spot‑on!
 - [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

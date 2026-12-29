@@ -34,10 +34,6 @@ title: Jak stworzyć PDF417 barcode image w C# – kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego PDF417 w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego PDF417** w aplikacji .NET, trafiłeś we właściwe miejsce. Niezależnie od tego, czy drukujesz etykiety boarding‑pass, kodujesz dane inwentaryzacyjne, czy budujesz system mobilnego biletowania, PDF417 zapewnia wysoką pojemność i dwuwymiarowe kody kreskowe. Ten przewodnik pokazuje, jak wygenerować obraz przy użyciu Aspose.BarCode oraz jak ustawić kolumny, aby kod kreskowy był jak najbardziej zwarty.
@@ -233,10 +229,3 @@ dotnet add package Aspose.BarCode
 - [Utwórz kod kreskowy Pdf417 z Aspose – kompletny przewodnik](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak wygenerować obraz kodu kreskowego Pdf417 w C# z Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Utwórz kod kreskowy Pdf417 w C# – przewodnik krok po kroku](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

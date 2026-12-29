@@ -31,10 +31,6 @@ title: バーコードジェネレーターのチュートリアル：C#で無�
 url: /ja/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレーターチュートリアル – C#で無効なコードをキャッチする
 
 **バーコードジェネレーターチュートリアル**を探していて、バーコード画像を生成するだけでなく、アプリケーションを不正な入力から保護したい場合は、ここが最適です。このガイドでは、ライブラリのインストール、バリデーションの設定、画像の生成、コードテキストが無効な場合の例外処理まで、完全なワークフローを順を追って解説します。
@@ -243,8 +239,3 @@ namespace BarcodeDemo
 - [Aspose.BarCode を使用したサプリメンタルスペースカスタマイズ付きバーコード画像の生成](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

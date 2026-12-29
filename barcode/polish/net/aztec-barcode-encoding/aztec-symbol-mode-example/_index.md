@@ -39,10 +39,6 @@ url: /pl/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie trybu symboli Aztec w Aspose.BarCode dla .NET
 
 Jeśli chcesz szybko i niezawodnie **create aztec barcode .net**, Aspose.BarCode dla .NET zapewnia w pełni funkcjonalne API działające na .NET Framework, .NET Core oraz .NET 5/6+. W tym samouczku przyjrzymy się czterem trybom Aztec Symbol Modes — Auto, FullRange, Compact i Rune — pokazując dokładnie, jak przełączać się między nimi i zapisać wynik jako obraz. Po zakończeniu będziesz mógł osadzać kody Aztec w dowolnej aplikacji .NET przy użyciu kilku linijek kodu.
@@ -173,15 +169,8 @@ Jeśli masz pytania lub potrzebujesz dalszej pomocy, nie wahaj się skontaktowa�
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Kodowanie tekstu Aztec przy użyciu Aspose.BarCode dla .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Kodowanie bajtów Aztec przy użyciu generatora kodów kreskowych .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak utworzyć kod Aztec z korekcją błędów w .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -56,10 +56,6 @@ title: Hogyan generáljunk vonalkód képet MacroPdf417 segítségével C#-ban
 url: /hu/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képet MacroPdf417 használatával C#‑ban
 
 Ha .NET alkalmazásban **vonalkód képet** kell **generálnia**, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg a **Aspose.BarCode for .NET** segítségével. Lépésről lépésre végigvezetünk egy **MacroPdf417 vonalkód** létrehozásán, a metaadatok konfigurálásán, és az eredmény PNG fájlként való mentésén.
@@ -184,8 +180,6 @@ A képfájl mérete nagyjából 30‑40 KB lesz, a választott `XDimension` é
 1. **Vizuális ellenőrzés** – A vonalkódnak egy sor egymásra rakott oszlopot kell mutatnia, körülötte csendes zónával (fehér margóval).  
 2. **Dekódolási teszt** – Használjon vonalkód‑olvasó alkalmazást vagy az Aspose.BarCode `BarCodeReader` osztályt a kép visszaolvasásához, és ellenőrizze, hogy minden metaadatmező helyesen be van-e ágyazva.  
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -193,8 +187,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [PDF417 vonalkód kép generálása Aspose.BarCode használatával C#‑ban – lépésről lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Hogyan generáljunk vonalkódot egyedi szöveggel az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Hogyan olvassunk vonalkódokat képből C#‑ban az Aspose.BarCode használatával – lépésről lépésre útmutató](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

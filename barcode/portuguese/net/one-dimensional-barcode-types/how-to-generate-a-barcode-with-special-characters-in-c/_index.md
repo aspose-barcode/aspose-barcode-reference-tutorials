@@ -55,10 +55,6 @@ title: Como gerar um código de barras com caracteres especiais em C#
 url: /pt/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar um código de barras com caracteres especiais em C#
 
 Se você precisa gerar um código de barras com caracteres especiais em C#, este guia mostra uma solução completa, pronta‑para‑executar. Seja codificando letras acentuadas como **Å** ou símbolos como **©**, os passos abaixo permitem criar um código de barras MacroPdf417 que preserva cada caractere exatamente como foi digitado.
@@ -181,8 +177,6 @@ Abordar esses pontos garante que como gerar barcode c# continue uma experiência
 
 Copie o programa completo abaixo para um novo projeto de console e execute-o. Nenhuma configuração adicional é necessária além do pacote NuGet.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -190,8 +184,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Código de barras com caracteres especiais – Guia completo para gerar PDF417 usando](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Como gerar imagem de código de barras com Aspose.BarCode em C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Como gerar imagem de código de barras PDF417 em C# com Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Πώς να δημιουργήσετε barcode πλανήτη με γεμ
 url: /el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κώδικα Planet με γεμιστές και κενές γραμμές
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνες κώδικα planet** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε τόσο τις εκδόσεις με γεμιστές γραμμές όσο και τις εκδόσεις με κενές γραμμές. Θα δείτε πώς να ορίσετε το πλάτος της γραμμής (X‑dimension), να εναλλάξετε την ιδιότητα `FilledBars` και να αποθηκεύσετε τα αποτελέσματα ως αρχεία PNG—όλα με τη βιβλιοθήκη Aspose.Barcode.
@@ -239,8 +235,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

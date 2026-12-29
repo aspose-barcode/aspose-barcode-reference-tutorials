@@ -64,10 +64,6 @@ title: Barcode dengan Karakter Khusus – Panduan Lengkap Membuat PDF417 Menggun
 url: /id/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode dengan Karakter Khusus – Panduan Lengkap untuk Menghasilkan PDF417 Menggunakan Aspose
 
 Pernah bertanya-tanya bagaimana cara membuat **barcode dengan karakter khusus** yang mencakup aksen, simbol, atau bahkan tanda hak cipta? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika data mereka berisi karakter seperti “Å”, “é”, atau “©”, dan contoh standar jarang menunjukkan cara menanganinya. Dalam tutorial ini kami akan membahas contoh konkret yang tidak hanya menyelesaikan masalah tersebut tetapi juga mendemonstrasikan **cara menghasilkan PDF417** barcode menggunakan pustaka Aspose.BarCode.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Mengenali Barcode PDF417 dengan Karakter Cina dalam Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Mengenali Barcode PDF417 dengan Karakter Turki dalam Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

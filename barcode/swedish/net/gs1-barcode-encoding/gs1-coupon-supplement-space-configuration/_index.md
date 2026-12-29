@@ -80,10 +80,6 @@ url: /sv/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 kupongtilläggsrymd konfiguration
 
 I den här handledningen kommer du att **skapa anpassat utrymme för streckkoden** för GS1 kupongtilläggsrymd med Aspose.BarCode för .NET. Att justera tilläggsutrymmet är avgörande när du behöver **öka streckkodsläsbarheten** på lågupplösta skannrar eller följa återförsäljares föreskrivna marginaler. I slutet av den här guiden kommer du att förstå varför tilläggsutrymmet är viktigt, hur du ställer in det programatiskt och hur du genererar bilder med olika pixelvärden.
@@ -195,10 +191,3 @@ Genom att följa stegen ovan vet du nu hur du **skapar anpassat utrymme för str
 
 - [Generera Aspose.BarCode Databar streckkod med .NET API – Rad‑ och kolumnkonfiguration](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Barcode PNG maken in Python – stapsgewijze handleiding
 url: /nl/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak barcode PNG in Python – stapsgewijze handleiding
 
 Als je **barcode PNG**-bestanden wilt maken vanuit je Python‑applicatie, laat deze tutorial je precies zien hoe. We lopen stap voor stap door **hoe je een barcode‑afbeelding genereert** met Aspose.BarCode en specifiek **een planet‑barcode genereert** met aangepaste afmetingen.
@@ -254,8 +250,3 @@ Door de bovenstaande stappen onder de knie te krijgen, weet je nu **hoe je progr
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

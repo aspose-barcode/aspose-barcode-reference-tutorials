@@ -56,10 +56,6 @@ title: Как сохранять изображения штрихкодов в 
 url: /ru/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранять изображения штрих‑кодов в C# – полное руководство
 
 Если вам нужно **how to save barcode** изображения в приложении .NET, этот учебник покажет готовое решение. Вы узнаете, как генерировать штрих‑коды PDF417, применять эмуляцию Code 128 и записывать полученные PNG‑файлы на диск.
@@ -227,8 +223,3 @@ license.SetLicense("Aspose.BarCode.lic");
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Utwórz obraz kodu kreskowego planety – przewodnik krok po kroku
 url: /pl/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # utwórz obraz kodu kreskowego planet – Kompletny samouczek C# Tutorial
 
 Zastanawiałeś się kiedyś **jak wygenerować kod kreskowy planet** dla systemu pocztowego lub aplikacji logistycznej? Nie jesteś pierwszym, który drapie się po głowie nad tym problemem. W tym samouczku przeprowadzimy Cię przez wszystko, czego potrzebujesz, aby **utworzyć obraz kodu kreskowego planet**, od podstaw klasy `BarcodeGenerator` po dostosowanie X‑dimension i zamianę wypełnionych pasków na puste.
@@ -306,8 +302,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Utwórz obraz kodu kreskowego C# – przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Utwórz obraz kodu kreskowego c# – konfiguracja wierszy i kolumn Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

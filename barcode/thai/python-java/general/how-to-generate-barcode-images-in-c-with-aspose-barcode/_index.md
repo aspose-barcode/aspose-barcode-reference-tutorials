@@ -48,10 +48,6 @@ title: วิธีสร้างภาพบาร์โค้ดใน C# ด
 url: /th/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน C# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** จากสตริงในแอปพลิเคชัน .NET คู่มือนี้จะให้โซลูชันที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธีสร้างบาร์โค้ดมาตรฐาน Planet และ RM4SCC ปรับความกว้างของบาร์เพื่อความอ่านง่าย และ **สร้างบาร์โค้ดเปล่า** ที่บาร์ไม่ได้เติมสี โค้ดทำงานกับ Aspose.BarCode for .NET รุ่นล่าสุด (v.24.10) และทำงานบน .NET 6 หรือใหม่กว่า
@@ -291,8 +287,3 @@ namespace BarcodeDemo
 - [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

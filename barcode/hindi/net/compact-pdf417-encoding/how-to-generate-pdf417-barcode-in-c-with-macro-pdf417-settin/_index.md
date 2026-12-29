@@ -35,10 +35,6 @@ title: C# में मैक्रो‑PDF417 सेटिंग्स के 
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड को C# में Macro‑PDF417 सेटिंग्स के साथ कैसे जनरेट करें
 
 यदि आपको दस्तावेज़ वर्कफ़्लो के लिए **PDF417 बारकोड कैसे जनरेट करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि Macro‑PDF417 पैरामीटर कैसे कॉन्फ़िगर करें, बारकोड आयाम सेट करें, और परिणाम को PNG इमेज के रूप में एक्सपोर्ट करें—सभी एक ही चलाने योग्य C# प्रोग्राम में।
@@ -204,8 +200,3 @@ namespace Pdf417MacroDemo
 - [Macro PDF417 के साथ C# में बारकोड जनरेट करें – पूर्ण उदाहरण](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [PDF417 बारकोड कैसे जनरेट करें – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [C# में कस्टम आयामों के साथ PDF417 बारकोड कैसे जनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

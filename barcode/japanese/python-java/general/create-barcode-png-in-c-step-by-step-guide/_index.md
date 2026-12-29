@@ -51,10 +51,6 @@ title: C#でバーコードPNGを作成する – ステップバイステップ
 url: /ja/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード PNG を作成 – ステップバイステップ ガイド
 
 C# で **バーコード PNG を作成** したい場合は、このチュートリアルが手順をすべて示します。スタック型全方向 DataBar バーコードを生成し、PNG ファイルとして保存し、**アスペクト比の変更方法** を学んで、さまざまなスキャン環境に合わせられるようになります。
@@ -198,7 +194,6 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 
 ここからは、他のバーコードタイプを試したり、色をカスタマイズしたり、ジェネレータをレポートや在庫管理システムに組み込んだりして、さらに活用の幅を広げてください。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
@@ -206,8 +201,3 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

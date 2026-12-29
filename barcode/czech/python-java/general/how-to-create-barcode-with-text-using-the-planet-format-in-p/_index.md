@@ -37,10 +37,6 @@ title: Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu
 url: /cs/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu
 
 Pokud potřebujete **vytvořit čárový kód s textem** pro poštovní systém, tento tutoriál vám přesně ukáže, jak na to. Uvidíte stručný, kompletní příklad, který generuje Planet čárový kód, upravuje rozlišení a uloží výsledek jako PNG obrázek.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód v Pythonu – kompletní krok‑za‑krokem průvodce](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Vytvořit čárový kód PNG v Pythonu – krok‑za‑krokem průvodce](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Jak vytvořit Planet čárový kód PNG pomocí Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

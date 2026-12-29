@@ -31,10 +31,6 @@ title: 如何在 C# 中生成 PDF417 条码——完整指南
 url: /zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成 PDF417 条形码 – 完整指南
 
 如果您需要为移动票证、身份证或库存标签**生成 PDF417 条形码**，本教程将准确展示如何操作。您将看到如何生成条形码图像、缩小其尺寸，以及仅用几行 C# 代码设置精确的条形码尺寸。
@@ -216,8 +212,3 @@ class Program
 - [如何在 C# 中生成 PDF417 条形码并设置条形码尺寸](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何在 C# 中生成微型 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /pl/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw marginesy kodu kreskowego Java
 
 ## Wprowadzenie
@@ -135,10 +131,3 @@ A: Pełną wersję Aspose.BarCode dla Javy możesz zakupić na [stronie zakupu](
 **Ostatnia aktualizacja:** 2026-04-23  
 **Testowane z:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

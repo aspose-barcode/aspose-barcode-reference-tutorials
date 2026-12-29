@@ -59,10 +59,6 @@ url: /hi/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java बारकोड रीडर लाइब्रेरी: Aspose.BarCode के साथ बारकोड अभिविन्यास का पता लगाएँ
 
 ## परिचय
@@ -182,10 +178,3 @@ A5: व्यापक कोड नमूने और उदाहरणों
 - [छवि से बारकोड पढ़ें – Java में Aspose.BarCode के साथ बारकोड क्षेत्र निष्कर्षण में महारत](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java में बारकोड पढ़ें: तेज़ इमेज प्रोसेसिंग के लिए उच्च प्रदर्शन बारकोड रीडर](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Aspose.BarCode का उपयोग करके Java में 1D बारकोड कैसे पढ़ें](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

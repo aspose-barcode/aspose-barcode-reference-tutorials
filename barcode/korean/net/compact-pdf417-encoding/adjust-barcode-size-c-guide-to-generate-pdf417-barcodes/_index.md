@@ -35,10 +35,6 @@ title: 바코드 크기 조정 – PDF417 바코드 생성 C# 가이드
 url: /ko/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 크기 조정 – PDF417 바코드 생성을 위한 전체 C# 튜토리얼
 
 바코드 **크기를 조정**하려고 시도했지만 흐릿하거나 읽을 수 없는 이미지가 나온 적이 있나요? 당신만 그런 것이 아닙니다. 티켓 시스템이든, 창고 라벨 프린터이든, 모바일 앱이든 많은 프로젝트에서 PDF417 바코드의 올바른 크기를 맞추는 것이 사용자 경험을 좌우합니다.
@@ -219,8 +215,3 @@ C#에서 X‑dimension과 열 수를 설정해 **바코드 크기 조정**을 �
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

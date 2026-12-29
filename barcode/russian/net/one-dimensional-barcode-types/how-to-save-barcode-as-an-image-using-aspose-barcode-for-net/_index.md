@@ -30,10 +30,6 @@ title: Как сохранить штрих‑код как изображени
 url: /ru/net/one-dimensional-barcode-types/how-to-save-barcode-as-an-image-using-aspose-barcode-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код как изображение с помощью Aspose.BarCode для .NET
 
 Если вам нужно знать **как сохранить штрих‑код**, сгенерированный Aspose.BarCode, это руководство предоставляет готовое решение. Вы увидите, как **создать штрих‑код с помощью Aspose**, настроить параметры MacroPdf417 и записать результат в PNG‑файл всего в несколько строк C#.
@@ -171,8 +167,6 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 
 Ниже приведена полная программа, объединяющая все шаги. Скопируйте её в новый консольный проект и запустите.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -180,8 +174,3 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

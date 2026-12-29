@@ -32,10 +32,6 @@ title: 如何儲存條碼 – C# 產生器指南
 url: /zh-hant/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存條碼 – 完整 C# 教程
 
 有沒有想過 **how to save barcode** 檔案直接從你的 C# 應用程式中儲存？你並不是唯一的——開發者經常需要可靠的方式來產生 DataBar，然後將該條碼影像匯出用於發票、票券或產品標籤。在本指南中，我們將逐步說明一個簡潔、端到端的解決方案，使用 **BarcodeGenerator** 類別，讓你能產生 DataBar、調整長寬比，最後只需幾行程式碼即可匯出條碼影像。
@@ -238,8 +234,3 @@ namespace BarcodeDemo
 - [如何使用 DataMatrix C40 以 PNG 儲存，搭配 Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

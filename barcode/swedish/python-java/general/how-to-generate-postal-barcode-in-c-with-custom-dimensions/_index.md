@@ -34,10 +34,6 @@ title: Hur man genererar poststreckkod i C# med anpassade dimensioner
 url: /sv/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du poststreckkod i C# med anpassade dimensioner
 
 Om du behöver generera poststreckkod i C# visar den här guiden hela arbetsflödet. Du får se hur du styr stapelhöjden, justerar streckkodens X‑dimension och väljer rätt bildformat för streckkoden.
@@ -234,8 +230,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

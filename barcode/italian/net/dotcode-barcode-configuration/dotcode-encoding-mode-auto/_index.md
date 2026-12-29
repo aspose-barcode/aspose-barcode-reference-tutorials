@@ -56,10 +56,6 @@ url: /it/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea codice a barre DotCode .NET (Modalità Auto) con Aspose.BarCode
 
 Quando si tratta di generare codici a barre in .NET, Aspose.BarCode per .NET si distingue come uno strumento versatile e potente che ti consente di **create dotcode barcode .net** rapidamente e in modo affidabile. Che tu sia uno sviluppatore esperto o alle prime armi, questo tutorial ti guida passo passo attraverso la modalità di codifica Auto, così potrai generare simboli DotCode di alta qualità senza problemi.
@@ -170,14 +166,9 @@ Per una personalizzazione più approfondita — ad esempio aggiungere testo legg
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutorial correlati
 
 - [Personalizza il rapporto d'aspetto DotCode con Aspose.BarCode per .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Crea immagine di codice a barre DotCode – righe e colonne (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Inizializzazione del lettore DotCode con Aspose.BarCode per .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

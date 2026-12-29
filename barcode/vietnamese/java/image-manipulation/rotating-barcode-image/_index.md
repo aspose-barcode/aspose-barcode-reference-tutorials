@@ -14,10 +14,6 @@ url: /vi/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay Hình Ảnh Mã Vạch trong Java
 
 ## Giới thiệu
@@ -133,10 +129,3 @@ Bạn đã học được **cách xoay mã vạch** trong Java bằng Aspose.Bar
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

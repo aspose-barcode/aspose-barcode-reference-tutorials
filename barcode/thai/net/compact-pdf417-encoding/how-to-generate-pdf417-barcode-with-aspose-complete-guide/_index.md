@@ -55,10 +55,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 ด้วย A
 url: /th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง PDF417** บาร์โค้ดด้วย Aspose โดยไม่ต้องค้นหาเอกสาร API ที่ไม่มีที่สิ้นสุดหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างระบบตั๋ว ระบบฉลากจัดส่ง หรือเอกสารที่ต้องการความปลอดภัย การเชี่ยวชาญ **วิธีสร้าง PDF417** เป็นทักษะที่มีประโยชน์สำหรับนักพัฒนา .NET ทุกคน
@@ -244,8 +240,3 @@ Aspose จะเข้ารหัสอักขระ Unicode อัตโน�
 - [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

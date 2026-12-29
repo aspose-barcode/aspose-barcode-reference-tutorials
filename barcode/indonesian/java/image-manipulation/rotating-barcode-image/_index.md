@@ -14,10 +14,6 @@ url: /id/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Gambar Barcode di Java
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ Anda kini telah mempelajari **cara memutar barcode** gambar di Java menggunakan 
 **Terakhir Diperbarui:** 2026-05-04  
 **Diuji Dengan:** Aspose.BarCode for Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

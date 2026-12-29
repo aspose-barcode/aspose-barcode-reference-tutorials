@@ -34,10 +34,6 @@ title: Crear imagen de código de barras postal y generar código de barras plan
 url: /es/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen de código de barras postal y generar código de barras Planet
 
 Cree una imagen de código de barras postal en C# usando la biblioteca Aspose.BarCode. Si necesita generar códigos de barras Planet o RM4SCC para aplicaciones de envío, este tutorial ofrece una solución completa y lista para ejecutar.
@@ -167,8 +163,6 @@ Si alguna imagen se ve distorsionada, revise lo siguiente:
 
 Copie el código a continuación en un nuevo proyecto de consola C#. Compila con .NET 6.0 y produce automáticamente los cuatro imágenes de códigos de barras.
 
-
-
 ## What Should You Learn Next?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
@@ -176,8 +170,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear una imagen de código de barras postal con alturas personalizadas en C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Cómo crear un código de barras RM4SCC y generar un código de barras Planet en C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Crear imagen de código de barras postal en C# – guía paso a paso](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

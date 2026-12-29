@@ -47,10 +47,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة رمز DataMatrix الشريطي C# – الوضع التلقائي
 
 في عالمنا الرقمي السريع اليوم، **كيفية قراءة datamatrix** بسرعة وموثوقية أمر أساسي لتتبع المخزون، ومعالجة المستندات الآمنة، والعديد من سيناريوهات الشركات الأخرى. يوضح هذا الدرس كيفية إنشاء رمز DataMatrix في وضع *Auto* باستخدام Aspose.BarCode لـ .NET ثم يوضح كيفية قراءة ذلك الرمز مرة أخرى في C#. سواءً كنت تتبع دليلًا تعليميًا للباركود أو تحتاج إلى عينة كود جاهزة للاستخدام، ستنتهي بحل جاهز للإنتاج يمكنك إدراجه في أي مشروع .NET.
@@ -163,10 +159,3 @@ using (BarCodeReader reader = new BarCodeReader(bitmap, DecodeType.DataMatrix))
 - [كيفية قراءة رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/)
 - [تكوين إلحاق منظم DataMatrix مع Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
 - [برمجة قارئ DataMatrix مع Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

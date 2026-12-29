@@ -33,10 +33,6 @@ title: Hogyan készítsünk micro PDF417 vonalkódot, és konvertáljuk PNG-re C
 url: /hu/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre micro PDF417 vonalkódot és konvertáljuk PNG-re C#-ban
 
 Ha .NET alkalmazásban **micro PDF417 vonalkódot** kell létrehoznod, ez a bemutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely generál egy szabványos Micro PDF417 vonalkódot és egy GS1‑kompatibilis változatot, majd **a vonalkódot PNG-re konvertálja** az olyan további felhasználásokhoz, mint a nyomtatás vagy a webes megjelenítés.
@@ -188,8 +184,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre micro pdf417 vonalkódot C#-ban és mentsük PNG-ként](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
 - [Vonalkód PNG létrehozása C#-ban – teljes útmutató a GS1 Micro PDF417-hez](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Micro PDF417 vonalkód generálása C#-ban – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

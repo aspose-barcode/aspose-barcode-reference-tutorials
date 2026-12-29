@@ -32,10 +32,6 @@ title: 条码生成器教程 – 创建 Planet PNG 条码
 url: /zh/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器教程 – 创建 Planet PNG 条形码
 
 如果您在寻找 **barcode generator tutorial**，本指南将准确展示如何使用 Python 生成 Planet（POSTNET）条形码、修改条形码尺寸并将其保存为 PNG 图像。无论您是需要用于邮件标签还是库存追踪的条形码，都能在几步内获得完整、可运行的示例。
@@ -215,8 +211,3 @@ if __name__ == "__main__":
 - [如何使用 Python 创建 Planet 条形码 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [完整的条形码生成器教程：在 Python 中创建 Planet 条形码](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [如何在 Python 中从条形码生成器示例保存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

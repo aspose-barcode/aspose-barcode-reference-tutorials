@@ -13,10 +13,6 @@ url: /nl/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Checksumvalidatie toepassen Java
 
 Het maken van betrouwbare barcodes is een kernvereiste voor elk systeem dat gegevens uitwisselt via visuele codes. In deze tutorial zult u **apply checksum validation java** toepassen met Aspose.BarCode, zodat elke gescande waarde wordt gecontroleerd op nauwkeurigheid voordat deze wordt verwerkt.
@@ -114,10 +110,3 @@ A: Raadpleeg de officiële [documentation](https://reference.aspose.com/barcode/
 **Laatste update:** 2026-04-08  
 **Getest met:** Aspose.BarCode 24.12 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

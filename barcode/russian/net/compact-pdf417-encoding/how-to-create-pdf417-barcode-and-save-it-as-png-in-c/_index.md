@@ -51,10 +51,6 @@ title: Как создать штрих‑код PDF417 и сохранить е
 url: /ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF417 barcode и сохранить его как PNG в C#
 
 Если вам нужно **создать PDF417 barcode** в приложении .NET, это руководство покажет вам, как это сделать. Вы получите готовый фрагмент кода C#, который генерирует высококачественный **barcode PNG** файл, и вы поймёте каждую настройку, влияющую на результат.
@@ -256,8 +252,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [Как создать pdf417 barcode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как сгенерировать micro pdf417 barcode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как создать PDF417 barcode в C# с компактным режимом](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

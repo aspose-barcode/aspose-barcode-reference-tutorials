@@ -69,10 +69,6 @@ url: /tr/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da barkod oluştururken ek nasıl eklenir
 
 ## Giriş
@@ -223,10 +219,3 @@ Lisansı **[Aspose purchase page](https://purchase.aspose.com/buy)** üzerinden 
 - [Java'da Barkod Oluşturma – Tam Konfigürasyon Rehberi](/barcode/java/barcode-configuration/)
 - [Java'da Checksum Doğrulama Uygulama – Aspose.BarCode Rehberi](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Java'da Aspose.Barcode Java Kullanarak Barkoda Başlık Ekleme](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

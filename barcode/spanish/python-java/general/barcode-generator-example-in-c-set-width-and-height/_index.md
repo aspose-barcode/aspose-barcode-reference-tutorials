@@ -35,10 +35,6 @@ title: Ejemplo de generador de códigos de barras en C# – establecer ancho y a
 url: /es/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de generador de códigos de barras en C# – establecer ancho y altura
 
 Si necesitas un **ejemplo de generador de códigos de barras** en C#, esta guía te muestra cómo establecer el ancho de la X‑dimension, cómo cambiar la altura de la barra y cómo generar un archivo de imagen de código de barras. Verás un programa completo y ejecutable que produce dos archivos PNG con diferentes alturas.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cómo establecer borde para la personalización de códigos de barras ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

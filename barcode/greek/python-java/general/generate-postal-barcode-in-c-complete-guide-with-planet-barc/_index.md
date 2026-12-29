@@ -53,10 +53,6 @@ title: Δημιουργία Ταχυδρομικού Barcode σε C# – Πλή�
 url: /el/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Planet Barcode
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε ταχυδρομικό barcode** σε ένα έργο .NET αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν λύσεις αποστολής, ειδικά όταν η ταχυδρομική υπηρεσία απαιτεί μια συγκεκριμένη συμβολογία **Planet**.
@@ -248,8 +244,3 @@ namespace PostalBarcodeDemo
 - [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Πώς να δημιουργήσετε Barcode – Code 39 Configuration με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /ar/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تخصيص الباركود – ترميز Code 16K باستخدام .NET
 
 ## مقدمة
@@ -113,14 +109,8 @@ A: استخدم طريقة `Validate` في Aspose.BarCode أو أي أداة ت�
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دليل مولد الباركود c# – تخصيص نسب عرض باركود Code 16K باستخدام Aspose.BarCode لـ .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [كيفية إنشاء منطقة هدوء للباركود لرمز Code 16K باستخدام Aspose.BarCode لـ .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [دروس شاملة وأمثلة على Aspose.BarCode لـ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ title: Come ridimensionare il codice a barre in C# con Aspose.BarCode – guida 
 url: /it/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridimensionare un codice a barre in C# con Aspose.BarCode – guida passo‑passo
 
 Se hai bisogno di **come ridimensionare un codice a barre** in un'applicazione .NET, questo tutorial mostra il codice esatto che puoi copiare‑incollare ed eseguire subito. Imparerai a **generare codice C# per barcode**, a regolare l'altezza delle barre e a **esportare immagini di barcode** senza uscire dal tuo IDE.
@@ -252,8 +248,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare e regolare l'altezza del barcode One-Dimensional Databar usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Come generare un barcode – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Come generare codici DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

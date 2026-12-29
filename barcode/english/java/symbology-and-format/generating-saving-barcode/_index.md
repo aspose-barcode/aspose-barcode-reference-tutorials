@@ -12,10 +12,6 @@ keywords:
 - how to save barcode image
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java generate barcode image
 
 ## Introduction
@@ -147,10 +143,3 @@ Congratulations! You have successfully learned **how to generate barcode java** 
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

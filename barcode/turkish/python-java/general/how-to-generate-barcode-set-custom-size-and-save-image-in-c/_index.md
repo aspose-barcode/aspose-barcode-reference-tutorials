@@ -34,10 +34,6 @@ title: C#'ta barkodu özel boyutta oluşturma ve resmi kaydetme
 url: /tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barkod Seti Özel Boyut Oluşturma ve Görüntüyü Kaydetme
 
 If you need to **how to generate barcode** in a .NET application, this tutorial shows you a complete solution. You’ll see how to adjust the **custom barcode size** and **save barcode image** files with just a few lines of C# code.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose ile PDF417 Barkodu Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec Barkodu Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

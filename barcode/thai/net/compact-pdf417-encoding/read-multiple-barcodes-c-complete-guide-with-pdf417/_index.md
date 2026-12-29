@@ -59,10 +59,6 @@ title: วิธีถอดรหัส PDF417 และอ่านบาร�
 url: /th/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีถอดรหัส PDF417 และอ่านบาร์โค้ดหลายรายการใน C#
 
 เคยสงสัยไหมว่า **อ่านหลายบาร์โค้ด C#** จากภาพเดียวได้อย่างไร? บางครั้งคุณอาจมีชุดฉลากการจัดส่ง, คอลลาจตั๋ว, หรือเอกสาร PDF417 ที่บรรจุหลายโค้ดไว้ในรูปเดียว ในงานประจำวันของผมก็เจอปัญหาแบบนี้—จนกระทั่งพบกับ `BarCodeReader` ของ Aspose.BarCode บทแนะนำนี้จะพาคุณผ่านการถอดรหัสบาร์โค้ดทุกตัวในภาพ, ตรวจสอบว่า PDF417 แต่ละอันอยู่ในโหมดคอมแพคต์ (truncated) หรือไม่, และจัดการผลลัพธ์อย่างเป็นระบบ
@@ -265,10 +261,3 @@ A: ไฟล์ไลเซนส์เดียวสามารถใช้�
 **Last Updated:** 2026-10-04  
 **Tested With:** Aspose.BarCode 23.9 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

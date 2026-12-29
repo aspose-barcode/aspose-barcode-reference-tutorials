@@ -11,9 +11,7 @@ weight: 12
 
  sure to preserve markdown formatting.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Vytvoření obrázku čárového kódu – jednorozměrný Code 93 s Aspose.BarCode
 
@@ -131,10 +129,3 @@ A: Komunitní fórum pro podporu a diskuze najdete na [Aspose.BarCode for .NET S
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

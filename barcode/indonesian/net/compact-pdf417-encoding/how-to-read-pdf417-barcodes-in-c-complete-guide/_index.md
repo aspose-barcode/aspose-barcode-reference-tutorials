@@ -34,10 +34,6 @@ title: Cara membaca kode batang PDF417 di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Kode Bar PDF417 di C# – Panduan Lengkap
 
 Jika Anda perlu **cara membaca PDF417** di aplikasi .NET, tutorial ini memberikan solusi siap‑jalankan. Anda akan belajar cara membaca beberapa kode bar dari satu gambar, mengekstrak set data MacroPdf417 lengkap, dan menampilkannya di konsol. Pendekatan ini bekerja dengan pustaka Aspose.BarCode untuk .NET dan hanya memerlukan beberapa baris kode.
@@ -219,17 +215,10 @@ Kompilasi dengan `dotnet build` dan jalankan dengan `dotnet run`. Konsol akan me
 
 - **Merekonstruksi file multipart** – kumpulkan semua segmen, urutkan berdasarkan `MacroPdf417SegmentID`, dan gabungkan `CodeText` ke
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Membuat Kode Bar PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
 - [Cara Membaca Kode Bar PDF417 dengan Karakter Turki di Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Cara Menggunakan Aspose untuk Kode Bar PDF417 (Cina) di Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

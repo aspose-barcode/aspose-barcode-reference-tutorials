@@ -32,10 +32,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 และก�
 url: /th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 และกำหนดขนาดใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด PDF417** ด้วย C# คู่มือนี้จะแสดงวิธีสร้างบาร์โค้ด ควบคุมขนาดของมัน และบันทึกผลลัพธ์เป็นไฟล์รูปภาพ ไม่ว่าคุณจะกำลังสร้างระบบตั๋ว ระบบฉลากโลจิสติกส์ หรือข้อมูลประจำตัวที่ปลอดภัย การเข้าใจรูปแบบ PDF417 จะทำให้คุณเข้ารหัสข้อมูลจำนวนมากในรูปแบบภาพที่กะทัดรัด
@@ -233,8 +229,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

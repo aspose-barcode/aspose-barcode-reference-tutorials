@@ -52,10 +52,6 @@ title: كيفية إنشاء صورة باركود باستخدام Aspose Barco
 url: /ar/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود باستخدام Aspose Barcode PDF417
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، فإن Aspose.BarCode يجعل المهمة سهلة. يوجهك هذا الدليل خلال **دورة توليد باركود** كاملة تنتج باركود Macro PDF417، تحفظه كملف PNG، وتتيح لك تعديل جميع البيانات الوصفية ذات الصلة.
@@ -234,8 +230,3 @@ namespace BarcodeDemo
 - [إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [كيفية قراءة الباركود من صورة باستخدام C# مع Aspose.BarCode – دليل خطوة بخطوة](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Python'da Planet formatını kullanarak metinle barkod nasıl oluşturulu
 url: /tr/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Planet formatını kullanarak metinli barkod oluşturma
 
 Eğer bir posta sistemi için **metinli barkod oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Planet barkodu üreten, çözünürlüğü ayarlayan ve sonucu PNG görüntüsü olarak kaydeden kısa ve uçtan uca bir örnek göreceksiniz.
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python'da barkod üretme – tam adım‑adım kılavuz](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Python'da barkod PNG oluşturma – adım‑adım kılavuz](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Python ile planet barkod PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

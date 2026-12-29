@@ -46,10 +46,6 @@ title: كيفية إنشاء باركود micro PDF417 في C# – دليل خط
 url: /ar/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شيفرة باركود micro PDF417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء شيفرة باركود micro PDF417** لنظام التذاكر، أو ملصق المخزون، أو المسح عبر الهاتف المحمول، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستشاهد برنامج C# الكامل الذي يولد صورة باركود بصيغة PNG، وتتعلم كيفية ضبط أبعاد الباركود، وتفهم كل خيار من خيارات التكوين.
@@ -206,8 +202,3 @@ namespace MicroPdf417Demo
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية توليد باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود Aztec باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

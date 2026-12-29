@@ -53,10 +53,6 @@ title: Wie man einen C#‑Barcode‑Generator für DataBar‑Codes verwendet
 url: /de/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen C# Barcode-Generator für DataBar-Codes verwendet
 
 Wenn Sie einen **c# barcode generator** benötigen, der DataBar stacked Omni‑Directional‑Symbole erzeugen kann, bietet Ihnen dieser Leitfaden eine komplette, sofort einsatzbereite Lösung. Sie sehen, wie Sie Barcode‑Bilder generieren, die X‑Dimension steuern und das Seitenverhältnis ändern, ohne die IDE zu verlassen.
@@ -262,17 +258,10 @@ Wenn Sie weiterforschen möchten, probieren Sie:
 
 Experimentieren Sie mit verschiedenen `AspectRatio`‑Werten, X‑Dimension‑Größen und Ausgabeformaten, um das exakte Ergebnis zu erzielen.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

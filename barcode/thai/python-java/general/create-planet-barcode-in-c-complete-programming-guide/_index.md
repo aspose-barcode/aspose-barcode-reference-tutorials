@@ -34,10 +34,6 @@ title: สร้างบาร์โค้ดดาวเคราะห์ใ�
 url: /th/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Planet ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 หากคุณต้องการ **สร้างบาร์โค้ด planet** ด้วย C# คู่มือนี้จะแสดงขั้นตอนที่ต้องทำอย่างละเอียด คุณยังจะได้เรียนรู้ **วิธีตั้งค่าขนาดบาร์โค้ด** เพื่อให้แถบมีความกว้างตามที่ต้องการอย่างแม่นยำ
@@ -214,8 +210,3 @@ class Program
 - [วิธีสร้าง quiet zone สำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [วิธีสร้าง Quiet Zone สำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec พร้อมการแก้ไขข้อผิดพลาดใน .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

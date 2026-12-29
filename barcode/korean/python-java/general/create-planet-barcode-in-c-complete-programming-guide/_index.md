@@ -34,10 +34,6 @@ title: C#로 행성 바코드 만들기 – 완전 프로그래밍 가이드
 url: /ko/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 플래닛 바코드 생성 – 완전 프로그래밍 가이드
 
 C#에서 **플래닛 바코드 생성**이 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. 또한 **바코드 크기 설정 방법**을 알아보게 되어 바가 원하는 정확한 너비로 렌더링됩니다.
@@ -214,8 +210,3 @@ class Program
 - [Aspose.BarCode for .NET을 사용한 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET을 사용한 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [.NET에서 오류 수정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

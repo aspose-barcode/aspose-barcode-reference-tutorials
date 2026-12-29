@@ -51,10 +51,6 @@ title: Buat barcode databar 4‑kolom di C# – panduan langkah demi langkah
 url: /id/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat barcode databar 4‑kolom di C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **membuat barcode databar 4‑kolom** di C#, tutorial ini akan menunjukkan secara tepat caranya. Kami akan memandu Anda menghasilkan barcode DataBar Expanded Stacked, mengonfigurasi empat kolom, dan menyimpan hasilnya sebagai gambar PNG.
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ schemas:
       on the chosen rows/columns configuration.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate DotCode Barcodes – Configuration Guide
 
 ## Introduction
@@ -150,9 +146,3 @@ Learn to configure DotCode Structured Append Mode with Aspose.BarCode for .NET a
 - [Customize DotCode Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode Extended Code Text Configuration with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode Encoding Mode (Auto) in Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -32,10 +32,6 @@ title: 如何在 C# 中使用條碼產生器產生 Macro PDF417
 url: /zh-hant/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用條碼產生器產生 Macro PDF417
 
 如果您需要一個 **barcode generator C#** 能夠產生帶有檔案層級中繼資料的 Macro PDF417 符號，本指南提供完整、可直接執行的解決方案。您將會看到如何設定條碼外觀、嵌入如檔案 ID 與段落計數等宏資訊，最後將結果儲存為 PNG 圖片。
@@ -214,8 +210,3 @@ namespace MacroPdf417Demo
 - [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何在 Java 中使用 Aspose.BarCode 從 PDF 讀取條碼](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [使用 Aspose.Barcode 建立 Codabar 條碼 – 產生器與讀取器 API](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

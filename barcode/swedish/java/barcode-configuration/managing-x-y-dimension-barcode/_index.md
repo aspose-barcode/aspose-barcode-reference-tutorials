@@ -68,10 +68,6 @@ url: /sv/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anpassar streckkodsdimensioner i Java med Aspose
 
 När du behöver **create barcode with Aspose** för etiketter, biljetter eller inventarieetiketter, är det avgörande att kontrollera den exakta storleken på varje stapel. I den här handledningen kommer du att lära dig **how to customize barcode** dimensioner — både X‑dimensionen (smal stapelbredd) och Y‑dimensionen (total stapelhöjd) — med hjälp av Aspose.BarCode Java API. I slutet kommer du att kunna **customize barcode**, **generate barcode image java**, och tryggt **create barcode with aspose** för vilket Java‑projekt som helst.
@@ -218,11 +214,3 @@ Att hantera X‑ och Y‑dimensioner med Aspose.BarCode för Java är enkelt. Ge
 - [Anpassad streckkodsstorlek Java – Konfigurera exakta dimensioner med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Hur man skapar små streckkodsetiketter i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Ställ in streckkodsmarginaler Java – Justera avstånd i streckkodsbild med Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

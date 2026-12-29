@@ -7,12 +7,7 @@ weight: 23
 url: /sv/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 streckkodskodning
-
 
 ## Introduktion
 dagens snabba affärs- och handelsvärld är behovet av effektiv och korrekt streckkodskodning viktigare än någonsin. GS1 streckkoder är standarden för produktidentifiering och spårbarhet, och att bemästra deras skapelse är en värdefull färdighet. Om du funderar på att fördjupa dig i världen av GS1-streckkoder har du kommit rätt.
@@ -71,10 +66,3 @@ Lär dig hur du skapar GS1-streckkod i C# och exporterar den som PNG med Aspose.
 Lär dig hur du skapar GS1-streckkoder i ASP.NET med Aspose.BarCode för .NET. Följ vår enkla steg‑för‑steg‑guide.
 ### [Hur man skapar streckkodsbild i C# med GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Lär dig snabbt generera GS1 MicroPDF417 streckkodsbild som PNG i C# med Aspose.BarCode för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

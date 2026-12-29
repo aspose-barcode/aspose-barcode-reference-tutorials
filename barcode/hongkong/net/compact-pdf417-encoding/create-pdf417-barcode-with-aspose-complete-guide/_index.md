@@ -29,10 +29,6 @@ title: 使用 Aspose 創建 PDF417 條形碼 – 完整指南
 url: /zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 建立 PDF417 條碼 – 完整指南
 
 是否曾需要 **建立 PDF417 條碼**，卻不確定哪個函式庫能輕鬆處理宏資訊？你並不孤單。在本教學中，我們將示範如何使用 Aspose.BarCode 函式庫 **產生 PDF417 條碼**，設定所有宏欄位，並將結果儲存為 PNG——只需幾行 C# 程式碼。
@@ -221,8 +217,3 @@ class Program
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼（西班牙語）](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 創建緊湊型 PDF417 條碼](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

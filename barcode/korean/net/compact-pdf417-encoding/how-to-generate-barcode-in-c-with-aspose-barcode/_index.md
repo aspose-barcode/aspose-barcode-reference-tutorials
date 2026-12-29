@@ -30,10 +30,6 @@ title: Aspose.BarCode를 사용하여 C#에서 바코드 생성하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode로 바코드 생성 방법
 
 .NET 프로젝트에서 **바코드 생성 방법**을 알아야 한다면, 이 튜토리얼은 Aspose.BarCode 라이브러리를 사용하여 전체 과정을 안내합니다. 또한 이미지가 UI 또는 인쇄 요구사항에 맞도록 **바코드 크기 설정** 방법도 배울 수 있습니다.
@@ -157,8 +153,3 @@ namespace BarcodeDemo
 - [C#에서 Aspose로 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose로 PDF417 바코드 생성 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [C#에서 바코드 생성 – Aspose.BarCode 완전 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

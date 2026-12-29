@@ -34,10 +34,6 @@ title: Wie man in C# einen PDF417-Barcode im kompakten Modus erstellt
 url: /de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen PDF417‑Barcode in C# mit kompaktem Modus erstellt
 
 Wenn Sie **einen PDF417‑Barcode** in einer .NET‑Anwendung **erstellen** müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie Sie **den kompakten Modus aktivieren**, die Anzahl der Spalten festlegen und das Ergebnis als PNG‑Bild mit der BarcodeGenerator‑C#‑Bibliothek speichern.
@@ -183,17 +179,10 @@ Sie können den Barcode mit jeder PDF417‑Scanner‑App prüfen (es gibt zahlre
 
 Sie wissen jetzt, wie man **einen PDF417‑Barcode** in C# erstellt, **den kompakten Modus aktiviert**, **Spalten festlegt** und die **Barcode‑Generator‑C#‑API** nutzt, um einen Barcode zu erzeugen, der reale Größenbeschränkungen erfüllt. Wenden Sie diese Schritte in jedem .NET‑Projekt an, das kompakte, hochdichte Barcodes benötigt, und übertragen Sie das Muster bei Bedarf auf andere Barcode‑Formate. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

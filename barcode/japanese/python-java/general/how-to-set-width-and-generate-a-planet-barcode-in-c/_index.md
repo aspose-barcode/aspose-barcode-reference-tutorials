@@ -30,10 +30,6 @@ title: C#で幅を設定し、Planetバーコードを生成する方法
 url: /ja/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で幅を設定し Planet バーコードを生成する方法
 
 Planet バーコードの **幅の設定方法** が必要な場合、このガイドでは完全な手順を示します。また、**空のバーの作成方法**、**バーの塗りつぶし方法**、そして Aspose.BarCode for .NET を使用した **Planet バーコードの生成方法** も確認できます。
@@ -180,8 +176,3 @@ Both barcodes generated successfully.
 - [C# で Planet バーコード画像を作成 – 郵便バーコードの生成方法](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Java で空バー付き Code128 バーコードを作成する方法](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Java で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

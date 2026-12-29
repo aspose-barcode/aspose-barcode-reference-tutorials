@@ -31,10 +31,6 @@ title: C#でRM4SCCバーコードを作成し、プラネットバーコード�
 url: /ja/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で RM4SCC バーコードを作成し、Planet バーコードを生成する方法
 
 郵便用途で **RM4SCC バーコードを作成** する必要がある場合、本ガイドでは正確な手順を示します。また、**Planet バーコードを自動高さと固定高さの両方で生成** する方法も学べるので、同じコードであらゆる郵便シンボルに対応できます。
@@ -215,8 +211,3 @@ class Program
 - [C# で RM4SCC バーコードを作成 – 高さ設定の完全ガイド](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [C# 用バーコードジェネレータ – Planet バーコードと RM4SCC の例を作成](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C# で郵便バーコードを生成 – Planet バーコードを含む完全ガイド](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

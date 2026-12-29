@@ -55,10 +55,6 @@ title: Jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode
 url: /pl/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać kod kreskowy z obrazu w C# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **jak odczytać kod kreskowy z obrazu** w aplikacji .NET, ten przewodnik pokazuje dokładne kroki z Aspose.BarCode. Niezależnie od tego, czy przetwarzasz zeskanowane dokumenty, paragony czy etykiety inwentaryzacyjne, zobaczysz, jak odczytać kod kreskowy, pobrać metadane Macro PDF417 i obsłużyć typowe przypadki brzegowe.
@@ -299,8 +295,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Odczytaj kod kreskowy z obrazu C# – kompletny przewodnik z Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Jak utworzyć kod kreskowy macro PDF417 w C# przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

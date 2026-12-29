@@ -31,10 +31,6 @@ title: C# ile DataBar Expanded Stacked kullanarak barkod oluşturucu örneği na
 url: /tr/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barkod oluşturucu örneği – C#'ta DataBar Expanded Stacked barkodları oluşturma
 
 Eğer .NET projesinde çalışan bir **barcode generator example**'a ihtiyacınız varsa, bu kılavuz Aspose.BarCode kütüphanesini kullanarak C#'ta barkod oluşturmayı tam olarak gösterir. Hem sütun‑tabanlı hem de satır‑tabanlı bir düzen için DataBar Expanded Stacked barkodunu nasıl yapılandıracağınızı göreceksiniz ve PNG görüntüler üreten, doğrudan çalıştırılabilir kod alacaksınız.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Barkod Oluşturucu Örneği – Sütunları, Satırları Ayarla ve Görüntüyü Dışa Aktar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [.NET API Kullanarak Aspose.BarCode Databar Barkodu Oluştur – Satır ve Sütun Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [C#'ta Barkod Oluşturucu Örneği – Genişlik ve Yükseklik Ayarla](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

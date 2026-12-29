@@ -33,10 +33,6 @@ title: วิธีบันทึกภาพบาร์โค้ดและ�
 url: /th/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกรูปภาพบาร์โค้ดและตั้งค่าอัตราส่วนภาพใน C#
 
 หากคุณต้องการทราบ **วิธีบันทึกรูปภาพบาร์โค้ด** ใน C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ เราจะครอบคลุม **วิธีตั้งค่าอัตราส่วนภาพ** สำหรับบาร์โค้ด DataBar Stacked Omnidirectional เพื่อให้คุณควบคุมความหนาแน่นของสัญลักษณ์ที่สร้างขึ้น ในตอนท้ายของบทเรียนคุณจะมีไฟล์ PNG สองไฟล์—แต่ละไฟล์มีอัตราส่วนภาพที่แตกต่างกัน—ถูกบันทึกลงในโฟลเดอร์ที่คุณเลือก
@@ -203,8 +199,3 @@ class Program
 - [วิธีสร้างรูปภาพบาร์โค้ดใน C# ด้วย DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [วิธีสร้างรูปภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [วิธีบันทึกรูปภาพบาร์โค้ดใน C# ด้วย BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

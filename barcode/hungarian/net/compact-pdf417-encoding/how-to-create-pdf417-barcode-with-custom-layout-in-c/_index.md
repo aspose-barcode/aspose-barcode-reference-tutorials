@@ -46,10 +46,6 @@ title: Hogyan készítsünk PDF417 vonalkódot egyedi elrendezéssel C#-ban
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-custom-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása egyedi elrendezéssel C#-ban
 
 Ha **pdf417 barcode létrehozása** egy jegyrendszerhez, készletcímkéhez vagy mobil‑app szkenneléshez szükséges, ez a bemutató a teljes folyamatot mutatja be. Megtudja, hogyan generálhat PDF417‑et gyorsan, és hogyan testreszabhatja a PDF417 beállításait, például az oszlopokat és sorokat, hogy a vonalkód illeszkedjen a tervezési korlátokhoz.
@@ -251,8 +247,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hogyan generáljunk vonalkódot és testreszabjuk a PDF417 vonalkódot C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
 - [Hogyan hozzunk létre PDF417 vonalkódot és exportáljunk PNG‑t C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

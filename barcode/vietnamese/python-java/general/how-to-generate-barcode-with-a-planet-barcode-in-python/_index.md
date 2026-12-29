@@ -59,10 +59,6 @@ title: Cách tạo mã vạch bằng mã Planet trong Python
 url: /vi/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch Planet trong Python
 
 Nếu bạn muốn biết **cách tạo mã vạch** trong Python, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Chúng tôi cũng sẽ chỉ cho bạn cách **tạo mã vạch planet** với kích thước tùy chỉnh và các thanh trống, sau đó lưu kết quả dưới dạng ảnh PNG.
@@ -238,8 +234,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

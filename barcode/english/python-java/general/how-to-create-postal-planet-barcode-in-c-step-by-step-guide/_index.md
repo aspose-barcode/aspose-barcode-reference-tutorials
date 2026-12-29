@@ -35,10 +35,6 @@ title: How to create postal planet barcode in C# – step‑by‑step guide
 url: /python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create postal planet barcode in C# – step‑by‑step guide
 
 If you need to **create postal planet barcode** images in a .NET application, this tutorial shows you a ready‑to‑run solution. Whether you’re building a mailing‑label system or an address‑verification tool, you’ll see exactly how to generate both filled‑bars and empty‑bars variants with the Aspose.Barcode `BarcodeGenerator` class.
@@ -172,17 +168,10 @@ You now know how to **create postal planet barcode** images in C# using the Aspo
 
 Ready to explore more? Try generating other postal symbologies (e.g., **Postnet** or **Intelligent Mail**) or combine the barcode with a PDF label using Aspose.PDF. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

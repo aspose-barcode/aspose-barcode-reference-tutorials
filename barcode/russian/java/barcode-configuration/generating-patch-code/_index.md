@@ -71,10 +71,6 @@ url: /ru/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать патч‑штрихкод Java с Aspose.BarCode
 
 ## Введение
@@ -228,11 +224,3 @@ A: Документация доступна по ссылке [Aspose.BarCode f
 - [Создать штрихкод с Aspose — задать размеры X и Y в Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Генерировать штрихкод Java — установить разрешение изображения с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Как создать изображения штрихкода code128 в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

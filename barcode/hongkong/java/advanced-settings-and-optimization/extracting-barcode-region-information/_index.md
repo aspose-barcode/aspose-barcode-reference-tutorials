@@ -51,10 +51,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/extracting-barcode-region-
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何讀取 barcode java 並從圖像中提取區域
 
 在現代 Java 應用程式中，**從圖像讀取條碼** 是常見需求——無論是建構庫存系統、票證驗證器，或是行動優先解決方案。Aspose.BarCode for Java 讓此工作變得簡單，只需幾行程式碼即可提取精確的條碼區域資訊。在本教學中，我們將完整示範 **java 條碼讀取範例**，說明如何 **在圖像中辨識條碼**，並解釋為何提取條碼區域對後續處理至關重要。
@@ -180,10 +176,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

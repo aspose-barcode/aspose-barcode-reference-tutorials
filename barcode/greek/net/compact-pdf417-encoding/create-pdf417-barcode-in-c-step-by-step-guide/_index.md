@@ -54,10 +54,6 @@ title: Δημιουργία PDF417 barcode σε C# – οδηγός βήμα‑�
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF417 barcode σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **δημιουργία PDF417 barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα PDF417 barcode και πώς να αποθηκεύσετε την εικόνα του barcode ως αρχείο PNG. Θα έχετε μια συμπαγή εικόνα που λειτουργεί εξαιρετικά για σάρωση με κινητά, συστήματα έκδοσης εισιτηρίων ή εκτυπωτές ετικετών.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

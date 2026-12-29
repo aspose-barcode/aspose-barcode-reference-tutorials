@@ -53,10 +53,6 @@ title: C#でPDF417バーコードを生成する方法 – 完全プログラミ
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDF417バーコードを生成する方法 – 完全プログラミングガイド
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このガイドで具体的な手順を示します。PDF417 バーコードを作成し、サイズを設定し、PNG 画像として保存する、完全に実行可能なサンプルを見ることができます。
@@ -239,8 +235,3 @@ class Program
 - [カスタム寸法で C# の PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [C# で PDF417 バーコードを生成し、サイズを設定する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Barcode Generator を使用して C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

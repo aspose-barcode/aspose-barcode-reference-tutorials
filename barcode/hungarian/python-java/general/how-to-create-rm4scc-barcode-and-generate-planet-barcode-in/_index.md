@@ -35,10 +35,6 @@ title: Hogyan készítsünk RM4SCC vonalkódot és generáljunk planet vonalkód
 url: /hu/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre RM4SCC vonalkódot és generáljunk planet vonalkódot C#-ban
 
 Ha **RM4SCC vonalkódot** kell létrehoznod postai alkalmazásokhoz, ez az útmutató pontos lépéseket mutat. Emellett megtanulod, hogyan **generálj planet vonalkódot** automatikus és fix magassággal, így ugyanaz a kód bármely postai szimbólumra alkalmazható.
@@ -221,8 +217,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

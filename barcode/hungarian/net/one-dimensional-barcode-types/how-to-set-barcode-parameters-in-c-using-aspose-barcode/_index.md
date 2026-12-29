@@ -33,10 +33,6 @@ title: Hogyan állítsuk be a vonalkód paramétereit C#-ban az Aspose.BarCode h
 url: /hu/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód paramétereit C#-ban az Aspose.BarCode használatával
 
 Ha **how to set barcode** beállításokra van szükséged egy C# projektben, ez az útmutató bemutatja a teljes folyamatot. Megtanulod, hogyan hozhatsz létre vonalkódot, konfigurálhatod az X‑dimenziót, választhatod ki az oszlopszámot, és mentheted az eredményt PNG fájlként – mindezt egyetlen, futtatható példával.
@@ -197,8 +193,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/)
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

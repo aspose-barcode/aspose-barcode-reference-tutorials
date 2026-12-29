@@ -34,10 +34,6 @@ title: 'Streckkodsgeneratorhandledning: skapa och anpassa streckkoder'
 url: /sv/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑generatorhandledning: skapa och anpassa streckkoder
 
 Om du behöver en **barcode‑generatorhandledning**, guidar den här handledningen dig genom hela processen att skapa en streckkod från text, anpassa dess utseende och exportera den som en bild. Oavsett om du bygger ett fraktetikett‑system eller ett produktinventeringsverktyg, kommer du att se hur du anpassar streckkodens dimensioner, färger och filformat med bara några rader kod.
@@ -186,8 +182,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lär dig hur du genererar och placerar streckkodstext i Java med Aspose.BarCode – Anpassa text och stil](/barcode/english/java/text-and-styling/)
 - [Hur man skapar code128‑streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Hur man genererar streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

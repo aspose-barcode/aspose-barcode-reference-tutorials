@@ -52,10 +52,6 @@ title: Hoe PDF417-barcode te genereren in C# met macro‑ondersteuning
 url: /nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417‑barcode te genereren in C# met macro‑ondersteuning
 
 Als je een PDF417‑barcode in C# moet genereren, laat deze gids je een complete, kant‑klaar werkende oplossing zien. Of je nu een logistiek label‑systeem bouwt of grote datablocks codeert, je ziet hoe je PDF417‑barcode‑instellingen configureert, een macro PDF417‑barcode maakt en het resultaat opslaat als een PNG‑afbeelding.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

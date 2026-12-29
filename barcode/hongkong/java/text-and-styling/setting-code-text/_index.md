@@ -49,10 +49,6 @@ url: /zh-hant/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Code128 條碼（Java） – 使用 Aspose.BarCode 設定條碼文字
 
 在本教學中，您將學習如何使用 Aspose.BarCode Java 函式庫 **建立 Code128 條碼（Java）**。無論是建置庫存系統、文件追蹤解決方案，或任何需要條碼的應用程式，我們都會一步步帶您完成——從實例化 **Code128** 條碼到自訂條碼文字以及微調條寬。完成後，您將得到一張可直接嵌入任意位置的即用圖像。
@@ -153,18 +149,11 @@ Aspose.BarCode for Java 提供完整功能集，簡化跨平台條碼產生。�
 **測試環境：** Aspose.BarCode 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Java 中建立 Data Matrix 條碼並設定條碼文字位置](/barcode/java/text-and-styling/setting-code-text-location/)
 - [如何在 Java 中使用 Aspose.BarCode 設定條碼文字顏色](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [在 Java 中產生條碼 – 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

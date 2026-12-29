@@ -32,10 +32,6 @@ title: Hur man läser PDF417‑streckkoder i C# – komplett guide
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser PDF417‑streckkoder i C# – komplett guide
 
 Om du behöver **hur man läser PDF417** staplar i en .NET‑applikation, ger den här handledningen dig en färdig‑till‑körning‑lösning. Du kommer att lära dig hur du läser flera streckkoder från en enda bild, extraherar hela MacroPdf417‑datamängden och visar den i konsolen. Tillvägagångssättet fungerar med Aspose.BarCode för .NET‑biblioteket och kräver bara några få rader kod.
@@ -224,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man genererar PDF417‑streckkod – kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man läser PDF417‑streckkoder med turkiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Hur man använder Aspose för PDF417‑streckkod (kinesiska) i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

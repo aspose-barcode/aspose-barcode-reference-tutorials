@@ -13,10 +13,6 @@ url: /th/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มขอบให้กับภาพบาร์โค้ดใน Java
 
 ## บทนำ
@@ -87,10 +83,3 @@ A: แม้ว่า Aspose.BarCode จะสามารถสร้างภ�
 **อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

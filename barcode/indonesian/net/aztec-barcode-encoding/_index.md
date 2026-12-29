@@ -63,10 +63,6 @@ url: /id/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengkodean Barcode Aztec
 
 Apakah Anda siap menyelami dunia Pengkodean Barcode Aztec dan belajar cara **membuat barcode Aztec** dengan Aspose.BarCode untuk .NET? Perpustakaan ini memberi Anda kontrol penuh atas ukuran, koreksi kesalahan, dan representasi data, menjadikannya ideal untuk segala hal mulai dari tiket seluler hingga pelacakan inventaris.
@@ -168,15 +164,8 @@ A: Lisensi evaluasi gratis tersedia untuk pengujian; lisensi komersial diperluka
 **Diuji Dengan:** Aspose.BarCode 24.12 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Pengkodean Byte Aztec menggunakan generator barcode .NET](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Cara membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

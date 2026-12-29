@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό barcode σ�
 url: /el/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# – παράδειγμα Planet
 
 Εάν χρειάζεστε να δημιουργήσετε ταχυδρομικό barcode σε C#, αυτός ο οδηγός σας καθοδηγεί βήμα-βήμα σε μια πλήρη λύση. Θα δείτε ένα πρακτικό παράδειγμα barcode Planet που κωδικοποιεί μια αριθμητική συμβολοσειρά, σας επιτρέπει να ορίσετε το πλάτος του barcode και αποθηκεύει τόσο τις εικόνες με γεμιστές όσο και με κενές γραμμές.
@@ -237,8 +233,3 @@ namespace PostalBarcodeDemo
 - [Πώς να δημιουργήσετε barcode Planet με γεμιστές και κενές γραμμές](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Πώς να ορίσετε πλάτος και να δημιουργήσετε barcode Planet σε C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

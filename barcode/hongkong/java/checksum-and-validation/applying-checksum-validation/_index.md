@@ -12,10 +12,6 @@ url: /zh-hant/java/checksum-and-validation/applying-checksum-validation/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 套用校驗碼驗證 Java
 
 建立可靠的條碼是任何透過視覺代碼交換資料的系統的核心需求。在本教學中，您將 **apply checksum validation java** 與 Aspose.BarCode，確保每個掃描的值在處理前都經過準確性驗證。
@@ -113,10 +109,3 @@ A: 請參考官方 [文件](https://reference.aspose.com/barcode/java/)，其中
 **最後更新：** 2026-04-08  
 **測試環境：** Aspose.BarCode 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

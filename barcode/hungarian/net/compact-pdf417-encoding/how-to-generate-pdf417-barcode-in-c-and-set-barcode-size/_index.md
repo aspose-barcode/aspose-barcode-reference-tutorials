@@ -33,10 +33,6 @@ title: Hogyan generáljunk PDF417 vonalkódot C#-ban, és állítsuk be a vonalk
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#-ban és állítsuk be a vonalkód méretét
 
 Ha **PDF417 vonalkódot** kell generálnod egy .NET alkalmazásban, ez az útmutató végigvezet a teljes folyamaton. Megmutatjuk pontosan, **hogyan generáljunk PDF417**-et az Aspose.BarCode segítségével, hogyan állítsuk be a **vonalkód méretét**, és hogyan hozzunk létre egy kompakt PNG-t, amely beágyazható jelentésekbe vagy mobilalkalmazásokba.
@@ -194,8 +190,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

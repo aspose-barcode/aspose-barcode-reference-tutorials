@@ -52,10 +52,6 @@ title: Как сгенерировать штрих‑код PDF417 в C# с п�
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код PDF417 в C# с поддержкой макросов
 
 Если вам нужно сгенерировать штрих‑код PDF417 в C#, это руководство покажет готовое решение, которое можно сразу запустить. Независимо от того, создаёте ли вы систему этикеток для логистики или кодируете большие блоки данных, вы увидите, как настроить параметры PDF417, создать макрос‑штрих‑код PDF417 и сохранить результат в виде PNG‑изображения.
@@ -209,8 +205,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [Как генерировать штрих‑коды PDF417 в C# с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Как создать макрос‑PDF417 штрих‑код в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Как сохранить штрих‑код и сгенерировать PDF417 с Aspose в C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

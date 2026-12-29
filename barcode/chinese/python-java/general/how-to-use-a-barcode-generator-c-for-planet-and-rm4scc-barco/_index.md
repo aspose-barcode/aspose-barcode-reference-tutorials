@@ -53,10 +53,6 @@ title: 如何在 C# 中使用条码生成器生成 Planet 和 RM4SCC 条码
 url: /zh/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用条码生成器生成 Planet 和 RM4SCC 条码
 
 如果您需要一个 **barcode generator C#**，能够生成 Planet 条码图像并控制精确的条码高度，本教程将详细演示。您将看到自动尺寸和固定高度两种技术，以及每种设置背后的原理。
@@ -236,8 +232,3 @@ foreach (var val in values)
 - [如何在 C# 中设置宽度并生成 Planet 条码](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C# 条码生成器示例 – 设置宽度和高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [如何使用 Barcode Generator C# 保存条码图像 – 步骤指南](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

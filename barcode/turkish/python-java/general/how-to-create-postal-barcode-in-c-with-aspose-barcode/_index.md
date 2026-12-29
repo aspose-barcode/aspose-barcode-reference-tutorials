@@ -59,10 +59,6 @@ title: C# ile Aspose.Barcode kullanarak posta barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Barcode kullanarak posta barkodu nasıl oluşturulur
 
 Bir posta gönderim sistemi için **posta barkodu oluşturmanız** gerekiyorsa, bu kılavuz C#'ta bunu tam olarak nasıl yapacağınızı gösterir. **Barkod dosyalarını nasıl kaydedeceğinizi**, dolu ve boş çubuk stilleri arasında geçiş yapmayı ve Aspose.Barcode kütüphanesini kullanarak **Planet barkodu** görüntüleri oluşturmayı öğreneceksiniz.
@@ -234,17 +230,10 @@ Bu varyasyonları denedikçe, **barkod c# nasıl oluşturulur** çözümlerinde 
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [C# ile Aspose kullanarak posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
 - [C# – planet örneği ile posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
 - [C# ile özel boyut ve PNG çıktısı ile posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

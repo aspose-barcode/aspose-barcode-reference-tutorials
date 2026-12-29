@@ -10,10 +10,6 @@ url: /el/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Barcodes Patch Code με Aspose.BarCode για .NET
 
 Σε αυτό το tutorial θα μάθετε **πώς να δημιουργείτε barcodes Patch Code με aspose barcode .net**. Τα Patch Code είναι δισδιάστατα σύμβολα που βοηθούν στην οργάνωση και ανάκτηση εγγράφων σε μεγάλες αρχειοθήκες. Στο τέλος αυτού του οδηγού θα μπορείτε να προσθέσετε barcodes Patch Code σε οποιαδήποτε εφαρμογή .NET με λίγες μόνο γραμμές κώδικα.
@@ -139,10 +135,3 @@ gen.Save($"{path}PatchCodeA4WithQR.png", BarCodeImageFormat.Png);
 **Τελευταία ενημέρωση:** 2026-03-02  
 **Δοκιμασμένο με:** Aspose.BarCode 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

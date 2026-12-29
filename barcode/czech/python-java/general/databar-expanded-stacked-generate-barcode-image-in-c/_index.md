@@ -62,10 +62,6 @@ title: 'Databar expanded stacked: vytvořit obrázek čárového kódu v C#'
 url: /cs/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: generování obrázku čárového kódu v C#
 
 Pokud potřebujete v C# vygenerovat obrázek čárového kódu **databar expanded stacked**, tento návod vám přesně ukáže **jak generovat čárové kódy** s vlastními rozvrženími sloupců a řádků. Uvidíte, jak nastavit sloupce, jak nastavit řádky a jak uložit vzniklé obrázky, aniž byste opustili IDE.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vygenerovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

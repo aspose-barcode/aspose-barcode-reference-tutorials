@@ -36,10 +36,6 @@ title: Databar Expanded Stacked vonalkód generálása C#‑ban
 url: /hu/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded Stacked vonalkód generálása C#-ban
 
 Ha C#-ban kell **Databar Expanded Stacked** vonalkódot generálnod, ez az útmutató pontosan megmutatja, **hogyan hozhatsz létre vonalkód** képeket egyedi sorokkal és oszlopokkal. Meg fogod látni, **hogyan állítható be a sorok száma**, hogyan állítható be az oszlopok száma, és hogyan **generálhatók vonalkód képfájlok** az Aspose.BarCode `BarcodeGenerator` osztály segítségével.
@@ -191,8 +187,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – komplett C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Hogyan változtassuk meg a vonalkód méretét C#‑ban DataBar Stacked használatával](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: vonalkód kép generálása C#‑ban](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

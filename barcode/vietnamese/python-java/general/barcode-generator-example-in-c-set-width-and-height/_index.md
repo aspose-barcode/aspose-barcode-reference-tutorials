@@ -34,10 +34,6 @@ title: Ví dụ tạo mã vạch bằng C# – thiết lập chiều rộng và 
 url: /vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ tạo mã vạch bằng C# – đặt chiều rộng và chiều cao
 
 Nếu bạn cần một **ví dụ tạo mã vạch** bằng C#, hướng dẫn này sẽ chỉ cho bạn cách đặt chiều rộng X‑dimension, cách thay đổi chiều cao thanh, và cách tạo tệp hình ảnh mã vạch. Bạn sẽ thấy một chương trình hoàn chỉnh, có thể chạy được, tạo ra hai tệp PNG với các chiều cao khác nhau.
@@ -211,17 +207,10 @@ Sao chép mã vào một dự án console mới, khôi phục gói NuGet Aspose.
 
 Bạn có thể tùy chỉnh mẫu, chia sẻ kết quả, hoặc đặt câu hỏi trong phần bình luận. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

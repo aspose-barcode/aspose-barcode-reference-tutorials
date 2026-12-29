@@ -51,10 +51,6 @@ url: /ko/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET에서 Codablock F 행 및 열 구성
 
 이 단계별 튜토리얼에서는 Aspose.BarCode for .NET을 사용하여 Codablock F 행 및 열을 구성함으로써 **create barcode image c#** 를 만들게 됩니다. Codablock F는 소포 추적, 창고 재고 및 운송 문서와 같은 **generate shipping label barcode** 애플리케이션에 널리 사용되는 고밀도 2D 바코드입니다. 각 예제를 살펴보고 각 설정이 중요한 이유를 설명하며 바코드 크기를 라벨 사양에 맞추는 방법을 보여드립니다.
@@ -188,14 +184,8 @@ A: 공식 문서에서 추가 샘플 및 고급 시나리오를 제공합니다.
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.BarCode for .NET으로 Codablock F 종횡비 사용자 지정 방법](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET 종합 튜토리얼 및 예제](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

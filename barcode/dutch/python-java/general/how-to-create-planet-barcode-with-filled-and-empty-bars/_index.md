@@ -54,10 +54,6 @@ title: Hoe maak je een planeetbarcode met gevulde en lege balken
 url: /nl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een planet barcode met gevulde en lege balken
 
 Als je **planet barcode** afbeeldingen in C# moet maken, laat deze gids je precies zien hoe je zowel versies met gevulde balken als lege balken kunt genereren. Je ziet hoe je de balkbreedte (X‑dimension) instelt, de `FilledBars`‑eigenschap schakelt, en de resultaten opslaat als PNG‑bestanden—alles met de Aspose.Barcode‑bibliotheek.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

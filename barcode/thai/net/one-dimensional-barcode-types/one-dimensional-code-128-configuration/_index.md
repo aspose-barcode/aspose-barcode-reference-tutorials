@@ -10,10 +10,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่า Code 128 มิติเดียว – บาร์โค้ดพร้อมเช็คซัม
 
 หากคุณเป็นนักพัฒนา .NET ที่กำลังมองหาเครื่องมือทรงพลังสำหรับสร้าง **บาร์โค้ดพร้อมเช็คซัม** Aspose.BarCode for .NET คือคำตอบที่คุณต้องการ คู่มือฉบับนี้จะพาคุณผ่านการสร้างบาร์โค้ด Code 128 มิติเดียว อธิบายว่าทำไมเช็คซัมจึงสำคัญ และแสดงให้เห็นว่าการใช้วิธีเดียวกันนี้สามารถนำไปใช้ในโครงการ **barcode generation .NET Core** และ **inventory barcode .NET** ได้อย่างไร ไม่ว่าคุณจะสร้างระบบจัดการคลังสินค้าหรือเครื่องพิมพ์ป้ายเลเบิลแบบง่าย คุณจะเห็นว่าการเพิ่มบาร์โค้ดที่เชื่อถือได้และเป็นมาตรฐานลงในแอปพลิเคชันของคุณนั้นง่ายแค่ไหน
@@ -138,10 +134,3 @@ A: คุณสามารถขอความช่วยเหลือแ�
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

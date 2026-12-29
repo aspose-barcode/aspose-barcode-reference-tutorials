@@ -41,10 +41,6 @@ title: C#で console barcode scanner を作成 – PDF417 バーコード読み�
 url: /ja/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でコンソールバーコードスキャナーを作成 – PDF417 バーコードの読み取り例
 
 `BarCodeReader` は Aspose.BarCode のコアクラスで、画像からバーコードをデコードし、詳細なメタデータを返します。画像から PDF417 バーコードデータを読み取る必要がある場合、このガイドでは C# の **BarCodeReader** クラスを使用する方法を示します。**コンソールバーコードスキャナーの作成** の例を学び、マクロ PDF417 を処理し、単一画像内の複数バーコードを読み取ることができます。
@@ -249,11 +245,3 @@ A: `reader.RecognitionOptions.CorrectErrors = true` などのエラー訂正オ�
 - [C で Pdf417 を読む方法 – 完全なバーコードリーダー例](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Pdf417 を使用した C の複数バーコード読み取り完全ガイド](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [画像からバーコードをデコード – C バーコードリーダー例](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

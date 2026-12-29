@@ -30,10 +30,6 @@ title: Как сгенерировать штрих‑код в C# с помощ
 url: /ru/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код в C# с помощью Aspose.BarCode
 
 Если вам нужно узнать **как генерировать штрих‑код** в проекте .NET, этот учебник проведет вас через весь процесс с использованием библиотеки Aspose.BarCode. Вы также узнаете, как **установить размер штрих‑кода**, чтобы изображение соответствовало требованиям вашего UI или печати.
@@ -157,8 +153,3 @@ namespace BarcodeDemo
 - [Как сгенерировать изображение штрих‑кода PDF417 в C# с Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Как сгенерировать штрих‑код PDF417 с Aspose – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Как сгенерировать штрих‑код в C# – Полное руководство по Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

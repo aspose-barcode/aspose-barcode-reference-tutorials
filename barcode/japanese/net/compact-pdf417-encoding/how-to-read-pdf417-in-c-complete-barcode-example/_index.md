@@ -48,10 +48,6 @@ title: C#でPDF417を読み取る方法 – 完全なバーコード例
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDF417を読み取る方法 – 完全なバーコード例
 
 C#アプリケーションで**PDF417を読み取る方法**で、髪の毛を抜くほど悩んだことはありませんか？ あなただけではありません。物流スキャナーやチケットバリデーターを作成する場合でも、PDF417でエンコードされたIDからデータを取得したいだけの場合でも、最初はプロセスが少し神秘的に感じられることがあります。  
@@ -257,8 +253,3 @@ Decoding complete. Press any key to exit.
 - [PDF417バーコードの生成方法 – コンパクトPDF417エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [バーコードの作成方法 – Aspose.BarCode を使用したコンパクトPDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

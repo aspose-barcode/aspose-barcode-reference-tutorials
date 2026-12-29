@@ -34,10 +34,6 @@ title: Jak vytvořit obrázek čárového kódu PDF417 pomocí Aspose.BarCode v 
 url: /cs/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek čárového kódu PDF417 pomocí Aspose.BarCode v C#
 
 Pokud potřebujete **vytvořit obrázek čárového kódu** pro produktový štítek, vstupenku nebo inventární systém, tento návod vám ukáže přesné kroky. Vygenerujeme čárový kód PDF417, upravíme počet sloupců a povolíme zkrácení, aby obrázek zůstal kompaktní. Na konci budete mít připravený soubor PNG, který můžete vložit kamkoli.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [Jak vytvořit obrázek PDF417 čárového kódu v C# s možnostmi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

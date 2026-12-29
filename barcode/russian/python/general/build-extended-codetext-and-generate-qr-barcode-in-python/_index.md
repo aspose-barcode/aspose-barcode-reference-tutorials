@@ -32,10 +32,6 @@ title: Создать расширенный кодовый текст и сге
 url: /ru/python/general/build-extended-codetext-and-generate-qr-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать расширенный кодтекст и сгенерировать QR‑штрихкод в Python
 
 Если вам нужно **создать расширенный кодтекст** в Python, это руководство покажет вам, как это сделать. Вы также узнаете, **как добавить данные ECI** и **сгенерировать QR‑штрихкод в стиле Python** с использованием библиотеки Aspose.BarCode.
@@ -226,8 +222,3 @@ ABC123Привет
 - [Как сгенерировать штрихкод с ECI, используя Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Как сгенерировать штрихкод с Aspose.BarCode в Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 'دليل مولد الباركود C#: إنشاء MicroPdf417'
 url: /ar/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل مولد الباركود C# : إنشاء MicroPdf417
 
 إذا كنت بحاجة إلى **مولد باركود C#** لمشروع .NET الخاص بك، فإن هذا الدرس يشرح لك خطوة بخطوة كيفية إنشاء باركود MicroPdf417 من الصفر. ستتعلم **كيفية توليد الباركود**، تعديل الأبعاد، ضبط الأعمدة، و**تخصيص حجم الباركود** بسهولة.
@@ -206,8 +202,3 @@ namespace MicroPdf417Demo
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cómo generar un código de barras Code 128 y guardar la imagen del có
 url: /es/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar un código de barras Code 128 y guardar la imagen del código de barras con Aspose.BarCode
 
 Si necesitas **generar un código de barras Code 128** y **guardar la imagen del código de barras** en un proyecto Python, este tutorial muestra los pasos exactos. Usando `ExtCodetextBuilder` de Aspose.BarCode puedes incrustar texto plano y segmentos Unicode en una sola carga útil, y luego renderizar el resultado como un archivo PNG.
@@ -169,8 +165,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Generar código de barras Code128 con Aspose.Barcode Python – Guía completa](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Cómo generar códigos de barras en Python – guía paso a paso completa](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Cómo generar una imagen de código QR en Python con Aspose.Barcode – Guía completa](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

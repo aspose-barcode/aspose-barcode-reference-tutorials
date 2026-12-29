@@ -35,10 +35,6 @@ title: Comment créer des images de code‑barres Planet en C# avec BarcodeGener
 url: /fr/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des images de code‑barres Planet en C# avec BarcodeGenerator
 
 Si vous devez **créer des codes‑barres Planet** dans une application .NET, ce tutoriel vous montre les étapes exactes. Vous apprendrez à générer à la fois un code‑barres Planet rempli et un code‑barres Planet vide, à ajuster la largeur des barres et à exporter les résultats au format PNG — le tout avec la bibliothèque Aspose.BarCode pour .NET.
@@ -207,7 +203,6 @@ Expérimentez avec différentes valeurs de `XDimension` et le drapeau `FilledBar
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -215,8 +210,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Générateur de code‑barres C# – créer un code‑barres Planet et un exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Générer un code‑barres postal en C# – Guide complet avec le code‑barres Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

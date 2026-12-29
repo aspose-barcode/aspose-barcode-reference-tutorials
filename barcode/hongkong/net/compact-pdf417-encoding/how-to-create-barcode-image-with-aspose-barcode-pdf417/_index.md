@@ -50,10 +50,6 @@ title: 如何使用 Aspose Barcode PDF417 建立條碼影像
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-barcode-image-with-aspose-barcode-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Barcode PDF417 建立條碼影像
 
 如果您需要在 .NET 應用程式中 **建立條碼影像**，Aspose.BarCode 能讓這件事變得相當簡單。本教學將帶您完成一個完整的 **條碼產生器教學**，產生 Macro PDF417 條碼、儲存為 PNG，並讓您調整所有相關的中繼資料。
@@ -232,8 +228,3 @@ namespace BarcodeDemo
 - [在 C# 使用 Aspose.BarCode 建立 PDF417 條碼 – 步驟說明指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
 - [如何在 C# 使用 Macro PDF417 選項建立 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [如何使用 C# 與 Aspose.BarCode 從影像讀取條碼 – 步驟說明指南](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

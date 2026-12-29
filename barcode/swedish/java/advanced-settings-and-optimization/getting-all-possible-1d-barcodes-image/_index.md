@@ -51,10 +51,6 @@ url: /sv/java/advanced-settings-and-optimization/getting-all-possible-1d-barcode
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man avkodar streckkoder i Java med Aspose.BarCode snabbt
 
 ## Introduktion
@@ -174,10 +170,3 @@ Du har nu lärt dig **hur man avkodar streckkoder** i Java med Aspose.BarCode, e
 - [Läs streckkod Java: Högpresterande streckkodsläsare för snabbare bildbehandling](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Läs streckkod från bild – Mästra extrahering av streckkodsområden i Java med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Få streckkodsåterkenningskvalitet i procent](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

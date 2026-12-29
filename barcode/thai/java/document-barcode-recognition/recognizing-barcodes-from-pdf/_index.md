@@ -13,10 +13,6 @@ url: /th/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านบาร์โค้ดจาก PDF ด้วย Java
 
 ## บทนำ
@@ -156,10 +152,3 @@ Aspose.BarCode รองรับประเภทบาร์โค้ดห�
 **อัปเดตล่าสุด:** 2026-04-08  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

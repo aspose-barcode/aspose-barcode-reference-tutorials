@@ -48,10 +48,6 @@ title: Dekoduj kod kreskowy z obrazu przy użyciu przykładu czytnika kodów kre
 url: /pl/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekodowanie kodu kreskowego z obrazu przy użyciu przykładu czytnika kodów kreskowych w C#
 
 Jeśli potrzebujesz **dekodować kod kreskowy z obrazu**, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Korzystając z kompaktowego **przykładu czytnika kodów kreskowych w C#**, odczytasz dane Macro PDF417 przy użyciu zaledwie kilku linii kodu.
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak odczytać PDF417 w C# – Kompletny przykład czytnika kodów kreskowych](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Generowanie kodu kreskowego z tekstem – Pełny przewodnik po PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Jak stworzyć kod PDF417 przy użyciu Aspose – Kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

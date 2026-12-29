@@ -32,10 +32,6 @@ title: วิธีใช้ตัวสร้างบาร์โค้ด C# 
 url: /th/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ barcode generator C# เพื่อสร้าง DataBar barcodes
 
 หากคุณต้องการ **barcode generator C#** สำหรับสร้างบาร์โค้ดคุณภาพสูง คู่มือนี้จะแสดงวิธี **generate barcode PNG** ไฟล์และ **create DataBar barcodes** ด้วยแถวและคอลัมน์ที่กำหนดเอง ไม่ว่าคุณจะกำลังสร้างระบบจัดการสินค้าปลีกหรือแพลตฟอร์มจำหน่ายบัตร ขั้นตอนต่อไปนี้จะช่วยให้คุณผลิต DataBar Expanded Stacked barcode ได้ในตัวอย่างเดียวที่สมบูรณ์แบบ
@@ -196,8 +192,3 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 - [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

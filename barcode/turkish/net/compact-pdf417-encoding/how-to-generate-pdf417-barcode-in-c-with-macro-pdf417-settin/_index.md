@@ -35,10 +35,6 @@ title: Macro‑PDF417 ayarlarıyla C#'ta PDF417 barkodu nasıl oluşturulur
 url: /tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Macro‑PDF417 ayarları kullanarak PDF417 barkodu nasıl oluşturulur
 
 Belge iş akışı için **PDF417 barkodu nasıl oluşturulur** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. Macro‑PDF417 parametrelerini nasıl yapılandıracağınızı, barkod boyutlarını nasıl ayarlayacağınızı ve sonucu bir PNG görüntüsü olarak nasıl dışa aktaracağınızı göreceksiniz—hepsi tek bir çalıştırılabilir C# programında.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Macro PDF417 ile C# barkod oluşturma – tam örnek](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [PDF417 Barkodu Nasıl Oluşturulur – Tam Programlama Kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [C# içinde özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

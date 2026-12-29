@@ -59,10 +59,6 @@ title: Vonalkód generálása szövegből az Aspose.BarCode használatával – 
 url: /hu/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generálása szövegből az Aspose.BarCode használatával – C# útmutató
 
 A szövegből történő vonalkód generálása az Aspose.BarCode segítségével meglepően egyszerű. Ebben az útmutatóban végigvezetünk a **vonalkód generálásának** módján, finomhangoljuk az oszlopelrendezést, és végül **elmentjük a vonalkód képet** PNG fájlként. Akár jegyrendszert, raktári címkenyomtatót építesz, vagy csak QR‑stílusú kódokkal kísérletezel, az alábbi lépések gyorsan eljuttatnak a célhoz.
@@ -235,8 +231,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Vonalkód kép generálása – Code 93 az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

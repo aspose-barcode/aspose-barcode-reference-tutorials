@@ -36,10 +36,6 @@ title: Tạo hình ảnh mã vạch với chiều cao tùy chỉnh trong C#
 url: /vi/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch với chiều cao tùy chỉnh trong C#
 
 Nếu bạn cần **tạo hình ảnh mã vạch** và kiểm soát kích thước của nó, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng thư viện Aspose.BarCode .NET, bạn có thể tạo mã GS1‑Databar Omni‑Directional, sau đó **cách điều chỉnh chiều cao** để đáp ứng bất kỳ yêu cầu bố cục nào.
@@ -216,14 +212,8 @@ Tiếp theo, khám phá các chủ đề liên quan như **cách điều chỉnh
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

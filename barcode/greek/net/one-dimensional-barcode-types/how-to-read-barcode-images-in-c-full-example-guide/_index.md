@@ -60,10 +60,6 @@ title: Πώς να διαβάσετε εικόνες barcode σε C# – πλή�
 url: /el/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε εικόνες barcode σε C# – πλήρης οδηγός παραδείγματος
 
 Αν χρειάζεστε **πώς να διαβάσετε barcode** δεδομένα από μια εικόνα σε εφαρμογή .NET, αυτός ο οδηγός σας παρέχει μια έτοιμη λύση. Θα δείτε ένα πλήρες **c# barcode reader example** που λειτουργεί με σύμβολα Macro‑PDF417 και μπορεί να **διαβάσει πολλαπλά barcode** από μία εικόνα.
@@ -254,7 +250,6 @@ Terminator:END
 * **Dispose νωρίς:** Η δήλωση `using` εξασφαλίζει ότι οι εγγενείς πόροι (π.χ., buffers εικόνας) απελευθερώνονται άμεσα. Σε υπηρεσίες που τρέχουν συνεχώς, απελευθερώστε τον αναγνώστη μόλις ολοκληρωθεί η επεξεργασία κάθε εικόνας.  
 * **Batch processing**
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
@@ -262,8 +257,3 @@ Terminator:END
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

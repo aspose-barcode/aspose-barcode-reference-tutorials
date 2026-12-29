@@ -79,10 +79,6 @@ url: /vi/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo nhãn mã vạch nhỏ trong Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -215,10 +211,3 @@ Trong **hướng dẫn tạo mã vạch Java** này, bạn đã học cách **t�
 - [Kích thước mã vạch tùy chỉnh Java - Cấu hình kích thước chính xác với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: Tạo mã CODE_128 với đơn vị kích thước](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

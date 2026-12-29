@@ -52,10 +52,6 @@ url: /tr/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Toplamı ve Doğrulama
 
 Modern Java uygulamalarında, **codabar barkodu oluşturma** ve kontrol toplamının geçerli olduğundan emin olma, veri bütünlüğü ve güvenilir tarama için gereklidir. Bu öğretici, Aspose.BarCode for Java tarafından desteklenmekte, bir Codabar barkodu nasıl oluşturulacağını, kontrol toplamının nasıl gösterileceğini ve sonucun nasıl doğrulanacağını gösterir; böylece yazılımınız sağlam, güvenli ve üretim‑hazır kalır.
@@ -138,8 +134,6 @@ C: Java 8 ve üzerini destekleyen herhangi bir IDE—IntelliJ IDEA, Eclipse,
 **Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
 **Yazar:** Aspose  
 
-
-
 ## İlgili öğreticiler
 
 [Java'da checksum ile Codabar barkod görüntüsü nasıl oluşturulur](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
@@ -151,10 +145,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

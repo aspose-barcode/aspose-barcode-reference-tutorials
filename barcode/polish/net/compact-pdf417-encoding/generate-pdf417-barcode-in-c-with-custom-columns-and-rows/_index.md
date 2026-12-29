@@ -47,10 +47,6 @@ title: Generuj kod kreskowy PDF417 w C# z niestandardowymi kolumnami i wierszami
 url: /pl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wygeneruj kod kreskowy pdf417 w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **wygenerować kod kreskowy pdf417** w aplikacji .NET, ten przewodnik pokaże Ci, jak to zrobić w kilku linijkach kodu. Zobaczysz praktyczny przykład, który konfiguruje liczbę kolumn i wierszy, a następnie zapisuje wynik jako obraz PNG. To samo podejście działa dla dowolnego tekstu, który chcesz zakodować, więc możesz je dostosować do faktur, biletów czy kart identyfikacyjnych.
@@ -221,8 +217,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Jak zapisać kod kreskowy w C# – generowanie kodów PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Jak wygenerować kod kreskowy PDF417 – kompletny przewodnik programistyczny](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

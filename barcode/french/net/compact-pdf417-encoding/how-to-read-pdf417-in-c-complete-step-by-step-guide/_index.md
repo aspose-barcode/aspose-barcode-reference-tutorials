@@ -59,10 +59,6 @@ title: Comment lire le barcode PDF417 c# – guide complet étape par étape
 url: /fr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le code‑barres PDF417 c# – guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment lire le PDF417** à partir d'une image en utilisant C# ? Vous n'êtes pas le seul. La plupart des développeurs se heurtent à un mur lorsqu'ils doivent extraire les champs étendus Macro‑PDF417 d'un document numérisé. La bonne nouvelle ? En quelques lignes de code, vous pouvez **read PDF417 barcode c#**, décoder plusieurs codes‑barres dans la même image, et récupérer chaque propriété cachée offerte par la spécification.
@@ -347,9 +343,3 @@ R : Oui – après avoir appelé `ReadBarCodes()`, filtrez la collection avec `r
 - [Comment générer une image de code‑barres Pdf417 en C avec Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Créer un code‑barres Pdf417 avec Aspose Barcode – Guide étape par étape](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Lire plusieurs codes‑barres C – Guide complet avec Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

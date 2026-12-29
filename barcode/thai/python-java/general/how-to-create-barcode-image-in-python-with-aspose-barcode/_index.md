@@ -52,10 +52,6 @@ title: วิธีสร้างภาพบาร์โค้ดใน Python
 url: /th/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดใน Python ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ดใน Python** ในโครงการของคุณ บทแนะนำนี้จะแสดงวิธีสร้างบาร์โค้ดด้วย Aspose.BarCode คุณจะได้ตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งสร้างไฟล์ PNG ของ Databar Omni‑directional
@@ -223,8 +219,3 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ใน Python ด้วย Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [สร้างบาร์โค้ด Code128 ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

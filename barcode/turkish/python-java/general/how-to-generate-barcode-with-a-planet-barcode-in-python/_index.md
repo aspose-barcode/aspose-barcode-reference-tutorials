@@ -59,10 +59,6 @@ title: Python'da Planet barkodu kullanarak barkod nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Planet barkodu ile barkod oluşturma
 
 Python'da **barkod nasıl oluşturulur** bilmeniz gerekiyorsa, bu rehber sizi tüm süreç boyunca yönlendirecek. Ayrıca **planet barkodu** oluşturmayı, özelleştirilebilir boyutlar ve boş çubuklarla nasıl yapacağınızı gösterecek ve sonucu bir PNG görüntüsü olarak kaydedeceğiz.
@@ -238,8 +234,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Python ile planet barkodu PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python'da Planet formatını kullanarak metinli barkod oluşturma](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [Dolu ve boş çubuklu planet barkodu oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

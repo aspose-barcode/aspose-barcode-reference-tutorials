@@ -46,10 +46,6 @@ title: PDF417 बारकोड कैसे बनाएं और इसे P
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 बारकोड कैसे जेनरेट करें और उसे PNG के रूप में रेंडर करें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जेनरेट** करना है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। आप देखेंगे कि बारकोड का आकार कैसे सेट करें, लेआउट को कॉन्फ़िगर करें, और **बारकोड को इमेज में रेंडर** करें केवल कुछ ही C# कोड लाइनों से।
@@ -177,8 +173,3 @@ Happy coding, and let your barcodes do the heavy lifting!
 - [C# में PDF417 बारकोड कैसे जेनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [C# में माइक्रो PDF417 बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [PDF417 बारकोड में एरर लेवल कैसे सेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

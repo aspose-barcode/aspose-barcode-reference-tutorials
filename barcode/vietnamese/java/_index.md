@@ -46,10 +46,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **tạo hình ảnh mã vạch** trong Java một cách nhanh chóng và đáng tin cậy, bạn đã đến đúng nơi. Trung tâm này tập hợp mọi hướng dẫn Aspose.BarCode cho Java mà bạn sẽ cần—từ các khái niệm cơ bản đến các kỹ thuật render nâng cao. Dù bạn muốn **thao tác với hình ảnh mã vạch**, **đọc mã vạch từ PDF trong Java**, hoặc **cấu hình ký hiệu mã vạch**, chúng tôi đã đóng gói kiến thức thành các hướng dẫn ngắn gọn, thực hành mà bạn có thể theo dõi từng bước.
@@ -199,10 +195,3 @@ Khai thác tiềm năng của việc tạo mã vạch Java với Aspose.BarCode.
 - [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Kích thước mã vạch tùy chỉnh Java - Cấu hình kích thước chính xác với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Cách tạo mã vạch Java: Lưu vào Streams với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

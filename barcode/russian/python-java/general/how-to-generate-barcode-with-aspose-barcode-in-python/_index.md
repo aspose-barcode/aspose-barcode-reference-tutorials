@@ -53,10 +53,6 @@ title: Как сгенерировать штрих‑код с помощью A
 url: /ru/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑коды с помощью Aspose.BarCode в Python
 
 Когда‑то задавались вопросом **как генерировать штрих‑коды** в проекте на Python без борьбы с низкоуровневыми библиотеками изображений? Вы не одиноки. Будь то система печати транспортных этикеток, платформа для билетов или просто быстрый QR‑код для демо, умение генерировать штрих‑коды может сэкономить часы проб и ошибок.
@@ -251,8 +247,3 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to Colorize Barcode Images in Java with Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

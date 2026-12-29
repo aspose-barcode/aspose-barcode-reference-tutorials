@@ -47,10 +47,6 @@ title: Hur du skapar planetstreckkod PNG med C# – steg‑för‑steg‑guide
 url: /sv/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du planet streckkod PNG med C# – steg‑för‑steg guide
 
 Om du behöver **skapa planet streckkod PNG**‑filer i C#, visar den här guiden de exakta stegen. Oavsett om du bygger en posttjänst‑integration eller en logistik‑dashboard, kommer du att lära dig **hur du genererar planet streckkod**‑bilder med både fyllda och tomma staplar med hjälp av Aspose.BarCode‑biblioteket.
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Planet‑streckkod bild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Skapa Planet‑streckkod i C# – Fullständig steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Generera PNG‑streckkod med Aspose.BarCode för .NET: En‑dimensionella fyllda staplar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

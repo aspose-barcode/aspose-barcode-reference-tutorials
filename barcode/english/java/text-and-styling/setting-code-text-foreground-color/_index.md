@@ -12,10 +12,6 @@ keywords:
 - Aspose.BarCode Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Barcode Text Color in Java with Aspose.BarCode
 
 ## Introduction
@@ -124,10 +120,3 @@ You’ve now learned how to **set barcode text color** in Java using Aspose.BarC
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

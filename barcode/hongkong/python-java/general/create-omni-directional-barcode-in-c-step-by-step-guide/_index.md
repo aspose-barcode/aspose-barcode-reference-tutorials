@@ -55,10 +55,6 @@ title: 在 C# 中創建全方位條碼 – 步驟教學
 url: /zh-hant/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立全方向條碼 – 步驟指南
 
 有沒有想過如何在 C# 中產生符合 GS1 DataBar Omni‑Directional 符號規範的條碼？你並不孤單。在本教學中，我們將**建立全方向條碼**圖像，從頭開始調整 X‑dimension，並玩轉條碼高度——全部使用 Aspose.BarCode 函式庫。
@@ -222,8 +218,3 @@ namespace OmniDirectionalDemo
 - [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

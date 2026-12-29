@@ -14,10 +14,6 @@ url: /ar/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صورة الباركود المتدوّرة في جافا
 
 ## المقدمة
@@ -131,10 +127,3 @@ bb.save(dataDir + "barcode-image-rotate.jpg");
 **آخر تحديث:** 2026-05-04  
 **تم الاختبار مع:** Aspose.BarCode لجافا 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

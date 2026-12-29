@@ -36,10 +36,6 @@ title: 'बारकोड जेनरेटर C# ट्यूटोरिय�
 url: /hi/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर C# ट्यूटोरियल – DataBar Omnidirectional बारकोड बनाएं
 
 यदि आप **बारकोड जेनरेटर C# ट्यूटोरियल** की तलाश में हैं, तो आप सही जगह पर आए हैं। यह गाइड आपको DataBar Omnidirectional बारकोड बनाने, पिक्सेल में XDimension सेट करने, और बार की ऊँचाई को समायोजित करके PNG इमेज बनाने की प्रक्रिया दिखाता है।
@@ -185,8 +181,3 @@ namespace BarcodeDemo
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

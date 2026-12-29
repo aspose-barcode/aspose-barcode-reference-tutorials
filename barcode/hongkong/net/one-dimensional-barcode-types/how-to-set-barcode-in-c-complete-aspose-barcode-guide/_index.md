@@ -30,10 +30,6 @@ title: 如何在 C# 中設定條碼 – 完整的 Aspose.BarCode 指南
 url: /zh-hant/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定條碼 – 完整 Aspose.BarCode 指南
 
 如果您需要在 .NET 應用程式中 **設定條碼**，本教學將示範使用 Aspose.BarCode 的完整步驟。您將看到如何變更宏字元、調整視覺參數，以及 **建立條碼影像 C#** 檔案，直接儲存至磁碟。
@@ -150,8 +146,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼安靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [如何使用 Aspose.BarCode for .NET 建立 dotcode 延伸代碼文字](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [如何設定 ITF-14 條碼的邊框客製化](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

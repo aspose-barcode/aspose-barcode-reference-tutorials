@@ -39,10 +39,6 @@ title: Δημιουργία barcode με στοιβαγμένες γραμμές
 url: /el/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία stacked databars barcode σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **create stacked databars barcode** σε ένα .NET έργο, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε πώς να ρυθμίσετε τη διάσταση X, να αλλάξετε τις αναλογίες διαστάσεων και να αποθηκεύσετε το αποτέλεσμα ως αρχεία PNG—όλα με τη βιβλιοθήκη Aspose.BarCode.
@@ -203,8 +199,3 @@ namespace StackedDataBarDemo
 - [Δημιουργία stacked databar barcode σε C# – βήμα‑βήμα οδηγός](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [stacked omnidirectional databar barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Πώς να δημιουργήσετε εικόνες databar PNG με C# και Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

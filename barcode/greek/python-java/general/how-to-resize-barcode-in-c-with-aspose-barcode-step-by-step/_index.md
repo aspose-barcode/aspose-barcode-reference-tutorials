@@ -49,10 +49,6 @@ title: Πώς να αλλάξετε το μέγεθος του γραμμωτο�
 url: /el/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το μέγεθος του barcode σε C# με Aspose.BarCode – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **πώς να αλλάξετε το μέγεθος του barcode** σε μια εφαρμογή .NET, αυτό το tutorial δείχνει τον ακριβή κώδικα που μπορείτε να αντιγράψετε‑επικολλήσετε και να εκτελέσετε σήμερα. Θα μάθετε πώς να **δημιουργήσετε barcode C#** κώδικα, να ρυθμίσετε το ύψος των γραμμών, και να **εξάγετε εικόνα barcode** αρχεία χωρίς να αφήσετε το IDE σας.
@@ -252,8 +248,3 @@ Saved 60‑pixel barcode.
 - [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Πώς να δημιουργήσετε Barcode – Διαμόρφωση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes χρησιμοποιώντας Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

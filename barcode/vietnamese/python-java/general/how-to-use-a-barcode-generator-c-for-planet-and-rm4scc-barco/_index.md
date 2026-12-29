@@ -55,10 +55,6 @@ title: Cách sử dụng trình tạo mã vạch C# cho mã Planet và RM4SCC
 url: /vi/python-java/general/how-to-use-a-barcode-generator-c-for-planet-and-rm4scc-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng trình tạo mã vạch C# cho mã vạch Planet và RM4SCC
 
 Nếu bạn cần một **barcode generator C#** cho phép tạo hình ảnh mã vạch Planet và kiểm soát chiều cao thanh chính xác, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cả kỹ thuật tự động tính kích thước và kỹ thuật chiều cao cố định, cùng với lý do đằng sau mỗi cài đặt.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Aspose.Barcode ile derlemeyi okuma ve kontrol etme
 url: /tr/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode ile assembly'i okuma ve build'i kontrol etme
 
 Aspose.Barcode kütüphanesinden **assembly'i okuma** bilgisine ihtiyacınız varsa, bu kılavuz size tam bir çözüm sunar. Ayrıca **sürüm** detaylarını nasıl alacağınızı ve **build** tarihlerini nasıl kontrol edeceğinizi birkaç satır Python kodu ile öğreneceksiniz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.Barcode için Python'da Lisans Ayarlama – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Aspose.Barcode ile Python'da barkod oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

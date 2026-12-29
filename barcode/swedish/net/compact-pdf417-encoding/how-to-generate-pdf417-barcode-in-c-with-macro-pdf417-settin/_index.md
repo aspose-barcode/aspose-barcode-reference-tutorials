@@ -35,10 +35,6 @@ title: Hur man genererar PDF417-streckkod i C# med Macro‑PDF417-inställningar
 url: /sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar PDF417-streckkod i C# med Macro‑PDF417-inställningar
 
 Om du behöver **hur man genererar PDF417-streckkod** för ett dokumentflöde, visar den här guiden de exakta stegen. Du kommer att se hur du konfigurerar Macro‑PDF417-parametrar, ställer in streckkodens dimensioner och exporterar resultatet som en PNG-bild – allt i ett enda körbart C#-program.
@@ -204,8 +200,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera streckkod C# med Macro PDF417 – fullständigt exempel](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [Hur man genererar PDF417-streckkod – komplett programmeringsguide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Hur man genererar PDF417-streckkod i C# med anpassade dimensioner](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

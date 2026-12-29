@@ -51,10 +51,6 @@ title: Generera streckkod C# – Skapa DataBar‑streckkod
 url: /sv/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkod C# – Skapa DataBar streckkod
 
 Letar du efter **generate barcode C#** utan att gå igenom oändliga dokument? Du är på rätt plats. I den här guiden går vi igenom hur du skapar en **DataBar barcode**, justerar dess dimensioner och slutligen **exporterar streckkodsbilden**—allt med några få rader C#.
@@ -222,8 +218,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

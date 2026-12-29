@@ -51,10 +51,6 @@ url: /el/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Code128 Barcode Java – Ορισμός κειμένου κώδικα χρησιμοποιώντας το Aspose.BarCode
 
 Σε αυτό το tutorial, θα μάθετε πώς να **δημιουργήσετε Code128 barcode Java** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode για Java. Είτε δημιουργείτε σύστημα απογραφής, λύση παρακολούθησης εγγράφων, ή οποιαδήποτε εφαρμογή που χρειάζεται barcode, θα σας καθοδηγήσουμε βήμα προς βήμα—από τη δημιουργία ενός **Code128** barcode μέχρι την προσαρμογή του κειμένου κώδικα και την ακριβή ρύθμιση του πλάτους των γραμμών. Στο τέλος, θα έχετε μια έτοιμη προς χρήση εικόνα που μπορείτε να ενσωματώσετε όπου χρειάζεται.
@@ -155,18 +151,11 @@ generator.save(dataDir + "setCodeText.jpg");
 **Δοκιμή Με:** Aspose.BarCode 24.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία barcode data matrix και ορισμός θέσης κειμένου κώδικα σε Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Πώς να ορίσετε το χρώμα κειμένου Barcode σε Java με το Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με το Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

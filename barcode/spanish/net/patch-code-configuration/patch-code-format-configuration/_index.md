@@ -10,10 +10,6 @@ url: /es/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear códigos de barras Patch Code usando Aspose.BarCode para .NET
 
 En este tutorial aprenderás **cómo generar códigos de barras Patch Code con aspose barcode .net**. Los Patch Codes son símbolos bidimensionales que ayudan a organizar y recuperar documentos en grandes archivos. Al final de esta guía podrás añadir códigos de barras Patch Code a cualquier aplicación .NET con solo unas pocas líneas de código.
@@ -139,10 +135,3 @@ En este tutorial, exploramos cómo generar códigos de barras Patch Code usando 
 **Última actualización:** 2026-03-02  
 **Probado con:** Aspose.BarCode 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

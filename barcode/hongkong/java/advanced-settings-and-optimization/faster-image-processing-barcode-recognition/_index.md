@@ -82,10 +82,6 @@ url: /zh-hant/java/advanced-settings-and-optimization/faster-image-processing-ba
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中啟用高效能模式快速讀取條碼
 
 在現代 Java 應用程式中，當需要快速且可靠地讀取條碼，特別是在高吞吐量掃描站或處理大量影像批次時，請 **啟用高效能模式**。Aspose.BarCode for Java 提供 **高效能條碼讀取器**，讓您切換至最佳化設定、微調品質參數，並保持辨識精度於最高水平。本指南將逐步說明操作步驟，解釋速度提升的原因，並示範如何排除常見的偵測問題。
@@ -215,10 +211,3 @@ A: 請前往官方的 [Aspose.BarCode 論壇](https://forum.aspose.com/c/barcode
 - [從影像讀取條碼 – 使用 Aspose.BarCode 精通 Java 條碼區域提取](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – 取得條碼辨識品質百分比](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

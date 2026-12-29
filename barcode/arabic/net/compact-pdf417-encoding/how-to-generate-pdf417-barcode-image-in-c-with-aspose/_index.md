@@ -35,10 +35,6 @@ title: كيفية استخدام مولد الباركود aspose لباركود
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود Aspose لباركود PDF417 في C#
 
 إنشاء صورة باركود PDF417 في C# قد يبدو كمتاهة، خاصةً عندما تحتاج إلى تضمين بيانات تعريف MacroPDF417 لتتبع على مستوى المؤسسة. في هذا الدليل ستتعلم كيفية استخدام **مولد الباركود Aspose** لإنشاء باركود PDF417 عالي الكثافة، وتكوين حقول البيانات الوصفية الغنية، وتصدير النتيجة كملف PNG واضح يقرأ بثبات على أي جهاز.
@@ -200,10 +196,3 @@ generator.Save("YOUR_DIRECTORY/MacroPdf417Meta.png", BarCodeImageFormat.Png);
 - [مثال Aspose Barcode لتوليد Macro Pdf417 في C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [إنشاء باركود Pdf417 باستخدام Aspose دليل كامل](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [توليد باركود Pdf417 في C دليل خطوة بخطوة](/barcode/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

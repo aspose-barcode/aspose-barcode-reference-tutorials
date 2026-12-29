@@ -34,10 +34,6 @@ title: Utwórz wszechkierunkowy obraz databar i kodu kreskowego w Pythonie
 url: /pl/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz omni directional databar i obraz kodu kreskowego w Pythonie
 
 Jeśli potrzebujesz **create omni directional databar** w projekcie Python, ten przewodnik pokaże Ci, jak to zrobić oraz jak **create barcode image python** przy użyciu biblioteki Aspose.BarCode. Otrzymasz gotowy‑do‑uruchomienia skrypt, który generuje dwa pliki PNG o różnych proporcjach.
@@ -212,8 +208,3 @@ Poniższe poradniki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Generuj obraz kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Jak utworzyć obraz kodu kreskowego i renderować go w Javie](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

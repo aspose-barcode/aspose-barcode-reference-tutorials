@@ -32,10 +32,6 @@ title: C#에서 마이크로 PDF417 바코드를 생성하고 바코드 이미�
 url: /ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마이크로 PDF417 바코드 생성 및 바코드 이미지 만들기
 
 .NET 애플리케이션에서 **micro PDF417 바코드 생성**이 필요하다면, 이 가이드는 정확히 어떻게 수행하는지와 보고서, 라벨, 모바일 앱에서 사용할 수 있는 **C# 바코드 이미지 생성** 파일을 만드는 방법을 보여줍니다. 전체 실행 가능한 예제를 확인하고, 각 설정이 왜 중요한지 이해하며, 다양한 요구 사항에 맞게 코드를 조정하는 방법을 배울 수 있습니다.
@@ -219,8 +215,3 @@ foreach (var product in productList)
 - [C#에서 마이크로 PDF417 바코드 생성 및 PNG로 변환하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [C#에서 바코드 PNG 생성 – GS1 마이크로 PDF417 전체 가이드](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

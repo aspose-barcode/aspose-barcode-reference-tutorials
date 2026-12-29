@@ -36,10 +36,6 @@ title: Cara menghasilkan barcode PDF417 di C# dengan pengaturan Macro‑PDF417
 url: /id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan PDF417 barcode di C# dengan pengaturan Macro‑PDF417
 
 Jika Anda perlu **cara menghasilkan PDF417 barcode** untuk alur kerja dokumen, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara mengonfigurasi parameter Macro‑PDF417, mengatur dimensi barcode, dan mengekspor hasilnya sebagai gambar PNG—semua dalam satu program C# yang dapat dijalankan.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Hasilkan barcode C# dengan Macro PDF417 – contoh lengkap](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Cara menghasilkan PDF417 barcode di C# dengan dimensi khusus](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

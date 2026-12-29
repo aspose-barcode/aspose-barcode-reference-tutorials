@@ -53,10 +53,6 @@ title: Cara menampilkan versi perpustakaan di Python menggunakan Aspose.Barcode
 url: /id/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mencetak versi pustaka di Python menggunakan Aspose.Barcode
 
 Jika Anda perlu **mencetak versi pustaka python** untuk paket Aspose.Barcode, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan melihat skrip singkat yang tidak hanya mencetak nama produk tetapi juga memungkinkan Anda **mengambil versi mayor minor** dan **mengekstrak informasi versi produk** dalam satu panggilan.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengatur Lisensi di Aspose.BarCode untuk Python – Panduan Lengkap](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Menghasilkan Barcode Code128 dengan Aspose.Barcode Python – Panduan Lengkap](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

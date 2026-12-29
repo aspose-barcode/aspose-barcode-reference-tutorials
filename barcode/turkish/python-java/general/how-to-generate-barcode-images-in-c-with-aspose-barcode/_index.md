@@ -50,10 +50,6 @@ title: Aspose.BarCode ile C#'ta barkod görüntüleri nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak barkod görüntüleri oluşturma
 
 Bir .NET uygulamasında bir dizeden **barkod oluşturma** görüntüleri oluşturmanız gerekiyorsa, bu kılavuz eksiksiz, çalıştırmaya hazır bir çözüm sunar. Standart Planet ve RM4SCC barkodlarını nasıl oluşturacağınızı, okunabilirlik için çubuk genişliğini nasıl ayarlayacağınızı ve çubukların doldurulmadığı **boş barkod oluşturma** varyantlarını nasıl oluşturacağınızı göreceksiniz. Kod, en son Aspose.BarCode for .NET (v.24.10) ile çalışır ve .NET 6 veya üzeri üzerinde çalışır.
@@ -293,8 +289,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C# ile Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [C# ile özel boyutlarda posta barkodu oluşturma](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [C# ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

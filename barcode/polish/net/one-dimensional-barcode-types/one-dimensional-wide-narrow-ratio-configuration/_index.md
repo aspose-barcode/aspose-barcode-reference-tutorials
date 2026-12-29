@@ -10,10 +10,6 @@ url: /pl/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja stosunku szeroki‑wąski w jednowymiarowych kodach kreskowych
 
 Czy szukasz sposobu **jak generować kod kreskowy** bez wysiłku w swoich aplikacjach .NET? Aspose.BarCode for .NET ułatwia generowanie kodów kreskowych w projektach Visual Studio, czyniąc je prostymi i potężnymi. W tym samouczku przeprowadzimy Cię przez tworzenie jednowymiarowych kodów kreskowych z niestandardowym stosunkiem szeroki‑wąski, wyjaśnimy, dlaczego stosunek ma znaczenie, i pokażemy, jak dostosować go do różnych środowisk skanowania.
@@ -147,10 +143,3 @@ O: Tak, właściwość `WideNarrowRatio` ma zastosowanie do wszystkich jednowymi
 **Ostatnia aktualizacja:** 2026-03-02  
 **Testowane z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

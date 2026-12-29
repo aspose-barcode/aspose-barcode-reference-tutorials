@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch 1d – Xử lý ngoại lệ với Aspose.BarCode cho .NET
 
 Mã vạch là những công cụ làm việc im lặng của ngành bán lẻ, logistics và nhiều ngành khác. Khi bạn **tạo mã vạch 1d** từ một ứng dụng .NET, bạn muốn quá trình này đáng tin cậy, đặc biệt khi người dùng cung cấp dữ liệu không mong đợi. Hướng dẫn này sẽ chỉ cho bạn, từng bước, cách sử dụng Aspose.BarCode cho .NET để tạo hình ảnh mã vạch 1d đồng thời xử lý lỗi một cách nhẹ nhàng—để ứng dụng của bạn luôn ổn định trong các dự án Visual Studio.
@@ -134,10 +130,3 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, bạn có th
 **Cập nhật lần cuối:** 2026-02-22  
 **Kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

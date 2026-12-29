@@ -50,10 +50,6 @@ title: دليل شامل للباركود المتعدد الاتجاهات ال
 url: /ar/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شريط البيانات المتراكم متعدد الاتجاهات في C# – دليل كامل
 
 هل تساءلت يوماً كيف تحدد نسبة الأبعاد عندما تقوم بإنشاء **databar stacked omnidirectional barcode** في C#؟ لست وحدك. يواجه العديد من المطورين صعوبة في ضبط هذه الباركودات لتسميات التجزئة أو اللوجستيات، وتكون الوثائق أحياناً قليلة.  
@@ -233,8 +229,3 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 - [تخصيص نسبة أبعاد databar stacked omnidirectional في .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [ضبط ارتفاع باركود Databar أحادي البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

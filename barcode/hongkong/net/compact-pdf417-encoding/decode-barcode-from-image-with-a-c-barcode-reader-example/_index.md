@@ -42,10 +42,6 @@ title: 使用 C# 條碼閱讀器範例從圖像解碼條碼
 url: /zh-hant/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 條碼閱讀器範例從影像解碼條碼
 
 如果您需要 **從影像解碼條碼**，本指南將一步步示範如何在 C# 中完成。透過簡潔的 **C# 條碼閱讀器範例**，您只需幾行程式碼即可讀取 Macro PDF417 資料。
@@ -219,8 +215,3 @@ namespace BarcodeDemo
 - [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [產生帶文字的條碼 – 完整 PDF417 Macro 教學](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

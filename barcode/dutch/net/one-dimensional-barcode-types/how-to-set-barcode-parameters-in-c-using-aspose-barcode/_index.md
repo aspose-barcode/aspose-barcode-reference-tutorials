@@ -32,10 +32,6 @@ title: Hoe barcode‑parameters instellen in C# met Aspose.BarCode
 url: /nl/net/one-dimensional-barcode-types/how-to-set-barcode-parameters-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑parameters instellen in C# met Aspose.BarCode
 
 Als je **how to set barcode** opties in een C#‑project moet instellen, laat deze gids het volledige proces zien. Je leert hoe je een barcode maakt, de X‑dimension configureert, kolomaantallen kiest en het resultaat opslaat als een PNG‑bestand—alles met één uitvoerbaar voorbeeld.
@@ -196,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Barcode Quiet Zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hoe een Aztec‑barcode te maken met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/)
 - [Hoe een Barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 바코드 저장 방법 – C# 생성기 가이드
 url: /ko/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 저장 방법 – 완전한 C# 튜토리얼
 
 당신은 C# 앱에서 직접 **바코드 저장 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 DataBar를 생성하고 그 바코드 이미지를 청구서, 티켓 또는 제품 라벨에 내보내는 신뢰할 수 있는 방법이 필요합니다. 이 가이드에서는 **BarcodeGenerator** 클래스를 사용한 간결하고 끝‑까지의 솔루션을 단계별로 안내합니다. DataBar를 생성하고, 종횡비를 조정하고, 몇 줄의 코드만으로 바코드 이미지를 내보낼 수 있습니다.
@@ -236,8 +232,3 @@ namespace BarcodeDemo
 - [DataMatrix C40를 사용해 PNG 저장 방법 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

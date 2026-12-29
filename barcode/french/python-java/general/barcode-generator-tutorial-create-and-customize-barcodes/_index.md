@@ -35,10 +35,6 @@ title: 'Tutoriel de générateur de codes-barres : créer et personnaliser des c
 url: /fr/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel du générateur de codes-barres : créer et personnaliser des codes-barres
 
 Si vous avez besoin d'un **tutoriel du générateur de codes-barres**, ce guide vous accompagne tout au long du processus complet de création d'un code-barres à partir de texte, de personnalisation de son apparence et d'exportation sous forme d'image. Que vous construisiez un système d'étiquettes d'expédition ou un outil d'inventaire de produits, vous verrez comment personnaliser les dimensions, les couleurs et le format de fichier du code-barres en quelques lignes de code.
@@ -187,8 +183,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Apprenez à générer et positionner le texte du code-barres en Java avec Aspose.BarCode – Personnaliser le texte et le style](/barcode/english/java/text-and-styling/)
 - [Comment créer des images de code128 en Java avec Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

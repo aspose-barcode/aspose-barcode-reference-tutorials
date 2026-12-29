@@ -53,10 +53,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 產生 PDF417 條碼
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 Aspose.BarCode 產生 PDF417 條碼
 
 如果您需要在 .NET 應用程式中 **產生 PDF417 條碼**，本指南將為您展示一個簡潔、完整的解決方案。您將看到如何建立條碼、微調其尺寸，並將結果寫入 PNG 檔案——全部使用 Aspose.BarCode 函式庫。
@@ -223,8 +219,3 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 - [如何在 C# 使用 Aspose.BarCode BarcodeGenerator 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 - [如何產生 PDF417 條碼並將其渲染為 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
 - [如何在 C# 產生 PDF417 條碼並設定條碼尺寸](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

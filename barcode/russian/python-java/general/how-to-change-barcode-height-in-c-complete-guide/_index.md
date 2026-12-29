@@ -50,10 +50,6 @@ title: Как изменить высоту штрихкода в C# – Пол�
 url: /ru/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить высоту штрих‑кода в C# – Полное руководство
 
 Как изменить высоту штрих‑кода в C# — распространённая проблема, когда нужен штрих‑код, подходящий к конкретной этикетке или дизайну упаковки. В этом руководстве мы пройдем процесс генерации штрих‑кода, настройки высоты его полос и сохранения его в виде PNG‑изображения — всё с помощью библиотеки **barcode generator C#**.
@@ -228,8 +224,3 @@ namespace BarcodeHeightDemo
 - [Как изменить границу – Генерация типа границы штрих‑кода ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Как генерировать штрих‑код — Одномерные типы штрих‑кодов](/barcode/english/net/one-dimensional-barcode-types/)
 - [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон с помощью Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

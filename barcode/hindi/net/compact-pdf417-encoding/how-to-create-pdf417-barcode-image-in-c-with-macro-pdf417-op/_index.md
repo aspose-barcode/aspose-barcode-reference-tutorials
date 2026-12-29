@@ -65,10 +65,6 @@ title: C# में मैक्रो PDF417 विकल्पों के �
 url: /hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Macro PDF417 विकल्पों के साथ PDF417 बारकोड इमेज कैसे बनाएं
 
 यदि आपको C# में **PDF417 बारकोड इमेज** बनानी है, तो यह गाइड आपको **BarcodeGenerator क्लास** का उपयोग करके इसे कैसे करना है, बिल्कुल दिखाता है। चाहे आप एक दस्तावेज़‑ट्रैकिंग सिस्टम बना रहे हों या बड़े फ़ाइलों को एन्कोड कर रहे हों, नीचे दिए गए चरण‑दर‑चरण निर्देश Macro PDF417 विकल्पों को सेट करने से लेकर अंतिम PNG को सहेजने तक सब कुछ कवर करते हैं।
@@ -253,8 +249,3 @@ namespace Pdf417BarcodeDemo
 - [C# में PDF417 बारकोड बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [C# में PDF417 बारकोड मेटाडेटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [टेक्स्ट के साथ बारकोड जेनरेट करें – पूर्ण PDF417 मैक्रो गाइड](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

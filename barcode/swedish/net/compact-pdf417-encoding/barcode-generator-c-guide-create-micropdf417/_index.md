@@ -36,10 +36,6 @@ title: 'Barcodegenerator C#‑guide: skapa MicroPdf417'
 url: /sv/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# guide: skapa MicroPdf417
 
 Om du behöver en **barcode generator C#** för ditt .NET‑projekt, guidar den här handledningen dig genom att skapa en MicroPdf417‑streckkod från grunden. Du kommer att lära dig **hur man genererar streckkod**, ändra dimensioner, ange kolumner och **anpassa streckkodens storlek** utan ansträngning.
@@ -208,8 +204,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

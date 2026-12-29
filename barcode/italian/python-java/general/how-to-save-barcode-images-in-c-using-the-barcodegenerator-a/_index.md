@@ -57,10 +57,6 @@ title: Come salvare le immagini dei codici a barre in C# usando l'API BarcodeGen
 url: /it/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare le immagini di codici a barre in C# usando l'API BarcodeGenerator
 
 Se hai bisogno di **how to save barcode** file da un'applicazione .NET, questa guida mostra i passaggi esatti. Vedrai un **barcode generator example** completo che crea un DataBar Stacked Omnidirectional barcode, ne regola il rapporto d'aspetto e salva due file PNG.
@@ -244,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare un'immagine di codice a barre e regolare il suo rapporto d'aspetto in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Come usare un generatore di codici a barre C# per creare codici DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

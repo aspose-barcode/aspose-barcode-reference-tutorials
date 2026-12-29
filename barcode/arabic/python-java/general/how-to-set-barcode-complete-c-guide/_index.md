@@ -32,10 +32,6 @@ title: كيفية إعداد الباركود – دليل C# الكامل
 url: /ar/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الباركود – دليل C# الكامل
 
 إذا كنت تبحث عن **how to set barcode** في مشروع .NET، فإن هذا الدليل يوضح الخطوات الدقيقة التي تحتاجها. ستتعلم **how to generate barcode** للصور، إنشاء باركود Databar، والتحكم في ارتفاع الشريط بكسل‑بكسل—كل ذلك باستخدام كود C# نظيف وجاهز للإنتاج.
@@ -229,8 +225,3 @@ Saved 60-pixel barcode.
 - [كيفية توليد باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية توليد باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

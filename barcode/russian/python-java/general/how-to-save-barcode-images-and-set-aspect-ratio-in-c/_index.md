@@ -34,10 +34,6 @@ title: Как сохранять изображения штрихкодов и 
 url: /ru/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранять изображения штрих‑кодов и задавать соотношение сторон в C#
 
 Если вам нужно знать **как сохранять изображения штрих‑кода** в C#, это руководство покажет точные шаги. Мы также расскажем **как задать соотношение сторон** для штрих‑кодов DataBar Stacked Omnidirectional, чтобы вы могли контролировать визуальную плотность генерируемых символов. К концу урока у вас будет два PNG‑файла — каждый с разным соотношением сторон — сохранённые в выбранную вами папку.
@@ -212,8 +208,3 @@ class Program
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

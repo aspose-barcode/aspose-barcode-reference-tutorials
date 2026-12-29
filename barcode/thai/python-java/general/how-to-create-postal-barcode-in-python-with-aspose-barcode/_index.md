@@ -55,10 +55,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดไปรษณีย์ใน Python ด้วย Aspose.BarCode
 
 หากคุณต้อง **สร้างบาร์โค้ดไปรษณีย์** สำหรับระบบส่งจดหมาย คู่มือฉบับนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดใน Python เพียงไม่กี่บรรทัด คุณจะได้เรียนรู้วิธีสร้างบาร์โค้ด ปรับขนาด และบันทึกบาร์โค้ดเป็นไฟล์ PNG
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - [วิธีสร้างภาพบาร์โค้ดใน Python ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [วิธีสร้างบาร์โค้ดด้วย Aspose.BarCode ใน Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [วิธีสร้างไฟล์ PNG ของบาร์โค้ด Planet ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

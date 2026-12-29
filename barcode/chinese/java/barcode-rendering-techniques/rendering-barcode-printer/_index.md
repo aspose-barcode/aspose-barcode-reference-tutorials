@@ -12,10 +12,6 @@ url: /zh/java/barcode-rendering-techniques/rendering-barcode-printer/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成条形码 Java 并使用 Aspose 打印条形码
 
 ## 介绍
@@ -164,10 +160,3 @@ f.setVisible(true);
 **最后更新:** 2026-04-05  
 **测试环境:** Aspose.BarCode 24.12 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

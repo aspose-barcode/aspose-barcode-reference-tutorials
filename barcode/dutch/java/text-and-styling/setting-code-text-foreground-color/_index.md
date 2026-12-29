@@ -13,10 +13,6 @@ url: /nl/java/text-and-styling/setting-code-text-foreground-color/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel barcode-tekstkleur in Java met Aspose.BarCode
 
 ## Introductie
@@ -123,10 +119,3 @@ U heeft nu geleerd hoe u **barcode-tekstkleur kunt instellen** in Java met Aspos
 **Laatst bijgewerkt:** 2026-05-04  
 **Getest met:** Aspose.BarCode 24.12 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

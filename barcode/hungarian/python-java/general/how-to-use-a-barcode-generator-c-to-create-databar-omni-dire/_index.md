@@ -37,10 +37,6 @@ title: Hogyan használjunk C#-os vonalkódgenerátort DataBar Omni‑directional
 url: /hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk C# barcode generator-t a DataBar Omni‑directional vonalkódok létrehozásához
 
 Ha szükséged van egy **barcode generator C#**-ra, amely magas‑minőségű PNG képeket tud előállítani, ez az útmutató mindent lefed. Megtanulod, hogyan generálj barcode PNG fájlokat, hozd létre a DataBar Omni‑directional vonalkódot, és állítsd be a vonalkód magasságát anélkül, hogy elhagynád az IDE‑t.
@@ -199,8 +195,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Egy dimenziós Databar 2D vonalkódok generálása az Aspose.BarCode .NET API-val](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как сохранить PNG из примера генератора ш
 url: /ru/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PNG из примера генератора штрихкодов на Python
 
 Если вам нужно **how to save PNG** из примера генератора штрихкодов, это руководство покажет, как это сделать. Вы научитесь генерировать stacked Omni‑directional DataBar, регулировать его соотношение сторон и экспортировать изображение штрихкода в файл PNG.
@@ -196,8 +192,3 @@ else:
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

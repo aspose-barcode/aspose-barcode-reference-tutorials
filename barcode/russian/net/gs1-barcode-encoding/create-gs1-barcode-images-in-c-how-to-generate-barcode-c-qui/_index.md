@@ -34,10 +34,6 @@ title: Создание изображений штрих‑кодов GS1 в C#
 url: /ru/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображений штрих‑кодов GS1 в C# – Как генерировать штрих‑коды C#
 
 Когда‑нибудь вам нужно было **create gs1 barcode images** для упаковочной этикетки, но вы не знали, с чего начать? Вы не одиноки. В этом руководстве вы увидите точно **how to generate barcode c#** код, который создает изображения GS1‑MicroPDF417 за считанные минуты.
@@ -209,8 +205,3 @@ foreach (var line in lines)
 - [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

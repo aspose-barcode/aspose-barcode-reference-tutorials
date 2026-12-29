@@ -35,10 +35,6 @@ title: Create barcode image with custom height in C#
 url: /python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create barcode image with custom height in C#
 
 If you need to **create barcode image** and control its dimensions, this guide shows you exactly how. Using the Aspose.BarCode .NET library you can generate a GS1‑Databar Omni‑Directional barcode, then **how to adjust height** to meet any layout requirement.
@@ -213,17 +209,10 @@ You now know how to **create barcode image** files in C# and precisely **change 
 
 Next, explore related topics such as **how to adjust width**, **adding human‑readable text**, or **exporting to SVG for scalable web use**. The same pattern—set a property, call `Save`—applies across those scenarios, letting you extend this example with confidence.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

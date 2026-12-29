@@ -71,10 +71,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.BarCode لإنشاء نص رمز DataMatrix في .NET
 
 دمج الباركودات في تطبيقات .NET الحديثة لم يعد مهمة متخصصة—إنه مطلب أساسي للمخزون واللوجستيات وحلول المسح الضوئي المتنقلة. في هذا الدليل ستتعلم **كيفية استخدام Aspose.BarCode** لتكوين باركود DataMatrix بنص رمز موسع، إنشاء الصورة، والتحقق منها برمجياً. ستكتشف لماذا يعتبر هذا النهج مثالياً لإنشاء باركود للمخزون وكيف يتناسب مع مشاريع .NET Core أو .NET 6.
@@ -214,11 +210,3 @@ A5: منتدى Aspose.BarCode الرسمي هو أفضل مكان للحصول �
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/net/datamatrix-barcode-configuration/)
 - [إنشاء باركود DataMatrix في وضع ASCII باستخدام Aspose.BarCode لـ .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [إنشاء باركود Aztec مع ترميز النص باستخدام Aspose.BarCode لـ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

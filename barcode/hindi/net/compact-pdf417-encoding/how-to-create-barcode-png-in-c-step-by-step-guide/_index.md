@@ -55,10 +55,6 @@ title: C# में बारकोड PNG कैसे बनाएं – च�
 url: /hi/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड PNG कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको C# कोड से **बारकोड PNG** फ़ाइलें बनानी हैं, तो यह ट्यूटोरियल केवल कुछ लाइनों में एक पूर्ण समाधान दिखाता है। आप देखेंगे कि कॉलम कैसे सेट करें, मॉड्यूल आकार कैसे समायोजित करें, और एक कॉम्पैक्ट PDF417 बारकोड को PNG इमेज के रूप में कैसे सहेजें—सब कुछ एक ही, आसान‑से‑पढ़े जाने वाले उदाहरण के साथ।
@@ -277,8 +273,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [C# में PDF417 बारकोड बनाएं और PNG के रूप में सहेजें](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [C# में PDF417 बारकोड बनाएं और उसका आकार सेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [C# में कॉम्पैक्ट मोड के साथ PDF417 बारकोड बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

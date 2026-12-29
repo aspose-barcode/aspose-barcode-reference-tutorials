@@ -55,10 +55,6 @@ title: Hoe barcode‑afbeeldingen te genereren in Python met Aspose.BarCode
 url: /nl/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode‑afbeeldingen te genereren in Python met Aspose.BarCode
 
 Hoe barcode‑afbeeldingen te genereren in Python is eenvoudig met de Aspose.BarCode‑bibliotheek. Deze gids laat stap‑voor‑stap zien hoe je een barcode genereert met de Planet‑symbologie, de X‑dimensie aanpast en een PNG‑bestand in lege‑balk‑stijl produceert.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

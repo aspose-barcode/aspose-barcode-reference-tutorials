@@ -12,9 +12,7 @@ weight: 24
 
  remain same.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Προσαρμογή Barcode ITF-14
 
@@ -97,10 +95,3 @@ Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
 **Τελευταία Ενημέρωση:** 2026-02-20  
 **Δοκιμάστηκε Με:** Aspose.BarCode for .NET 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

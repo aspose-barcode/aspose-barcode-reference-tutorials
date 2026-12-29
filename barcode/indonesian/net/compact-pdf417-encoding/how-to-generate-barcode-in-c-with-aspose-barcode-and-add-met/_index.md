@@ -78,10 +78,6 @@ title: Cara menghasilkan barcode di C# dengan Aspose.BarCode dan menambahkan met
 url: /id/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode di C# dengan Aspose.BarCode dan menambahkan metadata
 
 Jika Anda perlu **menghasilkan barcode di C#** untuk sistem logistik atau inventaris, panduan ini menunjukkan solusi lengkap yang siap produksi. Anda akan melihat cara membuat barcode Macro PDF417, melampirkan metadata kaya, dan menetapkan timestamp yang tepat—semua dengan pustaka Aspose.BarCode.
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Barcode di C# – Panduan Lengkap Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [Cara Menghasilkan Barcode PDF417 – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

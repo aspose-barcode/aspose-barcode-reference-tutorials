@@ -34,10 +34,6 @@ title: C#'ta özelleştirilmiş yüksekliklerle posta barkodu resmi nasıl oluş
 url: /tr/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel yüksekliklerle posta barkod görüntüsü nasıl oluşturulur
 
 Eğer posta etiketleri için **posta barkod görüntüsü** oluşturmanız gerekiyorsa, bu öğretici tam adımları gösterir. Planet barkodu oluşturmayı, çubuk yüksekliğini ayarlamayı ve sonucu PNG dosyası olarak kaydetmeyi Aspose.BarCode .NET kütüphanesiyle öğreneceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#’ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Posta Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [C#’ta özel boyutlarla posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

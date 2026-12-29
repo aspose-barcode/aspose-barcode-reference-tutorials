@@ -51,10 +51,6 @@ title: Πώς να δημιουργήσετε κωδικό DataMatrix σε Pytho
 url: /el/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε DataMatrix barcode σε Python με Aspose.BarCode
 
 Αν χρειάζεστε **να δημιουργήσετε DataMatrix barcode** σε Python ενώ **κωδικοποιείτε ρωσικό κείμενο**, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που δημιουργεί ένα επεκταμένο codetext, διαμορφώνει τον γραμμωτό κώδικα και αποθηκεύει την εικόνα σε ένα μόνο script.
@@ -242,8 +238,3 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 - [Πώς να δημιουργήσετε γραμμωτούς κώδικες DataMatrix χρησιμοποιώντας το Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Δημιουργία γραμμωτού κώδικα DataMatrix σε λειτουργία ASCII με το Aspose.BarCode για .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Πώς να δημιουργήσετε γραμμωτούς κώδικες DataMatrix (ECC 200) με το Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cách phát hiện hướng mã vạch trong Java với Aspose.BarCode
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện hướng mã vạch trong Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -193,10 +189,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Đọc mã vạch từ hình ảnh – Nắm vững việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Đọc mã vạch Java: Trình đọc mã vạch hiệu suất cao cho xử lý hình ảnh nhanh hơn](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Cách đọc mã vạch 1D trong Java bằng Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

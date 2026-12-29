@@ -49,10 +49,6 @@ title: C#で郵便バーコードを生成 – Planet Barcode 完全ガイド
 url: /ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で郵便バーコードを生成する – Planet Barcodeを使用した完全ガイド
 
 .NETプロジェクトで**generate postal barcode**が必要だったが、どのAPIを選べばよいか分からなかったことはありませんか？ あなたは一人ではありません—多くの開発者がメールソリューションを構築する際にこの壁に直面します。特に郵便サービスが特定の**Planet**シンボルを要求する場合はなおさらです。
@@ -243,8 +239,3 @@ namespace PostalBarcodeDemo
 - [Javaでバーコードを生成する方法 – Asposeによるオーストラリアポストバーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [バーコード画像を生成 – Aspose.BarCodeでCode 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [バーコードを生成する方法 – Aspose.BarCodeでCode 39の設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

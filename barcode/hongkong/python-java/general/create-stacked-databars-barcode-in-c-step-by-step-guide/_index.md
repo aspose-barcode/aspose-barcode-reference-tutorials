@@ -35,10 +35,6 @@ title: 在 C# 中建立堆疊資料條碼 – 逐步指南
 url: /zh-hant/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立堆疊式 DataBar 條碼 – 步驟說明指南
 
 如果您需要在 .NET 專案中**建立堆疊式 DataBar 條碼**，本教學將逐步說明。您將會看到如何設定 X‑dimension、切換長寬比，並以 PNG 檔案儲存結果——全部使用 Aspose.BarCode 函式庫。
@@ -197,8 +193,3 @@ namespace StackedDataBarDemo
 - [在 C# 中建立堆疊式 DataBar 條碼 – 步驟說明指南](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [C# 中的堆疊式全方向 DataBar 條碼 – 完整指南](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [如何使用 C# 及 Aspose.BarCode 建立 DataBar PNG 圖片](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

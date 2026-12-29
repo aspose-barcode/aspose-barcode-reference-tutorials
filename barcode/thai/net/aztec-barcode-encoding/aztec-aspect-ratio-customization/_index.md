@@ -56,10 +56,6 @@ url: /th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนแบบกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **สร้างภาพบาร์โค้ด Aztec** และปรับอัตราส่วนให้ตรงกับความต้องการออกแบบของแอปพลิเคชัน .NET ของคุณ ไม่ว่าคุณต้องการบาร์โค้ดสี่เหลี่ยมจัตุรัสสำหรับบัตรพนักงานหรือรูปแบบกว้างสำหรับตั๋วมือถือ Aspose.BarCode สำหรับ .NET ทำให้กระบวนการนี้ง่าย รวดเร็ว และเชื่อถือได้
@@ -199,15 +195,8 @@ A: Aspose.BarCode รองรับ Unicode อย่างเต็มที�
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การเข้ารหัสข้อความ Aztec Code ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [วิธีสร้างบาร์โค้ด Aztec พร้อมการแก้ไขข้อผิดพลาดใน .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [การใช้ Aztec Symbol Mode อย่างเชี่ยวชาญด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

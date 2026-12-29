@@ -35,10 +35,6 @@ title: تنسيق صورة الباركود في C# – الدليل الكام�
 url: /ar/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق صورة الباركود في C# – دليل كامل لتصدير الباركود
 
 هل تساءلت يومًا لماذا تبدو بعض صور الباركود غير واضحة بينما تكون الأخرى حادة كالموس؟ **تنسيق صورة الباركود** هو الرافعة الخفية التي تحدد ما إذا كان الماسح الضوئي يقرأ الرمز من المحاولة الأولى أم يُظهر خطأ. في هذا الدرس سنجيب على **كيفية تصدير الباركود** من C# وسنمنحك التحكم الكامل في **أبعاد الباركود المخصصة**، خاصةً **ارتفاع بكسل الباركود** الذي يتغاضى عنه الكثير من المطورين.
@@ -215,8 +211,3 @@ Happy coding, and may your scans always be green!
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

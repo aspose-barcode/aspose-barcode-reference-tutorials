@@ -36,10 +36,6 @@ title: كيفية إنشاء الباركود في C# – دليل خطوة بخ
 url: /ar/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية إنشاء الباركود** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً مختصراً وجاهزاً للإنتاج. ستتعلم كيفية **إنشاء باركود C#**، وتكوين **ارتفاع باركود مخصص**، و**تغيير ارتفاع الباركود** بشكل ديناميكي دون مغادرة بيئة التطوير المتكاملة.
@@ -178,8 +174,3 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 - [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [كيفية إنشاء باركود PDF417 في C# باستخدام مولّد الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

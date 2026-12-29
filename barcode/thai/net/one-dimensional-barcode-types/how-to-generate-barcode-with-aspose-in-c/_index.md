@@ -53,10 +53,6 @@ title: วิธีสร้างบาร์โค้ดด้วย Aspose �
 url: /th/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดด้วย Aspose ใน C#
 
 การสร้างบาร์โค้ดใน C# ทำได้อย่างง่ายดายเมื่อคุณใช้ไลบรารี Aspose.BarCode บทเรียนนี้จะแสดงวิธี **สร้างบาร์โค้ดด้วย Aspose** ทีละขั้นตอน รวมถึงรูปแบบ MacroPdf417 การตั้งค่าลักษณะทั่วไป และวิธีบันทึกผลลัพธ์เป็นไฟล์ภาพ PNG
@@ -279,8 +275,3 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

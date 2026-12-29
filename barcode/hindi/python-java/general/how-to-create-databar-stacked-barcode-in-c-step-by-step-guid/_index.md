@@ -37,10 +37,6 @@ title: C# में डेटाबार स्टैक्ड बारको�
 url: /hi/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डेटाबार स्टैक्ड बारकोड कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **create databar stacked barcode** बनाने की आवश्यकता है, तो यह गाइड आपको बिल्कुल दिखाएगा कि कैसे करना है। आप देखेंगे कि X‑dimension कैसे कॉन्फ़िगर करें, aspect ratio बदलें, और बारकोड को PNG फ़ाइलों के रूप में सहेजें।
@@ -210,8 +206,3 @@ namespace BarcodeDemo
 - [C# और Aspose.BarCode के साथ databar PNG इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Databar Expanded Stacked बारकोड के लिए कॉलम कैसे सेट करें – पूर्ण C# गाइड](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [C# में databar stacked omnidirectional बारकोड – पूर्ण गाइड](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

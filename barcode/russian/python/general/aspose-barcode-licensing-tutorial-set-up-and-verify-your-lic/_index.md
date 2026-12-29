@@ -38,10 +38,6 @@ title: Учебник по лицензированию штрихкодов Asp
 url: /ru/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по лицензированию Aspose Barcode – настройка и проверка лицензии в Python
 
 Если вам нужен **aspose barcode licensing tutorial**, это руководство покажет, как загрузить лицензию из файла и, при желании, из потока. Правильное лицензирование предотвращает появление водяного знака «Trial version» и активирует все функции штрихкода.
@@ -194,8 +190,3 @@ def apply_aspose_license(path_or_stream):
 - [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

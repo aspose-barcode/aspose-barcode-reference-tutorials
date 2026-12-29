@@ -44,10 +44,6 @@ title: PDF417バーコードを生成し、PNGとしてレンダリングする�
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417バーコードを生成しPNGとしてレンダリングする方法
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このチュートリアルで具体的な手順を示します。バーコードのサイズ設定、レイアウトの構成、そして **バーコードを画像にレンダリング** する方法を数行の C# コードで確認できます。
@@ -175,8 +171,3 @@ static void Main(string[] args)
 - [C# で PDF417 バーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [C# でマイクロ PDF417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

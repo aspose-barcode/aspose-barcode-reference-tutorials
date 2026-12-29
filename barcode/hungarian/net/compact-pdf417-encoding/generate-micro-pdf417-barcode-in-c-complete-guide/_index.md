@@ -69,10 +69,6 @@ title: Micro PDF417 vonalkód generálása C#‑ban – Teljes útmutató
 url: /hu/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Micro PDF417 vonalkód generálása C#‑ben – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **generálj micro pdf417 vonalkódot** közvetlenül a C# alkalmazásodból? Nem vagy egyedül. Akár készletnyilvántartást címkézel, rövid URL‑eket kódolsz, vagy egy egyedi beolvasási megoldást építesz, ennek a kicsi, de erőteljes 2‑D kódnak a megtanulása rengeteg fáradságot spórolhat meg.
@@ -258,8 +254,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan készítsünk vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode‑dal](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

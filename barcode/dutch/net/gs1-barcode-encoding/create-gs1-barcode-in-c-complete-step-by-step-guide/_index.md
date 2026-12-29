@@ -52,10 +52,6 @@ title: Maak GS1‑barcode in C# – Complete stap‑voor‑stap gids
 url: /nl/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak GS1 Barcode in C# – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd hoe je **GS1 barcode** kunt **maken** met C# zonder je haar uit te trekken? Je bent niet de enige. Of je nu een magazijn‑scanningssysteem bouwt of productgegevens in een mobiele app moet integreren, het beheersen van het maken van een GS1‑barcode is een waardevolle vaardigheid voor elke .NET‑ontwikkelaar.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Maak barcode‑afbeelding c# – Configureer Codablock F Rijen & Kolommen](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hoe een Barcode‑Quiet‑Zone te Maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

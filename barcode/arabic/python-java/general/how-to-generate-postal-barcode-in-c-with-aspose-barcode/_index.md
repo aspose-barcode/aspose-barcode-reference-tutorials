@@ -45,10 +45,6 @@ title: كيفية إنشاء باركود بريدي في C# باستخدام As
 url: /ar/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود البريدي في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لتطبيقات البريد، يوضح لك هذا الدليل بالضبط كيفية إنشاء الباركود باستخدام مكتبة Aspose.BarCode. سترى مثالًا كاملاً قابلاً للتنفيذ ينشئ كلًا من باركود Planet (يتم حساب الارتفاع تلقائيًا) وباركود RM4SCC بارتفاع شريط صريح.
@@ -203,8 +199,3 @@ class Program
 - [كيفية إنشاء صورة باركود مع تخصيص مساحة إضافية باستخدام Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [كيفية تكوين باركود – Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

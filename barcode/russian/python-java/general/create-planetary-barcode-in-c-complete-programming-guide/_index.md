@@ -49,10 +49,6 @@ title: Создание планетарного штрихкода на C# –
 url: /ru/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание планетарного штрихкода в C# – Полное руководство по программированию
 
 Когда‑то вам нужно **создать планетарный штрихкод**, но вы не знали, какие свойства менять? Вы не одиноки; символьная система Planet может казаться загадочной, пока не увидеть её в действии. В этом руководстве мы **сгенерируем объекты штрихкода планеты**, настроим **пользовательскую высоту штрихкода**, а затем **экспортируем файлы изображения штрихкода**, которые работают в любой почтовой системе.
@@ -247,8 +243,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Δημιουργία κωδικού Databar Expanded σε Java – πλή
 url: /el/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κωδικού γραμμής databar expanded σε Java – πλήρης οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε κωδικό γραμμής databar expanded** σε Java, αυτό το tutorial σας δείχνει ακριβώς **πώς να δημιουργήσετε εικόνες databar** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα μάθετε επίσης πώς να ρυθμίσετε **γραμμές δημιουργού κωδικού γραμμής** και **να εξάγετε αρχεία εικόνας κωδικού γραμμής** σε μορφή PNG.
@@ -171,8 +167,3 @@ Databar Expanded σας επιτρέπει να ελέγχετε τον αριθ
 - [Πώς να δημιουργήσετε κωδικό γραμμής java: Δημιουργία ακριβούς εικόνας κωδικού γραμμής](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Οδηγός databar expanded stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Πώς να δημιουργήσετε πολυκατευθυντικό κωδικό Databar σε C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C# 바코드 생성기로 바코드 속성을 설정하는 방법
 url: /ko/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 바코드 생성기로 바코드 속성 설정하기
 
 바코드 속성을 설정하는 것은 바코드의 시각적 스타일을 정밀하게 제어해야 할 때 필수적입니다. 이 가이드에서는 Planet 바코드를 생성하고, 바코드 모듈 너비를 조정하며, C# Barcode Generator를 사용하여 바코드 이미지를 저장하는 방법을 보여줍니다.
@@ -176,8 +172,3 @@ class Program
 - [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [바코드 생성기 튜토리얼: C#에서 PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [PDF417 바코드 오류 수준 설정 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

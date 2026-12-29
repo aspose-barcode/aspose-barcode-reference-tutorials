@@ -45,10 +45,6 @@ title: Hur man ändrar storlek på streckkod med ett streckkodsgeneratorexempel 
 url: /sv/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ändrar du storlek på streckkod med ett streckkodsgeneratorexempel i C#
 
 Om du behöver **hur man ändrar storlek på streckkod**‑bilder i ett .NET‑projekt, visar den här guiden den kompletta lösningen. Du får se ett koncist **barcode generator example C#** som ändrar stapelhöjden från 30 px till 60 px och sparar varje version som en PNG‑fil.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

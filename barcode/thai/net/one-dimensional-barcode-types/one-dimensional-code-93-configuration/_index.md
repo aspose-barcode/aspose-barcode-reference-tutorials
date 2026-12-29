@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ด – โค้ด 93 มิติเดียวกับ Aspose.BarCode
 
 ## บทนำ
@@ -131,10 +127,3 @@ A: You can find a community forum for support and discussions at [Aspose.BarCode
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

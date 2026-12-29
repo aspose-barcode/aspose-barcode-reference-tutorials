@@ -70,10 +70,6 @@ url: /hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 Kupon UPC‑A Code 128 kódolás
 
 ## Bevezetés
@@ -229,11 +225,3 @@ A: Állítsd be a `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true
 - [Aztec vonalkód generálása szövegkódolással az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
 - [Egydimenziós Databar 2D vonalkódok generálása az Aspose.BarCode .NET API használatával](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

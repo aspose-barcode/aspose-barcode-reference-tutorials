@@ -46,10 +46,6 @@ title: PDF417 바코드를 생성하고 PNG로 렌더링하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 바코드를 생성하고 PNG로 렌더링하는 방법
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 바코드 크기 설정, 레이아웃 구성, 그리고 **바코드를 이미지로 렌더링**하는 방법을 몇 줄의 C# 코드로 확인할 수 있습니다.
@@ -177,8 +173,3 @@ static void Main(string[] args)
 - [C#에서 PDF417 바코드 생성 – 완전 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [PDF417 바코드 오류 수준 설정 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

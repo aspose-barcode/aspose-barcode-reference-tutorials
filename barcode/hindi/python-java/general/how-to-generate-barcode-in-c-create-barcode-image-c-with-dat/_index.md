@@ -34,10 +34,6 @@ title: C# में बारकोड कैसे जेनरेट करे
 url: /hi/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड कैसे जेनरेट करें – DataBar Expanded के साथ बारकोड इमेज c# बनाएं
 
 C# में बारकोड जेनरेट करना अक्सर आवश्यक होता है जब आपको अपने एप्लिकेशन में मशीन‑रीडेबल डेटा एम्बेड करना हो। यह गाइड आपको Aspose.BarCode लाइब्रेरी का उपयोग करके barcode image c# बनाने, 2‑D कॉम्पोजिट कॉम्पोनेंट को डिसेबल करने, और परिणाम को PNG फ़ाइलों के रूप में सेव करने का तरीका दिखाता है।
@@ -232,8 +228,3 @@ Barcode images generated successfully.
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जेनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

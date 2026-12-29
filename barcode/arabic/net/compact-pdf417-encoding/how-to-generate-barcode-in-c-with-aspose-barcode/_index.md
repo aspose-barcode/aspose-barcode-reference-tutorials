@@ -30,10 +30,6 @@ title: كيفية إنشاء الباركود في C# باستخدام Aspose.Ba
 url: /ar/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى معرفة **كيفية إنشاء الباركود** في مشروع .NET، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام مكتبة Aspose.BarCode. ستتعلم أيضًا كيفية **تحديد حجم الباركود** بحيث يتناسب الصورة مع واجهة المستخدم أو متطلبات الطباعة.
@@ -157,8 +153,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية إنشاء باركود في C# – دليل Aspose.BarCode كامل](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

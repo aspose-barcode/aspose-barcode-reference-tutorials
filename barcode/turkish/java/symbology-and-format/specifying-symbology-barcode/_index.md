@@ -39,10 +39,6 @@ url: /tr/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Barkod için Semboloji Belirleme
 
 ## Giriş
@@ -157,14 +153,8 @@ Barkod, belirttiğiniz konuma `Code39Standard.jpg` dosya adıyla yazılacaktır.
 **Test Edilen Versiyon:** Aspose.BarCode Java 24.12 (latest)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Barkod Nasıl Oluşturulur: Tam Barkod Görüntüsü Oluşturma](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Barcode Java Oluştur - Aspose.BarCode ile Kod Metni Ayarla](/barcode/java/text-and-styling/setting-code-text/)
 - [Barcode Java Oluştur – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarla](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ title: Crie código de barras Databar empilhado em C# – guia passo a passo
 url: /pt/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar databar stacked barcode em C# – guia passo a passo
 
 Se você precisa **criar databar stacked barcode** imagens em C#, este guia mostra exatamente como fazer isso usando a biblioteca Aspose.BarCode. Você aprenderá a definir a dimensão X, alterar a proporção do código de barras e salvar o resultado como arquivos PNG — tudo em alguns passos concisos.
@@ -185,8 +181,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Ajuste de Altura de Código de Barras Databar Unidimensional](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Gerar imagem de código de barras – Cupom GS1 UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

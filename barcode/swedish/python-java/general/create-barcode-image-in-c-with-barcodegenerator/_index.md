@@ -51,10 +51,6 @@ title: Skapa streckkodbild i C# med BarCodeGenerator
 url: /sv/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild i C# med BarCodeGenerator
 
 Om du behöver **skapa streckkodbild** i en .NET‑applikation visar den här guiden exakt hur du gör det med `BarCodeGenerator`‑klassen. Oavsett om du bygger ett detaljhandels‑POS‑system eller ett verktyg för lager‑spårning, kommer du att lära dig att generera DataBar‑symboler, kontrollera streckkodens bildstorlek och producera flera streckkoder i ett kör.
@@ -219,8 +215,6 @@ Om höjden inte motsvarar det värde du angav, kontrollera:
 
 Nedan är det kompletta programmet som inkluderar alla steg från initiering till verifiering. Kopiera koden till ett nytt konsolprojekt och kör det.
 
-
-
 ## Vad du bör lära dig härnäst?
 
 Följande tutorialer täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
@@ -228,8 +222,3 @@ Följande tutorialer täcker närbesläktade ämnen som bygger vidare på teknik
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 如何使用 Python 建立條碼 PNG – 逐步指南
 url: /zh-hant/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 建立條碼 PNG – 步驟說明指南
 
 如果你需要從任意字串 **建立條碼 PNG** 檔案，本教學提供一個即時可執行的解決方案。你將會看到如何產生 Code 128 條碼、將文字轉換為條碼影像，並將結果儲存為 PNG 檔案——只需幾行 Python 程式碼。
@@ -259,8 +255,3 @@ python generate_barcode.py
 - [在 Python 中建立條碼 PNG – 步驟說明指南](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [如何產生 Code 128 條碼並使用 Aspose.BarCode 儲存條碼影像](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

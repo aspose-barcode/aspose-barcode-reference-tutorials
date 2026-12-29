@@ -65,10 +65,6 @@ title: Cách thiết lập giấy phép trong Aspose.BarCode cho Python – Hư�
 url: /vi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Giấy Phép trong Aspose.BarCode cho Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đặt giấy phép** cho Aspose.BarCode khi lập trình bằng Python .NET chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn ngay khi chạy script tạo mã vạch đầu tiên vì thư viện từ chối hoạt động nếu không có giấy phép hợp lệ.  
@@ -226,18 +222,10 @@ Cách này hữu ích cho container Docker hoặc pipeline CI nơi bạn không 
 
 Kết hợp mọi thứ lại, dưới đây là một script duy nhất bạn có thể chạy ngay. Nó cài đặt gói (nếu cần), áp dụng giấy phép, xác minh, và cuối cùng tạo một ảnh QR code đơn giản.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo Hình Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Tạo Mã Vạch Java - Đặt Văn Bản Mã Sử Dụng Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Tạo Mã Vạch với Aspose - Đặt Kích Thước X & Y trong Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

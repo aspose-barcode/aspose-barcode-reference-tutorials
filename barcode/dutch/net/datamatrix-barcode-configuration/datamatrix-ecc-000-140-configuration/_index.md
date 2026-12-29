@@ -51,10 +51,6 @@ url: /nl/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een datamatrix barcode aspose met Aspose.BarCode
 
 In moderne supply‑chain software moet je vaak **datamatrix barcode aspose maken** snel en betrouwbaar. Deze tutorial leidt je door het genereren van een DataMatrix ECC 000‑140 symbool met Aspose.BarCode voor .NET, een bibliotheek die het zware werk van codering, foutcorrectie en afbeeldingsrendering afhandelt. Aan het einde van de gids heb je een kant‑klaar C#‑fragment dat in elk .NET‑inventaris‑beheersproject kan worden geplaatst.
@@ -170,10 +166,3 @@ A: Zeker. Gebruik `generator.Parameters.Barcode.Color` en `generator.Parameters.
 - [Hoe DataMatrix Barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Beheers DataMatrix-codering in ASCII met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Hoe DataMatrix Barcodes te lezen met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

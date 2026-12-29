@@ -55,10 +55,6 @@ title: Как создать PNG‑штрихкод в C# — пошаговое
 url: /ru/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG штрихкода в C# – пошаговое руководство
 
 Если вам нужно **создать PNG штрихкода** из кода C#, этот учебник покажет полное решение в несколько строк. Вы увидите, как задать количество колонок, настроить размер модуля и сохранить компактный PDF417 штрихкод как PNG‑изображение — всё в одном простом примере.
@@ -279,8 +275,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

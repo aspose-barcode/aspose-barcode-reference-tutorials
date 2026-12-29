@@ -53,10 +53,6 @@ title: Como salvar o código de barras e definir dimensões usando o gerador Pla
 url: /pt/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar o código de barras e definir dimensões usando o gerador Planet
 
 **Como salvar o código de barras** é uma tarefa comum sempre que você gera códigos de barras programaticamente. Neste tutorial você aprenderá **como definir dimensões** e **criar imagens de código de barras Planet** com a API Aspose.BarCode para Python, e então armazená‑las como arquivos PNG no disco.
@@ -225,17 +221,10 @@ Agora você sabe **como salvar imagens de código de barras**, **como definir di
 
 Boa codificação, e aproveite os códigos de barras nítidos e imprimíveis que você pode gerar agora com apenas algumas linhas de Python!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين Code 128 أحادي الأبعاد – barcode مع رقم التحقق
 
 إذا كنت مطور .NET تبحث عن أداة قوية لإنشاء **barcode with checksum**، فإن Aspose.BarCode for .NET هو الحل المثالي لك. يوضح هذا الدليل كيفية إنشاء باركودات Code 128 أحادية الأبعاد، ويشرح لماذا يعتبر رقم التحقق مهمًا، ويظهر كيف يمكن تطبيق النهج نفسه في مشاريع **barcode generation .NET Core** وسيناريوهات **inventory barcode .NET**. سواء كنت تبني نظام إدارة مستودعات أو طابعة ملصقات بسيطة، سترى مدى سهولة إضافة باركودات موثوقة ومتوافقة مع المعايير إلى تطبيقك.
@@ -139,10 +135,3 @@ gen.Save($"{path}OneCSCode128ShowChecksum.png", BarCodeImageFormat.Png);
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

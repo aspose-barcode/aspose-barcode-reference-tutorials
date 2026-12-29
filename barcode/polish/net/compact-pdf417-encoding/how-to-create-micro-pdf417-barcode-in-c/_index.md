@@ -51,10 +51,6 @@ title: Jak utworzyć mikro kod kreskowy PDF417 w C#
 url: /pl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć mikro kod PDF417 w C#  
 
 Jeśli potrzebujesz szybko **utworzyć mikro kod PDF417**, ten przewodnik pokaże Ci kompletne, gotowe do uruchomienia rozwiązanie. Zobaczysz, jak zainicjować generator kodów kreskowych, skonfigurować wymiar X, wybrać liczbę kolumn oraz ostatecznie zapisać wynik jako obraz PNG — wszystko przy użyciu biblioteki Aspose.BarCode dla .NET.
@@ -188,8 +184,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy PNG w C# – pełny przewodnik po GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Jak utworzyć makro kod PDF417 w C# przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Utwórz kod PDF417 w C# przy użyciu Aspose.BarCode – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

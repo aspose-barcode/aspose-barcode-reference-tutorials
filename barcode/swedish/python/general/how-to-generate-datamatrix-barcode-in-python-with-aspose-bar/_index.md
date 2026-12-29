@@ -50,10 +50,6 @@ title: Hur man genererar DataMatrix‑streckkod i Python med Aspose.BarCode
 url: /sv/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du DataMatrix-streckkod i Python med Aspose.BarCode
 
 Om du behöver **generera DataMatrix-streckkod** i Python samtidigt som du **kodar rysk text**, visar den här guiden de exakta stegen. Du får se ett komplett, körbart exempel som bygger en utökad kodtext, konfigurerar streckkoden och sparar bilden i ett enda skript.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar DataMatrix-streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generera en DataMatrix-streckkod i ASCII‑läge med Aspose.BarCode för .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Hur man genererar DataMatrix-streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

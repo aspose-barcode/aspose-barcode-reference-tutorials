@@ -75,10 +75,6 @@ url: /ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание строк и столбцов штрих‑кода dotcode с помощью Aspose.BarCode
 
 ## Введение
@@ -185,12 +181,6 @@ A: Вызовите `gen.Save(Stream, BarCodeImageFormat.Png)` и верните
 **Тестировано с:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **Автор:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -229,11 +219,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Создание DotCode Barcode .NET (Авто режим) с Aspose.BarCode](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Как создать расширенный codetext dotcode с Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Создание dotcode barcode .NET — Structured Append с Aspose](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

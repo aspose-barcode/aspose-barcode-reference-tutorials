@@ -72,10 +72,6 @@ title: Databar expanded stacked vonalkód útmutató – hogyan generáljuk és 
 url: /hu/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Teljes C# útmutató
 
 Valaha is elgondolkodtál, hogyan generálj egy **databar expanded stacked** vonalkódot anélkül, hogy végtelen API dokumentációkban ásnál? Nem vagy egyedül. Akár egy kiskereskedelmi pénztárrendszert, akár egy logisztikai címkenyomtatót építesz, ennek a vonalkódtípusnak az elsajátítása órákat takaríthat meg a próbálgatásból.
@@ -278,8 +274,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód kép generálása – GS1 Kupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Hogyan generáljunk vonalkódot Java‑ban – Teljes konfigurációs útmutató](/barcode/english/java/barcode-configuration/)
 - [Vonalkód létrehozása Aspose‑dal – X és Y dimenziók beállítása Java‑ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

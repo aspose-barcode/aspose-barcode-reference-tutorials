@@ -50,10 +50,6 @@ title: كيفية توليد الباركود البريدي في C# – مثا�
 url: /ar/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي في C# – مثال كوكب
 
 إذا كنت بحاجة إلى إنشاء باركود بريدي في C#، فإن هذا الدليل يشرح لك حلًا كاملاً. سترى مثالًا عمليًا على باركود كوكب يُشفّر سلسلة رقمية، ويسمح لك بتحديد عرض الباركود، ويحفظ كل من صور الأشرطة المملوءة والفارغة.
@@ -235,8 +231,3 @@ namespace PostalBarcodeDemo
 - [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [كيفية ضبط العرض وإنشاء باركود Planet في C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

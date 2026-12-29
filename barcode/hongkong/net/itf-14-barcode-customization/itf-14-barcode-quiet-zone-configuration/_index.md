@@ -8,10 +8,6 @@ url: /zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configu
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 條碼靜區設定
 
 ## 簡介
@@ -138,10 +134,3 @@ Aspose.BarCode for .NET 提供免費試用版，但商業使用需購買授權�
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

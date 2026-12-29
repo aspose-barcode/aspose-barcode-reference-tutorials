@@ -59,10 +59,6 @@ title: Aspose.BarCode kullanarak C#'ta posta barkod görselleri nasıl oluşturu
 url: /tr/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak Aspose.BarCode ile posta barkodu görüntüleri nasıl oluşturulur
 
 Bir .NET projesinde **posta barkodu** görüntüleri oluşturmanız gerekiyorsa, bu kılavuz eksiksiz, çalıştırmaya hazır bir çözüm gösterir. Planet ve RM4SCC barkodlarını nasıl üreteceğinizi, dolu ve boş çubuklar arasında nasıl geçiş yapacağınızı ve sonuçları PNG dosyaları olarak nasıl kaydedeceğinizi göreceksiniz—tüm bunlar birkaç satır C# kodu ile.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

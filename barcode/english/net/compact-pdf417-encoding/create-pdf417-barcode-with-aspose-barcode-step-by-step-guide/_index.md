@@ -31,10 +31,6 @@ title: Create PDF417 barcode with Aspose.BarCode – step-by-step guide
 url: /net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF417 barcode with Aspose.BarCode – step-by-step guide
 
 If you need to **create PDF417 barcode** in a .NET application, this guide shows you how to generate PDF417 barcode with Aspose.BarCode. You’ll see a full, ready‑to‑run example, understand why each setting matters, and learn how to adapt the code for different scenarios.
@@ -214,17 +210,10 @@ Next steps you might explore:
 
 Feel free to experiment with column counts, X‑dimension values, and output formats to fit your exact use case. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

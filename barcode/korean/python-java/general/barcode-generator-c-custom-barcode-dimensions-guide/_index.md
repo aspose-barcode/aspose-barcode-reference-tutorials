@@ -50,10 +50,6 @@ title: 바코드 생성기 C# – 맞춤 바코드 치수 가이드
 url: /ko/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator c# – 맞춤 바코드 차원 가이드
 
 바코드 생성기 c#가 정확히 필요한 크기를 만들 수 있는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 매장 현장에서 제품 라벨을 인쇄하거나 재고 시스템을 위한 QR‑스타일 태그를 생성할 때, 올바른 차원을 얻는 것이 중요합니다.
@@ -247,8 +243,3 @@ foreach (int h in heights)
 - [바코드 맞춤 높이 만들기 – 1차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [1차원 Databar 바코드 높이 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET를 사용한 Code 16K 바코드 종횡비 맞춤](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

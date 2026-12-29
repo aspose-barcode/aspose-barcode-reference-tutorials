@@ -55,10 +55,6 @@ title: Complete barcodegenerator tutorial voor het maken van een Planet-barcode 
 url: /nl/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Complete barcode generator tutorial for creating a Planet barcode in Python
 
 Als je een **barcode generator tutorial** nodig hebt die je stap voor stap begeleidt bij het maken van een Planet‑barcode, biedt deze gids een kant‑klaar werkende oplossing. Je leert hoe je een Planet‑barcode maakt, de balkbreedte instelt, lege balken configureert en het resultaat opslaat als een PNG‑afbeelding — alles in een paar beknopte stappen.
@@ -189,7 +185,6 @@ Deze uitbreidingen stellen je in staat een volledige barcode‑creatie‑engine 
 
 Door deze **barcode generator tutorial** te volgen, weet je nu hoe je **planet barcode**‑afbeeldingen met lege balken maakt en hoe je **planet barcode**‑bestanden genereert die geschikt zijn voor postprocessen. Experimenteer met de parameters, embed de generator in je applicaties, en geniet elke keer van betrouwbare barcode‑output.
 
-
 ## What Should You Learn Next?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -197,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

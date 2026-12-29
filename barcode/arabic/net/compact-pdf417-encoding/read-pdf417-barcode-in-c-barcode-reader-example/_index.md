@@ -43,10 +43,6 @@ title: إنشاء ماسح باركود console في C# – مثال قراءة 
 url: /ar/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ماسح باركود في وحدة التحكم باستخدام C# – مثال قراءة باركود PDF417
 
 `BarCodeReader` هو الفئة الأساسية في Aspose.BarCode التي تقوم بفك تشفير الباركود من الصور وتعيد بيانات تعريفية مفصلة. إذا كنت بحاجة إلى قراءة بيانات باركود PDF417 من صورة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام فئة **BarCodeReader** في C#. ستتعلم مثال **إنشاء ماسح باركود في وحدة التحكم** الذي يتعامل أيضًا مع macro PDF417 ويمكنه قراءة عدة باركودات في صورة واحدة.
@@ -255,11 +251,3 @@ if (macro != null)
 - [How To Read Pdf417 In C Complete Barcode Reader Example](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Read Multiple Barcodes C Complete Guide With Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Decode Barcode From Image With A C Barcode Reader Example](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

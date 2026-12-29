@@ -60,10 +60,6 @@ url: /tr/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code 16K Barkodunun En Boy Oranlarını Aspose.BarCode for .NET ile Özelleştirin
 
 Bar kodlarını programlı olarak oluşturmak zorlayıcı görünebilir, ancak doğru **barcode generator tutorial c#** ile dakikalar içinde çalışır duruma gelebilirsiniz. Bu rehberde **create custom barcode .net** çözümlerini nasıl oluşturacağınızı öğrenecek ve istediğiniz herhangi bir en‑boy oranıyla Code 16K barkodları üretebileceksiniz. İster masaüstü envanter sistemi ister web tabanlı etiketleme çözümü oluşturuyor olun, aşağıdaki adımlar genişlik‑yükseklik ilişkileri üzerinde tam kontrol sağlar, güvenilir tarama ve profesyonel bir görünüm garantiler.
@@ -185,8 +181,3 @@ Bu rehberde, Aspose.BarCode for .NET kullanarak Code 16K barkodlarının en‑
 - [Barcode Nasıl Özelleştirilir – .NET ile Code 16K Kodlaması](/barcode/net/code-16k-encoding/)
 - [Aspose.BarCode for .NET kullanarak Code 16K için barcode sessiz bölgesi nasıl oluşturulur](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -33,10 +33,6 @@ title: 使用 Aspose 在 Python 中建立條碼圖像 – 完整指南
 url: /zh-hant/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 建立條碼影像（Python）完整教學
 
 如果您需要 **建立條碼影像（Python）**，Aspose.Barcode 提供簡潔的 API，免除猜測的麻煩。本教學將帶您一步步產生 Planet 條碼、調整尺寸，並將結果儲存為 PNG 檔案——全部只需幾行 Python 程式碼。
@@ -186,8 +182,3 @@ Barcode saved to output/PostalPlanetBarHeight100.png
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Python के साथ बारकोड कैसे बनाएं, 
 url: /hi/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बारकोड कैसे जेनरेट करें, कॉलम और रो सेट करें
 
 यदि आपको Python एप्लिकेशन में **बारकोड कैसे जेनरेट करें** की आवश्यकता है, तो यह गाइड आपको पूरा वर्कफ़्लो दिखाएगा। आप देखेंगे कि कॉलम कैसे सेट करें, रो कैसे सेट करें, और एक लोकप्रिय बारकोड‑जनरेटर लाइब्रेरी का उपयोग करके परिणाम को PNG फ़ाइल के रूप में कैसे एक्सपोर्ट करें।
@@ -201,7 +197,6 @@ if __name__ == "__main__":
 
 कोडिंग का आनंद लें, और आपके स्कैन हमेशा त्रुटि‑रहित रहें!
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
@@ -209,8 +204,3 @@ if __name__ == "__main__":
 - [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

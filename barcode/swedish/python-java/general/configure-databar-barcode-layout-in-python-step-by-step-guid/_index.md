@@ -64,10 +64,6 @@ title: Konfigurera Databar streckkodslayout i Python – steg‑för‑steg‑gu
 url: /sv/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera Databar streckkodslayout i Python – steg‑för‑steg‑guide
 
 Om du behöver **konfigurera Databar streckkodslayout i Python**, guidar den här artikeln dig genom hela processen. Du får se hur du ställer in antalet kolumner eller rader för en Databar Expanded Stacked‑streckkod och hur du sparar den resulterande bilden med ett enda anrop till streckkodsgeneratorbiblioteket.
@@ -247,8 +243,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [En-dimensionell Databar streckkodshöjdsjustering](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

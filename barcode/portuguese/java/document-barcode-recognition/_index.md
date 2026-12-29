@@ -16,10 +16,6 @@ url: /pt/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Códigos de Barras em Documentos com Aspose.BarCode – Domínio do Reconhecimento em Java
 
 Você está pronto para elevar suas aplicações Java a novos patamares? Neste guia abrangente, **você aprenderá a ler códigos de barras** de uma variedade de formatos de documento usando Aspose.BarCode. Seja você um desenvolvedor experiente ou esteja começando, esses tutoriais lhe dão a confiança para integrar a detecção de códigos de barras em Java, aumentar a extração de dados e otimizar fluxos de trabalho de documentos.
@@ -90,10 +86,3 @@ A: Verifique se a simbologia do código de barras é suportada e se a resoluçã
 **Última atualização:** 2026-04-08  
 **Testado com:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: C#에서 높이 조절이 가능한 바코드 이미지 만드는 방법
 url: /ko/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 높이를 조절할 수 있는 바코드 이미지 만들기
 
 POS 시스템이나 재고 관리 프로그램에서 C#으로 바코드 이미지를 생성해야 할 경우, 이 가이드는 전체 작업 흐름을 보여줍니다. 바코드 매개변수 설정, 바코드 높이 변경, 시각적 요구 사항을 충족하는 PNG 파일 생성 방법을 확인할 수 있습니다.
@@ -217,8 +213,3 @@ class Program
 - [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 생성하기](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [C#에서 MicroPdf417 바코드 이미지 생성 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

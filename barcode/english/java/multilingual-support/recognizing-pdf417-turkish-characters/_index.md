@@ -13,10 +13,6 @@ keywords:
 - Aspose.BarCode Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read PDF417 Barcodes with Turkish Characters in Java
 
 ## Introduction
@@ -121,10 +117,3 @@ With Aspose.BarCode for Java, **how to read PDF417** barcodes that contain Turki
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

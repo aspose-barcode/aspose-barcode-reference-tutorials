@@ -51,10 +51,6 @@ title: Python का उपयोग करके बारकोड PNG कै�
 url: /hi/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके बारकोड PNG कैसे बनाएं – चरण‑बद्ध गाइड
 
 यदि आपको मनमाने स्ट्रिंग्स से **बारकोड PNG** फ़ाइलें बनानी हैं, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान देता है। आप देखेंगे कि Code 128 बारकोड कैसे जेनरेट करें, टेक्स्ट को बारकोड इमेज में बदलें, और परिणाम को PNG फ़ाइल के रूप में सहेजें—सिर्फ कुछ पंक्तियों के Python कोड से।
@@ -261,8 +257,3 @@ python generate_barcode.py
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

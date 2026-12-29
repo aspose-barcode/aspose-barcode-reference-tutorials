@@ -54,10 +54,6 @@ url: /fr/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer la lisibilité du code-barres avec des dimensions personnalisées en Java
 
 ## Introduction
@@ -243,10 +239,3 @@ R : Absolument. Utilisez `BarCodeImageFormat.Png` et définissez la couleur d�
 - [Définir la résolution d’image du code‑barres](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Définir l’unité de taille du code‑barres](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Configurer la taille personnalisée du code‑barres](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

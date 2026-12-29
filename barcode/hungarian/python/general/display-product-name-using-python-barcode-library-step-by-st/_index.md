@@ -65,10 +65,6 @@ title: Termék nevének megjelenítése Python vonalkód könyvtárral – lép�
 url: /hu/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # termék nevének megjelenítése Python barcode könyvtárral – lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **termék nevének megjelenítésére** egy barcode könyvtárból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok készletkezelő projektben az első dolog, amit a fejlesztők kérdeznek, az *hogyan kapjuk meg a verzió* részleteket, hogy naplózhassák vagy megjeleníthessék őket a felhasználói felületen. Ez az útmutató pontosan megmutatja, hogyan lehet lekérni és **termék nevének megjelenítését**, **verziószám kiírását**, valamint **kiadási dátum megjelenítését** néhány Python sorral.
@@ -227,8 +223,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Barcode Java – Teljes konfigurációs útmutató](/barcode/english/java/barcode-configuration/)
 - [Hogyan adjunk feliratot a Barcode-hoz Java-ban az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [Hogyan generáljunk Barcode képet Java-ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

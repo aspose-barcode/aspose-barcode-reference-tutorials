@@ -49,10 +49,6 @@ title: 在 C# 中產生郵政條碼 – 完整指南（含 Planet 條碼）
 url: /zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中產生郵件條碼 – 使用 Planet 條碼的完整指南
 
 是否曾在 .NET 專案中需要 **產生郵件條碼**，卻不確定該選擇哪個 API？你並不孤單——許多開發者在構建郵寄解決方案時會遇到這個問題，尤其是當郵政服務要求使用特定的 **Planet** 符號時。  
@@ -242,8 +238,3 @@ namespace PostalBarcodeDemo
 - [如何產生 Java 條碼 – 使用 Aspose 的澳洲郵政條碼](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [產生條碼影像 – Code 93 使用 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [如何產生條碼 – Code 39 設定使用 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

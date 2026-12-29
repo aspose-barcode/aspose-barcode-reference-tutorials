@@ -34,10 +34,6 @@ title: C# में PDF417 बारकोड इमेज कैसे बन�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड इमेज कैसे बनाएं – पूर्ण गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड इमेज बनानी** है, तो आप सही जगह पर आए हैं। चाहे आप बोर्डिंग‑पास टैग प्रिंट कर रहे हों, इन्वेंट्री डेटा एन्कोड कर रहे हों, या मोबाइल‑टिकटिंग सिस्टम बना रहे हों, PDF417 उच्च‑क्षमता, दो‑आयामी बारकोड प्रदान करता है। यह गाइड दिखाता है कि Aspose.BarCode के साथ इमेज कैसे जेनरेट करें और कॉलम कैसे सेट करें ताकि बारकोड यथासंभव कॉम्पैक्ट रहे।
@@ -224,11 +220,6 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 **टेस्टेड विथ:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Create Pdf417 Barcode With Aspose Complete Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Create Pdf417 Barcode In C Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

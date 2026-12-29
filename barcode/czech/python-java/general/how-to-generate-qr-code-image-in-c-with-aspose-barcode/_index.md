@@ -32,10 +32,6 @@ title: Jak vygenerovat obrázek QR kódu v C# pomocí Aspose.BarCode
 url: /cs/python-java/general/how-to-generate-qr-code-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat obrázek QR kódu v C# s Aspose.BarCode
 
 Pokud potřebujete **vytvořit obrázek QR kódu** pro webový portál, mobilní aplikaci nebo tištěnou identifikační kartu, tento tutoriál vám přesně ukáže, jak to provést v C#. Uvidíte, jak nastavit možnosti QR čárového kódu, nechat knihovnu vybrat optimální verzi a nakonec **exportovat QR** jako vysoce kvalitní PNG soubor.
@@ -182,8 +178,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

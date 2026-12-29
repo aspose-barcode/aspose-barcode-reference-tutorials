@@ -32,10 +32,6 @@ title: 如何在 C# 中建立 PDF417 條碼並匯出 PNG
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 PDF417 條碼並匯出 PNG
 
 如果您需要在 .NET 應用程式中 **建立 PDF417 條碼**，本指南將示範如何產生條碼影像、調整其尺寸，並將其儲存為 PNG 檔案。您將看到一個完整、可執行的範例，使用 Aspose.BarCode 函式庫，您可以直接將程式碼複製到自己的專案中。
@@ -197,8 +193,3 @@ class Program
 - [如何在 C# 使用 Aspose 產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [如何在 C# 儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

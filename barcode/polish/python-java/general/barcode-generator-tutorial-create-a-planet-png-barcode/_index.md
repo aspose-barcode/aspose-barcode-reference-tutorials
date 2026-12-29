@@ -36,10 +36,6 @@ title: Poradnik generatora kodów kreskowych – stwórz kod kreskowy Planet PNG
 url: /pl/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek generatora kodów kreskowych – tworzenie kodu Planet w formacie PNG
 
 Jeśli szukasz **samouczka generatora kodów kreskowych**, ten przewodnik pokaże Ci dokładnie, jak wygenerować kod Planet (POSTNET), zmienić rozmiar kodu kreskowego i zapisać go jako obraz PNG przy użyciu Pythona. Niezależnie od tego, czy potrzebujesz kodów kreskowych do etykiet pocztowych, czy do śledzenia zapasów, otrzymasz kompletny, gotowy do uruchomienia przykład w kilku prostych krokach.
@@ -221,8 +217,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Kompletny samouczek generatora kodów kreskowych dla tworzenia kodu Planet w Pythonie](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

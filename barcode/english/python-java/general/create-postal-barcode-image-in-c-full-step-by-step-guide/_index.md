@@ -56,10 +56,6 @@ title: Create Postal Barcode Image in C# – Full Step‑by‑Step Guide
 url: /python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Postal Barcode Image in C# – Full Step‑by‑Step Guide
 
 Ever needed to **create postal barcode image** in C# but weren’t sure which properties to tweak? You’re not alone. Whether you’re building a mailing label system or just experimenting with postal symbologies, mastering the right API calls makes the whole thing a piece of cake.
@@ -231,17 +227,10 @@ When you open the generated PNG files you’ll see:
 |------|-----------|--------|--------------|
 | `PlanetDefault.png` | Planet | Automatic (≈ 50 px) | Thin
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

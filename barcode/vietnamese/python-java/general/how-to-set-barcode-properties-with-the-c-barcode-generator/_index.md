@@ -34,10 +34,6 @@ title: Cách thiết lập các thuộc tính mã vạch bằng Trình tạo Mã
 url: /vi/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập thuộc tính mã vạch với Trình tạo Mã vạch C#
 
 Việc thiết lập thuộc tính mã vạch là rất quan trọng khi bạn cần kiểm soát chính xác kiểu dáng hình ảnh của mã vạch. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch Planet, điều chỉnh độ rộng mô-đun của mã vạch và lưu ảnh mã vạch bằng Trình tạo Mã vạch C#.
@@ -178,8 +174,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator Tutorial: How to Generate PDF417 Barcode in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

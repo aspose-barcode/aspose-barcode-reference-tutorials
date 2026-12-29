@@ -68,10 +68,6 @@ url: /vi/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tùy chỉnh kích thước mã vạch trong Java với Aspose
 
 Khi bạn cần **create barcode with Aspose** cho nhãn, vé, hoặc thẻ tồn kho, việc kiểm soát kích thước chính xác của mỗi thanh là rất quan trọng. Trong hướng dẫn này, bạn sẽ học **how to customize barcode** kích thước — cả X‑dimension (độ rộng thanh hẹp) và Y‑dimension (chiều cao tổng thể của các thanh) — bằng cách sử dụng Aspose.BarCode Java API. Khi hoàn thành, bạn sẽ có thể **customize barcode**, **generate barcode image java**, và tự tin **create barcode with aspose** cho bất kỳ dự án Java nào.
@@ -218,11 +214,3 @@ Quản lý X và Y dimension với Aspose.BarCode cho Java rất đơn giản. B
 - [Kích thước mã vạch tùy chỉnh Java - Cấu hình kích thước chính xác với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Cách tạo nhãn mã vạch nhỏ trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Đặt lề mã vạch Java – Điều chỉnh khoảng cách hình ảnh mã vạch với Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

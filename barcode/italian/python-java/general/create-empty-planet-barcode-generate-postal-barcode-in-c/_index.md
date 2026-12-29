@@ -36,10 +36,6 @@ title: Crea un codice a barre di pianeta vuoto, genera il codice a barre postale
 url: /it/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un codice a barre planet vuoto, genera un codice a barre postale in C#
 
 Se hai bisogno di **creare un codice a barre planet vuoto** per un sistema di spedizione, questa guida ti mostra esattamente come farlo con Aspose.BarCode per .NET. Imparerai anche **come generare immagini di codici a barre postali** come Planet e RM4SCC, personalizzare la larghezza delle barre e controllare l’opzione barre‑riempite.
@@ -132,17 +128,10 @@ Gli scanner postali spesso specificano una larghezza minima del modulo (ad es., 
 
 **Consiglio professionale:** Testa sempre una
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

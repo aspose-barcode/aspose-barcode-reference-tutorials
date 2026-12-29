@@ -53,10 +53,6 @@ title: Как сохранить штрих‑код и задать разме�
 url: /ru/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код и задать размеры с помощью генератора Planet
 
 **Как сохранить штрих‑код** — это распространённая задача при программной генерации штрих‑кодов. В этом руководстве вы узнаете, **как задать размеры** и **создать изображения штрих‑кода Planet** с помощью Aspose.BarCode Python API, а затем сохранить их как PNG‑файлы на диск.
@@ -232,8 +228,3 @@ except Exception as e:
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

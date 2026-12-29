@@ -58,10 +58,6 @@ title: Как создать почтовый штрих‑код в Python с �
 url: /ru/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый штрих‑код в Python с Aspose.BarCode
 
 Если вам нужно **создать почтовый штрих‑код** для почтовой системы, это руководство покажет, как сделать это в Python. Всего в нескольких строках вы увидите, как сгенерировать штрих‑код, настроить его размер и сохранить в файл PNG.
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

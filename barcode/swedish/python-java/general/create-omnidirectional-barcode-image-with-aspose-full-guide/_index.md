@@ -51,10 +51,6 @@ title: Skapa omnidirektionell streckkodbild med Aspose – Fullständig guide
 url: /sv/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa omnidirektionell streckkodbild med Aspose – Fullständig guide
 
 Har du någonsin behövt **skapa en omnidirektionell streckkodbild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många logistik- och detaljhandelsprojekt är DataBar Stacked Omnidirectional‑formatet den hemliga ingrediensen för kompakt, högdensitetskodning.
@@ -285,8 +281,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hur man skapar streckkod Aspose Java – justera bildkvalitet](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Hur man genererar streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

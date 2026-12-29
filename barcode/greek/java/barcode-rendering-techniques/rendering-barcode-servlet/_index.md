@@ -76,10 +76,6 @@ url: /el/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση barcode σε servlet σε Java
 
 ## Εισαγωγή
@@ -236,11 +232,3 @@ public class RenderBarcodeToServlet extends HttpServlet {
 - [Πώς να δημιουργήσετε Barcode Java και να εκτυπώσετε Barcode με Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [Τεχνικές Απόδοσης Barcode](/barcode/java/barcode-rendering-techniques/)
 - [Δημιουργία Code128 Barcode και Ορισμός Κειμένου Κώδικα με Aspose.BarCode for Java](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

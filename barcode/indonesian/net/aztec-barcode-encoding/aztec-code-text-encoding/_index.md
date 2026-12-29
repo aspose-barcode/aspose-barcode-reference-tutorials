@@ -62,10 +62,6 @@ url: /id/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Kode Batang Aztec dengan Pengkodean Teks menggunakan Aspose.BarCode untuk .NET
 
 ## Pendahuluan
@@ -186,11 +182,3 @@ A: Unduh percobaan dari [here](https://releases.aspose.com/). Dukungan komunitas
 - [Cara menghasilkan kode batang Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Pengkodean Byte Aztec menggunakan generator kode batang .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Menguasai Mode Simbol Aztec dengan Aspose.BarCode untuk .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

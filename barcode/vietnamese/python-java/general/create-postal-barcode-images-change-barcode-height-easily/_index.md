@@ -30,10 +30,6 @@ title: Tạo hình ảnh mã vạch bưu chính – Thay đổi chiều cao mã 
 url: /vi/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh Mã Vạch Bưu Chính – Thay Đổi Chiều Cao Mã Vạch Dễ Dàng
 
 Bạn đã bao giờ cần **tạo hình ảnh mã vạch bưu chính** nhưng không chắc cách kiểm soát chiều cao của các thanh chưa? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi làm việc với mã vạch Planet hoặc RM4SCC. Tin tốt là bạn có thể điều chỉnh chiều cao chỉ bằng một vài thay đổi thuộc tính—không cần đào sâu tài liệu khó hiểu.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Tạo Chiều Cao Tùy Chỉnh cho Mã Vạch – Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Cách tạo vùng yên tĩnh (quiet zone) cho Code 16K bằng Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cách tạo vùng yên tĩnh cho ITF-14 bằng Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,9 +9,7 @@ url: /fr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration
 weight: 12
 ---
 
- craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ craft final output.
 
 # Générer une image de code‑barres – Code 93 unidimensionnel avec Aspose.BarCode
 
@@ -129,10 +127,3 @@ R : Vous trouverez un forum communautaire pour le support et les discussions �
 **Dernière mise à jour :** 2026-02-25  
 **Testé avec :** Aspose.BarCode 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

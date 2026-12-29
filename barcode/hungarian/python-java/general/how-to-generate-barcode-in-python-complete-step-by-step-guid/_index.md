@@ -70,10 +70,6 @@ title: Hogyan generáljunk vonalkódot Pythonban – teljes lépésről lépésr
 url: /hu/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot Pythonban – teljes lépésről‑lépésre útmutató
 
 Ha **hogyan generáljunk vonalkódot** kell egy Python alkalmazásban, ez a tutorial megmutatja a pontos kódot, amire szükséged van. Megtanulod, hogyan **hozz létre vonalkódot adatból**, állítsd be a megjelenését, és **exportáld a vonalkód képet** PNG fájlként – mindezt tíz sor kódban.
@@ -248,8 +244,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Παράδειγμα Γεννήτριας Γραμμωτού Κώδικα
 url: /el/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα Γεννήτριας Barcode σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε ένα **barcode generator example** σε C# που σας επιτρέπει να ρυθμίσετε στήλες, γραμμές και στη συνέχεια να εξάγετε το αποτέλεσμα ως εικόνα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται έναν γρήγορο τρόπο για να δημιουργήσουν DataBar Expanded Stacked barcode με προσαρμοσμένες επιλογές διάταξης. Σε αυτό το tutorial θα λύσουμε αυτό το πρόβλημα βήμα‑βήμα, δείχνοντάς σας **how to set columns**, **how to set rows**, και τέλος **export barcode image** αρχεία—όλα με καθαρό, έτοιμο για παραγωγή κώδικα.
@@ -280,8 +276,3 @@ static void Main(string[] args)
 - [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Δημιουργία εικόνας barcode c# – Διαμόρφωση Codablock F Γραμμές & Στήλες](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

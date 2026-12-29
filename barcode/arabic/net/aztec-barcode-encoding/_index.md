@@ -62,10 +62,6 @@ url: /ar/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترميز الباركود أزتك
 
 هل أنت مستعد للغوص في عالم ترميز الباركود أزتك وتعلم كيفية **إنشاء باركود أزتك** باستخدام Aspose.BarCode for .NET؟ توفر لك هذه المكتبة تحكمًا كاملاً في الحجم وتصحيح الأخطاء وتمثيل البيانات، مما يجعلها مثالية لكل شيء من التذاكر المحمولة إلى تتبع المخزون.
@@ -167,15 +163,8 @@ weight: 28
 **تم الاختبار مع:** Aspose.BarCode 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء باركود أزتك بنسبة أبعاد مخصصة باستخدام Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [ترميز بايتات أزتك باستخدام مولد الباركود .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [كيفية إنشاء باركود أزتك مع تصحيح الأخطاء في .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์ไปรษณีย์ใน C# – ตัวอย่าง Planet
 
 หากคุณต้องการสร้างรหัสบาร์ไปรษณีย์ใน C# คู่มือนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์ คุณจะได้เห็นตัวอย่างรหัสบาร์ Planet ที่เข้ารหัสสตริงตัวเลข ให้คุณตั้งความกว้างของรหัสบาร์ และบันทึกภาพบาร์ที่เต็มและว่าง
@@ -237,8 +233,3 @@ namespace PostalBarcodeDemo
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /id/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan keterbacaan kode batang dengan rasio lebar‑sempit CODE_128
 
 ## Pendahuluan
@@ -189,14 +185,8 @@ A: Kunjungi forum komunitas Aspose.BarCode di [forum komunitas Aspose.BarCode](h
 **Diuji Dengan:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Membuat Kode Batang Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Deteksi Orientasi Kode Batang di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Cara membuat gambar kode batang code128 di Java dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

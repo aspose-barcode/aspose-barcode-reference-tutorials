@@ -57,10 +57,6 @@ title: Exempel på streckkodsgenerator i C# – Ställ in kolumner, rader och ex
 url: /sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exempel på streckkodsgenerator i C# – Fullständig genomgång
 
 Har du någonsin undrat hur man skapar ett **barcode generator example** i C# som låter dig justera kolumner, rader och sedan exportera resultatet som en bild? Du är inte ensam. Många utvecklare stöter på problem när de behöver ett snabbt sätt att generera DataBar Expanded Stacked‑streckkoder med anpassade layoutalternativ. I den här handledningen löser vi det problemet steg‑för‑steg och visar dig **how to set columns**, **how to set rows**, och slutligen **export barcode image**‑filer – allt med ren, produktionsklar kod.
@@ -277,8 +273,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

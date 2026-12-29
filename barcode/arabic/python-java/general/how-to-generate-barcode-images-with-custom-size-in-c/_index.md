@@ -31,10 +31,6 @@ title: كيفية إنشاء صور الباركود بحجم مخصص في C#
 url: /ar/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صور الباركود بحجم مخصص في C#
 
 إذا كنت بحاجة إلى **كيفية إنشاء باركود** لأتمتة البريد، تتبع المخزون، أو تذاكر الفعاليات، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ في C#. ستتعلم أيضًا **كيفية تغيير حجم الباركود** و**تصدير ملفات صورة الباركود** بصيغة PNG دون مغادرة بيئة التطوير المتكاملة.
@@ -188,8 +184,3 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

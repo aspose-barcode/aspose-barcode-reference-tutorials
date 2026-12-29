@@ -51,10 +51,6 @@ url: /vi/java/barcode-rendering-techniques/rendering-barcode-graphics-object/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java: tạo đồ họa mã vạch java
 
 Trong các ứng dụng Java hiện đại, bạn thường cần **create barcode graphics java** để gắn nhãn, quản lý tồn kho hoặc hệ thống bán vé. Với **aspose barcode java**, bạn có thể tạo hình ảnh mã vạch trực tiếp trong bộ nhớ và vẽ nó lên bất kỳ `Canvas` Java nào — không cần tệp trung gian. Hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình, từ việc thiết lập môi trường phát triển đến hiển thị mã vạch trên một `Canvas` Java.
@@ -208,17 +204,8 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trườn
 **Kiểm tra với:** Aspose.BarCode for Java 24.11  
 **Tác giả:** Aspose  
 
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo hình ảnh mã vạch và render trong Java](/barcode/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
 - [Cách tạo hình ảnh mã code128 trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Tạo QR Code Java với Aspose.BarCode – Tạo nhiều mã vạch trên một hình ảnh](/barcode/java/advanced-settings-and-optimization/generating-multiple-barcodes-single-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

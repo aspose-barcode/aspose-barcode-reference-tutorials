@@ -35,10 +35,6 @@ title: صورة الباركود PNG في C# توليد الباركود، تغ�
 url: /ar/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صورة باركود PNG في C# – إنشاء الباركود، تغيير الارتفاع
 
 إذا كنت بحاجة إلى **barcode image PNG** في C#، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعلم كيفية إنشاء باركودات بريدية، وإنشاء باركود Planet، وتغيير ارتفاع الباركود دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -168,7 +164,6 @@ class Program
         Console.WriteLine("All barcode PNG files have been generated in " +
 ```
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -176,8 +171,3 @@ class Program
 - [إنشاء باركود بارتفاع مخصص – باركودات أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 DataMatrix 條碼 – Aspose.BarCode 專業指南
 
 歡迎閱讀我們使用 Aspose.BarCode for .NET 的 **generate datamatrix barcode** 完整教學系列。無論您是精通條碼輸出調校的資深開發者，或是渴望了解基礎的新人，本指南將逐步說明每個步驟——從基本設定到進階編碼技術——讓您在任何 .NET 應用程式中產生可靠、可掃描的條碼。
@@ -199,9 +195,3 @@ A: 當然支援——此函式庫完全相容於 .NET Framework、.NET Core 以�
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [精通 DataMatrix ASCII 編碼與 Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

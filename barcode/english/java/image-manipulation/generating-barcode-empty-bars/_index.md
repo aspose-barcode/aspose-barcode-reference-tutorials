@@ -13,10 +13,6 @@ keywords:
 - java generate barcode image
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Code128 Barcode with Empty Bars in Java
 
 ## Introduction
@@ -143,10 +139,3 @@ A: Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the sa
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

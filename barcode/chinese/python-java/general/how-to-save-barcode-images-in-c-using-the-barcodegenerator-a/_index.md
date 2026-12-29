@@ -53,10 +53,6 @@ title: 如何在 C# 中使用 BarcodeGenerator API 保存条形码图像
 url: /zh/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 BarcodeGenerator API 保存条形码图像
 
 如果您需要从 .NET 应用程序 **保存条形码** 文件，本指南将展示具体步骤。您将看到一个完整的 **条形码生成器示例**，它创建 DataBar Stacked Omnidirectional 条码，调整其宽高比，并保存两个 PNG 文件。
@@ -240,8 +236,3 @@ Aspose.BarCode 是跨平台的。只要存在 .NET 运行时，相同的代码�
 
 - [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [如何使用 C# 条形码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

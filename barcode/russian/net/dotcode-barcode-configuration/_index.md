@@ -37,10 +37,6 @@ url: /ru/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрихкоды DotCode – Руководство по конфигурации
 
 ## Введение
@@ -151,8 +147,3 @@ Learn to configure DotCode Structured Append Mode with Aspose.BarCode for .NET a
 - [Настройка соотношения сторон DotCode с Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Конфигурация расширенного текста кода DotCode с Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Режим кодирования DotCode (Auto) в Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

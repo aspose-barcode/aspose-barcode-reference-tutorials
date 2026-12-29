@@ -61,10 +61,6 @@ title: Как считывать штрихкоды PDF417 в C# – полн�
 url: /ru/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать штрихкоды PDF417 в C# – полное пошаговое руководство
 
 Если вам нужно **how to read pdf417** в приложении .NET, это руководство покажет точный код и логику, которые вам нужны. К концу первых двух предложений вы узнаете, как читать изображение штрихкода C# с помощью популярного класса `BarCodeReader`, и у вас будет готовый к запуску пример, извлекающий каждый элемент метаданных Macro PDF417.
@@ -253,8 +249,3 @@ MacroPdf417Terminator: True
 - [Как сохранить штрихкод в C# – генерировать PDF417 штрихкоды](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Как читать PDF417 в C# – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Как установить уровень ошибки в PDF417 штрихкоде – полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

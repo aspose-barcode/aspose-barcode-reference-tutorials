@@ -62,10 +62,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataMatrix vonalkód generálása Bytes módban az Aspose.BarCode for .NET segítségével
 
 Ebben az útmutatóban megtanulja, hogyan **generáljon DataMatrix vonalkódot** a Bytes kódolási móddal, majd hogyan **olvassa vissza a DataMatrix vonalkódot** az Aspose.BarCode for .NET segítségével. Akár raktárkezelő rendszert, akár mobil jegyvásárló alkalmazást épít, az alábbi lépésről‑lépésre útmutató pontosan bemutatja, hogyan konfigurálja a vonalkód‑generátor beállításait, állítson elő magas minőségű képet, és dekódolja újra – mindezt néhány C# sorban.
@@ -204,10 +200,3 @@ Igen, ideiglenes licencet szerezhet az Aspose.BarCode for .NET-hez [itt](https:/
 - [DataMatrix kódolás mesterfokon ASCII-val az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [DataMatrix vonalkód olvasása C# – DataMatrix mód generálása (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

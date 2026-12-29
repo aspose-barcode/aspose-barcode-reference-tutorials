@@ -36,10 +36,6 @@ title: Planéta vonalkód létrehozása C#‑ban – teljes programozási útmut
 url: /hu/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet vonalkód létrehozása C#‑ban – teljes programozási útmutató
 
 Ha **planet vonalkódot** szeretnél **C#‑ban** létrehozni, ez az útmutató pontosan megmutatja, hogyan teheted meg. Emellett megtudod, **hogyan állítsd be a vonalkód méreteit**, hogy a vonalak a kívánt szélességben jelenjenek meg.
@@ -216,8 +212,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

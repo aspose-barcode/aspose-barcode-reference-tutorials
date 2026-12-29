@@ -50,10 +50,6 @@ title: Cách tạo mã vạch DataMatrix trong Python với Aspose.BarCode
 url: /vi/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo DataMatrix barcode trong Python với Aspose.BarCode
 
 Nếu bạn cần **tạo DataMatrix barcode** trong Python đồng thời **mã hoá văn bản tiếng Nga**, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, xây dựng một chuỗi mã mở rộng, cấu hình mã vạch và lưu hình ảnh trong một script duy nhất.
@@ -241,8 +237,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Generate a DataMatrix barcode in ASCII mode with Aspose.BarCode for .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

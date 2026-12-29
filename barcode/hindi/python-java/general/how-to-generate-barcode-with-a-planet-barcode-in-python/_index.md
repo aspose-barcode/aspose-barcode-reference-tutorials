@@ -59,10 +59,6 @@ title: Python में Planet बारकोड के साथ बारक�
 url: /hi/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Planet बारकोड के साथ बारकोड कैसे जेनरेट करें
 
 यदि आपको Python में **बारकोड कैसे जेनरेट करें** पता करना है, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राता है। हम आपको यह भी दिखाएंगे कि **Planet बारकोड** को कस्टमाइज़ेबल डाइमेंशन और खाली बार्स के साथ कैसे बनाएं, और फिर परिणाम को PNG इमेज के रूप में सहेजें।
@@ -236,8 +232,3 @@ PNG सहेजने के बाद, आप कोई भी फ्री �
 - [Python के साथ Planet बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python में Planet फ़ॉर्मेट का उपयोग करके टेक्स्ट के साथ बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [भरे और खाली बार्स के साथ Planet बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /tr/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QR Kod Java Oluşturma – Semboloji ve Format
 
 ## Giriş
@@ -117,10 +113,3 @@ C: Kesinlikle – kütüphane bir PDF'nin her sayfasını dolaşabilir ve herhan
 **Son Güncelleme:** 2026-04-29  
 **Test Edilen:** Aspose.BarCode for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

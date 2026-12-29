@@ -51,10 +51,6 @@ title: Jak číst PDF417 v C# – Kompletní příklad čárového kódu
 url: /cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst PDF417 v C# – Kompletní příklad čárového kódu
 
 Už jste se někdy zamysleli **jak číst PDF417** čárový kód v aplikaci C# bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už vytváříte logistický skener, validátor vstupenek nebo jen potřebujete získat data z PDF417‑kódovaného ID, proces může na první pohled působit trochu tajemně.  
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

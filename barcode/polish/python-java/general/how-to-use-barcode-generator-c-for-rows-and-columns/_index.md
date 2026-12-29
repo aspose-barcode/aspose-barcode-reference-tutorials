@@ -64,10 +64,6 @@ title: Jak używać generatora kodów kreskowych C# dla wierszy i kolumn
 url: /pl/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych C# dla wierszy i kolumn
 
 Jeśli potrzebujesz **generatora kodów kreskowych C#**, który pozwala kontrolować wizualny układ kodu Databar Expanded Stacked, ten samouczek dostarcza kompletną, gotową do uruchomienia rozwiązanie. Nauczysz się **jak ustawiać wiersze** i **jak ustawiać kolumny**, aby wygenerowany obraz odpowiadał dokładnemu projektowi, którego potrzebujesz.
@@ -241,8 +237,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić kolumny dla kodu Databar Expanded Stacked – kompletny przewodnik C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Przewodnik po kodzie Databar Expanded Stacked – jak generować i określać rozmiar w C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Przykład generatora kodów kreskowych w C# – ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

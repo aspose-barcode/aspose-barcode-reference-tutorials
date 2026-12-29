@@ -38,10 +38,6 @@ title: Barcode-Bild mit benutzerdefinierter Höhe in C# erstellen
 url: /de/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode-Bild mit benutzerdefinierter Höhe in C# erstellen
 
 Wenn Sie **ein Barcode‑Bild erstellen** und seine Abmessungen steuern müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Mit der Aspose.BarCode .NET‑Bibliothek können Sie einen GS1‑Databar Omni‑Directional‑Barcode erzeugen und anschließend **die Höhe anpassen**, um jede Layout‑Anforderung zu erfüllen.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser An
 - [Wie man die Barcode‑Höhe in C# ändert – Komplett‑Leitfaden](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode‑Generator‑Beispiel – Planet‑ und RM4SCC‑Barcodes mit benutzerdefinierter Höhe erstellen](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Wie man einen RM4SCC‑Barcode erstellt und seine Höhe in C# steuert](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

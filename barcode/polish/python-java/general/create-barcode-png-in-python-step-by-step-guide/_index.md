@@ -63,10 +63,6 @@ title: Tworzenie kodu kreskowego PNG w Pythonie – przewodnik krok po kroku
 url: /pl/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie pliku PNG z kodem kreskowym w Python – przewodnik krok po kroku
 
 Jeśli potrzebujesz **tworzyć pliki PNG z kodem kreskowym** w swojej aplikacji Python, ten tutorial pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez **generowanie obrazu kodu kreskowego** przy użyciu Aspose.BarCode oraz, w szczególności, **generowanie kodu Planet** o niestandardowych wymiarach.
@@ -255,8 +251,3 @@ Opanowując powyższe kroki, teraz wiesz **jak programowo generować obraz kodu 
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

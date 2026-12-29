@@ -52,10 +52,6 @@ url: /hi/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कस्टम आयामों के साथ बारकोड पठनीयता में सुधार
 
 ## परिचय
@@ -241,10 +237,3 @@ A: बिल्कुल। `BarCodeImageFormat.Png` का उपयोग क�
 - [बारकोड के लिए छवि रिज़ॉल्यूशन सेट करना](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [बारकोड छवि के लिए आकार इकाई सेट करना](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [बारकोड के लिए कस्टम आकार कॉन्फ़िगर करना](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

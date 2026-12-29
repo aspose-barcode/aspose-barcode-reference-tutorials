@@ -12,10 +12,6 @@ url: /zh/java/image-manipulation/setting-margins-barcode-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置条形码边距 Java
 
 ## 简介
@@ -134,10 +130,3 @@ A: 您可以在[购买页面](https://purchase.aspose.com/buy)购买 Aspose.BarC
 **最后更新：** 2026-04-23  
 **测试环境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

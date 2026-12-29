@@ -48,10 +48,6 @@ title: Hur man ändrar storlek på streckkod i C# med Aspose.BarCode – steg‑
 url: /sv/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här ändrar du storlek på streckkod i C# med Aspose.BarCode – steg‑för‑steg guide
 
 Om du behöver **how to resize barcode** i en .NET‑applikation, visar den här handledningen exakt kod som du kan kopiera‑klistra in och köra idag. Du kommer att lära dig hur du **generate barcode C#** kod, justerar stapelhöjden och **export barcode image** filer utan att lämna din IDE.
@@ -251,8 +247,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – steg‑för‑steg guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

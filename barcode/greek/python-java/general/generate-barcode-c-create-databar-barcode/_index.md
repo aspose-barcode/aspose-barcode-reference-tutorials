@@ -52,10 +52,6 @@ title: Δημιουργία γραμμωτού κώδικα C# – Δημιου�
 url: /el/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία barcode C# – Δημιουργία DataBar barcode
 
 Ψάχνετε να **δημιουργήσετε barcode C#** χωρίς να σπαταλάτε χρόνο σε ατελείωτη τεκμηρίωση; Βρίσκεστε στο σωστό σημείο. Σε αυτόν τον οδηγό θα περάσουμε από τη δημιουργία ενός **DataBar barcode**, την προσαρμογή των διαστάσεών του και, τέλος, την **εξαγωγή της εικόνας του barcode**—όλα με λίγες γραμμές C#.
@@ -223,8 +219,3 @@ class Program
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

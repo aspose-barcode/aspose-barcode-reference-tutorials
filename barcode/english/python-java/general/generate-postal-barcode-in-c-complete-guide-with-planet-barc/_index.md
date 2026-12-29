@@ -51,10 +51,6 @@ title: Generate Postal Barcode in C# – Complete Guide with Planet Barcode
 url: /python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Postal Barcode in C# – Complete Guide with Planet Barcode
 
 Ever needed to **generate postal barcode** in a .NET project but weren’t sure which API to pick? You’re not alone—many developers hit that wall when building mailing solutions, especially when the postal service demands a specific **Planet** symbology.  
@@ -239,17 +235,10 @@ From here you might explore:
 
 Give it a spin, tweak the bar width, play with colors, and you’ll quickly master postal barcode creation in any .NET environment. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

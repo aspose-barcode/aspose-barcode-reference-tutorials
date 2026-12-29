@@ -65,10 +65,6 @@ title: Штрих‑код со специальными символами – 
 url: /ru/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Штрих‑код со специальными символами – Полное руководство по генерации PDF417 с использованием Aspose
 
 Когда‑нибудь задумывались, как создать **штрих‑код со специальными символами**, включающий акценты, символы или даже знаки копирайта? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их данные содержат такие символы, как “Å”, “é” или “©”, а стандартные примеры редко показывают, как с ними работать. В этом руководстве мы пройдём через конкретный пример, который не только решает эту задачу, но и демонстрирует **как генерировать PDF417** штрих‑коды с помощью библиотеки Aspose.BarCode.
@@ -248,8 +244,3 @@ namespace BarcodeSpecialCharsDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

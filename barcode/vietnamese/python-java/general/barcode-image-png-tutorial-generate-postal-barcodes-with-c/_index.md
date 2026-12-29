@@ -33,10 +33,6 @@ title: Hướng dẫn ảnh mã vạch PNG – tạo mã vạch bưu chính bằ
 url: /vi/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn tạo ảnh barcode png – tạo mã vạch bưu chính bằng C#
 
 Bạn đã bao giờ tự hỏi cách biến một chuỗi số thành một **ảnh barcode png** sắc nét bằng C# chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống nhãn vận chuyển hay chỉ cần một cách nhanh chóng để hiển thị mã bưu chính, việc tạo ảnh barcode png là một kỹ năng hữu ích. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — từ việc đặt kích thước pixel đến tạo mã Planet và mã RM4SCC — để bạn có thể tạo ảnh barcode bưu chính trong vài phút.
@@ -259,8 +255,3 @@ Các hướng dẫn dưới đây liên quan chặt chẽ và mở rộng các k
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

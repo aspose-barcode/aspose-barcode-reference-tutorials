@@ -35,10 +35,6 @@ title: C#에서 GS1 바코드 생성 및 PNG로 내보내기
 url: /ko/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GS1 바코드 생성 및 PNG로 내보내기
 
 .NET 애플리케이션에서 **GS1 바코드 생성**이 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. Aspose.BarCode `BarcodeGenerator` 클래스를 사용하여 바코드 PNG 이미지를 생성하고 디스크에 내보내는 간결한 솔루션을 확인할 수 있습니다.
@@ -191,8 +187,3 @@ PNG 파일을 열면 GTIN‑14 `12345678901234`와 시리얼 번호 `ABC123`을 
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Create barcode PNG in C# – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Create barcode image in C# – complete programming guide](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

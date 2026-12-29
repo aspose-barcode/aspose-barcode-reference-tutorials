@@ -48,10 +48,6 @@ title: Aspose.BarCode を使用して Python で文字列からバーコード�
 url: /ja/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで文字列からバーコードを作成する (Aspose.BarCode)
 
 Pythonで**文字列からバーコードを作成**する必要がある場合、このガイドではAspose.BarCodeを使用した正確な手順を示します。**Code 128バーコードの生成**、外観の調整、**バーコードPNGの保存**方法を学べます。このソリューションはPython 3.9+ をサポートする任意のプラットフォームで動作し、数行のコードだけで実現できます。
@@ -216,8 +212,3 @@ PNG ファイルを開き、任意のバーコードスキャナアプリでバ�
 - [Aspose.BarCode を使用して Code 128 バーコードを生成し、バーコード画像を保存する方法](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Aspose.Barcode を使用して Python で QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Python でバーコード PNG を作成する – 完全 Aspose.Barcode ガイド](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

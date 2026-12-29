@@ -60,10 +60,6 @@ title: PythonでバーコードPNGを作成する – ステップバイステ�
 url: /ja/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでバーコードPNGを作成する – ステップバイステップガイド
 
 Pythonアプリケーションから **barcode PNG** ファイルを作成する必要がある場合、このチュートリアルで具体的な方法を示します。Aspose.BarCode を使用して **barcode image** を生成する手順を解説し、特にカスタムサイズで **planet barcode** を生成します。
@@ -252,8 +248,3 @@ By mastering the steps above, you now know **how to generate barcode image** pro
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

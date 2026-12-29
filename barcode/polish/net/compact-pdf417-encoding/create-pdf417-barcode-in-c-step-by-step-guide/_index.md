@@ -54,10 +54,6 @@ title: Tworzenie kodu kreskowego PDF417 w C# – przewodnik krok po kroku
 url: /pl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy PDF417 w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć kod kreskowy PDF417** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie, jak wygenerować kod kreskowy PDF417 oraz jak zapisać obraz kodu jako plik PNG. Otrzymasz kompaktowy obraz, który doskonale sprawdza się przy skanowaniu mobilnym, w systemach biletowych lub drukarkach etykiet.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

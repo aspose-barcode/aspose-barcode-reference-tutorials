@@ -45,10 +45,6 @@ title: C#でカスタム列と行を使用してPDF417バーコードを生成�
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-custom-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でpdf417バーコードを生成する – 完全プログラミングガイド
 
 .NET アプリケーションで **pdf417 バーコードを生成** する必要がある場合、このガイドでは数行のコードで実装する方法を示します。列数と行数を設定し、結果を PNG 画像として保存する実用的な例を紹介します。同じ手法は任意のテキストのエンコードに利用できるため、請求書、チケット、ID カードなどに応用できます。
@@ -217,8 +213,3 @@ public IActionResult GetPdf417([FromQuery] string data)
 - [C#でPDF417バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#でバーコードを保存する方法 – PDF417バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [PDF417バーコードの生成方法 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

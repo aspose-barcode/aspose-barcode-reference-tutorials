@@ -67,10 +67,6 @@ title: How to build a barcode generator tutorial in C# that creates compact PDF4
 url: /net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to build a barcode generator tutorial in C# that creates compact PDF417 barcodes
 
 If you’re looking for a **barcode generator tutorial** that walks you through every line of code, you’ve come to the right place. This guide shows you how to **generate PDF417 barcode** images, **create compact barcode** files, and demonstrates the best practice for **c# generate pdf417** scenarios.
@@ -226,17 +222,10 @@ You now have a complete **barcode generator tutorial** that shows how to **gener
 
 Happy coding, and feel free to share your own variations of the **barcode generator tutorial** in the comments!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Generate PDF417 barcode with compact settings in C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

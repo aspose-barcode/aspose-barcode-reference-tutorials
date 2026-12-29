@@ -61,10 +61,6 @@ url: /es/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen de código de barras Codabar – Inicio/Fin y Suma de verificación
 
 Si eres un desarrollador .NET que necesita **crear imágenes de código de barras Codabar** que se escaneen de forma fiable en bibliotecas, bancos de sangre o logística, has llegado al lugar correcto. Este tutorial explica por qué los símbolos de inicio/fin son obligatorios, cómo Aspose.BarCode para .NET simplifica el manejo de la suma de verificación y qué configuraciones de buenas prácticas mantienen tus códigos de barras compatibles con los estándares de la industria.
@@ -156,10 +152,3 @@ R: La biblioteca funciona con .NET Framework 4.6+, .NET Core 3.1+, y .NET�
 - [Generar código de barras Codabar con caracteres de inicio/fin en Aspose.BarCode para .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Cómo agregar suma de verificación a códigos de barras Codabar usando Aspose.BarCode para .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Tutoriales y ejemplos completos de Aspose.BarCode para .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ title: ExtCodetextBuilder के साथ Python में विस्ता�
 url: /hi/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में ExtCodetextBuilder के साथ विस्तारित कोडटेक्स्ट कैसे बनाएं
 
 यदि आपको बारकोड या डेटा‑मैट्रिक्स अनुप्रयोगों के लिए **विस्तारित कोडटेक्स्ट** बनाना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे Python में कैसे किया जाए। आप देखेंगे कि साधारण टेक्स्ट को कैसे मिलाया जाए, Unicode अक्षरों के लिए ECI (Extended Channel Interpretation) सेक्शन कैसे जोड़े जाएँ, और एन्कोडिंग के लिए तैयार एक एकल, सही‑फ़ॉर्मेटेड स्ट्रिंग कैसे प्राप्त की जाए।
@@ -273,8 +269,3 @@ def test_extended_codetext():
 3. अंतिम स्ट्रिंग प्राप्त करें और उसे अपने बारकोड जेनरेटर को फीड करें।
 
 ऊपर दिया गया पैटर्न फॉलो करके आप ASCII और Unicode डेटा के किसी भी मिश्रण को संभाल सकते हैं, सामान्य एन्कोडिंग त्रुटियों से बच सकते हैं, और बारकोड‑तैयार स्ट्रिंग्स बना सकते हैं जो विभिन्न स्कैनरों में काम करती हैं। विभिन्न ECIs के साथ प्रयोग करें, बिल्डर को अपने डेटा‑पाइपलाइन में इंटीग्रेट करें, और आपके सभी विस्तारित‑कोडटेक्स्ट आवश्यकताओं के लिए एक ठोस आधार तैयार होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Wie man ein Barcode‑Bild in C# mit einem Barcode‑Generator erstellt
 url: /de/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Barcode‑Bild in C# mit einem Barcode‑Generator erstellt
 
 Wenn Sie **barcode image**‑Dateien programmgesteuert erstellen müssen, zeigt Ihnen diese Anleitung eine vollständige, sofort ausführbare Lösung in C#. Durch die Verwendung eines Barcode‑Generators können Sie die **barcode pixel size**, **barcode height anpassen** und **custom barcode dimensions** festlegen, ohne Ihre IDE zu verlassen.
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

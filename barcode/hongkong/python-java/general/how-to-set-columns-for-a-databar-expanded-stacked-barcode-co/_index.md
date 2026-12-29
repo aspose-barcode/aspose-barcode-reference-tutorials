@@ -33,10 +33,6 @@ title: 如何設定 Databar Expanded Stacked 條碼的欄位 – 完整 C# 指�
 url: /zh-hant/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 Databar Expanded Stacked 條碼的列數 – 完整 C# 指南
 
 如果您需要 **how to set columns** for a Databar Expanded Stacked 條碼，本教學會向您展示確切的步驟。無論您是建立零售標籤系統或物流應用程式，控制列與行都能讓您微調條碼尺寸與掃描可靠性。此外，您還會看到 **how to generate barcode** 圖像、調整行數，以及正確 **barcode save file** 到磁碟。
@@ -212,8 +208,3 @@ class Program
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [如何產生 Aztec 條碼，使用自訂長寬比，透過 Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

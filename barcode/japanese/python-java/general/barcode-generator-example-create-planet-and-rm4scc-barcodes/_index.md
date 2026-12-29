@@ -47,10 +47,6 @@ title: バーコードジェネレーターの例 – カスタム高さでPlane
 url: /ja/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレータ例 – カスタム高さでPlanetとRM4SCCバーコードを作成
 
 **バーコードジェネレータ例** をお探しなら、このガイドは完全に実行可能なソリューションを提供します。**Planet バーコード** の画像作成方法、**バーコードの高さの設定方法**、自動サイズと手動サイズの微妙な違いを学びます。
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

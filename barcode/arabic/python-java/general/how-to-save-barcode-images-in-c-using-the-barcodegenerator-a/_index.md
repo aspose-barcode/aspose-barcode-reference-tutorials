@@ -55,10 +55,6 @@ title: كيفية حفظ صور الباركود في C# باستخدام واج
 url: /ar/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ صور الباركود في C# باستخدام واجهة برمجة تطبيقات BarcodeGenerator API
 
 إذا كنت بحاجة إلى **how to save barcode** ملفات من تطبيق .NET، يوضح هذا الدليل الخطوات الدقيقة. سترى مثالًا كاملاً على **barcode generator example** ينشئ باركود DataBar Stacked Omnidirectional، يضبط نسبة الأبعاد، ويحفظ ملفين PNG.
@@ -242,8 +238,3 @@ Aspose.BarCode متعدد المنصات. نفس الكود يعمل على Linu
 
 - [كيفية إنشاء صورة باركود وضبط نسبة الأبعاد في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [كيفية استخدام مولّد باركود C# لإنشاء باركودات DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

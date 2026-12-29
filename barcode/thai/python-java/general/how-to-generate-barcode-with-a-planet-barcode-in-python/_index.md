@@ -59,10 +59,6 @@ title: วิธีสร้างบาร์โค้ดด้วย Planet ba
 url: /th/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดด้วย Planet barcode ใน Python
 
 หากคุณต้องการทราบ **วิธีสร้างบาร์โค้ด** ด้วย Python คู่มือนี้จะพาคุณผ่านขั้นตอนทั้งหมด เราจะยังแสดงวิธี **สร้าง Planet barcode** ที่สามารถปรับขนาดได้และมีบาร์ว่าง แล้วบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -236,8 +232,3 @@ if not data.isdigit() or len(data) > 6:
 - [วิธีสร้าง Planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [วิธีสร้างบาร์โค้ดพร้อมข้อความโดยใช้รูปแบบ Planet ใน Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [วิธีสร้าง Planet barcode พร้อมบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

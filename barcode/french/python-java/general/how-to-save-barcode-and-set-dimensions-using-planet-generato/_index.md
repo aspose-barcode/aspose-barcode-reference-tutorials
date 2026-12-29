@@ -55,10 +55,6 @@ title: Comment enregistrer le code‑barres et définir les dimensions avec le g
 url: /fr/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un code-barres et définir les dimensions avec le générateur Planet
 
 **How to save barcode** est une tâche courante chaque fois que vous générez des codes-barres de manière programmatique. Dans ce tutoriel, vous apprendrez **comment définir les dimensions** et **créer des images de code-barres Planet** avec l'API Aspose.BarCode pour Python, puis les enregistrer en tant que fichiers PNG sur le disque.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer un PNG à partir d'un exemple de générateur de code‑barres en Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Comment créer un PNG de code‑barres Planet avec Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Comment créer un code‑barres avec texte en utilisant le format Planet en Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Skapa konsol‑streckkodsläsare i C# – läs PDF417‑streckkodsexempel
 url: /sv/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa konsol‑streckkodsläsare i C# – läs PDF417‑streckkodsexempel
 
 `BarCodeReader` är Aspose.BarCode:s kärnklass som avkodar streckkoder från bilder och returnerar detaljerad metadata. Om du behöver läsa PDF417‑streckkoddata från en bild visar den här guiden hur du gör det med **BarCodeReader**‑klassen i C#. Du får ett **create console barcode scanner**‑exempel som även hanterar macro PDF417 och kan läsa flera streckkoder i en enda bild.
@@ -256,10 +252,3 @@ A: Aktivera felkorrigeringsalternativ som `reader.RecognitionOptions.CorrectErro
 - [Hur man läser Pdf417 i C – komplett streckkodsläsare‑exempel](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Läs flera streckkoder C – komplett guide med Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [Dekoda streckkod från bild med ett C‑streckkodsläsare‑exempel](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

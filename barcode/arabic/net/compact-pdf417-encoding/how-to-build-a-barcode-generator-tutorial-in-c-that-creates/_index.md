@@ -66,10 +66,6 @@ title: كيفية إنشاء برنامج تعليمي لتوليد البارك
 url: /ar/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية بناء دليل مولد الباركود في C# الذي يُنشئ باركود PDF417 مدمج
 
 إذا كنت تبحث عن **دليل مولد الباركود** يشرح لك كل سطر من الشيفرة، فقد وجدت المكان المناسب. يوضح هذا الدليل كيفية **إنشاء صور باركود PDF417**، **إنشاء ملفات باركود مدمجة**، ويعرض أفضل الممارسات لسيناريوهات **c# generate pdf417**.
@@ -232,8 +228,3 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [كيفية حفظ الباركود في C# – إنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [كيفية إنشاء باركود PDF417 في C# بأبعاد مخصصة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [إنشاء باركود PDF417 بإعدادات مدمجة في C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

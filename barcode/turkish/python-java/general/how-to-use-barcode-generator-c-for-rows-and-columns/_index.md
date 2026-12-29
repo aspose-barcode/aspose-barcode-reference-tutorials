@@ -64,10 +64,6 @@ title: Satır ve sütunlar için C# barkod oluşturucusunu nasıl kullanılır
 url: /tr/python-java/general/how-to-use-barcode-generator-c-for-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır ve Sütunlar İçin C# Barcode Generator Nasıl Kullanılır
 
 Eğer **barcode generator C#** kullanarak Databar Expanded Stacked barkodunun görsel düzenini kontrol etmek istiyorsanız, bu öğretici size eksiksiz, çalıştırılabilir bir çözüm sunar. **Satırları nasıl ayarlayacağınızı** ve **sütunları nasıl ayarlayacağınızı** öğrenecek, üretilen görüntünün tam olarak ihtiyacınız olan tasarımla eşleşmesini sağlayacaksınız.
@@ -236,17 +232,10 @@ Artık **barcode generator C#** kullanarak Databar Expanded Stacked barkodunda h
 
 Farklı satır/sütun kombinasyonlarıyla denemeler yapın ve sonuçlarınızı yorumlarda paylaşın. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

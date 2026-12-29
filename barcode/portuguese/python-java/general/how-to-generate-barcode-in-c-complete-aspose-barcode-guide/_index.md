@@ -36,10 +36,6 @@ title: Como gerar código de barras em C# – Guia completo do Aspose.BarCode
 url: /pt/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Gerar Código de Barras em C# – Guia Completo do Aspose.BarCode
 
 Já se perguntou **como gerar código de barras** em um aplicativo .NET sem lutar com código de imagem de baixo nível? Você não está sozinho. Em muitos projetos corporativos precisamos **criar código de barras com Aspose** para faturas, etiquetas de envio ou rastreamento de inventário, e a biblioteca torna isso surpreendentemente simples.
@@ -250,8 +246,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Como Personalizar Código de Barras - Proporção do Codablock F com Aspose.BarCode para .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Como Gerar Códigos de Barras DataMatrix (ECC 200) com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Python के साथ ग्रह बारकोड PNG कैसे 
 url: /hi/python-java/general/how-to-create-planet-barcode-png-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ प्लैनेट बारकोड PNG कैसे बनाएं
 
 यदि आपको **planet barcode PNG बनाना** है, तो यह ट्यूटोरियल आपको Python का उपयोग करके पूरी प्रक्रिया के माध्यम से ले जाता है। आप **planet barcode कैसे जेनरेट करें** को चरण‑दर‑चरण सीखेंगे, इसकी उपस्थिति को कॉन्फ़िगर करेंगे, और परिणाम को उच्च‑गुणवत्ता वाले PNG इमेज के रूप में सहेजेंगे।
@@ -183,8 +179,3 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 - [Python में बारकोड PNG बनाएं – पूर्ण Aspose.Barcode गाइड](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Python में बारकोड PNG बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [भरे और खाली बार के साथ प्लैनेट बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

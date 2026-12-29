@@ -10,10 +10,6 @@ url: /hu/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több vonalkód létrehozása – Patch Code készlet testreszabása
 
 Ebben az útmutatóban **több vonalkódot** hozunk létre az Aspose.BarCode for .NET segítségével, a Patch Code családra összpontosítva. Akár dokumentumkezelő rendszert építesz, akár eszközöket kell címkézni, egyszerre több vonalkód kép generálása időt takarít meg és csökkenti a hibákat. Áttekintjük az előfeltételeket, importáljuk a szükséges névtereket, majd egy lépésről‑lépésre példát mutatunk be, amely lehetővé teszi a **patch vonalkód** értékek testreszabását és a **vonalkód PNG** fájlok lemezre mentését.
@@ -157,10 +153,3 @@ Igen, támogatást kérhetsz és csatlakozhatsz a beszélgetésekhez az Aspose.B
 **Legutóbb frissítve:** 2026-03-02  
 **Tesztelve a következővel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

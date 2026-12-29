@@ -40,10 +40,6 @@ url: /ru/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих‑код Codabar с контрольной суммой (Aspose.BarCode .NET)
 
 Codabar — это широко используемая линейная система штрих‑кодов, применяемая в логистике, библиотеках и здравоохранении. **Создание штрих‑кода Codabar с контрольной суммой** значительно повышает целостность данных, обнаруживая ошибки ввода до того, как они приведут к проблемам. В этом руководстве вы узнаете, как добавить контрольную сумму при *создании штрих‑кода Codabar* с помощью Aspose.BarCode для .NET, а также увидите работу режимов контрольных сумм Mod10 и Mod16.
@@ -142,8 +138,6 @@ A: Создайте один экземпляр `BarcodeGenerator`, обновл
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -178,8 +172,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Создать штрих‑код Codabar с символами начала/конца в Aspose.BarCode для .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Полные руководства и примеры Aspose.BarCode для .NET](/barcode/net/)
 - [Создать штрих‑код DataMatrix — профессиональное руководство с Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ title: Hogyan jelenítsünk meg információkat egy vonalkód könyvtárból Pyt
 url: /hu/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan jelenítsük meg az információkat egy vonalkód könyvtárból Pythonban
 
 Ha **hogyan jelenítsd meg az információkat** egy vonalkód könyvtárból, ez az útmutató pontosan megmutatja, hogyan nyerheted ki és nyomtathatod ki a termék nevét, verziószámokat, assembly verziót és a kiadási dátumot. A megoldás a szabványos `barcode` csomaggal működik, és csak néhány sor kódot igényel, így bármely szkriptbe azonnal beilleszthető.
@@ -271,8 +267,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [termék nevének megjelenítése Python barcode könyvtárral – lépésről‑lépésre útmutató](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [QR kód kép generálása Pythonban az Aspose.Barcode‑dal – teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Vonalkód generálása C#‑ban – komplett Aspose.Barcode útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

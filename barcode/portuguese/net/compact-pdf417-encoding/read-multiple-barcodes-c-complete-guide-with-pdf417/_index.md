@@ -61,10 +61,6 @@ title: Como decodificar PDF417 e ler vários códigos de barras em C#
 url: /pt/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como decodificar PDF417 e ler vários códigos de barras em C#
 
 ## Respostas rápidas
@@ -263,10 +259,3 @@ R: Um único arquivo de licença pode ser usado em vários servidores, contanto 
 **Última atualização:** 2026-10-04  
 **Testado com:** Aspose.BarCode 23.9 para .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Skapa streckkodbild i C# – komplett programmeringsguide
 url: /sv/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa streckkodbild i C# – komplett programmeringsguide
 
 Om du behöver **create barcode image** i en .NET-applikation, visar den här guiden exakt **how to generate barcode** med hjälp av Aspose.BarCode-biblioteket. Du kommer att se hur du styr **barcode height pixels**, sparar bilden och skapar **multiple barcodes** utan att duplicera kod.
@@ -296,8 +292,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa streckkod med anpassad höjd – Endimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Skapa streckkodbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Skapa DotCode‑streckkodbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

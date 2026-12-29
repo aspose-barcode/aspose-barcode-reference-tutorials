@@ -52,10 +52,6 @@ title: Criar imagem de código de barras em C# com BarCodeGenerator
 url: /pt/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem de código de barras em C# com BarCodeGenerator
 
 Se você precisa **criar imagem de código de barras** em uma aplicação .NET, este guia mostra exatamente como fazer isso com a classe `BarCodeGenerator`. Seja construindo um sistema POS de varejo ou uma ferramenta de rastreamento de inventário, você aprenderá a gerar símbolos DataBar, controlar o tamanho da imagem do código de barras e produzir vários códigos de barras em uma única execução.
@@ -218,8 +214,6 @@ Se a altura não refletir o valor que você definiu, verifique:
 
 Abaixo está o programa completo que incorpora todas as etapas, da inicialização à verificação. Copie o código para um novo projeto de console e execute-o.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -227,8 +221,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Gerar imagem de código de barras – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

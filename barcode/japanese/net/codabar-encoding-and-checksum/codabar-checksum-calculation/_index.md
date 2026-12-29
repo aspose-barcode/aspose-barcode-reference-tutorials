@@ -39,10 +39,6 @@ url: /ja/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チェックサム付き Codabar バーコードを生成 (Aspose.BarCode .NET)
 
 Codabar は物流、図書館、医療分野で広く採用されている線形バーコードシンボロジーです。**チェックサム付き Codabar バーコードの生成**は、転記エラーを問題になる前に検出することでデータの完全性を大幅に向上させます。このチュートリアルでは、Aspose.BarCode for .NET を使用して *Codabar バーコードを生成* する際にチェックサムを追加する方法を学び、Mod10 と Mod16 の両方のチェックサムモードを実際に確認します。
@@ -143,8 +139,6 @@ A: `BarcodeGenerator` を1つインスタンス化し、各イテレーション
 **テスト環境:** Aspose.BarCode 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,9 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode for .NET で開始/停止文字付き Codabar バーコードを生成](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET の包括的なチュートリアルとサンプル](/barcode/net/)
 - [DataMatrix バーコードの生成 – Aspose.BarCode プロガイド](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

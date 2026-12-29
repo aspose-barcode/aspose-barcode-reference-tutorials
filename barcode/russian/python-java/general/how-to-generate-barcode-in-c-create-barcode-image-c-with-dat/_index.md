@@ -36,10 +36,6 @@ title: Как сгенерировать штрих‑код в C# – созд
 url: /ru/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код в C# – создание изображения штрих‑кода c# с DataBar Expanded
 
 Генерация штрих‑кода в C# часто требуется, когда необходимо внедрить машинно‑читаемые данные в ваши приложения. В этом руководстве показано, как создать изображение штрих‑кода c# с помощью библиотеки Aspose.BarCode, отключить 2‑D‑компонент и сохранить результат в виде PNG‑файлов.
@@ -229,17 +225,10 @@ Barcode images generated successfully.
 
 *Следующие шаги*: попробуйте генерировать QR‑коды, поэкспериментируйте с различными разрешениями изображений или внедрите полученные PNG‑файлы в PDF с помощью Aspose.PDF. Эти расширения используют тот же API `BarcodeGenerator` и сохраняют согласованность вашего рабочего процесса.
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

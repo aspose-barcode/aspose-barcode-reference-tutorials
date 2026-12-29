@@ -31,10 +31,6 @@ title: 如何在 Python 中使用 RM4SCC 创建邮政条码——一步一步指
 url: /zh/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 RM4SCC 创建邮政条形码 – 步骤指南
 
 如果您需要 **创建邮政条形码** 用于邮件系统，本指南将逐步演示如何在 Python 中生成 RM4SCC 条形码。您将了解如何配置 X 维度、设置自定义条形高度，并将结果保存为 PNG 图像——全部通过一个独立脚本完成。
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

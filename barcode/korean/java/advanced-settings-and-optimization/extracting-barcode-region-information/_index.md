@@ -51,10 +51,6 @@ url: /ko/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드를 읽고 이미지에서 영역을 추출하는 방법
 
 현대 Java 애플리케이션에서 **이미지에서 바코드 읽기**는 재고 시스템, 티켓 검증기, 모바일‑우선 솔루션을 구축하든 자주 요구되는 작업입니다. Aspose.BarCode for Java는 몇 줄의 코드만으로 정확한 바코드 영역 정보를 추출할 수 있게 하여 이 작업을 간단하게 만들어 줍니다. 이 튜토리얼에서는 완전한 **java barcode reader example**을 살펴보고, **이미지에서 바코드 인식** 방법을 보여주며, 바코드 영역을 추출하는 것이 후속 처리에 왜 중요한지 설명합니다.
@@ -180,10 +176,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

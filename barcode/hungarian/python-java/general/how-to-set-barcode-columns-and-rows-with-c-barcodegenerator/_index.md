@@ -37,10 +37,6 @@ title: Hogyan állítsuk be a vonalkód oszlopait és sorait a C# BarcodeGenerat
 url: /hu/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód oszlopait és sorait C# BarcodeGenerator használatával
 
 Ha C# alkalmazásban kell beállítania a vonalkód oszlopait, ez a bemutató pontosan bemutatja a szükséges lépéseket. Megmutatjuk, hogyan konfigurálhatja az oszlopokat és sorokat egy DataBar Expanded Stacked vonalkódban, majd hogyan mentheti az eredményt PNG képként.
@@ -188,8 +184,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Barcode Generator példa C#-ban – oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator példa C#-ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

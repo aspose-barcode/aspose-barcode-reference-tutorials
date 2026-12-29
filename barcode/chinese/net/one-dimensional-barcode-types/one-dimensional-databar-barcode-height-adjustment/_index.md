@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何调整一维 Databar 条码的高度
 
 在自动标签的世界中，**如何调整条形码**尺寸可以决定扫描成功与否。使用 Aspose.BarCode for .NET，您可以对每个元素进行像素级精确控制，包括条码高度。本教程将逐步演示如何更改一维 Databar 条码的高度（以像素为单位），以便您根据包装、打印或 UI 需求定制输出。让我们开始吧！
@@ -125,10 +121,3 @@ Aspose.BarCode for .NET 提供多种保存格式选项，包括 PNG、JPEG、SVG
 **最后更新：** 2026-02-28  
 **测试环境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

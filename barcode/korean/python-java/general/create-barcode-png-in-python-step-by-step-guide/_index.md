@@ -62,10 +62,6 @@ title: Python으로 바코드 PNG 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 바코드 PNG 생성 – 단계별 가이드
 
 Python 애플리케이션에서 **바코드 PNG** 파일을 생성해야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. Aspose.BarCode를 사용하여 **바코드 이미지**를 생성하고, 특히 **맞춤형 크기의 Planet 바코드**를 만드는 과정을 단계별로 안내합니다.
@@ -254,8 +250,3 @@ except Exception as e:
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

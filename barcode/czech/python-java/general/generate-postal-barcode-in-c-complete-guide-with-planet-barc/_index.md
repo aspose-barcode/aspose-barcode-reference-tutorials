@@ -53,10 +53,6 @@ title: Generování poštovního čárového kódu v C# – Kompletní průvodce
 url: /cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování poštovního čárového kódu v C# – Kompletní průvodce s Planet Barcode
 
 Už jste někdy potřebovali **generovat poštovní čárový kód** v .NET projektu, ale nebyli jste si jisti, které API zvolit? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku při tvorbě poštovních řešení, zejména když poštovní služba vyžaduje specifickou **Planet** symbologii.  
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Jak generovat čárový kód – Code 39 konfigurace s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

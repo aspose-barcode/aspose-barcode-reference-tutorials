@@ -36,10 +36,6 @@ title: Crea codice a barre PDF417 in .NET – Guida completa alla programmazione
 url: /it/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea codice a barre PDF417 in .NET – Guida completa di programmazione
 
 Hai mai avuto bisogno di **creare un codice a barre PDF417** in un'applicazione .NET ma non sapevi da dove cominciare? Non sei l'unico—gli sviluppatori chiedono continuamente *come generare un codice a barre* che si adatti a un layout specifico senza gonfiare le dimensioni del file.  
@@ -197,8 +193,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

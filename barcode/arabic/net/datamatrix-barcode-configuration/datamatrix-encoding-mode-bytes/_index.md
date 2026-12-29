@@ -61,10 +61,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود DataMatrix في وضع البايتات باستخدام Aspose.BarCode لـ .NET
 
 في هذا البرنامج التعليمي ستتعلم كيفية **إنشاء باركود DataMatrix** باستخدام وضع الترميز بالبايتات ثم **قراءة باركود DataMatrix** مرة أخرى باستخدام Aspose.BarCode لـ .NET. سواء كنت تبني نظام إدارة مستودعات أو تطبيق تذاكر محمول، يوضح لك دليل الباركود خطوة بخطوة أدناه بالضبط كيفية تكوين إعدادات مولد الباركود، وإنتاج صورة عالية الجودة، وفك تشفيرها مرة أخرى — كل ذلك في بضع أسطر فقط من C#.
@@ -202,10 +198,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, strBl
 - [إتقان ترميز DataMatrix في ASCII باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [قراءة باركود DataMatrix C# – إنشاء وضع DataMatrix (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

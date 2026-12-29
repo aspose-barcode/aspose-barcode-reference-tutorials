@@ -44,10 +44,6 @@ title: فك تشفير الباركود من الصورة باستخدام مث�
 url: /ar/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فك تشفير الباركود من صورة باستخدام مثال قارئ باركود C# 
 
 إذا كنت بحاجة إلى **decode barcode from image**، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C#. باستخدام مثال **C# barcode reader** المدمج، ستقرأ بيانات Macro PDF417 ببضع أسطر من الشيفرة فقط.
@@ -219,8 +215,3 @@ namespace BarcodeDemo
 - [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [إنشاء باركود بالنص – دليل كامل لـ PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

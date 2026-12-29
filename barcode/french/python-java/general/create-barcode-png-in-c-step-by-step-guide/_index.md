@@ -55,10 +55,6 @@ title: Créer un PNG de code‑barres en C# – guide étape par étape
 url: /fr/python-java/general/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG de code‑barres en C# – guide étape par étape
 
 Si vous devez **créer un PNG de code‑barres** en C#, ce tutoriel vous montre exactement comment faire. Vous générerez un code‑barres DataBar omnidirectionnel empilé, l’enregistrerez sous forme de fichier PNG, et apprendrez **comment modifier le ratio d’aspect** pour l’adapter à différents environnements de numérisation.
@@ -209,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PNG de code‑barres – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Comment personnaliser le ratio d’aspect du code‑barres Codablock F avec Aspose.BarCode pour .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ko/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 DPI 설정으로 흐릿한 바코드 수정하는 방법
 
 ## 소개
@@ -201,10 +197,3 @@ A: DPI를 200 또는 그 이상으로 유지하고 저장된 이미지를 스�
 - [Aspose Java로 바코드 생성 - 이미지 품질 조정](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Aspose.BarCode를 사용한 Java에서 code128 바코드 이미지 생성](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Java 맞춤 바코드 크기 – 고급 설정 및 최적화](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

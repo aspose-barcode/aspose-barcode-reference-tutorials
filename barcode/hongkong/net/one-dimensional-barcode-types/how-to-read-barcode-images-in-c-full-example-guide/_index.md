@@ -58,10 +58,6 @@ title: 如何在 C# 中讀取條碼圖像 – 完整範例指南
 url: /zh-hant/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中讀取條碼圖像 – 完整範例指南
 
 如果您需要在 .NET 應用程式中 **如何讀取條碼** 資料，這份指南提供即用即跑的解決方案。您將看到一個完整的 **C# 條碼讀取範例**，它支援 Macro‑PDF417 符號，且能 **讀取多個條碼** 於同一張圖片。
@@ -259,8 +255,3 @@ Terminator:END
 - [從影像讀取條碼 C# – 完整指南（含 Macro PDF417）](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [如何在 C# 使用 Aspose.BarCode 建立 Macro PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [如何在 C# 讀取 PDF417 – 完整條碼讀取範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

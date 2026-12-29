@@ -29,10 +29,6 @@ title: 在 C# 中建立郵政條碼圖像並設定條碼高度
 url: /zh-hant/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 建立郵件條碼圖像並設定條碼高度
 
 如果您需要 **建立郵件條碼圖像** 以用於寄件應用程式，本指南提供完整、可直接執行的解決方案。您將看到一個 **條碼產生器範例 C#**，可同時產生 Planet 與 RM4SCC 條碼，並學會 **變更條碼高度** 而不必離開程式碼。
@@ -256,7 +252,6 @@ class PostalBarcodeDemo
 
 Each
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對本技術的掌握。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
@@ -264,8 +259,3 @@ Each
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

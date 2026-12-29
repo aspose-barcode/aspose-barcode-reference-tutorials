@@ -76,10 +76,6 @@ url: /hu/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode renderelése servletben Java-ban
 
 ## Bevezetés
@@ -234,11 +230,3 @@ Ebben az útmutatóban bemutattuk, hogyan **hozhat létre barcode servlet tomcat
 - [Hogyan generáljunk vonalkódot Java-ban és nyomtassunk vonalkódot az Aspose segítségével](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [Vonalkód renderelési technikák](/barcode/java/barcode-rendering-techniques/)
 - [Code128 vonalkód generálása és kódszöveg beállítása az Aspose.BarCode for Java-val](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak změnit velikost čárového kódu pomocí příkladu generátoru č�
 url: /cs/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit velikost čárového kódu pomocí příkladu generátoru čárových kódů v C#
 
 Pokud potřebujete **jak změnit velikost čárového kódu** obrázků v projektu .NET, tento průvodce ukazuje kompletní řešení. Uvidíte stručný **příklad generátoru čárových kódů C#**, který mění výšku čáry z 30 px na 60 px a ukládá každou verzi jako soubor PNG.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad generátoru čárových kódů v C# – nastavit šířku a výšku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Jak změnit velikost čárového kódu v C# s Aspose.BarCode – krok za krokem](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

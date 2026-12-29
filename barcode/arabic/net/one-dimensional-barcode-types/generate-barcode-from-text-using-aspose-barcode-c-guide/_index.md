@@ -57,10 +57,6 @@ title: إنشاء باركود من النص باستخدام Aspose.BarCode –
 url: /ar/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود من نص باستخدام Aspose.BarCode – دليل C#
 
 إنشاء باركود من نص باستخدام Aspose.BarCode بسيط بشكل مدهش. في هذا الدليل سنستعرض **كيفية إنشاء الباركود**، ونضبط تخطيط الأعمدة، وأخيرًا **حفظ صورة الباركود** كملف PNG. سواءً كنت تبني نظام تذاكر، أو طابعة ملصقات للمستودعات، أو مجرد تجربة أكواد على نمط QR، فإن الخطوات أدناه ستوصلك إلى الهدف بسرعة.
@@ -233,8 +229,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

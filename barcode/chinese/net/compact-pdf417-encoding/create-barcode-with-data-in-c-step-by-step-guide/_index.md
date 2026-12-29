@@ -41,10 +41,6 @@ title: 使用 C# 创建带数据的条形码 – 步骤指南
 url: /zh/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用数据创建条形码 – 完整编程演练
 
 是否曾经需要在 .NET 应用中 **create barcode with data**，但不确定该使用哪些 API 调用？你并不孤单。无论是给库存打标签、打印票据，还是在移动扫描中嵌入信息，掌握条形码的创建都是每个 C# 开发者的实用技能。
@@ -216,8 +212,3 @@ namespace BarcodeDemo
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [创建 DotCode 条码图像 – 行与列配置（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [创建 DataMatrix 条码 PNG – 调整宽高比（Aspose.BarCode）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

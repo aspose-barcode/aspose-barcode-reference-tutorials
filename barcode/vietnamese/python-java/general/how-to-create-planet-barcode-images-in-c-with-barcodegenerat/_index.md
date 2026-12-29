@@ -33,10 +33,6 @@ title: Cách tạo hình ảnh mã vạch hành tinh trong C# với BarcodeGener
 url: /vi/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch Planet trong C# với BarcodeGenerator
 
 Nếu bạn cần **tạo mã vạch planet** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách tạo cả mã vạch Planet đầy đủ và mã vạch Planet trống, điều chỉnh độ rộng thanh, và xuất kết quả dưới dạng tệp PNG — tất cả đều sử dụng thư viện Aspose.BarCode cho .NET.
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Trình tạo mã vạch C# – ví dụ tạo Planet barcode và RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutat�
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutató
 
 Gondoltad már valaha, **hogyan generáljunk PDF417** vonalkódokat, amelyek helyesen kezelik a Unicode karaktereket? Nem vagy egyedül. Sok készletkezelő, jegykiadási vagy dokumentum‑követő rendszerben szükség lesz egy Macro PDF417 vonalkódra, amely tiszteletben tartja a **barcode UTF8 encoding**-et, különben a speciális karakterek értelmetlen szöveggé válnak.
@@ -197,8 +193,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑el](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Comment détecter l'orientation du barcode en Java avec Aspose.BarCode
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment détecter l'orientation d'un code-barres en Java avec Aspose.BarCode
 
 ## Introduction
@@ -191,10 +187,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Lire le code‑barres depuis une image – Maîtriser l’extraction de la région du code‑barres en Java avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Lire le code‑barres Java : Lecteur de code‑barres haute performance pour un traitement d’image plus rapide](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Comment lire les codes‑barres 1D en Java avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

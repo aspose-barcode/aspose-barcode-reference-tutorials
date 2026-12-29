@@ -73,10 +73,6 @@ url: /ja/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # マクロ文字を使用したDataMatrixバーコードの作成方法（.NET）
 
 ## はじめに
@@ -204,10 +200,3 @@ A: ご質問やサポートが必要な場合は、[the support forum](https://f
 - [バーコード作成 Aspose .NET - DataMatrix コードテキストの構成](/barcode/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET を使用した DataMatrix Structured Append の構成](/barcode/net/datamatrix-barcode-reading/datamatrix-structured-append-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

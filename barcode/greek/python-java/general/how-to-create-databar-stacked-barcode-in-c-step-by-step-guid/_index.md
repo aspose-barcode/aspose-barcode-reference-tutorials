@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε στοίβα κωδικού databa
 url: /el/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κωδικογράφημα databar stacked σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **create databar stacked barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να ρυθμίσετε τη διάσταση X, να αλλάξετε την αναλογία διαστάσεων και να αποθηκεύσετε το κωδικογράφημα ως αρχεία PNG.
@@ -214,8 +210,3 @@ namespace BarcodeDemo
 - [Πώς να δημιουργήσετε εικόνες PNG databar με C# και Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [databar stacked omnidirectional barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

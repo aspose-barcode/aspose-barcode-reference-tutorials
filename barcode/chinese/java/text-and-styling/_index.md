@@ -63,10 +63,6 @@ url: /zh/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 定位条形码文本 Java – 自定义文本和样式
 
 欢迎阅读我们关于使用 Aspose.BarCode 库的 **position barcode text java** 的综合指南。无论您是构建零售结账系统、仓库跟踪应用，还是任何打印条形码的解决方案，您都将学习如何控制伴随条形码符号的人类可读文本的精确位置、颜色、字体和标题。
@@ -164,11 +160,3 @@ A: 免费试用许可证可用于开发和测试；生产部署需要完整许�
 - [在 Java 中创建 Data Matrix 条形码并设置代码文本位置](/barcode/java/text-and-styling/setting-code-text-location/)
 - [如何在 Java 中使用 Aspose.BarCode 设置条形码文本颜色](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [如何使用 Aspose.BarCode 在 Java 中为条形码添加标题](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Δημιουργία πλανητικού barcode σε C# – Πλήρη�
 url: /el/python-java/general/create-planetary-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πλανητικού barcode σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε πλανητικό barcode** αλλά δεν ήσασταν σίγουροι ποιες ιδιότητες να ρυθμίσετε; Δεν είστε μόνοι· η συμβολική Planet μπορεί να φαίνεται λίγο μυστήρια μέχρι να τη δείτε σε δράση. Σε αυτόν τον οδηγό θα **δημιουργήσουμε αντικείμενα planet barcode**, θα προσαρμόσουμε ένα **προσαρμοσμένο ύψος barcode**, και τελικά θα **εξάγουμε εικόνες barcode** που λειτουργούν με οποιαδήποτε ταχυδρομική ροή εργασίας.
@@ -231,8 +227,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 - [Δημιουργία Barcode Προσαρμοσμένου Ύψους – Μονοδιάστατα Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο λόγο διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

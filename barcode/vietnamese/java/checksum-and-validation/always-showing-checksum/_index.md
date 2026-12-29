@@ -34,10 +34,6 @@ url: /vi/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo barcode checksum Java với Aspose.BarCode
 
 ## Giới thiệu
@@ -151,14 +147,8 @@ A: Bạn có thể lấy giấy phép tạm thời [đây](https://purchase.aspo
 **Kiểm thử với:** Aspose.BarCode for Java latest version  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo mã vạch code128 java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Cách tạo hình ảnh mã vạch codabar với checksum trong Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Cách tạo tài liệu PDF Java với mã vạch bằng Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

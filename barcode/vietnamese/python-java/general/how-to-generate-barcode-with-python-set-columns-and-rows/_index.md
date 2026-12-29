@@ -55,10 +55,6 @@ title: Cách tạo mã vạch bằng Python, thiết lập cột và hàng
 url: /vi/python-java/general/how-to-generate-barcode-with-python-set-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch với Python, đặt cột và hàng
 
 Nếu bạn cần **cách tạo mã vạch** trong một ứng dụng Python, hướng dẫn này sẽ cho bạn thấy quy trình hoàn chỉnh. Bạn sẽ thấy cách đặt cột, cách đặt hàng, và cách xuất kết quả dưới dạng tệp PNG bằng một thư viện tạo mã vạch phổ biến.
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
 - [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Cách Tạo Ảnh Mã QR trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

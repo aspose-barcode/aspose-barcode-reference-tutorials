@@ -52,10 +52,6 @@ title: Utwórz obraz kodu kreskowego w C# przy użyciu BarCodeGenerator
 url: /pl/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazu kodu kreskowego w C# przy użyciu BarCodeGenerator
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego** w aplikacji .NET, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu klasy `BarCodeGenerator`. Niezależnie od tego, czy budujesz system POS w handlu detalicznym, czy narzędzie do śledzenia zapasów, nauczysz się generować symbole DataBar, kontrolować rozmiar obrazu kodu kreskowego oraz tworzyć wiele kodów w jednym przebiegu.
@@ -220,8 +216,6 @@ Jeśli wysokość nie odzwierciedla ustawionej wartości, sprawdź:
 
 Poniżej znajduje się kompletny program, który zawiera wszystkie kroki od inicjalizacji po weryfikację. Skopiuj kod do nowego projektu konsolowego i uruchom go.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -229,8 +223,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

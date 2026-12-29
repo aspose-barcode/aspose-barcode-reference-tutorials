@@ -56,10 +56,6 @@ title: C#でGS1 DataBar Omni‑Directionalバーコードの幅を設定し高�
 url: /ja/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で GS1 DataBar Omni‑Directional バーコードの幅を設定し高さを調整する方法
 
 GS1 DataBar Omni‑Directional バーコードの幅を設定することは、スキャン機器に合わせて正確なサイズが必要な場合に頻繁に行われる作業です。このチュートリアルでは、バーコードをレイアウトにぴったり合わせるための **高さの変更方法** も学びます。ガイドでは、プロジェクトのセットアップから完全に実行可能なコードサンプルまで、全工程を順に説明します。
@@ -237,8 +233,3 @@ Happy coding, and may your barcodes always scan cleanly!
 - [C# でバーコードの高さを変更する方法 – 完全ガイド](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [C# のバーコードジェネレータ例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [C# でバーコードジェネレータを使用して DataBar Omni‑directional バーコードを作成する方法](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

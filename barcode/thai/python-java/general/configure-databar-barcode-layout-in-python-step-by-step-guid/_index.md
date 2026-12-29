@@ -63,10 +63,6 @@ title: กำหนดค่าเลย์เอาต์บาร์โค้�
 url: /th/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าเลย์เอาต์บาร์โค้ด Databar ใน Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **กำหนดค่าเลย์เอาต์บาร์โค้ด Databar ใน Python** คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธีตั้งค่าจำนวนคอลัมน์หรือแถวสำหรับบาร์โค้ด Databar Expanded Stacked และวิธีบันทึกรูปภาพที่ได้ด้วยการเรียกเพียงครั้งเดียวจากไลบรารีสร้างบาร์โค้ด
@@ -246,8 +242,3 @@ print(f"Row layout saved to {row_path}")
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [สร้างภาพบาร์โค้ด c# – กำหนดค่า Codablock F แถวและคอลัมน์](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [การปรับความสูงของบาร์โค้ด Databar มิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

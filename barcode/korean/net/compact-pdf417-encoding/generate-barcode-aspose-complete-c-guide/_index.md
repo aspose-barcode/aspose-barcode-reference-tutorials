@@ -34,10 +34,6 @@ title: pdf417 생성 방법 – 완전한 C# 가이드
 url: /ko/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf417 생성 방법 – 완전한 C# 가이드
 
 MacroPdf417 심볼에 대해 **pdf417 생성**이 필요하다면, 이 튜토리얼은 전체 과정을 안내합니다. 매크로 전용 옵션을 구성하고, 사용자 정의 유니코드 텍스트를 삽입하며, 바코드를 PNG 이미지로 저장하는 방법을 확인할 수 있습니다. 가이드를 끝낼 때쯤이면 콘솔 앱, Windows 서비스 또는 클라우드 기반 마이크로 서비스 등 어떤 .NET 프로젝트에도 삽입할 수 있는 사용 준비가 된 C# 스니펫을 얻게 됩니다.
@@ -276,8 +272,3 @@ A: 생성된 PNG 또는 SVG 이미지를 PDF 페이지에 삽입하려면 Aspose
 - [Aspose Barcode C를 사용한 Macro Pdf417 바코드 생성](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [C 가이드 – PDF417 바코드 생성을 위한 바코드 크기 조정](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [C 완전 가이드 – 이미지에서 Macro Pdf417 바코드 읽기](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

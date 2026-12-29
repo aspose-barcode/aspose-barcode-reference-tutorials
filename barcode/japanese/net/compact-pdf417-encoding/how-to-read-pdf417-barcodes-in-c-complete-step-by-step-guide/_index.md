@@ -57,10 +57,6 @@ title: C#でPDF417バーコードを読み取る方法 – 完全ステップバ
 url: /ja/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDF417バーコードを読む方法 – 完全ステップバイステップガイド
 
 If you need to **how to read pdf417** in a .NET application, this guide shows you the exact code and reasoning you need. By the end of the first two sentences you’ll know how to read barcode image C# using the popular `BarCodeReader` class, and you’ll have a ready‑to‑run example that extracts every piece of Macro PDF417 metadata.
@@ -267,8 +263,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [C#でPDF417を読む方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

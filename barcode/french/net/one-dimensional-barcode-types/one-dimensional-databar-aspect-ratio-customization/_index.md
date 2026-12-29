@@ -14,9 +14,7 @@ weight: 16
 
 Make sure to keep spacing.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Personnaliser le ratio d'aspect du databar empilé omnidirectionnel dans .NET
 
@@ -145,10 +143,3 @@ Pour aller plus loin, consultez la **[documentation](https://reference.aspose.co
 **Dernière mise à jour :** 2026-02-25  
 **Testé avec :** Aspose.BarCode 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

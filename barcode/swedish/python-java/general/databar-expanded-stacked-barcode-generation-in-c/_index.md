@@ -36,10 +36,6 @@ title: Databar Expanded Stacked streckkodsgenerering i C#
 url: /sv/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generering av Databar Expanded Stacked streckkod i C#
 
 Om du behöver generera en **Databar Expanded Stacked**-streckkod i C#, visar den här guiden exakt **hur du skapar streckkod**-bilder med anpassade rader och kolumner. Du kommer att se **hur du ställer in rader**, hur du ställer in kolumner, och hur du **genererar streckkodsbilder** med hjälp av Aspose.BarCode `BarcodeGenerator`-klassen.
@@ -191,8 +187,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

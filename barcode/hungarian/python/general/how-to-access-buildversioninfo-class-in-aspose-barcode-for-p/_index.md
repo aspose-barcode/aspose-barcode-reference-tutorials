@@ -70,10 +70,6 @@ title: Hogyan érhetjük el a BuildVersionInfo osztályt az Aspose.Barcode Pytho
 url: /hu/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan érhetjük el a BuildVersionInfo osztályt az Aspose.Barcode Pythonban
 
 Ha **el szeretné érni a BuildVersionInfo osztályt** az Aspose.Barcode Python SDK-ban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az pontos terméknevet, verziószámokat és kiadási dátumot ismerve ellenőrizheti, hogy a megfelelő könyvtár‑build került‑e telepítésre, ami elengedhetetlen a hibakereséshez és a megfelelőséghez.
@@ -245,8 +241,3 @@ Ezek a témák mind a **könyvtár verziójának lekérdezésén** alapulnak, bi
 Most már tudja, hogyan **érheti el a BuildVersionInfo osztályt** az Aspose.Barcode Python SDK‑ban, hogyan kérdezheti le a termék nevét, a fő‑/alverziót és a kiadási dátumot, valamint hogyan kezelje a gyakori edge‑case‑eket. Ennek a metaadatnak a naplóba vagy UI‑komponensekbe való beépítése biztosítja, hogy a megfelelő SDK‑build legyen használatban, ami elengedhetetlen a hibakereséshez, a megfelelőséghez és az automatizált teszteléshez.
 
 Nyugodtan adaptálja a példát saját CI pipeline‑jaihoz, adjon hozzá összetettebb verzió‑ellenőrzéseket, vagy kombinálja a kimenetet más Aspose.Barcode funkciókkal. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

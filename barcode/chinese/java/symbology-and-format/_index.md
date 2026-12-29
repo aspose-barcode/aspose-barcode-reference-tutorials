@@ -14,10 +14,6 @@ url: /zh/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 QR Code Java – 符号学和格式
 
 ## 介绍
@@ -119,10 +115,3 @@ A: 当然——库可以遍历 PDF 的每一页并从任意页面提取条形码
 **最后更新：** 2026-04-29  
 **测试环境：** Aspose.BarCode for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

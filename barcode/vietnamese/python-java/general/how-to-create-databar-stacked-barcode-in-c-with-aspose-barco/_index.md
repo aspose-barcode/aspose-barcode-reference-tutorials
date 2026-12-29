@@ -46,10 +46,6 @@ title: Cách tạo mã vạch Databar xếp chồng trong C# với Aspose.Barcod
 url: /vi/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo databar stacked barcode trong C# với Aspose.Barcode
 
 Nếu bạn cần **tạo databar stacked barcode** trong một ứng dụng .NET, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy chính xác cách cấu hình số cột, điều chỉnh hàng, và lưu kết quả dưới dạng tệp PNG—tất cả đều sử dụng thư viện Aspose.Barcode cho .NET.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Barcode Generator C# – Tạo hình ảnh DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [Hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Tạo mã vạch Aspose.BarCode Databar bằng .NET API – Cấu hình Hàng & Cột](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

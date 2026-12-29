@@ -32,10 +32,6 @@ title: 바코드 설정 방법 – 완전한 C# 가이드
 url: /ko/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 설정 방법 – 완전한 C# 가이드
 
 .NET 프로젝트에서 **how to set barcode** 매개변수를 찾고 있다면, 이 튜토리얼은 필요한 정확한 단계를 보여줍니다. **how to generate barcode** 이미지를 생성하고, Databar 바코드를 만들며, 바 높이를 픽셀 단위로 제어하는 방법을 깔끔하고 프로덕션 준비된 C# 코드와 함께 배울 수 있습니다.
@@ -227,8 +223,3 @@ Aspose.Barcode는 `PdfGenerator` 클래스를 제공합니다. 이미지를 생�
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode for .NET으로 사용자 지정 종횡비를 가진 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode로 바코드 생성 – Code 39 구성 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

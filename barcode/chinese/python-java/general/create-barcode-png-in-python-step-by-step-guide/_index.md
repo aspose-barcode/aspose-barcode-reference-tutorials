@@ -60,10 +60,6 @@ title: 在 Python 中创建条形码 PNG – 步骤指南
 url: /zh/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建条形码 PNG – 步骤指南
 
 如果您需要 **创建条形码 PNG** 文件并在 Python 应用中使用，本教程将手把手教您。我们将演示如何使用 Aspose.BarCode **生成条形码图像**，并特别展示 **生成自定义尺寸的 Planet 条形码**。
@@ -252,8 +248,3 @@ except Exception as e:
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

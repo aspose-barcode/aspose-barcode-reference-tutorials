@@ -73,10 +73,6 @@ url: /ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용하여 도트코드 바코드 행 및 열 만들기
 
 ## 소개
@@ -183,12 +179,6 @@ A: `gen.Save(Stream, BarCodeImageFormat.Png)`를 호출하고 스트림을 파�
 **테스트 환경:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 
-
-
-
-
-
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -227,11 +217,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode를 사용한 DotCode 바코드 .NET (자동 모드) 생성](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET으로 dotcode 확장 코드텍스트 생성 방법](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose와 함께 DotCode 바코드 .NET – 구조화 추가 생성](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

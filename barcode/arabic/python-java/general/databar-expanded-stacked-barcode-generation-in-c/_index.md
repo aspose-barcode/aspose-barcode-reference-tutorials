@@ -34,10 +34,6 @@ title: إنشاء باركود Databar Expanded Stacked باستخدام C#
 url: /ar/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Databar Expanded Stacked في C#
 
 إذا كنت بحاجة إلى إنشاء باركود **Databar Expanded Stacked** في C#، فإن هذا الدليل يوضح لك بالضبط **كيفية إنشاء صور باركود** مع صفوف وأعمدة مخصصة. ستتعرف على **كيفية تعيين الصفوف**، وكيفية تعيين الأعمدة، وكيفية **إنشاء ملفات صورة باركود** باستخدام فئة Aspose.BarCode `BarcodeGenerator`.
@@ -189,8 +185,3 @@ using (var generator = new BarcodeGenerator(...))
 - [كيفية تعيين الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [كيفية تغيير حجم الباركود في C# باستخدام DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: إنشاء صورة باركود في C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

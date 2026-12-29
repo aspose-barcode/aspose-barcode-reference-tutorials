@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode με το Asp
 url: /el/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **δημιουργήσετε εικόνα barcode** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε να **αλλάζετε το μέγεθος του barcode**, να ορίζετε το **barcode module width**, και να **generate postal barcode** που πληροί τα ταχυδρομικά πρότυπα.
@@ -215,8 +211,3 @@ class Program
 - [Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Πώς να δημιουργήσετε barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Δημιουργία εικόνας ταχυδρομικού barcode σε C# – βήμα‑βήμα οδηγός](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

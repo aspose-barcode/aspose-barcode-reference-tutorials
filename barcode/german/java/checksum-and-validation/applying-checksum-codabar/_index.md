@@ -15,10 +15,6 @@ url: /de/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Codabar-Barcode-Java-Bild mit Prüfsumme erstellt
 
 ## Einführung
@@ -159,10 +155,3 @@ A: Ja, Sie können die Funktionen von Aspose.BarCode testen, indem Sie die koste
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.BarCode for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

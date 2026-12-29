@@ -50,10 +50,6 @@ title: C#에서 PDF417 바코드를 생성하고 PNG로 저장하는 방법
 url: /ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드를 생성하고 PNG로 저장하는 방법
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. 고품질 **바코드 PNG** 파일을 생성하는 즉시 사용 가능한 C# 스니펫을 제공하고, 출력에 영향을 주는 모든 설정을 이해하게 됩니다.
@@ -255,8 +251,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [C#에서 pdf417 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 마이크로 pdf417 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [C#에서 컴팩트 모드로 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

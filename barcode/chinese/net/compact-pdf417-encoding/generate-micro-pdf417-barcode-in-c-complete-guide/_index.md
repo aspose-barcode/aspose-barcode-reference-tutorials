@@ -67,10 +67,6 @@ title: 在 C# 中生成 Micro PDF417 条码 – 完整指南
 url: /zh/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中生成微型 PDF417 条码 – 完整指南
 
 有没有想过如何直接在 C# 应用程序中 **generate micro pdf417 barcode**？你并不是唯一的疑问者。无论是为库存打标签、编码短链接，还是构建自定义扫描解决方案，掌握这款体积小却功能强大的 2‑D 条码都能为你省去不少麻烦。
@@ -256,8 +252,3 @@ namespace MicroPdf417Demo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

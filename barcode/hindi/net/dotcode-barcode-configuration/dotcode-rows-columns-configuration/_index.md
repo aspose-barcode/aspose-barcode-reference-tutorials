@@ -75,10 +75,6 @@ url: /hi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode के साथ डॉटकोड बारकोड की पंक्तियों और स्तंभों को बनाएं
 
 ## परिचय
@@ -224,10 +220,3 @@ gen.Save($"{path}DotCodeRows26Columns29.png", BarCodeImageFormat.Png);
 - [Aspose.BarCode के साथ डॉटकोड बारकोड .NET (ऑटो मोड) बनाएं](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose के साथ डॉटकोड बारकोड .NET – स्ट्रक्चर्ड अपेंड](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

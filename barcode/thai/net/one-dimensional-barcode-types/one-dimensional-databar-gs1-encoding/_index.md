@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง One-Dimensional Databar GS1 Encoding ด้วย Aspose.BarCode
 
 ในบทเรียนนี้คุณจะ **สร้าง one-dimensional databar** บาร์โค้ดที่สอดคล้องกับมาตรฐาน GS1 โดยใช้ไลบรารี Aspose.BarCode สำหรับ .NET ไม่ว่าคุณจะต้องการการตรวจสอบ GS1 อย่างเคร่งครัดหรือบาร์โค้ดที่ยืดหยุ่นมากขึ้น เราจะพาคุณผ่านทุกขั้นตอน ตั้งแต่การติดตั้งไลบรารีจนถึงการจัดการข้อยกเว้นการเข้ารหัส เพื่อให้คุณสามารถสร้างบาร์โค้ดที่เชื่อถือได้ในแอปพลิเคชันของคุณ
@@ -126,10 +122,3 @@ GS1 encoding คือวิธีมาตรฐานในการจัด�
 **อัปเดตล่าสุด:** 2026-03-07  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

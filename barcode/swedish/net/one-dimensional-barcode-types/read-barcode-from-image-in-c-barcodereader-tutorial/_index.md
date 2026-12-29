@@ -34,10 +34,6 @@ title: Läs streckkod från bild i C# – BarCodeReader-handledning
 url: /sv/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs streckkod från bild i C# – BarCodeReader‑handledning
 
 Om du behöver **läsa streckkod från bild** i en .NET‑applikation visar den här guiden exakt hur du gör det med `BarCodeReader`‑klassen. Du får också se hur du **läser flera streckkoder C#**, avkodar en PDF417‑symbol och får ett komplett **C# BarCodeReader‑exempel** som du kan kopiera in i ditt projekt.
@@ -248,8 +244,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Läs DataMatrix‑streckkod C# – Generera DataMatrix‑läge (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Läs streckkod från bild – Mästra extrahering av streckkodsområde i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /pt/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar Linhas e Colunas Codablock F no Aspose.BarCode para .NET
 
 Neste tutorial passo a passo, você **criará imagem de código de barras c#** configurando linhas e colunas Codablock F com Aspose.BarCode para .NET. Codablock F é um código de barras 2D de alta densidade amplamente usado para aplicações de **gerar código de barras de etiqueta de envio** como rastreamento de pacotes, inventário de armazém e documentação de frete. Vamos percorrer cada exemplo, explicar por que cada configuração importa e mostrar como ajustar o tamanho do código de barras às especificações da sua etiqueta.
@@ -192,14 +188,8 @@ Aspose.BarCode para .NET torna simples **criar imagem de código de barras c#** 
 **Testado com:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Personalizar Código de Barras - Proporção de Aspecto Codablock F com Aspose.BarCode para .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tutoriais e Exemplos Abrangentes do Aspose.BarCode para .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

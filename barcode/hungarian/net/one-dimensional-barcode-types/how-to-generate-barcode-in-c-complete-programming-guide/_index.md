@@ -54,10 +54,6 @@ title: Hogyan generáljunk vonalkódot C#-ban – Teljes programozási útmutat�
 url: /hu/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk vonalkódot** C#‑ban anélkül, hogy rejtélyes könyvtárakkal küzdenél? Nem vagy egyedül. Akár egy apró készletcímkét, akár egy elegáns QR‑jegyet kell létrehoznod, a vonalkód programozott előállítása igazi időmegtakarítás lehet. Ebben az útmutatóban minden lépést végigvezetünk – **hogyan állítsuk be a méreteket**, hogyan finomhangoljuk a layoutot, és végül hogyan exportáljunk **vonalkód-generátort PNG** képekhez.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatot
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

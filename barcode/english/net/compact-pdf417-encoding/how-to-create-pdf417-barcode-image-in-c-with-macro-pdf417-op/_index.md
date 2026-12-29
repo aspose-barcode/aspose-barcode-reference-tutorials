@@ -64,10 +64,6 @@ title: How to create PDF417 barcode image in C# with Macro PDF417 options
 url: /net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF417 barcode image in C# with Macro PDF417 options
 
 If you need to **create PDF417 barcode image** in C#, this guide shows you exactly how to do it using the **BarcodeGenerator class**. Whether you are building a document‑tracking system or encoding large files, the step‑by‑step instructions below cover everything from setting up Macro PDF417 options to saving the final PNG.
@@ -245,17 +241,10 @@ namespace Pdf417BarcodeDemo
 | *What if the barcode is too wide for my label?* | Reduce `Columns` or increase `XDimension.Pixels` to balance width and readability. |
 | *Do I need to set a checksum?* | The checksum is optional
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Python में Databar बारकोड लेआउट को कॉ
 url: /hi/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Databar बारकोड लेआउट कॉन्फ़िगर करें – चरण‑दर‑चरण गाइड
 
 यदि आपको **Python में Databar बारकोड लेआउट कॉन्फ़िगर** करने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप देखेंगे कि Databar Expanded Stacked बारकोड के लिए कॉलम या रो की संख्या कैसे सेट करें और बारकोड जेनरेटर लाइब्रेरी को एक ही कॉल से परिणामी इमेज कैसे सहेजें।
@@ -239,7 +235,6 @@ print(f"Row layout saved to {row_path}")
 
 *हैप्पी कोडिंग! यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो इसे टीममेट्स के साथ शेयर करें या लेआउट चुनौतियों के बारे में टिप्पणी छोड़ें।*
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
@@ -247,8 +242,3 @@ print(f"Row layout saved to {row_path}")
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

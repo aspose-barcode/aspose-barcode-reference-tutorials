@@ -33,10 +33,6 @@ title: Aspose.BarCode ile C#'ta QR kod görüntüsü nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-qr-code-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak QR kod resmi nasıl oluşturulur
 
 Bir web portalı, mobil uygulama veya basılı rozet için **generate QR code image** oluşturmanız gerekiyorsa, bu öğretici C#'ta bunu tam olarak nasıl yapacağınızı gösterir. QR barkod seçeneklerini nasıl yapılandıracağınızı, kütüphanenin optimal sürümü seçmesini ve sonunda **export QR**'ı yüksek kaliteli bir PNG dosyası olarak dışa aktarmayı göreceksiniz.
@@ -183,8 +179,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python ile Aspose.Barcode kullanarak QR Kod Resmi Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [C#'ta barkodun özel boyutunu ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

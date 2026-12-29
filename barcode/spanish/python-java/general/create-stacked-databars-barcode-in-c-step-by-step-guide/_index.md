@@ -39,10 +39,6 @@ title: Crear código de barras de barras de datos apiladas en C# – guía paso 
 url: /es/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras DataBar apilado en C# – guía paso a paso
 
 Si necesitas **crear un código de barras DataBar apilado** en un proyecto .NET, este tutorial te muestra exactamente cómo. Verás cómo configurar la X‑dimensión, cambiar las relaciones de aspecto y guardar el resultado como archivos PNG, todo con la biblioteca Aspose.BarCode.
@@ -203,8 +199,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear código de barras DataBar apilado en C# – guía paso a paso](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [Código de barras DataBar omnidireccional apilado en C# – Guía completa](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Cómo crear imágenes PNG de DataBar con C# y Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

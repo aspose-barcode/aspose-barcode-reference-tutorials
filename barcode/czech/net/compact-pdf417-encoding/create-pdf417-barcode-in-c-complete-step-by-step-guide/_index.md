@@ -51,10 +51,6 @@ title: Vytvořte PDF417 čárový kód v C# – Kompletní průvodce krok za kro
 url: /cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu PDF417 v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit pdf417 barcode**, ale nebyli jste si jisti, kterou knihovnu nebo nastavení zvolit? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé experimentují s GS1‑Micro‑PDF417. Dobrou zprávou je, že s několika řádky C# můžete vygenerovat dokonale formátovaný čárový kód, upravit jeho vzhled a uložit obrázek přímo na disk.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

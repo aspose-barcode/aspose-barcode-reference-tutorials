@@ -63,10 +63,6 @@ title: Hiển thị tên sản phẩm bằng thư viện mã vạch Python – h
 url: /vi/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hiển thị tên sản phẩm bằng thư viện Python barcode – hướng dẫn từng bước
 
 Bạn đã bao giờ cần **hiển thị tên sản phẩm** từ một thư viện barcode nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án quản lý kho, điều đầu tiên các nhà phát triển hỏi là *cách lấy thông tin phiên bản* để có thể ghi log hoặc hiển thị chúng trong giao diện người dùng. Hướng dẫn này sẽ chỉ cho bạn cách lấy và **hiển thị tên sản phẩm**, **in ra số phiên bản**, và **hiển thị ngày phát hành** chỉ với vài dòng Python.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

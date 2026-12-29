@@ -37,10 +37,6 @@ title: Δημιουργία εικόνας barcode με τον δημιουργ�
 url: /el/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode με γεννήτρια barcode C# – οδηγός
 
 Αν χρειάζεστε να **δημιουργία εικόνας barcode** γρήγορα, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με μια γεννήτρια barcode C#. Θα μάθετε να δημιουργείτε πολλαπλά barcodes, να αλλάζετε το aspect ratio και να αποθηκεύετε κάθε εικόνα ως αρχείο PNG.
@@ -220,8 +216,3 @@ foreach (int ratio in ratios)
 - [Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Προσαρμογή Aspect Ratios Barcode Code 16K με Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο aspect ratio χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

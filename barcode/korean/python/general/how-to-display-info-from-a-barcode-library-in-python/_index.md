@@ -61,10 +61,6 @@ title: Python에서 바코드 라이브러리 정보를 표시하는 방법
 url: /ko/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 바코드 라이브러리의 정보를 표시하는 방법
 
 바코드 라이브러리에서 **정보를 표시하는 방법**이 필요하다면, 이 가이드는 제품 이름, 버전 번호, 어셈블리 버전 및 릴리스 날짜를 정확히 가져와 출력하는 방법을 보여줍니다. 이 솔루션은 표준 `barcode` 패키지와 함께 작동하며 몇 줄의 코드만 필요하므로 즉시 어떤 스크립트에든 추가할 수 있습니다.
@@ -268,8 +264,3 @@ print("Python:", sys.version.split()[0])
 - [Python 바코드 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Aspose.Barcode으로 Python에서 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [C#에서 바코드 생성 방법 – 완전한 Aspose.Barcode 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как отрегулировать высоту полосы штрих�
 url: /ru/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить высоту штрихов штрих‑кода в генераторе DataBar Omni‑Directional
 
 Если вам нужно **изменить высоту штрихов штрих‑кода** для DataBar Omni‑Directional, это руководство покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример на Python, который меняет высоту штрихов с 30 px до 60 px, сохраняя при этом X‑размер и формат изображения.
@@ -204,8 +200,3 @@ python adjust_barcode_height.py
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

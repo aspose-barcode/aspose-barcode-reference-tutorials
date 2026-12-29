@@ -63,10 +63,6 @@ url: /ar/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود ثنائي الأبعاد ASP.NET باستخدام ترميز Codablock F
 
 في هذا الدرس ستقوم **create 2d barcode aspnet** المشاريع التي تستخدم Codablock F – تنسيق خطي مكدس مدمج مثالي للبيانات عالية الكثافة. سنستعرض ضبط نسبة الأبعاد، تكوين الصفوف والأعمدة، وتوليد الباركود كصورة يمكنك تضمينها في أي واجهة .NET. في النهاية ستحصل على مقطع جاهز للإنتاج يمكنك إدراجه في تطبيقات ASP.NET Core أو MVC أو WebForms.
@@ -147,14 +143,8 @@ Aspose.BarCode يقدم **API كامل** مع **أكثر من 50 رموز مدع
 **تم الاختبار مع:** Aspose.BarCode for .NET 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تخصيص الباركود - نسبة أبعاد Codablock F مع Aspose.BarCode for .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [إنشاء صورة باركود c# – تكوين صفوف وأعمدة Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [دروس شاملة وأمثلة على Aspose.BarCode for .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

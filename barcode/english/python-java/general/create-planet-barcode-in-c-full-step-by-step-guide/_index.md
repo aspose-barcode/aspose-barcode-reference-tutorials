@@ -52,10 +52,6 @@ title: Create Planet Barcode in C# – Full Step‑by‑Step Guide
 url: /python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Planet Barcode in C# – Full Step‑by‑Step Guide
 
 Ever needed to **create planet barcode** images but weren’t sure which properties to tweak? You're not alone. Many developers hit a wall when the default filled bars aren’t what the spec demands, or when the bar width must match a printer’s DPI.  
@@ -264,17 +260,10 @@ From here you can explore more **BarcodeGenerator parameters**, experiment with 
 
 If you hit any snags, drop a comment below or check the official Aspose.BarCode documentation for deeper dives into advanced features. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

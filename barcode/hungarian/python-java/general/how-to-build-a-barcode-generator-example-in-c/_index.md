@@ -35,10 +35,6 @@ title: Hogyan készítsünk egy vonalkód-generátor példát C#-ban
 url: /hu/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator example in C# – complete programming guide
 
 Ha **vonalkód generátor példát** keres egy .NET projekthez, ez az útmutató pontosan megmutatja, hogyan hozhat létre, konfigurálhat és menthet el egy DataBar Omni‑Directional vonalkódot C#‑ban. Megtanulja, hogyan változtathatja meg a magasságot, állíthatja be a vonalkód méreteit, és hogyan állíthat elő magas minőségű PNG képet – mindezt egyetlen, futtatható konzolalkalmazásban.
@@ -263,7 +259,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **QR kódok létrehozás
 
 Boldog kódolást, és legyenek a vonalkódjai mindig beolvashatóak!
 
-
 ## What Should You Learn Next?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -271,8 +266,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

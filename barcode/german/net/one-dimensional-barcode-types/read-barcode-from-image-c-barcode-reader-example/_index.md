@@ -76,10 +76,6 @@ title: Barcode aus Bild auslesen – C# Barcode‑Reader‑Beispiel
 url: /de/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode aus Bild lesen – C# Barcode-Leser Beispiel
 
 Möchten Sie **Barcode aus Bild** in einer C#‑Anwendung lesen? Sie sind hier genau richtig. In diesem Tutorial führen wir Sie durch ein vollständiges *c# Barcode-Leser-Beispiel*, das die Aspose.BarCode for .NET‑Bibliothek verwendet, um einen Macro PDF417‑Barcode zu dekodieren und alle erweiterten Informationen, die der Standard bereitstellt, herauszuholen.
@@ -270,8 +266,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [DataMatrix‑Reader‑Programmierung mit Aspose.BarCode für .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [DotCode‑Reader‑Initialisierung mit Aspose.BarCode für .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET liest](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

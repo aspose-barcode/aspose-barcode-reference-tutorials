@@ -82,10 +82,6 @@ url: /hu/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 kupon kiegészítő tér konfiguráció
 
 Ebben az oktatóanyagról **létrehozza a vonalkód egyedi teret** a GS1 kupon kiegészítő térhez az Aspose.BarCode for .NET használatával. A kiegészítő tér beállítása akkor lényeges, ha **növelni kell a vonalkód olvashatóságát** alacsony felbontású szkennereken, vagy a kiskereskedő által előírt margókat kell betartani. A útmutató végére megérti, miért fontos a kiegészítő tér, hogyan állítható be programozottan, és hogyan generálhatók képek különböző pixelértékekkel.
@@ -197,11 +193,3 @@ A fenti lépések követésével most már tudja, hogyan **hozzon létre egyedi 
 
 - [Aspose.BarCode Databar vonalkód generálása .NET API használatával – Sor és oszlop konfiguráció](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [DataMatrix vonalkódok generálása Aspose.BarCode for .NET használatával – Lépésről lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

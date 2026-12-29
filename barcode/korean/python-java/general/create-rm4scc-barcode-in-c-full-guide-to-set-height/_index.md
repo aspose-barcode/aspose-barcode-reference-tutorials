@@ -30,10 +30,6 @@ title: C#에서 RM4SCC 바코드 만들기 – 높이 설정 전체 가이드
 url: /ko/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 RM4SCC 바코드 생성 – 높이 설정 전체 가이드
 
 .NET 앱에서 **RM4SCC 바코드**를 생성해야 했지만 크기를 제어하는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 메일링 시스템이나 물류 대시보드를 구축하든, 올바른 바코드 높이는 스캔이 성공하는지 실패하는지를 가르는 차이가 될 수 있습니다.
@@ -264,8 +260,3 @@ dotnet run
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,9 +19,7 @@ In other places like **barcode generation .NET Core** keep as is. We left unchan
 
 In table we kept code names.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Jednowymiarowa konfiguracja Code 128 – kod kreskowy z sumą kontrolną
 
@@ -149,10 +147,3 @@ A: Możesz szukać pomocy i dzielić się doświadczeniami na forum Aspose.BarCo
 **Ostatnia aktualizacja:** 2026-02-25  
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

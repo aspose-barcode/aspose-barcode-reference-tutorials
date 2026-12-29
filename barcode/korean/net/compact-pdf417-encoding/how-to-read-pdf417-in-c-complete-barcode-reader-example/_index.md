@@ -55,10 +55,6 @@ title: C#에서 PDF417 읽는 방법 – 완전한 바코드 리더 예제
 url: /ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 읽는 방법 – 완전한 바코드 리더 예제
 
 끝없는 문서를 뒤져보지 않고도 .NET 프로젝트에서 **PDF417을 읽는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 운전 면허증, 탑승권, 혹은 맞춤형 재고 태그를 스캔하든, 해당 데이터를 신뢰성 있게 추출하는 것은 실제적인 필요입니다.  
@@ -274,8 +270,3 @@ class Program
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드 읽는 방법](/barcode/english/net/datamatrix-barcode-reading/)
 - [Aspose.BarCode로 Compact PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET을 사용하여 Code 16K의 바코드 여백(quiet zone) 만들기](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

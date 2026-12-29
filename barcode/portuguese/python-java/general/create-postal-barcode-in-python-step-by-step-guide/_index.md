@@ -32,10 +32,6 @@ title: Criar código de barras postal em Python – guia passo a passo
 url: /pt/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar código de barras postal em Python – guia passo a passo
 
 Se você precisa **criar código de barras postal** para aplicações de envio, este guia mostra exatamente como fazer isso com Python. Você verá um exemplo conciso e executável que transforma uma string simples em uma imagem PNG de alta qualidade usando a simbologia RM4SCC.  
@@ -202,8 +198,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como criar código de barras postal em Python com Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Como criar código de barras a partir de string em Python usando Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [Como criar imagem de código de barras em Python com Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

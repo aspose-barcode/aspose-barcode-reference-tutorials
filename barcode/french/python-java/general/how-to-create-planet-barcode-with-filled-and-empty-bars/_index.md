@@ -56,10 +56,6 @@ title: Comment créer un code‑barres planétaire avec des barres pleines et vi
 url: /fr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code-barres planet avec des barres remplies et vides
 
 Si vous devez **créer des images de code-barres planet** en C#, ce guide vous montre exactement comment générer les versions à barres remplies et à barres vides. Vous verrez comment définir la largeur des barres (dimension X), basculer la propriété `FilledBars`, et enregistrer les résultats au format PNG — le tout avec la bibliothèque Aspose.Barcode.
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Créer un code‑barres planet en C# – guide complet de programmation](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Générateur de code‑barres C# – créer un code‑barres Planet et exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

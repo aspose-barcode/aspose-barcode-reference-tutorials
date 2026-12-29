@@ -35,10 +35,6 @@ title: 'Руководство по генерации штрихкодов: К�
 url: /ru/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по генерации штрихкодов – Генерация штрихкода PDF417 на C#
 
 Когда‑нибудь задумывались, как превратить строку греческих букв в сканируемый штрихкод PDF417? В этом **barcode generator tutorial** мы пройдем всё, что вам нужно знать, от установки библиотеки до сохранения изображения на диск. К концу у вас будет полностью рабочая программа на C#, которая **generates PDF417 barcode** с правильным кодированием ECI.
@@ -202,8 +198,3 @@ namespace Pdf417Generator
 - [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Кодирование байтов Aztec с использованием barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Как создать штрихкод – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

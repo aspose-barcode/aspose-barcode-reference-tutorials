@@ -32,10 +32,6 @@ title: Create postal barcode image in C# – step‑by‑step guide
 url: /python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create postal barcode image in C# – step‑by‑step guide
 
 If you need to **create postal barcode image** in C#, this guide shows you exactly how. We'll cover **how to generate postal barcode**, **how to set barcode dimensions**, and how to **generate planet barcode** for common postal standards.
@@ -191,17 +187,10 @@ You now know how to **create postal barcode image** files in C# by configuring d
 
 Next, explore **customizing barcode colors**, adding **human‑readable text**, or integrating the images into PDF invoices. The same pattern applies to any other barcode type supported by Aspose.BarCode, letting you extend this solution to a full postal automation workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

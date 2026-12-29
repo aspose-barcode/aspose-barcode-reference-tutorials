@@ -45,10 +45,6 @@ title: Aspose.BarCode ile C#'ta posta barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak posta barkodu oluşturma
 
 Posta gönderim uygulamaları için **posta barkodu oluşturmanız** gerektiğinde, bu kılavuz Aspose.BarCode kütüphanesini kullanarak barkod nasıl oluşturulacağını adım adım gösterir. Otomatik yüksekliği hesaplanan bir Planet barkodu ve sabit bir çubuk yüksekliğine sahip bir RM4SCC barkodu oluşturan tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.BarCode kullanarak Ekstra Boşluk Özelleştirmeli Barkod Görüntüsü Oluşturma](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Aspose.BarCode ile Barkod – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

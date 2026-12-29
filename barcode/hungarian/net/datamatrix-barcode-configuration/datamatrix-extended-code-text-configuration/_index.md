@@ -75,10 +75,6 @@ url: /hu/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.BarCode-ot DataMatrix kódszöveg létrehozásához .NET-ben
 
 Az vonalkódok integrálása a modern .NET alkalmazásokba már nem csak egy szűk feladat – alapvető követelmény a készletkezelés, logisztika és mobil szkennelési megoldások számára. Ebben az útmutatóban **meg fogod tanulni, hogyan használjuk az Aspose.BarCode-ot** egy DataMatrix vonalkód konfigurálásához kiterjesztett kódszöveggel, a kép generálásához és programozott ellenőrzéséhez. Meg fogod érteni, miért ideális ez a megközelítés a készletnyilvántartás vonalkódjainak létrehozásához, és hogyan illeszkedik a .NET Core vagy .NET 6 projektekbe.
@@ -209,11 +205,3 @@ A5: A hivatalos Aspose.BarCode fórum a legjobb hely a segítségkéréshez: **[
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről lépésre útmutató](/barcode/net/datamatrix-barcode-configuration/)
 - [DataMatrix vonalkód generálása ASCII módban az Aspose.BarCode for .NET (C#) használatával](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Aztec vonalkód generálása szövegkódolással az Aspose.BarCode for .NET használatával](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

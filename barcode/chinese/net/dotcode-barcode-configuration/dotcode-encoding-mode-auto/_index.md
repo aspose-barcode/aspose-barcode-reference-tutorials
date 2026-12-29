@@ -55,10 +55,6 @@ url: /zh/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 创建 DotCode 条形码 .NET（自动模式）
 
 在 .NET 中生成条形码时，Aspose.BarCode for .NET 以其多功能且强大的特性脱颖而出，能够让您 **创建 dotcode 条形码 .net** 快速且可靠。无论您是经验丰富的开发者还是刚入门，本教程将一步步带您了解自动编码模式，让您轻松生成高质量的 DotCode 符号。
@@ -174,15 +170,9 @@ gen.Parameters.Barcode.DotCode.ECIEncoding = ECIEncodings.UTF8;
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## 相关教程
 
 - [Customize DotCode Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

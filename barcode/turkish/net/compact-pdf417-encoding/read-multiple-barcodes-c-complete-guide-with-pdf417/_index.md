@@ -61,10 +61,6 @@ title: C#'ta PDF417'yi çözmek ve birden fazla barkodu okumak
 url: /tr/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417'ı nasıl çözer ve C#'ta birden fazla barkodu okursunuz
 
 ## Hızlı cevaplar
@@ -265,10 +261,3 @@ C: Tek bir lisans dosyası, toplam eşzamanlı örnek sayısı satın alınan ko
 **Son Güncelleme:** 2026-10-04  
 **Test Edilen Versiyon:** Aspose.BarCode 23.9 for .NET  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

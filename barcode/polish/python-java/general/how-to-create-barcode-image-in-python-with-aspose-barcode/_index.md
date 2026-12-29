@@ -53,10 +53,6 @@ title: Jak utworzyć obraz kodu kreskowego w Pythonie przy użyciu Aspose.BarCod
 url: /pl/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego w Pythonie z Aspose.BarCode
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego Python** w projektach, ten samouczek pokaże Ci, jak wygenerować kod kreskowy przy użyciu Aspose.BarCode. Otrzymasz kompletny, gotowy do uruchomienia przykład, który tworzy plik PNG z kodem Databar Omni‑directional.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

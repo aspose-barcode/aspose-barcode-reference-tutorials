@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ταχυδρομικό γραμμ�
 url: /el/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με έναν barcode generator
 
 Αν χρειάζεστε **να δημιουργήσετε ταχυδρομικό barcode** για σύστημα αλληλογραφίας, αυτός ο οδηγός δείχνει τη πλήρη ροή εργασίας. Θα δείτε πώς να δημιουργήσετε το barcode, να ορίσετε το ύψος των γραμμών και να αποθηκεύσετε τα παραγόμενα αρχεία PNG χρησιμοποιώντας έναν barcode generator σε C#.
@@ -207,8 +203,3 @@ class Program
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

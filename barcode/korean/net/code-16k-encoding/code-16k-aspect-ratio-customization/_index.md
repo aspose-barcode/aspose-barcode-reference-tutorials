@@ -58,10 +58,6 @@ url: /ko/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET으로 Code 16K 바코드 종횡비 맞춤 설정
 
 프로그래밍으로 바코드를 생성하는 것은 어려워 보일 수 있지만, 올바른 **barcode generator tutorial c#** 를 사용하면 몇 분 안에 바로 시작할 수 있습니다. 이 가이드에서는 **create custom barcode .net** 솔루션을 통해 필요에 따라 모든 종횡비의 Code 16K 바코드를 생성하는 방법을 배웁니다. 데스크톱 재고 관리 시스템이든 웹 기반 라벨링 솔루션이든, 아래 단계는 너비와 높이 비율을 완전히 제어할 수 있게 하여 신뢰할 수 있는 스캔과 전문적인 외관을 보장합니다.
@@ -183,8 +179,3 @@ A5: 네, [here](https://releases.aspose.com/) 에서 전체 기능을 갖춘 체
 - [바코드 맞춤 설정 – .NET으로 Code 16K 인코딩](/barcode/net/code-16k-encoding/)
 - [Aspose.BarCode for .NET을 사용하여 Code 16K 바코드 여백 만들기](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode for .NET을 사용하여 맞춤 종횡비로 Aztec 바코드 생성](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

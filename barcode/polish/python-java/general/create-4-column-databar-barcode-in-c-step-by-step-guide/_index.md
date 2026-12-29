@@ -51,10 +51,6 @@ title: Tworzenie 4‑kolumnowego kodu kreskowego Databar w C# – przewodnik kro
 url: /pl/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy DataBar 4‑kolumnowy w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć 4‑kolumnowy kod kreskowy DataBar** w C#, ten samouczek pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez generowanie kodu kreskowego DataBar Expanded Stacked, skonfigurowanie czterech kolumn i zapisanie wyniku jako obrazu PNG.
@@ -233,8 +229,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Utwórz obraz kodu kreskowego c# – Konfiguracja wierszy i kolumn Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Jak utworzyć rozszerzony kod tekstowy dotcode przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

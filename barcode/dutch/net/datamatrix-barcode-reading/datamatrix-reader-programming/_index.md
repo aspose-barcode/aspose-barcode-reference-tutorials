@@ -66,10 +66,6 @@ url: /nl/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak barcode-afbeelding .NET met Aspose.BarCode voor DataMatrix
 
 In deze tutorial leer je hoe je **create barcode image .NET** applicaties maakt die DataMatrix-codes genereren en lezen met Aspose.BarCode. Of je nu barcodes in productielabels moet opnemen of de voorraadtracking moet automatiseren, deze gids leidt je stap voor stap—van projectconfiguratie tot het teruglezen van de barcode—zodat je snel een betrouwbare oplossing kunt implementeren.
@@ -205,11 +201,3 @@ Voor meer referentiemateriaal, bekijk de officiële [documentatie](https://refer
 - [Hoe DataMatrix-barcodes lezen met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-reading/)
 - [Hoe DataMatrix-barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Barcode PNG maken – DataMatrix aspectratio – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

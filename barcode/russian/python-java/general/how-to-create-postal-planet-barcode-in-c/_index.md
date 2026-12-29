@@ -49,10 +49,6 @@ title: Как создать штрих‑код Postal Planet в C#
 url: /ru/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый планетарный штрих‑код в C#
 
 Если вам нужно **создать почтовый планетарный штрих‑код** в приложении .NET, это руководство покажет вам точно **как генерировать планетарный штрих‑код** с использованием библиотеки Aspose.BarCode. Вы увидите, как настроить X‑dimension, переключаться между заполненными и пустыми полосами и сохранять изображения в формате PNG.
@@ -248,8 +244,3 @@ Planet‑штрих‑коды принимают только числовой 
 - [Создать пустой планетарный штрих‑код, сгенерировать почтовый штрих‑код в C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Как задать ширину и сгенерировать планетарный штрих‑код в C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Генерация почтового штрих‑кода в C# — полный гид с планетарным штрих‑кодом](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

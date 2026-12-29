@@ -14,12 +14,7 @@ url: /sv/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser streckkoder i specifik ordning med Java
-
 
 ## Introduktion
 
@@ -163,10 +158,3 @@ Besök supportforumet [här](https://forum.aspose.com/c/barcode/13).
 **Senast uppdaterad:** 2026-04-08  
 **Testat med:** Aspose.BarCode 24.10 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

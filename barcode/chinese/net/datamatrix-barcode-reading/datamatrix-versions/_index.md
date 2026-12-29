@@ -47,10 +47,6 @@ url: /zh/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码
 
 如果您需要在 .NET 应用程序中可靠地嵌入机器可读符号，**如何生成 DataMatrix 条码** 是一个常见需求。Aspose.BarCode for .NET 提供了一个完全托管的 API，处理从选择合适的 DataMatrix 版本到微调纠错级别的每一步——无需外部工具。在本教程中，我们将演示完整示例，解释每个设置的意义，并展示如何将结果保存为 PNG 或 JPEG 图像。
@@ -206,11 +202,3 @@ generator.Save($"{path}DataMatrixRows29Columns29Ecc140.png", BarCodeImageFormat.
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to Generate DataMatrix ECC 000-140 Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

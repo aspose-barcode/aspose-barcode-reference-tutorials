@@ -59,10 +59,6 @@ url: /el/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή του Αναλογίας Διαστάσεων του Codablock F με Aspose.BarCode για .NET
 
 ## Εισαγωγή
@@ -177,10 +173,3 @@ gen.Save($"{path}CodablockFAspectRatio30.png", BarCodeImageFormat.Png);
 - [Πώς να Προσαρμόσετε το Barcode - Κωδικοποίηση Codablock F με Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Προσαρμογή Αναλογίας Διαστάσεων DotCode με Aspose.BarCode για .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: C#でバーコードを保存する方法 – PDF417バーコードの生
 url: /ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコードを保存する方法 – PDF417 バーコードの生成
 
 C# アプリケーションから直接 **バーコードを保存する方法** を知りたくありませんか？チケットシステムや在庫管理ツールを作っている場合、あるいは印刷可能な形式でデータを埋め込む簡単な手段が必要な場合、ここが正解です。このガイドでは、PDF417 バーコードを生成し PNG ファイルとして保存する手順を詳しく解説します – 謎のライブラリや隠されたテクニックは一切使いません。
@@ -226,8 +222,3 @@ generator.Parameters.Pdf417.Truncate = true;
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

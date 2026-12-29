@@ -63,10 +63,6 @@ title: Cara menghasilkan barcode dengan teks khusus menggunakan Aspose.BarCode u
 url: /id/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode dengan teks khusus menggunakan Aspose.BarCode untuk .NET
 
 Menghasilkan barcode dengan teks khusus adalah kebutuhan yang sering muncul ketika Anda perlu menyematkan pengidentifikasi, cap waktu, atau metadata lainnya langsung ke dalam kode visual. Tutorial ini menunjukkan cara menghasilkan barcode Macro PDF417 yang membawa teks khusus dan serangkaian metadata lengkap, menggunakan perpustakaan **Aspose.BarCode** untuk .NET.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generate barcode from text using Aspose.BarCode – C# Guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [How to use Aspose.BarCode to create DataMatrix code text in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

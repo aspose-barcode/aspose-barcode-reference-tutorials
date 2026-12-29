@@ -34,10 +34,6 @@ title: عرض اسم المنتج ومعلومات الإصدار في بايث�
 url: /ar/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض اسم المنتج ومعلومات الإصدار في بايثون
 
 إذا كنت بحاجة إلى **عرض اسم المنتج** من مكتبة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم أيضًا **طباعة تاريخ الإصدار**، **كيفية الحصول على الإصدار**، و**عرض الإصدار الفرعي** باستخدام كود بايثون مختصر.
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [عرض اسم المنتج باستخدام مكتبة Python barcode – دليل خطوة بخطوة](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [كيفية طباعة إصدار Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [كيفية توليد باركود باستخدام Aspose.BarCode في Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

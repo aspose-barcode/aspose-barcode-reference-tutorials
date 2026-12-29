@@ -34,10 +34,6 @@ title: C# में बारकोड छवियों को कैसे �
 url: /hi/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेज कैसे सहेजें और एस्पेक्ट रेशियो सेट करें
 
 यदि आपको C# में **बारकोड इमेज कैसे सहेजें** पता करना है, तो यह गाइड आपको सटीक चरण दिखाता है। हम DataBar Stacked Omnidirectional बारकोड के लिए **एस्पेक्ट रेशियो कैसे सेट करें** को भी कवर करेंगे, ताकि आप उत्पन्न प्रतीकों की दृश्य घनत्व को नियंत्रित कर सकें। ट्यूटोरियल के अंत तक आपके पास दो PNG फ़ाइलें होंगी—प्रत्येक अलग एस्पेक्ट रेशियो के साथ—जो आप अपनी पसंद के फ़ोल्डर में सहेजेंगे।
@@ -212,8 +208,3 @@ class Program
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

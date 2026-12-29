@@ -45,10 +45,6 @@ url: /tr/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET ile DataMatrix Structured Append Yapılandırması
 
 Eğer .NET uygulamalarınızda **how to read datamatrix** (datamatrix nasıl okunur) konusunda bir geliştiriciyseniz, Aspose.BarCode for .NET sizin için ideal çözümdür. Bu adım‑adım kılavuzda, birden fazla sembole bölünmüş DataMatrix barkodlarını nasıl oluşturup çözümleyeceğinizi göstereceğiz. Bu öğreticinin sonunda, Aspose.BarCode for .NET ile DataMatrix structured append barkodlarını oluşturma, yapılandırma ve okuma konusunda rahat olacaksınız.
@@ -170,9 +166,3 @@ C5: Evet, Aspose.BarCode for .NET QR kodları, Code 128, EAN‑13 ve daha bir�
 - [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Generate DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Master DataMatrix Macro Configuration with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

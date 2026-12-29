@@ -56,10 +56,6 @@ title: สร้างบาร์โค้ดจากข้อความโ�
 url: /th/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดจากข้อความโดยใช้ Aspose.BarCode – คู่มือ C#
 
 การสร้างบาร์โค้ดจากข้อความโดยใช้ Aspose.BarCode นั้นง่ายกว่าที่คิด ในบทแนะนำนี้เราจะอธิบาย **วิธีสร้างบาร์โค้ด**, ปรับการจัดวางคอลัมน์, และสุดท้าย **บันทึกภาพบาร์โค้ด** เป็นไฟล์ PNG ไม่ว่าคุณจะกำลังสร้างระบบตั๋ว, เครื่องพิมพ์ป้ายคลังสินค้า, หรือแค่ทดลองใช้โค้ดสไตล์ QR ขั้นตอนต่อไปนี้จะช่วยให้คุณทำได้อย่างรวดเร็ว
@@ -232,8 +228,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

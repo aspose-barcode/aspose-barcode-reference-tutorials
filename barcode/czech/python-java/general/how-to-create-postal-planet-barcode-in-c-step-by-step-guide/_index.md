@@ -35,10 +35,6 @@ title: Jak vytvořit čárový kód Postal Planet v C# – krok za krokem
 url: /cs/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit poštovní planet barcode v C# – krok za krokem
 
 Pokud potřebujete **vytvořit poštovní planet barcode** obrázky v .NET aplikaci, tento tutoriál vám poskytne připravené řešení. Ať už budujete systém štítků pro poštu nebo nástroj pro ověřování adres, uvidíte přesně, jak generovat varianty s **vyplněnými pruhy** i **prázdnými pruhy** pomocí třídy Aspose.Barcode `BarcodeGenerator`.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

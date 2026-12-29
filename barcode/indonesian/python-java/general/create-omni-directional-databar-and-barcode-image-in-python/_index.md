@@ -33,10 +33,6 @@ title: Buat gambar databar dan kode batang omni arah dengan Python
 url: /id/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Omni-directional Databar dan Gambar Barcode di Python
 
 Jika Anda perlu **membuat omni directional databar** dalam proyek Python, panduan ini menunjukkan cara melakukannya serta cara **membuat barcode image python** menggunakan pustaka Aspose.BarCode. Anda akan mendapatkan skrip siap‑jalankan yang menghasilkan dua file PNG dengan rasio aspek yang berbeda.
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to create barcode image and render it in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

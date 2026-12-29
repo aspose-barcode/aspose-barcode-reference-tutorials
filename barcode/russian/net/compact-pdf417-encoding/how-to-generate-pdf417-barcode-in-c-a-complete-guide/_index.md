@@ -34,10 +34,6 @@ title: Как сгенерировать штрих‑код PDF417 в C# — п
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑код PDF417 в C# – полное руководство
 
 Если вам нужно **генерировать штрих‑код PDF417** для мобильного билета, удостоверения личности или этикетки инвентаря, этот учебник покажет вам, как это сделать. Вы увидите, как создать изображение штрих‑кода, уменьшить его размер и задать точные размеры штрих‑кода всего несколькими строками кода C#.
@@ -219,8 +215,3 @@ class Program
 - [Как генерировать штрих‑код PDF417 в C# и задать размер штрих‑кода](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Как генерировать штрих‑код PDF417 в C# — пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Как генерировать микро‑штрих‑код PDF417 в C# — пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

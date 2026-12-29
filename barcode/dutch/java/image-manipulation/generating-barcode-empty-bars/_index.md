@@ -14,10 +14,6 @@ url: /nl/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Code128-barcode met lege staven te maken in Java
 
 ## Introductie
@@ -144,10 +140,3 @@ A: Ja – maak een nieuwe `BarcodeGenerator` aan binnen je lus of hergebruik dez
 **Laatst bijgewerkt:** 2026-04-12  
 **Getest met:** Aspose.BarCode for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

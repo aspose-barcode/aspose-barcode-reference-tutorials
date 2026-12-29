@@ -45,10 +45,6 @@ url: /ar/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين الإلحاق الهيكلي لـ DataMatrix باستخدام Aspose.BarCode لـ .NET
 
 إذا كنت مطورًا يبحث عن **how to read datamatrix** باستخدام الإلحاق الهيكلي في تطبيقات .NET الخاصة بك، فإن Aspose.BarCode لـ .NET هو الحل المناسب لك. في هذا الدليل خطوة بخطوة، سنستعرض إنشاء وترميز رموز DataMatrix التي يتم تقسيمها عبر رموز متعددة. بنهاية هذا البرنامج التعليمي ستكون قادرًا على إنشاء وتكوين وقراءة رموز DataMatrix ذات الإلحاق الهيكلي باستخدام Aspose.BarCode لـ .NET.
@@ -168,8 +164,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.DataMatrix,
 - [برمجة قارئ DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [إنشاء رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [تكوين ماكرو DataMatrix الرئيسي باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

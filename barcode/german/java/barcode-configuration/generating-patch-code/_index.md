@@ -71,10 +71,6 @@ url: /de/java/barcode-configuration/generating-patch-code/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Patch-Barcode in Java mit Aspose.BarCode erstellen
 
 ## Einführung
@@ -228,10 +224,3 @@ A: Die Dokumentation ist verfügbar unter der [Aspose.BarCode for Java documenta
 - [Barcode mit Aspose erstellen – X‑ und Y‑Dimensionen in Java festlegen](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Barcode in Java generieren – Bildauflösung mit Aspose.BarCode festlegen](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Wie man Code128‑Barcode‑Bilder in Java mit Aspose.BarCode erstellt](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

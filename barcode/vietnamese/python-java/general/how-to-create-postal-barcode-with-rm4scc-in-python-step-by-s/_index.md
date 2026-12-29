@@ -33,10 +33,6 @@ title: Cách tạo mã vạch bưu chính RM4SCC bằng Python – hướng dẫ
 url: /vi/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch bưu chính RM4SCC trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **tạo mã vạch bưu chính** cho hệ thống gửi thư, hướng dẫn này sẽ chỉ cho bạn cách tạo mã vạch RM4SCC trong Python. Bạn sẽ thấy cách cấu hình kích thước X, đặt chiều cao thanh tùy chỉnh và lưu kết quả dưới dạng ảnh PNG — tất cả chỉ với một script tự chứa.
@@ -197,8 +193,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Tạo mã vạch PNG trong Python – Hướng dẫn toàn diện](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [Cách tạo mã vạch planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

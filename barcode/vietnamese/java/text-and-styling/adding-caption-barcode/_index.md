@@ -15,10 +15,6 @@ url: /vi/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Chú Thì Vào Mã Vạch trong Java Sử Dụng Aspose.Barcode Java
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ Diễn đàn cộng đồng Aspose.BarCode là nơi tuyệt vời để nhận h
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

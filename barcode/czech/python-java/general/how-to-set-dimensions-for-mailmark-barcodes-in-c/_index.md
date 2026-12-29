@@ -35,10 +35,6 @@ title: Jak nastavit rozměry pro čárové kódy Mailmark v C#
 url: /cs/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit rozměry pro Mailmark čárové kódy v C#
 
 Pokud potřebujete **nastavit rozměry** pro Mailmark čárový kód v C#, tento průvodce ukazuje přesné kroky. Uvidíte, jak nakonfigurovat X‑dimenzi a výšku čáry a poté uložit čárový kód jako PNG obrázek bez dalšího nástroje.
@@ -176,8 +172,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit okraj pro přizpůsobení ITF-14 čárového kódu](/barcode/english/net/itf-14-barcode-customization/)
 - [Jak konfigurovat Patch Code čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/patch-code-configuration/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

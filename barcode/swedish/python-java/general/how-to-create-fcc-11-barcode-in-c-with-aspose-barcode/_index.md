@@ -54,10 +54,6 @@ title: Hur du skapar FCC 11‑streckkod i C# med Aspose.BarCode
 url: /sv/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du FCC 11‑streckkod i C# med Aspose.BarCode
 
 Om du behöver **skapa FCC 11‑streckkod** i en .NET‑applikation visar den här guiden exakt vilken kod som krävs. Du får se hur du konfigurerar streckkodens dimensioner, väljer rätt kodningstabell och sparar resultatet som en PNG‑fil.
@@ -223,8 +219,6 @@ Dessa praktiska tips kommer från verkliga implementationer av post‑streckkods
 
 Nedan finns ett fristående program som du kan kopiera in i ett nytt konsolprojekt (`dotnet new console`) och köra utan ändringar.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -232,8 +226,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man genererar streckkod java – Australia Post Barcode med Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Skapa endimensionell Databar GS1‑kodning med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Hur man skapar tyst zon‑inställningar .NET för Code 16K med Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

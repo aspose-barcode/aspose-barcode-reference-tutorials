@@ -45,10 +45,6 @@ url: /ru/net/datamatrix-barcode-reading/datamatrix-structured-append-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация структурного добавления DataMatrix с Aspose.BarCode для .NET
 
 Если вы разработчик, ищущий **how to read datamatrix** с использованием структурного добавления в ваших .NET приложениях, Aspose.BarCode для .NET — ваше решение. В этом пошаговом руководстве мы пройдем процесс создания и декодирования штрихкодов DataMatrix, разделенных на несколько символов. К концу этого урока вы будете уверенно создавать, настраивать и считывать штрихкоды DataMatrix с структурным добавлением с помощью Aspose.BarCode для .NET.
@@ -161,9 +157,3 @@ A5: Да, Aspose.BarCode для .NET поддерживает широкий с�
 - [Программирование чтения DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [Генерация штрихкодов DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-versions/)
 - [Мастер конфигурации макросов DataMatrix с Aspose.BarCode для .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

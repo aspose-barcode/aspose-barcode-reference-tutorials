@@ -54,10 +54,6 @@ title: Python में Planet बारकोड बनाने के लि�
 url: /hi/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Planet बारकोड बनाने के लिए पूर्ण बारकोड जेनरेटर ट्यूटोरियल
 
 यदि आपको **बारकोड जेनरेटर ट्यूटोरियल** चाहिए जो आपको Planet बारकोड बनाने की प्रक्रिया दिखाए, तो यह गाइड तैयार‑से‑चलाने वाला समाधान प्रदान करता है। आप सीखेंगे कि Planet बारकोड कैसे बनाएं, बार की चौड़ाई सेट करें, खाली बार कॉन्फ़िगर करें, और परिणाम को PNG इमेज के रूप में सहेजें—सभी कुछ संक्षिप्त चरणों में।
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

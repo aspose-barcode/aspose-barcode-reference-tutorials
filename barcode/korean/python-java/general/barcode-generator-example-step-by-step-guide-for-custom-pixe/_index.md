@@ -76,10 +76,6 @@ title: 바코드 생성기 예제 – 사용자 지정 픽셀 크기를 위한 �
 url: /ko/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 예제 – 사용자 지정 픽셀 크기를 위한 단계별 가이드
 
 모든 픽셀을 제어할 수 있는 **barcode generator example**이 필요하다면, 이 가이드는 정확한 방법을 보여줍니다. 모듈 너비를 설정하고, 고정된 바 높이를 정의하며, Planet 및 RM4SCC 바코드를 예측 가능한 크기로 생성하는 방법을 배울 수 있습니다.
@@ -286,8 +282,3 @@ namespace BarcodeDemo
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

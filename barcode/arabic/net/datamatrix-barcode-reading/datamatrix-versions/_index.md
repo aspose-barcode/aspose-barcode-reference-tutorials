@@ -49,10 +49,6 @@ url: /ar/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رموز DataMatrix الشريطية باستخدام Aspose.BarCode لـ .NET
 
 إذا كنت بحاجة إلى طريقة موثوقة لإدراج رموز قابلة للقراءة آليًا في تطبيقات .NET الخاصة بك، فإن **كيفية إنشاء DataMatrix** الشريطية هي متطلب شائع. تقدم Aspose.BarCode لـ .NET واجهة برمجة تطبيقات مُدارة بالكامل تتعامل مع كل خطوة — من اختيار نسخة DataMatrix المناسبة إلى ضبط مستويات تصحيح الأخطاء — دون الحاجة إلى أدوات خارجية. في هذا البرنامج التعليمي سنستعرض مثالًا كاملاً، نشرح لماذا كل إعداد مهم، ونظهر لك كيفية حفظ النتيجة كصورة PNG أو JPEG.
@@ -208,10 +204,3 @@ generator.Save($"{path}DataMatrixRows29Columns29Ecc140.png", BarCodeImageFormat.
 - [كيفية إنشاء رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [كيفية إنشاء رموز DataMatrix ECC 000-140 باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [كيفية قراءة رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

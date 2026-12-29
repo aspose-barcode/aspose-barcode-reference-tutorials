@@ -50,10 +50,6 @@ title: Πώς να αλλάξετε το ύψος του γραμμωτού κώ
 url: /el/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το ύψος του barcode σε C# – Πλήρης Οδηγός
 
 Το πώς να αλλάξετε το ύψος του barcode σε C# είναι ένα κοινό εμπόδιο όταν χρειάζεστε ένα barcode που ταιριάζει σε συγκεκριμένη ετικέτα ή σχεδίαση συσκευασίας. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία ενός barcode, την προσαρμογή του ύψους των γραμμών του, και την αποθήκευσή του ως εικόνα PNG — όλα με τη βιβλιοθήκη **barcode generator C#**.
@@ -230,8 +226,3 @@ namespace BarcodeHeightDemo
 - [Πώς να αλλάξετε το περίγραμμα – Δημιουργία τύπου περιγράμματος ITF-14 Barcode](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Πώς να δημιουργήσετε Barcode - Τύποι μονοδιάστατων Barcode](/barcode/english/net/one-dimensional-barcode-types/)
 - [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

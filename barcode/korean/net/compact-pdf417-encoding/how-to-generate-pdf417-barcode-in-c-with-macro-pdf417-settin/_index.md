@@ -35,10 +35,6 @@ title: C#에서 매크로‑PDF417 설정으로 PDF417 바코드 생성하는 �
 url: /ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Macro‑PDF417 설정으로 PDF417 바코드 생성 방법
 
 문서 워크플로우에 **PDF417 바코드 생성 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. Macro‑PDF417 매개변수를 구성하고, 바코드 크기를 설정하며, 결과를 PNG 이미지로 내보내는 전체 실행 가능한 C# 프로그램을 확인할 수 있습니다.
@@ -206,8 +202,3 @@ namespace Pdf417MacroDemo
 - [Macro PDF417를 사용한 C# 바코드 생성 – 전체 예제](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [맞춤형 차원으로 C#에서 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

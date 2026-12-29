@@ -58,10 +58,6 @@ title: Cara membuat kode batang pos di Python dengan Aspose.BarCode
 url: /id/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode pos di Python dengan Aspose.BarCode
 
 Jika Anda perlu **membuat barcode pos** untuk sistem pengiriman, panduan ini menunjukkan secara tepat cara melakukannya di Python. Dalam beberapa baris saja Anda akan melihat cara menghasilkan barcode, menyesuaikan ukurannya, dan menyimpan barcode sebagai file PNG.
@@ -197,8 +193,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat gambar barcode di Python dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Cara menghasilkan barcode dengan Aspose.BarCode di Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Cara membuat barcode Planet PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

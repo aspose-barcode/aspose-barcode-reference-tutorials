@@ -76,10 +76,6 @@ url: /ru/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение штрихкода в сервлете на Java
 
 ## Введение
@@ -240,11 +236,3 @@ public class RenderBarcodeToServlet extends HttpServlet {
 - [Как сгенерировать штрихкод Java и распечатать штрихкод с Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [Техники рендеринга штрихкодов](/barcode/java/barcode-rendering-techniques/)
 - [Создать штрихкод Code128 и задать текст кода с Aspose.BarCode for Java](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

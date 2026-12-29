@@ -78,10 +78,6 @@ title: Planet‑Barcode‑Bild erstellen – Schritt‑für‑Schritt‑Anleitun
 url: /de/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet‑Barcode‑Bild erstellen – Komplettes C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man einen Planet‑Barcode** für ein Versand‑System oder eine Logistik‑App erzeugt? Sie sind nicht der Erste, der sich darüber den Kopf zerbricht. In diesem Tutorial führen wir Sie durch alles, was Sie benötigen, um **Planet‑Barcode‑Bild**‑Dateien zu **erstellen**, von den Grundlagen der `BarcodeGenerator`‑Klasse bis hin zur Anpassung der X‑Dimension und dem Austausch von gefüllten Balken gegen leere.
@@ -306,8 +302,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

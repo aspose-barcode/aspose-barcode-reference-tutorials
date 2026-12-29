@@ -9,10 +9,6 @@ url: /hu/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EAN-13 vonalkód létrehozása kiegészítő adatokkal – Aspose.BarCode for .NET
 
 Ebben a gyakorlati útmutatóban **EAN-13 vonalkódot** hozol létre, amely kiegészítő EAN‑2 vagy EAN‑5 adatokat tartalmaz, és megmutatjuk, hogyan **hozz létre vonalkód PNG** fájlokat néhány C# sorral. Akár kiskereskedelmi pénztárrendszert, logisztikai alkalmazást, vagy egyszerű készletkezelő eszközt építesz, a kiegészítő információk hozzáadása sokkal hasznosabbá teszi a vonalkódjaidat.
@@ -150,10 +146,3 @@ A mélyebb elmélyüléshez tekintsd meg a teljes referencia útmutatót: **[Asp
 **Utoljára frissítve:** 2026-03-07  
 **Tesztelve a következővel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 'बारकोड जेनरेटर C# गाइड: माइक�
 url: /hi/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जेनरेटर C# गाइड: MicroPdf417 बनाएं
 
 यदि आपको अपने .NET प्रोजेक्ट के लिए **barcode generator C#** चाहिए, तो यह ट्यूटोरियल आपको शुरुआती स्तर से MicroPdf417 बारकोड बनाने की प्रक्रिया दिखाएगा। आप **बारकोड कैसे जेनरेट करें**, आयाम बदलना, कॉलम सेट करना, और **बारकोड आकार को कस्टमाइज़** करना आसानी से सीखेंगे।
@@ -203,8 +199,3 @@ namespace MicroPdf417Demo
 
 - [C# में बारकोड इमेज कैसे जेनरेट करें – MicroPdf417 गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [C# में कस्टम आयामों के साथ PDF417 बारकोड कैसे जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

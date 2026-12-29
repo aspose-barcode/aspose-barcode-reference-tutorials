@@ -50,10 +50,6 @@ title: 如何在 C# 中產生條碼 – 完整程式設計指南
 url: /zh-hant/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生條碼 – 完整程式指南
 
 有沒有想過 **如何在 C# 中產生條碼**，而不必與晦澀的函式庫糾纏？你並不是唯一有此疑問的人。無論你需要一個小型庫存標籤或是時尚的票券 QR，程式化產生條碼都能節省大量時間。在本教學中，我們將逐步說明每個步驟——**如何設定尺寸**、微調版面，最後匯出 **條碼產生器的 PNG 圖片**。
@@ -270,8 +266,3 @@ class BatchGenerator
 - [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
 - [如何產生條碼 – 使用 Aspose.BarCode 設定 Code 39](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [如何產生 DataMatrix 條碼（ECC 200）使用 Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

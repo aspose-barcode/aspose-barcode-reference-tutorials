@@ -33,10 +33,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode σε C# με 
 url: /el/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode σε C# με DataBar stacked omnidirectional
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα barcode** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε ακριβώς πώς να χρησιμοποιήσετε το **Barcode Generator C#** API για να παραγάγετε ένα stacked omnidirectional DataBar, που είναι η μορφή που καλύπτει το ερώτημα *how to generate databar*.
@@ -203,8 +199,3 @@ namespace BarcodeDemo
 - [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για δημιουργία DataBar barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για δημιουργία DataBar Omni‑directional barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [Πώς να δημιουργήσετε stacked databar barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

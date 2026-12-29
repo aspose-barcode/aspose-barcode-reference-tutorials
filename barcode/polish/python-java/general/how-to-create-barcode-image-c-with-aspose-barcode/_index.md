@@ -52,10 +52,6 @@ title: Jak utworzyć obraz kodu kreskowego w C# przy użyciu Aspose.BarCode
 url: /pl/python-java/general/how-to-create-barcode-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz kodu kreskowego c# przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz szybko **utworzyć obraz kodu kreskowego c#**, ten przewodnik poprowadzi Cię przez kompletny, działający przykład. Niezależnie od tego, czy tworzysz system etykiet wysyłkowych, czy skaner inwentarza, poniższe kroki dokładnie pokazują, jak skonfigurować kod DataBar Stacked Omnidirectional, dostosować jego parametry wizualne i zapisać wynik jako plik PNG.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć obraz kodu kreskowego z Aspose.Barcode w C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Jak utworzyć obraz kodu pocztowego w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

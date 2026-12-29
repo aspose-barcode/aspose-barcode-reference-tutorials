@@ -33,10 +33,6 @@ title: C#'ta RM4SCC barkodu nasıl oluşturulur ve planet barkodu nasıl üretil
 url: /tr/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta RM4SCC barkod oluşturma ve planet barkodu üretme
 
 Posta uygulamaları için **RM4SCC barkod oluşturmanız** gerektiğinde, bu rehber tam adımları gösterir. Ayrıca **planet barkodu üretmeyi** hem otomatik hem de sabit yüksekliklerle nasıl yapacağınızı öğrenecek ve aynı kodun tüm posta sembolleri için çalıştığını göreceksiniz.
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

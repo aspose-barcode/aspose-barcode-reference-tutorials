@@ -54,10 +54,6 @@ title: C#'ta özel karakterlerle barkod nasıl oluşturulur
 url: /tr/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel karakterlerle barkod oluşturma
 
 C#'ta özel karakterlerle bir barkod oluşturmanız gerekiyorsa, bu kılavuz size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. **Å** gibi aksanlı harfleri ya da **©** gibi sembolleri kodluyor olsanız da, aşağıdaki adımlar her karakteri tam olarak yazdığınız gibi koruyan bir MacroPdf417 barkodu oluşturmanıza olanak tanır.
@@ -178,8 +174,6 @@ Bu noktaları ele almak, C#'ta barkod oluşturma deneyiminizin sorunsuz devam et
 
 Aşağıdaki tam programı yeni bir konsol projesine kopyalayıp çalıştırın. NuGet paketinin ötesinde ek bir yapılandırma gerekmez.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -187,8 +181,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Özel Karakterlerle Barkod – PDF417 Oluşturma Tam Kılavuzu](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [Aspose.BarCode ile C#'ta barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Aspose ile C#'ta PDF417 Barkod Görüntüsü Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

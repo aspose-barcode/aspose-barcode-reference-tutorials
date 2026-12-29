@@ -44,10 +44,6 @@ url: /pl/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Tworzenie obrazu kodu kreskowego z symbolami start/stop
 
 ## Wprowadzenie
@@ -202,11 +198,3 @@ Teraz wiesz, jak **tworzyć obraz kodu kreskowego w Javie** i precyzyjnie **usta
 - [Sprawdź sumę kontrolną i utwórz kod Codabar w Javie z Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Utwórz kod kreskowy z Aspose – ustaw wymiary X i Y w Javie](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

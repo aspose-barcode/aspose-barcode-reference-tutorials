@@ -44,10 +44,6 @@ title: 如何產生 PDF417 條碼並將其渲染為 PNG
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何產生 PDF417 條碼並將其渲染為 PNG
 
 如果您需要在 .NET 應用程式中 **產生 PDF417 條碼**，本教學將完整示範。您將會看到如何設定條碼大小、配置版面配置，並以幾行 C# 程式碼 **將條碼渲染為影像**。
@@ -173,8 +169,3 @@ static void Main(string[] args)
 - [如何在 C# 中產生 PDF417 條碼 – 完整逐步指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [如何在 C# 中產生微型 PDF417 條碼 – 逐步指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [如何設定 PDF417 條碼的錯誤等級 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

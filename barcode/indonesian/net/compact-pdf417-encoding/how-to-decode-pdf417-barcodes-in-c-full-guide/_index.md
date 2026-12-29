@@ -34,10 +34,6 @@ title: Cara mendekode barcode PDF417 di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendekode barcode PDF417 di C# – panduan lengkap
 
 Jika Anda perlu **cara mendekode pdf417** dalam proyek .NET, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara membaca beberapa barcode dari satu gambar dan menampilkan data barcode dalam output konsol yang jelas. Pada akhir tutorial Anda akan memiliki program C# siap‑jalankan yang menangani dekode Macro PDF417 tanpa ada yang terlewat.
@@ -202,14 +198,8 @@ Selamat coding, dan nikmati mengubah barcode mentah menjadi data yang dapat diti
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

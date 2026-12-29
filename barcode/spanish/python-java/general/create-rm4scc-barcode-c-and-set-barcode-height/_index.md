@@ -33,10 +33,6 @@ title: Crear código de barras RM4SCC en C# y establecer la altura del código d
 url: /es/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear código de barras RM4SCC C# y establecer la altura del código de barras
 
 Cree código de barras RM4SCC C# rápidamente usando la biblioteca Aspose.BarCode. Este tutorial muestra **cómo establecer la altura del código de barras** y personalizar otras propiedades visuales para que el código de barras se ajuste exactamente a su diseño.
@@ -145,8 +141,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Copie el siguiente código en `Program.cs`. Compile y ejecute el proyecto; tres archivos PNG aparecerán en la carpeta `GeneratedBarcodes`.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
@@ -154,8 +148,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear código de barras code128 Java y establecer la altura de la barra](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cómo crear zona silenciosa de código de barras .NET para Code 16K usando Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cómo crear código de barras Aztec con Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

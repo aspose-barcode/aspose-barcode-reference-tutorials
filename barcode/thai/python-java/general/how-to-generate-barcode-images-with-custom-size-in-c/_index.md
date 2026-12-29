@@ -31,10 +31,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย�
 url: /th/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วยขนาดกำหนดเองใน C#
 
 หากคุณต้องการ **วิธีสร้างบาร์โค้ด** สำหรับระบบอัตโนมัติไปรษณีย์ การติดตามสินค้าคงคลัง หรือบัตรงานกิจกรรม คู่มือนี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วนพร้อมรันได้ใน C# คุณยังจะได้เรียนรู้ **วิธีเปลี่ยนขนาดบาร์โค้ด** และ **การส่งออกไฟล์ภาพบาร์โค้ด** ในรูปแบบ PNG โดยไม่ต้องออกจาก IDE ของคุณ
@@ -188,8 +184,3 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [วิธีสร้างและปรับความสูงบาร์โค้ดสำหรับ One-Dimensional Databar โดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

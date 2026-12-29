@@ -49,10 +49,6 @@ title: Hogyan készítsünk postai Planet vonalkódot C#‑ban
 url: /hu/python-java/general/how-to-create-postal-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk postai Planet vonalkódot C#-ban
 
 Ha .NET alkalmazásban **postal planet barcode**-t kell **létrehoznod**, ez az útmutató pontosan megmutatja, **hogyan generálj planet vonalkódot** az Aspose.BarCode könyvtár segítségével. Meg fogod látni, hogyan konfigurálhatod az X‑dimenziót, válthatsz a kitöltött és az üres vonalak között, és mentheted a képeket PNG formátumban.
@@ -248,8 +244,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [Szélesség beállítása és Planet vonalkód generálása C#-ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Postai vonalkód generálása C# – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

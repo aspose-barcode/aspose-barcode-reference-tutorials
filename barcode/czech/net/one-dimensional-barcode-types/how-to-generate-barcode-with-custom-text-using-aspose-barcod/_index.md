@@ -62,10 +62,6 @@ title: Jak vygenerovat čárový kód s vlastním textem pomocí Aspose.BarCode 
 url: /cs/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat čárový kód s vlastním textem pomocí Aspose.BarCode pro .NET
 
 Generování čárového kódu s vlastním textem je častý požadavek, když potřebujete vložit identifikátory, časová razítka nebo jiné metadata přímo do vizuálního kódu. Tento tutoriál vám ukáže, jak vygenerovat čárový kód Macro PDF417, který nese vlastní text a kompletní sadu metadat, pomocí knihovny **Aspose.BarCode** pro .NET.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Generate barcode from text using Aspose.BarCode – C# Guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [How to use Aspose.BarCode to create DataMatrix code text in .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

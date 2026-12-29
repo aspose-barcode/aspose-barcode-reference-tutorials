@@ -60,8 +60,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -71,10 +71,6 @@ tags:
 title: C#에서 PDF417 바코드를 디코딩하는 방법 – 완전 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C#에서 PDF417 바코드 디코딩 방법 – 완전 가이드
 
@@ -252,8 +248,3 @@ class Program
 `ReadBarCodes()` 메서드는 `BarCodeResultCollection`을 반환합니다. 이미지에 PDF417 심볼이 하나만 있더라도 컬렉션은 정상적으로 동작하므로, 추가 조건문 없이도 언제든지 **여러 바코드 읽기** 코드를 작성할 수 있습니다. 서로 다른 심볼(예: PDF417 + QR)이 결합된 이미지의 경우에도 동일한 루프가 각각을 찾아내며, `result.CodeTypeName`으로 필터링할 수 있습니다.
 
 ### 예시 필터
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

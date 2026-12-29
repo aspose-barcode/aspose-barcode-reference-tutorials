@@ -34,10 +34,6 @@ title: Generování PDF417 čárového kódu v C# – průvodce generátorem č�
 url: /cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu PDF417 v C# – průvodce generátorem čárových kódů
 
 Pokud potřebujete **generovat čárový kód PDF417** v .NET aplikaci, tento průvodce vám přesně ukáže, jak na to. Pomocí knihovny Aspose.BarCode můžete kódovat binární data, přepnout enkodér PDF417 do binárního režimu a vygenerovat vysoce rozlišený PNG obrázek během několika řádků C#.
@@ -97,8 +93,6 @@ Binární režim vám umožní uložit libovolnou sekvenci bajtů – užitečn�
 
 ## Krok 4: Inicializace generátoru čárových kódů a nastavení PDF417 do binárního režimu
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -106,8 +100,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak generovat čárové kódy PDF417 – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

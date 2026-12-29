@@ -50,10 +50,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย 
 url: /th/python-java/general/how-to-create-barcode-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ด c# ด้วย Aspose.BarCode
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด c#** อย่างรวดเร็ว คู่มือนี้จะพาคุณผ่านตัวอย่างที่สมบูรณ์และสามารถรันได้ ไม่ว่าคุณจะกำลังสร้างระบบฉลากจัดส่งหรือสแกนเนอร์สินค้าคงคลัง ขั้นตอนด้านล่างจะแสดงวิธีกำหนดค่า DataBar Stacked Omnidirectional barcode ปรับพารามิเตอร์ด้านภาพ และบันทึกผลลัพธ์เป็นไฟล์ PNG
@@ -205,17 +201,10 @@ namespace BarcodeDemo
 
 ---
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ weight: 16
 
 Let's produce.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка соотношения сторон databar stacked omnidirectional в .NET
 
 В мире штрихкодов точность и настройка являются ключевыми для достижения желаемых результатов. В этом руководстве вы узнаете, как **настроить соотношение сторон databar stacked omnidirectional** с помощью Aspose.BarCode для .NET. Мы разобьём процесс на небольшие шаги, объясним, почему каждую настройку важно учитывать, и покажем, как именно генерировать готовые изображения. Итак, начнём!
@@ -145,10 +141,3 @@ gen.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 **Последнее обновление:** 2026-02-25  
 **Тестировано с:** Aspose.BarCode 24.12 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

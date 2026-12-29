@@ -32,10 +32,6 @@ title: 在 .NET 中创建 PDF417 条码 – 完整编程指南
 url: /zh/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中创建 PDF417 条形码 – 完整编程指南
 
 是否曾经需要在 .NET 应用程序中 **创建 PDF417 条形码**，却不知从何入手？你并不是唯一的——开发者经常会问 *如何生成条形码*，既要符合特定布局，又不能让文件体积膨胀。  
@@ -195,8 +191,3 @@ Console.WriteLine($"Barcode saved to: {path}");
 - [如何使用 Aspose.BarCode 创建紧凑的 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /sv/java/image-manipulation/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till kantlinje till streckkodsbilder i Java
 
 ## Introduktion
@@ -88,10 +84,3 @@ A: Även om Aspose.BarCode kan generera roterade statiska bilder, behöver du yt
 **Senast uppdaterad:** 2026-04-12  
 **Testad med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

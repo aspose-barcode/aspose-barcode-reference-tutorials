@@ -33,10 +33,6 @@ title: Как установить штрих‑код в C# – полное �
 url: /ru/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить штрих‑код в C# – полное руководство по Aspose.BarCode
 
 Если вам нужно **how to set barcode** в приложении .NET, это руководство покажет точные шаги с использованием Aspose.BarCode. Вы увидите, как изменить макросимволы, настроить визуальные параметры и **create barcode image C#** файлы, которые можно сразу сохранить на диск.
@@ -153,8 +149,3 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 - [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Как создать расширенный код текста dotcode с Aspose.BarCode для .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Как установить границу для настройки штрих‑кода ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

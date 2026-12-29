@@ -34,10 +34,6 @@ title: Comment définir un code‑barres en C# – guide complet Aspose.BarCode
 url: /fr/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir un code-barres en C# – guide complet Aspose.BarCode
 
 Si vous avez besoin de **how to set barcode** dans une application .NET, ce tutoriel vous montre les étapes exactes en utilisant Aspose.BarCode. Vous verrez comment modifier les caractères macro, ajuster les paramètres visuels, et **create barcode image C#** des fichiers qui peuvent être enregistrés directement sur le disque.
@@ -156,8 +152,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer une zone silencieuse de code-barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Comment créer un texte de code étendu dotcode avec Aspose.BarCode pour .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

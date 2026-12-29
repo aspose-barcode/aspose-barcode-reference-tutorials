@@ -34,10 +34,6 @@ title: Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn đ�
 url: /vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **tạo hình ảnh mã vạch PDF417** trong một ứng dụng .NET, bạn đã đến đúng nơi. Cho dù bạn đang in thẻ vé lên máy bay, mã hoá dữ liệu tồn kho, hoặc xây dựng hệ thống vé di động, PDF417 cung cấp các mã vạch hai chiều có dung lượng cao. Hướng dẫn này sẽ chỉ cho bạn cách tạo hình ảnh bằng Aspose.BarCode và cách đặt số cột để mã vạch giữ được độ gọn nhất có thể.
@@ -233,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Tạo mã vạch Pdf417 với Aspose – Hướng dẫn đầy đủ](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [Cách tạo hình ảnh mã vạch Pdf417 trong C với Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Tạo mã vạch Pdf417 trong C – Hướng dẫn từng bước](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

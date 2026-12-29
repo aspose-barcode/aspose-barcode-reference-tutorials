@@ -34,10 +34,6 @@ title: Как создать микробаркод PDF417 в C# и сгенер
 url: /ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать микросхему PDF417 в C# и сгенерировать изображение штрих‑кода
 
 Если вам нужно **создать микросхему PDF417** в .NET‑приложении, это руководство покажет, как это сделать, и как **создать изображение штрих‑кода C#** файлы, которые можно использовать в отчетах, этикетках или мобильных приложениях. Вы увидите полностью готовый к запуску пример, поймёте, почему каждый параметр важен, и научитесь адаптировать код под разные требования.
@@ -221,8 +217,3 @@ foreach (var product in productList)
 - [Как создать микросхему PDF417 и конвертировать её в PNG в C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [Создать PNG штрих‑кода в C# – полный гид по GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [Как создать микросхему PDF417 в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

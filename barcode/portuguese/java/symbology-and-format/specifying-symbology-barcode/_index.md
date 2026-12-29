@@ -39,10 +39,6 @@ url: /pt/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificando a Simbologia para Código de Barras em Java
 
 ## Introdução
@@ -157,15 +153,8 @@ A: Visite o [fórum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) para 
 **Testado com:** Aspose.BarCode Java 24.12 (mais recente)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Gerar Código de Barras em Java: Criar uma Imagem de Código de Barras Exata](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Gerar Código de Barras Java - Definir Texto do Código usando Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text/)
 - [Gerar Código de Barras Java – Definir Resolução da Imagem com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

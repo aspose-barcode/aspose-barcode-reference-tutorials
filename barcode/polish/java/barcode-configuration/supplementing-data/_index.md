@@ -69,10 +69,6 @@ url: /pl/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać suplement przy generowaniu kodu kreskowego w Javie
 
 ## Wprowadzenie
@@ -221,11 +217,3 @@ Licencję można zakupić na **[stronie zakupu Aspose](https://purchase.aspose.c
 - [Jak generować kod kreskowy w Javie – Kompletny przewodnik konfiguracji](/barcode/java/barcode-configuration/)
 - [Zastosowanie weryfikacji sumy kontrolnej w Javie – przewodnik Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [Jak dodać podpis do kodu kreskowego w Javie przy użyciu Aspose.Barcode Java](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

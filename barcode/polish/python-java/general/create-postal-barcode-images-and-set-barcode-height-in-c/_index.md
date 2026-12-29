@@ -34,10 +34,6 @@ title: Tworzenie obrazów kodów kreskowych pocztowych i ustawianie wysokości k
 url: /pl/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazów kodów kreskowych pocztowych i ustawianie wysokości kodu kreskowego w C#
 
 Jeśli potrzebujesz **tworzyć obrazy kodów kreskowych pocztowych** dla aplikacji pocztowych, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz **przykład generatora kodów kreskowych w C#**, który generuje zarówno kody Planet, jak i RM4SCC oraz dowiesz się, jak **zmienić wysokość kodu kreskowego** bez opuszczania kodu.
@@ -266,8 +262,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net generator kodów kreskowych – zmiana wysokości kodu kreskowego](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [Utwórz kod kreskowy o niestandardowej wysokości – Kody kreskowe jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

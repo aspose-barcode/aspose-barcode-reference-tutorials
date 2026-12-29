@@ -67,10 +67,6 @@ title: Cách lưu mã vạch và tạo PDF417 với Aspose trong C#
 url: /vi/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu mã vạch và tạo PDF417 với Aspose trong C#
 
 Cách lưu mã vạch bằng Aspose.BarCode trong C# là một yêu cầu phổ biến khi bạn cần nhúng dữ liệu vào một tệp hình ảnh. Hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình tạo mã vạch PDF417 với macro‑metadata và lưu kết quả dưới dạng ảnh PNG. Khi kết thúc, bạn sẽ biết **cách tạo PDF417**, **cách thiết lập PDF417**, và quan trọng nhất, **cách lưu mã vạch** một cách lập trình.
@@ -190,8 +186,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How to generate barcode in C# with Aspose.BarCode and add metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

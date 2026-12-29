@@ -53,10 +53,6 @@ title: Gerador de código de barras C# – Guia de dimensões personalizadas de 
 url: /pt/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerador de código de barras c# – Guia de dimensões personalizadas de código de barras
 
 Já se perguntou como fazer um **barcode generator c#** produzir exatamente o tamanho que você precisa? Você não está sozinho. Seja imprimindo etiquetas de produtos na linha de produção ou gerando tags no estilo QR para um sistema de inventário, obter as dimensões corretas é crucial.
@@ -252,8 +248,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar Altura Personalizada de Código de Barras – Códigos de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Ajuste de Altura de Código de Barras Databar Unidimensional](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [tutorial de barcode generator c# – Personalizar Proporções de Código 16K com Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

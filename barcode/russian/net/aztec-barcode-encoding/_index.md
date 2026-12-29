@@ -63,10 +63,6 @@ url: /ru/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Кодирование штрихкода Aztec
 
 ## Быстрые ответы
@@ -164,15 +160,8 @@ Explore Aztec Symbol Mode in Aspose.BarCode for .NET and learn how to generate v
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как сгенерировать штрихкод Aztec с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Кодирование байтов Aztec с помощью генератора штрихкодов .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Как создать штрихкод Aztec с коррекцией ошибок в .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

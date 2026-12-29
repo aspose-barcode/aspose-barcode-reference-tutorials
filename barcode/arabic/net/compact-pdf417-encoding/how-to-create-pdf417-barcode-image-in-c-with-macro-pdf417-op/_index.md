@@ -64,10 +64,6 @@ title: كيفية إنشاء صورة باركود PDF417 في C# باستخدا
 url: /ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود PDF417** في C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام **BarcodeGenerator class**. سواءً كنت تبني نظام تتبع مستندات أو تقوم بترميز ملفات كبيرة، تغطي التعليمات خطوة بخطوة أدناه كل شيء من إعداد خيارات Macro PDF417 إلى حفظ ملف PNG النهائي.
@@ -252,8 +248,3 @@ namespace Pdf417BarcodeDemo
 - [إنشاء باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [إنشاء بيانات تعريف باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [إنشاء باركود مع نص – دليل كامل لMacro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /zh/net/dotcode-barcode-configuration/dotcode-reader-initialization/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 生成 DotCode
 
 ## 简介
@@ -183,10 +179,3 @@ A5：是的，您可以在 [Aspose.BarCode free trial page](https://releases.asp
 - [如何生成 DotCode 条码 – 配置指南](/barcode/net/dotcode-barcode-configuration/)
 - [使用 Aspose.BarCode 创建 DotCode 条码 .NET（自动模式）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条码](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

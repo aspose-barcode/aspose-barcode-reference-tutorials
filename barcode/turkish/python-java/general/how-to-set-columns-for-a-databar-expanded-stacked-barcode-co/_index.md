@@ -38,10 +38,6 @@ title: Databar Expanded Stacked barkod için sütunları nasıl ayarlarsınız �
 url: /tr/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar Expanded Stacked barkod için sütunları nasıl ayarlarsınız – tam C# rehberi
 
 Databar Expanded Stacked barkod için **sütunları nasıl ayarlayacağınızı** öğrenmek istiyorsanız, bu öğretici tam adımları gösterir. Perakende etiketleme sistemi ya da lojistik uygulaması geliştiriyor olun, sütun ve satır kontrolü barkod boyutunu ve tarama güvenilirliğini ince ayar yapmanızı sağlar. Ayrıca **barkod nasıl oluşturulur** ve **barkod kaydet dosyası** konularını da göreceksiniz.
@@ -212,14 +208,8 @@ Farklı sütun/satır kombinasyonları, görüntü formatları ve barkod içerik
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Aspose.Barcode Python ile Code128 Barkod Oluşturma – Tam Kılavuz
 url: /tr/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode Python ile Code128 Barkod Oluşturma – Tam Kılavuz
 
 Python projesinde **Code128 barkod** oluşturmanız gerektiğinde ancak ASCII dışı karakterleri nasıl gömeceğinizi bilemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, tek bir barkod içinde sayısal verileri Unicode metniyle—özellikle Rusça veya Çince—karıştırmaya çalıştığında bir duvara çarpar. İyi haber? Aspose.Barcode for Python bunu zahmetsiz hâle getirir ve *barcode with ECI*'nin doğru kullanımıyla her şeyi dünya çapındaki tarayıcılar için okunabilir tutabilirsiniz.
@@ -290,8 +286,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java'da Aspose.BarCode ile code128 barkod görüntüleri nasıl oluşturulur](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: Boyut birimiyle CODE_128 barkod oluşturma](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

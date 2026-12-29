@@ -35,10 +35,6 @@ title: Vytvořit prázdný planetární čárový kód, generovat poštovní č�
 url: /cs/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit prázdný planet barcode, generovat poštovní barcode v C#
 
 Pokud potřebujete **vytvořit prázdný planet barcode** pro poštovní systém, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.BarCode pro .NET. Také se naučíte **jak generovat poštovní barcode** obrázky, jako jsou Planet a RM4SCC, přizpůsobit šířku čáry a ovládat možnost vyplněných čar.
@@ -138,8 +134,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit planet barcode PNG v C# – krok za krokem průvodce](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generování poštovního čárového kódu v C# – kompletní průvodce s Planet barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Jak generovat poštovní čárový kód v C# s Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

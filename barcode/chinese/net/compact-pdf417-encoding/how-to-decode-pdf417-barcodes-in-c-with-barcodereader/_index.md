@@ -57,10 +57,6 @@ title: 如何使用 BarCodeReader 在 C# 中解码 PDF417 条形码
 url: /zh/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 BarCodeReader 解码 PDF417 条码
 
 如果您需要在 .NET 应用程序中 **解码 PDF417** 条码，本指南将带您完整了解整个过程。您还将发现 **如何读取 PDF417** 数据，例如 MacroPdf417 文件和段标识符，只需几行 C# 代码。
@@ -221,8 +217,3 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 - [如何在 C# 中读取 PDF417 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [如何在 C# 中读取 PDF417 – 完整条码读取器示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

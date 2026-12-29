@@ -61,10 +61,6 @@ title: C#에서 바코드 이미지를 만들고 종횡비를 조정하는 방�
 url: /ko/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 이미지 생성 및 종횡비 조정 방법
 
 프로그래밍으로 **바코드 이미지 생성**이 필요하다면, 이 가이드는 완전한 실행 가능한 솔루션을 제공합니다. DataBar stacked omni‑directional 바코드의 **종횡비 조정 방법**을 정확히 보여주며, 이는 소매 및 물류 애플리케이션에서 자주 요구됩니다.
@@ -199,17 +195,10 @@ foreach (var gtin in gtins)
 
 샘플을 자유롭게 수정하고 결과를 공유하거나 댓글로 추가 질문을 남겨 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

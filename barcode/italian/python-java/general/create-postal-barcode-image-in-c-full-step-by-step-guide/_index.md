@@ -58,10 +58,6 @@ title: Crea immagine di codice a barre postale in C# – Guida completa passo pa
 url: /it/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea immagine di codice a barre postale in C# – Guida completa passo‑passo
 
 Hai mai avuto bisogno di **creare un'immagine di codice a barre postale** in C# ma non eri sicuro di quali proprietà modificare? Non sei solo. Che tu stia costruendo un sistema di etichette di spedizione o semplicemente sperimentando con le simbologie postali, padroneggiare le chiamate API corrette rende il tutto un gioco da ragazzi.
@@ -240,8 +236,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare un codice a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
 - [Come generare un codice a barre – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

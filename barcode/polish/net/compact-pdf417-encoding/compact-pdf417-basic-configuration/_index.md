@@ -57,10 +57,6 @@ url: /pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod kreskowy – Compact PDF417 z Aspise.BarCode dla .NET
 
 ## Wprowadzenie
@@ -187,15 +183,8 @@ Teraz nauczyłeś się **jak tworzyć obrazy kodów kreskowych** przy użyciu As
 **Testowane z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Kompleksowe samouczki i przykłady Aspose.BarCode dla .NET](/barcode/net/)
 - [Kodowanie tekstu Aztec Code przy użyciu Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

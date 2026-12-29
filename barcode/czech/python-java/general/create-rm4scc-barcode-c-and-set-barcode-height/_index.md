@@ -32,10 +32,6 @@ title: Vytvořit RM4SCC čárový kód v C# a nastavit výšku čárového kódu
 url: /cs/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte RM4SCC čárový kód C# a nastavte výšku čárového kódu
 
 Rychle vytvořte RM4SCC čárový kód C# pomocí knihovny Aspose.BarCode. Tento tutoriál ukazuje **jak nastavit výšku čárového kódu** a přizpůsobit další vizuální vlastnosti, aby čárový kód přesně zapadl do vašeho rozvržení.
@@ -144,8 +140,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Zkopírujte následující kód do `Program.cs`. Sestavte a spusťte projekt; ve složce `GeneratedBarcodes` se objeví tři PNG soubory.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -153,8 +147,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit code128 čárový kód v Java a nastavit výšku pruhu](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak vytvořit Aztec čárový kód s Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

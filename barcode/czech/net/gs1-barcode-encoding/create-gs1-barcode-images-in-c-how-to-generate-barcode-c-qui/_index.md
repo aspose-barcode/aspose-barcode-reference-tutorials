@@ -34,10 +34,6 @@ title: Vytvořte GS1 obrázky čárových kódů v C# – Jak rychle generovat �
 url: /cs/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte obrázky GS1 čárových kódů v C# – Jak generovat čárový kód v C#
 
 Už jste někdy potřebovali **vytvořit obrázky gs1 čárových kódů** pro balící štítek, ale nevedeli jste, kde začít? Nejste v tom sami. V tomto tutoriálu uvidíte přesně **jak generovat čárový kód v c#** kód, který během několika minut vytvoří obrázky GS1‑MicroPDF417.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

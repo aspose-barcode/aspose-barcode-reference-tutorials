@@ -63,10 +63,6 @@ title: Создание PNG‑штрихкода в C# – полное рук�
 url: /ru/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG штрих‑кода в C# – полное руководство по GS1 Micro PDF417
 
 Если вам нужно **создать PNG штрих‑кода** в приложении .NET, это руководство покажет, как это сделать. Вы научитесь генерировать штрих‑код PDF417 в C# и увидите шаблоны **использования генератора штрих‑кодов**, применимые в продакшене.
@@ -237,8 +233,3 @@ using (var ms = new MemoryStream())
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

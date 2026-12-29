@@ -50,10 +50,6 @@ title: Создание изображения штрихкода в C# с по�
 url: /ru/python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения штрих‑кода в C# с помощью Aspose.BarCode
 
 Если вам нужно **генерировать изображение штрих‑кода** программно, это руководство покажет вам, как это сделать. Независимо от того, создаёте ли вы систему учёта розничных товаров или портал отслеживания логистики, вы увидите полный рабочий процесс создания штрих‑кода Databar Omnidirectional, настройки его размеров и сохранения результата в файл PNG.
@@ -220,8 +216,3 @@ Happy coding, and may your barcodes scan flawlessly!
 - [Создание изображения штрих‑кода – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как сгенерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

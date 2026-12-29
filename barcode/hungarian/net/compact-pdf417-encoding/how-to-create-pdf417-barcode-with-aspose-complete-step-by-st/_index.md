@@ -47,10 +47,6 @@ title: Hogyan hozhatunk létre PDF417 vonalkódot az Aspose segítségével – 
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF417 vonalkódot az Aspose segítségével – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF417** vonalkódot az Aspose segítségével anélkül, hogy szétszórt dokumentációk között keresgélnél? Nem vagy egyedül. Sok fejlesztő akad el, amikor gazdag metaadatot kell beágyazni egy Macro PDF417 szimbólumba, és próbálkozás‑hibálás kódot ír, ami sosem működik megfelelően.
@@ -258,8 +254,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Vonalkód PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Пример генератора штрих‑кодов – созда�
 url: /ru/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример генератора штрих‑кодов – создание штрих‑кодов Planet и RM4SCC с пользовательской высотой
 
 Если вы ищете **пример генератора штрих‑кодов**, это руководство предоставляет полное, готовое к запуску решение. Вы увидите **как создать изображения штрих‑кода planet**, узнаете **как задать высоту штрих‑кода** и поймёте небольшие различия между автоматическим и ручным масштабированием.
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

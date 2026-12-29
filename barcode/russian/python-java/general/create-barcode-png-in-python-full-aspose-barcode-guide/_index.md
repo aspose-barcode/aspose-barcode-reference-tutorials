@@ -51,10 +51,6 @@ title: Создание PNG‑штрихкода в Python – Полное р�
 url: /ru/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание barcode png в Python – Полное руководство Aspose.Barcode
 
 Когда‑то задавались вопросом, как **создать barcode png** без борьбы с низкоуровневыми библиотеками изображений? Вы не одиноки. Многие разработчики ищут быстрый и надёжный способ превратить сырые данные в чистый PNG‑штрихкод, и Aspose.Barcode делает это проще простого.
@@ -231,8 +227,3 @@ for idx, data in enumerate(data_list, start=1):
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

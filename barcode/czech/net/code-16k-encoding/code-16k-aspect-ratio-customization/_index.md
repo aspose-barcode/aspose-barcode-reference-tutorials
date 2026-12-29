@@ -60,10 +60,6 @@ url: /cs/net/code-16k-encoding/code-16k-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení poměrů stran čárového kódu Code 16K pomocí Aspose.BarCode pro .NET
 
 Vytváření čárových kódů programově může působit zastrašujícím dojmem, ale se správným **barcode generator tutorial c#** budete během několika minut v provozu. V tomto průvodci se naučíte, jak **create custom barcode .net** řešení, která generují čárové kódy Code 16K s libovolným poměrem stran, který potřebujete. Ať už budujete desktopový inventární systém nebo webové řešení pro označování, níže uvedené kroky vám poskytnou plnou kontrolu nad poměrem šířky k výšce, což zajišťuje spolehlivé skenování a profesionální vzhled.
@@ -191,9 +187,3 @@ V tomto průvodci jsme představili praktický **barcode generator tutorial c#**
 - [Jak přizpůsobit čárový kód – kódování Code 16K pomocí .NET](/barcode/net/code-16k-encoding/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

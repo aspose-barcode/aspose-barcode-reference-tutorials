@@ -60,10 +60,6 @@ url: /de/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode
 
 Das Erzeugen einer **barcode PNG** mit einem benutzerdefinierten DataMatrix‑Seitenverhältnis ist ein häufiges Bedürfnis, wenn Sie **barcode PNG**‑Dateien benötigen, die in bestimmte Layout‑Beschränkungen passen. In diesem Tutorial führen wir Sie durch die genauen Schritte, um **barcode PNG**‑Dateien mit Aspose.BarCode für .NET zu **erstellen**, erklären, warum Sie das Seitenverhältnis anpassen möchten, und zeigen Ihnen, wie Sie die Ausgabe für Ihre Anwendung feinabstimmen.
@@ -177,15 +173,8 @@ Für weiterführende Informationen sehen Sie sich die offizielle [Dokumentation]
 **Getestet mit:** Aspose.BarCode 24.12 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [DataMatrix‑Barcode generieren – Pro‑Leitfaden mit Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
 - [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix‑Kodierung in ASCII mit Aspose.BarCode für .NET meistern](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

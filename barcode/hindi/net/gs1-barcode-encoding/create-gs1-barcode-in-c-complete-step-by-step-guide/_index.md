@@ -51,10 +51,6 @@ title: C# में GS1 बारकोड बनाएं – पूर्ण �
 url: /hi/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में GS1 बारकोड बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि C# का उपयोग करके **create GS1 barcode** कैसे बनाएं बिना सिर दर्द के? आप अकेले नहीं हैं। चाहे आप वेयरहाउस स्कैनिंग सिस्टम बना रहे हों या मोबाइल ऐप में प्रोडक्ट डेटा एम्बेड करने की जरूरत हो, GS1 बारकोड बनाना किसी भी .NET डेवलपर के लिए एक ठोस कौशल है।
@@ -252,8 +248,3 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 - [बारकोड इमेज c# बनाएं – Codablock F पंक्तियों और कॉलम्स को कॉन्फ़िगर करें](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

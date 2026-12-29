@@ -36,10 +36,6 @@ title: Πώς να αποθηκεύσετε PNG από ένα παράδειγμ
 url: /el/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PNG από ένα παράδειγμα δημιουργού barcode σε Python
 
 Αν χρειάζεστε **how to save PNG** από ένα παράδειγμα δημιουργού barcode, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να δημιουργείτε ένα stacked Omni‑directional DataBar, να προσαρμόζετε το aspect ratio του και να εξάγετε την εικόνα barcode ως αρχείο PNG.
@@ -194,8 +190,3 @@ else:
 - [Πώς να αποθηκεύσετε εικόνες barcode με Barcode Generator C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Πώς να δημιουργήσετε barcode PNG με προσαρμοσμένο aspect ratio σε C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Πώς να δημιουργήσετε σύνολο barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

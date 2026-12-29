@@ -46,10 +46,6 @@ title: Cara membuat kode batang pos di C# dengan ukuran khusus dan output PNG
 url: /id/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat postal barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **membuat postal barcode** untuk sistem pengiriman surat, tutorial ini menunjukkan proses lengkapnya di C#. Anda akan melihat cara menggunakan perpustakaan barcode generator C#, menyesuaikan ukuran modul untuk **custom size barcode**, dan mengekspor hasilnya sebagai file **barcode image PNG**.
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat gambar postal barcode di C# menggunakan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Buat Postal Barcode di C# – Contoh Generator Lengkap](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: C#で全方向バーコードを作成する – ステップバイステ
 url: /ja/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で全方向バーコードを作成 – ステップバイステップガイド
 
 GS1 DataBar Omni‑Directional シンボロジーに準拠した C# のバーコードを生成する方法を考えたことがありますか？ あなただけではありません。このチュートリアルでは、**全方向バーコード** をゼロから作成し、X‑ディメンションを調整し、バーの高さを操作します—すべて Aspose.BarCode ライブラリを使用します。
@@ -221,8 +217,3 @@ namespace OmniDirectionalDemo
 - [バーコード生成方法 – Code 39 設定（Aspose.BarCode）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーン作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

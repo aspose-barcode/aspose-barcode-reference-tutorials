@@ -36,10 +36,6 @@ title: Comment générer un code‑barres en C# – créer une image de code‑b
 url: /fr/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres en C# – créer une image de code‑barres c# avec DataBar Expanded
 
 Générer un code‑barres en C# est une exigence fréquente lorsque vous devez intégrer des données lisibles par machine dans vos applications. Ce guide vous montre comment créer une image de code‑barres c# en utilisant la bibliothèque Aspose.BarCode, désactiver le composant composite 2‑D, et enregistrer le résultat au format PNG.
@@ -229,17 +225,10 @@ Vous savez maintenant comment générer un code‑barres en C# et créer une ima
 
 *Prochaines étapes* : essayez de générer des QR codes, expérimentez différentes résolutions d’image, ou intégrez les PNG générés dans un PDF avec Aspose.PDF. Ces extensions s’appuient sur la même API `BarcodeGenerator` et maintiennent la cohérence de votre flux de travail.
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

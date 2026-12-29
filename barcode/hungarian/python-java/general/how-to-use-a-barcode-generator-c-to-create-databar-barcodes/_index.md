@@ -34,10 +34,6 @@ title: Hogyan használjunk C#-os vonalkódgenerátort DataBar vonalkódok létre
 url: /hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk C# vonalkódgenerátort DataBar vonalkódok létrehozásához
 
 Ha **barcode generator C#**‑re van szüksége magas minőségű vonalkódok létrehozásához, ez az útmutató megmutatja, hogyan **generate barcode PNG** fájlokat készíthet, és **create DataBar barcodes**‑t egyedi sorokkal és oszlopokkal. Akár kiskereskedelmi készletkezelő rendszert, akár jegykezelő platformot épít, az alábbi lépések lehetővé teszik egy DataBar Expanded Stacked vonalkód előállítását egyetlen, önálló példában.
@@ -198,8 +194,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [C# vonalkód generálása – DataBar vonalkód létrehozása](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator példa – DataBar kép építése C#‑ban](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator példa C#‑ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

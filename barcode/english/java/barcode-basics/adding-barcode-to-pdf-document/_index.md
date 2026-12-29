@@ -54,10 +54,6 @@ url: /java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode java – add barcode to PDF using Aspose
 
 ## Introduction
@@ -188,17 +184,8 @@ You now know **how to generate barcode Java** and embed it into PDF documents us
 **Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [Add Barcode to PDF – Barcode Basics](/barcode/java/barcode-basics/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [Generate Barcode Java: Save to Streams with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Come generare un codice a barre postale in C# con dimensioni personalizza
 url: /it/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un codice a barre postale in C# con dimensioni personalizzate
 
 Se hai bisogno di generare un codice a barre postale in C#, questa guida ti mostra l'intero flusso di lavoro. Vedrai come controllare l'altezza delle barre, regolare la dimensione X del codice a barre e selezionare il formato immagine del codice a barre appropriato.
@@ -233,8 +229,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generare immagine di codice a barre – Code 93 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

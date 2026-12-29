@@ -53,10 +53,6 @@ title: Создание почтового штрихкода в C# – пол
 url: /ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание почтового штрихкода в C# – Полное руководство с Planet Barcode
 
 Когда‑нибудь вам нужно было **создать почтовый штрихкод** в проекте .NET, но вы не знали, какой API выбрать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при создании почтовых решений, особенно когда почтовая служба требует конкретную символьную схему **Planet**.  
@@ -248,8 +244,3 @@ namespace PostalBarcodeDemo
 - [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية تطبيق الترخيص في Aspose.BarCode لـ Python.NET
 url: /ar/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق الترخيص في Aspose.BarCode لـ Python.NET
 
 هل تساءلت يومًا **كيفية تطبيق الترخيص** على مكتبة Aspose.BarCode عندما تكتب كود Python.NET؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة في المرة الأولى التي يحاولون فيها فتح مجموعة الميزات الكاملة. الخبر السار؟ الأمر بسيط إلى حد ما بمجرد معرفتك للخطوات الدقيقة.
@@ -250,8 +246,3 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 - [كيفية قراءة رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [كيفية توليد رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [كيفية إنشاء رمز Aztec مع تصحيح الأخطاء في .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

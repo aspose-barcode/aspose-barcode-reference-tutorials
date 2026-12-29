@@ -36,10 +36,6 @@ title: Jak ustawić wymiary kodów kreskowych Mailmark w C#
 url: /pl/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić wymiary kodów kreskowych Mailmark w C#
 
 Jeśli potrzebujesz **ustawić wymiary** kodu kreskowego Mailmark w C#, ten przewodnik pokazuje dokładne kroki. Zobaczysz, jak skonfigurować wymiar X‑i wysokość pasków, a następnie zapisać kod jako obraz PNG bez dodatkowych narzędzi.
@@ -179,8 +175,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak ustawić obramowanie dla kodu ITF-14 – dostosowanie](/barcode/english/net/itf-14-barcode-customization/)
 - [Jak skonfigurować kody Patch Code przy użyciu Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode for .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /sv/java/barcode-configuration/setting-start-stop-symbols/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Barcode Java – Skapa streckkodbild med start-/stopp‑symboler
 
 ## Introduktion
@@ -201,11 +197,3 @@ Du har nu lärt dig hur du **create barcode image java** och exakt **set start/s
 - [Validera kontrollsumma och skapa Codabar‑streckkod i Java med Aspose.BarCode](/barcode/java/checksum-and-validation/)
 - [Skapa streckkod med Aspose – ange X‑ och Y‑dimensioner i Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Hur man genererar streckkod java: Skapa en exakt streckkodsbild](/barcode/java/barcode-basics/creating-image-exact-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

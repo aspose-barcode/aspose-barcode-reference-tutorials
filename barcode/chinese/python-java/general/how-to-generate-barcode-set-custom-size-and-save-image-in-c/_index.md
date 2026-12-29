@@ -32,10 +32,6 @@ title: 如何在 C# 中生成自定义尺寸的条形码并保存图像
 url: /zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中生成自定义尺寸的条形码并保存图像
 
 如果您需要在 .NET 应用程序中**生成条形码**，本教程为您提供完整的解决方案。您将看到如何使用几行 C# 代码调整**自定义条码尺寸**并**保存条形码图像**文件。
@@ -197,8 +193,3 @@ Saved DatabarAspectRatio15.jpg
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose 生成 PDF417 条码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

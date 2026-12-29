@@ -62,10 +62,6 @@ title: บันทึกรูป QR ด้วยโหมดกำหนดเ
 url: /th/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพ QR ด้วยโหมดกำหนดเองและข้อความขยายใน C#
 
 หากคุณต้องการ **บันทึกภาพ QR** พร้อมควบคุมโหมดการเข้ารหัส คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธีตั้งค่าโหมด QR ปรับแต่งลักษณะของบาร์โค้ด และสร้าง QR โค้ดขยายที่ผสมหลายชุดอักขระรวมถึงข้อความ UTF‑8
@@ -237,8 +233,3 @@ Feel free to experiment with different ECIs, module sizes, and colors to match y
 - [วิธีบันทึกบาร์โค้ดเป็นภาพ – คู่มือ C# ฉบับสมบูรณ์](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [สร้างภาพบาร์โค้ดและบันทึกเป็น PNG ใน C# ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

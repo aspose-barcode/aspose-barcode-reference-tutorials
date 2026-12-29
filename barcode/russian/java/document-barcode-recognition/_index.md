@@ -16,10 +16,6 @@ url: /ru/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать штрихкоды в документах с Aspose.BarCode – мастерство распознавания Java
 
 ## Быстрые ответы
@@ -86,10 +82,3 @@ A: Убедитесь, что симвология штрихкода подде
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

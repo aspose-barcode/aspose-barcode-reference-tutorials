@@ -64,10 +64,6 @@ title: Barcode mit Sonderzeichen – Vollständige Anleitung zur Erstellung von 
 url: /de/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode mit Sonderzeichen – Vollständige Anleitung zur Erzeugung von PDF417 mit Aspose
 
 Schon einmal überlegt, wie man einen **Barcode mit Sonderzeichen** erstellt, der Akzente, Symbole oder sogar Copyright‑Zeichen enthält? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn ihre Daten Zeichen wie „Å“, „é“ oder „©“ enthalten, und Standardbeispiele zeigen selten, wie man damit umgeht. In diesem Tutorial gehen wir ein konkretes Beispiel durch, das nicht nur dieses Problem löst, sondern auch **wie man PDF417**‑Barcodes mit der Aspose.BarCode‑Bibliothek erzeugt, demonstriert.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Erkennung von PDF417‑Barcode mit chinesischen Zeichen in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Erkennung von PDF417‑Barcode mit türkischen Zeichen in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

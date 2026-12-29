@@ -51,10 +51,6 @@ title: Hogyan készítsünk vonalkódot szövegből C#-ban az Aspose.BarCode seg
 url: /hu/net/compact-pdf417-encoding/how-to-create-barcode-from-text-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkódot szövegből C#-ban az Aspose.BarCode használatával
 
 Ha **szövegből kell vonalkódot létrehozni** egy .NET alkalmazásban, ez az útmutató végigvezeti a teljes folyamaton. Egy kész‑a‑futtatni példát fogsz látni, amely **PDF417 vonalkódot generál**, és megválaszolja, **hogyan generáljunk PDF417 vonalkódot** kompakt elrendezésben.
@@ -194,8 +190,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban – kompakt példa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
 - [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.BarCode を使用して C# でバーコード画像を生成する
 url: /ja/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.BarCode を使用してバーコード画像を生成する方法
 
 文字列から **バーコード画像を生成する方法** が必要な .NET アプリケーション向けに、このガイドは完全で実行可能なソリューションを提供します。標準の Planet と RM4SCC バーコードの生成方法、可読性のためのバー幅の調整、そして **空のバーコードを作成する** バリアントの作成方法を紹介します。コードは最新の Aspose.BarCode for .NET (v.24.10) で動作し、.NET 6 以降で実行できます。
@@ -291,8 +287,3 @@ namespace BarcodeDemo
 - [Aspose.BarCode を使用して C# で郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [カスタム寸法で C# の郵便バーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

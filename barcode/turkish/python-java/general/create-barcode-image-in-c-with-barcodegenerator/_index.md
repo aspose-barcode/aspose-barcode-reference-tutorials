@@ -52,10 +52,6 @@ title: BarCodeGenerator ile C#'ta barkod resmi oluştur
 url: /tr/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile BarCodeGenerator kullanarak barkod resmi oluşturma
 
 Bir .NET uygulamasında **barkod resmi oluşturmanız** gerekiyorsa, bu kılavuz `BarCodeGenerator` sınıfını kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Perakende POS sistemi ya da envanter takibi aracı oluşturuyor olun, DataBar sembolleri oluşturmayı, barkod resmi boyutunu kontrol etmeyi ve tek bir çalıştırmada birden fazla barkod üretmeyi öğreneceksiniz.
@@ -218,8 +214,6 @@ Eğer yükseklik ayarladığınız değeri yansıtmıyorsa, kontrol edin:
 
 Aşağıda, başlatmadan doğrulamaya kadar tüm adımları içeren tam program bulunmaktadır. Kodu yeni bir konsol projesine kopyalayın ve çalıştırın.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -227,8 +221,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Barkod resmi oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode barkod resmi oluştur – satırlar ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

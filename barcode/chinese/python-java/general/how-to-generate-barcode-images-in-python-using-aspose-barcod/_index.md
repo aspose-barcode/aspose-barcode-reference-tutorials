@@ -52,10 +52,6 @@ title: 如何使用 Aspose.BarCode 在 Python 中生成条形码图像
 url: /zh/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 Python 中生成条形码图像
 
 使用 Aspose.BarCode 库在 Python 中生成条形码图像非常简单。本指南将一步步演示如何使用 Planet 符号生成条形码、自定义 X‑dimension，并生成空条样式的 PNG 文件。
@@ -227,8 +223,3 @@ if len(data) > 8:
 - [如何使用 Python 创建 Planet 条形码 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [如何使用 Aspose.BarCode 在 Python 中创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [使用 Aspose.Barcode 在 Python 中生成二维码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

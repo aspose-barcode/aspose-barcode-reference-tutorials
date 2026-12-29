@@ -70,10 +70,6 @@ title: Πώς να αποθηκεύσετε γραμμωτό κώδικα σε C
 url: /el/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε barcode σε C# – πλήρης οδηγός δημιουργού barcode
 
 Η αποθήκευση εικόνων barcode σε C# είναι μια συνηθισμένη απαίτηση όταν χρειάζεται να ενσωματώσετε ταχυδρομικά barcode σε τιμολόγια, ετικέτες αποστολής ή ετικέτες αποθεμάτων. Αυτός ο οδηγός σας καθοδηγεί μέσα από μια πρακτική **c# barcode generator** ροή εργασίας, από τη δημιουργία ενός Planet barcode μέχρι την εξαγωγή τόσο των αρχείων PNG με γεμιστές γραμμές όσο και των αρχείων PNG με κενές γραμμές.
@@ -257,8 +253,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [Πώς να αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Πώς να δημιουργήσετε Barcode – Ρύθμιση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hur man genererar streckkod med Aspose i C#
 url: /sv/net/one-dimensional-barcode-types/how-to-generate-barcode-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du streckkod med Aspose i C#
 
 Att generera streckkod i C# är enkelt när du använder Aspose.BarCode‑biblioteket. Denna handledning visar dig hur du **skapar streckkod med Aspose** steg för steg, med fokus på formatet MacroPdf417, vanliga utseendeinställningar och hur du sparar resultatet som en PNG‑bild.
@@ -274,8 +270,3 @@ Följande handledningar behandlar närliggande ämnen som bygger vidare på tekn
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [How generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

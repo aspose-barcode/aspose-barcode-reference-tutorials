@@ -36,10 +36,6 @@ title: Hoe gebruik je Aspose barcode-generatie om de barcodegrootte aan te passe
 url: /nl/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gebruik je Aspose barcode‑generatie om de barcode‑grootte aan te passen in C#
 
 Als je Aspose barcode‑generatie moet uitvoeren en de exacte grootte van de uitvoer wilt beheersen, laat deze gids je het volledige proces zien. Je ziet hoe je de module‑breedte instelt, de balkhoogte wijzigt en het resultaat opslaat als een PNG‑afbeelding — alles in een paar beknopte stappen.
@@ -172,8 +168,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

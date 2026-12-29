@@ -31,10 +31,6 @@ title: C#でコンパクトモードを使用してPDF417バーコードを作�
 url: /ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でコンパクトモードを使用してPDF417バーコードを作成する方法
 
 .NETアプリケーションで**PDF417バーコードを作成**する必要がある場合、このガイドで具体的な手順を示します。**コンパクトモードを有効に**し、列数を設定し、BarcodeGenerator C#ライブラリを使用して結果をPNG画像として保存する方法が分かります。
@@ -187,8 +183,3 @@ class Program
 - [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

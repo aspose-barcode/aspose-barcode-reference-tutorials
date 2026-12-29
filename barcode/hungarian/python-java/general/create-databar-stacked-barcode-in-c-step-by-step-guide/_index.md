@@ -37,10 +37,6 @@ title: Databar stacked vonalkód készítése C#-ban – lépésről lépésre �
 url: /hu/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar stacked vonalkód létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban **databar stacked vonalkód** képeket kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.BarCode könyvtár segítségével. Megtanulod beállítani az X dimenziót, módosítani a vonalkód képarányát, és elmenteni az eredményt PNG fájlokként – mindezt néhány tömör lépésben.
@@ -185,8 +181,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Egy-dimenziós Databar vonalkód magasság beállítása](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Vonalkód kép generálása – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

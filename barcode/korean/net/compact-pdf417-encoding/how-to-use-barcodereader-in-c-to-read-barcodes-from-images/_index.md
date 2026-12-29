@@ -44,10 +44,6 @@ title: C#에서 BarCodeReader를 사용하여 이미지에서 바코드 읽는 �
 url: /ko/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 BarCodeReader를 사용하여 이미지에서 바코드 읽는 방법
 
 빠른 바코드 스캔을 위해 **BarCodeReader 사용 방법**이 필요하다면, 이 가이드가 정확히 그 방법을 보여줍니다. 포스 시스템을 구축하든 문서 수집을 자동화하든, 몇 줄의 코드만으로 이미지 C# 프로젝트에서 바코드를 읽는 방법을 배울 수 있습니다.
@@ -245,8 +241,3 @@ class Program
 - [c# 바코드 리더 튜토리얼 – GroupDocs.Barcode를 사용하여 Macro PDF417 바코드를 단계별로 읽기](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Macro PDF417용 바코드 생성기 C# 사용 방법](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [이미지에서 바코드 읽기 C# – Macro PDF417 완전 가이드](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

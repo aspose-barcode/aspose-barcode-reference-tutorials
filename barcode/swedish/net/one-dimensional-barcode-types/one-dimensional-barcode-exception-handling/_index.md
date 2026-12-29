@@ -9,10 +9,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera 1d streckkod – Undantagshantering med Aspose.BarCode för .NET
 
 Streckkoder är de tysta arbetskraftarna inom detaljhandel, logistik och många andra branscher. När du **genererar 1d streckkod**‑bilder från en .NET‑applikation vill du att processen ska vara pålitlig, särskilt när användare levererar oväntade data. Denna handledning visar dig, steg för steg, hur du använder Aspose.BarCode för .NET för att generera 1d streckkodsbilder samtidigt som du hanterar fel på ett smidigt sätt – så att din app förblir robust i Visual Studio‑projekt.
@@ -135,10 +131,3 @@ Om du har frågor eller behöver assistans kan du besöka Aspose.BarCode för .N
 **Senast uppdaterad:** 2026-02-22  
 **Testad med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

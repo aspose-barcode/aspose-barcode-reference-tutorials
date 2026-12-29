@@ -52,10 +52,6 @@ title: Как создать изображение штрихкода в Python
 url: /ru/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода в Python с Aspose.BarCode
 
 Если вам нужно **создать изображение штрих‑кода Python** в проектах, этот учебник покажет, как генерировать штрих‑код с помощью Aspose.BarCode. Вы получите полностью готовый, исполняемый пример, который создаёт PNG‑файл Databar Omni‑directional.
@@ -223,8 +219,3 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

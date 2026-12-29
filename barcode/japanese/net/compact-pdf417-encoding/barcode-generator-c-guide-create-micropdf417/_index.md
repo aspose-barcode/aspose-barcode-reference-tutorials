@@ -32,10 +32,6 @@ title: バーコードジェネレータ C# ガイド：MicroPdf417 の作成
 url: /ja/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレータ C# ガイド: MicroPdf417 の作成
 
 .NET プロジェクト向けに **barcode generator C#** が必要な場合、このチュートリアルでは最初から MicroPdf417 バーコードを作成する手順を説明します。**バーコードの生成方法**、寸法の変更、列の設定、そして **バーコードサイズのカスタマイズ** を簡単に学べます。
@@ -200,8 +196,3 @@ namespace MicroPdf417Demo
 
 - [C# でバーコード画像を生成する方法 – MicroPdf417 ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [C# でカスタム寸法の PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

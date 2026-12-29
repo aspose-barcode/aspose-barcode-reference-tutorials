@@ -67,10 +67,6 @@ title: Cara menyimpan barcode dan menghasilkan PDF417 dengan Aspose di C#
 url: /id/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan barcode dan menghasilkan PDF417 dengan Aspose di C#
 
 Cara menyimpan barcode menggunakan Aspose.BarCode di C# adalah kebutuhan umum ketika Anda perlu menyematkan data dalam file gambar. Panduan ini membawa Anda melalui proses lengkap menghasilkan barcode PDF417 dengan macro‑metadata dan menyimpan hasilnya sebagai gambar PNG. Pada akhir tutorial Anda akan mengetahui **cara menghasilkan PDF417**, **cara mengatur opsi PDF417**, dan yang paling penting, **cara menyimpan file barcode** secara programatik.
@@ -190,8 +186,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Barcode PDF417 dengan Aspose – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Cara Menghasilkan Gambar Barcode PDF417 di C# dengan Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Cara menghasilkan barcode di C# dengan Aspose.BarCode dan menambahkan metadata](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

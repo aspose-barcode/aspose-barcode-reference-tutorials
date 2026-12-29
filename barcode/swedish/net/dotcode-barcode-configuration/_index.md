@@ -37,10 +37,6 @@ url: /sv/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar DotCode-streckkoder – Konfigurationsguide
 
 ## Introduktion
@@ -149,8 +145,3 @@ Lär dig konfigurera DotCode Structured Append‑läge med Aspose.BarCode för .
 - [Anpassa DotCode bildförhållande med Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode konfiguration av utökad kodtext med Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode kodningsläge (Auto) i Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

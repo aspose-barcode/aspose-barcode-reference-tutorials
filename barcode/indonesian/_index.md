@@ -56,10 +56,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat kode batang codabar dengan Aspose.Barcode – generator & pembaca API
 
 Dalam panduan komprehensif ini Anda akan belajar cara **membuat kode batang codabar** gambar menggunakan Aspose.Barcode untuk .NET dan Java. Baik Anda sedang membangun terminal point‑of‑sale, sistem manajemen perpustakaan, atau solusi pelacakan logistik, tutorial ini memandu Anda melalui generator, pembaca, dan opsi kustomisasi utama yang Anda perlukan untuk menghasilkan alur kerja kode batang yang andal.
@@ -93,9 +89,8 @@ Untuk menghasilkan kode batang Codabar Anda menggunakan kelas `BarcodeGenerator`
 > **Pro tip:** Saat Anda perlu **configure pdf417 barcode** parameter (mis., tingkat koreksi kesalahan atau baris/kolom), kelas `BarcodeGenerator` yang sama menawarkan properti khusus di bawah `Pdf417EncodeMode`.
 
 ## Tutorial Aspose.Barcode untuk .NET
-{{% alert color="primary" %}}
-Mulailah perjalanan coding untuk menguasai Aspose.Barcode, generator dan reader API terbaik, dengan tutorial komprehensif kami. Baik Anda pengembang berpengalaman atau baru memulai, panduan kami akan memandu Anda melalui proses instalasi, mengungkap seluk‑beluk pembuatan kode batang, dan memberi Anda kemampuan untuk menyesuaikan kode batang dengan mudah. Pelajari teknik optimasi untuk meningkatkan kinerja, memastikan aplikasi Anda berjalan mulus. Tingkatkan keterampilan coding Anda hari ini dan buka potensi penuh Aspose.Barcode, menjadikan pembuatan dan pemindaian kode batang sebuah seni yang dikuasai dalam sekejap.
-{{% /alert %}}
+> [!NOTE]
+> Mulailah perjalanan coding untuk menguasai Aspose.Barcode, generator dan reader API terbaik, dengan tutorial komprehensif kami. Baik Anda pengembang berpengalaman atau baru memulai, panduan kami akan memandu Anda melalui proses instalasi, mengungkap seluk‑beluk pembuatan kode batang, dan memberi Anda kemampuan untuk menyesuaikan kode batang dengan mudah. Pelajari teknik optimasi untuk meningkatkan kinerja, memastikan aplikasi Anda berjalan mulus. Tingkatkan keterampilan coding Anda hari ini dan buka potensi penuh Aspose.Barcode, menjadikan pembuatan dan pemindaian kode batang sebuah seni yang dikuasai dalam sekejap.
 
 Berikut adalah tautan ke beberapa sumber berguna:
  
@@ -114,9 +109,8 @@ Berikut adalah tautan ke beberapa sumber berguna:
 - [Konfigurasi Barcode DotCode](./net/dotcode-barcode-configuration/)
 
 ## Tutorial Aspose.Barcode untuk Java
-{{% alert color="primary" %}}
-Selami dunia dinamis pemrograman Java dengan Tutorial & Contoh Komprehensif Aspose.BarCode untuk Java. Baik Anda pengembang berpengalaman yang ingin meningkatkan keterampilan atau pemula yang bersemangat menjelajahi integrasi kode batang, rangkaian tutorial ini menawarkan panduan menyeluruh. Dari dasar-dasar [Barcode Basics](./java/barcode-basics/) hingga topik lanjutan seperti [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), setiap tutorial dirancang untuk memberi Anda pengetahuan yang dibutuhkan untuk integrasi mulus, kustomisasi, dan pengenalan kode batang dalam aplikasi Java. Tingkatkan perjalanan coding Anda dan buka potensi luas Aspose.BarCode, menguasai seni manipulasi kode batang dengan panduan langkah demi langkah dan contoh praktis.
-{{% /alert %}}
+> [!NOTE]
+> Selami dunia dinamis pemrograman Java dengan Tutorial & Contoh Komprehensif Aspose.BarCode untuk Java. Baik Anda pengembang berpengalaman yang ingin meningkatkan keterampilan atau pemula yang bersemangat menjelajahi integrasi kode batang, rangkaian tutorial ini menawarkan panduan menyeluruh. Dari dasar-dasar [Barcode Basics](./java/barcode-basics/) hingga topik lanjutan seperti [Advanced Settings and Optimization](./java/advanced-settings-and-optimization/), setiap tutorial dirancang untuk memberi Anda pengetahuan yang dibutuhkan untuk integrasi mulus, kustomisasi, dan pengenalan kode batang dalam aplikasi Java. Tingkatkan perjalanan coding Anda dan buka potensi luas Aspose.BarCode, menguasai seni manipulasi kode batang dengan panduan langkah demi langkah dan contoh praktis.
 
 Berikut adalah tautan ke beberapa sumber berguna:
 
@@ -159,10 +153,3 @@ A: Lupa menyertakan simbol start/stop yang diperlukan (A, B, C, atau D) akan men
 **Terakhir diperbarui:** 2026-09-18  
 **Diuji dengan:** Aspose.Barcode 24.11 for .NET & Java  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

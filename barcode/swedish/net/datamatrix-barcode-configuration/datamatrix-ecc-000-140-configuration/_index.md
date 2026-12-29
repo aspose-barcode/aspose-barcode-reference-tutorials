@@ -51,10 +51,6 @@ url: /sv/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar datamatrix streckkod aspose med Aspose.BarCode
 
 I modern mjukvara för leveranskedjan behöver du ofta **skapa datamatrix streckkod aspose** snabbt och pålitligt. Den här handledningen guidar dig genom att generera en DataMatrix ECC 000‑140-symbol med Aspose.BarCode för .NET, ett bibliotek som hanterar den tunga lyftningen av kodning, felkorrigering och bildrendering. I slutet av guiden har du ett färdigt C#‑kodexempel som kan infogas i vilket .NET‑lagerhanteringsprojekt som helst.
@@ -170,11 +166,3 @@ A: Absolut. Använd `generator.Parameters.Barcode.Color` och `generator.Paramete
 - [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Behärska DataMatrix‑kodning i ASCII med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

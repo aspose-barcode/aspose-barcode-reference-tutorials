@@ -65,10 +65,6 @@ title: Code-barres avec caractères spéciaux – Guide complet pour générer P
 url: /fr/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code-barres avec caractères spéciaux – Guide complet pour générer du PDF417 avec Aspose
 
 Vous vous êtes déjà demandé comment créer un **code-barres avec caractères spéciaux** incluant des accents, des symboles, voire des marques de copyright ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque leurs données contiennent des caractères comme « Å », « é » ou « © », et les exemples standards montrent rarement comment les gérer. Dans ce tutoriel, nous allons parcourir un exemple concret qui non seulement résout ce problème mais démontre également **comment générer des PDF417** code-barres à l'aide de la bibliothèque Aspose.BarCode.
@@ -246,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Reconnaître le code‑barres PDF417 avec des caractères chinois en Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Reconnaître le code‑barres PDF417 avec des caractères turcs en Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

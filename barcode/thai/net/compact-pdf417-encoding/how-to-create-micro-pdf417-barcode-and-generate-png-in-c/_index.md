@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ด micro pdf417 แล�
 url: /th/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด micro pdf417 และสร้าง PNG ด้วย C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด micro pdf417** สำหรับระบบตั๋ว, ป้ายสินค้าคงคลัง, หรือแอปมือถือ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน **วิธีสร้างไฟล์ PNG ของบาร์โค้ด** ด้วย C# คุณจะได้รับโปรแกรมที่ทำงานได้เต็มรูปแบบ, คำอธิบายของแต่ละตัวเลือกการกำหนดค่า, และเคล็ดลับในการจัดการกับกรณีขอบที่พบบ่อย
@@ -173,8 +169,3 @@ dotnet run
 * **วิธีสร้าง QR code ด้วย Aspose.BarCode** – กระบวนการคล้ายกัน แต่สัญลักษณ์ต่างกัน.  
 * **ฝัง PNG ของบาร์โค้ดในอีเมล HTML** – เข้ารหัสภาพเป็น base64 แล้วแทรกลงใน `<img src="data:image/png;base64,…">`  
 * **การสร้าง PDF ที่มีบาร์โค้ด** – รวม PNG กับไลบรารี PDF เช่น 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

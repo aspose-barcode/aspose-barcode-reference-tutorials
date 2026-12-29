@@ -15,10 +15,6 @@ url: /hu/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon feliratot a vonalkódhoz Java-ban az Aspose.Barcode Java használatával
 
 ## Bevezetés
@@ -140,10 +136,3 @@ Az Aspose.BarCode közösségi fórum kiváló hely a támogatásra és a megbes
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

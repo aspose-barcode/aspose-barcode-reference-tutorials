@@ -35,10 +35,6 @@ url: /ko/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Code 16K용 Aspose.BarCode를 사용한 .NET 바코드 Quiet Zone 생성 방법
 
 ## 소개
@@ -164,14 +160,8 @@ A: 예, Aspose.BarCode for .NET의 무료 체험판은 [here](https://releases.a
 **테스트 환경:** Aspose.BarCode 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [바코드 사용자 정의 방법 – .NET을 사용한 Code 16K 인코딩](/barcode/net/code-16k-encoding/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET를 사용한 Code 16K 바코드 종횡비 사용자 정의](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET의 포괄적인 튜토리얼 및 예제](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

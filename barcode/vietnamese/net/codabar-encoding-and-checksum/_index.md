@@ -61,10 +61,6 @@ url: /vi/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh Mã Vạch Codabar – Start/Stop & Checksum
 
 Nếu bạn là một nhà phát triển .NET cần **tạo hình ảnh mã vạch codabar** có thể quét một cách đáng tin cậy trong thư viện, ngân hàng máu hoặc logistics, bạn đã đến đúng nơi. Hướng dẫn này giải thích tại sao các ký tự start/stop là bắt buộc, Aspose.BarCode cho .NET làm cho việc xử lý checksum trở nên dễ dàng, và các cài đặt thực tiễn nào giúp mã vạch của bạn tuân thủ các tiêu chuẩn ngành.
@@ -154,10 +150,3 @@ A: Thư viện hoạt động với .NET Framework 4.6+, .NET Core 3.1+, v
 - [Tạo Mã Vạch Codabar với Các Ký Tự Start/Stop trong Aspose.BarCode cho .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Cách Thêm Checksum vào Mã Vạch Codabar Sử Dụng Aspose.BarCode cho .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Các Hướng Dẫn và Ví Dụ Toàn Diện về Aspose.BarCode cho .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

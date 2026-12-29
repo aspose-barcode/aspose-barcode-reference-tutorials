@@ -62,10 +62,6 @@ title: Zapisz obraz QR z niestandardowym trybem i rozszerzonym tekstem w C#
 url: /pl/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obraz QR z niestandardowym trybem i rozszerzonym tekstem w C#
 
 Jeśli potrzebujesz **zapisz obraz QR** kontrolując tryb kodowania, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się, jak ustawić tryb QR, dostosować wygląd kodu kreskowego oraz stworzyć rozszerzony kod QR, który miesza kilka zestawów znaków — w tym tekst UTF‑8.
@@ -237,8 +233,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać kod kreskowy jako obraz – kompletny przewodnik C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [Utwórz obraz kodu kreskowego i zapisz w formacie PNG w C# z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

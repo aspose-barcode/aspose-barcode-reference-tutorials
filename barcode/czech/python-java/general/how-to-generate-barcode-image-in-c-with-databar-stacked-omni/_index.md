@@ -37,10 +37,6 @@ title: Jak vygenerovat obrázek čárového kódu v C# s DataBar Stacked Omni‑
 url: /cs/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat obrázek čárového kódu v C# s DataBar Stacked Omni‑Directional
 
 Pokud potřebujete **jak vygenerovat obrázek čárového kódu** v aplikaci .NET, tento tutoriál ukazuje přesné kroky. Uvidíte, jak vytvořit DataBar Stacked Omni‑Directional čárový kód, upravit jeho poměr stran a exportovat výsledek jako PNG soubory.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [průvodce rozšířeným stacked DataBar čárovým kódem – jak jej vygenerovat a nastavit velikost v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Jak vygenerovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

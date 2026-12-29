@@ -57,10 +57,6 @@ url: /th/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Codabar พร้อมอักขระเริ่มต้น/สิ้นสุดใน Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -210,11 +206,3 @@ A: เข้าร่วมชุมชนที่ [Aspose.BarCode for .NET sup
 - [อักขระเริ่มต้น/สิ้นสุดและ Checksum ของ Codabar](/barcode/net/codabar-encoding-and-checksum/)
 - [วิธีเพิ่ม Checksum ให้กับบาร์โค้ด Codabar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [บทแนะนำและตัวอย่างเชิงลึกของ Aspose.BarCode สำหรับ .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

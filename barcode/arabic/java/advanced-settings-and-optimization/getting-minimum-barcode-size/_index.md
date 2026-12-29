@@ -79,10 +79,6 @@ url: /ar/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملصقات باركود صغيرة في Java باستخدام Aspose.BarCode
 
 ## مقدمة
@@ -202,17 +198,8 @@ javax.imageio.ImageIO.write(bb.generateBarCodeImage(), "PNG", new java.io.File(d
 **تم الاختبار باستخدام:** Aspose.BarCode 24.12 للـ Java  
 **المؤلف:** Aspose  
 
-
-
 ## دروس ذات صلة
 
 - [حجم باركود مخصص Java - ضبط الأبعاد الدقيقة مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: إنشاء باركود CODE_128 بوحدة الحجم](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [إنشاء باركود Java – ضبط دقة الصورة مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hur man sparar streckkodsbilder och ställer in bildförhållandet i C#
 url: /sv/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar streckkodsbilder och ställer in bildförhållande i C#
 
 Om du behöver veta **how to save barcode** bilder i C#, visar den här guiden de exakta stegen. Vi kommer också att gå igenom **how to set aspect ratio** för DataBar Stacked Omnidirectional streckkoder, så att du kan kontrollera den visuella densiteten hos de genererade symbolerna. I slutet av handledningen kommer du att ha två PNG-filer—varje med ett annat bildförhållande—sparade i en mapp du väljer.
@@ -212,8 +208,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkodsbild i C# med DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Hur man skapar streckkodsbild och justerar dess aspect ratio i C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Hur man sparar streckkodsbilder i C# med BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

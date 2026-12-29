@@ -37,10 +37,6 @@ title: Создать штрих‑код GS1 на C# и экспортиров�
 url: /ru/net/gs1-barcode-encoding/create-barcode-gs1-in-c-and-export-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих-код GS1 в C# и экспортировать его как PNG
 
 Если вам нужно **создать штрих-код GS1** в .NET‑приложении, это руководство покажет, как это сделать. Вы увидите лаконичное решение, которое генерирует PNG‑изображение штрих‑кода и экспортирует его на диск, используя класс Aspose.BarCode `BarcodeGenerator`.
@@ -191,8 +187,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 - [Создать изображения штрих‑кода GS1 в C# – Как быстро генерировать штрих‑код C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Создать PNG‑штрих‑код в C# – пошаговое руководство](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
 - [Создать изображение штрих‑кода в C# – полное программное руководство](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

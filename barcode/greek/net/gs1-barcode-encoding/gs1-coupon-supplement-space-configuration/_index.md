@@ -84,10 +84,6 @@ url: /el/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση χώρου συμπληρώματος κουπονιού GS1
 
 Σε αυτό το σεμινάριο θα **δημιουργήσετε προσαρμοσμένο χώρο barcode** για το χώρο συμπληρώματος κουπονιού GS1 χρησιμοποιώντας το Aspose.BarCode για .NET. Η ρύθμιση του χώρου συμπληρώματος είναι απαραίτητη όταν χρειάζεται να **αυξήσετε την αναγνωσιμότητα του barcode** σε σαρωτές χαμηλής ανάλυσης ή να συμμορφωθείτε με τα περιθώρια που απαιτούν οι λιανοπωλητές. Στο τέλος αυτού του οδηγού θα κατανοήσετε γιατί ο χώρος συμπληρώματος είναι σημαντικός, πώς να τον ορίσετε προγραμματιστικά και πώς να δημιουργήσετε εικόνες με διαφορετικές τιμές pixel.
@@ -199,11 +195,3 @@ A: Ναι, ζητήστε μια δοκιμαστική άδεια από τον
 
 - [Δημιουργία barcode Aspose.BarCode Databar χρησιμοποιώντας .NET API – Διαμόρφωση γραμμής & στήλης](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Πώς να δημιουργήσετε DataMatrix barcodes χρησιμοποιώντας Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /cs/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit okraj – generování typu okraje čárového kódu ITF-14
 
 V tomto tutoriálu se dozvíte **jak změnit okraj** pro čárové kódy ITF‑14 pomocí Aspose.BarCode pro .NET. Ať už budujete systém balení a označování nebo potřebujete splnit konkrétní tiskové standardy, řízení typu okraje je nezbytné. Provedeme vás kompletním, spustitelným příkladem, který ukazuje **generování čárových kódů pomocí C#**, takže můžete generovat čárové kódy ITF‑14 přesně tak, jak potřebujete.
@@ -208,11 +204,3 @@ Pokud máte jakékoli otázky nebo narazíte na problémy během implementace, n
 - [Přizpůsobit okraj čárového kódu pro ITF-14 pomocí Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Jak nastavit okraj pro přizpůsobení čárového kódu ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

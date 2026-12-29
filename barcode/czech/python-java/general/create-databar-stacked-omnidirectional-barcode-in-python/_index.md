@@ -37,10 +37,6 @@ title: Vytvořte Databar Stacked Omnidirectional čárový kód v Pythonu
 url: /cs/python-java/general/create-databar-stacked-omnidirectional-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Databar Stacked Omnidirectional Barcode v Pythonu
 
 Už jste někdy potřebovali **create databar stacked omnidirectional** čárový kód v Pythonu, ale nebyli jste si jisti, kde začít? Nejste sami – mnoho vývojářů narazí na tuto překážku, když poprvé pracují s třídou `BarcodeGenerator`. Dobrou zprávou je, že celý proces je poměrně jednoduchý, jakmile pochopíte klíčové vlastnosti.
@@ -208,8 +204,3 @@ Máte otázky ohledně konkrétního použití nebo narazili na chybu? Zanechte 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Generovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

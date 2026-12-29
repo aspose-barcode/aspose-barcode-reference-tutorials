@@ -57,10 +57,6 @@ title: Tạo hình ảnh mã vạch bưu chính bằng C# – Hướng dẫn chi
 url: /vi/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh Mã Vạch Bưu Chính trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo hình ảnh mã vạch bưu chính** trong C# nhưng không chắc nên điều chỉnh thuộc tính nào? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống nhãn thư hay chỉ đang thử nghiệm các ký hiệu bưu chính, việc nắm vững các lời gọi API phù hợp sẽ khiến mọi việc trở nên dễ dàng.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -94,10 +94,6 @@ title: C#'ta barkod oluşturucu QR baytlarını nasıl kullanılır
 url: /tr/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barcode generator QR bytes nasıl kullanılır
 
 Bir QR barkodunda ham bayt verileriyle çalışmanız gerekiyorsa, **barcode generator QR bytes** yaklaşımı, sağladığınız şeyi tam olarak kodlamanızı sağlar. Bu öğretici, bir bayt dizisinden QR kodu oluşturma ve C#'ta **QR kod boyutunu özelleştirme** sürecini adım adım gösterir.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Barcode Generator .NET kullanarak Aztec Baytlarını Kodlama](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose barkod üretimini C#'ta barkod boyutunu özelleştirmek için nasıl kullanılır](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Barkod jeneratörü öğreticisi: barkod oluşturma ve özelleştirme](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

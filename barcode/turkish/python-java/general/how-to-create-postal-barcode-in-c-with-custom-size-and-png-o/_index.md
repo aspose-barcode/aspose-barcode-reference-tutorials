@@ -46,10 +46,6 @@ title: C#'ta özel boyutlu ve PNG çıktılı posta barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta posta barkodu oluşturma – adım adım kılavuz
 
 Bir posta gönderim sistemi için **posta barkodu oluşturmanız** gerekiyorsa, bu öğretici C#'ta tam süreci gösterir. Bir barkod üretici C# kütüphanesini nasıl kullanacağınızı, **özel boyutlu barkod** için modül boyutunu nasıl ayarlayacağınızı ve sonucu **barkod görüntüsü PNG** dosyası olarak nasıl dışa aktaracağınızı göreceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [C#'ta barkodu özel boyuta ayarlama ve görüntüyü kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

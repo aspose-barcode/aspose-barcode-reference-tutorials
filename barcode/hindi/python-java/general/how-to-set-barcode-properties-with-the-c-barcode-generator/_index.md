@@ -34,10 +34,6 @@ title: C# बारकोड जेनरेटर के साथ बारक
 url: /hi/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# बारकोड जेनरेटर के साथ बारकोड प्रॉपर्टीज़ सेट करना
 
 बारकोड प्रॉपर्टीज़ सेट करना आवश्यक है जब आपको बारकोड की दृश्य शैली पर सटीक नियंत्रण चाहिए। यह गाइड आपको दिखाता है कि कैसे एक Planet बारकोड जेनरेट करें, बारकोड मॉड्यूल की चौड़ाई समायोजित करें, और C# बारकोड जेनरेटर का उपयोग करके बारकोड इमेज को सेव करें।
@@ -178,8 +174,3 @@ class Program
 - [C# में बारकोड को कैसे सेव करें – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [बारकोड जेनरेटर ट्यूटोरियल: C# में PDF417 बारकोड कैसे जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [PDF417 बारकोड में एरर लेवल कैसे सेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

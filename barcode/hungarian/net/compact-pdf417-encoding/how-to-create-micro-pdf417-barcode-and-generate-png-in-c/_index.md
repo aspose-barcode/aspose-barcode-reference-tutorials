@@ -34,10 +34,6 @@ title: Hogyan készítsünk micro pdf417 vonalkódot és generáljunk PNG-t C#-b
 url: /hu/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk micro pdf417 vonalkódot és generáljunk PNG-t C#-ban
 
 Ha **micro pdf417 vonalkódot** kell létrehoznod egy jegyrendszerhez, készletcímkéhez vagy mobilalkalmazáshoz, ez az útmutató pontosan megmutatja, **hogyan generálj vonalkód PNG-t** C# használatával. Teljes, futtatható programot, a konfigurációs lehetőségek magyarázatát és tippeket kapsz a gyakori edge case-ek kezeléséhez.
@@ -172,8 +168,3 @@ Nyisd meg az `output.png`-t bármely képnézőben. A fájlnak egy tiszta MicroP
 * **How to create QR codes with Aspose.BarCode** – hasonló munkafolyamat, más szimbólum.
 * **Embedding barcode PNG in an HTML email** – base64‑kódold a képet és illeszd be a `<img src="data:image/png;base64,…">` elembe.
 * **Generating barcode PDFs** – kombináld a PNG-t egy PDF könyvtárral, például
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

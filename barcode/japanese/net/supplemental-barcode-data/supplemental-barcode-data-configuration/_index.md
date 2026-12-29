@@ -9,10 +9,6 @@ url: /ja/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 補足データ付きEAN-13バーコードの作成 – Aspose.BarCode for .NET
 
 このハンズオンチュートリアルでは、**EAN-13バーコード**を作成し、補足のEAN‑2またはEAN‑5データを含め、数行のC#コードで**バーコードPNG**ファイルを生成する方法を示します。小売レジシステム、物流アプリケーション、またはシンプルな在庫管理ツールを構築する場合でも、補足情報を追加できることでバーコードの有用性が大幅に向上します。
@@ -156,10 +152,3 @@ gen.Save($"{path}SupplementEAN5.png", BarCodeImageFormat.Png);
 **最終更新日：** 2026-03-07  
 **テスト環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

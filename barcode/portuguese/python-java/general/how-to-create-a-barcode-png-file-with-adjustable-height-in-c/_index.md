@@ -47,10 +47,6 @@ title: Como criar um arquivo PNG de código de barras com altura ajustável em C
 url: /pt/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar um arquivo PNG de código de barras com altura ajustável em C#
 
 Se você precisa criar um **arquivo PNG de código de barras** em C#, este guia mostra exatamente como fazer. Você verá um exemplo completo e executável que demonstra **como gerar imagens de código de barras** e como **ajustar a altura do código de barras** para diferentes casos de uso.
@@ -214,8 +210,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como gerar e ajustar a altura do código de barras para Databar unidimensional usando Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Como gerar código de barras – Tipos de código de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
 - [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

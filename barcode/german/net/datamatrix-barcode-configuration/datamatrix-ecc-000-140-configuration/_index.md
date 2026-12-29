@@ -51,10 +51,6 @@ url: /de/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configurati
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Datamatrix‑Barcode mit Aspose.BarCode erstellt
 
 In moderner Lieferketten‑Software müssen Sie häufig **Datamatrix‑Barcode mit Aspose** schnell und zuverlässig **erstellen**. Dieses Tutorial führt Sie durch die Erzeugung eines DataMatrix ECC 000‑140‑Symbols mit Aspose.BarCode für .NET, einer Bibliothek, die das schwere Heben von Kodierung, Fehlerkorrektur und Bildrendering übernimmt. Am Ende der Anleitung besitzen Sie ein einsatzbereites C#‑Snippet, das in jedes .NET‑Inventar‑Management‑Projekt eingefügt werden kann.
@@ -167,11 +163,3 @@ A: Absolut. Verwenden Sie `generator.Parameters.Barcode.Color` und `generator.Pa
 - [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generiert](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [DataMatrix‑Codierung in ASCII mit Aspose.BarCode für .NET meistern](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET liest](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ keywords:
 - extract images from pdf java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # read barcode from pdf java
 
 ## Introduction
@@ -155,10 +151,3 @@ Congratulations! You’ve learned how to **read barcode from PDF in Java** using
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

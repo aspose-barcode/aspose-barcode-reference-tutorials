@@ -15,10 +15,6 @@ url: /hi/java/checksum-and-validation/applying-checksum-codabar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कोडाबार बारकोड जावा इमेज चेकसम के साथ कैसे बनाएं
 
 ## परिचय
@@ -159,10 +155,3 @@ A: Yes, you can explore the features of Aspose.BarCode by downloading the free t
 **अंतिम अपडेट:** 2026-04-05  
 **परीक्षण किया गया:** Aspose.BarCode for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

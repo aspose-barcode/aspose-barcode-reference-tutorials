@@ -35,10 +35,6 @@ title: Δημιουργία QR κώδικα και αποθήκευση εικό
 url: /el/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία QR barcode και αποθήκευση εικόνας με Python
 
 Αν χρειάζεστε **να δημιουργήσετε QR barcode** σε μια εφαρμογή Python, αυτός ο οδηγός σας δείχνει πώς να το κάνετε χρησιμοποιώντας τη βιβλιοθήκη Aspose.Barcode. Θα μάθετε επίσης τον σωστό τρόπο **να αποθηκεύσετε την εικόνα του barcode** σε τοπικό φάκελο, να ανακτήσετε λεπτομέρειες έκδοσης της βιβλιοθήκης και να διαχειριστείτε εκτεταμένα τμήματα κειμένου (codetext).
@@ -223,8 +219,3 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Πώς να δημιουργήσετε barcode Code 128 και να αποθηκεύσετε την εικόνα barcode με Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Πώς να δημιουργήσετε barcode DataMatrix σε Python με Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

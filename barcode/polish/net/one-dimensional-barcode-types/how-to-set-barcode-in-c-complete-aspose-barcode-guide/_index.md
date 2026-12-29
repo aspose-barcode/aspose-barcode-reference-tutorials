@@ -32,10 +32,6 @@ title: Jak ustawić kod kreskowy w C# – kompletny przewodnik Aspose.BarCode
 url: /pl/net/one-dimensional-barcode-types/how-to-set-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić kod kreskowy w C# – kompletny przewodnik Aspose.BarCode
 
 Jeśli potrzebujesz **jak ustawić kod kreskowy** w aplikacji .NET, ten tutorial pokaże Ci dokładne kroki przy użyciu Aspose.BarCode. Zobaczysz, jak zmienić znaki makro, dostosować parametry wizualne oraz **tworzyć pliki obrazu kodu kreskowego C#**, które można od razu zapisać na dysku.
@@ -154,8 +150,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak utworzyć rozszerzony tekst kodu dotcode przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Jak ustawić obramowanie dla dostosowywania kodu kreskowego ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

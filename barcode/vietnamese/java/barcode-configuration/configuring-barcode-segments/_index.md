@@ -68,10 +68,6 @@ url: /vi/java/barcode-configuration/configuring-barcode-segments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Mã vạch với Các Phân đoạn trong Java
 
 Trong thế giới kỹ thuật số ngày nay đang phát triển nhanh chóng, **cách tạo mã vạch phân đoạn java** một cách hiệu quả là một câu hỏi phổ biến đối với các nhà phát triển Java. Aspose.BarCode for Java làm cho nhiệm vụ này trở nên đơn giản, cho phép bạn tạo các mã vạch tinh vi với dữ liệu phân đoạn chỉ trong vài dòng mã. Hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình — từ thiết lập môi trường đến lưu hình ảnh cuối cùng — để bạn có thể tự tin thêm chức năng mã vạch vào bất kỳ ứng dụng Java nào.
@@ -177,15 +173,8 @@ A: Có, khám phá các tính năng của Aspose.BarCode bằng cách truy cập
 **Tested With:** Aspose.BarCode Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Tạo Mã vạch Java – Hướng dẫn Cấu hình Đầy đủ](/barcode/java/barcode-configuration/)
 - [Tạo Mã vạch Java: Lưu vào Streams với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Thư viện mã vạch java – Thêm mã vạch vào tài liệu PDF bằng Aspose](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -34,10 +34,6 @@ title: كيفية إنشاء صورة باركود PDF417 في C# – دليل �
 url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود PDF417** في تطبيق .NET، فقد وصلت إلى المكان الصحيح. سواءً كنت تطبع بطاقات صعود الطائرة، أو تشفر بيانات المخزون، أو تبني نظام تذاكر موبايل، فإن PDF417 يقدم باركودات ثنائية الأبعاد ذات سعة عالية. يوضح هذا الدليل كيفية توليد الصورة باستخدام Aspose.BarCode وكيفية ضبط الأعمدة لجعل الباركود مضغوطًا قدر الإمكان.
@@ -224,11 +220,6 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [إنشاء باركود Pdf417 مع Aspose دليل كامل](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية توليد صورة باركود Pdf417 في C باستخدام Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [إنشاء باركود Pdf417 في C خطوة بخطوة](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

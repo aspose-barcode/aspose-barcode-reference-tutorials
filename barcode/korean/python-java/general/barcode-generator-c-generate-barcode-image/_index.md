@@ -31,10 +31,6 @@ title: 바코드 생성기 C# – 바코드 이미지 생성
 url: /ko/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – 바코드 이미지 생성
 
 DataBar Expanded Stacked용 바코드 이미지를 생성할 수 있는 barcode generator C#가 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 열 및 행 설정을 구성하고, 결과를 PNG로 저장하며, 다른 심볼에도 코드를 적용하는 방법을 배울 수 있습니다.
@@ -204,7 +200,6 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움이 됩니다.
@@ -212,8 +207,3 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 - [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

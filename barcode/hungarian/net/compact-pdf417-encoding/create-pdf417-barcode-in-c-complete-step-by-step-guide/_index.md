@@ -51,10 +51,6 @@ title: PDF417 vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésr
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **create pdf417 barcode** létrehozására, de nem tudtad, melyik könyvtárat vagy beállítást válaszd? Nem vagy egyedül – sok fejlesztő szembesül ezzel, amikor először kísérletezik a GS1‑Micro‑PDF417‑tel. A jó hír, hogy néhány C# sorral könnyedén előállíthatsz egy tökéletesen formázott vonalkódot, finomhangolhatod a megjelenését, és közvetlenül a lemezre mentheted a képet.
@@ -209,8 +205,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan hozzunk létre nyugodt zónát az ITF-14 vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

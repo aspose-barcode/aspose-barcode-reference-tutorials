@@ -62,10 +62,6 @@ title: 'डेटाबार विस्तारित स्टैक्ड:
 url: /hi/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: C# में बारकोड इमेज जनरेट करें
 
 यदि आपको C# में **databar expanded stacked** बारकोड इमेज जनरेट करनी है, तो यह गाइड आपको बिल्कुल **बारकोड कैसे जनरेट करें** कस्टम कॉलम और रो लेआउट के साथ दिखाएगा। आप देखेंगे कि कॉलम कैसे सेट करें, रो कैसे सेट करें, और IDE छोड़े बिना परिणामी इमेज कैसे सेव करें।
@@ -231,8 +227,3 @@ namespace DatabarExpandedStackedDemo
 - [बारकोड इमेज जनरेट करें – GS1 कूपन UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [बारकोड कैसे जनरेट करें - एक-आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

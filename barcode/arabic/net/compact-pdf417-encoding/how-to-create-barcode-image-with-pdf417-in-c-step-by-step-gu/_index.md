@@ -52,10 +52,6 @@ title: كيفية إنشاء صورة باركود باستخدام PDF417 في 
 url: /ar/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود باستخدام PDF417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، يوضح لك هذا الدليل بالضبط **كيفية إنشاء باركود PDF417** بتخطيط مخصص وحفظه كملف PNG. سترى الشيفرة الكاملة القابلة للتنفيذ، وتفهم لماذا كل إعداد مهم، وتتعلم المشكلات الشائعة حتى يعمل الباركود الخاص بك بشكل موثوق في الإنتاج.
@@ -237,8 +233,3 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 - [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
 - [كيفية إنشاء صورة باركود PDF417 في C# مع خيارات Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [كيفية إنشاء باركود micro pdf417 وتوليد PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

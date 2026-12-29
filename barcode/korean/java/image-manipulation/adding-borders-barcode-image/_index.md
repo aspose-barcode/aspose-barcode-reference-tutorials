@@ -15,10 +15,6 @@ url: /ko/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 이미지 생성 – Aspose로 테두리 추가
 
 Java에서 바코드 이미지를 생성하는 것은 일반적인 요구 사항이며, 많은 개발자들이 **테두리를 추가하는 방법**을 궁금해합니다. 이 가이드에서는 **Java 바코드 이미지 생성**을 수행하고 Aspose.BarCode 라이브러리를 사용하여 **테두리가 있는 바코드 생성** 방법을 배우게 되며, 스타일, 너비, 색상 및 여백을 완벽하게 제어할 수 있습니다.
@@ -172,10 +168,3 @@ You now have a complete, end‑to‑end solution for **creating barcode image ja
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.BarCode 24.11 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

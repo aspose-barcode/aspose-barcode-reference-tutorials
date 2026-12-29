@@ -37,10 +37,6 @@ title: Vonalkód képformátum C#-ban – Teljes útmutató a vonalkódok export
 url: /hu/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód képformátum C#-ban – Teljes útmutató a vonalkódok exportálásához
 
 Gondolkodtál már azon, miért néznek egyes vonalkód képek elmosódottnak, míg mások élesek, mint a borotva? A **vonalkód képformátum** a rejtett tényező, amely eldönti, hogy a szkenner az első próbálkozásra beolvassa-e a kódot, vagy hibát jelez. Ebben az útmutatóban megválaszoljuk, **hogyan exportáljunk vonalkód** fájlokat C#-ból, és teljes irányítást adunk a **testreszabott vonalkód méretek** felett, különösen a **vonalkód pixelmagasság** tekintetében, amelyet sok fejlesztő figyelmen kívül hagy.
@@ -210,17 +206,10 @@ Készen állsz a következő lépésre? Próbáld meg ugyanazt a vonalkódot SVG
 
 Boldog kódolást, és legyenek a szkenneléseid mindig zöldek!
 
-
 ## Mit érdemes még tanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási megközelítéseket felfedezhess.
 
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

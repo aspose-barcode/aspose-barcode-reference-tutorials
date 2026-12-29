@@ -34,10 +34,6 @@ title: Δημιουργία ταχυδρομικού barcode με προσαρμ
 url: /el/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ταχυδρομικού barcode με προσαρμοσμένο πλάτος και ύψος σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε ταχυδρομικό barcode** εικόνες σε C#, αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε barcodes Planet και RM4SCC με ακριβείς διαστάσεις. Στο τέλος των πρώτων δύο προτάσεων θα γνωρίζετε τις ακριβείς κλήσεις API για **ορισμό πλάτους** και **αλλαγή ύψους barcode**, ώστε να παράγετε σαρώσιμα barcodes που ταιριάζουν με τις προδιαγραφές των ταχυδρομικών υπηρεσιών.
@@ -191,8 +187,3 @@ Both postal barcodes have been saved.
 - [Δημιουργία εικόνας ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Δημιουργία ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Παράδειγμα γεννήτριας Barcode σε C# – ορισμός πλάτους και ύψους](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

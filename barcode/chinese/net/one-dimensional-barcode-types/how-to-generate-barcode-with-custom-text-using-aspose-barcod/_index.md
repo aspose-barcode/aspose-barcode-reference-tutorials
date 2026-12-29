@@ -60,10 +60,6 @@ title: 如何使用 Aspose.BarCode for .NET 生成带自定义文本的条形码
 url: /zh/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 生成带自定义文本的条形码
 
 在需要将标识符、时间戳或其他元数据直接嵌入可视化码时，生成带自定义文本的条形码是常见需求。本教程演示如何使用 **Aspose.BarCode** 库 for .NET 生成携带自定义文本和完整元数据集的 Macro PDF417 条形码。
@@ -239,8 +235,3 @@ catch (Exception ex)
 - [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [使用 Aspose.BarCode 从文本生成条形码 – C# 指南](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [如何在 .NET 中使用 Aspose.BarCode 创建 DataMatrix 代码文本](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: How to Save Barcode – C# Generator Guide
 url: /python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Barcode – Complete C# Tutorial
 
 Ever wondered **how to save barcode** files directly from your C# app? You're not the only one—developers constantly need a reliable way to generate a DataBar and then export that barcode image for invoices, tickets, or product labels. In this guide we’ll walk through a concise, end‑to‑end solution that uses the **BarcodeGenerator** class, so you can generate a DataBar, tweak the aspect ratio, and finally export the barcode image with just a few lines of code.
@@ -234,17 +230,10 @@ In this tutorial we showed exactly **how to save barcode** files in C#—startin
 
 Happy coding, and feel free to experiment with other symbologies, colors, or output formats. The barcode world is surprisingly flexible once you know the right API calls!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

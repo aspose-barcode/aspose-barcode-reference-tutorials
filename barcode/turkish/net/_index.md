@@ -52,10 +52,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barkod .NET Oluşturma – Kapsamlı Aspose.BarCode Eğitimleri
 
 Bu rehberde Aspose.BarCode for .NET kullanarak **ITF-14 barkod .NET** projeleri oluşturmayı keşfedeceksiniz. Paketleme çözümü, depo yönetim sistemi ya da güvenilir 14 haneli GTIN‑14 barkodlarına ihtiyaç duyan herhangi bir uygulama geliştiriyor olun, temel kavramları, özelleştirme seçeneklerini ve en iyi uygulama ipuçlarını adım adım anlatacağız. ITF‑14'ün nakliye konteynerleri için sektör standardı olmasının nedenini ve Aspose.BarCode'un uygulamayı ne kadar basitleştirdiğini net bir şekilde göreceksiniz.
@@ -171,15 +167,8 @@ C: Kesinlikle. Profesyonel baskı standartlarını karşılamak için `ImageReso
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [ITF-14 Barkod Kenar Tipi Oluşturma](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Aspose.BarCode for .NET ile Code 16K Barkod En‑boy Oranlarını Özelleştirme](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

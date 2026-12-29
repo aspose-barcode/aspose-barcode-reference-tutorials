@@ -55,10 +55,6 @@ title: C#에서 우편 바코드 이미지 만들기 – 전체 단계별 가이
 url: /ko/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 이미지 생성 – 전체 단계별 가이드
 
 C#에서 **우편 바코드 이미지**를 생성해야 했지만 어떤 속성을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 메일 라벨 시스템을 구축하든, 우편 심볼을 실험하든, 올바른 API 호출을 마스터하면 모든 것이 쉬워집니다.
@@ -237,8 +233,3 @@ namespace PostalBarcodeDemo
 - [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
 - [바코드 생성 방법 – Aspose.BarCode를 사용한 Code 39 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 생성 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

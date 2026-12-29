@@ -34,10 +34,6 @@ title: Python으로 QR 바코드 생성 및 이미지 저장
 url: /ko/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 QR 바코드 생성 및 이미지 저장
 
 Python 애플리케이션에서 **QR 바코드 생성**이 필요하다면, 이 가이드는 Aspose.Barcode 라이브러리를 사용하여 수행하는 방법을 보여줍니다. 또한 **바코드 이미지 저장**을 로컬 폴더에 올바르게 하는 방법, 라이브러리 버전 정보를 조회하는 방법, 확장된 코드텍스트 세그먼트를 처리하는 방법을 배울 수 있습니다.
@@ -215,17 +211,10 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 
 다양한 데이터 페이로드, 오류 정정 수준, 이미지 형식을 실험해 보세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Code 128 바코드 생성 및 이미지 저장 with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Python에서 Aspose.BarCode으로 DataMatrix 바코드 생성](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

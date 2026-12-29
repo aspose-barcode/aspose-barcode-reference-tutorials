@@ -58,10 +58,6 @@ title: Hur man skapar poststreckkod i Python med Aspose.BarCode
 url: /sv/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du poststreckkod i Python med Aspose.BarCode
 
 Om du behöver **skapa poststreckkod** för ett postningssystem, visar den här guiden exakt hur du gör det i Python. På bara några rader kommer du att se hur du genererar en streckkod, justerar dess storlek och sparar streckkoden som en PNG‑fil.
@@ -197,8 +193,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkodsbild i Python med Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Hur man genererar streckkod med Aspose.BarCode i Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Hur man skapar planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

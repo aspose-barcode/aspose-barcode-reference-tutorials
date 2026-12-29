@@ -68,10 +68,6 @@ title: كيفية إنشاء الباركود في بايثون – دليل خ�
 url: /ar/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود في بايثون – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **كيفية إنشاء باركود** في تطبيق بايثون، فإن هذا الدليل يوضح لك الشيفرة الدقيقة التي تحتاجها. ستتعلم **إنشاء باركود من البيانات**، تعديل مظهره، و**تصدير صورة الباركود** كملف PNG—كل ذلك في أقل من عشر أسطر من الشيفرة.
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [كيفية إنشاء باركود جافا – دليل التكوين الكامل](/barcode/english/java/barcode-configuration/)
 - [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

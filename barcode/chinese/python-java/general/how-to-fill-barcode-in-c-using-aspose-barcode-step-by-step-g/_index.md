@@ -45,10 +45,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 填充条形码 – 步骤指南
 url: /zh/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.BarCode 填充条形码
 
 如果您需要在 .NET 应用程序中 **如何填充条形码**，本教程展示了完整的过程。您将生成带有实心条的邮政 Planet 条形码，然后创建同一条形码的空条版本，只需更改一行代码。
@@ -203,7 +199,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -211,8 +206,3 @@ if (!System.IO.Directory.Exists(outputFolder))
 - [创建空的 Planet 条形码，在 C# 中生成邮政条形码](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [如何创建带实心和空条的 Planet 条形码](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [如何在 C# 中使用 Aspose.BarCode 生成邮政条形码](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

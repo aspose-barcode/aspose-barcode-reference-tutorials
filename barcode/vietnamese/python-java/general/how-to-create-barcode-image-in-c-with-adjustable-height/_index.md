@@ -51,10 +51,6 @@ title: Cách tạo hình ảnh mã vạch trong C# với chiều cao có thể �
 url: /vi/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ảnh mã vạch trong C# với chiều cao có thể điều chỉnh
 
 Nếu bạn cần tạo ảnh mã vạch trong C# cho hệ thống điểm bán hàng hoặc phần mềm quản lý tồn kho, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh. Bạn sẽ thấy cách thiết lập các tham số mã vạch, thay đổi chiều cao mã vạch và tạo các tệp PNG đáp ứng yêu cầu về hình ảnh.
@@ -218,8 +214,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

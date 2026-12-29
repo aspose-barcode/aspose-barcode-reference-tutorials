@@ -36,10 +36,6 @@ title: điều chỉnh kích thước mã vạch – Hướng dẫn C# tạo mã
 url: /vi/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # điều chỉnh kích thước mã vạch – Hướng dẫn đầy đủ C# để tạo mã PDF417
 
 Bạn đã bao giờ **điều chỉnh kích thước mã vạch** và kết quả là hình ảnh mờ hoặc không đọc được? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù là hệ thống bán vé, máy in nhãn kho, hay ứng dụng di động—việc có kích thước đúng cho mã PDF417 có thể quyết định trải nghiệm người dùng.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo Barcode – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo barcode Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo Barcode – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

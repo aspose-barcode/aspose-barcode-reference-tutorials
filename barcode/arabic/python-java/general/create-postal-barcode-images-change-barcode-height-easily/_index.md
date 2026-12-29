@@ -30,10 +30,6 @@ title: إنشاء صور باركود البريد – تغيير ارتفاع �
 url: /ar/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور الباركود البريدي – تغيير ارتفاع الباركود بسهولة
 
 هل احتجت يوماً إلى **إنشاء صور باركود بريدي** لكن لم تكن متأكدًا من كيفية التحكم في ارتفاع الخطوط؟ لست وحدك؛ يواجه العديد من المطورين هذه المشكلة عند العمل مع باركودات Planet أو RM4SCC. الخبر السار هو أنه يمكنك تعديل الارتفاع ببضع تغييرات في الخصائص فقط—دون الحاجة للغوص في وثائق غير واضحة.
@@ -216,8 +212,3 @@ class Program
 - [إنشاء ارتفاع مخصص للباركود – الباركود أحادي الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [كيفية إنشاء منطقة صمت للباركود لرمز Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [كيفية إنشاء منطقة صمت للباركود لتنسيق ITF-14 باستخدام Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

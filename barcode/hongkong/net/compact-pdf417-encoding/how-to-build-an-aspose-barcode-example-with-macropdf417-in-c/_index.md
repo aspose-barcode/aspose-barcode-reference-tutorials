@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 MacroPdf417 建立 Aspose 條碼範例
 url: /zh-hant/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 MacroPdf417 建立 Aspose 條碼範例
 
 如果您需要一個 **aspose barcode example** 來建立 MacroPdf417 條碼並讀取其嵌入的中繼資料，本指南將展示完整的工作流程。您將會看到如何設定產生器、嵌入檔案層級資訊、儲存影像，然後使用 `BarCodeReader` 進行解碼。
@@ -218,8 +214,3 @@ Terminator: Set
 您現在已擁有一個完整功能的 **aspose barcode example**，可建立 MacroPdf417 條碼、嵌入豐富的 **barcode metadata**、儲存影像，並使用 `BarCodeReader` 讀回資料。依循上述步驟，即可將程式碼套用至不同的檔案 ID、時間戳記，甚至其他 Aspose 支援的條碼類型。
 
 歡迎嘗試加入其他中繼資料欄位、變更影像格式，或將產生器整合至更大型的應用程式。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

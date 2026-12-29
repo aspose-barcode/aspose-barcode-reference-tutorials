@@ -62,10 +62,6 @@ url: /id/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan Kode Batang DataMatrix dalam Mode Bytes dengan Aspose.BarCode untuk .NET
 
 Dalam tutorial ini Anda akan belajar cara **menghasilkan kode batang DataMatrix** menggunakan mode pengkodean Bytes dan kemudian **membaca kode batang DataMatrix** kembali dengan Aspose.BarCode untuk .NET. Baik Anda sedang membangun sistem manajemen gudang atau aplikasi tiket seluler, panduan kode batang langkah demi langkah di bawah ini menunjukkan secara tepat cara mengkonfigurasi pengaturan generator kode batang, menghasilkan gambar berkualitas tinggi, dan mendekodenya kembali—semua dalam beberapa baris C#.
@@ -203,10 +199,3 @@ A: Ya, Anda dapat memperoleh lisensi sementara untuk Aspose.BarCode untuk .NET d
 - [Menguasai Pengkodean DataMatrix dalam ASCII dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Baca kode batang DataMatrix C# – Hasilkan Mode DataMatrix (Auto)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Cara Menghasilkan Kode Batang DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

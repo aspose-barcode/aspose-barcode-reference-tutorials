@@ -32,10 +32,6 @@ title: バーコード画像 PNG チュートリアル – C#で郵便バーコ�
 url: /ja/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode image png チュートリアル – C# で郵便バーコードを生成
 
 Ever wondered how to turn a string of numbers into a crisp **barcode image png** using C#? You're not the only one. Whether you're building a shipping label system or just need a quick way to visualize postal codes, creating a barcode image png is a handy skill to have. In this guide we'll walk through the entire process—from setting the pixel size to creating a Planet barcode and an RM4SCC barcode—so you can generate postal barcode images in minutes.
@@ -258,8 +254,3 @@ C# で **barcode image png** ファイルを生成するために必要なすべ
 - [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [.NET 用 Aspose.BarCode で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [バーコード画像 C# の作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

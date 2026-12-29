@@ -31,10 +31,6 @@ title: C#でPDF417バーコードを生成する – バーコードジェネレ
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを生成 – バーコードジェネレータガイド
 
 .NET アプリケーションで **PDF417 バーコードを生成** する必要がある場合、このガイドで手順をすべて解説します。Aspose.BarCode ライブラリを使用すれば、バイナリデータをエンコードし、PDF417 エンコーダをバイナリモードに切り替え、数行の C# コードだけで高解像度 PNG 画像を出力できます。
@@ -94,8 +90,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 ## 手順 4: バーコードジェネレータを初期化し、PDF417 をバイナリモードに設定
 
-
-
 ---
 
 ## 次に学ぶべきこと
@@ -105,8 +99,3 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 - [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

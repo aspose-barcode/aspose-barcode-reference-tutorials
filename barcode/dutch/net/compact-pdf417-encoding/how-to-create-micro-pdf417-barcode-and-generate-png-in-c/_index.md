@@ -33,10 +33,6 @@ title: Hoe maak je een micro‑pdf417‑barcode en genereer je een PNG in C#
 url: /nl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe micro pdf417 barcode te maken en PNG te genereren in C#
 
 Als je een **micro pdf417 barcode** moet **maken** voor een ticketsysteem, inventarislabel of mobiele app, laat deze gids je precies zien **hoe je een barcode PNG genereert** met C#. Je krijgt een compleet, uitvoerbaar programma, een uitleg van elke configuratie‑optie, en tips voor het omgaan met veelvoorkomende randgevallen.
@@ -173,8 +169,3 @@ Open `output.png` in een willekeurige afbeeldingsviewer. Het bestand moet een sc
 * **Hoe QR‑codes te maken met Aspose.BarCode** – vergelijkbare workflow, andere symbologie.  
 * **Barcode PNG insluiten in een HTML‑e‑mail** – base64‑codeer de afbeelding en voeg deze in met `<img src="data:image/png;base64,…">`.  
 * **Barcode‑PDF’s genereren** – combineer de PNG met een PDF‑bibliotheek zoals 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

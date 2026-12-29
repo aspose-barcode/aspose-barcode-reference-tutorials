@@ -62,10 +62,6 @@ title: สร้างบาร์โค้ด PNG ด้วย Python – ค�
 url: /th/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PNG ของบาร์โค้ดใน Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างไฟล์ PNG ของบาร์โค้ด** จากแอปพลิเคชัน Python ของคุณ บทเรียนนี้จะแสดงให้คุณเห็นอย่างชัดเจน เราจะอธิบาย **วิธีสร้างภาพบาร์โค้ด** ด้วย Aspose.BarCode และโดยเฉพาะ **การสร้างบาร์โค้ด Planet** พร้อมขนาดที่กำหนดเอง
@@ -254,8 +250,3 @@ except Exception as e:
 ---
 
 ###
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

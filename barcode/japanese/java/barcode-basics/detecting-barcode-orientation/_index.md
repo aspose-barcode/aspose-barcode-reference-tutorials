@@ -57,10 +57,6 @@ url: /ja/java/barcode-basics/detecting-barcode-orientation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java バーコードリーダーライブラリ: Aspose.BarCodeでバーコードの向き検出
 
 ## はじめに
@@ -176,10 +172,3 @@ A5: 包括的なコードサンプルと例については[Aspose.BarCode ドキ
 - [画像からバーコードを読み取る – Aspose.BarCode を使用した Java でのバーコード領域抽出のマスター](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Java でバーコードを読み取る: 高速画像処理のための高性能バーコードリーダー](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Aspose.BarCode を使用して Java で 1D バーコードを読み取る方法](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

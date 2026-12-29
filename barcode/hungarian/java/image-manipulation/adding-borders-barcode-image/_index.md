@@ -17,10 +17,6 @@ url: /hu/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkód képet Java-ban – Szegély hozzáadása az Aspose segítségével
 
 A vonalkód képek létrehozása Java-ban gyakori igény, és sok fejlesztő arra kíváncsi, **hogyan adhatunk hozzá szegélyt**, hogy a vonalkód kiemelkedjen a nyomtatott dokumentumokon vagy a képernyőkön. Ebben az útmutatóban **vonalkód képet Java-ban hozunk létre**, és megtanulja, hogyan **generáljon vonalkódot szegéllyel** az Aspose.BarCode könyvtár segítségével, amely teljes irányítást biztosít a stílus, a szélesség, a szín és a margók felett.
@@ -175,10 +171,3 @@ Most már rendelkezik egy teljes, vég‑től‑végig megoldással a **creating
 **Utolsó frissítés:** 2026-04-12  
 **Tesztelve a következővel:** Aspose.BarCode 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

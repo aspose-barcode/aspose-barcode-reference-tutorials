@@ -33,10 +33,6 @@ title: Πώς να δημιουργήσετε εικόνες γραμμωτού 
 url: /el/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνες barcode με προσαρμοσμένο μέγεθος σε C#
 
 Αν χρειάζεστε **πώς να δημιουργήσετε barcode** για ταχυδρομική αυτοματοποίηση, παρακολούθηση αποθεμάτων ή εισιτήρια εκδηλώσεων, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση σε C#. Θα μάθετε επίσης **πώς να αλλάξετε το μέγεθος του barcode** και **πώς να εξάγετε αρχεία εικόνας barcode** σε μορφή PNG χωρίς να αφήσετε το IDE σας.
@@ -190,8 +186,3 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ url: /zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 為 Code 16K 建立 .NET 條碼靜止區
 
 ## 介紹
@@ -161,14 +157,8 @@ A: 有，您可在此取得 Aspose.BarCode for .NET 的免費試用 [here](https
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何自訂條碼 – 使用 .NET 進行 Code 16K 編碼](/barcode/net/code-16k-encoding/)
 - [條碼產生器教學 C# – 使用 Aspose.BarCode for .NET 自訂 Code 16K 條碼長寬比](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

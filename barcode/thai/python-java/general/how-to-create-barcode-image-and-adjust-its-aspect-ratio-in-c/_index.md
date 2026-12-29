@@ -62,10 +62,6 @@ title: วิธีสร้างภาพบาร์โค้ดและป�
 url: /th/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นอย่างชัดเจน **วิธีปรับอัตราส่วนภาพ** สำหรับบาร์โค้ด DataBar stacked omni‑directional ซึ่งเป็นความต้องการที่มักพบในแอปพลิเคชันด้านการค้าปลีกและโลจิสติกส์
@@ -207,8 +203,3 @@ foreach (var gtin in gtins)
 - [วิธีสร้างบาร์โค้ด databar stacked ใน C# ด้วย Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode ใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [วิธีปรับขนาดบาร์โค้ด – อัตราส่วน Codablock F ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

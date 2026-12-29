@@ -35,10 +35,6 @@ title: 'Barcode Generator Tutorial: Hoe PDF417-barcode te genereren in C#'
 url: /nl/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator Tutorial – Genereer PDF417 Barcode in C#
 
 Heb je je ooit afgevraagd hoe je een reeks Griekse letters kunt omzetten in een scanbare PDF417 barcode? In deze **barcode generator tutorial** lopen we alles door wat je moet weten, van het installeren van de bibliotheek tot het opslaan van de afbeelding op schijf. Aan het einde heb je een volledig functioneel C# programma dat **PDF417 barcode genereert** met de juiste ECI‑codering.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een barcode – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes‑codering met barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Hoe genereer je een barcode – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

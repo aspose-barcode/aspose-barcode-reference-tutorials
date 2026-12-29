@@ -50,10 +50,6 @@ title: Как сгенерировать штрих‑код DataMatrix в Pytho
 url: /ru/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать DataMatrix штрих‑код в Python с Aspose.BarCode
 
 Если вам нужно **генерировать DataMatrix штрих‑код** в Python, одновременно **кодируя русский текст**, это руководство покажет вам точные шаги. Вы увидите полный, исполняемый пример, который создает расширенный codetext, настраивает штрих‑код и сохраняет изображение в одном скрипте.
@@ -241,8 +237,3 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 - [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode для .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Генерация DataMatrix штрих‑кода в ASCII‑режиме с Aspose.BarCode для .NET (C#)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

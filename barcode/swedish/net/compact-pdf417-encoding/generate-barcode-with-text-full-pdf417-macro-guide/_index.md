@@ -31,10 +31,6 @@ title: Generera streckkod med text – Fullständig PDF417 Macro-guide
 url: /sv/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera streckkod med text – Fullständig PDF417 Macro-guide
 
 Har du någonsin undrat **hur man genererar PDF417**-streckkoder som också inbäddar anpassad text? I den här handledningen kommer du att se exakt hur du **genererar streckkod med text** med Aspose.BarCode för .NET, och vi går igenom alla inställningar du behöver för en Macro PDF417-symbol. Inga onödigheter, bara ett komplett, körbart exempel som du kan lägga in i ditt projekt idag.
@@ -235,8 +231,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna i 
 - [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

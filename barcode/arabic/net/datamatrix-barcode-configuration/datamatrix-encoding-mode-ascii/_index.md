@@ -55,10 +55,6 @@ url: /ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود DataMatrix في وضع ASCII باستخدام Aspose.BarCode لـ .NET
 
 ## مقدمة
@@ -195,11 +191,6 @@ generator.Save(filePath, BarCodeImageFormat.Png);
 - [قراءة باركود DataMatrix C# – توليد وضع DataMatrix (تلقائي)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [كيفية توليد باركودات DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -223,6 +214,3 @@ using (BarcodeGenerator gen = new BarcodeGenerator(EncodeTypes.DataMatrix, "Aspo
     gen.Save($"{path}DataMatrixEncodeModeASCII.png", BarCodeImageFormat.Png);
 }
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

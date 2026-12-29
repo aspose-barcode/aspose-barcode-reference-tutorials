@@ -62,10 +62,6 @@ title: C# में DataBar Stacked के साथ बारकोड का �
 url: /hi/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DataBar Stacked के साथ बारकोड आकार कैसे बदलें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड आकार कैसे बदलें** की आवश्यकता है, तो यह गाइड DataBar Stacked Omni‑Directional बारकोड जेनरेटर का उपयोग करके सटीक चरण दिखाता है। आप देखेंगे कि पिक्सेल में X‑डायमेंशन को कैसे नियंत्रित करें, बारकोड का एस्पेक्ट रेशियो कैसे समायोजित करें, और परिणाम को PNG फ़ाइल के रूप में कैसे सहेजें।
@@ -205,8 +201,3 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 - [बारकोड आकार कैसे समायोजित करें – Codablock F एस्पेक्ट रेशियो Aspose.BarCode for .NET के साथ](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [One-Dimensional Databar के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें Aspose.BarCode for .NET के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

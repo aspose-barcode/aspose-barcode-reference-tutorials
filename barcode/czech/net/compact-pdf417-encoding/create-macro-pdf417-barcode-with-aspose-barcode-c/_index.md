@@ -38,10 +38,6 @@ title: Vytvořte makro PDF417 čárový kód pomocí Aspose.BarCode (C#)
 url: /cs/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte makro PDF417 čárový kód s Aspose.BarCode (C#)
 
 Pokud potřebujete **vytvořit makro PDF417 čárový kód** v .NET aplikaci, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.BarCode. Uvidíte kompletní, spustitelný příklad, který **generuje čárový kód s Aspose**, nastavuje všechna makro‑specifická pole a uloží výsledek jako PNG obrázek.
@@ -204,8 +200,6 @@ Tento úryvek ukazuje, jak programově načíst zpět makro metadata, což potvr
 
 Níže je kompletní program, který můžete zkopírovat, vložit a spustit bez úprav (za předpokladu, že je nainstalován NuGet balíček).
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -213,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad Aspose čárového kódu: generování Macro PDF417 v C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Vytvoření metadat PDF417 čárového kódu v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Jak vygenerovat obrázek PDF417 čárového kódu v C# s Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

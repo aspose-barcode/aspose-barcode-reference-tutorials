@@ -37,10 +37,6 @@ title: Πώς να ανακτήσετε πληροφορίες Aspose.Barcode σ
 url: /el/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση πληροφοριών Aspose.Barcode σε Python – πλήρης οδηγός
 
 Αν χρειάζεστε να ανακτήσετε πληροφορίες Aspose.Barcode σε Python, αυτό το άρθρο σας δείχνει ακριβώς πώς να το κάνετε. Στο τέλος του οδηγού θα δείτε το όνομα του προϊόντος, την έκδοση του assembly, την έκδοση του αρχείου, τους κύριους και δευτερεύοντες αριθμούς, και την ημερομηνία κυκλοφορίας να εκτυπώνονται στην κονσόλα.
@@ -167,8 +163,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [Πώς να εκτυπώσετε την έκδοση της βιβλιοθήκης σε Python χρησιμοποιώντας Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Πώς να εμφανίσετε πληροφορίες από μια βιβλιοθήκη barcode σε Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Πώς να ορίσετε άδεια στο Aspose.BarCode για Python – Πλήρης οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีสร้างบาร์โค้ด Postal Planet ด้�
 url: /th/python-java/general/how-to-create-postal-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรหัสบาร์โค้ด Postal Planet ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **สร้างรหัสบาร์โค้ด Postal Planet** เป็นภาพในแอปพลิเคชัน .NET นี้ คู่มือจะแสดงวิธีแก้ที่พร้อมใช้งาน ไม่ว่าคุณจะกำลังสร้างระบบป้ายจดหมายหรือเครื่องมือยืนยันที่อยู่ คุณจะได้เห็นวิธีสร้างทั้งแบบแถบเต็มและแถบว่างโดยใช้คลาส Aspose.Barcode `BarcodeGenerator`
@@ -176,8 +172,3 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 - [สร้างภาพ Planet Barcode ใน C# – วิธีสร้างรหัสไปรษณีย์](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)  
 - [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)  
 - [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

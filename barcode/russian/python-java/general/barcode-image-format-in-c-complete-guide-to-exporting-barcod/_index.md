@@ -36,10 +36,6 @@ title: Формат изображения штрихкода в C# – Пол�
 url: /ru/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формат изображения штрих‑кода в C# – Полное руководство по экспорту штрих‑кодов
 
 Задумывались ли вы когда‑нибудь, почему некоторые изображения штрих‑кодов выглядят размыто, а другие — чётко, как лезвие? **Формат изображения штрих‑кода** — это скрытый рычаг, который определяет, считывает ли ваш сканер код с первой попытки или выдаёт ошибку. В этом руководстве мы ответим на вопрос **how to export barcode** из C# и предоставим вам полный контроль над **custom barcode dimensions**, особенно над **barcode pixel height**, которую многие разработчики упускают из виду.
@@ -216,8 +212,3 @@ namespace BarcodeDemo
 - [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Создать изображение штрих‑кода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Создать изображение DotCode‑штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

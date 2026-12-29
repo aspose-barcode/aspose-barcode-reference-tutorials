@@ -34,10 +34,6 @@ title: 'Hướng Dẫn Tạo Mã Vạch: Cách Tạo Mã PDF417 trong C#'
 url: /vi/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo mã vạch – Tạo mã vạch PDF417 trong C#
 
 Bạn có bao giờ tự hỏi làm thế nào để chuyển một chuỗi các ký tự Hy Lạp thành mã vạch PDF417 có thể quét được không? Trong **barcode generator tutorial** này, chúng tôi sẽ hướng dẫn từng bước mọi thứ bạn cần biết, từ cài đặt thư viện đến lưu hình ảnh lên đĩa. Khi kết thúc, bạn sẽ có một chương trình C# hoạt động đầy đủ mà **generates PDF417 barcode** với mã hoá ECI đúng.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

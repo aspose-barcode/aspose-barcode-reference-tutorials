@@ -36,10 +36,6 @@ url: /pl/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dostosować kod kreskowy – kodowanie Code 16K w .NET
 
 ## Wprowadzenie
@@ -112,15 +108,8 @@ A: Skorzystaj z metody `Validate` Aspose.BarCode lub dowolnego zewnętrznego wer
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane poradniki
 
 - [poradnik generatora kodów kreskowych c# – Dostosuj współczynniki proporcji kodu 16K z Aspose.BarCode dla .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Jak utworzyć strefę ciszy kodu 16K przy użyciu Aspose.BarCode dla .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Kompleksowe poradniki i przykłady Aspose.BarCode dla .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

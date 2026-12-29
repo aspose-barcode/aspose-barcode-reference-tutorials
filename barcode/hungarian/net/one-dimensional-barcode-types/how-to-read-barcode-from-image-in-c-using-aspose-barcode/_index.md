@@ -56,10 +56,6 @@ title: Hogyan olvassunk be vonalkódot képből C#-ban az Aspose.BarCode haszná
 url: /hu/net/one-dimensional-barcode-types/how-to-read-barcode-from-image-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a vonalkódot egy képről C#-ban az Aspose.BarCode használatával
 
 Ha **hogyan olvassuk be a vonalkódot egy képről** egy .NET alkalmazásban, ez az útmutató bemutatja a pontos lépéseket az Aspose.BarCode segítségével. Akár beolvasott dokumentumokat, nyugtákat vagy készletcímkéket dolgozol fel, megmutatjuk, hogyan olvassuk be a vonalkódot, hogyan nyerjük ki a Macro PDF417 metaadatokat, és hogyan kezeljük a tipikus szélsőséges eseteket.
@@ -300,8 +296,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód beolvasása képről C# – teljes útmutató Macro PDF417-vel](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Hogyan hozzunk létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [Hogyan olvassuk be a PDF417 vonalkódot C#-ban – teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

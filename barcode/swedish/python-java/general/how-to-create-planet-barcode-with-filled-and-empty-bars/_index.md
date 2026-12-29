@@ -54,10 +54,6 @@ title: Hur man skapar planetstreckkod med fyllda och tomma staplar
 url: /sv/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar planet barcode med fyllda och tomma staplar
 
 Om du behöver **skapa planet barcode**-bilder i C#, visar den här guiden exakt hur du genererar både versioner med fyllda staplar och tomma staplar. Du får se hur du ställer in stapelbredden (X‑dimension), växlar `FilledBars`‑egenskapen och sparar resultaten som PNG‑filer – allt med Aspose.Barcode‑biblioteket.
@@ -235,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

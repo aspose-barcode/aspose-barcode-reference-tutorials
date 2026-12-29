@@ -35,10 +35,6 @@ title: Считывание штрихкода с изображения в C# 
 url: /ru/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Считывание штрихкода с изображения в C# – руководство BarCodeReader
 
 Если вам нужно **считать штрихкод с изображения** в приложении .NET, это руководство покажет, как сделать это с помощью класса `BarCodeReader`. Вы также узнаете, как **считать несколько штрихкодов C#**, декодировать символ PDF417 и получите полный **пример C# BarCodeReader**, который можно скопировать в свой проект.
@@ -246,14 +242,8 @@ PDF417 text: 0987654321
 
 ## Что следует изучить дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в своих проектах.
 
 - [Как считывать DataMatrix штрихкоды с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Считывание DataMatrix штрихкода C# – режим генерации DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Считывание штрихкода с изображения – мастерство извлечения области штрихкода в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

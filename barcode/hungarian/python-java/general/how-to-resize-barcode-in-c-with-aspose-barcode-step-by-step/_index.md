@@ -49,10 +49,6 @@ title: Hogyan méretezzük át a vonalkódot C#-ban az Aspose.BarCode használat
 url: /hu/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezhetünk át vonalkódot C#-ban az Aspose.BarCode segítségével – lépésről‑lépésre útmutató
 
 Ha **hogyan méretezhetünk át vonalkódot** kell egy .NET alkalmazásban, ez a bemutató pontos kódot mutat, amelyet ma másol‑beilleszthetsz és futtathatsz. Megtanulod, hogyan **generálj vonalkódot C#‑ban**, állítsd be a vonalmagasságot, és **exportáld a vonalkód képét** fájlokba anélkül, hogy elhagynád az IDE‑t.
@@ -252,8 +248,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

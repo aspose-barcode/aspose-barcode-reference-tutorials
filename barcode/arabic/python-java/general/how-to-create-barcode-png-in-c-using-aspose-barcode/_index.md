@@ -44,10 +44,6 @@ title: كيفية إنشاء صورة باركود PNG في C# باستخدام 
 url: /ar/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود PNG في C# باستخدام Aspose.Barcode
 
 إذا كنت بحاجة إلى **إنشاء صور باركود PNG** من كود C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواءً كنت تبني نظام ملصقات بريدية أو تطبيق نقطة بيع، ستتعلم مثالًا كاملاً على **مولد الباركود** ينتج باركود Planet، ويسمح لك **بتخصيص حجم الباركود**، ويحفظ النتيجة كصورة PNG.
@@ -229,8 +225,3 @@ dotnet run
 - [كيفية إنشاء صورة باركود PNG في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [كيفية إنشاء صورة باركود PNG بنسبة أبعاد مخصصة في C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

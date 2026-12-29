@@ -16,10 +16,6 @@ url: /ru/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода Java – добавить границу с Aspose
 
 Создание изображений штрих‑кодов в Java — распространённая задача, и многие разработчики задаются вопросом, **как добавить границу**, чтобы штрих‑код выделялся на печатных документах или экранах. В этом руководстве вы **создадите изображение штрих‑кода Java** и узнаете, как **сгенерировать штрих‑код с границей** с помощью библиотеки Aspose.BarCode, получив полный контроль над стилем, шириной, цветом и отступами.
@@ -175,10 +171,3 @@ A: Да, вы можете ознакомиться с полным наборо
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.BarCode 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

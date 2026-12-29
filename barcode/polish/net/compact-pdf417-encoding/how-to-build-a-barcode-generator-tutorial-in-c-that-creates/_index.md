@@ -70,10 +70,6 @@ title: Jak zbudować samouczek generatora kodów kreskowych w C#, który tworzy 
 url: /pl/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć samouczek generatora kodów kreskowych w C#, który tworzy kompaktowe kody PDF417
 
 Jeśli szukasz **samouczka generatora kodów kreskowych**, który przeprowadzi Cię przez każdy wiersz kodu, trafiłeś we właściwe miejsce. Ten przewodnik pokazuje, jak **generate PDF417 barcode** obrazy, **create compact barcode** pliki i demonstruje najlepsze praktyki dla scenariuszy **c# generate pdf417**.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zapisać kod kreskowy w C# – generowanie kodów PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Jak wygenerować kod PDF417 w C# z własnymi wymiarami](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Generowanie kodu PDF417 z ustawieniami kompaktowymi w C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Python'da Aspose.Barcode Bilgilerini Nasıl Alırsınız – Adım Adım 
 url: /tr/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose.Barcode bilgilerini alın – tam kılavuz
 
 Python'da Aspose.Barcode bilgilerini almanız gerekiyorsa, bu makale tam olarak nasıl yapılacağını gösterir. Kılavuzun sonunda ürün adı, derleme (assembly) sürümü, dosya sürümü, ana ve yan (major ve minor) numaraları ve yayın tarihinin konsola yazdırıldığını göreceksiniz.
@@ -167,8 +163,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Python'da Aspose.Barcode kullanarak kütüphane sürümünü nasıl yazdırılır](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Python'da bir barkod kütüphanesinden bilgiyi nasıl görüntülenir](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Python için Aspose.BarCode'da Lisans Nasıl Ayarlanır – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

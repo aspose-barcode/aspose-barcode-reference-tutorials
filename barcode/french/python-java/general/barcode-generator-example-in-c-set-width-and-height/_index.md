@@ -36,10 +36,6 @@ title: Exemple de générateur de code‑barres en C# – définir la largeur et
 url: /fr/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de générateur de code-barres en C# – définir la largeur et la hauteur
 
 Si vous avez besoin d'un **exemple de générateur de code-barres** en C#, ce guide vous montre comment définir la largeur de la dimension X, comment modifier la hauteur des barres, et comment générer un fichier image de code-barres. Vous verrez un programme complet et exécutable qui produit deux fichiers PNG avec des hauteurs différentes.
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment générer un code-barres - Types de codes-barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
 - [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/english/net/itf-14-barcode-customization/)
 - [Comment générer des codes-barres DataMatrix (ECC 200) avec Aspose.BarCode pour .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

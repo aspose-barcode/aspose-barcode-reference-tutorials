@@ -32,10 +32,6 @@ title: Tạo mã vạch Databar Expanded trong Java – hướng dẫn đầy đ
 url: /vi/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo databar expanded barcode trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **tạo databar expanded barcode** trong Java, hướng dẫn này sẽ cho bạn thấy chính xác **cách tạo hình ảnh databar** bằng thư viện Aspose.BarCode. Bạn cũng sẽ học cách cấu hình **các hàng của barcode generator** và **xuất tệp hình ảnh barcode** ở định dạng PNG.
@@ -169,8 +165,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo barcode java: Tạo hình ảnh Barcode chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Hướng dẫn databar expanded stacked barcode – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Cách tạo mã vạch Databar đa hướng trong C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

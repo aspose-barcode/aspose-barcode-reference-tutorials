@@ -50,10 +50,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 ใน C# พ�
 url: /th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 ใน C# พร้อมการสนับสนุน macro
 
 หากคุณต้องการสร้างบาร์โค้ด PDF417 ใน C# คู่มือนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะกำลังสร้างระบบป้ายกำกับโลจิสติกส์หรือเข้ารหัสบล็อกข้อมูลขนาดใหญ่ คุณจะได้เห็นวิธีกำหนดค่าการตั้งค่าบาร์โค้ด PDF417 การสร้างบาร์โค้ด Macro PDF417 และบันทึกผลลัพธ์เป็นภาพ PNG
@@ -207,8 +203,3 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [วิธีสร้างบาร์โค้ด macro PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [วิธีบันทึกบาร์โค้ดและสร้าง PDF417 ด้วย Aspose ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

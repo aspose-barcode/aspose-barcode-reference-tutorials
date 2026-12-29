@@ -33,10 +33,6 @@ title: Jak vytvořit příklad generátoru čárových kódů v C#
 url: /cs/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad generátoru čárových kódů v C# – kompletní programovací průvodce
 
 Pokud potřebujete **příklad generátoru čárových kódů** pro projekt .NET, tento průvodce vám přesně ukáže, jak vytvořit, nakonfigurovat a uložit DataBar Omni‑Directional čárový kód pomocí C#. Naučíte se, jak změnit výšku, upravit rozměry čárového kódu a vytvořit vysoce kvalitní PNG obrázek – vše v jediné spustitelné konzolové aplikaci.
@@ -261,17 +257,10 @@ Dále prozkoumejte související témata, jako je **vytváření QR kódů s Asp
 
 Šťastné programování a ať jsou vaše čárové kódy vždy skenovatelné!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

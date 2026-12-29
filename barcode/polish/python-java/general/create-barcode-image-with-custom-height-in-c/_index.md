@@ -37,10 +37,6 @@ title: Utwórz obraz kodu kreskowego o niestandardowej wysokości w C#
 url: /pl/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz kodu kreskowego o niestandardowej wysokości w C#
 
 Jeśli potrzebujesz **utworzyć obraz kodu kreskowego** i kontrolować jego wymiary, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając z biblioteki Aspose.BarCode .NET możesz wygenerować kod GS1‑Databar Omni‑Directional, a następnie **jak dostosować wysokość**, aby spełnić dowolne wymagania układu.
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Przykład generatora kodów kreskowych – tworzenie kodów Planet i RM4SCC z niestandardową wysokością](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [Jak utworzyć kod rm4scc i kontrolować jego wysokość w C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

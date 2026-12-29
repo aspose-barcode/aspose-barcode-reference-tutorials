@@ -64,10 +64,6 @@ title: Δημιουργία μεταδεδομένων barcode PDF417 σε C# �
 url: /el/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μεταδεδομένων barcode PDF417 σε C# – Πλήρης οδηγός βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **δημιουργήσετε μεταδεδομένα barcode PDF417** σε C# αλλά δεν ήσασταν σίγουροι ποιες ιδιότητες πρέπει να ρυθμίσετε; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν δυσκολίες όταν η προδιαγραφή απαιτεί στοιχεία όπως IDs αρχείων, αριθμούς τμημάτων ή προσαρμοσμένες χρονικές σφραγίδες.  
@@ -288,10 +284,3 @@ class Program
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: C#'te PDF417 Barkod Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 Barkod Oluşturma – Tam Adım‑Adım Kılavuz
 
 PDF417 **barkod oluşturma** ihtiyacınız oldu mu ama hangi kütüphane ya da ayarları seçeceğinizden emin değildiniz? Yalnız değilsiniz—birçok geliştirici GS1‑Micro‑PDF417 ile ilk kez uğraşırken bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır C# kodu ile mükemmel biçimlendirilmiş bir barkod oluşturabilir, görünümünü ayarlayabilir ve görüntüyü doğrudan diske kaydedebilirsiniz.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [PDF417 Compact Barkod Oluşturma – Aspose.BarCode ile](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [ITF-14 için Barkod Sessiz Bölgesi Oluşturma – Aspose.BarCode for .NET Kullanarak](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [.NET'te Hata Düzeltmeli Aztec Barkod Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

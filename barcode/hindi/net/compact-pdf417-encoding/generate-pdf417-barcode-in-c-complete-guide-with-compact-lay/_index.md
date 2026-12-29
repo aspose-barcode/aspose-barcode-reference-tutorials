@@ -52,10 +52,6 @@ title: C# में PDF417 बारकोड जेनरेट करें �
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड जनरेट करें – पूर्ण गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जनरेट** करना है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि कैसे करना है। आप एक संक्षिप्त, प्रोडक्शन‑रेडी उदाहरण देखेंगे जो एक कॉम्पैक्ट PDF417 बारकोड बनाता है, X‑डायमेंशन को कस्टमाइज़ करता है, और परिणाम को PNG इमेज के रूप में सेव करता है।
@@ -243,8 +239,3 @@ generator = new BarcodeGenerator(EncodeTypes.Pdf417, base64);
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

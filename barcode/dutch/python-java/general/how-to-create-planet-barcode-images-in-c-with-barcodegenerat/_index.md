@@ -33,10 +33,6 @@ title: Hoe planet-barcode‑afbeeldingen te maken in C# met BarcodeGenerator
 url: /nl/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe planet barcode‑afbeeldingen te maken in C# met BarcodeGenerator
 
 Als je **planet barcode**‑afbeeldingen moet maken in een .NET‑applicatie, laat deze tutorial je de exacte stappen zien. Je leert hoe je zowel een gevulde als een lege Planet‑barcode kunt genereren, de balkbreedte kunt aanpassen en de resultaten kunt exporteren als PNG‑bestanden — allemaal met de Aspose.BarCode for .NET‑bibliotheek.
@@ -210,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Planet Barcode maken in C# – volledige stap‑voor‑stap gids](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – Planet barcode en RM4SCC voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Postbarcode genereren in C# – volledige gids met Planet barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

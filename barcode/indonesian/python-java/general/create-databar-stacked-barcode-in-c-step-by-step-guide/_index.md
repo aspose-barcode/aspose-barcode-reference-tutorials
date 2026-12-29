@@ -37,10 +37,6 @@ title: Buat kode batang databar bertumpuk di C# – panduan langkah demi langkah
 url: /id/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat databar stacked barcode di C# – panduan langkah demi langkah
 
 Jika Anda perlu **create databar stacked barcode** gambar di C#, panduan ini menunjukkan secara tepat cara melakukannya menggunakan library Aspose.BarCode. Anda akan belajar mengatur dimensi X, mengubah rasio aspek barcode, dan menyimpan hasilnya sebagai file PNG—semua dalam beberapa langkah singkat.
@@ -185,8 +181,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 
 - [Penyesuaian Tinggi Barcode Databar Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hasilkan gambar barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

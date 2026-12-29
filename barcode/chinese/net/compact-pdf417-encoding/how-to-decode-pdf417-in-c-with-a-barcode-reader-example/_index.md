@@ -30,10 +30,6 @@ title: 如何在 C# 中使用条码阅读器示例解码 PDF417
 url: /zh/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用条码读取器示例解码 PDF417
 
 如果你需要在 C# 中解码 PDF417，本指南将逐步演示如何从图像文件中解码 PDF417。你将学习如何从图像读取条码、访问扩展的 Macro PDF417 字段，并将该解决方案集成到任何 .NET 项目中。
@@ -221,7 +217,6 @@ Decoding complete.
 
 接下来，可探索 **读取 QR 码**、**批量条码处理** 与 **生成 PDF417 条码** 等相关主题，进一步丰富你的文档自动化工具箱。欢迎尝试不同的图像来源、将代码集成到 ASP.NET 服务，或将提取的元数据存入数据库。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -229,8 +224,3 @@ Decoding complete.
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Read barcode from image – C# barcode reader example](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

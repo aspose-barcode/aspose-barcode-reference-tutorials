@@ -57,10 +57,6 @@ title: Как создать изображение штрихкода с пом
 url: /ru/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода с Aspose.Barcode на C#
 
 Если вам нужно **создать изображение штрихкода** в .NET‑приложении, Aspose.Barcode делает это простым. В этом руководстве показано, как **создать PNG‑изображение штрихкода**, настроить размеры штрихкода и правильно **сохранить файлы штрихкода** на диск.
@@ -265,8 +261,3 @@ catch (Exception ex)
 - [Как сгенерировать изображение штрихкода с настройкой дополнительного пространства с помощью Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Создать изображение штрихкода DotCode — строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Как сгенерировать Aztec‑штрихкод с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

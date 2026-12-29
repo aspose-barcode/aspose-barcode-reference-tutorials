@@ -29,10 +29,6 @@ title: 如何在 C# 中使用 DataBar 堆叠全向条码创建条码图像
 url: /zh/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用堆叠全向 DataBar 创建条形码图像
 
 如果您需要在 .NET 应用程序中**创建条形码图像**，本教程提供一个完整、可直接运行的解决方案。您将准确看到如何使用 **Barcode Generator C#** API 生成堆叠全向 DataBar，这正是 *how to generate databar* 查询所涉及的格式。
@@ -199,8 +195,3 @@ namespace BarcodeDemo
 - [如何使用 barcode generator C# 创建 DataBar 条形码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [如何使用 barcode generator C# 创建 DataBar 全向条形码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [如何在 C# 中创建堆叠 DataBar 条形码 – 步骤指南](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

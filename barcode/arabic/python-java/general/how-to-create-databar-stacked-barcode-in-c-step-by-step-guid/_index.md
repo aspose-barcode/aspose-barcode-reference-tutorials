@@ -35,10 +35,6 @@ title: كيفية إنشاء باركود داتابار مكدس في C# – د
 url: /ar/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شريط بيانات باركود مكدس في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء شريط بيانات باركود مكدس** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى كيفية ضبط البُعد X، وتغيير نسبة العرض إلى الارتفاع، وحفظ الباركود كملفات PNG.
@@ -214,8 +210,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء صور PNG لشريط البيانات باستخدام C# و Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [كيفية ضبط الأعمدة لشريط بيانات موسع مكدس – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [شريط بيانات مكدس متعدد الاتجاهات في C# – دليل كامل](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

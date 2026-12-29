@@ -62,10 +62,6 @@ title: C# में PDF417 बारकोड बनाएं – पूर्�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी .NET ऐप में **PDF417 बारकोड बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। चाहे आप बोर्डिंग‑पास प्रिंटर, वेयरहाउस स्कैनर बना रहे हों, या सिर्फ 2‑D बारकोड के साथ प्रयोग कर रहे हों, PDF417 को चलाना आपके सोचे से आसान है।
@@ -260,8 +256,3 @@ Aspose.BarCode एवाल्यूएशन मोड में काम क�
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

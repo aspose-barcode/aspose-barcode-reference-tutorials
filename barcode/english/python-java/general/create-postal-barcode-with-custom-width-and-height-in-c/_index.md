@@ -33,10 +33,6 @@ title: Create postal barcode with custom width and height in C#
 url: /python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create postal barcode with custom width and height in C#
 
 If you need to **create postal barcode** images in C#, this guide shows you how to generate Planet and RM4SCC barcodes with exact dimensions. By the end of the first two sentences you’ll know the exact API calls to **set width** and **change barcode height**, so you can produce scannable barcodes that match postal service specifications.
@@ -193,17 +189,10 @@ Next, you might explore:
 
 Feel free to experiment with different dimensions, encodings, and output formats to fit your specific mailing workflow. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

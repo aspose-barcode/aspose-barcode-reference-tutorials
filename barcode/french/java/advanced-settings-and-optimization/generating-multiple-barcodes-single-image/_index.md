@@ -57,10 +57,6 @@ url: /fr/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code QR Java – générer plusieurs codes-barres sur une image
 
 ## Introduction
@@ -245,10 +241,3 @@ A : Vérifiez que les calculs de `offset` et de la taille de la toile tiennent
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

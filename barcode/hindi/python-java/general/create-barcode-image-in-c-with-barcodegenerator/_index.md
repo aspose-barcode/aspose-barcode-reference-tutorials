@@ -51,10 +51,6 @@ title: BarCodeGenerator के साथ C# में बारकोड इम�
 url: /hi/python-java/general/create-barcode-image-in-c-with-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में BarCodeGenerator के साथ बारकोड इमेज बनाएं
 
 यदि आपको .NET एप्लिकेशन में **बारकोड इमेज बनानी** है, तो यह गाइड आपको `BarCodeGenerator` क्लास का उपयोग करके ठीक‑ठीक बताता है कि कैसे करें। चाहे आप रिटेल POS सिस्टम बना रहे हों या इन्वेंटरी‑ट्रैकिंग टूल, आप DataBar प्रतीक जेनरेट करना, बारकोड इमेज का आकार नियंत्रित करना, और एक ही रन में कई बारकोड बनाना सीखेंगे।
@@ -217,15 +213,8 @@ foreach (var file in files)
 
 नीचे वह पूर्ण प्रोग्राम है जो इनिशियलाइज़ेशन से लेकर सत्यापन तक सभी चरणों को सम्मिलित करता है। कोड को नई कंसोल प्रोजेक्ट में कॉपी करें और चलाएँ।
 
-
-
 ## अब आपको आगे क्या सीखना चाहिए?
 
 - [बारकोड इमेज जेनरेट करें – GS1 कूपन UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

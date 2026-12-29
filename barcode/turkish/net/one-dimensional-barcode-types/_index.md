@@ -7,12 +7,7 @@ weight: 25
 url: /tr/net/one-dimensional-barcode-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tek Boyutlu Barkod Çeşitleri
-
 
 ## giriiş
 
@@ -108,9 +103,3 @@ Aspose.BarCode kullanarak C# ile bir görüntüden barkod okuma adımlarını ö
 Bu eğitim serisinde, konfigürasyon ve özelleştirmelerine odaklanarak tek boyutlu barkod türlerinin dünyasına daldık. Aspose.BarCode for .NET ile süreç basitleştirilerek ihtiyaçlarınıza uygun barkodlar oluşturabilmenizi sağlar. Dolayısıyla, ister deneyimli bir geliştirici olun ister yeni başlıyor olun, bu eğitimler .NET projelerinizde tek boyutlu barkodların gücünden yararlanmanıza yardımcı olacaktır. Şimdi başlayın ve barkod teknolojisinin potansiyelini ortaya çıkarın!
 
 Bu makaleyle yalnızca çeşitli tek boyutlu barkod türleri hakkında bilgi edinmekle kalmayacak, aynı zamanda bunları projelerinizde uygulama konusunda özgüven sahibi olacaksınız. Mutlu kodlama!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

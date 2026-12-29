@@ -67,10 +67,6 @@ title: كيفية حفظ الباركود في C# – دليل شامل لإنش
 url: /ar/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود في C# – دليل شامل لإنشاء الباركود
 
 حفظ صور الباركود في C# هو طلب شائع عندما تحتاج إلى تضمين باركودات بريدية في الفواتير، ملصقات الشحن، أو بطاقات الجرد. يوضح هذا الدليل خطوة بخطوة سير عمل **c# barcode generator** العملي، بدءًا من إنشاء باركود Planet وحتى تصدير ملفات PNG للباركود المملوء والباركود الفارغ.
@@ -256,8 +252,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية إنشاء باركودات DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

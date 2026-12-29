@@ -55,10 +55,6 @@ title: كيفية إنشاء باركود PDF417 باستخدام Aspose – د�
 url: /ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل
 
 هل تساءلت يومًا **كيف تولد باركود PDF417** باستخدام Aspose دون الغوص في وثائق API اللامتناهية؟ لست وحدك. سواء كنت تبني نظام تذاكر، أو ملصق شحن، أو مستندًا آمنًا، فإن إتقان **كيف تولد PDF417** مهارة مفيدة لأي مطور .NET.
@@ -244,8 +240,3 @@ PDF417 barcode generated successfully!
 - [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

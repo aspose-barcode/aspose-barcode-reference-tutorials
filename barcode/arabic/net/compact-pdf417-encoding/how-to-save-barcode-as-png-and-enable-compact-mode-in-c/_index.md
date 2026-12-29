@@ -59,10 +59,6 @@ title: كيفية حفظ الباركود بصيغة PNG وتفعيل الوضع
 url: /ar/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود كملف PNG وتفعيل وضع الضغط في C#
 
 إذا كنت بحاجة إلى **how to save barcode** بتنسيق يمكن استخدامه على الويب أو في الطباعة، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم أيضًا كيفية **enable compact mode**، **adjust columns**، و **generate PDF417 barcode** باستخدام مكتبة Aspose.BarCode لـ .NET.
@@ -224,8 +220,3 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 - [كيفية حفظ الباركود وتوليد PDF417 باستخدام Aspose في C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [كيفية إنشاء باركود PDF417 في C# مع وضع الضغط](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [كيفية إنشاء باركود PDF417 وحفظه كملف PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

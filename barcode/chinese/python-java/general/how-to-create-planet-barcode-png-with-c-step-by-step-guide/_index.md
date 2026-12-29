@@ -44,10 +44,6 @@ title: 如何使用 C# 创建 Planet 条码 PNG – 步骤指南
 url: /zh/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 创建 Planet 条形码 PNG – 步骤指南
 
 如果您需要在 C# 中 **创建 Planet 条形码 PNG** 文件，本指南将为您展示完整步骤。无论是构建邮政服务集成还是物流仪表盘，您都将学习 **如何生成带填充和空白条的 Planet 条形码** 图像，使用 Aspose.BarCode 库。
@@ -219,7 +215,6 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 
 欢迎尝试不同的条宽、颜色和图像分辨率，以满足您的具体应用需求。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，提供完整的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
@@ -227,8 +222,3 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak vygenerovat poštovní čárový kód v C# – příklad planet
 url: /cs/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat poštovní čárový kód v C# – příklad Planet
 
 Pokud potřebujete v C# generovat poštovní čárový kód, tento průvodce vás provede kompletním řešením. Uvidíte praktický příklad čárového kódu Planet, který kóduje číselný řetězec, umožňuje nastavit šířku čárového kódu a uloží jak obrázky s vyplněnými, tak prázdnými pruhy.
@@ -230,7 +226,6 @@ namespace PostalBarcodeDemo
 3. Najděte `PostalPlanetFilledBars.png` a `PostalPlanetEmptyBars.png` ve složce `bin/Debug/net6.0`.  
 4. Otevřete každý obrázek; měli byste vidět sérii svislých pruhů představujících číselný řetězec
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -238,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Vytvořit poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

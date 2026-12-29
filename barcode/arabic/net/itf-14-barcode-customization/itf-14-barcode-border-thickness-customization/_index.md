@@ -74,10 +74,6 @@ url: /ar/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود ملصق المنتج بحدود ITF-14 في .NET
 
 في هذا البرنامج التعليمي ستتعلم كيفية **إنشاء باركود ملصق المنتج** عن طريق تخصيص حد باركود ITF‑14 باستخدام Aspose.BarCode لـ .NET. سنستعرض ضبط نوع الحد، تعديل سمكه، وحفظ النتيجة كصورة PNG عالية الجودة — مثالية لملصقات المنتجات، بطاقات الشحن، أو أي سير عمل لإدارة المخزون.
@@ -208,11 +204,3 @@ gen.Save($"{path}ITF14BorderSize15Pixels.png", BarCodeImageFormat.Png);
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

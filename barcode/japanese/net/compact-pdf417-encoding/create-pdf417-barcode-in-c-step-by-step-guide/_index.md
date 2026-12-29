@@ -53,10 +53,6 @@ title: C# で PDF417 バーコードを作成 – ステップバイステップ
 url: /ja/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを作成する – ステップバイステップ ガイド
 
 .NET アプリケーションで **PDF417 バーコードを作成** する必要がある場合、このガイドでは PDF417 バーコードの生成方法と、バーコード画像を PNG ファイルとして保存する方法を正確に示します。モバイルスキャン、チケットシステム、ラベルプリンターなどで優れたコンパクトな画像が得られます。
@@ -221,10 +217,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

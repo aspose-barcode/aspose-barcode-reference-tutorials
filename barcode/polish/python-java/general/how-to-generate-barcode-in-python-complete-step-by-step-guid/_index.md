@@ -70,10 +70,6 @@ title: Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po k
 url: /pl/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku
 
 Jeśli potrzebujesz **jak generować kod kreskowy** w aplikacji Python, ten tutorial pokaże Ci dokładny kod, którego potrzebujesz. Nauczysz się **tworzyć kod kreskowy z danych**, dostosowywać jego wygląd oraz **eksportować obraz kodu kreskowego** jako plik PNG — wszystko w mniej niż dziesięciu linijkach kodu.
@@ -248,8 +244,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

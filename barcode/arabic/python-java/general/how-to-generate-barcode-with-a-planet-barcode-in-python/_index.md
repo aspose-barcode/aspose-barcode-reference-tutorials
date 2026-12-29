@@ -59,10 +59,6 @@ title: كيفية إنشاء باركود باستخدام باركود Planet �
 url: /ar/python-java/general/how-to-generate-barcode-with-a-planet-barcode-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بتنسيق Planet في بايثون
 
 إذا كنت تحتاج إلى معرفة **كيفية إنشاء باركود** في بايثون، فإن هذا الدليل يوجهك خلال العملية بالكامل. سنظهر لك أيضًا كيفية **إنشاء باركود Planet** بأبعاد قابلة للتخصيص وأشرطة فارغة، ثم حفظ النتيجة كصورة PNG.
@@ -238,8 +234,3 @@ if not data.isdigit() or len(data) > 6:
 - [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية إنشاء باركود بنص باستخدام تنسيق Planet في بايثون](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
 - [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

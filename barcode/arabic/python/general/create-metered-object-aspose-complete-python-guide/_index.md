@@ -47,10 +47,6 @@ title: إنشاء كائن مقاس Aspose – دليل بايثون الكام�
 url: /ar/python/general/create-metered-object-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن مترّف Aspose – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **create metered object aspose** في مشروع بايثون؟ ربما تقوم بنمذجة ماسح باركود وتسبب خطوة الترخيص لك مشاكل. الخبر السار هو أن إعداد ترخيص مترّف سهل جدًا بمجرد معرفتك بالنداءات الصحيحة. في هذا الدرس سنستعرض الشيفرة الدقيقة التي تحتاجها **set public private keys**، نشرح لماذا كل سطر مهم، ونظهر لك كيفية التحقق من أن الترخيص فعال.
@@ -285,8 +281,3 @@ python aspose_metered_demo.py
 - [إنشاء باركود Codabar باستخدام Aspose.Barcode – مولد & قارئ API](/barcode/english/)
 - [إنشاء باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

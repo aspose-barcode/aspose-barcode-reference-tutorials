@@ -34,10 +34,6 @@ url: /ru/java/checksum-and-validation/always-showing-checksum/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать контрольную сумму штрихкода Java с Aspose.BarCode
 
 ## Введение
@@ -151,15 +147,8 @@ A: You can get a temporary license [here](https://purchase.aspose.com/temporary-
 **Тестировано с:** Aspose.BarCode for Java latest version  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать код128 штрихкод java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Как создать изображение штрихкода codabar с контрольной суммой в Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)
 - [Как создать PDF‑документ Java с штрихкодом, используя Aspose.BarCode](/barcode/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

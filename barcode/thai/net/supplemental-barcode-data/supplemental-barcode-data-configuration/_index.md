@@ -9,10 +9,6 @@ url: /th/net/supplemental-barcode-data/supplemental-barcode-data-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด EAN-13 พร้อมข้อมูลเสริม – Aspose.BarCode for .NET
 
 ในบทแนะนำเชิงปฏิบัตินี้ คุณจะ **สร้างบาร์โค้ด EAN-13** ที่รวมข้อมูลเสริม EAN‑2 หรือ EAN‑5 และคุณจะได้เห็นวิธี **สร้างไฟล์ PNG ของบาร์โค้ด** ด้วยเพียงไม่กี่บรรทัดของ C# ไม่ว่าคุณจะกำลังสร้างระบบเช็คเอาท์สำหรับการค้าปลีก แอปพลิเคชันโลจิสติกส์ หรือเครื่องมือจัดการสินค้าคงคลังแบบง่าย ความสามารถในการเพิ่มข้อมูลเสริมทำให้บาร์โค้ดของคุณมีประโยชน์มากยิ่งขึ้น
@@ -150,10 +146,3 @@ gen.Save($"{path}SupplementEAN5.png", BarCodeImageFormat.Png);
 **อัปเดตล่าสุด:** 2026-03-07  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

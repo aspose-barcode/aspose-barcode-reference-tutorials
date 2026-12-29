@@ -51,10 +51,6 @@ url: /el/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε το θολό barcode ορίζοντας DPI στη Java
 
 ## Εισαγωγή
@@ -203,10 +199,3 @@ A: Διατηρήστε την DPI στα 200 ή υψηλότερα και α�
 - [Πώς να δημιουργήσετε Barcode Aspose Java - Ρύθμιση ποιότητας εικόνας](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Προσαρμοσμένο μέγεθος Barcode Java – Προηγμένες ρυθμίσεις και βελτιστοποίηση](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ja/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAsposeを使用したバーコードサイズのカスタマイズ方法
 
 ラベル、チケット、在庫タグのために **Asposeでバーコードを作成** する必要がある場合、各バーの正確なサイズを制御することは不可欠です。このチュートリアルでは、Aspose.BarCode Java API を使用して **バーコードのカスタマイズ方法** を学びます—X‑ディメンション（狭いバー幅）と Y‑ディメンション（全体のバー高さ）の両方です。最後まで読むと、**バーコードのカスタマイズ**、**Javaでバーコード画像を生成**、そして **Asposeでバーコードを作成** できるようになります。
@@ -214,11 +210,3 @@ Aspose.BarCode for Java を使用した X および Y ディメンションの�
 - [カスタムバーコードサイズ Java - Aspose.BarCode で正確なサイズを設定](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Javaで小さなバーコードラベルを作成する方法 - Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [バーコードマージン設定 Java – Asposeでバーコード画像の間隔を調整](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

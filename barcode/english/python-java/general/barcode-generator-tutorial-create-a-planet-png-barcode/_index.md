@@ -34,10 +34,6 @@ title: Barcode generator tutorial – create a Planet PNG barcode
 url: /python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator tutorial – create a Planet PNG barcode
 
 If you’re looking for a **barcode generator tutorial**, this guide shows you exactly how to generate a Planet (POSTNET) barcode, change barcode size, and save it as a PNG image using Python. Whether you need barcodes for mailing labels or inventory tracking, you’ll get a complete, runnable example in just a few steps.
@@ -212,17 +208,10 @@ This **barcode generator tutorial** walked you through the entire process of cre
 
 Happy coding, and may your barcodes always scan on the first try!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

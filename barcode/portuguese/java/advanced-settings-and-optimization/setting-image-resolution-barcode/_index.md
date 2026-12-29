@@ -52,10 +52,6 @@ url: /pt/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como corrigir código de barras borrado definindo DPI em Java
 
 ## Introdução
@@ -206,10 +202,3 @@ Seguindo estas etapas, você agora sabe **como corrigir código de barras borrad
 - [Como criar código de barras Aspose Java - Ajustar qualidade da imagem](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Como criar imagens de código de barras code128 em Java com Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Tamanho de código de barras personalizado Java – Configurações avançadas e otimização](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

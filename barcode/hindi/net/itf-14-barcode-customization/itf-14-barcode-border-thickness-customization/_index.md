@@ -74,10 +74,6 @@ url: /hi/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में ITF-14 बॉर्डर के साथ उत्पाद लेबल बारकोड बनाएं
 
 इस ट्यूटोरियल में आप सीखेंगे कि Aspose.BarCode for .NET का उपयोग करके ITF‑14 बारकोड की बॉर्डर को कस्टमाइज़ करके **उत्पाद लेबल बारकोड** कैसे बनाएं। हम बॉर्डर प्रकार सेट करने, उसकी मोटाई समायोजित करने, और परिणाम को उच्च गुणवत्ता वाले PNG इमेज के रूप में सहेजने की प्रक्रिया को समझेंगे—उत्पाद लेबल, शिपिंग टैग, या किसी भी इन्वेंटरी‑मैनेजमेंट वर्कफ़्लो के लिए उपयुक्त।
@@ -208,11 +204,3 @@ A: ट्रायल लाइसेंस का अनुरोध करे�
 - [ITF-14 बारकोड .NET कैसे बनाएं – व्यापक Aspose.BarCode ट्यूटोरियल्स](/barcode/net/)
 - [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET के साथ PNG बारकोड जनरेट करें: एक-आयामी भरपूर बार्स](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

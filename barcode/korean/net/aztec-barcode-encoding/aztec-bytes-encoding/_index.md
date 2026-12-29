@@ -60,10 +60,6 @@ url: /ko/net/aztec-barcode-encoding/aztec-bytes-encoding/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec 바이트를 Barcode Generator .NET으로 인코딩하는 방법
 
 이 포괄적인 튜토리얼에서는 Aspose.BarCode에서 제공하는 **barcode generator .NET**을 사용하여 **Aztec** 바코드를 **인코딩하는 방법**을 배웁니다. 라이브러리 설치와 네임스페이스 가져오기부터 C#에서 바이트 배열을 문자열로 변환하고, 2‑D Aztec 바코드를 생성하고, 이미지를 저장한 뒤, 결과를 검증하기 위해 Aztec 바코드를 읽는 과정까지 모두 다룹니다. 최종적으로 파일, 해시, 암호화 데이터 등 어떤 바이너리 페이로드도 Aztec 심볼에 직접 삽입할 수 있게 됩니다.
@@ -195,10 +191,3 @@ using Aspose.BarCode.BarCodeRecognition;
 - [Aztec 코드 텍스트 인코딩 with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

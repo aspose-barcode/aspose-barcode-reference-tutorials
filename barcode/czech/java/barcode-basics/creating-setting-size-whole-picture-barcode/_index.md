@@ -7,10 +7,6 @@ weight: 11
 url: /cs/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření a nastavení velikosti celého obrázku s čárovým kódem v Javě
 
 ## Úvod
@@ -118,9 +114,3 @@ Na závěr, Aspose.BarCode for Java nabízí bezproblémové řešení pro integ
 ### Q5: Existuje možnost dočasné licence?
 
  A5: Ano, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

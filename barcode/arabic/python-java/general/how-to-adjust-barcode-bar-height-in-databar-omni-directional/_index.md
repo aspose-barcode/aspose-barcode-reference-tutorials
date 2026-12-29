@@ -35,10 +35,6 @@ title: كيفية تعديل ارتفاع شريط الباركود في مول�
 url: /ar/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط ارتفاع شريط الباركود في مولد DataBar Omni‑Directional
 
 إذا كنت بحاجة إلى **ضبط ارتفاع شريط الباركود** لباركود DataBar Omni‑Directional، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى مثالًا كاملًا وقابلًا للتنفيذ بلغة Python يغيّر ارتفاع الشريط من 30 بكسل إلى 60 بكسل مع الحفاظ على بُعد X وتنسيق الصورة ثابتين.
@@ -203,8 +199,3 @@ python adjust_barcode_height.py
 - [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [إنشاء صورة باركود DataBar Omni‑Directional في Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net مولد باركود – تغيير ارتفاع الباركود](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

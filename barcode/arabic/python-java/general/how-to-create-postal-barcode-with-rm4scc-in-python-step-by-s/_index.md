@@ -33,10 +33,6 @@ title: كيفية إنشاء رمز شريطي بريدي باستخدام RM4SC
 url: /ar/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي باستخدام RM4SCC في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء باركود بريدي** لنظام مراسلات، يوضح لك هذا الدليل بالضبط كيفية توليد باركود RM4SCC في بايثون. ستتعرف على كيفية ضبط بعد X، تعيين ارتفاع شريط مخصص، وحفظ النتيجة كصورة PNG—all with a single, self‑contained script.
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Create barcode PNG in Python – Complete Guide](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

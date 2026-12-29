@@ -12,10 +12,6 @@ keywords:
 - java barcode recognition example
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognizing Unicode Barcodes in Java
 
 ## Introduction
@@ -171,10 +167,3 @@ Congratulations! You’ve now mastered **read barcode java** using Aspose.BarCod
 - [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [High Performance Barcode Reader: Faster Image Processing for Barcode Recognition in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Recognizing Barcodes from PDF in Java](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

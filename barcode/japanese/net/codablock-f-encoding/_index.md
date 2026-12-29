@@ -62,10 +62,6 @@ url: /ja/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 2D Barcode ASP.NET を Codablock F エンコーディングで作成する方法
 
 ## 簡潔な回答
@@ -140,15 +136,8 @@ A: 本番環境では有効な Aspose.BarCode ライセンスが必須です。�
 **テスト環境:** Aspose.BarCode for .NET 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [バーコードのカスタマイズ方法 - Aspose.BarCode for .NET による Codablock F アスペクト比](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Aspose.BarCode for .NET の包括的なチュートリアルとサンプル](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -45,10 +45,6 @@ title: Aspose.BarCode を使用した C# でのバーコード埋め込み方法
 url: /ja/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でAspose.BarCodeを使用してバーコードを塗りつぶす方法
 
 .NET アプリケーションで **バーコードを塗りつぶす方法** が必要な場合、このチュートリアルでは全工程を示します。実線バーの郵便 Planet バーコードを生成し、同じバーコードの空白バー版も、コードを1行変更するだけで作成できます。
@@ -210,8 +206,3 @@ if (!System.IO.Directory.Exists(outputFolder))
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

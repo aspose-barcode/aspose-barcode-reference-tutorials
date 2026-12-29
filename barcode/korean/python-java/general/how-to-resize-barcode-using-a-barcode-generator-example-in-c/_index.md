@@ -45,10 +45,6 @@ title: C# 바코드 생성기 예제를 사용하여 바코드 크기 조정 방
 url: /ko/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 예제를 사용한 C#에서 바코드 크기 조정 방법
 
 .NET 프로젝트에서 **바코드 크기 조정**이 필요하다면, 이 가이드는 완전한 솔루션을 보여줍니다. **barcode generator example C#**를 통해 바 높이를 30 px에서 60 px로 변경하고 각 버전을 PNG 파일로 저장하는 간결한 예제를 확인할 수 있습니다.
@@ -240,8 +236,3 @@ foreach (int h in heights)
 - [C#에서 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Aspose.BarCode를 사용한 C#에서 바코드 크기 조정 – 단계별 가이드](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Barcode Generator C#로 바코드 이미지 저장 – 단계별 가이드](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'دروس مولد الباركود: التقاط الرموز غير ا�
 url: /ar/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل مولد الباركود – التقاط الرموز غير الصالحة في C#
 
 إذا كنت تبحث عن **barcode generator tutorial** الذي لا يقتصر فقط على إنشاء صورة باركود بل يحمي تطبيقك من الإدخال السيئ، فأنت في المكان الصحيح. يشرح هذا الدليل سير العمل الكامل: تثبيت المكتبة، تكوين التحقق، إنشاء الصورة، ومعالجة الاستثناء عندما يكون نص الكود غير صالح.
@@ -243,8 +239,3 @@ namespace BarcodeDemo
 - [كيفية إنشاء صورة باركود مع تخصيص مساحة إضافية باستخدام Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

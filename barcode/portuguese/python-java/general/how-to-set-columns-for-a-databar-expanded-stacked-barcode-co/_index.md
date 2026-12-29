@@ -38,10 +38,6 @@ title: Como definir colunas para um código de barras Databar Expanded Stacked �
 url: /pt/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir colunas para um Databar Expanded Stacked barcode – guia completo em C#
 
 Se você precisa **definir colunas** para um Databar Expanded Stacked barcode, este tutorial mostra os passos exatos. Seja construindo um sistema de rotulagem de varejo ou uma aplicação logística, controlar colunas e linhas permite ajustar finamente o tamanho do código de barras e a confiabilidade da leitura. Além disso, você verá **como gerar código de barras** imagens, ajustar o número de linhas e salvar corretamente o **arquivo do código de barras** no disco.
@@ -217,8 +213,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como gerar código de barras - Tipos de códigos de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
 - [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

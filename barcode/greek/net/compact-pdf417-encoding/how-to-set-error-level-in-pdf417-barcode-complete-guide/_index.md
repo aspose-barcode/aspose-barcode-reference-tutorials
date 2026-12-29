@@ -54,10 +54,6 @@ title: Πώς να ορίσετε το επίπεδο σφάλματος στο�
 url: /el/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ορίσετε το Επίπεδο Σφάλματος σε Barcode PDF417 – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε το σφάλμα** όταν δημιουργείτε ένα barcode PDF417; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται ένα πιο ανθεκτικό barcode για σάρωση σε δύσκολες συνθήκες. Τα καλά νέα; Η ρύθμιση του επιπέδου διόρθωσης σφαλμάτων είναι παιχνιδάκι με το Aspose.BarCode, και θα μάθετε επίσης **πώς να δημιουργήσετε PDF417** με το δικό σας προσαρμοσμένο κείμενο.
@@ -176,8 +172,3 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 - [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Πώς να δημιουργήσετε Aztec barcode με διόρθωση σφάλματος σε .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

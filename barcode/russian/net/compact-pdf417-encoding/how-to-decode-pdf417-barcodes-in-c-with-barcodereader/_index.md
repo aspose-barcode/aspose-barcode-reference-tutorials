@@ -58,10 +58,6 @@ title: Как декодировать штрихкоды PDF417 в C# с пом
 url: /ru/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как декодировать штрихкоды PDF417 в C# с помощью BarCodeReader
 
 Если вам нужно **как декодировать PDF417** штрихкоды в .NET‑приложении, это руководство проведёт вас через весь процесс. Вы также узнаете **как читать PDF417** данные, такие как идентификаторы файлов и сегментов MacroPdf417, используя всего несколько строк C#.
@@ -224,8 +220,3 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية إنشاء باركود في C# – إنشاء صورة بار
 url: /ar/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الباركود في C# – إنشاء صورة باركود c# باستخدام DataBar Expanded
 
 إنشاء باركود في C# هو طلب شائع عندما تحتاج إلى تضمين بيانات قابلة للقراءة آليًا في تطبيقاتك. يوضح هذا الدليل كيفية إنشاء صورة باركود c# باستخدام مكتبة Aspose.BarCode، وتعطيل المكوّن المركب ثنائي الأبعاد، وحفظ النتيجة كملفات PNG.
@@ -233,8 +229,3 @@ Barcode images generated successfully.
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
 - [كيفية إنشاء وضبط ارتفاع باركود One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

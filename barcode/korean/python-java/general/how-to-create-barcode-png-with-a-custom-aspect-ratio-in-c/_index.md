@@ -30,10 +30,6 @@ title: C#에서 사용자 지정 종횡비로 바코드 PNG 만들기
 url: /ko/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 종횡비로 바코드 PNG 만들기
 
 C#에서 **바코드 PNG**를 만들어야 한다면, 이 가이드는 스택형 DataBar 전방향 바코드에 대해 **종횡비 15 설정 방법**을 보여줍니다. 각 API 호출을 단계별로 살펴보고, 종횡비가 중요한 이유를 설명하며, .NET 프로젝트 어디에든 넣어 사용할 수 있는 완전한 실행 예제를 제공합니다.
@@ -175,8 +171,3 @@ class Program
 - [C#와 Aspose.Barcode를 사용하여 databar PNG 이미지 만드는 방법](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [C#와 Aspose.Barcode를 사용하여 databar 스택형 바코드 만드는 방법](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [.NET에서 databar 스택형 전방향 종횡비 맞춤 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

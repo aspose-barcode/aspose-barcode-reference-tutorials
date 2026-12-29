@@ -35,10 +35,6 @@ title: كيفية تعيين الأعمدة لباركود Databar Expanded Stac
 url: /ar/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الأعمدة لباركود Databar Expanded Stacked – دليل C# كامل
 
 إذا كنت تحتاج إلى **كيفية ضبط الأعمدة** لباركود Databar Expanded Stacked، فإن هذا الدرس يوضح لك الخطوات الدقيقة. سواءً كنت تبني نظام تسمية تجزئة للبيع بالتجزئة أو تطبيق لوجستي، فإن التحكم في الأعمدة والصفوف يتيح لك ضبط حجم الباركود ودقة القراءة. بالإضافة إلى ذلك، ستتعرف على **كيفية إنشاء صور باركود**، وضبط عدد الصفوف، وحفظ **ملف الباركود** على القرص بشكل صحيح.
@@ -214,8 +210,3 @@ class Program
 - [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
 - [كيفية إنشاء باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

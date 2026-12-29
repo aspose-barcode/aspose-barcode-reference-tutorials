@@ -49,10 +49,6 @@ title: บาร์โค้ด databar stacked omnidirectional ใน C# – �
 url: /th/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional barcode ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะตั้งอัตราส่วน (aspect ratio) เมื่อ **databar stacked omnidirectional barcode** ใน C# อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักเจออุปสรรคเมื่อต้องปรับแต่งบาร์โค้ดเหล่านี้สำหรับป้ายสินค้าในร้านค้าหรือโลจิสติกส์ และเอกสารอาจดูสั้นเกินไป  
@@ -232,8 +228,3 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Как генерировать штрих‑код и настраива
 url: /ru/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать штрих‑коды и настраивать PDF417 штрих‑код в C#
 
 Если вам нужно **как генерировать штрих‑коды** в приложении .NET, этот учебник покажет готовое решение, готовое к запуску. Вы узнаете, как настраивать размеры PDF417 штрих‑кода, выбирать количество столбцов и, наконец, **создавать изображение штрих‑кода C#**, которое проекты могут внедрять напрямую.
@@ -226,8 +222,3 @@ namespace BarcodeDemo
 - [Как сгенерировать изображение PDF417 штрих‑кода в C# с Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Как создать PDF417 штрих‑код с Aspose — полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [Как сохранить штрих‑код в C# — генерация PDF417 штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Hogyan változtassuk meg a vonalkód méretét C#‑ban a DataBar Stacked
 url: /hu/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a vonalkód méretét C#‑ban a DataBar Stacked használatával
 
 Ha .NET alkalmazásban **hogyan változtassuk meg a vonalkód méretét**‑re van szüksége, ez az útmutató bemutatja a pontos lépéseket a DataBar Stacked Omni‑Directional vonalkód generátor használatával. Megmutatjuk, hogyan szabályozhatja az X‑dimenziót pixelben, állíthatja a vonalkód képarányát, és mentheti az eredményt PNG fájlként.
@@ -206,8 +202,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

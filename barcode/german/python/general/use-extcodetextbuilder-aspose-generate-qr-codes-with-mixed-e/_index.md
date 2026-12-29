@@ -55,10 +55,6 @@ title: 'Verwenden Sie extcodetextbuilder Aspose: QR-Codes mit gemischtem ECI-Tex
 url: /de/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extcodetextbuilder aspose verwenden – QR-Codes mit gemischtem ECI-Text erstellen
 
 Haben Sie sich jemals gefragt, wie man **extcodetextbuilder aspose** verwendet, um sowohl einfachen englischen Text als auch kyrillische Zeichen in einen einzigen QR-Code einzubetten? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn sie ASCII‑ und Nicht‑ASCII‑Daten mischen müssen, insbesondere wenn der Zielscanner korrekte ECI‑Marker (Extended Channel Interpretation) erwartet.  
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Barcode in Java generieren – Code‑Text setzen mit Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Barcode in .NET (Aspose) erstellen – DataMatrix‑Code‑Text konfigurieren](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aztec‑Code‑Textkodierung mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

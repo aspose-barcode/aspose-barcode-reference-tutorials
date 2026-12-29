@@ -34,10 +34,6 @@ title: C# में कस्टम आयामों के साथ पो�
 url: /hi/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम डाइमेंशन के साथ पोस्टल बारकोड कैसे जनरेट करें
 
 यदि आपको C# में पोस्टल बारकोड जनरेट करने की आवश्यकता है, तो यह गाइड आपको पूरी कार्यप्रवाह दिखाता है। आप देखेंगे कि बार की ऊँचाई को कैसे नियंत्रित करें, बारकोड X डाइमेंशन को कैसे समायोजित करें, और उपयुक्त बारकोड इमेज फ़ॉर्मेट कैसे चुनें।
@@ -234,8 +230,3 @@ class Program
 - [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [बारकोड इमेज जनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ एज़टेक बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

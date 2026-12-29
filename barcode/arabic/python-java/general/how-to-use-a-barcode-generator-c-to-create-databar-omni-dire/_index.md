@@ -34,10 +34,6 @@ title: كيفية استخدام مولد الباركود C# لإنشاء با�
 url: /ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود C# لإنشاء باركود DataBar متعدد الاتجاهات
 
 إذا كنت بحاجة إلى **barcode generator C#** يمكنه إنتاج صور PNG عالية الجودة، فإن هذا الدليل يغطي ما تحتاجه. ستتعلم كيفية إنشاء ملفات PNG للباركود، وإنشاء باركود DataBar متعدد الاتجاهات، وضبط ارتفاع الباركود دون مغادرة بيئة التطوير المتكاملة (IDE).
@@ -196,8 +192,3 @@ foreach (var gtin in gtins)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

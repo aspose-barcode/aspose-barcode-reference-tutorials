@@ -15,10 +15,6 @@ url: /de/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcodes in einer bestimmten Reihenfolge mit Java liest
 
 ## Einführung
@@ -162,10 +158,3 @@ Besuchen Sie das Support‑Forum [hier](https://forum.aspose.com/c/barcode/13).
 **Zuletzt aktualisiert:** 2026-04-08  
 **Getestet mit:** Aspose.BarCode 24.10 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C# 条形码生成器示例 – 设置宽度和高度
 url: /zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 条形码生成示例 – 设置宽度和高度
 
 如果你需要一个 **条形码生成示例**（C#），本指南将向你展示如何设置 X 维度宽度、如何更改条码高度，以及如何生成条形码图像文件。你将看到一个完整、可运行的程序，它会生成两个不同高度的 PNG 文件。
@@ -208,7 +204,6 @@ class Program
 
 欢迎自行改编示例、分享成果或在评论区提问。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -216,8 +211,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

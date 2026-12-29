@@ -57,10 +57,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中创建邮政条形码图像
 url: /zh/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中创建邮政条码图像
 
 如果您需要在 .NET 项目中 **创建邮政条码** 图像，本指南提供了一个完整、可直接运行的解决方案。您将看到如何生成 Planet 和 RM4SCC 条码，如何在实心条和空心条之间切换，并将结果保存为 PNG 文件——只需几行 C# 代码。
@@ -249,8 +245,3 @@ class PostalBarcodeDemo
 - [如何使用实心条和空心条创建 Planet 条码](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [如何在 C# 中创建 RM4SCC 条码并生成 Planet 条码](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [在 C# 中生成邮政条码 – 包含 Planet 条码的完整指南](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: วิธีบันทึกบาร์โค้ดใน C# – ส�
 url: /th/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417
 
 เคยสงสัย **วิธีบันทึกบาร์โค้ด** ภาพโดยตรงจากแอปพลิเคชัน C# ของคุณหรือไม่? บางทีคุณอาจกำลังสร้างระบบตั๋ว, ตัวติดตามสินค้าคงคลัง, หรือแค่ต้องการวิธีรวดเร็วในการฝังข้อมูลในรูปแบบที่พิมพ์ได้ ไม่ว่ากรณีใด คุณมาถูกที่แล้ว ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อสร้างบาร์โค้ด PDF417 และบันทึกเป็นไฟล์ PNG — ไม่มีไลบรารีลับ ไม่มีเทคนิคซ่อนเร้น
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

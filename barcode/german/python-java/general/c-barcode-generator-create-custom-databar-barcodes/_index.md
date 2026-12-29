@@ -57,10 +57,6 @@ title: 'C#‑Barcode‑Generator: benutzerdefinierte DataBar‑Barcodes erstelle
 url: /de/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Barcode-Generator: benutzerdefinierte DataBar-Barcodes erstellen
 
 Wenn Sie einen **c# barcode generator** benötigen, der DataBar Expanded Stacked‑Symbole erzeugen kann, zeigt Ihnen dieser Leitfaden genau, wie Sie Barcode‑Bilder mit benutzerdefinierten Zeilen und Spalten generieren. Sie lernen, Databar‑Parameter zu konfigurieren, die Barcode‑Größe anzupassen und das Ergebnis als PNG‑Dateien zu speichern.
@@ -236,7 +232,6 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **how to generate barc
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -244,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET generiert und anpasst](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Eindimensionale Databar‑2D‑Barcodes mit Aspose.BarCode .NET API generieren](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Aspose.BarCode Databar‑Barcode mit .NET API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

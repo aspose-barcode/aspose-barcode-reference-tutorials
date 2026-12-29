@@ -30,10 +30,6 @@ title: Генератор штрихкодов C# – пример создан�
 url: /ru/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC
 
 Если вам нужен **barcode generator C#**, способный создавать почтовые символы, это руководство покажет, как **create Planet barcode** изображения с помощью Aspose.BarCode. Вы увидите, как настроить X‑dimension, сгенерировать соответствующий штрих‑код RM4SCC и сохранить оба в виде PNG‑файлов — всё в нескольких лаконичных шагах.
@@ -203,8 +199,3 @@ class Program
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

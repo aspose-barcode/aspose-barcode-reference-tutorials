@@ -54,10 +54,6 @@ url: /hi/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बारकोड जावा उत्पन्न करें – Aspose का उपयोग करके PDF में बारकोड जोड़ें
 
 ## परिचय
@@ -191,10 +187,3 @@ A: हाँ, आप [release page](https://releases.aspose.com/) से मु�
 - [PDF में बारकोड जोड़ें – बारकोड बेसिक्स](/barcode/java/barcode-basics/)
 - [Aspose.BarCode के साथ Java में बारकोड इमेज कैसे उत्पन्न करें](/barcode/java/barcode-rendering-techniques/)
 - [बारकोड जावा उत्पन्न करें: Aspose.BarCode के साथ स्ट्रीम्स में सहेजें](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

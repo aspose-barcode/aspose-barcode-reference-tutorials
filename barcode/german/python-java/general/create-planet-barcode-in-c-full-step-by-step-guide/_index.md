@@ -54,10 +54,6 @@ title: Planet-Barcode in C# erstellen – Vollständige Schritt‑für‑Schritt
 url: /de/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet‑Barcode in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **Planet‑Barcode**‑Bilder erstellen müssen, waren sich aber nicht sicher, welche Eigenschaften Sie anpassen sollten? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn die standardmäßig gefüllten Balken nicht den Vorgaben der Spezifikation entsprechen oder wenn die Balkenbreite an die DPI eines Druckers angepasst werden muss.  
@@ -266,17 +262,10 @@ Ab hier können Sie weitere **BarcodeGenerator‑Parameter** erkunden, mit ander
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder schauen Sie in die offizielle Aspose.BarCode‑Dokumentation für tiefere Einblicke in erweiterte Funktionen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: C# में बारकोड इमेज कैसे पढ़ें
 url: /hi/net/one-dimensional-barcode-types/how-to-read-barcode-images-in-c-full-example-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड छवियों को पढ़ना – पूर्ण उदाहरण गाइड
 
 यदि आपको .NET एप्लिकेशन में छवि से **बारकोड पढ़ने** डेटा की आवश्यकता है, तो यह गाइड आपको एक तैयार‑से‑चलाने वाला समाधान देता है। आप एक पूर्ण **c# barcode reader example** देखेंगे जो Macro‑PDF417 प्रतीकों के साथ काम करता है और एक ही चित्र से **कई बारकोड पढ़ सकता है**।
@@ -261,8 +257,3 @@ Terminator:END
 - [इमेज से बारकोड पढ़ें C# – Macro PDF417 के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [C# में Aspose.BarCode का उपयोग करके मैक्रो PDF417 बारकोड कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
 - [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

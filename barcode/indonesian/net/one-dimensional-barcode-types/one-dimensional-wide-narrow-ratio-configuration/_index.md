@@ -10,10 +10,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Rasio Lebar‑Pengecil Satu‑Dimensi
 
 Apakah Anda ingin **cara menghasilkan barcode** dengan mudah dalam aplikasi .NET Anda? Aspose.BarCode untuk .NET membuat pembuatan barcode dalam proyek Visual Studio menjadi sederhana dan kuat. Dalam tutorial ini kami akan membahas cara membuat barcode satu‑dimensi dengan rasio lebar‑pengecil khusus, menjelaskan mengapa rasio tersebut penting, dan menunjukkan cara menyesuaikannya untuk berbagai lingkungan pemindaian.
@@ -147,10 +143,3 @@ J: Ya, properti `WideNarrowRatio` berlaku untuk semua simbol 1D yang mendukung e
 **Terakhir Diperbarui:** 2026-03-02  
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

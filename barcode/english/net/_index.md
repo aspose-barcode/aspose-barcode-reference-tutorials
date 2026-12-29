@@ -51,10 +51,6 @@ schemas:
       meet professional printing standards.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials
 
 In this guide you’ll discover how to **create ITF-14 barcode .NET** projects using Aspose.BarCode for .NET. Whether you’re building a packaging solution, a warehouse management system, or any application that needs reliable 14‑digit GTIN‑14 barcodes, we’ll walk you through the essential concepts, customization options, and best‑practice tips. You’ll get a clear picture of why ITF‑14 is the industry standard for shipping containers and how Aspose.BarCode makes implementation straightforward.
@@ -170,15 +166,8 @@ A: Absolutely. Set `ImageResolution.DpiX` and `DpiY` to 300 or higher to meet pr
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [ITF-14 Barcode Border Type Generation](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

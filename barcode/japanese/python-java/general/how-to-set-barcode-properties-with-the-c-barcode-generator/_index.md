@@ -32,10 +32,6 @@ title: C# バーコードジェネレーターでバーコードのプロパテ�
 url: /ja/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# バーコードジェネレータでバーコードプロパティを設定する方法
 
 バーコードのプロパティを設定することは、バーコードのビジュアルスタイルを正確に制御する必要がある場合に不可欠です。このガイドでは、Planet バーコードを生成し、バーコードのモジュール幅を調整し、C# Barcode Generator を使用してバーコード画像を保存する方法を示します。
@@ -174,8 +170,3 @@ class Program
 - [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [バーコードジェネレータチュートリアル：C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

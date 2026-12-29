@@ -50,10 +50,6 @@ title: Jak vygenerovat obrázek čárového kódu v C# – Průvodce MicroPdf417
 url: /cs/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat obrázek čárového kódu v C# – Průvodce MicroPdf417
 
 Už jste se někdy zamýšleli **jak vygenerovat obrázek čárového kódu** v C# bez nekonečného prohledávání dokumentace? Nejste v tom sami. Ať už budujete systém pro vstupenky, katalog produktů nebo jen potřebujete rychlý QR‑styl kód, zvládnutí tvorby čárových kódů vám ušetří čas i starosti.
@@ -263,8 +259,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

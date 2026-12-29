@@ -33,10 +33,6 @@ title: Skapa poststreckkodsbild och generera planetstreckkod
 url: /sv/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkodbild och generera planet‑streckkod
 
 Skapa en poststreckkodbild i C# med hjälp av Aspose.BarCode-biblioteket. Om du behöver generera planet‑streckkod eller RM4SCC‑streckkoder för postapplikationer, ger den här handledningen en komplett, färdig‑att‑köra lösning.
@@ -166,8 +162,6 @@ Om någon bild ser förvrängd ut, kontrollera följande:
 
 Kopiera koden nedan till ett nytt C#‑konsolprojekt. Den kompileras med .NET 6.0 och producerar automatiskt alla fyra streckkods‑bilder.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -175,8 +169,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Hur man skapar poststreckkodbild med anpassade höjder i C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Skapa poststreckkodbild i C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

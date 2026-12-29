@@ -30,10 +30,6 @@ title: สร้างภาพบาร์โค้ดด้วย C# พร้
 url: /th/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ด C# ด้วยตัวอย่างเครื่องสร้างบาร์โค้ด
 
 หากคุณต้องการ **create barcode image C#** สำหรับการติดฉลากสินค้า, การติดตามสินค้าคงคลัง, หรือการสแกนด้วยมือถือ, คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เห็น **barcode generator example C#** ที่กำหนดความกว้างของโมดูล, ความสูงของบาร์, และบันทึกไฟล์ PNG เพียงไม่กี่บรรทัดของโค้ด
@@ -195,8 +191,3 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 - [ตัวอย่างเครื่องสร้างบาร์โค้ดใน C# – ตั้งค่าคอลัมน์, แถว & ส่งออกภาพ](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [ตัวอย่างเครื่องสร้างบาร์โค้ด – สร้างภาพ DataBar ใน C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

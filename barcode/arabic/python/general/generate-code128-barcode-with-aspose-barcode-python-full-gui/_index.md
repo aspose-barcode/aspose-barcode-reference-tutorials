@@ -50,10 +50,6 @@ title: إنشاء باركود Code128 باستخدام Aspose.Barcode بلغة 
 url: /ar/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود Code128 باستخدام Aspose.Barcode Python – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء باركود Code128** في مشروع Python لكنك لم تكن متأكدًا من كيفية تضمين الأحرف غير ASCII؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون خلط البيانات الرقمية مع نص Unicode — خاصة الروسية أو الصينية — داخل باركود واحد. الخبر السار؟ Aspose.Barcode للـ Python يجعل الأمر سهلًا، ومع الاستخدام الصحيح لـ *barcode with ECI* يمكنك الحفاظ على قابلية القراءة للمسّاحين في جميع أنحاء العالم.
@@ -316,8 +312,3 @@ ext_builder.add_eci_codetext(28, "文字列日本語")       # ISO‑8859‑2 (e
 - [كيفية إنشاء صور باركود code128 في Java باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: إنشاء باركود CODE_128 مع وحدة حجم](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [كيفية توليد باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

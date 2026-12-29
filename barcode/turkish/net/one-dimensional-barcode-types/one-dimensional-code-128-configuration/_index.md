@@ -9,10 +9,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-code-128-configuratio
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tek Boyutlu Code 128 Yapılandırması – kontrol toplamlı barkod
 
 Eğer .NET geliştiricisi iseniz ve **checksum ile barkod** oluşturmak için güçlü bir araç arıyorsanız, Aspose.BarCode for .NET sizin başvurmanız gereken çözümdür. Bu kılavuz, tek boyutlu Code 128 barkodları oluşturmayı adım adım gösterir, kontrol toplamının neden önemli olduğunu açıklar ve aynı yaklaşımın **barcode generation .NET Core** projeleri ve **inventory barcode .NET** senaryolarına nasıl uyduğunu gösterir. Depo yönetim sistemi ya da basit bir etiket yazıcı geliştiriyor olun, uygulamanıza güvenilir, standartlara uygun barkodları eklemenin ne kadar kolay olduğunu göreceksiniz.
@@ -137,10 +133,3 @@ A: Aspose.BarCode for .NET forumunda [buradan](https://forum.aspose.com/c/barcod
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

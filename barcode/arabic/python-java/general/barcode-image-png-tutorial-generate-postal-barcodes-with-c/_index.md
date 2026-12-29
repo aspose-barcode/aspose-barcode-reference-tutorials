@@ -33,10 +33,6 @@ title: دليل صورة الباركود بصيغة PNG – إنشاء بارك
 url: /ar/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل صورة الباركود PNG – إنشاء باركودات بريدية باستخدام C#
 
 هل تساءلت يوماً كيف تحول سلسلة من الأرقام إلى **barcode image png** واضحة باستخدام C#؟ لست وحدك. سواءً كنت تبني نظامًا لطباعة ملصقات الشحن أو تحتاج فقط إلى طريقة سريعة لتصوير الرموز البريدية، فإن إنشاء صورة باركود PNG مهارة مفيدة. في هذا الدليل سنستعرض العملية بالكامل — من ضبط حجم البكسل إلى إنشاء باركود Planet وباركود RM4SCC — لتتمكن من توليد صور باركود بريدية في دقائق.
@@ -259,8 +255,3 @@ catch (Exception ex)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /sv/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar kant – ITF-14 streckkod kanttypgenerering
 
 I den här handledningen kommer du att upptäcka **hur man ändrar kant** för ITF‑14 streckkoder med Aspose.BarCode för .NET. Oavsett om du bygger ett förpacknings‑etiketteringssystem eller behöver uppfylla specifika utskriftsstandarder, är kontroll av kanttypen avgörande. Vi går igenom ett komplett, körbart exempel som visar **streckkodsgenerering med C#**, så att du kan generera ITF‑14 streckkoder exakt på det sätt du behöver.
@@ -205,11 +201,3 @@ Om du har några frågor eller stöter på problem under implementeringen, tveka
 - [Anpassa streckkodskant för ITF-14 med Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Hur man ställer in kant för ITF-14 streckkodsanpassning](/barcode/net/itf-14-barcode-customization/)
 - [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

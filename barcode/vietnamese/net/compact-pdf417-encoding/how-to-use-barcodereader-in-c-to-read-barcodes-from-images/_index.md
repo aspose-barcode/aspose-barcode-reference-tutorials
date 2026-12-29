@@ -45,10 +45,6 @@ title: Cách sử dụng BarCodeReader trong C# để đọc mã vạch từ hì
 url: /vi/net/compact-pdf417-encoding/how-to-use-barcodereader-in-c-to-read-barcodes-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng BarCodeReader trong C# để đọc mã vạch từ hình ảnh
 
 Nếu bạn cần **cách sử dụng BarCodeReader** để quét mã vạch nhanh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang xây dựng hệ thống điểm bán hàng hay tự động hoá việc nhập tài liệu, bạn sẽ học cách đọc mã vạch từ các dự án C# chỉ với vài dòng code.
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [c# barcode reader tutorial – read Macro PDF417 barcodes step by step using GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [How to use a barcode generator C# for Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
 - [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

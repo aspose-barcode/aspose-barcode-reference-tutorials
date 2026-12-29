@@ -33,10 +33,6 @@ title: How to create barcode image with C# using Barcode Generator
 url: /python-java/general/how-to-create-barcode-image-with-c-using-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create barcode image with C# using Barcode Generator
 
 If you need to **create barcode image** in a .NET application, this guide shows you exactly how. You’ll see a complete, runnable example that uses the Barcode Generator C# library to generate a DataBar stacked omnidirectional barcode, set the pixel size, and change the aspect ratio.
@@ -177,17 +173,10 @@ You now know how to **create barcode image** in C# with a Barcode Generator, how
 
 Feel free to experiment with different `XDimension` values, aspect ratios, and output formats. If you run into issues, revisit the “Common pitfalls” table or consult the library’s official documentation for deeper configuration options. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

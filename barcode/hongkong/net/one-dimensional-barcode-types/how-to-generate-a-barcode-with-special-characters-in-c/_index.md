@@ -51,10 +51,6 @@ title: 如何在 C# 中產生含有特殊字符的條碼
 url: /zh-hant/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生含特殊字元的條碼
 
 如果您需要在 C# 中產生含特殊字元的條碼，本指南提供完整、可直接執行的解決方案。無論是要編碼帶重音的字母如 **Å**，或是符號如 **©**，以下步驟都能讓您建立一個 MacroPdf417 條碼，完整保留您輸入的每個字元。
@@ -177,8 +173,6 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 
 將以下完整程式碼複製到新的 Console 專案中執行。除 NuGet 套件外，無需額外設定。
 
-
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南的技巧密切相關，提供完整的程式範例與逐步說明，協助您深入掌握其他 API 功能，或在專案中探索替代實作方式。
@@ -186,8 +180,3 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 - [含特殊字元的條碼 – 完整 PDF417 產生指南](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [如何在 C# 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [如何在 C# 中使用 Aspose 產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

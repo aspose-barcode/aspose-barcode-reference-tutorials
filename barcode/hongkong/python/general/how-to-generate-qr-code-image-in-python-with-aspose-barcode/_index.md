@@ -61,10 +61,6 @@ title: 如何在 Python 中使用 Aspose.Barcode 產生 QR Code 圖像 – 完�
 url: /zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.Barcode 產生 QR Code 圖片 – 完整指南
 
 有沒有想過 **如何在 Python 中產生 QR code 圖片**，卻不必搜尋上百個函式庫？你並不孤單。許多開發者需要可靠的方式在 QR code 中嵌入多語言文字——例如俄文、阿拉伯文或表情符號——而內建的函式庫往往無法滿足需求。
@@ -298,8 +294,3 @@ generator.parameters.qr.logo_image = logo
 - [如何在 Java 中使用 Aspose.BarCode 產生條碼圖片](/barcode/english/java/barcode-rendering-techniques/)
 - [如何在 .NET 中使用 Aspose.BarCode 產生自訂長寬比例的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何在 .NET 中使用 Aspose.BarCode 建立 dotcode 延伸編碼文字](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

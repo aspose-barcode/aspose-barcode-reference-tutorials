@@ -37,10 +37,6 @@ url: /nl/net/aztec-barcode-encoding/aztec-error-level-example/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Aztec barcode .net met foutcorrectie
 
 In deze stap‑voor‑stap tutorial leer je hoe je **aztec barcode .net** afbeeldingen maakt die verschillende fout‑correctieniveaus bevatten met behulp van de Aspose.BarCode bibliotheek voor .NET. Of je nu een robuuste barcode nodig hebt voor verpakking, ticketing of mobiel scannen, het regelen van het foutniveau helpt je om de gegevenscapaciteit en de weerstand tegen schade in balans te brengen. We lopen elke configuratie‑optie door, laten je de exacte code zien die je nodig hebt, en leggen uit waarom elke instelling belangrijk is.
@@ -182,11 +178,3 @@ Als je tegen uitdagingen aanloopt, is de community actief op het [Aspose.BarCode
 - [Aztec-code tekstcodering met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Beheersen van Aztec Symbol Mode met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

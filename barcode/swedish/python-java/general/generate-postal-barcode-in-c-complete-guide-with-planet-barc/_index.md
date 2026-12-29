@@ -51,10 +51,6 @@ title: Generera poststreckkod i C# – Komplett guide med Planet Barcode
 url: /sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera poststreckkod i C# – Komplett guide med Planet Barcode
 
 Har du någonsin behövt **generera poststreckkod** i ett .NET‑projekt men varit osäker på vilket API du ska välja? Du är inte ensam—många utvecklare stöter på detta när de bygger postlösningar, särskilt när posttjänsten kräver en specifik **Planet**‑symbologi.  
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar streckkod java – Australia Post Barcode med Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generera streckkodsbild – Code 93 med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

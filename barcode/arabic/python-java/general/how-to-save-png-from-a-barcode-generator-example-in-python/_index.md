@@ -34,10 +34,6 @@ title: كيفية حفظ ملف PNG من مثال مولد الباركود في
 url: /ar/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف PNG من مثال مولّد الباركود في بايثون
 
 إذا كنت بحاجة إلى **كيفية حفظ PNG** من مثال مولّد الباركود، فإن هذا الدليل يوضح لك ذلك بالضبط. ستتعلم كيفية إنشاء DataBar متعدد الاتجاهات مكدس، وضبط نسبة العرض إلى الارتفاع، وتصدير صورة الباركود كملف PNG.
@@ -194,8 +190,3 @@ else:
 - [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [كيفية إنشاء PNG للباركود بنسبة عرض إلى ارتفاع مخصصة في C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

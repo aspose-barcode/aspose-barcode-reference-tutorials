@@ -33,10 +33,6 @@ title: Hur man bygger ett exempel på en streckkodsgenerator i C#
 url: /sv/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator‑exempel i C# – komplett programmeringsguide
 
 Om du behöver ett **barcode generator‑exempel** för ett .NET‑projekt visar den här guiden exakt hur du skapar, konfigurerar och sparar en DataBar Omni‑Directional‑streckkod med C#. Du lär dig hur du ändrar höjd, justerar streckkodens dimensioner och sparar en högkvalitativ PNG‑bild – allt i en enda körbar konsolapplikation.
@@ -268,8 +264,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

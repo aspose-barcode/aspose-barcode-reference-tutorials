@@ -78,10 +78,6 @@ title: Jak generovat čárový kód v C# pomocí Aspose.BarCode a přidat metada
 url: /cs/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat čárový kód v C# s Aspose.BarCode a přidat metadata
 
 Pokud potřebujete **generovat čárový kód v C#** pro logistický nebo inventární systém, tento průvodce vám ukáže kompletní, připravené řešení pro produkci. Uvidíte, jak vytvořit Macro PDF417 čárový kód, připojit bohatá metadata a nastavit přesný časový razítko – vše pomocí knihovny Aspose.BarCode.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

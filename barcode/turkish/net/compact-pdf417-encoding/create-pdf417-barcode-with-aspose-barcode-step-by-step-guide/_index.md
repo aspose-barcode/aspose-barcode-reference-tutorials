@@ -31,10 +31,6 @@ title: Aspose.BarCode ile PDF417 barkod oluşturma – adım adım rehber
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode ile PDF417 barkod oluşturma – adım adım kılavuz
 
 .NET uygulamasında **PDF417 barkod oluşturmanız** gerekiyorsa, bu kılavuz Aspose.BarCode ile PDF417 barkod nasıl oluşturulur gösterir. Tam, çalıştırmaya hazır bir örnek görecek, her ayarın neden önemli olduğunu anlayacak ve kodu farklı senaryolara nasıl uyarlayacağınızı öğreneceksiniz.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](https://example.com/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
 - [Java'da Aspose.BarCode kullanarak PDF'den barkod okuma](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

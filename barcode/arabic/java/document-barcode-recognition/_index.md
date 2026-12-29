@@ -16,10 +16,6 @@ url: /ar/java/document-barcode-recognition/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود في المستندات باستخدام Aspose.BarCode – إتقان التعرف على Java
 
 هل أنت مستعد للارتقاء بتطبيقات Java الخاصة بك إلى آفاق جديدة؟ في هذا الدليل الشامل، **ستتعلم كيفية قراءة الباركود** من مجموعة متنوعة من صيغ المستندات باستخدام Aspose.BarCode. سواء كنت مطورًا متمرسًا أو مبتدئًا، فإن هذه الدروس تمنحك الثقة لدمج اكتشاف الباركود في Java، وتعزيز استخراج البيانات، وتبسيط سير عمل المستندات.
@@ -88,10 +84,3 @@ weight: 21
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

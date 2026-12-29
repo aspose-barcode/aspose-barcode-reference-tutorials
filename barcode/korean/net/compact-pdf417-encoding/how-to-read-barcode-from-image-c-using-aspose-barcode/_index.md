@@ -51,10 +51,6 @@ title: Aspose.BarCode를 사용하여 C#에서 이미지의 바코드 읽는 방
 url: /ko/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용하여 C#에서 이미지의 바코드 읽는 방법
 
 이미지에서 **바코드 읽기 c#**가 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 단계별로 안내합니다. PDF417 바코드를 디코딩하고, 확장 매크로 데이터를 접근하며, 결과를 콘솔에 출력하는 방법을 배울 수 있습니다.
@@ -255,8 +251,3 @@ class Program
 - [C#에서 PDF417 읽기 – 완전한 바코드 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [C#에서 PDF417 읽기 – 완전한 바코드 리더 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose와 함께 C#에서 PDF417 바코드 이미지 생성](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

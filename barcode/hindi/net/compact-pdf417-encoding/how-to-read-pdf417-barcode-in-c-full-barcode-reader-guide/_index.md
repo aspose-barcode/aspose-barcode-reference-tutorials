@@ -54,10 +54,6 @@ title: C# में PDF417 बारकोड कैसे पढ़ें – �
 url: /hi/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे पढ़ें – पूर्ण बारकोड रीडर गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड कैसे पढ़ें** की आवश्यकता है, तो यह गाइड आपको एक तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि कैसे **C# में इमेज से बारकोड पढ़ें** एक लोकप्रिय बारकोड लाइब्रेरी का उपयोग करके और अतिरिक्त टूलिंग के बिना हर Macro PDF417 एट्रिब्यूट प्राप्त करें।
@@ -243,8 +239,3 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 - [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [C# में PDF417 को डिकोड कैसे करें – बारकोड रीडर उदाहरण के साथ](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [C# में Macro PDF417 विकल्पों के साथ PDF417 बारकोड इमेज कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

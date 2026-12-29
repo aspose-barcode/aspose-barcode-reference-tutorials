@@ -34,10 +34,6 @@ title: 在二维码中编码非 ASCII 字符并保存二维码图像
 url: /zh/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 QR 码中编码非 ASCII 字符并保存 QR 码图像
 
 如果您需要在 QR 码中 **编码非 ASCII 字符**，本指南将向您展示具体操作步骤，并随后 **将 QR 码图像** 保存到磁盘。无论是处理俄语、中文还是表情符号数据，ExtCodetextBuilder 都可以让您在不手动处理字节的情况下混合普通文本和 ECI 编码段。
@@ -201,8 +197,3 @@ QR code saved to output/qr_extended.png
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [使用 Aspose.Barcode Python 生成 Code128 条码 – 完整指南](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [使用 Python 条码库显示产品名称 – 步骤指南](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

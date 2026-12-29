@@ -52,10 +52,6 @@ url: /sv/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollsumma och validering
 
 I moderna Java‑applikationer är **generering av en codabar‑streckkod** samtidigt som man säkerställer att kontrollsumman är giltig avgörande för dataintegritet och pålitlig skanning. Denna handledning, driven av Aspose.BarCode för Java, visar hur du skapar en Codabar‑streckkod, visar dess kontrollsumma och validerar resultatet så att din mjukvara förblir robust, säker och produktionsklar.
@@ -138,8 +134,6 @@ A: Alla IDE:er som stöder Java 8 eller senare—IntelliJ IDEA, Eclipse, Net
 **Testat med:** Aspose.BarCode for Java 24.11  
 **Författare:** Aspose  
 
-
-
 ## Relaterade handledningar
 
 [Hur man skapar Codabar‑streckkodsbild med kontrollsumma i Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
@@ -151,10 +145,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

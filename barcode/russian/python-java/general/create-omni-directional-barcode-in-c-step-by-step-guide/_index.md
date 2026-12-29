@@ -57,10 +57,6 @@ title: Создание всенаправленного штрихкода в C
 url: /ru/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # создать omni-directional barcode в C# – пошаговое руководство
 
 Ever wondered how to generate a barcode C# that complies with the GS1 DataBar Omni‑Directional symbology? You’re not alone. In this tutorial we’ll **create omni-directional barcode** images from scratch, tweak the X‑dimension, and play with bar height—all using the Aspose.BarCode library.
@@ -224,8 +220,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как генерировать Barcode – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Как создать Quiet Zone для ITF‑14 с помощью Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Как создать quiet zone для Code 16K с помощью Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hogyan készítsünk pdf417 vonalkódot C#‑ban – lépésről lépésr
 url: /hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre pdf417 vonalkódot C#‑ban – lépésről‑lépésre útmutató
 
 Ha **pdf417 vonalkódot** kell létrehoznod egy .NET alkalmazásban, ez a bemutató pontosan megmutatja, hogyan teheted meg. Meg fogod látni, hogyan generálj pdf417 vonalkód képeket C#‑ban az Aspose.BarCode könyvtár segítségével, és egy azonnal használható PNG fájlt kapsz.
@@ -191,8 +187,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [PDF417 vonalkód metaadatok létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkód példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
 - [PDF417 vonalkód létrehozása C#‑ban – Teljes programozási útmutató](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

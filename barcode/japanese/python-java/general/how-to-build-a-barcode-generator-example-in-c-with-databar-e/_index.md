@@ -29,10 +29,6 @@ title: C#でDataBar Expanded Stackedを使用したバーコードジェネレ�
 url: /ja/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレータ例 – C#でDataBar Expanded Stackedバーコードを作成
 
 .NETプロジェクトで動作する**barcode generator example**が必要な場合、このガイドではAspose.BarCodeライブラリを使用してC#でバーコードを生成する方法を正確に示します。列ベースのレイアウトと行ベースのレイアウトの両方に対してDataBar Expanded Stackedバーコードを設定する方法が分かり、PNG画像を生成する実行可能なコードが得られます。
@@ -220,8 +216,3 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

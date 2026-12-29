@@ -52,10 +52,6 @@ title: Como criar código de barras GS1 em ASP.NET com Aspose.BarCode
 url: /pt/net/gs1-barcode-encoding/how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar código de barras GS1 em ASP.NET com Aspose.BarCode
 
 Se você precisa **como criar código de barras GS1** em uma aplicação ASP.NET, este guia mostra os passos exatos. Você verá como gerar um código de barras a partir de uma string, configurar a aparência visual e salvar o resultado como uma imagem PNG.
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar código de barras code 128 com GS1 usando Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
 - [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Como criar código de barras ITF-14 .NET – Tutoriais abrangentes Aspose.BarCode](/barcode/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

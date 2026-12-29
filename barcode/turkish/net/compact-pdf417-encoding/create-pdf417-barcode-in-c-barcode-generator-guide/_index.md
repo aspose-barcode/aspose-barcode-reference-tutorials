@@ -69,10 +69,6 @@ title: C#'te PDF417 Barkod Oluşturma – Barkod Oluşturucu Kılavuzu
 url: /tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 Barkod Oluşturma – Barkod Oluşturucu Kılavuzu
 
 C# uygulamasında **PDF417 barkod oluşturma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz—birçok geliştirici iki boyutlu barkodlarla ilk kez uğraştıklarında aynı duvara çarpar. İyi haber? Yerleşik **C# PDF417 barkod oluşturucu** sayesinde sadece birkaç satırla tam özellikli bir barkod oluşturabilirsiniz.
@@ -251,8 +247,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [c# ile barkod görüntüsü oluşturma – Codablock F Satır ve Sütunlarını Yapılandırma](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Tạo mã vạch Databar Expanded Stacked bằng C#
 url: /vi/python-java/general/databar-expanded-stacked-barcode-generation-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Databar Expanded Stacked bằng C#
 
 Nếu bạn cần tạo một **Databar Expanded Stacked** barcode trong C#, hướng dẫn này sẽ cho bạn thấy chính xác **cách tạo mã vạch** với các hàng và cột tùy chỉnh. Bạn sẽ thấy **cách đặt hàng**, cách đặt cột, và cách **tạo tệp hình ảnh mã vạch** bằng lớp Aspose.BarCode `BarcodeGenerator`.
@@ -190,8 +186,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
 - [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

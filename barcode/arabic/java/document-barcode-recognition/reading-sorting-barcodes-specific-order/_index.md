@@ -14,10 +14,6 @@ url: /ar/java/document-barcode-recognition/reading-sorting-barcodes-specific-ord
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الباركود بترتيب محدد باستخدام Java
 
 ## مقدمة
@@ -160,10 +156,3 @@ for (FoundBarCodes barcode : found) {
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.BarCode 24.10 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

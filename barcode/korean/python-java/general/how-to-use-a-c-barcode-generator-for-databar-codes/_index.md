@@ -52,10 +52,6 @@ title: C# 바코드 생성기로 DataBar 코드를 사용하는 방법
 url: /ko/python-java/general/how-to-use-a-c-barcode-generator-for-databar-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar 코드용 C# 바코드 생성기 사용 방법
 
 DataBar 스택형 Omni‑Directional 심볼을 생성할 수 있는 **c# barcode generator**가 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 바코드 이미지를 생성하고, X‑dimension을 제어하며, IDE를 떠나지 않고 종횡비를 변경하는 방법을 확인할 수 있습니다.
@@ -261,7 +257,6 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 
 다양한 `AspectRatio` 값, X‑dimension 크기, 출력 형식을 실험해 정확히 원하는 결과를 얻으세요.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하며, 비슷한 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -269,8 +264,3 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

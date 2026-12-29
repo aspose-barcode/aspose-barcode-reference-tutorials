@@ -68,10 +68,6 @@ title: Как сохранить штрих‑код в C# – полное р�
 url: /ru/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код в C# – полное руководство по генератору штрих‑кодов
 
 Сохранение изображений штрих‑кодов в C# является распространённой задачей, когда необходимо внедрять почтовые штрих‑коды в счета‑фактуры, транспортные этикетки или бирки инвентаря. Это руководство проведёт вас через практический **c# barcode generator** рабочий процесс, от создания штрих‑кода Planet до экспорта PNG‑файлов с заполненными и пустыми полосами.
@@ -257,8 +253,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

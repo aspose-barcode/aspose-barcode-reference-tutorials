@@ -10,10 +10,6 @@ url: /sv/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här genererar du streckkodsbilder med anpassning av extra utrymme med Aspose.BarCode
 
 I dagens snabbrörliga detaljhandels- och logistikmiljöer är det avgörande att kunna **generate barcode image**‑filer som matchar exakta layoutkrav. Oavsett om du behöver **create EAN13 barcode**‑etiketter för en produktlinje eller finjustera det visuella avståndet för extra data, ger Aspose.BarCode för .NET dig full kontroll. I den här handledningen går vi igenom hela processen – från att konfigurera generatorn till **adjust barcode width** och slutligen **save barcode PNG**‑filer – så att du kan producera perfekt anpassade streckkoder på några minuter.
@@ -117,13 +113,6 @@ A: Ja, Aspose.BarCode för .NET är lämplig för både personligt och kommersie
 
 ## Slutsats
 Du har nu en komplett, praktisk guide för att **generate barcode image**‑filer med anpassad X‑Dimension och extra avstånd med Aspose.BarCode för .NET. Genom att justera bredden och supplement space kan du uppfylla i princip alla etikettkrav – oavsett om du behöver **create EAN13 barcode**, **adjust barcode width**, eller **save barcode PNG**‑filer för webb eller utskrift. Känn dig fri att experimentera med andra streckkodstyper och bildformat för att bygga vidare på detta fundament.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

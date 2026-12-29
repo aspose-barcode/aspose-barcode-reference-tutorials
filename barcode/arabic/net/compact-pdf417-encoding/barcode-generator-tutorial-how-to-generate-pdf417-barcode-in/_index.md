@@ -34,10 +34,6 @@ title: 'دليل مولد الباركود: كيفية إنشاء باركود P
 url: /ar/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل توليد الباركود – إنشاء باركود PDF417 في C#
 
 هل تساءلت يومًا كيف تحول سلسلة من الحروف اليونانية إلى باركود PDF417 يمكن مسحه ضوئيًا؟ في هذا **barcode generator tutorial** سنستعرض كل ما تحتاج معرفته، من تثبيت المكتبة إلى حفظ الصورة على القرص. في النهاية ستحصل على برنامج C# كامل الوظائف **generates PDF417 barcode** مع ترميز ECI المناسب.
@@ -201,8 +197,3 @@ namespace Pdf417Generator
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

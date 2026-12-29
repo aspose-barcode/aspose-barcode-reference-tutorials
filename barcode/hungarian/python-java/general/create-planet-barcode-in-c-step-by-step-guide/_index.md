@@ -35,10 +35,6 @@ title: Planet Barcode létrehozása C#‑ban – Lépésről lépésre útmutat�
 url: /hu/python-java/general/create-planet-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet vonalkód létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **planet vonalkód** létrehozására, de nem tudtad, hol kezdjed? Ebben az útmutatóban pontosan megmutatjuk, **hogyan generáljunk planet vonalkódot** az Aspose.Barcode könyvtár segítségével, alapértelmezett és egyedi magasság beállításokkal.
@@ -211,8 +207,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /th/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพบาร์โค้ดไปยังสตรีมใน Java ด้วย Aspose.BarCode
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **how to generate barcode java** และจัดเก็บภาพที่ได้โดยตรงในสตรีมหน่วยความจำ การบันทึกลงสตรีมช่วยหลีกเลี่ยงไฟล์ชั่วคราว ลดภาระ I/O และทำให้การฝังบาร์โค้ดในการตอบสนอง HTTP, PDF หรือฐานข้อมูลเป็นเรื่องง่าย Aspose.BarCode สำหรับ Java รองรับสัญลักษณ์บาร์โค้ดกว่า 30 ชนิดและสามารถเรนเดอร์ภาพได้สูงสุด 10 000 × 10 000 พิกเซล ให้คุณได้ประสิทธิภาพและคุณภาพที่จำเป็นสำหรับสถานการณ์องค์กรที่มีปริมาณสูง
@@ -168,11 +164,3 @@ Aspose.BarCode สำหรับ Java ให้โซลูชันที่�
 - [สร้างภาพบาร์โค้ด Java และบันทึกลงฐานข้อมูล](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [บันทึกภาพบาร์โค้ดในรูปแบบต่าง ๆ](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [วิธีสร้างบาร์โค้ด Java และพิมพ์บาร์โค้ดด้วย Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

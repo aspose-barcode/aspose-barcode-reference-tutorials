@@ -67,10 +67,6 @@ title: データバー拡張スタック型バーコードガイド – C#での
 url: /ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データバー拡張スタックバーコード – 完全 C# チュートリアル
 
 無限に続く API ドキュメントを調べずに **databar expanded stacked** バーコードを生成する方法を考えたことはありませんか？ あなただけではありません。小売のレジシステムや物流ラベルプリンターを構築している場合でも、このバーコードタイプをマスターすれば、試行錯誤に費やす時間を何時間も節約できます。
@@ -277,8 +273,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [バーコード画像の生成 – GS1 クーポン UPC-A データバー](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/english/java/barcode-configuration/)
 - [Aspose でバーコードを作成 – Java で X と Y の寸法を設定](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

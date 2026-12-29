@@ -9,10 +9,6 @@ url: /ko/net/supplemental-barcode-data/supplemental-barcode-space-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode를 사용한 보조 공간 맞춤 바코드 이미지 생성 방법
 
 ## 빠른 답변
@@ -114,13 +110,6 @@ A: 네, 개인 및 상업용 모두 사용할 수 있으며, 프로젝트에 적
 
 ## 결론
 이제 Aspose.BarCode for .NET을 사용해 **바코드 이미지**를 생성하고 X‑Dimension 및 보조 공간을 맞춤 설정하는 전체 과정을 익혔습니다. 너비와 보조 공간을 조정하면 거의 모든 라벨링 요구사항을 충족할 수 있습니다—예를 들어 **EAN13 바코드 생성**, **바코드 너비 조정**, **바코드 PNG 저장** 등이 가능합니다. 다른 바코드 유형이나 이미지 형식으로 실험해 보면서 이 기반을 확장해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

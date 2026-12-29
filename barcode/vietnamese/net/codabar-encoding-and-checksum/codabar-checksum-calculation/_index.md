@@ -39,10 +39,6 @@ url: /vi/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Codabar với checksum (Aspose.BarCode .NET)
 
 Codabar là một hệ thống mã vạch tuyến tính được áp dụng rộng rãi trong logistics, thư viện và chăm sóc sức khỏe. **Việc tạo mã vạch Codabar với checksum** cải thiện đáng kể tính toàn vẹn dữ liệu bằng cách phát hiện lỗi sao chép trước khi chúng gây ra vấn đề. Trong hướng dẫn này, bạn sẽ học cách thêm checksum khi bạn *tạo mã vạch Codabar* bằng Aspose.BarCode cho .NET, và bạn sẽ thấy cả hai chế độ checksum Mod10 và Mod16 hoạt động.
@@ -143,8 +139,6 @@ Nếu bạn gặp bất kỳ khó khăn nào, cộng đồng Aspose.BarCode sẵ
 **Kiểm thử với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,9 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Tạo mã vạch Codabar với ký tự Start/Stop trong Aspose.BarCode cho .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Các hướng dẫn và ví dụ toàn diện của Aspose.BarCode cho .NET](/barcode/net/)
 - [Tạo mã vạch DataMatrix – Hướng dẫn chuyên nghiệp với Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

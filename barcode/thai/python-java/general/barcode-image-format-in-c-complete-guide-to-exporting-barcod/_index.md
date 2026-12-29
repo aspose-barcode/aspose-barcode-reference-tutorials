@@ -33,10 +33,6 @@ title: รูปแบบภาพบาร์โค้ดใน C# – คู�
 url: /th/python-java/general/barcode-image-format-in-c-complete-guide-to-exporting-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบภาพบาร์โค้ดใน C# – คู่มือครบถ้วนสำหรับการส่งออกบาร์โค้ด
 
 เคยสงสัยไหมว่าทำไมภาพบาร์โค้ดบางรูปดูเบลอในขณะที่บางรูปคมชัดเหมือนมีด? **barcode image format** คือแรงผลักซ่อนที่กำหนดว่าตัวสแกนของคุณจะอ่านโค้ดได้ในครั้งแรกหรือเกิดข้อผิดพลาด ในบทเรียนนี้เราจะตอบ **how to export barcode** ไฟล์จาก C# และให้คุณควบคุม **custom barcode dimensions** อย่างเต็มที่ โดยเฉพาะ **barcode pixel height** ที่นักพัฒนาหลายคนมองข้าม
@@ -213,8 +209,3 @@ Happy coding, and may your scans always be green!
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

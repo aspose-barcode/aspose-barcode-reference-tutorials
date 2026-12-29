@@ -40,10 +40,6 @@ url: /hi/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में बारकोड के लिए सिम्बोलॉजी निर्दिष्ट करना
 
 ## परिचय
@@ -154,15 +150,8 @@ A: समुदाय और Aspose विशेषज्ञों से सह
 **परीक्षण किया गया:** Aspose.BarCode Java 24.12 (latest)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में बारकोड कैसे जनरेट करें: सटीक बारकोड इमेज बनाएं](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [बारकोड जावा जनरेट करें - Aspose.BarCode का उपयोग करके कोड टेक्स्ट सेट करें](/barcode/java/text-and-styling/setting-code-text/)
 - [बारकोड जावा जनरेट करें – Aspose.BarCode के साथ इमेज रिज़ॉल्यूशन सेट करें](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

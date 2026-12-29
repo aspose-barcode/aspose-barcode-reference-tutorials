@@ -66,10 +66,6 @@ url: /pl/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy i dodać go do PDF w Javie
 
 ## Wprowadzenie
@@ -195,10 +191,3 @@ Ulepsz swoje aplikacje Java dzięki rozpoznawaniu kodów kreskowych przy użyciu
 - [Jak odczytać kod kreskowy z PDF w Javie przy użyciu Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Generowanie kodu kreskowego w Javie przy użyciu Aspose.BarCode – określanie symbologii](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Jak wygenerować kod kreskowy w Javie: tworzenie i ustawianie rozmiaru całego obrazu](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-bytes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बाइट्स मोड में Aspose.BarCode for .NET के साथ DataMatrix बारकोड जेनरेट करें
 
 इस ट्यूटोरियल में आप सीखेंगे कि **DataMatrix बारकोड** को बाइट्स एन्कोडिंग मोड का उपयोग करके कैसे जेनरेट करें और फिर Aspose.BarCode for .NET के साथ **DataMatrix बारकोड** को कैसे पढ़ें। चाहे आप वेयरहाउस‑मैनेजमेंट सिस्टम बना रहे हों या मोबाइल टिकटिंग ऐप, नीचे दिया गया चरण‑दर‑चरण बारकोड गाइड आपको ठीक‑ठीक दिखाता है कि बारकोड जेनरेटर सेटिंग्स को कैसे कॉन्फ़िगर करें, उच्च‑गुणवत्ता वाली इमेज बनाएं, और उसे फिर से डिकोड करें—सिर्फ कुछ ही C# लाइनों में।
@@ -203,10 +199,3 @@ A: हाँ, आप Aspose.BarCode for .NET के लिए अस्थाय
 - [Aspose.BarCode for .NET के साथ ASCII में DataMatrix एन्कोडिंग में महारत हासिल करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [DataMatrix बारकोड पढ़ें C# – DataMatrix मोड (ऑटो) जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 - [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

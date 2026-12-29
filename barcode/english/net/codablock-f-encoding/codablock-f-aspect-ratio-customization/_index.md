@@ -56,10 +56,6 @@ schemas:
       for size, color, text, and more.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customize Codablock F Aspect Ratio with Aspose.BarCode for .NET
 
 ## Introduction
@@ -176,10 +172,3 @@ A: The official Aspose.BarCode documentation provides extensive code samples for
 - [How to Customize Barcode - Codablock F Encoding with Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Customize DotCode Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Как сгенерировать изображение штрихкод
 url: /ru/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать изображение штрихкода с помощью Aspose.BarCode на C#
 
 Если вам нужно **создать изображение штрихкода** для розничной или логистической системы, это руководство проведет вас через полное, готовое к производству решение. Вы увидите, как создать штрихкод DataBar Expanded, соответствующий стандартам GS1, как включать и отключать проверку GS1, и как корректно обрабатывать ошибки кодирования.
@@ -259,8 +255,3 @@ Encoding error: The code text does not follow the GS1 format.
 - [Как генерировать и регулировать высоту штрихкода One-Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Как генерировать DataMatrix штрихкоды с помощью Aspose.BarCode для .NET — пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Как генерировать Aztec штрихкод с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

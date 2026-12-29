@@ -78,10 +78,6 @@ url: /cs/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit code128 čárový kód v Javě s Aspose.BarCode
 
 ## Úvod
@@ -219,17 +215,8 @@ BarcodeGenerator bb = new BarcodeGenerator(com.aspose.barcode.EncodeTypes.CODE_1
 bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 ```
 
-
-
 ## Související tutoriály
 
 - [Jak vytvořit code128 čárový kód v Javě a nastavit výšku čáry](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Jak vytvořit čárový kód Aspose Java – upravit kvalitu obrázku](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Jak barevně upravit obrázky čárových kódů v Javě s Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

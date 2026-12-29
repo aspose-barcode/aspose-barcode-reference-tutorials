@@ -57,10 +57,6 @@ title: PDF417 바코드 C# 읽는 방법 – 완전 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 바코드 C# 읽는 방법 – 완전 단계별 가이드
 
 이미지에서 **PDF417**을 C#으로 읽는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 스캔한 문서에서 확장된 Macro‑PDF417 필드를 추출해야 할 때 벽에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 **PDF417 바코드 C# 읽기**, 동일 이미지에서 여러 바코드 디코딩, 그리고 사양이 제공하는 모든 숨겨진 속성을 가져올 수 있습니다.
@@ -345,9 +341,3 @@ A: 예 – `ReadBarCodes()` 호출 후 컬렉션을 `result => result.CodeType =
 - [How To Generate Pdf417 Barcode Image In C With Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Create Pdf417 Barcode With Aspose Barcode Step By Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Read Multiple Barcodes C Complete Guide With Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: C#와 Aspose.Barcode를 사용하여 데이터바 스택 바코드 만드
 url: /ko/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Barcode를 사용하여 databar stacked barcode 생성 방법
 
 .NET 애플리케이션에서 **databar stacked barcode**를 **생성**해야 하는 경우, 이 가이드는 완전한 실행 가능한 솔루션을 제공합니다. 열 수, 행 수 조정, PNG 파일로 저장하는 방법을 Aspose.Barcode for .NET 라이브러리를 사용해 정확히 보여줍니다.
@@ -244,8 +240,3 @@ Happy coding, and may your scans always be successful!
 - [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

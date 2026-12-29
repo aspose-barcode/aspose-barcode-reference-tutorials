@@ -51,10 +51,6 @@ title: C# ile barkod oluştur – DataBar barkodu oluştur
 url: /tr/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Oluşturma C# – DataBar Barkod Oluşturma
 
 Sonsuz belgeler arasında kaybolmadan **barcode C# oluşturmak** mı istiyorsunuz? Doğru yerdesiniz. Bu rehberde bir **DataBar barkod** oluşturmayı, boyutlarını ayarlamayı ve sonunda **barkod görüntüsünü dışa aktarmayı**—tüm bunları sadece birkaç satır C# ile adım adım göstereceğiz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Aspose.BarCode for .NET kullanarak özel en-boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [DataMatrix Barkod Oluştur – Aspose.BarCode ile Pro Rehber](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

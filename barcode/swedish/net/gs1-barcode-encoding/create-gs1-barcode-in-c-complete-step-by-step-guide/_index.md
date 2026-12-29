@@ -51,10 +51,6 @@ title: Skapa GS1-streckkod i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa GS1-streckkod i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin funderat på hur man **skapar GS1-streckkod** med C# utan att rycka ur håret? Du är inte ensam. Oavsett om du bygger ett lageravläsningssystem eller behöver bädda in produktdata i en mobilapp, är det en solid färdighet för varje .NET‑utvecklare att behärska skapandet av en GS1‑streckkod.
@@ -250,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Hur man skapar tyst zon för ITF-14‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

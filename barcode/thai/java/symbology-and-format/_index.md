@@ -15,10 +15,6 @@ url: /th/java/symbology-and-format/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง QR Code Java – สัญลักษณ์และรูปแบบ
 
 ## บทนำ
@@ -121,10 +117,3 @@ A: แน่นอน – ไลบรารีสามารถวนผ่า
 **อัปเดตล่าสุด:** 2026-04-29  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

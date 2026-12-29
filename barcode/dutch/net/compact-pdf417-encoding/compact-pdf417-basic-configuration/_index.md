@@ -57,10 +57,6 @@ url: /nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe barcode te maken – Compact PDF417 met Aspise.BarCode voor .NET
 
 ## Introductie
@@ -191,14 +187,8 @@ Je hebt nu geleerd **how to create barcode** afbeeldingen te gebruiken met Aspos
 **Getest met:** Aspose.BarCode 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Uitgebreide tutorials en voorbeelden van Aspose.BarCode voor .NET](/barcode/net/)
 - [Aztec Code Tekstcodering met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Hoe barcode-quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

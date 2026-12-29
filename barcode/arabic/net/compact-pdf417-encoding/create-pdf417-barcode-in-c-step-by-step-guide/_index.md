@@ -54,10 +54,6 @@ title: إنشاء رمز شريطي PDF417 في C# – دليل خطوة بخط�
 url: /ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي PDF417 في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء رمز شريطي PDF417** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية إنشاء رمز شريطي PDF417 وكيفية حفظ صورة الرمز الشريطي كملف PNG. ستحصل على صورة مدمجة تعمل بشكل رائع للمسح الضوئي عبر الهاتف المحمول، وأنظمة التذاكر، أو طابعات الملصقات.
@@ -222,10 +218,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

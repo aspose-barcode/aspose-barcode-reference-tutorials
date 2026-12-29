@@ -47,10 +47,6 @@ url: /sv/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa DotCode-streckkod .NET – Anpassa bildförhållandet
 
 Om du behöver **skapa DotCode-streckkod .NET**‑lösningar som passar trånga utrymmen eller specifika layoutkrav, ger Aspose.BarCode för .NET dig full kontroll. I den här handledningen går vi igenom hela processen för att generera en DotCode-streckkod och justera dess bildförhållande så att den ser exakt ut som du vill på förpackningar, etiketter eller mobila skärmar.  
@@ -149,12 +145,3 @@ Aspose.BarCode erbjuder ett omfattande urval av funktioner för DotCode-genereri
 - [DotCode utökad kodtextkonfiguration med Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode strukturerat tilläggsläge konfiguration med Aspose.BarCode för .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [Skapa DotCode-streckkod bild – rader & kolumner (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ title: Jak utworzyć kod kreskowy pocztowy w Pythonie z Aspose.BarCode
 url: /pl/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć kod pocztowy w Pythonie przy użyciu Aspose.BarCode
 
 Jeśli potrzebujesz **utworzyć kod pocztowy** dla systemu mailingowego, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Pythonie. W kilku linijkach zobaczysz, jak wygenerować kod kreskowy, dostosować jego rozmiar i zapisać go jako plik PNG.
@@ -200,8 +196,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

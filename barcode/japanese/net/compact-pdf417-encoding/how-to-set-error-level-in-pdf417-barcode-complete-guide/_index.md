@@ -50,10 +50,6 @@ title: PDF417バーコードのエラーレベル設定方法 – 完全ガイ�
 url: /ja/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 バーコードのエラーレベル設定方法 – 完全ガイド
 
 PDF417 バーコードを生成するときに **エラーを設定する方法** を知りたくありませんか？ 同じ悩みを抱える開発者は多く、過酷な環境でのスキャンに耐えるバーコードが必要になることがあります。 良いニュースは、Aspose.BarCode を使えばエラ―補正レベルの調整はとても簡単で、**PDF417 を生成する方法** も同時に学べます。
@@ -172,8 +168,3 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 - [Compact PDF417 を Aspose.BarCode で作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [.NET でエラ―補正付き Aztec バーコードを作成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Aspose.BarCode for .NET で DataMatrix (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C# のバーコードジェネレータで郵便バーコードを作成�
 url: /ja/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータで郵便バーコードを作成する方法
 
 郵便システム向けに **郵便バーコードを作成** する必要がある場合、本ガイドではワークフロー全体を示します。バーコードの生成方法、バーの高さの設定、そして C# バーコードジェネレータを使用した PNG ファイルの保存方法が分かります。
@@ -202,8 +198,3 @@ class Program
 - [C# で Aspose.BarCode を使用して郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [カスタムサイズと PNG 出力で C# に郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [郵便バーコード画像の作成 – バーコード高さを簡単に変更](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

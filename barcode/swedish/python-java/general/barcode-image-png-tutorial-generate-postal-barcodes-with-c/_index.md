@@ -33,10 +33,6 @@ title: Barcode‑bild PNG‑handledning – generera poststreckkoder med C#
 url: /sv/python-java/general/barcode-image-png-tutorial-generate-postal-barcodes-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # barcode image png handledning – generera poststreckkoder med C#
 
 Har du någonsin funderat på hur man omvandlar en rad siffror till en skarp **barcode image png** med C#? Du är inte ensam. Oavsett om du bygger ett system för fraktetiketter eller bara behöver ett snabbt sätt att visualisera postkoder, är det praktiskt att kunna skapa en barcode image png. I den här guiden går vi igenom hela processen – från att sätta pixelstorlek till att skapa en Planet‑streckkod och en RM4SCC‑streckkod – så att du kan generera poststreckkods‑bilder på några minuter.
@@ -259,8 +255,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

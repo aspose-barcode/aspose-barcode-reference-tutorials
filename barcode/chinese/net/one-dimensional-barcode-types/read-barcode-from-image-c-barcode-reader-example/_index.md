@@ -76,10 +76,6 @@ title: 从图像读取条形码 – C# 条形码读取示例
 url: /zh/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像读取条形码 – C# 条形码读取器示例
 
 需要在 C# 应用程序中**从图像读取条形码**吗？您来对地方了。在本教程中，我们将演示一个完整的 *c# barcode reader example*，该示例使用 Aspose.BarCode for .NET 库来解码 Macro PDF417 条形码并提取标准提供的所有扩展信息。
@@ -272,8 +268,3 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 - [使用 Aspose.BarCode for .NET 的 DataMatrix 读取器编程](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
 - [使用 Aspose.BarCode for .NET 的 DotCode 读取器初始化](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
 - [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条形码](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

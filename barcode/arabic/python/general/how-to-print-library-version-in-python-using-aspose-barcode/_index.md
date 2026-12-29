@@ -51,10 +51,6 @@ title: كيفية طباعة إصدار المكتبة في بايثون باس�
 url: /ar/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية طباعة إصدار المكتبة في بايثون باستخدام Aspose.Barcode
 
 إذا كنت بحاجة إلى **print library version python** لحزمة Aspose.Barcode، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى سكريبتًا قصيرًا لا يطبع اسم المنتج فحسب، بل يتيح لك أيضًا **get major minor version** واستخراج معلومات **extract product version** في استدعاء واحد.
@@ -232,8 +228,3 @@ python show_version.py
 - [كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [كيفية إنشاء صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل شامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [إنشاء باركود Code128 باستخدام Aspose.Barcode للبايثون – دليل كامل](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

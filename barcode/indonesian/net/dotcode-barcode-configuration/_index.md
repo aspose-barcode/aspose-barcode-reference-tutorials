@@ -37,10 +37,6 @@ url: /id/net/dotcode-barcode-configuration/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Kode Bar DotCode – Panduan Konfigurasi
 
 ## Pendahuluan
@@ -157,8 +153,3 @@ Pelajari cara mengonfigurasi Mode Structured Append DotCode dengan Aspose.BarCod
 - [Sesuaikan Rasio Aspek DotCode dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Konfigurasi Teks Kode Ekstended DotCode dengan Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Mode Enkoding DotCode (Auto) di Aspose.BarCode untuk .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

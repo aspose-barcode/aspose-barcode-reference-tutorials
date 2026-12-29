@@ -34,10 +34,6 @@ title: วิธีสร้างตัวอย่างบาร์โค้�
 url: /th/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างตัวอย่าง Aspose barcode ด้วย MacroPdf417 ใน C#
 
 หากคุณต้องการ **aspose barcode example** ที่สร้างบาร์โค้ด MacroPdf417 และอ่านเมตาดาต้าที่ฝังอยู่ คู่มือนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เห็นวิธีตั้งค่า generator, ฝังข้อมูลระดับไฟล์, บันทึกภาพ, และจากนั้นถอดรหัสข้อมูลเดียวกันด้วย `BarCodeReader`
@@ -219,8 +215,3 @@ Terminator: Set
 คุณมี **aspose barcode example** ที่ทำงานเต็มรูปแบบแล้ว ซึ่งสร้างบาร์โค้ด MacroPdf417 ฝัง **barcode metadata** ที่หลากหลาย บันทึกภาพ และอ่านข้อมูลกลับด้วย `BarCodeReader` ด้วยการทำตามขั้นตอนข้างต้น คุณสามารถปรับโค้ดให้เข้ากับ File ID, Timestamp หรือแม้แต่ประเภทบาร์โค้ดอื่น ๆ ที่ Aspose รองรับได้
 
 อย่าลังเลที่จะทดลองเพิ่มฟิลด์เมตาดาต้าอื่น ๆ เปลี่ยนรูปแบบภาพ หรือผสานตัวสร้างเข้ากับแอปพลิเคชันที่ใหญ่ขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

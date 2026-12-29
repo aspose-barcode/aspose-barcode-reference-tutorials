@@ -34,10 +34,6 @@ title: Python에서 바코드 생성 예제로 PNG 저장하는 방법
 url: /ko/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 바코드 생성기 예제로 PNG 저장하는 방법
 
 바코드 생성기 예제로 **PNG 저장 방법**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 스택형 Omni‑directional DataBar를 생성하고, 종횡비를 조정하며, 바코드 이미지를 PNG 파일로 내보내는 방법을 배울 수 있습니다.
@@ -187,7 +183,6 @@ else:
 
 행복한 코딩 되시고, 프로그래밍 방식 바코드 생성의 유연성을 마음껏 누리세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -195,8 +190,3 @@ else:
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

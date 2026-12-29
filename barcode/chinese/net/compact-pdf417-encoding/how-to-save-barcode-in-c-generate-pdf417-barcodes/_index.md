@@ -54,10 +54,6 @@ title: 如何在 C# 中保存条形码 – 生成 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存条形码 – 生成 PDF417 条形码
 
 是否曾想过 **如何直接从 C# 应用程序保存条形码** 图像？也许你在构建票务系统、库存跟踪器，或只是需要一种快速方式将数据嵌入可打印的格式。无论哪种情况，你都来对地方了。在本指南中，我们将逐步演示如何生成 PDF417 条形码并将其保存为 PNG 文件——无需神秘库、无需隐藏技巧。
@@ -226,8 +222,3 @@ generator.Parameters.Pdf417.Truncate = true;
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 DataMatrix C40 保存 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

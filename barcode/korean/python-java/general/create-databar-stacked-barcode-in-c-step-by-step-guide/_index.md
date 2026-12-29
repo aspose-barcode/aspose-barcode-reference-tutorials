@@ -35,10 +35,6 @@ title: C#에서 데이터바 스택형 바코드 만들기 – 단계별 가이�
 url: /ko/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 databar stacked barcode 생성 – 단계별 가이드
 
 C#에서 **create databar stacked barcode** 이미지를 생성해야 한다면, 이 가이드는 Aspose.BarCode 라이브러리를 사용하여 정확히 어떻게 하는지 보여줍니다. X 차원 설정, 바코드 종횡비 변경, 결과를 PNG 파일로 저장하는 방법을 몇 단계에 걸쳐 배울 수 있습니다.
@@ -183,8 +179,3 @@ X 차원은 가장 작은 바(모듈)의 폭을 제어합니다. 값이 너무 �
 
 - [일차원 Databar 바코드 높이 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /tr/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode Barkod .NET Oluştur – En Boy Oranını Özelleştir
 
 Sıkı alanlara veya belirli düzen gereksinimlerine uyan **DotCode barcode .NET oluştur** çözümleri oluşturmanız gerekiyorsa, Aspose.BarCode for .NET size tam kontrol sağlar. Bu öğreticide, bir DotCode barkodu oluşturma ve en boy oranını ayarlama sürecini adım adım inceleyeceğiz, böylece paketleme, etiketler veya mobil ekranlarda tam istediğiniz gibi görünür.  
@@ -149,12 +145,3 @@ Aspose.BarCode, yüksek çözünürlüklü çıktı, geniş format desteği ve e
 - [Aspose.BarCode for .NET ile DotCode Genişletilmiş Kod Metni Yapılandırması](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Aspose.BarCode for .NET ile DotCode Yapılandırılmış Ekleme Modu Yapılandırması](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [DotCode barkod görüntüsü oluştur – satırlar ve sütunlar (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -77,10 +77,6 @@ url: /fr/java/barcode-basics/creating-image-exact-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres java : créer une image de code-barres exacte
 
 Générer des codes-barres de manière programmatique est une exigence courante pour les systèmes d'inventaire, les applications de point de vente et toute solution nécessitant une identification fiable des produits. **Dans ce tutoriel, vous apprendrez à générer un code-barres java rapidement et de manière fiable**, parcourrez un **exemple complet de générateur de code-barres java**, et obtiendrez un fichier **create barcode image java** prêt à l'emploi.
@@ -210,15 +206,8 @@ Félicitations ! Vous disposez maintenant d'un **java barcode generator exampl
 **Testé avec :** Aspose.BarCode for Java 24.11  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Taille de code-barres personnalisée Java - Configurer des dimensions exactes avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Générer un code-barres Java – Définir la résolution d'image avec Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Comment créer un code-barres Aspose Java - Ajuster la qualité de l'image](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

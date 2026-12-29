@@ -56,10 +56,6 @@ title: Как сохранить изображения штрихкодов в 
 url: /ru/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранять изображения штрихкодов в C# с помощью API BarcodeGenerator
 
 Если вам нужно **how to save barcode** файлы из .NET‑приложения, это руководство покажет точные шаги. Вы увидите полный **barcode generator example**, который создает штрихкод DataBar Stacked Omnidirectional, регулирует его соотношение сторон и сохраняет два PNG‑файла.
@@ -243,8 +239,3 @@ Aspose.BarCode кросс‑платформенный. Один и тот же 
 
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

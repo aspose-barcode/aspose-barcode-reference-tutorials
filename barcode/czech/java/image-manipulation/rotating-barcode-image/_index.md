@@ -14,10 +14,6 @@ url: /cs/java/image-manipulation/rotating-barcode-image/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otáčení obrázku čárového kódu v Javě
 
 ## Úvod
@@ -133,10 +129,3 @@ Nyní jste se naučili **jak otáčet čárový kód** obrázky v Javě pomocí 
 **Poslední aktualizace:** 2026-05-04  
 **Testováno s:** Aspose.BarCode for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

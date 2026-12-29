@@ -48,10 +48,6 @@ url: /ko/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성 방법
 
 .NET 애플리케이션에 기계 판독 가능한 심볼을 삽입하는 신뢰할 수 있는 방법이 필요하다면, **DataMatrix 바코드 생성**은 일반적인 요구 사항입니다. Aspose.BarCode for .NET은 전체 과정을 처리하는 완전 관리형 API를 제공하며, 올바른 DataMatrix 버전을 선택하고 오류 정정 수준을 미세 조정하는 모든 단계를 외부 도구 없이 수행합니다. 이 튜토리얼에서는 전체 예제를 단계별로 살펴보고 각 설정이 왜 중요한지 설명하며, 결과를 PNG 또는 JPEG 이미지로 저장하는 방법을 보여드립니다.
@@ -207,11 +203,3 @@ A: 임시 라이선스 페이지를 방문하세요: [temporary license page](ht
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to Generate DataMatrix ECC 000-140 Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

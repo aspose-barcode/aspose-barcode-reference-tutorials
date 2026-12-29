@@ -35,10 +35,6 @@ title: Как создать штрих‑код из строки в Python с 
 url: /ru/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код из строки в Python с помощью Aspose
 
 Если вам нужно **быстро создать штрих‑код из строки**, Aspose.Barcode for Python делает это простым. В этом руководстве вы увидите, как **генерировать изображения штрих‑кода**, настроить X‑размер и сохранить результат в файл PNG — всё это с помощью нескольких строк кода.
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [Как генерировать штрих‑код в Python – полное пошаговое руководство](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Создание штрих‑кода PNG в Python – полный справочник Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Как генерировать штрих‑код с ECI, используя Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

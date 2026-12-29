@@ -31,10 +31,6 @@ title: 在 Java 中建立 DataBar Expanded 條碼 – 完整指南
 url: /zh-hant/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立 Databar Expanded 條碼 – 完整指南
 
 如果你需要在 Java 中 **建立 Databar Expanded 條碼**，本教學將會精確示範如何使用 Aspose.BarCode 函式庫 **產生 Databar** 圖片。你還會學習如何設定 **條碼產生器列** 以及 **匯出條碼圖像** 為 PNG 格式的檔案。
@@ -168,8 +164,3 @@ Databar Expanded 允許你控制堆疊版面中的欄位數量。設定欄位在
 - [如何在 Java 產生條碼：建立精確條碼圖像](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Databar Expanded Stacked 條碼指南 – 如何在 C# 產生與調整大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [如何在 C# 建立全向 Databar 條碼](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

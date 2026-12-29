@@ -34,10 +34,6 @@ title: PDF417 vonalkód generálása C#‑ben – teljes lépésről‑lépésre
 url: /hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#‑ban – teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF417 vonalkód generálására**, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először 2‑D vonalkódokkal dolgozik. A jó hír? Néhány C# sorral bármilyen karakterláncot átalakíthatsz beolvasható PDF417 képpé, pontos méretét szabályozhatod, és akár egy egyedi oszlop‑sor elrendezést is meghatározhatsz.
@@ -233,10 +229,3 @@ dotnet add package Aspose.BarCode
 - [Vonalkód méretének beállítása C útmutató PDF417 vonalkódok generálásához](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode példa Macro PDF417 generálása C‑ben](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Micro PDF417 vonalkód generálása C‑ben – teljes útmutató](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

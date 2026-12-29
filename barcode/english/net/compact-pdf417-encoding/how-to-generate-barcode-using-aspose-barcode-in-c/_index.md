@@ -63,10 +63,6 @@ title: How to generate barcode using Aspose.Barcode in C#
 url: /net/compact-pdf417-encoding/how-to-generate-barcode-using-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate barcode using Aspose.Barcode in C#
 
 If you need to **how to generate barcode** for a desktop or web application, Aspose.Barcode provides a straightforward API. This tutorial shows you exactly how to generate a MicroPdf417 barcode, customize its dimensions, and save the result as a PNG file. You will also see how to **create barcode with Aspose** for other formats without leaving the IDE.
@@ -241,17 +237,10 @@ You now know **how to generate barcode** using Aspose.Barcode in C#. The tutoria
 
 Ready to explore further? Try generating QR codes for URL shortening, embed barcodes in PDF reports using Aspose.PDF, or automate batch barcode creation for inventory management. Each new scenario builds on the same core concepts demonstrated here. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

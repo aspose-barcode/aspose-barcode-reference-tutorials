@@ -33,10 +33,6 @@ title: C# में BarcodeGenerator का उपयोग करके प्�
 url: /hi/python-java/general/how-to-create-planet-barcode-images-in-c-with-barcodegenerat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में BarcodeGenerator के साथ प्लैनेट बारकोड इमेज कैसे बनाएं
 
 यदि आपको **प्लैनेट बारकोड** इमेज .NET एप्लिकेशन में बनानी हैं, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। आप सीखेंगे कि कैसे भरे हुए और खाली दोनों प्लैनेट बारकोड जेनरेट करें, बार की चौड़ाई समायोजित करें, और परिणाम को PNG फ़ाइलों के रूप में एक्सपोर्ट करें—सभी Aspose.BarCode for .NET लाइब्रेरी के साथ।
@@ -205,7 +201,6 @@ class PlanetBarcodeDemo
 
 ---
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
@@ -213,8 +208,3 @@ class PlanetBarcodeDemo
 - [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

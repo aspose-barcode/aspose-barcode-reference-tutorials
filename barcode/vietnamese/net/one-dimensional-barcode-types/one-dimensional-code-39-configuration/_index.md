@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Code 39 một chiều
 
 ## Giới thiệu
@@ -123,10 +119,3 @@ Bằng cách làm theo các bước đơn giản này, bạn có thể **tạo h
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 cho .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

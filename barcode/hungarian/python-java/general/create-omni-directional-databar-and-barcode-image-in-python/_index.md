@@ -33,10 +33,6 @@ title: Omnidirekcionális databar és vonalkód kép létrehozása Pythonban
 url: /hu/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omni‑directional DataBar és vonalkódkép létrehozása Pythonban
 
 Ha **omni directional databar**‑t szeretnél létrehozni egy Python‑projektben, ez az útmutató megmutatja, hogyan teheted meg, valamint hogyan **hozhatsz létre vonalkódképet Pythonban** az Aspose.BarCode könyvtár segítségével. Kész, azonnal futtatható szkriptet kapsz, amely két különböző képarányú PNG‑fájlt hoz létre.
@@ -206,17 +202,10 @@ Ez a tutorial bemutatta, hogyan **hozz létre omni directional databar**‑t és
 
 Ezután fedezd fel a QR‑kódok generálását, a vonalkód PDF‑számlákba való beillesztését, vagy a nagy termékkatalógusok kötegelt feldolgozásának automatizálását. Mindegyik téma az itt bemutatott `BarcodeGenerator` mintára épül. Jó kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket alkalmazhass saját projektjeidben.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to create barcode image and render it in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

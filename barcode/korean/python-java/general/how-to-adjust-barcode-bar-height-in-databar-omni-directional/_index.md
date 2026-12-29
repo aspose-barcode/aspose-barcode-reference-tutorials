@@ -35,10 +35,6 @@ title: DataBar Omni‑Directional 생성기에서 바코드 바 높이 조정 �
 url: /ko/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataBar Omni‑Directional 생성기에서 바코드 바 높이 조정 방법
 
 DataBar Omni‑Directional 바코드의 **바코드 바 높이**를 조정해야 하는 경우, 이 가이드에서 정확히 방법을 보여드립니다. X‑dimension과 이미지 형식을 동일하게 유지하면서 바 높이를 30 px에서 60 px로 변경하는 완전하고 실행 가능한 Python 예제를 확인할 수 있습니다.
@@ -203,8 +199,3 @@ python adjust_barcode_height.py
 - [GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 높이 조정 방법](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Python에서 Omni‑Directional Databar 및 바코드 이미지 생성](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net 바코드 생성기 – 바코드 높이 변경](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

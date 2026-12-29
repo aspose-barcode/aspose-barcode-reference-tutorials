@@ -57,10 +57,6 @@ title: Hogyan generáljunk PDF417 vonalkódot az Aspose-szal – Teljes útmutat
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód generálása Aspose‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan generálj PDF417** vonalkódot Aspose‑szal anélkül, hogy végtelen API dokumentációt kellene átböngészni? Nem vagy egyedül. Legyen szó jegyvásárlási rendszerről, szállítási címkéről vagy biztonságos dokumentumról, a **PDF417 generálásának** elsajátítása hasznos képesség minden .NET fejlesztő számára.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódot Aspose.BarCode‑dal .NET‑hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) Aspose.BarCode‑dal .NET‑hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

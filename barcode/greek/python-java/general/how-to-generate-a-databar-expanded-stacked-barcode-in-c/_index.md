@@ -68,10 +68,6 @@ title: Πώς να δημιουργήσετε έναν εκτεταμένο στ
 url: /el/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα databar expanded stacked barcode σε C#
 
 Αν χρειάζεστε να δημιουργήσετε ένα **databar expanded stacked** barcode σε C#, αυτός ο οδηγός σας δείχνει πώς. Η συμβολική γραφή databar expanded stacked είναι ιδανική για κωδικοποίηση μεγάλων ποσοτήτων δεδομένων σε συμπαγή μορφή, και μπορείτε να δημιουργήσετε την εικόνα με μόνο λίγες γραμμές κώδικα. Θα μάθετε επίσης πώς να **δημιουργήσετε εικόνες barcode** σε διαφορετικές μορφές και να προσαρμόσετε τις σειρές ή τις στήλες ώστε να ταιριάζουν στο περιβάλλον σάρωσής σας.
@@ -307,8 +303,3 @@ namespace DatabarExpandedStackedDemo
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to build a barcode generator example in C# with DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

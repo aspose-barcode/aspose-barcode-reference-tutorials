@@ -36,10 +36,6 @@ title: pdf417 कैसे उत्पन्न करें – पूर्�
 url: /hi/net/compact-pdf417-encoding/generate-barcode-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf417 कैसे जनरेट करें – पूर्ण C# गाइड
 
 यदि आपको MacroPdf417 सिम्बल के लिए **pdf417 जनरेट** करना है, तो यह ट्यूटोरियल आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप देखेंगे कि मैक्रो‑विशिष्ट विकल्पों को कैसे कॉन्फ़िगर करें, कस्टम Unicode टेक्स्ट एम्बेड करें, और बारकोड को PNG इमेज के रूप में कैसे सहेजें। गाइड के अंत तक आपके पास एक तैयार‑to‑use C# स्निपेट होगा जिसे आप किसी भी .NET प्रोजेक्ट में डाल सकते हैं, चाहे वह कंसोल ऐप हो, Windows सर्विस हो, या क्लाउड‑आधारित माइक्रो‑सर्विस।
@@ -294,9 +290,3 @@ Barcode saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 - [Create Macro Pdf417 Barcode With Aspose Barcode C](/barcode/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/)
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Read Barcode From Image C Complete Guide With Macro Pdf417](/barcode/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

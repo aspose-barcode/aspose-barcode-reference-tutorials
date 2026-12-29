@@ -52,10 +52,6 @@ url: /ar/java/checksum-and-validation/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # المجموع الاختباري والتحقق
 
 في تطبيقات Java الحديثة، **إنشاء رمز شريطي codabar** مع ضمان صحة المجموع الاختباري أمر ضروري لنزاهة البيانات والمسح الموثوق. يوضح هذا الدليل، المدعوم من Aspose.BarCode for Java، كيفية إنشاء رمز شريطي Codabar، عرض المجموع الاختباري الخاص به، والتحقق من النتيجة بحيث يظل برنامجك قويًا وآمنًا وجاهزًا للإنتاج.
@@ -136,8 +132,6 @@ A: أي بيئة تطوير تدعم Java 8 أو أحدث—IntelliJ IDEA، Ec
 **تم الاختبار مع:** Aspose.BarCode for Java 24.11  
 **المؤلف:** Aspose  
 
-
-
 ## الدروس ذات الصلة
 
 [كيفية إنشاء صورة رمز شريطي Codabar مع المجموع الاختباري في Java](/barcode/java/checksum-and-validation/applying-checksum-codabar/)  
@@ -149,10 +143,3 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Codabar, "*12345#"
 generator.getParameters().getBarcode().setCodabarChecksumEnabled(true);
 generator.save("codabar.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

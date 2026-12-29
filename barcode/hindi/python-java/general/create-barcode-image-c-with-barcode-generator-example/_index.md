@@ -30,10 +30,6 @@ title: बारकोड जेनरेटर उदाहरण के सा
 url: /hi/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड इमेज बनाएं बारकोड जेनरेटर उदाहरण के साथ
 
 यदि आपको उत्पाद लेबलिंग, इन्वेंट्री ट्रैकिंग, या मोबाइल स्कैनिंग के लिए **बारकोड इमेज बनाना C#** की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान दिखाता है। आप एक **barcode generator example C#** देखेंगे जो मॉड्यूल चौड़ाई, बार ऊँचाई को कॉन्फ़िगर करता है, और कुछ ही कोड लाइनों में PNG फ़ाइलें सहेजता है।
@@ -195,8 +191,3 @@ Pro tip: चयनित सिम्बोलॉजी के लिए हम�
 - [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [C# में बारकोड इमेज बनाएं – GS1 DataMatrix उदाहरण](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [बारकोड जेनरेटर उदाहरण – C# में DataBar इमेज बनाएं](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

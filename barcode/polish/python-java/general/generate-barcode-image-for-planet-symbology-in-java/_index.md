@@ -34,10 +34,6 @@ title: Wygeneruj obraz kodu kreskowego dla symboliki Planet w Javie
 url: /pl/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie obrazu kodu kreskowego dla symbologii Planet w Javie
 
 Jeśli potrzebujesz **generate barcode image** dla symbologii Planet, ten przewodnik przeprowadzi Cię przez cały proces. Niezależnie od tego, czy budujesz system automatyzacji poczty, czy własne rozwiązanie śledzenia, dowiesz się, jak **create planet barcode** z **custom barcode dimensions** oraz paskami w formie konturu (pustymi).
@@ -197,8 +193,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć kod Planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [utwórz obraz kodu Planet – przewodnik krok po kroku](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

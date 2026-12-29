@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode σε C# με 
 url: /el/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode σε C# με ρυθμιζόμενο ύψος
 
 Αν χρειάζεστε να δημιουργήσετε εικόνα barcode σε C# για σύστημα σημείου πώλησης ή παρακολούθησης αποθεμάτων, αυτός ο οδηγός σας δείχνει τη πλήρη ροή εργασίας. Θα δείτε πώς να ορίσετε τις παραμέτρους του barcode, να αλλάξετε το ύψος του barcode και να δημιουργήσετε αρχεία PNG barcode που πληρούν τις οπτικές απαιτήσεις.
@@ -217,8 +213,3 @@ class Program
 - [Δημιουργία εικόνων GS1 Barcode σε C# – Πώς να δημιουργήσετε Barcode C# γρήγορα](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [Πώς να δημιουργήσετε και να ρυθμίσετε το ύψος Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Πώς να δημιουργήσετε εικόνα Barcode σε C# – Οδηγός MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

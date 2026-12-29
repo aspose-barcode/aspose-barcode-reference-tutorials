@@ -33,10 +33,6 @@ title: Comment définir la largeur et générer un code‑barres Planet en C#
 url: /fr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la largeur et générer un code-barres Planet en C#
 
 Si vous avez besoin de **how to set width** pour un code-barres Planet, ce guide montre le processus complet. Vous verrez également **how to make empty** barres, **how to fill bars**, et les étapes exactes pour **generate Planet barcode** avec Aspose.BarCode pour .NET.
@@ -183,8 +179,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer une image de code-barres Planet en C# – Comment générer un code-barres postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Comment créer un code-barres Code128 avec des barres vides en Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

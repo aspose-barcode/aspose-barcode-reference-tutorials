@@ -14,10 +14,6 @@ keywords:
 - recognize barcode image
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Barcode Java – Fetch and Recognize Barcodes
 
 ## Introduction
@@ -147,10 +143,3 @@ A: You can get a temporary license **[here](https://purchase.aspose.com/temporar
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

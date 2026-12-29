@@ -53,10 +53,6 @@ title: Generar código de barras postal en C# – Guía completa con Planet Barc
 url: /es/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras postal en C# – Guía completa con Planet Barcode
 
 ¿Alguna vez necesitaste **generar código de barras postal** en un proyecto .NET pero no sabías qué API elegir? No estás solo: muchos desarrolladores se topan con ese obstáculo al crear soluciones de envío, especialmente cuando el servicio postal exige una simbología **Planet** específica.  
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo generar código de barras java – Código postal de Australia con Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Generar imagen de código de barras – Code 93 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

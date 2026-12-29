@@ -19,9 +19,7 @@ Make sure to keep all shortcodes and code block placeholders unchanged.
 
 Also ensure markdown formatting preserved.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Databar barkod .NET oluşturma – Satır ve Sütun Yapılandırması
 
@@ -167,10 +165,3 @@ Daha ayrıntılı bilgi ve ek barkod oluşturma seçenekleri için kapsamlı dok
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen:** Aspose.BarCode 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

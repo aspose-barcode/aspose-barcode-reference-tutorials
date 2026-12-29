@@ -57,10 +57,6 @@ title: Как декодировать штрихкоды PDF417 в C# и счи
 url: /ru/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как декодировать PDF417 штрихкоды в C# и читать изображение штрихкода C#
 
 Если вам нужно **how to decode pdf417** в приложении .NET, это руководство предоставляет готовое решение. Вы точно увидите, как **read barcode image c#** с помощью библиотеки Aspose.BarCode, извлечь поля macro‑PDF417 и отобразить их в консоли.
@@ -235,8 +231,3 @@ namespace Pdf417Decoder
 - [Как декодировать PDF417 в C# с примером считывателя штрихкода](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Как генерировать PDF417 штрихкоды в C# с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [Как считать штрихкод с изображения c# используя Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

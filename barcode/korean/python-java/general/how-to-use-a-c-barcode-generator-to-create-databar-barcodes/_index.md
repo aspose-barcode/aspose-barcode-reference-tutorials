@@ -32,10 +32,6 @@ title: C# 바코드 생성기를 사용해 사용자 정의 열과 행으로 Dat
 url: /ko/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 바코드 생성기를 사용하여 사용자 정의 열 및 행으로 DataBar 바코드 생성하는 방법
 
 정확한 열 및 행 구성을 가진 DataBar 바코드를 생성할 수 있는 **c# barcode generator**가 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 열과 행을 조정하는 것이 왜 중요한지 확인하고, 4열 및 3행 DataBar Expanded Stacked 바코드를 모두 생성하는 완전한 실행 예제를 제공합니다.
@@ -251,8 +247,3 @@ namespace DatabarDemo
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

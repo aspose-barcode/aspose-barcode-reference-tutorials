@@ -51,10 +51,6 @@ title: Vytvořte GS1 čárový kód v C# – Kompletní průvodce krok za krokem
 url: /cs/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření GS1 čárového kódu v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit GS1 čárový kód** pomocí C# bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už budujete systém pro skenování ve skladu nebo potřebujete vložit produktová data do mobilní aplikace, zvládnutí tvorby GS1 čárového kódu je užitečná dovednost pro každého .NET vývojáře.
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /nl/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de rand te wijzigen – ITF-14 barcode randtype generatie
 
 In deze tutorial ontdek je **hoe je de rand kunt wijzigen** voor ITF‑14 barcodes met Aspose.BarCode voor .NET. Of je nu een verpakkings‑labelingsysteem bouwt of moet voldoen aan specifieke afdrukstandaarden, het beheersen van het randtype is essentieel. We lopen een compleet, uitvoerbaar voorbeeld door dat **barcodegeneratie met C#** laat zien, zodat je ITF‑14 barcodes precies kunt genereren zoals je ze nodig hebt.
@@ -208,10 +204,3 @@ Als je vragen hebt of problemen ondervindt tijdens de implementatie, neem dan ge
 - [Pas de barcode‑rand aan voor ITF-14 met Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Hoe de rand instellen voor ITF-14 barcode‑aanpassing](/barcode/net/itf-14-barcode-customization/)
 - [Hoe een barcode‑quiet‑zone maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

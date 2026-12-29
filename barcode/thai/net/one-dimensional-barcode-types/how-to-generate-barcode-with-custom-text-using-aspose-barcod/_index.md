@@ -61,10 +61,6 @@ title: วิธีสร้างบาร์โค้ดพร้อมข้�
 url: /th/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดพร้อมข้อความกำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET
 
 การสร้างบาร์โค้ดพร้อมข้อความกำหนดเองเป็นความต้องการที่พบบ่อยเมื่อคุณต้องการฝังตัวระบุ, เครื่องหมายเวลา หรือเมตาดาต้าอื่น ๆ ลงในโค้ดภาพโดยตรง บทแนะนำนี้จะแสดงวิธีสร้างบาร์โค้ด Macro PDF417 ที่บรรจุข้อความกำหนดเองและชุดเมตาดาต้าครบถ้วนโดยใช้ไลบรารี **Aspose.BarCode** สำหรับ .NET
@@ -242,8 +238,3 @@ catch (Exception ex)
 - [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [สร้างบาร์โค้ดจากข้อความโดยใช้ Aspose.BarCode – คู่มือ C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
 - [วิธีใช้ Aspose.BarCode เพื่อสร้างข้อความ DataMatrix ใน .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

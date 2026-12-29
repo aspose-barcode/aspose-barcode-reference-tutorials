@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างความสูงบาร์โค้ดแบบกำหนดเอง – บาร์โค้ดแบบมิติเดียว
 
 เมื่อคุณต้องการ **create barcode custom height** ในแอปพลิเคชัน .NET, Aspose.BarCode for .NET จะให้คุณควบคุมลักษณะการแสดงผลของบาร์โค้ดแบบมิติเดียวได้อย่างเต็มที่ ไม่ว่าคุณจะสร้างป้ายสินค้าคงคลัง, ใบเสร็จจุดขาย, หรือแท็กการจัดส่ง การปรับความสูงของบาร์โค้ดให้เหมาะสมจะช่วยให้การสแกนทำงานได้อย่างดีที่สุดและดูเป็นมืออาชีพ ในคู่มือขั้นตอนนี้ เราจะพาคุณผ่านทุกสิ่งที่ต้องรู้เพื่อปรับความสูงของบาร์โค้ดแบบมิติเดียวโดยใช้ Aspose.BarCode for .NET.
@@ -118,10 +114,3 @@ A: คุณสามารถอ้างอิงเอกสารได้�
 **อัปเดตล่าสุด:** 2026-02-22  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

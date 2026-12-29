@@ -31,10 +31,6 @@ title: 如何使用 Aspose 在 Python 中從字串建立條碼
 url: /zh-hant/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 從字串建立條碼
 
 如果您需要快速 **create barcode from string**，Aspose.Barcode for Python 讓這變得簡單。在本指南中，您將會看到如何 **how to generate barcode** 圖片、調整 X‑dimension，並將結果儲存為 PNG 檔案——只需幾行程式碼。
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [如何在 Python 中產生條碼 – 完整步驟指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [如何使用 Aspose.Barcode Python 產生帶 ECI 的條碼](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

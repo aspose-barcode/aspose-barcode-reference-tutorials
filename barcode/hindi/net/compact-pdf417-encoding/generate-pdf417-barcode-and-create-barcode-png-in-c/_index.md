@@ -33,10 +33,6 @@ title: C# में PDF417 बारकोड जनरेट करें औ�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड जनरेट करें और बारकोड PNG बनाएं
 
 यदि आपको बोर्डिंग पास, टिकट, या इन्वेंटरी टैग के लिए **PDF417 बारकोड जनरेट** करने की आवश्यकता है, तो यह गाइड आपको दिखाएगा कि इसे C# में कैसे किया जाता है। पहले कुछ पंक्तियों में आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो PDF417 बारकोड बनाता है और उसे PNG इमेज के रूप में सेव करता है। आप यह भी सीखेंगे **PDF417 कैसे बनाएं** एक कस्टम लेआउट के साथ ताकि बारकोड ठीक उसी आकार में फिट हो जिसे आप चाहते हैं।
@@ -233,8 +229,3 @@ generator.Parameters.Barcode.ShowCodeText = true;
 - [Aspose के साथ PDF417 बारकोड कैसे जनरेट करें – पूर्ण गाइड](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [C# में Aspose.BarCode का उपयोग करके कस्टम लेआउट के साथ PDF417 बारकोड बनाएं](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [C# में PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट उदाहरण](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ar/java/barcode-rendering-techniques/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز QR java وغيرها من الباركود باستخدام Aspose.BarCode
 
 في هذا الدليل ستتعلم كيفية **إنشاء رمز QR java** والعديد من صور الباركود الأخرى باستخدام Aspose.BarCode، مكتبة Java صافية تدعم أكثر من 50 رموزًا. سواء كنت بحاجة إلى الرسم مباشرةً على لوحة، حفظ ملف PNG/JPEG، الطباعة مباشرةً من Java، أو بث الصورة من servlet، يغطي هذا البرنامج التعليمي جميع تقنيات العرض الرئيسية ويشرح لماذا تُعد المكتبة خيارًا مثاليًا للمخزون، التذاكر، ومشاريع الفوترة.
@@ -190,10 +186,3 @@ Effortlessly generate and render barcodes in Java Servlets with Aspose.BarCode. 
 - [Aspose Barcode Java: إنشاء كائن رسومي للباركود](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)
 - [كيفية إنشاء صورة باركود Java – إضافة حد باستخدام Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
 - [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

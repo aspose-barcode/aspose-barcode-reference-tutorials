@@ -53,10 +53,6 @@ title: C#에서 PDF417 바코드 생성 – 단계별 가이드
 url: /ko/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 단계별 가이드
 
 .NET 애플리케이션에서 **PDF417 바코드 생성**이 필요하다면, 이 가이드는 PDF417 바코드를 정확히 생성하고 바코드 이미지를 PNG 파일로 저장하는 방법을 보여줍니다. 모바일 스캔, 티켓 시스템 또는 라벨 프린터에 적합한 컴팩트한 이미지를 얻을 수 있습니다.
@@ -219,10 +215,3 @@ namespace Pdf417Demo
 ```bash
 dotnet run && ls -l CompactPdf417.png
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

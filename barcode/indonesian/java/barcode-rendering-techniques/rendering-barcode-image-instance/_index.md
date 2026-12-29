@@ -48,10 +48,6 @@ url: /id/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merender gambar barcode di Java dengan Aspose.BarCode
 
 ## Pendahuluan
@@ -161,11 +157,3 @@ A: Ya, lisensi sementara dapat diperoleh di [temporary license page](https://pur
 - [Cara Menghasilkan Barcode Java: Simpan ke Stream dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Hasilkan Barcode Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Cara Membuat Gambar Barcode Java – Tambahkan Border dengan Aspose](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

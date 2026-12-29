@@ -65,10 +65,6 @@ title: Hogyan készítsünk vonalkódot C#‑ban az Aspose.BarCode segítségév
 url: /hu/python-java/general/how-to-create-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkódot C#-ban az Aspose.BarCode segítségével  
 
 Ha gyorsan kell **c# vonalkód létrehozása** projekteket megvalósítani, az Aspose.BarCode egy folyékony API-t biztosít, amely elvégzi a nehéz munkát. Ebben az útmutatóban egy teljes **vonalkód generátor példa**-t látsz, megtanulod, **hogyan állítsuk be a vonalkód magasságát**, és exportálod az eredményt PNG fájlokként.  
@@ -264,17 +260,10 @@ Innen tovább felfedezheted:
 
 Boldog kódolást, és élvezd az Aspose.BarCode által nyújtott rugalmasságot C# vonalkód projektjeidben!  
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode .NET számára](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hogyan hozzunk létre vonalkód PNG fájlt állítható magassággal C#-ban](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
 - [Hogyan generáljunk vonalkódot C#-ban – Teljes Aspose.BarCode útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

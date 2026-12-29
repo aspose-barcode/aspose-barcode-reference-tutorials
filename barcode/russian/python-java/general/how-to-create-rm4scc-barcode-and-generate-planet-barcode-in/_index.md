@@ -35,10 +35,6 @@ title: Как создать штрих‑код RM4SCC и сгенериров�
 url: /ru/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код RM4SCC и сгенерировать штрих‑код Planet в C#
 
 Если вам нужно **создать штрих‑код RM4SCC** для почтовых приложений, это руководство покажет точные шаги. Вы также узнаете, как **сгенерировать штрих‑код Planet** с автоматической и фиксированной высотой, чтобы один и тот же код работал с любой почтовой символьной системой.
@@ -219,8 +215,3 @@ class Program
 - [Создать штрих‑код RM4SCC в C# – Полное руководство по установке высоты](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
 - [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Генерировать почтовый штрих‑код в C# – Полное руководство с штрих‑кодом Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

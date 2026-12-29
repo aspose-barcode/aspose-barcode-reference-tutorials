@@ -33,10 +33,6 @@ title: 바코드 생성기 C# – DataBar 확장 스택 이미지 만들기
 url: /ko/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode Generator C# – DataBar Expanded Stacked 완전 가이드
 
 바코드 생성기 C#를 사용하여 몇 초 만에 선명하고 스캔 가능한 이미지를 출력하는 방법이 궁금하셨나요? 빈 프로젝트를 바라보며 열이나 행을 어디에 두어야 할지, 혹은 *generate barcode image* 파일을 어떻게 만들지 고민했을 수도 있습니다. 이제 올바른 곳에 오셨습니다. 이 튜토리얼에서는 작은 콘솔 앱을 설정하고, DataBar Expanded Stacked 바코드를 생성하고, 레이아웃을 조정한 뒤 PNG로 저장하는 과정을 **barcode generator c#** 라이브러리와 함께 진행합니다.
@@ -244,8 +240,3 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 - [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [barcode image c# 생성 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [barcode image 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

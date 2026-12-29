@@ -49,10 +49,6 @@ title: مثال على مولد الباركود – إنشاء باركودات
 url: /ar/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال مولد الباركود – إنشاء باركود Planet و RM4SCC بارتفاع مخصص
 
 إذا كنت تبحث عن **مثال مولد الباركود**، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على **كيفية إنشاء صور باركود Planet**، وتتعلم **كيفية ضبط ارتفاع الباركود**، وتفهم الفروقات الصغيرة بين الضبط التلقائي واليدوي. يستعرض الدليل سيناريوهين واقعيين: باركود Planet يستخدم الارتفاع الافتراضي (التلقائي)، وباركود RM4SCC حيث يتم فرض الارتفاع على 100 بكسل. في النهاية يمكنك إنشاء ملفات PNG لأي نوع باركود مدعوم باستخدام واجهة برمجة تطبيقات واحدة ومتسقة.
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 - [كيفية حفظ PNG من مثال مولد الباركود في Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [كيفية إنشاء PNG لباركود Planet باستخدام Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

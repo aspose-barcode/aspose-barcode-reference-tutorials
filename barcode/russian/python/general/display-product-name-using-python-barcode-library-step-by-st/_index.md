@@ -66,10 +66,6 @@ title: Отображение названия продукта с помощь�
 url: /ru/python/general/display-product-name-using-python-barcode-library-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # отображение названия продукта с использованием библиотеки Python barcode – пошаговое руководство
 
 Когда‑то вам нужно **отобразить название продукта** из библиотеки штрих‑кодов, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах по управлению запасами первое, о чём спрашивают разработчики, — *как получить детали версии*, чтобы записать их в журнал или показать в пользовательском интерфейсе. Этот учебник покажет, как именно извлечь и **отобразить название продукта**, **вывести номер версии** и **показать дату выпуска** всего несколькими строками Python.
@@ -228,8 +224,3 @@ Release date: 2024-03-15
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

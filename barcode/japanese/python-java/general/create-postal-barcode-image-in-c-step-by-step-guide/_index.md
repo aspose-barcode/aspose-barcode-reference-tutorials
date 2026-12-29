@@ -30,10 +30,6 @@ title: C#で郵便バーコード画像を作成する – ステップバイス
 url: /ja/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で郵便バーコード画像を作成 – ステップバイステップガイド
 
 C#で**郵便バーコード画像を作成**する必要がある場合、このガイドで具体的な手順を示します。**郵便バーコードの生成方法**、**バーコードのサイズ設定方法**、そして一般的な郵便規格向けの**Planetバーコードの生成方法**について解説します。
@@ -196,8 +192,3 @@ Barcodes/
 - [バーコード生成方法 - 一次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Java でバーコード生成 – Aspose を使用したオーストラリアポストバーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /hi/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में DPI सेट करके धुंधले बारकोड को कैसे ठीक करें
 
 ## परिचय
@@ -205,10 +201,3 @@ bb.save(dataDir + "barcode-image-resolution.jpg");
 - [Aspose जावा में बारकोड बनाना - इमेज क्वालिटी समायोजित करें](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [जावा में Aspose.BarCode के साथ code128 बारकोड इमेज बनाना](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [जावा में कस्टम बारकोड साइज – उन्नत सेटिंग्स और ऑप्टिमाइज़ेशन](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

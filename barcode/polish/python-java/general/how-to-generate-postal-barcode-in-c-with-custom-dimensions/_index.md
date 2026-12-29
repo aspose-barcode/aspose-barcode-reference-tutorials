@@ -35,10 +35,6 @@ title: Jak wygenerować kod kreskowy pocztowy w C# z niestandardowymi wymiarami
 url: /pl/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kod kreskowy pocztowy w C# z niestandardowymi wymiarami
 
 Jeśli potrzebujesz generować kod kreskowy pocztowy w C#, ten przewodnik pokaże Ci kompletny przepływ pracy. Zobaczysz, jak kontrolować wysokość pasków, dostosować wymiar X kodu kreskowego oraz wybrać odpowiedni format obrazu kodu kreskowego.
@@ -235,8 +231,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na tech
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie
 url: /pl/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie
 
 Jeśli potrzebujesz **jak zapisać PNG** z przykładu generatora kodów kreskowych, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się generować stosowany Omni‑directional DataBar, dostosowywać jego współczynnik proporcji oraz eksportować obraz kodu kreskowego jako plik PNG.
@@ -196,8 +192,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

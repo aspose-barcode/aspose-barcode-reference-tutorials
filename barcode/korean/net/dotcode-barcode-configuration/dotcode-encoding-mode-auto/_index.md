@@ -56,10 +56,6 @@ url: /ko/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode와 함께 DotCode 바코드 .NET (자동 모드) 만들기
 
 .NET에서 바코드 생성에 관해 Aspose.BarCode for .NET은 다재다능하고 강력한 도구로, **create dotcode barcode .net**을 빠르고 신뢰성 있게 만들 수 있게 해줍니다. 숙련된 개발자이든 처음이든, 이 튜토리얼은 자동 인코딩 모드를 단계별로 안내하여 번거로움 없이 고품질 DotCode 심볼을 생성할 수 있도록 합니다.
@@ -173,15 +169,9 @@ A: 커뮤니티와 전문가 지원을 위해 Aspose.BarCode 포럼 [here](https
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## 관련 튜토리얼
 
 - [Aspose.BarCode for .NET로 DotCode 종횡비 사용자 정의](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Aspose.BarCode for .NET로 DotCode 리더 초기화](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

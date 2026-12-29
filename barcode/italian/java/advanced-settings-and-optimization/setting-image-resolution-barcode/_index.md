@@ -53,10 +53,6 @@ url: /it/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere il codice a barre sfocato impostando i DPI in Java
 
 ## Introduzione
@@ -208,10 +204,3 @@ Seguendo questi passaggi ora sai **how to fix blurry barcode** quando **generate
 - [Come creare barcode Aspose Java - Regolare la qualità dell'immagine](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Come creare immagini barcode code128 in Java con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Dimensione barcode personalizzata Java – Impostazioni avanzate e ottimizzazione](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

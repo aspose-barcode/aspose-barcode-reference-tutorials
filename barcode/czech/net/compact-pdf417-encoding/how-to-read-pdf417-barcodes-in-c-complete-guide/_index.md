@@ -32,10 +32,6 @@ title: Jak číst čárové kódy PDF417 v C# – kompletní průvodce
 url: /cs/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst PDF417 čárové kódy v C# – kompletní průvodce
 
 Pokud potřebujete **jak číst PDF417** čárové kódy v .NET aplikaci, tento tutoriál vám poskytne připravené řešení. Naučíte se, jak načíst více čárových kódů z jedné obrázku, extrahovat kompletní sadu dat MacroPdf417 a zobrazit je v konzoli. Přístup funguje s knihovnou Aspose.BarCode pro .NET a vyžaduje jen několik řádků kódu.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
 - [Jak číst PDF417 čárové kódy s tureckými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [Jak používat Aspose pro PDF417 čárový kód (čínština) v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

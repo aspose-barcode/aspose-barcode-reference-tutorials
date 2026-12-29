@@ -69,10 +69,6 @@ url: /ar/java/barcode-configuration/supplementing-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة الملحق عند إنشاء الباركود في جافا
 
 ## مقدمة
@@ -221,11 +217,3 @@ Aspose.BarCode لجافا مصمم للعمل مع جافا 8 حتى جافا�
 - [كيفية توليد باركود جافا – دليل التكوين الكامل](/barcode/java/barcode-configuration/)
 - [تطبيق التحقق من المجموع الاختباري جافا – دليل Aspose.BarCode](/barcode/java/checksum-and-validation/applying-checksum-validation/)
 - [كيفية إضافة توضيح إلى باركود في جافا باستخدام Aspose.Barcode جافا](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /id/java/advanced-settings-and-optimization/generating-multiple-barcodes-si
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat QR code java – menghasilkan beberapa barcode dalam satu gambar
 
 ## Pendahuluan
@@ -246,10 +242,3 @@ J: Pastikan perhitungan `offset` dan ukuran kanvas memperhitungkan semua tinggi 
 File outputfile = new File(dataDir + "output.png");
 ImageIO.write(resultBitmap, "png", outputfile);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

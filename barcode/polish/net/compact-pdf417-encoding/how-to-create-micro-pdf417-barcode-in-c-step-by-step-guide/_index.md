@@ -48,10 +48,6 @@ title: Jak stworzyć mikro kod kreskowy PDF417 w C# – przewodnik krok po kroku
 url: /pl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć mikro‑kod PDF417 w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć mikro‑kod PDF417** dla systemu biletowego, etykiety inwentarzowej lub skanowania mobilnego, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny program w C#, który generuje plik PNG z kodem kreskowym, nauczysz się ustawiać wymiary kodu oraz zrozumiesz każdą opcję konfiguracji.
@@ -208,8 +204,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

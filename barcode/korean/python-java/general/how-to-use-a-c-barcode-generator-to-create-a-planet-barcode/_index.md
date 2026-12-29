@@ -43,10 +43,6 @@ title: C# 바코드 생성기를 사용해 Planet 바코드 생성하는 방법
 url: /ko/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 바코드 생성기를 사용하여 Planet 바코드 생성하는 방법
 
 Planet 바코드를 생성할 수 있는 **c# barcode generator**가 필요하다면, 이 튜토리얼에서 정확한 방법을 보여드립니다. 해상도를 조정하고, 빈 바를 렌더링하며, 결과를 PNG 이미지로 저장하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -169,7 +165,6 @@ BarcodeGenerator planetBarcode = new BarcodeGenerator(EncodeTypes.Planet, "98765
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -177,8 +172,3 @@ BarcodeGenerator planetBarcode = new BarcodeGenerator(EncodeTypes.Planet, "98765
 - [C#에서 너비를 설정하고 Planet 바코드 생성하는 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [Barcode Generator C#로 바코드 이미지를 저장하는 방법 – 단계별 가이드](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
 - [Planet 바코드용 Barcode Generator C# 사용 방법](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: Cara mendekode barcode PDF417 di C# – panduan lengkap
 url: /id/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara mendekode barcode PDF417 di C# – panduan lengkap
 
@@ -258,8 +254,3 @@ Ketika Anda hanya perlu mendeteksi satu jenis barcode, ganti `DecodeType.MacroPd
 Metode `ReadBarCodes()` mengembalikan `BarCodeResultCollection`. Bahkan jika gambar hanya berisi satu simbol PDF417, koleksi tetap berfungsi, yang berarti Anda selalu dapat menulis kode yang **membaca beberapa barcode** tanpa kondisi tambahan. Untuk gambar yang menggabungkan simbol berbeda (mis., PDF417 + QR), loop yang sama akan menampilkan masing‑masing, dan Anda dapat menyaringnya berdasarkan `result.CodeTypeName`.
 
 ### Contoh filter untuk
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: C# のバーコードジェネレータ例を使用してバーコード�
 url: /ja/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータ例でバーコードのサイズを変更する方法
 
 .NET プロジェクトで **バーコードのサイズ変更** が必要な場合、本ガイドでは完全な解決策を示します。**C# のバーコードジェネレータ例** を使って、バーの高さを 30 px から 60 px に変更し、各バージョンを PNG ファイルとして保存する手順を簡潔に解説します。
@@ -242,8 +238,3 @@ foreach (int h in heights)
 - [C# のバーコードジェネレータ例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Aspose.BarCode を使った C# のバーコードサイズ変更 – 手順別ガイド](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [Barcode Generator C# でバーコード画像を保存する方法 – 手順別ガイド](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

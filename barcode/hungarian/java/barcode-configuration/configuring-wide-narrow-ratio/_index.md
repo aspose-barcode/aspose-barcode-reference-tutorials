@@ -71,10 +71,6 @@ url: /hu/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javítsa a vonalkód olvashatóságát a CODE_128 széles‑keskeny aránnyal
 
 ## Bevezetés
@@ -187,14 +183,8 @@ A: Látogassa meg az Aspose.BarCode közösségi fórumot a [Aspose.BarCode köz
 **Tesztelve:** Aspose.BarCode for Java 24.11 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Vonalkód generálása Java – Kép felbontás beállítása az Aspose.BarCode-dal](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Vonalkód orientációjának felismerése Java-ban az Aspose.BarCode-dal](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode-dal](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

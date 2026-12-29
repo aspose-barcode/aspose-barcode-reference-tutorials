@@ -54,10 +54,6 @@ title: كيفية إنشاء باركود كوكبي بأشرطة مملوءة �
 url: /ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود كوكب مع أشرطة مملوءة وفارغة
 
 إذا كنت بحاجة إلى **إنشاء باركود كوكب** بصور في C#، يوضح لك هذا الدليل بالضبط كيفية إنشاء كل من الإصدارات ذات الأشرطة المملوءة والفارغة. سترى كيفية ضبط عرض الشريط (X‑dimension)، وتبديل خاصية `FilledBars`، وحفظ النتائج كملفات PNG—كل ذلك باستخدام مكتبة Aspose.Barcode.
@@ -235,8 +231,3 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 - [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [إنشاء باركود كوكب في C# – دليل برمجة كامل](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
 - [مولد باركود C# – مثال إنشاء باركود كوكب وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

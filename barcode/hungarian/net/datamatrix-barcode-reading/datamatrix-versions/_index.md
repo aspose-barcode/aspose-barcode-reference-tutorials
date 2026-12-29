@@ -50,10 +50,6 @@ url: /hu/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével
 
 Ha megbízható módra van szüksége a géppel olvasható szimbólumok beágyazásához .NET alkalmazásaiban, a **hogyan generáljunk DataMatrix** vonalkódok gyakori követelmény. Az Aspose.BarCode for .NET egy teljesen kezelt API-t kínál, amely minden lépést kezel – a megfelelő DataMatrix verzió kiválasztásától az hibajavítási szintek finomhangolásáig – anélkül, hogy külső eszközökre lenne szükség. Ebben az oktatóanyagban egy teljes példán keresztül vezetünk, elmagyarázzuk, miért fontos minden beállítás, és megmutatjuk, hogyan mentheti az eredményt PNG vagy JPEG képként.
@@ -209,10 +205,3 @@ Ha kérdése van vagy segítségre van szüksége, ne habozzon felkeresni az [As
 - [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Hogyan generáljunk DataMatrix ECC 000-140 vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Hogyan olvassuk be a DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

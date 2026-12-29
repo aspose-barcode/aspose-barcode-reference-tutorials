@@ -94,10 +94,6 @@ title: Jak použít QR bajty generátoru čárových kódů v C#
 url: /cs/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít barcode generator QR bytes v C#
 
 Pokud potřebujete pracovat s surovými bajtovými daty v QR čárovém kódu, přístup **barcode generator QR bytes** vám umožní zakódovat přesně to, co zadáte. Tento tutoriál vás provede vytvořením QR kódu z pole bajtů a **přizpůsobením velikosti QR kódu** v C#.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak kódovat Aztec bajty pomocí Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak použít generování čárových kódů Aspose k přizpůsobení velikosti čárového kódu v C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Tutorial generátoru čárových kódů: vytvořit a přizpůsobit čárové kódy](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

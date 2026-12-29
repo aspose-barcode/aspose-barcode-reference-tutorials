@@ -14,10 +14,6 @@ url: /ja/java/multilingual-support/recognizing-pdf417-turkish-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでトルコ語文字を含むPDF417バーコードを読み取る方法
 
 ## はじめに
@@ -128,10 +124,3 @@ Aspose.BarCode for Java を使用すれば、トルコ語文字を含む **PDF41
 **最終更新日:** 2026-04-23  
 **テスト環境:** Aspose.BarCode for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

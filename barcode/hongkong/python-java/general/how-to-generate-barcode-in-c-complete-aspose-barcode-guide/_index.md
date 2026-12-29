@@ -32,10 +32,6 @@ title: 如何在 C# 中產生條碼 – 完整 Aspose.BarCode 指南
 url: /zh-hant/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生條碼 – 完整 Aspose.BarCode 指南
 
 有沒有想過在 .NET 應用程式中**產生條碼**而不必與低階影像程式碼糾纏？你並非唯一有此疑問的人。在許多企業專案中，我們需要**使用 Aspose 建立條碼**以供發票、運送標籤或庫存追蹤，而這個函式庫讓這個過程出奇地簡單。
@@ -246,8 +242,3 @@ dotnet run
 - [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [如何自訂條碼 - 使用 Aspose.BarCode for .NET 調整 Codablock F 長寬比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

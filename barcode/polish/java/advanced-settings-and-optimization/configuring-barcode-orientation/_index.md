@@ -56,10 +56,6 @@ title: Jak wykrywać orientację barcode w Javie z Aspose.BarCode
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykrywać orientację kodu kreskowego w Javie przy użyciu Aspose.BarCode
 
 ## Wprowadzenie
@@ -193,10 +189,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [Odczyt kodu kreskowego z obrazu – opanowanie wyodrębniania regionu kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Odczyt kodu kreskowego w Javie: wydajny czytnik kodów kreskowych dla szybszego przetwarzania obrazów](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Jak odczytywać kody 1D w Javie przy użyciu Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

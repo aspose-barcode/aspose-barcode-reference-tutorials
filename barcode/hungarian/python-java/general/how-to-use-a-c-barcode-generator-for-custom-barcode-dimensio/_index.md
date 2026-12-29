@@ -36,10 +36,6 @@ title: Hogyan használjunk C#‑os vonalkódgenerátort egyedi vonalkódméretek
 url: /hu/python-java/general/how-to-use-a-c-barcode-generator-for-custom-barcode-dimensio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk C# vonalkódgenerátort egyedi vonalkódméretekhez
 
 Ha egy **c# barcode generator**‑ra van szükséged, amely lehetővé teszi a **vonalkód méretének** futás közbeni módosítását, ez az útmutató pontosan megmutatja, hogyan. Létrehozunk egy DataBar Expanded Stacked vonalkódot, a szélességét és magasságát egyedi oszlopok és sorok beállításával módosítjuk, és három példaképet mentünk.
@@ -247,17 +243,10 @@ Kísérletezz más szimbólumokkal (`EncodeTypes.QR`, `EncodeTypes.Code128`) vag
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket alkalmazz a saját projektjeidben.
 
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

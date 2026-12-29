@@ -31,10 +31,6 @@ title: วิธีสร้าง PNG ของบาร์โค้ดด้�
 url: /th/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ PNG ของบาร์โค้ดพร้อมอัตราส่วนภาพที่กำหนดใน C#
 
 หากคุณต้องการ **สร้างไฟล์ PNG ของบาร์โค้ด** ด้วย C# คู่มือนี้จะแสดง **วิธีตั้งค่าอัตราส่วนภาพ** 15 สำหรับบาร์โค้ด DataBar stacked omnidirectional เราจะอธิบายแต่ละการเรียก API ทำไมอัตราส่วนภาพถึงสำคัญ และให้ตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบที่คุณสามารถนำไปใส่ในโปรเจกต์ .NET ใดก็ได้
@@ -176,8 +172,3 @@ class Program
 - [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

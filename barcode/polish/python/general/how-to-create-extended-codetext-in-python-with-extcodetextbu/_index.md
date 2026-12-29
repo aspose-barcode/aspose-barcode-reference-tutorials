@@ -52,10 +52,6 @@ title: Jak utworzyć rozszerzony kodtekst w Pythonie za pomocą ExtCodetextBuild
 url: /pl/python/general/how-to-create-extended-codetext-in-python-with-extcodetextbu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć rozszerzony kodtekst w Pythonie przy użyciu ExtCodetextBuilder
 
 Jeśli potrzebujesz **tworzyć rozszerzony kodtekst** dla aplikacji kodów kreskowych lub data‑matrix, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Pythonie. Zobaczysz, jak łączyć zwykły tekst, dodawać sekcje ECI (Extended Channel Interpretation) dla znaków Unicode oraz uzyskać pojedynczy, prawidłowo sformatowany ciąg gotowy do kodowania.
@@ -273,8 +269,3 @@ You now know how to **create extended codetext** in Python using `ExtCodetextBui
 3. Pobierz ostateczny ciąg i przekaż go do generatora kodów kreskowych.
 
 By following the pattern above you can handle any mix of ASCII and Unicode data, avoid common encoding errors, and produce barcode‑ready strings that work across a wide range of scanners. Experiment with different ECIs, integrate the builder into your data‑pipeline, and you’ll have a solid foundation for all your extended‑codetext needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

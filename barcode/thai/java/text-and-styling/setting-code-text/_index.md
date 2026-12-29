@@ -50,10 +50,6 @@ url: /th/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Code128 Barcode Java – ตั้งค่า Code Text ด้วย Aspose.BarCode
 
 ในบทแนะนำนี้ คุณจะได้เรียนรู้วิธี **สร้าง Code128 barcode Java** ด้วยไลบรารี Aspose.BarCode สำหรับ Java ไม่ว่าคุณจะกำลังสร้างระบบจัดการสินค้าคงคลัง, โซลูชันการติดตามเอกสาร, หรือแอปพลิเคชันใด ๆ ที่ต้องการบาร์โค้ด เราจะพาคุณผ่านทุกขั้นตอน—from การสร้างออบเจ็กต์ **Code128** barcode ไปจนถึงการปรับแต่งข้อความโค้ดและการปรับความกว้างของบาร์อย่างละเอียด เมื่อเสร็จสิ้น คุณจะได้ภาพที่พร้อมใช้งานซึ่งสามารถฝังลงในที่ที่คุณต้องการได้
@@ -144,17 +140,10 @@ Aspose.BarCode สำหรับ Java มีชุดคุณสมบัต�
 **ทดสอบด้วย:** Aspose.BarCode 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 - [สร้าง data matrix barcode และกำหนดตำแหน่ง code text ใน Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [วิธีตั้งสีข้อความ Barcode ใน Java ด้วย Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [สร้าง Barcode Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

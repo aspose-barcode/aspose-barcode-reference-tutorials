@@ -16,10 +16,6 @@ url: /hi/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ों से बारकोड पहचानने का तरीका – जावा गाइड
 
 ## परिचय
@@ -152,10 +148,3 @@ A: व्यापक दस्तावेज़ीकरण के लिए [
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षण किया गया:** Aspose.BarCode 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

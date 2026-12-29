@@ -79,10 +79,6 @@ url: /sv/java/advanced-settings-and-optimization/getting-minimum-barcode-size/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar små streckkodsetiketter i Java med Aspose.BarCode
 
 ## Introduktion
@@ -214,10 +210,3 @@ I denna **barcode generator tutorial Java**, lärde du dig hur man **genererar s
 - [Anpassad streckkodsstorlek Java – Konfigurera exakta dimensioner med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [aspose barcode java: Skapa CODE_128 streckkod med storleksenhet](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

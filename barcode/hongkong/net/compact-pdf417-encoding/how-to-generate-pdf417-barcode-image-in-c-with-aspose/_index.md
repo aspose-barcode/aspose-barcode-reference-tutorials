@@ -35,10 +35,6 @@ title: 如何在 C# 中使用 aspose 條碼產生器產生 PDF417 條碼
 url: /zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 條碼產生器產生 PDF417 條碼
 
 Generating a PDF417 barcode image in C# can feel like a maze, especially when you need to embed MacroPDF417 metadata for enterprise‑level tracking. In this guide you’ll learn how to use the **barcode generator aspose** to create a high‑density PDF417 barcode, configure its rich metadata fields, and export the result as a crisp PNG file that scans reliably on any device.
@@ -202,11 +198,3 @@ A: 能，您可以編碼 UTF‑8 字串；Aspose 會自動切換至相應的編�
 - [Aspose 條碼範例：在 C 中產生 Macro Pdf417](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [使用 Aspose 完整指南建立 Pdf417 條碼](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [在 C 中逐步產生 Pdf417 條碼指南](/barcode/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

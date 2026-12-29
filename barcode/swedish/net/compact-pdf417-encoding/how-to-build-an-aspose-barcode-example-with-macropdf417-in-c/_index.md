@@ -34,10 +34,6 @@ title: Hur man bygger ett Aspose‑streckkodsexempel med MacroPdf417 i C#
 url: /sv/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bygger ett Aspose‑streckkodsexempel med MacroPdf417 i C#
 
 Om du behöver ett **aspose barcode example** som skapar en MacroPdf417‑streckkod och läser dess inbäddade metadata, visar den här guiden hela arbetsflödet. Du kommer att se hur du konfigurerar generatorn, bäddar in fil‑nivåinformation, sparar bilden och sedan avkodar samma data med `BarCodeReader`.
@@ -217,8 +213,3 @@ Dessa uppföljande ämnen utökar naturligt **aspose barcode example** och förd
 Du har nu ett fullt funktionellt **aspose barcode example** som skapar en MacroPdf417‑streckkod, bäddar in rik **barcode metadata**, sparar bilden och läser tillbaka data med `BarCodeReader`. Genom att följa stegen ovan kan du anpassa koden till olika fil‑ID:n, tidsstämplar eller till och med andra streckkodstyper som stöds av Aspose.
 
 Känn dig fri att experimentera med ytterligare metadatafält, ändra bildformatet eller integrera generatorn i en större applikation. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

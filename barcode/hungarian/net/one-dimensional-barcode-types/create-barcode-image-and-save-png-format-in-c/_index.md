@@ -34,10 +34,6 @@ title: Vonalkód kép létrehozása és PNG formátumban mentése C#‑ban
 url: /hu/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode kép létrehozása és PNG formátumban mentése C#‑ban
 
 Ha **barcode képet** kell létrehoznod egy .NET alkalmazásban, ez az útmutató megmutatja, hogyan generálj Macro PDF417 barkódot és **mentsd PNG formátumban** az Aspose.BarCode segítségével. Teljes, futtatható példát és minden beállítás magyarázatát kapod, hogy a kódot saját igényeidhez igazíthasd.
@@ -198,7 +194,6 @@ A `ExtPDF417Meta.png` megnyitása egy tiszta Macro PDF417 barkódot mutat, amely
 - **Képformátum módosítása** – cseréld a `BarCodeImageFormat.Png`‑t `Jpeg`‑re vagy `Bmp`‑re, ha más fájltípusra van szükséged. Ne feledd, hogy a JPEG tömörítési artefaktusokat hoz, amelyek befolyásolhatják a szkennelés megbízhatóságát.
 - **Felbontás beállítása** – használj
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
@@ -206,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

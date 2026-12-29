@@ -34,10 +34,6 @@ title: 바코드 생성기를 사용하여 C#에서 바코드 이미지를 만�
 url: /ko/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 생성기를 사용해 바코드 이미지 만들기
 
 프로그래밍 방식으로 **바코드 이미지** 파일을 생성해야 한다면, 이 가이드는 C#에서 바로 실행 가능한 완전한 솔루션을 제공합니다. 바코드 생성기를 사용하면 **바코드 픽셀 크기**를 제어하고, **바코드 높이**를 조정하며, **맞춤 바코드 치수**를 IDE를 떠나지 않고 정의할 수 있습니다.
@@ -217,8 +213,3 @@ class Program
 - [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

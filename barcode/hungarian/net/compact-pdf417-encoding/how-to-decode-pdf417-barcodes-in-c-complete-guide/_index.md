@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: Hogyan dekódoljuk a PDF417 vonalkódokat C#-ban – teljes útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan dekódoljuk a PDF417 vonalkódokat C#‑ban – teljes útmutató
 
@@ -258,8 +254,3 @@ Ha csak egyetlen vonalkódtípust kell felismerned, cseréld le a `DecodeType.Ma
 A `ReadBarCodes()` metódus egy `BarCodeResultCollection`‑t ad vissza. Még ha a kép csak egy PDF417 szimbólumot is tartalmaz, a gyűjtemény továbbra is működik, ami azt jelenti, hogy mindig írhatunk olyan kódot, amely **több vonalkódot olvas**, extra feltételek nélkül. Olyan képek esetén, amelyek különböző szimbólumokat kombinálnak (pl. PDF417 + QR), ugyanaz a ciklus minden egyeset ki fogja emelni, és szűrheted őket `result.CodeTypeName` alapján.
 
 ### Example filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

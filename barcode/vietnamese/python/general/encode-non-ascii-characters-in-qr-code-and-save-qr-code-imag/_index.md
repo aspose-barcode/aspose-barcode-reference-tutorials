@@ -38,10 +38,6 @@ title: Mã hoá các ký tự không phải ASCII trong mã QR và lưu ảnh m�
 url: /vi/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hoá ký tự không phải ASCII trong mã QR và lưu ảnh mã QR
 
 Nếu bạn cần **mã hoá ký tự không phải ASCII** trong một mã QR, hướng dẫn này sẽ chỉ cho bạn cách thực hiện và sau đó **lưu ảnh mã QR** vào đĩa. Dù bạn đang xử lý dữ liệu tiếng Nga, tiếng Trung, hoặc emoji, ExtCodetextBuilder cho phép bạn kết hợp văn bản thường và các đoạn mã hoá ECI mà không cần can thiệp thủ công vào byte.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

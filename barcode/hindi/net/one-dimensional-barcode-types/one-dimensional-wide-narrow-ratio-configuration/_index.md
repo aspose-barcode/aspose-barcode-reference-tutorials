@@ -10,10 +10,6 @@ url: /hi/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक-आयामी वाइड‑नैरो अनुपात कॉन्फ़िगरेशन
 
 क्या आप अपने .NET अनुप्रयोगों में **बारकोड कैसे बनाएं** को आसानी से बनाना चाहते हैं? Aspose.BarCode for .NET बारकोड जेनरेशन को विज़ुअल स्टूडियो प्रोजेक्ट्स में सरल और शक्तिशाली बनाता है। इस ट्यूटोरियल में हम कस्टम वाइड‑नैरो अनुपात के साथ एक‑आयामी बारकोड बनाना, यह समझाना कि अनुपात क्यों महत्वपूर्ण है, और विभिन्न स्कैनिंग वातावरणों के लिए इसे कैसे समायोजित करें, दिखाएंगे।
@@ -145,10 +141,3 @@ Aspose.BarCode for .NET कई बारकोड सिम्बोलॉजी
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

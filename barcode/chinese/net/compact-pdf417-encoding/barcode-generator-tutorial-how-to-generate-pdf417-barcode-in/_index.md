@@ -32,10 +32,6 @@ title: 条形码生成器教程：如何在 C# 中生成 PDF417 条码
 url: /zh/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 条形码生成器教程 – 在 C# 中生成 PDF417 条码
 
 有没有想过如何将一串希腊字母转换为可扫描的 PDF417 条码？在本 **条形码生成器教程** 中，我们将逐步讲解从安装库到将图像保存到磁盘的全部过程。完成后，你将拥有一个完整的 C# 程序，能够 **生成带有正确 ECI 编码的 PDF417 条码**。
@@ -201,8 +197,3 @@ namespace Pdf417Generator
 - [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [使用 .NET 条形码生成器进行 Aztec 字节编码](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [如何使用 Aspose.BarCode 生成 Code 39 条码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Δημιουργία barcode πλανήτη σε C# – πλήρης οδ
 url: /el/python-java/general/create-planet-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κωδικού planet σε C# – πλήρης οδηγός προγραμματισμού
 
 Αν χρειάζεστε **να δημιουργήσετε κωδικό planet** σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα ανακαλύψετε επίσης **πώς να ορίσετε τις διαστάσεις του κωδικού** ώστε οι γραμμές να αποδίδονται στο ακριβές πλάτος που απαιτείτε.
@@ -223,8 +219,3 @@ Next, you might explore:
 - [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Πώς να δημιουργήσετε κωδικό Aztec με διόρθωση σφαλμάτων σε .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

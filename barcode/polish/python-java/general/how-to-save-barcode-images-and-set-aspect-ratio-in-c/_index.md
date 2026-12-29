@@ -34,10 +34,6 @@ title: Jak zapisać obrazy kodów kreskowych i ustawić proporcje w C#
 url: /pl/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać obrazy barcode i ustawić proporcje w C#
 
 Jeśli potrzebujesz **jak zapisać barcode** w C#, ten przewodnik pokaże Ci dokładne kroki. Omówimy także **jak ustawić aspect ratio** dla kodów DataBar Stacked Omnidirectional, abyś mógł kontrolować gęstość wizualną generowanych symboli. Po zakończeniu tutorialu będziesz mieć dwa pliki PNG — każdy z innym aspect ratio — zapisane w wybranym przez Ciebie folderze.
@@ -212,8 +208,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

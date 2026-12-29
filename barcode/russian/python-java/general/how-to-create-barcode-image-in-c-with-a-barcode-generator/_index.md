@@ -37,10 +37,6 @@ title: Как создать изображение штрихкода в C# с 
 url: /ru/python-java/general/how-to-create-barcode-image-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрих‑кода в C# с помощью barcode generator
 
 Если вам нужно **создавать изображения штрих‑кода** программно, это руководство покажет вам полное, готовое к запуску решение на C#. Используя barcode generator, вы можете управлять **размером пикселя штрих‑кода**, **регулировать высоту штрих‑кода** и задавать **пользовательские размеры штрих‑кода** без выхода из вашей IDE.
@@ -209,8 +205,3 @@ class Program
 - [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Как сгенерировать набор штрих‑кодов пользовательского размера и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Создать изображение штрих‑кода в C# с примером barcode generator](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

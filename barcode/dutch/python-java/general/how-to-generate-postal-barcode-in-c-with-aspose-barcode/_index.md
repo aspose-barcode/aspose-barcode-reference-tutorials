@@ -45,10 +45,6 @@ title: Hoe genereer je een postbarcode in C# met Aspose.BarCode
 url: /nl/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een postbarcode genereren in C# met Aspose.BarCode
 
 Als je een **postbarcode moet genereren** voor mailtoepassingen, laat deze gids je precies zien hoe je een barcode genereert met de Aspose.BarCode bibliotheek. Je ziet een compleet, uitvoerbaar voorbeeld dat zowel een Planet-barcode (hoogte automatisch berekend) als een RM4SCC-barcode met een expliciete balkhoogte maakt.
@@ -203,8 +199,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een barcode‑afbeelding te genereren met aangepaste aanvullende ruimte met Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Hoe een barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

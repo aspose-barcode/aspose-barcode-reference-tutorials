@@ -50,10 +50,6 @@ title: Как создать изображение штрихкода в C# �
 url: /ru/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение штрихкода в C# – Руководство по MicroPdf417
 
 Вы когда‑нибудь задавались вопросом **как создать изображение штрихкода** в C# без бесконечного поиска в документации? Вы не одиноки. Независимо от того, создаёте ли вы систему билетов, каталог товаров или просто нужен быстрый QR‑подобный код, освоение создания штрихкодов может сэкономить вам время и избавить от головной боли.
@@ -263,8 +259,3 @@ generator.CodeText = "https://example.com";
 - [Как сгенерировать Aztec‑штрихкод с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
 - [Как генерировать DataMatrix‑штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,9 +12,7 @@ weight: 15
 
  end.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # One-Dimensional Databar 2D Bileşen Yapılandırması
 
@@ -142,10 +140,3 @@ C: `XDimension` değerini artırın ve barkod ile arka plan arasındaki kontrast
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ Proceed.
 
 Let's produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code‑barres Databar .NET – Configuration des lignes et colonnes
 
 Dans les environnements de vente au détail et de logistique d’aujourd’hui, vous avez souvent besoin de **générer des images de code‑barres Databar .NET** qui respectent des contraintes de mise en page spécifiques, comme un nombre défini de lignes ou de colonnes. Que vous construisiez un système de gestion d’inventaire générant des codes‑barres ou une application de point de vente, Aspose.BarCode pour .NET vous fournit un **exemple de générateur de code‑barres C#** simple pour répondre à ces besoins.
@@ -168,10 +164,3 @@ Explorez la documentation complète **[ici](https://reference.aspose.com/barcode
 **Dernière mise à jour :** 2026-02-28  
 **Testé avec :** Aspose.BarCode 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

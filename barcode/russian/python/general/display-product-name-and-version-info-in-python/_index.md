@@ -34,10 +34,6 @@ title: Отображение названия продукта и информ�
 url: /ru/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение названия продукта и информации о версии в Python
 
 Если вам нужно **отобразить название продукта** из библиотеки, это руководство покажет вам, как это сделать. Вы также узнаете, как **вывести дату выпуска**, **получить версию** и **показать минорную версию**, используя лаконичный код на Python.
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [отображение названия продукта с использованием Python barcode library – пошаговое руководство](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Как вывести версию Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Как сгенерировать штрих‑код с помощью Aspose.BarCode в Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

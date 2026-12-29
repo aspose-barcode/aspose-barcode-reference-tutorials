@@ -65,10 +65,6 @@ title: Cách tạo hình ảnh mã vạch PDF417 trong C# với các tùy chọn
 url: /vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch PDF417 trong C# với các tùy chọn Macro PDF417
 
 Nếu bạn cần **tạo hình ảnh mã vạch PDF417** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng cách sử dụng **lớp BarcodeGenerator**. Dù bạn đang xây dựng hệ thống theo dõi tài liệu hay mã hoá các tệp lớn, các hướng dẫn từng bước dưới đây sẽ bao gồm mọi thứ từ việc thiết lập các tùy chọn Macro PDF417 đến việc lưu PNG cuối cùng.
@@ -248,14 +244,8 @@ namespace Pdf417BarcodeDemo
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo mã vạch PDF417 trong C# – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Tạo siêu dữ liệu mã vạch PDF417 trong C# – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Tạo mã vạch kèm văn bản – Hướng dẫn đầy đủ Macro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

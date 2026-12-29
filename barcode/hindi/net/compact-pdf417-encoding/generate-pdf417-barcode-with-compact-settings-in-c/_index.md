@@ -62,10 +62,6 @@ title: C# में कॉम्पैक्ट सेटिंग्स के 
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कॉम्पैक्ट सेटिंग्स के साथ PDF417 बारकोड जनरेट करें
 
 यदि आपको .NET एप्लिकेशन में **PDF417 बारकोड जनरेट** करना है, तो यह गाइड Aspose.Barcode for .NET के साथ इसे कैसे करें दिखाता है। हम जनरेटर बनाने, कॉलम, X‑डायमेंशन को कॉन्फ़िगर करने, और कॉम्पैक्ट मोड को एनेबल करने के चरणों से गुजरेंगे ताकि परिणामी सिम्बल यथासंभव छोटा हो।
@@ -229,8 +225,3 @@ namespace Pdf417Demo
 - [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

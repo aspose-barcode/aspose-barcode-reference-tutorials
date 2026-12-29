@@ -58,8 +58,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -69,10 +69,6 @@ tags:
 title: วิธีถอดรหัสบาร์โค้ด PDF417 ด้วย C# – คู่มือครบถ้วน
 url: /th/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีถอดรหัสบาร์โค้ด PDF417 ใน C# – คู่มือฉบับสมบูรณ์
 
@@ -252,8 +248,3 @@ class Program
 `เมธอด` `ReadBarCodes()` คืนค่า `BarCodeResultCollection` แม้ว่าภาพจะมีสัญลักษณ์ PDF417 เพียงหนึ่งเดียว คอลเลกชันก็ยังทำงานได้ ซึ่งหมายความว่าคุณสามารถเขียนโค้ดที่ **อ่านหลายบาร์โค้ด** ได้เสมอโดยไม่ต้องมีเงื่อนไขเพิ่มเติม สำหรับภาพที่รวมสัญลักษณ์หลายประเภท (เช่น PDF417 + QR) ลูปเดียวกันจะดึงแต่ละอันออกมา และคุณสามารถกรองโดย `result.CodeTypeName`
 
 ### ตัวอย่างการกรองสำหรับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

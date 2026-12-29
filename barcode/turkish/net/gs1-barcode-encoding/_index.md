@@ -7,12 +7,7 @@ weight: 23
 url: /tr/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 Barkod Kodlama
-
 
 ## giriiş
 Günümüzün hızlı iş ve ticaret dünyasında, verimli ve doğru barkod kodlamaya duyulan ihtiyaç her zamankinden daha önemlidir. GS1 barkodları ürün tanımlama ve izlenebilirlik için standarttır ve bunların oluşturulmasında uzmanlaşmak değerli bir beceridir. GS1 barkodlarının dünyasına dalmak istiyorsanız doğru yerdesiniz.
@@ -72,10 +67,3 @@ Aspose.BarCode for .NET kullanarak C# ile GS1 MicroPDF417 barkod görüntüsü o
 Aspose.BarCode for .NET kullanarak C# ile GS1 barkodlarını oluşturun ve PNG formatında kaydedin. Adım adım rehber.
 ### [ASP.NET'te Aspose.BarCode ile GS1 barkod oluşturma](./how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/)
 ASP.NET uygulamalarında Aspose.BarCode kullanarak GS1 barkodlarını adım adım oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /nl/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer Codabar-barcode met controlecijfer (Aspose.BarCode .NET)
 
 Codabar is een breed geaccepteerde lineaire barcode‑symbool die wordt gebruikt in logistiek, bibliotheken en de gezondheidszorg. **Het genereren van een Codabar-barcode met controlecijfer** verbetert de gegevensintegriteit aanzienlijk door transcriptiefouten op te vangen voordat ze problemen veroorzaken. In deze tutorial leer je hoe je een controlecijfer toevoegt wanneer je *Codabar-barcode genereert* met Aspose.BarCode voor .NET, en zie je zowel Mod10- als Mod16‑controlecijfermodi in actie.
@@ -144,8 +140,6 @@ Als je tegen uitdagingen aanloopt, staat de Aspose.BarCode‑community klaar om 
 **Getest met:** Aspose.BarCode 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -180,9 +174,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Generate Codabar Barcode with Start/Stop Characters in Aspose.BarCode for .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

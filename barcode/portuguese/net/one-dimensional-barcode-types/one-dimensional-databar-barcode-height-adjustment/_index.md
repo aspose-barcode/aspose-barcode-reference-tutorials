@@ -11,10 +11,6 @@ url: /pt/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-heigh
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ajustar a Altura do Código de Barras para Databar Unidimensional
 
 No mundo da rotulagem automatizada, **como ajustar o código de barras** pode fazer a diferença entre uma leitura bem‑sucedida e uma falha. Com o Aspose.BarCode para .NET você tem controle pixel‑perfeito sobre cada elemento, inclusive a altura das barras. Este tutorial guia você passo a passo para alterar a altura do código de barras (em pixels) para um Databar Unidimensional, permitindo adaptar a saída às necessidades de embalagem, impressão ou interface do usuário. Vamos começar!
@@ -131,10 +127,3 @@ Sinta‑se à vontade para experimentar diferentes alturas, combiná‑las com o
 **Última atualização:** 2026-02-28  
 **Testado com:** Aspose.BarCode 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

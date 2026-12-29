@@ -37,10 +37,6 @@ title: 'Δημιουργός barcode C# – οδηγός: DataBar Omnidirectiona
 url: /el/python-java/general/barcode-generator-c-tutorial-databar-omnidirectional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# tutorial – create DataBar Omnidirectional barcodes
 
 Αν ψάχνετε για ένα **barcode generator C# tutorial**, βρεθήκατε στο σωστό μέρος. Αυτός ο οδηγός σας οδηγεί βήμα‑βήμα στη δημιουργία ενός DataBar Omnidirectional barcode, στη ρύθμιση του XDimension σε pixels και στην προσαρμογή του ύψους των γραμμών για την παραγωγή εικόνων PNG.
@@ -179,7 +175,6 @@ This **barcode generator C# tutorial** showed you how to create a DataBar Omnidi
 
 Feel free to modify the example, try additional bar heights, or switch the output format. Happy coding!
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -187,8 +182,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
 - [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

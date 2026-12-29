@@ -32,10 +32,6 @@ title: كيفية قراءة رموز PDF417 الشريطية في C# – دلي
 url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة باركود PDF417 في C# – دليل كامل
 
 إذا كنت بحاجة إلى **كيفية قراءة PDF417** في تطبيق .NET، فإن هذا الدرس يقدّم لك حلاً جاهزًا للتنفيذ. ستتعلم كيفية قراءة عدة باركودات من صورة واحدة، استخراج مجموعة بيانات MacroPdf417 الكاملة، وعرضها في وحدة التحكم. يعمل النهج مع مكتبة Aspose.BarCode for .NET ويتطلب فقط بضع أسطر من الشيفرة.
@@ -224,8 +220,3 @@ namespace Pdf417ReaderDemo
 - [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية قراءة باركود PDF417 مع أحرف تركية في Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
 - [كيفية استخدام Aspose لباركود PDF417 (الصينية) في Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

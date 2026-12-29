@@ -14,10 +14,6 @@ url: /cs/java/document-barcode-recognition/recognizing-barcodes-from-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # číst čárový kód z PDF v Javě
 
 ## Úvod
@@ -157,10 +153,3 @@ Gratulujeme! Naučili jste se **číst čárový kód z PDF v Javě** pomocí As
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

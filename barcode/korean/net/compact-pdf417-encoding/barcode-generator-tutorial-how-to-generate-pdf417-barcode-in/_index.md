@@ -34,10 +34,6 @@ title: '바코드 생성기 튜토리얼: C#에서 PDF417 바코드 생성 방�
 url: /ko/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바코드 생성기 튜토리얼 – C#에서 PDF417 바코드 생성
 
 그리스 문자 문자열을 스캔 가능한 PDF417 바코드로 변환하는 방법이 궁금하셨나요? 이 **barcode generator tutorial**에서는 라이브러리 설치부터 디스크에 이미지 저장까지 알아야 할 모든 것을 단계별로 안내합니다. 끝까지 진행하면 적절한 ECI 인코딩을 사용하여 **generates PDF417 barcode**가 가능한 완전한 C# 프로그램을 얻게 됩니다.
@@ -199,8 +195,3 @@ namespace Pdf417Generator
 - [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aztec 바이트 인코딩 – barcode generator .net 사용](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [바코드 생성 – Aspose.BarCode를 사용한 Code 39 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

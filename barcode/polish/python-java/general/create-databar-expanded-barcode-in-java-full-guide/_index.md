@@ -34,10 +34,6 @@ title: Utwórz kod kreskowy Databar Expanded w Javie – pełny przewodnik
 url: /pl/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy Databar Expanded w Javie – pełny przewodnik
 
 Jeśli potrzebujesz **utworzyć kod kreskowy databar expanded** w Javie, ten samouczek pokaże Ci dokładnie **jak generować obrazy databar** przy użyciu biblioteki Aspose.BarCode. Dowiesz się także, jak skonfigurować **wiersze generatora kodów kreskowych** oraz **eksportować pliki obrazu kodu kreskowego** w formacie PNG.
@@ -171,8 +167,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Przewodnik po kodzie Databar Expanded Stacked – jak generować i rozmiarować w C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Jak utworzyć omnidirectional Databar barcode w C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

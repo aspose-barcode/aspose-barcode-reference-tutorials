@@ -52,10 +52,6 @@ title: Aspose के साथ सर्वदिशात्मक बारक
 url: /hi/python-java/general/create-omnidirectional-barcode-image-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ Omnidirectional बारकोड इमेज बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **omnidirectional barcode image** बनाना पड़ा लेकिन सही लाइब्रेरी का चयन नहीं कर पाए? आप अकेले नहीं हैं। कई लॉजिस्टिक्स और रिटेल प्रोजेक्ट्स में DataBar Stacked Omnidirectional फॉर्मेट कॉम्पैक्ट, हाई‑डेंसिटी एन्कोडिंग के लिए गुप्त मसाला है।  
@@ -286,8 +282,3 @@ catch (ArgumentException ex)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

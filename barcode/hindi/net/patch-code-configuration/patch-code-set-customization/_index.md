@@ -9,10 +9,6 @@ url: /hi/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कई बारकोड बनाएं – पैच कोड सेट कस्टमाइज़ेशन
 
 इस ट्यूटोरियल में आप Aspose.BarCode for .NET के साथ **कई बारकोड बनाएँगे**, विशेष रूप से पैच कोड परिवार पर ध्यान केंद्रित करते हुए। चाहे आप एक दस्तावेज़‑प्रबंधन प्रणाली बना रहे हों या संपत्तियों को लेबल करने की आवश्यकता हो, एक साथ कई बारकोड छवियां उत्पन्न करने से समय बचता है और त्रुटियों में कमी आती है। हम आवश्यकताओं को देखेंगे, आवश्यक नेमस्पेस इम्पोर्ट करेंगे, और फिर एक चरण‑दर‑चरण उदाहरण दिखाएंगे जो आपको **पैच बारकोड** मानों को **कस्टमाइज़** करने और डिस्क पर **बारकोड PNG** फ़ाइलें सहेजने की अनुमति देता है।
@@ -157,10 +153,3 @@ gen.Save(`${path}PatchCodeVI.png`, BarCodeImageFormat.Png);
 **अंतिम अपडेट:** 2026-03-02  
 **परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

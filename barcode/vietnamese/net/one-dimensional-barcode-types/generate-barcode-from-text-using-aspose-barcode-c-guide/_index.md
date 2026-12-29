@@ -57,10 +57,6 @@ title: Tạo mã vạch từ văn bản bằng Aspose.BarCode – Hướng dẫn
 url: /vi/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch từ văn bản bằng Aspose.BarCode – Hướng dẫn C# 
 
 Việc tạo mã vạch từ văn bản bằng Aspose.BarCode thật bất ngờ đơn giản. Trong hướng dẫn này, chúng ta sẽ đi qua **cách tạo mã vạch**, điều chỉnh bố cục cột, và cuối cùng **lưu hình ảnh mã vạch** dưới dạng tệp PNG. Dù bạn đang xây dựng hệ thống bán vé, máy in nhãn kho, hay chỉ đang thử nghiệm các mã kiểu QR, các bước dưới đây sẽ giúp bạn nhanh chóng đạt được mục tiêu.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Tạo hình ảnh mã vạch – Code 93 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

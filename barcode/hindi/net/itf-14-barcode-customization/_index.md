@@ -10,10 +10,6 @@ url: /hi/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barcode कस्टमाइज़ेशन
 
 यदि आप ITF-14 बारकोड के **बॉर्डर सेट करने का तरीका** और अन्य दृश्य पहलुओं को फाइन‑ट्यून करने के लिए एक व्यापक गाइड खोज रहे हैं, तो आप सही जगह पर हैं। इस लेख में हम बॉर्डर की मोटाई को कस्टमाइज़ करने, विभिन्न बॉर्डर प्रकार चुनने, और Aspose.BarCode for .NET का उपयोग करके क्वाइट ज़ोन को कॉन्फ़िगर करने की प्रक्रिया को समझेंगे। चाहे आप बारकोड जेनरेशन में नए हों या अनुभवी प्रोफ़ेशनल, ये स्टेप‑बाय‑स्टेप ट्यूटोरियल प्रक्रिया को सरल बनाएँगे और आपके पैकेजिंग को अलग दिखाएँगे।
@@ -95,10 +91,3 @@ Aspose.BarCode for .NET के साथ ITF-14 बारकोड क्वा�
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.BarCode for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

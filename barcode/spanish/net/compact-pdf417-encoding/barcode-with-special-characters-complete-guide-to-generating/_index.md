@@ -65,10 +65,6 @@ title: Código de barras con caracteres especiales – Guía completa para gener
 url: /es/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código de barras con caracteres especiales – Guía completa para generar PDF417 usando Aspose
 
 ¿Alguna vez te has preguntado cómo crear un **código de barras con caracteres especiales** que incluya acentos, símbolos o incluso el signo de copyright? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando sus datos contienen caracteres como “Å”, “é” o “©”, y los ejemplos estándar rara vez muestran cómo manejarlos. En este tutorial recorreremos un ejemplo concreto que no solo resuelve ese problema, sino que también demuestra **cómo generar PDF417** códigos de barras usando la biblioteca Aspose.BarCode.
@@ -241,17 +237,10 @@ Ahora dispones de una receta sólida, de extremo a extremo, para crear un **cód
 
 ¿Listo para el siguiente paso? Prueba cambiar el formato de imagen a SVG, experimenta con cargas útiles más grandes
 
-
 ## What Should You Learn Next?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

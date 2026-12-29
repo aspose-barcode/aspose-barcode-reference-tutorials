@@ -36,10 +36,6 @@ title: 'Generator kodów kreskowych C#: przewodnik – tworzenie MicroPdf417'
 url: /pl/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik po generatorze kodów kreskowych C#: tworzenie MicroPdf417
 
 Jeśli potrzebujesz **barcode generator C#** dla swojego projektu .NET, ten samouczek poprowadzi Cię krok po kroku przez tworzenie kodu MicroPdf417 od podstaw. Dowiesz się **jak generować kod kreskowy**, zmieniać wymiary, ustawiać kolumny oraz **dostosowywać rozmiar kodu kreskowego** bez wysiłku.
@@ -202,15 +198,9 @@ Skopiuj kod do nowego projektu konsolowego, przywróć pakiety NuGet i uruchom `
 | **My data contains emojis—will they encode?** | MicroPdf417 supports UTF‑8, so most emojis encode correctly. If you encounter errors, verify that the string is properly normalized (`System.Text.Encoding.UTF8`). |
 | **How do I generate other symbologies?** | Change `EncodeTypes.MicroPdf417` to any other value from `EncodeTypes` (
 
-
 ## What Should You Learn Next?
 
 Następne samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

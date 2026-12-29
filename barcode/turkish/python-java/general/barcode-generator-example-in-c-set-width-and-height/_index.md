@@ -34,10 +34,6 @@ title: C#'ta barkod oluşturucu örneği – genişlik ve yüksekliği ayarlama
 url: /tr/python-java/general/barcode-generator-example-in-c-set-width-and-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod oluşturucu örneği – genişlik ve yükseklik ayarlama
 
 C#'ta bir **barcode generator example**'a ihtiyacınız varsa, bu rehber X‑dimension genişliğini nasıl ayarlayacağınızı, çubuk yüksekliğini nasıl değiştireceğinizi ve bir barkod görüntü dosyası nasıl oluşturacağınızı gösterir. Farklı yüksekliklerde iki PNG dosyası üreten tam, çalıştırılabilir bir program göreceksiniz.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Barkod Oluşturma - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/english/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

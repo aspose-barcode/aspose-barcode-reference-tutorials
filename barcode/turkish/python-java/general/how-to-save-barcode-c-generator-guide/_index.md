@@ -35,10 +35,6 @@ title: Barkodu Nasıl Kaydederiz – C# Üretici Rehberi
 url: /tr/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod Kaydetme – Tam C# Öğreticisi
 
 Hiç **how to save barcode** dosyalarını doğrudan C# uygulamanızdan kaydetmeyi düşündünüz mü? Tek başınıza değilsiniz—geliştiriciler sürekli olarak bir DataBar oluşturup bu barkod görüntüsünü faturalar, biletler veya ürün etiketleri için dışa aktarmanın güvenilir bir yoluna ihtiyaç duyuyor. Bu rehberde, **BarcodeGenerator** sınıfını kullanan kısa, uçtan uca bir çözümü adım adım inceleyeceğiz; böylece bir DataBar oluşturabilir, en‑boy oranını ayarlayabilir ve sadece birkaç satır kodla barkod görüntüsünü dışa aktarabilirsiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

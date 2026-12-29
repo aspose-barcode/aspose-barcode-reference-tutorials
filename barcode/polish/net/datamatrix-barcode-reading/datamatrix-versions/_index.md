@@ -50,10 +50,6 @@ url: /pl/net/datamatrix-barcode-reading/datamatrix-versions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować kody kreskowe DataMatrix przy użyciu Aspose.BarCode dla .NET
 
 Jeśli potrzebujesz niezawodnego sposobu na osadzanie symboli odczytywanych maszynowo w swoich aplikacjach .NET, **jak generować DataMatrix** jest powszechnym wymaganiem. Aspose.BarCode dla .NET oferuje w pełni zarządzane API, które obsługuje każdy krok — od wyboru odpowiedniej wersji DataMatrix po precyzyjne dostosowanie poziomów korekcji błędów — bez konieczności używania zewnętrznych narzędzi. W tym samouczku przeprowadzimy Cię przez kompletny przykład, wyjaśnimy, dlaczego każde ustawienie ma znaczenie, i pokażemy, jak zapisać wynik jako obraz PNG lub JPEG.
@@ -209,11 +205,3 @@ Jeśli masz jakiekolwiek pytania lub potrzebujesz pomocy, nie wahaj się odwiedz
 - [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode dla .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Jak generować kody DataMatrix ECC 000-140 przy użyciu Aspose.BarCode dla .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [Jak odczytywać kody DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

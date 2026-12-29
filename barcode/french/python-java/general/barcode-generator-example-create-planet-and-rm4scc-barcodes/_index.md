@@ -53,10 +53,6 @@ title: Exemple de générateur de codes-barres – créer des codes-barres Plane
 url: /fr/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de générateur de code‑barres – créer des codes Planet et RM4SCC avec une hauteur personnalisée
 
 Si vous recherchez un **exemple de générateur de code‑barres**, ce guide vous fournit une solution complète, prête à l’emploi. Vous verrez **comment créer des images de code‑barres Planet**, apprendrez **comment définir la hauteur du code‑barres**, et comprendrez les petites différences entre le dimensionnement automatique et manuel.
@@ -225,17 +221,10 @@ Cet **exemple de générateur de code‑barres** montre à la fois **comment cr�
 
 N’hésitez pas à adapter le script, à partager vos résultats, et à nous dire quels types de code‑barres vous ajouterez ensuite !
 
-
 ## Qu’allez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

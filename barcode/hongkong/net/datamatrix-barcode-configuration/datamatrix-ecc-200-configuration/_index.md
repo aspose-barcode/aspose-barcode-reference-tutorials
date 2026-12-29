@@ -66,10 +66,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configurat
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 建立 DataMatrix 條碼 (ECC 200)
 
 ## 介紹
@@ -186,15 +182,8 @@ A: 當然可以 – 將產生程式碼放入迴圈，並為每次迭代更換資
 **測試版本：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix ECC 000-140 條碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-configuration/)
 - [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/net/datamatrix-barcode-reading/)
 - [建立條碼 PNG – DataMatrix 長寬比調整 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

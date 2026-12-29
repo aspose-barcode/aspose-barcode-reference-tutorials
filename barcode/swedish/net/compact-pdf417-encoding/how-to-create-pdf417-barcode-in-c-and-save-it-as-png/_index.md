@@ -34,10 +34,6 @@ title: Hur man skapar PDF417‑streckkod i C# och sparar den som PNG
 url: /sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF417 streckkod i C# och sparar den som PNG
 
 Om du behöver **skapa PDF417 streckkod** i en C#‑applikation visar den här handledningen de exakta stegen. Du kommer att se hur ett barcode generator C#‑bibliotek kan omvandla vilken sträng som helst till en avläsbar PDF417‑bild och hur du sparar PNG‑filer utan extra verktyg.
@@ -190,8 +186,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man genererar PDF417 streckkod – Compact PDF417 kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man skapar streckkodens tysta zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

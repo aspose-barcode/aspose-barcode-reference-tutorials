@@ -50,10 +50,6 @@ title: Hur man läser PDF417 i C# – Komplett streckkodsexempel
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser PDF417 i C# – Komplett streckkodsexempel
 
 Har du någonsin undrat **hur man läser PDF417**-streckkoden i en C#‑applikation utan att rycka ur håret? Du är inte ensam. Oavsett om du bygger en logistikskanner, en biljettvaliderare eller bara behöver hämta data från ett PDF417‑kodad ID, kan processen kännas lite mystisk i början.  
@@ -252,17 +248,10 @@ Decoding complete. Press any key to exit.
 
 Om bilden innehåller mer än en streckkod,
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man genererar PDF417-streckkoder – Kompakt PDF417-kodning](/barcode/english/net/compact-pdf417-encoding/)
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man läser DataMatrix-streckkoder med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-reading/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

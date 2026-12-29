@@ -56,10 +56,6 @@ title: Python과 Aspose.BarCode를 사용하여 우편 바코드 생성 방법
 url: /ko/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python과 Aspose.BarCode를 사용하여 우편 바코드 생성 방법
 
 메일링 시스템을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 Python에서 정확히 어떻게 하는지 보여줍니다. 몇 줄만으로 바코드를 생성하고, 크기를 조정하며, PNG 파일로 저장하는 방법을 확인할 수 있습니다.
@@ -195,8 +191,3 @@ if __name__ == "__main__":
 - [Python과 Aspose.BarCode를 사용하여 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
 - [Python으로 Planet 바코드 PNG 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Python을 사용해 바코드 PNG 생성하기 – 단계별 가이드
 url: /ko/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 바코드 PNG 만들기 – 단계별 가이드
 
 임의의 문자열에서 **barcode PNG** 파일을 생성해야 한다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. Code 128 바코드를 생성하고, 텍스트를 바코드 이미지로 변환하며, 결과를 PNG 파일로 저장하는 방법을 정확히 보여줍니다—모두 몇 줄의 Python 코드만으로 가능합니다.
@@ -261,8 +257,3 @@ python generate_barcode.py
 - [Python에서 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Python에서 바코드 PNG 만들기 – 전체 Aspose.Barcode 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Aspose.BarCode로 Code 128 바코드 생성 및 이미지 저장 방법](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

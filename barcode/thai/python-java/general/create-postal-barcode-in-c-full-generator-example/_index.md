@@ -61,10 +61,6 @@ title: สร้างบาร์โค้ดไปรษณีย์ด้ว�
 url: /th/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรหัสบาร์รหัสไปรษณีย์ใน C# – ตัวอย่างเครื่องสร้างเต็มรูปแบบ
 
 เคยสงสัยไหมว่า **สร้างรหัสบาร์รหัสไปรษณีย์** ในโปรเจกต์ .NET อย่างไรโดยไม่ต้องค้นหาเอกสารไม่มีที่สิ้นสุด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างระบบฉลากส่งจดหมายหรือทำระบบอัตโนมัติสำหรับการส่งไปรษณีย์จำนวนมาก การสร้างไฟล์ PNG ของรหัสบาร์ที่สะอาดเป็นทักษะที่ต้องมี ในบทเรียนนี้เราจะพาคุณผ่าน **ตัวอย่างเครื่องสร้างรหัสบาร์** ที่สมบูรณ์ ซึ่งจะแสดงให้เห็นอย่างชัดเจนว่า **ส่งออกภาพรหัสบาร์** ในรูปแบบ **barcode PNG format** อย่างไร
@@ -268,8 +264,3 @@ You
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

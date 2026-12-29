@@ -29,10 +29,6 @@ title: 在 C# 中创建邮政条码图像并设置条码高度
 url: /zh/python-java/general/create-postal-barcode-images-and-set-barcode-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建邮政条形码图像并设置条形码高度
 
 如果您需要为邮件应用程序 **创建邮政条形码图像**，本指南提供一个完整、可直接运行的解决方案。您将看到一个 **条形码生成器示例 C#**，它可以生成 Planet 和 RM4SCC 条形码，并学习如何 **更改条形码高度**，无需离开代码。
@@ -261,8 +257,3 @@ class PostalBarcodeDemo
 - [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [.net 条形码生成器 – 更改条形码高度](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
 - [创建自定义高度条形码 – 一维条形码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

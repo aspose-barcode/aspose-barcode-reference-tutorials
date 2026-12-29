@@ -36,10 +36,6 @@ title: Aspose.Barcode ile barkod resmi nasıl oluşturulur – adım adım rehbe
 url: /tr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode ile barkod resmi oluşturma – adım adım rehber
 
 Programlı olarak **create barcode image** oluşturmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. **change barcode size**, **barcode module width** ayarlamayı ve posta standartlarına uygun **generate postal barcode** çıktısı üretmeyi öğreneceksiniz.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Barcode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [C#'ta barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [C#'ta posta barkodu resmi oluşturma – adım adım rehber](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

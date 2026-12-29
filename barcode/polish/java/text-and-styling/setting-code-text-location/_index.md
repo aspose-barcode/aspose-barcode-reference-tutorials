@@ -17,10 +17,6 @@ url: /pl/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy Data Matrix przy użyciu biblioteki Java Barcode i ustaw lokalizację tekstu kodu
 
 ## Wprowadzenie
@@ -143,10 +139,3 @@ Teraz wiesz, jak **utworzyć kod kreskowy Data Matrix** w Javie przy użyciu **j
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /tr/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec Barkod Kodlaması
 
 Aztec Barkod Kodlaması dünyasına dalmaya ve Aspose.BarCode for .NET ile **Aztec barkod** görüntüleri oluşturmayı öğrenmeye hazır mısınız? Bu kütüphane, boyut, hata düzeltme ve veri temsili üzerinde tam kontrol sağlar ve mobil biletlemeden envanter takibine kadar her şey için idealdir.
@@ -165,15 +161,8 @@ A: Test için ücretsiz bir değerlendirme lisansı mevcuttur; üretim dağıtı
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aztec Bayt Kodlaması barcode generator .net ile](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -47,10 +47,6 @@ url: /zh-hant/net/dotcode-barcode-configuration/dotcode-extended-code-text-confi
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode for .NET 建立 2D 矩陣條碼
 
 ## 介紹
@@ -222,11 +218,3 @@ A: 最新的 Aspose.BarCode 版本相容 .NET 8，只需引用相應的 NuGet �
 - [使用 Aspose.BarCode 建立 DotCode 條碼 .NET（自動模式）](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

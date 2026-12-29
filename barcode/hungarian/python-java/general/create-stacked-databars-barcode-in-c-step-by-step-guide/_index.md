@@ -38,10 +38,6 @@ title: Rétegezett adatcsíkos vonalkód létrehozása C#‑ban – lépésről�
 url: /hu/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rétegezett DataBar vonalkód létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha **rétegezett DataBar vonalkódot** kell létrehoznod egy .NET projektben, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan állítsd be az X‑dimenziót, változtasd az arányokat, és mentsd el az eredményt PNG fájlokként – mindezt az Aspose.BarCode könyvtárral.
@@ -202,8 +198,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Rétegezett DataBar vonalkód létrehozása C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [Rétegezett omnidirekcionális DataBar vonalkód C#‑ban – Teljes útmutató](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Hogyan hozzunk létre DataBar PNG képeket C#‑ban és az Aspose.BarCode‑dal](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

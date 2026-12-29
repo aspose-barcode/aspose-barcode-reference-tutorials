@@ -55,10 +55,6 @@ title: Как сгенерировать штрих‑код PDF417 с помо�
 url: /ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрихкод PDF417 с помощью Aspose.BarCode на C#
 
 Если вам необходимо **создать штрихкод PDF417** в .NET‑приложении, это руководство покажет вам полное, готовое к запуску решение. Вы увидите, как Aspose.BarCode упрощает процесс, предоставляя тонкую настройку **compact PDF417**, **barcode XDimension** и **PDF417 columns**.
@@ -254,8 +250,3 @@ catch (Exception ex)
 - [Как сгенерировать PDF417 штрихкод с Aspose – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Создать PDF417 штрихкод с компактными настройками на C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
 - [Как сохранить штрихкод и сгенерировать PDF417 с Aspose на C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

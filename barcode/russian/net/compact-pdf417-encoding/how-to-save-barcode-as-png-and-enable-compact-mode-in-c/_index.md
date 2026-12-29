@@ -59,10 +59,6 @@ title: Как сохранить штрих‑код в формате PNG и в
 url: /ru/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить штрих‑код в PNG и включить компактный режим в C#
 
 Если вам нужно **how to save barcode** в формате, который можно использовать в вебе или при печати, это руководство покажет вам точные шаги. Вы также узнаете, как **enable compact mode**, **adjust columns** и **generate PDF417 barcode** с библиотекой Aspose.BarCode для .NET.
@@ -224,8 +220,3 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 - [Как сохранить штрих‑код и сгенерировать PDF417 с Aspose в C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [Как создать штрих‑код PDF417 в C# с компактным режимом](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Как создать штрих‑код PDF417 и сохранить его как PNG в C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

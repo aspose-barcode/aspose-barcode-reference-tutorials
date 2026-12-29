@@ -58,10 +58,6 @@ title: Buat barcode omnidireksional di C# – Panduan Langkah demi Langkah
 url: /id/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # buat barcode omni-directional di C# – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara menghasilkan barcode C# yang mematuhi simbol GS1 DataBar Omni‑Directional? Anda tidak sendirian. Dalam tutorial ini kami akan **membuat barcode omni-directional** dari awal, menyesuaikan X‑dimension, dan bermain dengan tinggi bar—semua menggunakan pustaka Aspose.BarCode.
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

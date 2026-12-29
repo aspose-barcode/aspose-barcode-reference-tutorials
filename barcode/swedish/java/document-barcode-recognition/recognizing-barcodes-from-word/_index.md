@@ -16,10 +16,6 @@ url: /sv/java/document-barcode-recognition/recognizing-barcodes-from-word/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så känner du igen streckkod från Word-dokument – Java-guide
 
 ## Introduktion
@@ -150,10 +146,3 @@ A: Se den omfattande dokumentationen [här](https://reference.aspose.com/barcode
 **Senast uppdaterad:** 2026-04-12  
 **Testad med:** Aspose.BarCode 24.11 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan változtassuk meg a vonalkód magasságát C#-ban – Teljes útmu
 url: /hu/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a vonalkód magasságát C#‑ban – Teljes útmutató
 
 A vonalkód magasságának C#‑ban történő módosítása gyakori akadály, amikor egy adott címke vagy csomagolási tervhez illeszkedő vonalkódra van szükség. Ebben az útmutatóban végigvezetünk a vonalkód generálásán, a sávmagasság beállításán, és a PNG képként való mentésen – mindezt a **barcode generator C#** könyvtárral.
@@ -230,8 +226,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan változtassuk meg a szegélyt – ITF-14 vonalkód szegélytípus generálás](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

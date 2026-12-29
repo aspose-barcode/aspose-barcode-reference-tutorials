@@ -9,10 +9,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-barcode-exception-han
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание 1d штрихкода – Обработка исключений с Aspose.BarCode для .NET
 
 Штрихкоды — это тихие рабочие лошадки розничной торговли, логистики и многих других отраслей. Когда вы **создаёте 1d штрихкод** изображения из .NET‑приложения, процесс должен быть надёжным, особенно когда пользователи передают неожиданные данные. Этот учебник покажет вам шаг за шагом, как использовать Aspose.BarCode для .NET для создания изображений 1d штрихкода с плавной обработкой ошибок — чтобы ваше приложение оставалось надёжным в проектах Visual Studio.
@@ -135,10 +131,3 @@ Aspose.BarCode для .NET — мощная библиотека, позволя
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.BarCode 24.11 для .NET  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

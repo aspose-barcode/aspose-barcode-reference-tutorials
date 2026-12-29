@@ -36,10 +36,6 @@ url: /hu/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan testreszabjuk a vonalkódot – Code 16K kódolás .NET
 
 ## Bevezetés
@@ -112,14 +108,8 @@ A: Használja az Aspose.BarCode `Validate` metódusát vagy bármely harmadik f�
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [barcode generator tutorial c# – Testreszabja a Code 16K vonalkód arányait az Aspose.BarCode for .NET használatával](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Hogyan hozzon létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Átfogó útmutatók és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

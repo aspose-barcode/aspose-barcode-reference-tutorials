@@ -62,10 +62,6 @@ title: 如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南
 url: /zh/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南
 
 是否曾经想过在使用 Python .NET 编写代码时，如何为 Aspose.BarCode 设置许可证？你并不孤单——许多开发者在尝试运行他们的第一个条形码生成脚本时就会卡住，因为库在没有有效许可证的情况下拒绝工作。  
@@ -223,8 +219,6 @@ else:
 
 将所有内容整合在一起，下面是一个可以直接运行的完整脚本。它会（如果需要）安装包，应用许可证，进行验证，最后生成一个简单的 QR 码图像。
 
-
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -232,8 +226,3 @@ else:
 - [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
 - [在 Java 中生成条码 - 使用 Aspose.BarCode 设置代码文本](/barcode/english/java/text-and-styling/setting-code-text/)
 - [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 维度](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /de/net/codablock-f-encoding/codablock-f-row-column-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren von Codablock F‑Zeilen und -Spalten in Aspose.BarCode für .NET
 
 In diesem Schritt‑für‑Schritt‑Tutorial erstellen Sie **create barcode image c#** durch Konfiguration von Codablock F‑Zeilen und -Spalten mit Aspose.BarCode für .NET. Codablock F ist ein hochdichter 2D‑Barcode, der häufig für **generate shipping label barcode**‑Anwendungen wie Paketsendungsverfolgung, Lagerinventur und Frachtunterlagen verwendet wird. Wir gehen jedes Beispiel durch, erklären, warum jede Einstellung wichtig ist, und zeigen Ihnen, wie Sie die Barcode‑Größe an Ihre Etikettenspezifikationen anpassen.
@@ -193,15 +189,8 @@ A: Die offizielle Dokumentation bietet zusätzliche Beispiele und erweiterte Sze
 **Getestet mit:** Aspose.BarCode 24.11 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Barcode anpasst – Codablock F‑Seitenverhältnis mit Aspose.BarCode für .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Umfassende Tutorials und Beispiele von Aspose.BarCode für .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

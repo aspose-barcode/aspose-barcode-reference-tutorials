@@ -83,10 +83,6 @@ url: /ar/net/gs1-barcode-encoding/gs1-code-128-example/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود code 128 مع GS1 باستخدام Aspose.BarCode
 
 في هذا الدرس ستتعلم كيفية **إنشاء باركود code 128** المتوافق مع معيار GS1 باستخدام مكتبة Aspose.BarCode لـ .NET. سواء كنت تحتاج إلى باركود للمخزون أو الشحن أو نقاط البيع، فإن هذا الدليل يشرح لك كل خطوة — من إعداد بيئة التطوير إلى حفظ الصورة النهائية — حتى تتمكن من بدء توليد باركود موثوق خلال دقائق.
@@ -199,11 +195,3 @@ gen.Save($"{path}GS1Code128Example.png", BarCodeImageFormat.Png);
 
 - [كيفية إنشاء باركود ITF-14 .NET – دروس شاملة Aspose.BarCode Tutorials](/barcode/net/)
 - [إنشاء باركودات Databar أحادية البعد 2D باستخدام Aspose.BarCode .NET API](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

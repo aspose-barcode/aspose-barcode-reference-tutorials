@@ -36,10 +36,6 @@ title: 'Vonalkód-generátor C# útmutató: MicroPdf417 létrehozása'
 url: /hu/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# vonalkód generátor útmutató: MicroPdf417 létrehozása
 
 Ha **barcode generator C#**-ra van szükséged .NET projektedhez, ez az útmutató lépésről lépésre bemutatja, hogyan hozhatsz létre egy MicroPdf417 vonalkódot a semmiből. Megtanulod, hogyan **generálj vonalkódot**, módosítsd a méreteket, állítsd be az oszlopokat, és **testre szabhatod a vonalkód méretét** könnyedén.
@@ -206,8 +202,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan generáljunk vonalkód képet C#‑ban – MicroPdf417 útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

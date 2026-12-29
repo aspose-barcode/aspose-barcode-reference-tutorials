@@ -14,10 +14,6 @@ url: /vi/java/symbology-and-format/generating-saving-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java tạo hình ảnh mã vạch
 
 ## Giới thiệu
@@ -149,10 +145,3 @@ Chúc mừng! Bạn đã học thành công **cách tạo mã vạch java** và 
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm thử với:** Aspose.BarCode for Java 24.10  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

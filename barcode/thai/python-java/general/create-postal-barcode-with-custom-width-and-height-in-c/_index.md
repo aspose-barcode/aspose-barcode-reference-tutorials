@@ -31,10 +31,6 @@ title: สร้างบาร์โค้ดไปรษณีย์ด้ว�
 url: /th/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดไปรษณีย์ด้วยความกว้างและความสูงที่กำหนดเองใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ดไปรษณีย์** ในรูปภาพด้วย C# คู่มือนี้จะแสดงวิธีการสร้างบาร์โค้ด Planet และ RM4SCC ด้วยขนาดที่แม่นยำ หลังจากสองประโยคแรกคุณจะรู้จักการเรียก API ที่แน่นอนเพื่อ **ตั้งค่าความกว้าง** และ **เปลี่ยนความสูงของบาร์โค้ด** เพื่อให้คุณสร้างบาร์โค้ดที่สแกนได้ตรงตามข้อกำหนดของบริการไปรษณีย์
@@ -198,8 +194,3 @@ Both postal barcodes have been saved.
 - [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างเต็มของตัวสร้าง](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งค่าความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية حفظ الباركود وتحديد الأبعاد باستخ
 url: /ar/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود وتحديد الأبعاد باستخدام مولد Planet
 
 **كيفية حفظ الباركود** هي مهمة شائعة كلما قمت بإنشاء الباركود برمجياً. في هذا الدرس ستتعلم **كيفية تحديد الأبعاد** و**إنشاء صور باركود Planet** باستخدام Aspose.BarCode Python API، ثم تخزينها كملفات PNG على القرص.
@@ -232,8 +228,3 @@ except Exception as e:
 - [كيفية حفظ PNG من مثال مولد باركود في بايثون](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [كيفية إنشاء PNG لباركود Planet باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [كيفية إنشاء باركود مع نص باستخدام تنسيق Planet في بايثون](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

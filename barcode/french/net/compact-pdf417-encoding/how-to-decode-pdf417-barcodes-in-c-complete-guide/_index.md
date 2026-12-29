@@ -62,8 +62,8 @@ schemas:
       - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
       - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -73,10 +73,6 @@ tags:
 title: Comment décoder les codes-barres PDF417 en C# – guide complet
 url: /fr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment décoder les codes-barres PDF417 en C# – guide complet
 
@@ -256,8 +252,3 @@ Lorsque vous n’avez besoin de détecter qu’un seul type de code-barres, remp
 La méthode `ReadBarCodes()` renvoie un `BarCodeResultCollection`. Même si l’image ne contient qu’un seul symbole PDF417, la collection fonctionne toujours, ce qui signifie que vous pouvez toujours écrire du code qui **lit plusieurs codes-barres** sans conditions supplémentaires. Pour les images combinant différentes symbologies (par ex., PDF417 + QR), la même boucle affichera chaque symbole, et vous pourrez filtrer par `result.CodeTypeName`.
 
 ### Exemple de filtre pour
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

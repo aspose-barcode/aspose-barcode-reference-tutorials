@@ -44,10 +44,6 @@ title: ถอดรหัสบาร์โค้ดจากภาพด้ว�
 url: /th/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ถอดรหัสบาร์โค้ดจากภาพด้วยตัวอย่าง C# barcode reader
 
 หากคุณต้องการ **ถอดรหัสบาร์โค้ดจากภาพ** คู่มือนี้จะแสดงวิธีทำใน C# อย่างละเอียด ด้วย **ตัวอย่าง C# barcode reader** แบบกะทัดรัด คุณจะสามารถอ่านข้อมูล Macro PDF417 ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -221,8 +217,3 @@ namespace BarcodeDemo
 - [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [How to Create PDF417 Barcode with Aspose – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

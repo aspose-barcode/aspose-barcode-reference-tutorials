@@ -30,10 +30,6 @@ title: Generate barcode with text – Full PDF417 Macro Guide
 url: /net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode with text – Full PDF417 Macro Guide
 
 Ever wondered **how to generate PDF417** barcodes that also embed custom text? In this tutorial you’ll see exactly how to **generate barcode with text** using Aspose.BarCode for .NET, and we’ll walk through every setting you need for a Macro PDF417 symbol. No fluff, just a complete, runnable example you can drop into your project today.
@@ -227,17 +223,10 @@ We’ve walked through a complete, end‑to‑end solution that lets you **gener
 
 Give it a try, tweak the parameters, and let the barcode work for your business case. If you hit a snag, the Aspose documentation and community forums are excellent follow‑up resources. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
 - [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Learn to generate PDF417 barcode in C# with Aspose.BarCode for .NET – a
 url: /net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Learn to generate PDF417 barcode in C# with Aspose.BarCode for .NET – a complete guide
 
 If you need to **generate PDF417 barcode** for a mobile ticket, ID card, or inventory label, this tutorial shows you exactly how to do it. You’ll see how to generate a barcode image, reduce its size, and set the exact barcode dimensions with just a few lines of C# code.
@@ -223,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

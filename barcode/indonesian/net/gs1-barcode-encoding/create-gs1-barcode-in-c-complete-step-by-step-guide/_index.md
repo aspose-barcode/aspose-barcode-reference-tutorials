@@ -53,10 +53,6 @@ title: Buat Kode Bar GS1 di C# – Panduan Lengkap Langkah-demi-Langkah
 url: /id/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Barcode GS1 di C# – Panduan Lengkap Langkah-demi-Langkah
 
 Pernah bertanya-tanya bagaimana cara **create GS1 barcode** menggunakan C# tanpa membuat frustasi? Anda tidak sendirian. Baik Anda membangun sistem pemindaian gudang atau perlu menyematkan data produk dalam aplikasi seluler, menguasai pembuatan barcode GS1 adalah keterampilan penting bagi setiap pengembang .NET.
@@ -242,8 +238,3 @@ Sekarang Anda dapat membuat gambar **create GS1 barcode**, pertimbangkan untuk m
 - [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

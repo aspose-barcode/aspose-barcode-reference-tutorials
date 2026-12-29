@@ -39,10 +39,6 @@ url: /sv/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Codabar-streckkod med kontrollsumma (Aspose.BarCode .NET)
 
 Codabar är en allmänt använd linjär streckkodssymbolik som används inom logistik, bibliotek och sjukvård. **Att generera en Codabar-streckkod med kontrollsumma** förbättrar dataintegriteten avsevärt genom att fånga transkriptionsfel innan de orsakar problem. I den här handledningen kommer du att lära dig hur du lägger till en kontrollsumma när du *genererar Codabar-streckkod* med Aspose.BarCode för .NET, och du kommer att se både Mod10- och Mod16‑kontrollsumma‑lägen i aktion.
@@ -143,8 +139,6 @@ Om du stöter på några problem är Aspose.BarCode‑communityn redo att hjälp
 **Testad med:** Aspose.BarCode 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -179,9 +173,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Generera Codabar-streckkod med start-/stopp‑tecken i Aspose.BarCode för .NET](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Omfattande handledningar och exempel på Aspose.BarCode för .NET](/barcode/net/)
 - [Generera DataMatrix-streckkod – Pro‑guide med Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

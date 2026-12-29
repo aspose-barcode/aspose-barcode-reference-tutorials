@@ -62,10 +62,6 @@ title: Hogyan lehet vonalkód képet létrehozni és a képarányát C#-ban beá
 url: /hu/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkód képet, és állíthatjuk be az arányát C#-ban
 
 Ha **programozottan kell vonalkód képet** létrehozni, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatjuk, **hogyan állítható be az arány** egy DataBar stacked omni‑directional vonalkód esetén, ami gyakran előforduló követelmény a kiskereskedelmi és logisztikai alkalmazásokban.
@@ -207,8 +203,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

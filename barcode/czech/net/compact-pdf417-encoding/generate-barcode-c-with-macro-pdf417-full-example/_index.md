@@ -46,10 +46,6 @@ title: Generovat čárový kód C# s Macro PDF417 – kompletní příklad
 url: /cs/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu C# s Macro PDF417 – kompletní příklad
 
 Pokud potřebujete **generovat čárový kód C#** ve formátu Macro PDF417, tento návod vám ukáže připravené řešení připravené k okamžitému spuštění. Uvidíte, jak **generovat pdf417**, vložit vlastní text a **vytvořit soubor s obrázkem čárového kódu** v jednom samostatném programu.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Vytvořit obrázek čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Jak generovat a upravit výšku čárového kódu pro One-Dimensional Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

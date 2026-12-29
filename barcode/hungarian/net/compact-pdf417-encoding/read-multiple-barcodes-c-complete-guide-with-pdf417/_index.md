@@ -61,10 +61,6 @@ title: Hogyan dekódoljuk a PDF417-et és olvassunk több vonalkódot C#-ban
 url: /hu/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 dekódolása és több vonalkód olvasása C#-ban
 
 ## Gyors válaszok
@@ -265,10 +261,3 @@ A: Egyetlen licencfájl használható több szerveren, amennyiben a párhuzamos 
 **Utoljára frissítve:** 2026-10-04  
 **Tesztelve:** Aspose.BarCode 23.9 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

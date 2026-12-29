@@ -34,10 +34,6 @@ title: Wie man einen Post‑Barcode in C# mit einem Barcode‑Generator erstellt
 url: /de/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Post‑Barcode in C# mit einem Barcode‑Generator erstellt
 
 Wenn Sie **einen Post‑Barcode** für ein Versandsystem erstellen müssen, zeigt Ihnen diese Anleitung den vollständigen Arbeitsablauf. Sie sehen, wie Sie den Barcode generieren, die Balkenhöhe einstellen und die resultierenden PNG‑Dateien mit einem C#‑Barcode‑Generator speichern.
@@ -203,8 +199,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser An
 - [Wie man Post‑Barcode‑Bilder in C# mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [Wie man Post‑Barcode in C# mit benutzerdefinierter Größe und PNG‑Ausgabe erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Post‑Barcode‑Bilder erstellen – Barcode‑Höhe einfach ändern](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

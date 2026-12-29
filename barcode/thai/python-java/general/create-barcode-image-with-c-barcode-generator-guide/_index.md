@@ -33,10 +33,6 @@ title: สร้างภาพบาร์โค้ดด้วยตัวส�
 url: /th/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดด้วย C# barcode generator – คู่มือ
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีทำด้วย C# barcode generator. คุณจะได้เรียนรู้การสร้างบาร์โค้ดหลายรายการ ปรับอัตราส่วนภาพ และบันทึกแต่ละภาพเป็นไฟล์ PNG.
@@ -216,8 +212,3 @@ foreach (int ratio in ratios)
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C# में बारकोड जेनरेटर उदाहरण 
 url: /hi/python-java/general/how-to-resize-barcode-using-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर उदाहरण का उपयोग करके बारकोड का आकार कैसे बदलें
 
 यदि आपको .NET प्रोजेक्ट में **how to resize barcode** छवियों की आवश्यकता है, तो यह गाइड पूर्ण समाधान दिखाता है। आप एक संक्षिप्त **barcode generator example C#** देखेंगे जो बार की ऊँचाई को 30 px से 60 px तक बदलता है और प्रत्येक संस्करण को PNG फ़ाइल के रूप में सहेजता है।
@@ -240,8 +236,3 @@ foreach (int h in heights)
 - [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Aspose.BarCode के साथ C# में बारकोड का आकार बदलें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
 - [बारकोड जेनरेटर C# के साथ बारकोड इमेजेज़ सहेजें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

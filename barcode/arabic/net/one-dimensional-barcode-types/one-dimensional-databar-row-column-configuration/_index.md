@@ -9,10 +9,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شريط بيانات باركود .NET – تكوين الصفوف والأعمدة
 
 في بيئات التجزئة واللوجستيات سريعة الحركة اليوم، غالبًا ما تحتاج إلى **generate Databar barcode .NET** صور تتناسب مع قيود تخطيط محددة، مثل عدد محدد من الصفوف أو الأعمدة. سواءً كنت تبني نظام إدارة مخزون يولد باركود أو تطبيق نقطة بيع، فإن Aspose.BarCode for .NET يزودك بـ **barcode generator C# example** بسيط لتلبية تلك الاحتياجات.
@@ -157,10 +153,3 @@ Aspose.BarCode for .NET هي مكتبة قوية تتيح لمطوري .NET إن
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.BarCode 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#에서 바코드 세트를 사용자 지정 크기로 생성하고 이�
 url: /ko/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 세트 맞춤 크기 생성 및 이미지 저장 방법
 
 .NET 애플리케이션에서 **바코드 생성 방법**이 필요하다면, 이 튜토리얼이 완전한 솔루션을 제공합니다. 몇 줄의 C# 코드만으로 **맞춤 바코드 크기**를 조정하고 **바코드 이미지 저장** 파일을 만드는 방법을 확인할 수 있습니다.
@@ -192,7 +188,6 @@ Saved DatabarAspectRatio15.jpg
 
 네 개의 이미지 파일이 프로그램 디렉터리에 생성됩니다.
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -200,8 +195,3 @@ Saved DatabarAspectRatio15.jpg
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

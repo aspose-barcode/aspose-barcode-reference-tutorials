@@ -34,10 +34,6 @@ title: C# में बारकोड जेनरेटर का उपयो
 url: /hi/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड जेनरेटर के साथ पोस्टल बारकोड कैसे बनाएं
 
 यदि आपको एक मेलिंग सिस्टम के लिए **पोस्टल बारकोड** बनाना है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप देखेंगे कि बारकोड कैसे जेनरेट करें, बार की ऊँचाई सेट करें, और C# बारकोड जेनरेटर का उपयोग करके परिणामी PNG फ़ाइलें कैसे सहेजें।
@@ -205,8 +201,3 @@ class Program
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

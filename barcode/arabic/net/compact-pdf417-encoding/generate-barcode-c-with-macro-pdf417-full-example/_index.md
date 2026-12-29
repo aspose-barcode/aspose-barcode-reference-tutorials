@@ -46,10 +46,6 @@ title: إنشاء باركود C# باستخدام Macro PDF417 – مثال ك�
 url: /ar/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود C# باستخدام Macro PDF417 – مثال كامل
 
 إذا كنت بحاجة إلى **generate barcode C#** لتنسيق Macro PDF417، يوضح لك هذا الدليل حلاً جاهزًا للتنفيذ. سترى كيف **how to generate pdf417**، وتضمين نص مخصص، و**generate barcode image file** في برنامج واحد مستقل.
@@ -242,8 +238,3 @@ Barcode saved to C:\Barcodes\ExtPDF417Meta.png
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [إنشاء صورة باركود – Code 93 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [كيفية إنشاء وضبط ارتفاع باركود Databar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

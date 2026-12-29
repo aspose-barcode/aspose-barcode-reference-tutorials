@@ -78,10 +78,6 @@ title: Skapa planetstreckkodsbild – Steg‑för‑steg‑guide
 url: /sv/python-java/general/create-planet-barcode-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # skapa planet streckkod bild – Komplett C#-handledning
 
 Har du någonsin undrat **hur man genererar planet streckkod** för ett postningssystem eller en logistikapp? Du är inte den första som kliar sig i huvudet över det. I den här handledningen går vi igenom allt du behöver för att **skapa planet streckkod bild** filer, från grunderna i `BarcodeGenerator`-klassen till att justera X‑dimensionen och byta fyllda staplar mot tomma.
@@ -306,8 +302,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa DotCode streckkod bild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Skapa streckkod bild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Skapa streckkod bild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ru/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание Unicode штрихкодов в Java
 
 ## Введение
@@ -162,10 +158,3 @@ private static String getUnicodeFromCodeText(String cs) throws UnsupportedEncodi
 **Последнее обновление:** 2025-12-21  
 **Тестировано с:** Aspose.BarCode for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

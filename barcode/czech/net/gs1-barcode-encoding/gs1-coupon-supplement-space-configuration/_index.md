@@ -83,10 +83,6 @@ url: /cs/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace doplňkového prostoru GS1 kupónu
 
 V tomto tutoriálu **vytvoříte vlastní prostor čárového kódu** pro doplňkový prostor GS1 kupónu pomocí Aspose.BarCode pro .NET. Úprava doplňkového prostoru je nezbytná, když potřebujete **zvýšit čitelnost čárového kódu** na skenerů s nízkým rozlišením nebo splnit požadavky na okraje stanovené prodejci. Na konci tohoto průvodce pochopíte, proč je doplňkový prostor důležitý, jak jej nastavit programově a jak generovat obrázky s různými hodnotami pixelů.
@@ -196,10 +192,3 @@ Po provedení výše uvedených kroků nyní víte, jak **vytvořit vlastní pro
 
 - [Vytvořte čárový kód Aspose.BarCode Databar pomocí .NET API – konfigurace řádků a sloupců](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

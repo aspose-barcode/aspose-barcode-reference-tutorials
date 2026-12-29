@@ -62,10 +62,6 @@ url: /th/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนขอบ – การสร้างประเภทขอบของบาร์โค้ด ITF-14
 
 ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีเปลี่ยนขอบ** สำหรับบาร์โค้ด ITF‑14 ด้วย Aspose.BarCode for .NET ไม่ว่าคุณจะกำลังสร้างระบบบรรจุภัณฑ์‑ฉลากหรือจำเป็นต้องปฏิบัติตามมาตรฐานการพิมพ์เฉพาะ การควบคุมประเภทขอบเป็นสิ่งสำคัญ เราจะพาคุณผ่านตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งแสดง **การสร้างบาร์โค้ดด้วย C#** เพื่อให้คุณสามารถสร้างบาร์โค้ด ITF‑14 ได้ตามที่ต้องการ
@@ -203,11 +199,3 @@ gen.Save($"{path}ITF14BorderFrameOut.png", BarCodeImageFormat.Png);
 - [ปรับแต่งขอบบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [วิธีตั้งค่าขอบสำหรับการปรับแต่งบาร์โค้ด ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Cách đọc PDF417 trong C# – Ví dụ đầy đủ về trình đọc
 url: /vi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc PDF417 trong C# – Ví dụ Đầy Đủ về Trình Đọc Mã Vạch
 
 Bạn đã bao giờ tự hỏi **cách đọc PDF417** trong một dự án .NET mà không phải lục lọi tài liệu vô tận? Bạn không phải là người duy nhất. Dù bạn đang quét giấy phép lái xe, thẻ lên máy bay, hay nhãn kho tùy chỉnh, việc trích xuất dữ liệu một cách đáng tin cậy là một nhu cầu thực tế.  
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Đọc Mã Vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [Cách Tạo Mã Vạch – Compact PDF417 với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cách tạo vùng yên tĩnh cho mã Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: C# ile gezegen barkodu PNG'si nasıl oluşturulur – adım adım rehber
 url: /tr/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile planet barkod PNG'si oluşturma – adım adım rehber
 
 C#'ta **planet barkod PNG** dosyaları oluşturmanız gerekiyorsa, bu rehber tam adımları gösterir. Posta hizmeti entegrasyonu ya da lojistik gösterge paneli oluşturuyor olun, Aspose.BarCode kütüphanesini kullanarak **planet barkod** görüntülerini dolu ve boş çubuklarla nasıl üreteceğinizi öğreneceksiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Oluşturulur](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [C#'ta Planet Barkod Oluşturma – Tam Adım Adım Rehber](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [Aspose.BarCode for .NET ile PNG Barkod Oluşturma: Tek Boyutlu Dolu Çubuklar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

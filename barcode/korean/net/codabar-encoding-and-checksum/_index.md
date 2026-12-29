@@ -60,10 +60,6 @@ url: /ko/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar 바코드 이미지 생성 – 시작/정지 및 체크섬
 
 .NET 개발자로서 도서관, 혈액 은행 또는 물류 분야에서 신뢰성 있게 스캔되는 **codabar barcode image** 파일을 **생성**해야 한다면, 올바른 곳에 오셨습니다. 이 튜토리얼에서는 시작/정지 기호가 왜 필수인지, Aspose.BarCode for .NET이 체크섬 처리를 어떻게 간편하게 해주는지, 그리고 산업 표준을 준수하도록 바코드를 설정하는 최선의 방법을 설명합니다.
@@ -155,10 +151,3 @@ A: 라이브러리는 .NET Framework 4.6+, .NET Core 3.1+, .NET 5/6/7을
 - [Aspose.BarCode for .NET에서 시작/정지 문자가 포함된 Codabar 바코드 생성](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET을 사용해 Codabar 바코드에 체크섬 추가하는 방법](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET에 대한 포괄적인 튜토리얼 및 예제](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

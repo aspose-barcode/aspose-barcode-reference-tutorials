@@ -39,10 +39,6 @@ url: /ja/java/symbology-and-format/specifying-symbology-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードのシンボロジーをJavaで指定する
 
 ## はじめに
@@ -158,15 +154,8 @@ A: コミュニティと Aspose エキスパートから支援を受けるには
 **テスト環境:** Aspose.BarCode Java 24.12 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/java/barcode-basics/creating-image-exact-barcode/)
 - [Javaでバーコードを生成 - Aspose.BarCodeでコードテキストを設定](/barcode/java/text-and-styling/setting-code-text/)
 - [Javaでバーコードを生成 – Aspose.BarCodeで画像解像度を設定](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

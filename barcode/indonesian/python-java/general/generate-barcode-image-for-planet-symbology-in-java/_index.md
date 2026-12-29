@@ -32,10 +32,6 @@ title: Buat gambar kode batang untuk simbol planet di Java
 url: /id/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan gambar barcode untuk simbol Planet dalam Java
 
 Jika Anda perlu **menghasilkan gambar barcode** untuk simbol Planet, panduan ini akan memandu Anda melalui proses lengkap. Baik Anda sedang membangun sistem otomatisasi pos atau solusi pelacakan khusus, Anda akan belajar cara **membuat barcode planet** dengan **dimensi barcode khusus** dan bar outline (kosong).
@@ -195,8 +191,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara membuat barcode planet dengan bar terisi dan kosong](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [Buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

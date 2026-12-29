@@ -37,10 +37,6 @@ title: 'Samouczek generatora kodów kreskowych: wyłapywanie nieprawidłowych ko
 url: /pl/python-java/general/barcode-generator-tutorial-catch-invalid-codes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek generatora kodów kreskowych – obsługa nieprawidłowych kodów w C#
 
 Jeśli szukasz **samouczka generatora kodów kreskowych**, który nie tylko tworzy obraz kodu kreskowego, ale także chroni Twoją aplikację przed nieprawidłowymi danymi, jesteś we właściwym miejscu. Ten przewodnik przeprowadzi Cię przez cały proces: instalację biblioteki, konfigurację walidacji, generowanie obrazu oraz obsługę wyjątku, gdy tekst kodu jest nieprawidłowy.
@@ -249,8 +245,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować obraz kodu kreskowego z dostosowaniem dodatkowej przestrzeni przy użyciu Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

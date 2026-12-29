@@ -34,10 +34,6 @@ title: Skapa tom planetstreckkod, generera poststreckkod i C#
 url: /sv/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tom planet‑streckkod, generera poststreckkod i C#
 
 Om du behöver **create empty planet barcode** för ett postningssystem, visar den här guiden exakt hur du gör det med Aspose.BarCode för .NET. Du kommer också att lära dig **how to generate postal barcode** bilder såsom Planet och RM4SCC, anpassa stapelbredd och kontrollera alternativet för fyllda‑staplar.
@@ -137,8 +133,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar planet‑streckkod PNG med C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
 - [Generera poststreckkod i C# – komplett guide med Planet‑streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
 - [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

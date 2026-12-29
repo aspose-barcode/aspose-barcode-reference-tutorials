@@ -34,10 +34,6 @@ title: C# BarcodeGenerator के साथ बारकोड कॉलम औ�
 url: /hi/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# BarcodeGenerator के साथ बारकोड कॉलम और रो सेट कैसे करें
 
 यदि आपको C# एप्लिकेशन में बारकोड कॉलम सेट करने की आवश्यकता है, तो यह ट्यूटोरियल आवश्यक चरणों को दिखाता है। आप देखेंगे कि DataBar Expanded Stacked बारकोड के लिए कॉलम और रो दोनों को कैसे कॉन्फ़िगर करें, फिर परिणाम को PNG इमेज के रूप में सहेजें।
@@ -185,8 +181,3 @@ class Program
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

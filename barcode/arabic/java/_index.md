@@ -45,10 +45,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة الباركود في Java – دليل كامل
 
 ## إجابات سريعة
@@ -198,10 +194,3 @@ Aspose.BarCode for Java يدعم **أكثر من 60 ترميز باركود** و
 - [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [حجم باركود مخصص Java - ضبط أبعاد دقيقة مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [كيفية توليد باركود Java: حفظ إلى تدفقات مع Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

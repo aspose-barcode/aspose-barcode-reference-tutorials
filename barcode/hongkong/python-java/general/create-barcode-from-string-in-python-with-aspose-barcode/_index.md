@@ -48,10 +48,6 @@ title: 使用 Aspose.BarCode 在 Python 中從字串建立條碼
 url: /zh-hant/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.BarCode 在 Python 中從字串建立條碼
 
 如果您需要在 Python 中 **從字串建立條碼**，本指南將示範使用 Aspose.BarCode 的完整步驟。您將學會如何 **產生 Code 128 條碼**、調整外觀，並 **將條碼 PNG 儲存** 到磁碟。此解決方案可在任何支援 Python 3.9+ 的平台上執行，且只需少量程式碼。
@@ -218,8 +214,3 @@ Barcode saved to output/barcode.png
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

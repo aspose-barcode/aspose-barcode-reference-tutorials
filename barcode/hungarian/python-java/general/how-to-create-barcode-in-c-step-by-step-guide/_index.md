@@ -38,10 +38,6 @@ title: Hogyan készítsünk vonalkódot C#‑ban – lépésről lépésre útmu
 url: /hu/python-java/general/how-to-create-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre vonalkódot C#‑ban – lépésről‑lépésre útmutató
 
 Ha **hogyan hozzunk létre vonalkódot** egy .NET alkalmazásban, ez az útmutató egy tömör, termelés‑kész megoldást mutat be. Megtanulod, hogyan **generálj vonalkódot C#‑ban**, hogyan állíts be **egyedi vonalkód magasságot**, és hogyan **változtasd meg a vonalkód magasságát** dinamikusan anélkül, hogy elhagynád az IDE‑t.
@@ -180,8 +176,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre vonalkód képet C#‑ban állítható magassággal](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
 - [Hogyan változtassuk meg a vonalkód magasságát C#‑ban – Teljes útmutató](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban egy vonalkód generátorral](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

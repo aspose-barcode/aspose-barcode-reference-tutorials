@@ -48,10 +48,6 @@ title: Aspose.Barcode PythonでCode128バーコードを生成する – 完全�
 url: /ja/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python 用 Aspose.Barcode で Code128 バーコードを生成する – 完全ガイド
 
 Python プロジェクトで **Code128 バーコード** を生成したいけれど、非 ASCII 文字を埋め込む方法が分からない…という経験はありませんか？同じ悩みを抱える開発者は多いです。数値データと Unicode テキスト（特にロシア語や中国語）を 1 つのバーコードに混在させようとすると壁にぶつかります。朗報です！Aspose.Barcode for Python を使えば簡単に実現でき、*barcode with ECI* を正しく使用すれば、世界中のスキャナーで読み取り可能な状態を保てます。
@@ -314,8 +310,3 @@ A: 信頼性は低いです。ECI が無いとデフォルトは ISO‑8859‑1 
 - [Java で Aspose.BarCode を使用して code128 バーコード画像を作成する](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: サイズ単位で CODE_128 バーコードを作成する](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Aspose.BarCode で Code 39 バーコードを生成する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

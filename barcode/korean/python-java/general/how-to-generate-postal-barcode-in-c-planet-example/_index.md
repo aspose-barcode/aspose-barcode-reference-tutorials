@@ -50,10 +50,6 @@ title: C#에서 우편 바코드 생성 방법 – planet 예제
 url: /ko/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 우편 바코드 생성하기 – 플래닛 예제
 
 C#에서 우편 바코드를 생성해야 한다면, 이 가이드는 완전한 솔루션을 단계별로 안내합니다. 숫자 문자열을 인코딩하고 바코드 너비를 설정하며, 채워진 바와 비어있는 바 이미지 모두를 저장하는 실용적인 플래닛 바코드 예제를 확인할 수 있습니다.
@@ -235,8 +231,3 @@ namespace PostalBarcodeDemo
 - [채워진 바와 비어있는 바로 플래닛 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [C#에서 플래닛 바코드의 너비 설정 및 생성 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
 - [C#에서 우편 바코드 생성 – 전체 생성기 예제](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

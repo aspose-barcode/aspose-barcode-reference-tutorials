@@ -33,10 +33,6 @@ title: Postai vonalkód kép létrehozása C#‑ban – lépésről lépésre ú
 url: /hu/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postai vonalkód kép létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban **postai vonalkód képet** kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan. Kitérünk arra, **hogyan generáljunk postai vonalkódot**, **hogyan állítsuk be a vonalkód méreteit**, és arra, **hogyan generáljunk Planet vonalkódot** a gyakori postai szabványokhoz.
@@ -199,8 +195,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot – Egy-dimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód az Aspose‑val](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

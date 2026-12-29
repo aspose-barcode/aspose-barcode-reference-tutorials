@@ -49,10 +49,6 @@ title: 在 C# 中建立 GS1 條碼 – 完整逐步指南
 url: /zh-hant/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 建立 GS1 條碼 – 完整步驟指南
 
 有沒有想過如何在 C# 中 **建立 GS1 條碼** 而不至於抓狂？你並非唯一有此疑問的人。無論你是在建構倉庫掃描系統，或是需要在手機應用程式中嵌入產品資料，精通 GS1 條碼的產生都是每位 .NET 開發人員的實用技能。
@@ -245,7 +241,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 ---
 
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中的其他實作方式。
@@ -253,8 +248,3 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

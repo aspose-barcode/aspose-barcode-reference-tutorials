@@ -30,10 +30,6 @@ title: إنشاء صورة باركود C# مع مثال مولد الباركو
 url: /ar/python-java/general/create-barcode-image-c-with-barcode-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود C# باستخدام مثال مولد الباركود
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود C#** لتوسيم المنتجات، تتبع المخزون، أو المسح الضوئي عبر الهاتف المحمول، يوضح هذا الدليل حلاً كاملاً. سترى **مثال مولد باركود C#** يضبط عرض الوحدة، ارتفاع الشريط، ويحفظ ملفات PNG في بضع أسطر من الشيفرة.
@@ -193,8 +189,3 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 - [مثال مولد باركود في C# – تعيين الأعمدة والصفوف وتصدير الصورة](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [مثال مولد باركود – بناء صورة DataBar في C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

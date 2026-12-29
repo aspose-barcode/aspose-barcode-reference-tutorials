@@ -49,10 +49,6 @@ title: PythonでバーコードPNGを作成する方法 – ステップバイ�
 url: /ja/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでバーコードPNGを作成する方法 – ステップバイステップガイド
 
 任意の文字列から **バーコードPNG** ファイルを作成したい場合、このチュートリアルはすぐに実行できるソリューションを提供します。Code 128 バーコードの生成方法、テキストをバーコード画像に変換する手順、そして PNG ファイルとして保存する方法を、数行の Python コードで確認できます。
@@ -259,8 +255,3 @@ Python で **バーコードPNG** を作成する手順（**barcode generator py
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

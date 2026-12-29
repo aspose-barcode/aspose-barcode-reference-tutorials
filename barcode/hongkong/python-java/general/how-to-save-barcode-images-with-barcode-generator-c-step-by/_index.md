@@ -59,10 +59,6 @@ title: 如何使用 C# 條碼產生器儲存條碼圖像 – 一步一步教學
 url: /zh-hant/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Barcode Generator C# 保存條碼圖像 – 步驟指南
 
 如果您需要從 .NET 應用程式 **如何保存條碼** 檔案，本指南會提供您可以直接複製貼上的完整程式碼。無論您是建立郵件系統、零售結帳或物流儀表板，都能看到如何產生 Planetary 與 RM4SCC 郵政條碼，並將它們儲存為磁碟上的 PNG 檔案。
@@ -263,8 +259,3 @@ All barcode images have been saved successfully.
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

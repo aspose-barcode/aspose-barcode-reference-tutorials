@@ -32,10 +32,6 @@ title: إنشاء صورة باركود بريدي في C# – دليل خطوة
 url: /ar/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود بريدي** في C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سنغطي **كيفية توليد باركود بريدي**، **كيفية ضبط أبعاد الباركود**، وكيفية **توليد باركود Planet** للمعايير البريدية الشائعة.
@@ -198,8 +194,3 @@ Barcodes/
 - [كيفية توليد الباركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
 - [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية توليد باركود Java – باركود أستراليا بوست باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

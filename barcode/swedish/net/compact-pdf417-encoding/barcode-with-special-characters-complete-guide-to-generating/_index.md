@@ -62,10 +62,6 @@ title: Streckkod med specialtecken – Komplett guide för att generera PDF417 m
 url: /sv/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streckkod med specialtecken – Komplett guide för att generera PDF417 med Aspose
 
 Har du någonsin undrat hur man skapar en **streckkod med specialtecken** som innehåller accenter, symboler eller till och med upphovsrättstecken? Du är inte ensam. Många utvecklare stöter på problem när deras data innehåller tecken som “Å”, “é” eller “©”, och standardexempel visar sällan hur man hanterar dem. I den här handledningen går vi igenom ett konkret exempel som inte bara löser det problemet utan också demonstrerar **hur man genererar PDF417** streckkoder med Aspose.BarCode‑biblioteket.
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Känna igen PDF417‑streckkod med kinesiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Känna igen PDF417‑streckkod med turkiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

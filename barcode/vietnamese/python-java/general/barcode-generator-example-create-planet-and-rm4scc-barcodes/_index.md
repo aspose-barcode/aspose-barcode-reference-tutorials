@@ -49,10 +49,6 @@ title: Ví dụ tạo mã vạch – tạo mã vạch Planet và RM4SCC với ch
 url: /vi/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ tạo mã vạch – tạo mã Planet và RM4SCC với chiều cao tùy chỉnh
 
 Nếu bạn đang tìm kiếm một **ví dụ tạo mã vạch**, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy **cách tạo hình ảnh mã Planet**, học **cách đặt chiều cao mã vạch**, và hiểu những khác biệt nhỏ giữa việc tính kích thước tự động và thủ công.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

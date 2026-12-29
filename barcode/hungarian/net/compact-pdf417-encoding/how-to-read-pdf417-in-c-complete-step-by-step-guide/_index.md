@@ -59,10 +59,6 @@ title: Hogyan olvassuk be a PDF417 vonalkódot C#‑ben – teljes lépésről�
 url: /hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a PDF417 vonalkódot C#‑ban – teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál **hogyan olvassuk a PDF417**‑et egy képről C#‑ban? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor a beolvasott dokumentumból a kiterjesztett Macro‑PDF417 mezőket kell kinyerni. A jó hír? Néhány kódsorral **read PDF417 barcode c#**‑t tudsz végrehajtani, több vonalkódot dekódolni ugyanabban a képen, és minden rejtett tulajdonságot megszerezni, amit a specifikáció kínál.
@@ -348,9 +344,3 @@ A: Igen – a `ReadBarCodes()` meghívása után szűrd a gyűjteményt a `resul
 - [Hogyan generáljunk Pdf417 vonalkód képet C‑ban az Aspose‑val](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)  
 - [Pdf417 vonalkód létrehozása Aspose Barcode‑dal – lépésről‑lépésre útmutató](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)  
 - [Több vonalkód olvasása C – teljes útmutató PDF417‑vel](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan készítsünk databar PNG képeket C#-ban és az Aspose.BarCode se
 url: /hu/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre databar PNG képeket C#-val és az Aspose.BarCode segítségével
 
 Ha **databar PNG** fájlokat kell létrehoznod egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely halmozott omnidirekcionális DataBar kódokat generál, kulcsfontosságú paramétereket konfigurál, és két PNG fájlt ment különböző képarányokkal.
@@ -144,7 +140,6 @@ Nyisd meg a generált PNG fájlokat bármely képnézőben. Egy tiszta, nagy kon
 
 > **Figyelj:** Ha túl kicsi X‑dimenziót állítasz be (< 1 pixel), a vonalkód elmosódottnak tűnhet a nyomtatás után
 
-
 ## Mit érdemes még tanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -152,8 +147,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

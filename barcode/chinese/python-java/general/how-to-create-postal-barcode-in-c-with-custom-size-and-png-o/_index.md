@@ -44,10 +44,6 @@ title: 如何在 C# 中创建自定义尺寸的邮政条形码并输出 PNG
 url: /zh/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建邮政条形码 – 步骤指南
 
 如果您需要为邮件系统 **创建邮政条形码**，本教程将展示在 C# 中的完整流程。您将看到如何使用条形码生成器 C# 库，调整模块尺寸以实现 **自定义尺寸条形码**，并将结果导出为 **条形码图像 PNG** 文件。
@@ -207,8 +203,3 @@ class Program
 - [如何在 C# 中使用 Aspose.BarCode 创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [如何生成自定义尺寸条形码并在 C# 中保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

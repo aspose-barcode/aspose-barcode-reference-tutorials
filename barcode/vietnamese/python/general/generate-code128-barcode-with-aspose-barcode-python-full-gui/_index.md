@@ -50,10 +50,6 @@ title: Tạo mã vạch Code128 với Aspose.Barcode Python – Hướng dẫn �
 url: /vi/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã vạch Code128 với Aspose.Barcode Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo mã vạch Code128** trong dự án Python nhưng không chắc cách nhúng ký tự không phải ASCII? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng trộn dữ liệu số với văn bản Unicode—đặc biệt là tiếng Nga hoặc tiếng Trung—trong một mã vạch duy nhất. Tin tốt? Aspose.Barcode cho Python giúp việc này trở nên dễ dàng, và với việc sử dụng *barcode with ECI* đúng cách, bạn có thể giữ cho mọi thứ dễ đọc đối với các máy quét trên toàn thế giới.
@@ -316,8 +312,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

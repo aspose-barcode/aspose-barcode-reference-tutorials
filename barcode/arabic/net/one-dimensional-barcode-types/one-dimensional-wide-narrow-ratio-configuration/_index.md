@@ -10,10 +10,6 @@ url: /ar/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين نسبة العرض‑الضيق أحادي البُعد
 
 هل تبحث عن **كيفية إنشاء الباركود** بسهولة في تطبيقات .NET الخاصة بك؟ تجعل Aspose.BarCode for .NET توليد الباركود في مشاريع Visual Studio بسيطًا وقويًا. في هذا البرنامج التعليمي سنستعرض إنشاء باركودات أحادية البُعد بنسبة عرض‑ضيق مخصصة، نشرح لماذا النسبة مهمة، ونظهر لك كيفية تعديلها لبيئات المسح المختلفة.
@@ -145,10 +141,3 @@ Aspose.BarCode for .NET هي مكتبة متعددة الاستخدامات تُ
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

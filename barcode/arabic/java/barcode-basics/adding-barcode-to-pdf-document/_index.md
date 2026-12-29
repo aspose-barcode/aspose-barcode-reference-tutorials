@@ -54,10 +54,6 @@ url: /ar/java/barcode-basics/adding-barcode-to-pdf-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود جافا – إضافة باركود إلى PDF باستخدام Aspose
 
 ## المقدمة
@@ -191,10 +187,3 @@ A: نعم، يمكنك تنزيل نسخة تجريبية مجانية من [rel
 - [إضافة باركود إلى PDF – أساسيات الباركود](/barcode/java/barcode-basics/)
 - [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
 - [إنشاء باركود Java: حفظ إلى تدفقات باستخدام Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

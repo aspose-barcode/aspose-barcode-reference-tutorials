@@ -9,10 +9,6 @@ url: /th/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-ratio-con
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าอัตราส่วนกว้าง‑แคบของบาร์โค้ดมิติเดียว
 
 คุณกำลังมองหา **วิธีสร้างบาร์โค้ด** อย่างง่ายดายในแอปพลิเคชัน .NET ของคุณหรือไม่? Aspose.BarCode for .NET ทำให้การสร้างบาร์โค้ดในโครงการ Visual Studio ง่ายและทรงพลัง ในบทแนะนำนี้เราจะอธิบายการสร้างบาร์โค้ดมิติเดียวด้วยอัตราส่วนกว้าง‑แคบที่กำหนดเอง, อธิบายว่าทำไมอัตราส่วนนี้ถึงสำคัญ, และแสดงวิธีปรับแต่งสำหรับสภาพแวดล้อมการสแกนที่แตกต่างกัน
@@ -146,10 +142,3 @@ Aspose.BarCode for .NET รองรับสัญลักษณ์บาร�
 **อัปเดตล่าสุด:** 2026-03-02  
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

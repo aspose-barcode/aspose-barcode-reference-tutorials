@@ -51,10 +51,6 @@ title: Aspose.Barcode를 사용하여 Python에서 라이브러리 버전을 출
 url: /ko/python/general/how-to-print-library-version-in-python-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.Barcode을 사용하여 라이브러리 버전 출력하는 방법
 
 Aspose.Barcode 패키지에 대해 **print library version python**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 짧은 스크립트를 통해 제품 이름을 출력할 뿐만 아니라 **get major minor version** 번호와 **extract product version** 정보를 한 번에 얻을 수 있습니다.
@@ -230,8 +226,3 @@ python show_version.py
 - [Python용 Aspose.BarCode 라이선스 설정 방법 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

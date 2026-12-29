@@ -71,10 +71,6 @@ url: /th/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-conf
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.BarCode เพื่อสร้างข้อความ DataMatrix ใน .NET
 
 การรวมบาร์โค้ดเข้ากับแอปพลิเคชัน .NET สมัยใหม่ไม่ได้เป็นงานเฉพาะอีกต่อไป—มันเป็นความต้องการหลักสำหรับการจัดการสินค้าคงคลัง, โลจิสติกส์, และโซลูชันการสแกนบนมือถือ ในคู่มือนี้คุณจะ **เรียนรู้วิธีใช้ Aspose.BarCode** เพื่อกำหนดค่า DataMatrix barcode พร้อมข้อความโค้ดที่ขยาย, สร้างภาพ, และตรวจสอบโดยโปรแกรม คุณจะเห็นว่าทำไมวิธีนี้จึงเหมาะสำหรับการสร้างบาร์โค้ดสำหรับสินค้าคงคลังและวิธีที่มันเข้ากับโครงการ .NET Core หรือ .NET 6
@@ -206,10 +202,3 @@ A5: ฟอรั่มอย่างเป็นทางการของ Asp
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอนต่อขั้นตอน](/barcode/net/datamatrix-barcode-configuration/)
 - [สร้างบาร์โค้ด DataMatrix ในโหมด ASCII ด้วย Aspose.BarCode for .NET (C#)](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [สร้างบาร์โค้ด Aztec พร้อมการเข้ารหัสข้อความโดยใช้ Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

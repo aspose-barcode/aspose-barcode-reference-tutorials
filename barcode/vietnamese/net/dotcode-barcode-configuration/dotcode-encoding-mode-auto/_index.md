@@ -56,10 +56,6 @@ url: /vi/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch DotCode .NET (Chế độ Tự động) với Aspose.BarCode
 
 Khi nói đến việc tạo mã vạch trong .NET, Aspose.BarCode cho .NET nổi bật như một công cụ đa năng và mạnh mẽ cho phép bạn **create dotcode barcode .net** nhanh chóng và đáng tin cậy. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu, hướng dẫn này sẽ dẫn bạn qua chế độ mã hoá Auto từng bước, để bạn có thể tạo các ký hiệu DotCode chất lượng cao mà không gặp rắc rối.
@@ -175,15 +171,9 @@ Trong hướng dẫn này bạn đã học cách **create dotcode barcode .net**
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Hướng dẫn liên quan
 
 - [Tùy chỉnh Tỷ lệ Khía cạnh DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Khởi tạo Đọc mã DotCode với Aspose.BarCode cho .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

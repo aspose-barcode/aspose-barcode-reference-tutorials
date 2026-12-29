@@ -56,10 +56,6 @@ title: Πώς να δημιουργήσετε barcode PNG σε C# – βήμα�
 url: /el/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode PNG σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **create barcode PNG** αρχεία από κώδικα C#, αυτό το tutorial σας δείχνει μια πλήρη λύση σε λίγες μόνο γραμμές. Θα δείτε πώς να ορίσετε στήλες, να προσαρμόσετε το μέγεθος του module και να αποθηκεύσετε ένα συμπαγές PDF417 barcode ως εικόνα PNG — όλα με ένα μόνο, εύκολο‑προς‑ανάγνωση παράδειγμα.
@@ -276,8 +272,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [Πώς να δημιουργήσετε PDF417 barcode και να το αποθηκεύσετε ως PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [Πώς να δημιουργήσετε PDF417 barcode και να ορίσετε το μέγεθός του σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [Πώς να δημιουργήσετε PDF417 barcode σε C# με συμπαγή λειτουργία](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

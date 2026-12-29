@@ -30,10 +30,6 @@ title: 建立 RM4SCC 條碼 C# – 步驟教學
 url: /zh-hant/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 RM4SCC 條碼 C# – 步驟指南
 
 如果你需要快速 **create RM4SCC barcode C#**，本指南會提供完整、可執行的範例。你亦會看到一個 **barcode generator example C#**，示範 **how to generate Planet barcode** 在同一個專案中。  
@@ -211,8 +207,3 @@ dotnet run
 - [Barcode generator C# – 建立 Planet 條碼與 RM4SCC 範例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [建立 RM4SCC 條碼 C# 並設定條碼高度](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [在 C# 中建立 Planet 條碼 – 完整步驟指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

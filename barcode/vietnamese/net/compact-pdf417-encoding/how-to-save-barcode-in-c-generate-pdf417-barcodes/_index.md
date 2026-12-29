@@ -55,10 +55,6 @@ title: Cách lưu mã vạch trong C# – Tạo mã vạch PDF417
 url: /vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Mã Vạch trong C# – Tạo Mã PDF417
 
 Bạn đã bao giờ tự hỏi **cách lưu mã vạch** ảnh trực tiếp từ ứng dụng C# của mình chưa? Có thể bạn đang xây dựng một hệ thống vé, một công cụ theo dõi tồn kho, hoặc chỉ cần một cách nhanh chóng để nhúng dữ liệu vào định dạng có thể in. Dù là lý do nào, bạn đã đến đúng chỗ. Trong hướng dẫn này, chúng ta sẽ đi qua các bước cụ thể để tạo một mã PDF417 và lưu nó dưới dạng tệp PNG—không có thư viện bí ẩn, không có thủ thuật ẩn.
@@ -220,17 +216,10 @@ Ngay cả khi dùng thư viện mạnh mẽ, các nhà phát triển vẫn thư�
 
 4. **
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

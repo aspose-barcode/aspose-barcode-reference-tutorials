@@ -64,10 +64,6 @@ url: /hu/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a keretet – ITF-14 vonalkód kerettípus generálása
 
 Ebben az útmutatóban megismerheti, **hogyan változtassuk meg a keretet** az ITF‑14 vonalkódoknál az Aspose.BarCode for .NET segítségével. Akár csomagolási‑címkézési rendszert épít, akár konkrét nyomtatási szabványoknak kell megfelelni, a kerettípus vezérlése elengedhetetlen. Lépésről‑lépésre bemutatunk egy teljes, futtatható példát, amely **vonalkód generálás C#‑ban**, így pontosan úgy generálhat ITF‑14 vonalkódokat, ahogy szüksége van.
@@ -209,10 +205,3 @@ Ha bármilyen kérdése van, vagy problémába ütközik a megvalósítás sorá
 - [Testreszabott vonalkód keret ITF-14-hez Aspose.BarCode .NET használatával](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Hogyan állítsuk be a keretet ITF-14 vonalkód testreszabásához](/barcode/net/itf-14-barcode-customization/)
 - [Hogyan hozzunk létre csendes zónát ITF-14 vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

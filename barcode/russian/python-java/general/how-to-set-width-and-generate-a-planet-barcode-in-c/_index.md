@@ -32,10 +32,6 @@ title: Как задать ширину и сгенерировать штрих
 url: /ru/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить ширину и сгенерировать штрих‑код Planet в C#
 
 Если вам нужно **how to set width** для штрих‑кода Planet, это руководство показывает полный процесс. Вы также увидите, как **how to make empty** полосы, **how to fill bars**, и точные шаги для **generate Planet barcode** с Aspose.BarCode для .NET.
@@ -182,8 +178,3 @@ Both barcodes generated successfully.
 - [Создать изображение штрих‑кода Planet в C# – Как сгенерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Как создать штрих‑код Code128 с пустыми полосами в Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Как сгенерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

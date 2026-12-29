@@ -9,10 +9,6 @@ url: /vi/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Patch Code Sử Dụng Aspose.BarCode cho .NET
 
 Trong hướng dẫn này, bạn sẽ học **cách tạo mã vạch Patch Code với aspose barcode .net**. Patch Code là các ký hiệu hai chiều giúp tổ chức và truy xuất tài liệu trong các kho lưu trữ lớn. Khi hoàn thành hướng dẫn này, bạn sẽ có thể thêm mã vạch Patch Code vào bất kỳ ứng dụng .NET nào chỉ với vài dòng mã.
@@ -138,10 +134,3 @@ Trong hướng dẫn này, chúng ta đã khám phá cách tạo mã vạch Patc
 **Cập nhật lần cuối:** 2026-03-02  
 **Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ar/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رمز شريطي DotCode .NET – تخصيص نسبة العرض إلى الارتفاع
 
 إذا كنت بحاجة إلى **create DotCode barcode .NET** حلول تناسب المساحات الضيقة أو متطلبات التخطيط المحددة، فإن Aspose.BarCode for .NET يمنحك التحكم الكامل. في هذا البرنامج التعليمي سنستعرض العملية الكاملة لإنشاء رمز شريطي DotCode وضبط نسبة العرض إلى الارتفاع بحيث يظهر بالضبط كما تريد على العبوات أو الملصقات أو شاشات الهواتف المحمولة.  
@@ -149,12 +145,3 @@ gen.Save($"{path}DotCodeAspectRatio0.5.png", BarCodeImageFormat.Png);
 - [تكوين نص الكود الموسع لـ DotCode باستخدام Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [تكوين وضع الإلحاق المنظم لـ DotCode باستخدام Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [إنشاء صورة رمز شريطي DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

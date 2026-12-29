@@ -56,10 +56,6 @@ url: /zh/net/datamatrix-barcode-configuration/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 DataMatrix 条码 – Aspose.BarCode 专业指南
 
 欢迎来到我们关于使用 Aspose.BarCode for .NET **生成 DataMatrix 条码** 的完整教程系列。无论您是经验丰富的开发者，正在微调条码输出，还是渴望了解基础的新手，本指南将带您逐步完成每一步——从基本配置到高级编码技术——帮助您在任何 .NET 应用程序中生成可靠、可扫描的条码。
@@ -199,9 +195,3 @@ C40 模式压缩大写字母数字数据，与 ASCII 相比可实现高达 **40�
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码（ECC 200）](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [精通 Aspose.BarCode for .NET 的 DataMatrix ASCII 编码](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [创建条码 PNG – DataMatrix 宽高比 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

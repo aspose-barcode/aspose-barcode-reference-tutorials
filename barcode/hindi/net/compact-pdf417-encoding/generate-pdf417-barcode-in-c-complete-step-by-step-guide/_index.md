@@ -34,10 +34,6 @@ title: C# में PDF417 बारकोड कैसे जनरेट क�
 url: /hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे जनरेट करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **generate PDF417 barcode** करने की ज़रूरत पड़ी लेकिन सेटिंग्स को कैसे बदलें, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स पहली बार 2‑D बारकोड के साथ काम करते समय इसी समस्या का सामना करते हैं। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप किसी भी स्ट्रिंग को स्कैन करने योग्य PDF417 इमेज में बदल सकते हैं, उसका सटीक आकार नियंत्रित कर सकते हैं, और कस्टम कॉलम‑रो लेआउट भी निर्धारित कर सकते हैं।
@@ -224,11 +220,6 @@ A: `BarcodeGenerator` `IDisposable` को इम्प्लीमेंट क
 **टेस्टेड विथ:** Aspose.BarCode 24.11 for .NET  
 **लेखक:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -238,11 +229,3 @@ dotnet add package Aspose.BarCode
 - [Adjust Barcode Size C Guide To Generate Pdf417 Barcodes](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode Example Generate Macro Pdf417 In C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Generate Micro Pdf417 Barcode In C Complete Guide](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

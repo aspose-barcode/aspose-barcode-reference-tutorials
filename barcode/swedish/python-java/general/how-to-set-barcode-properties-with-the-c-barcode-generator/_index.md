@@ -35,10 +35,6 @@ title: Hur man ställer in streckkodsegenskaper med C#‑streckkodsgeneratorn
 url: /sv/python-java/general/how-to-set-barcode-properties-with-the-c-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in streckkodsegenskaper med C# Barcode Generator
 
 Att ställa in streckkodsegenskaper är viktigt när du behöver exakt kontroll över en streckkods visuella stil. Denna guide visar hur du genererar en Planet‑streckkod, justerar streckkodens modulbredd och sparar streckkodsbilden med C# Barcode Generator.
@@ -179,8 +175,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger vidare 
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Barcode Generator‑handledning: Hur man genererar PDF417‑streckkod i C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
 - [Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

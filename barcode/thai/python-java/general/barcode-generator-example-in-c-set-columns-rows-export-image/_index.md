@@ -55,10 +55,6 @@ title: ตัวอย่างการสร้างบาร์โค้ด�
 url: /th/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างตัวสร้างบาร์โค้ดใน C# – การสาธิตเต็มขั้น
 
 เคยสงสัยไหมว่าจะสร้าง **barcode generator example** ใน C# ที่ให้คุณปรับคอลัมน์ แถว แล้วส่งออกผลลัพธ์เป็นภาพได้อย่างไร? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องสร้าง DataBar Expanded Stacked อย่างรวดเร็วพร้อมตัวเลือกการจัดวางที่กำหนดเอง ในบทเรียนนี้เราจะแก้ปัญหานั้นขั้นตอนต่อขั้นตอน แสดงให้คุณเห็น **how to set columns**, **how to set rows**, และสุดท้าย **export barcode image** ทั้งหมดด้วยโค้ดที่สะอาดและพร้อมใช้งานในสภาพแวดล้อมการผลิต
@@ -270,7 +266,6 @@ static void Main(string[] args)
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -278,8 +273,3 @@ static void Main(string[] args)
 - [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [สร้างภาพบาร์โค้ด c# – กำหนดแถวและคอลัมน์ของ Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

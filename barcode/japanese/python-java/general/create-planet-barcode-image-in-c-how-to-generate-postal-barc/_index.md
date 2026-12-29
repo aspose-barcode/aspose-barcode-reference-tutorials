@@ -64,10 +64,6 @@ title: C#でPlanetバーコード画像を作成 – 郵便バーコードの生
 url: /ja/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Planet バーコード画像を作成 – 郵便バーコードの生成方法
 
 .NET プロジェクトで **planet barcode image** を作成する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなたは一人ではありません。このガイドでは Aspose.BarCode を使用して **postal barcode の生成方法** を解説し、さらに **barcode image を PNG ファイルとしてディスクに保存する方法** を示します。  
@@ -280,8 +276,3 @@ A: Absolutely. Use `generator.Parameters.Barcode.BarColor = Color.Blue;` before 
 - [Aspose.BarCode を使用した DataMatrix C40 で PNG を保存する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET で Code 16K の静音領域（quiet zone）を作成する方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Aspose.BarCode で Code 93 のバーコード画像を生成する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

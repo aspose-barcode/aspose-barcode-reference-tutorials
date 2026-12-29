@@ -32,10 +32,6 @@ title: Vonalkód generálása szöveggel – Teljes PDF417 makró útmutató
 url: /hu/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód generálása szöveggel – Teljes PDF417 Macro útmutató
 
 Valaha is elgondolkodtál **hogyan generálj PDF417** vonalkódot, amely egyedi szöveget is beágyaz? Ebben az útmutatóban pontosan megmutatjuk, hogyan **generálj vonalkódot szöveggel** az Aspose.BarCode for .NET segítségével, és végigvezetünk minden beállításon, amelyre egy Macro PDF417 szimbólumhoz szükséged van. Nincs felesleges részlet, csak egy teljes, futtatható példa, amelyet még ma beilleszthetsz a projektedbe.
@@ -218,8 +214,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

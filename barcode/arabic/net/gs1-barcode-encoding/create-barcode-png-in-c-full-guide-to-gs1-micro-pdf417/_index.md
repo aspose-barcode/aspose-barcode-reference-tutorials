@@ -61,10 +61,6 @@ title: إنشاء صورة باركود PNG في C# – دليل كامل لـ G
 url: /ar/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود PNG في C# – دليل كامل لـ GS1 Micro PDF417
 
 إذا كنت بحاجة إلى **إنشاء باركود PNG** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم كيفية توليد باركود PDF417 في C# وتطلع على أنماط **استخدام مولد الباركود** التي تعمل في بيئة الإنتاج.
@@ -235,8 +231,3 @@ using (var ms = new MemoryStream())
 - [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية توليد باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

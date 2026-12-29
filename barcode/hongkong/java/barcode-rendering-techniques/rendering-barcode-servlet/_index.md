@@ -74,10 +74,6 @@ url: /zh-hant/java/barcode-rendering-techniques/rendering-barcode-servlet/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將條碼渲染至 Servlet
 
 ## 簡介
@@ -233,11 +229,3 @@ public class RenderBarcodeToServlet extends HttpServlet {
 - [如何使用 Aspose 產生 Java 條碼並列印條碼](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 - [條碼渲染技術](/barcode/java/barcode-rendering-techniques/)
 - [使用 Aspose.BarCode for Java 產生 Code128 條碼並設定條碼文字](/barcode/java/text-and-styling/setting-code-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

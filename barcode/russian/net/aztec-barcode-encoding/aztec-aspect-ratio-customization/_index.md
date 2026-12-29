@@ -57,10 +57,6 @@ url: /ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET
 
 В этом руководстве вы узнаете, как **генерировать Aztec штрих‑код** изображения и точно настроить их соотношение сторон, чтобы соответствовать требованиям дизайна вашего .NET приложения. Независимо от того, нужен ли вам идеально квадратный штрих‑код для бейджа или более широкий макет для мобильного билета, Aspose.BarCode для .NET делает процесс простым, надёжным и быстрым.
@@ -200,15 +196,8 @@ gen.Save($"{path}AztecAspectRatio0.5.png", BarCodeImageFormat.Png);
 **Тестировано с:** Aspose.BarCode 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Кодирование текста Aztec с помощью Aspose.BarCode для .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Освоение режима символов Aztec с Aspose.BarCode для .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

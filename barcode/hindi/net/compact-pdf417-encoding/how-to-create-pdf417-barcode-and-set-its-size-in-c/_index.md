@@ -34,10 +34,6 @@ title: C# में PDF417 बारकोड कैसे बनाएं औ�
 url: /hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे बनाएं और उसका आकार सेट करें
 
 यदि आपको C# में **PDF417 बारकोड बनाना** है, तो यह गाइड आपको बारकोड उत्पन्न करने, उसके आयाम नियंत्रित करने, और परिणाम को इमेज फ़ाइल के रूप में सहेजने का तरीका दिखाता है। चाहे आप टिकटिंग सिस्टम, लॉजिस्टिक्स लेबल, या सुरक्षित क्रेडेंशियल बना रहे हों, PDF417 फ़ॉर्मेट में बड़ी मात्रा में डेटा को कॉम्पैक्ट विज़ुअल रूप में एन्कोड करना सीखना आपके लिए फायदेमंद होगा।
@@ -235,8 +231,3 @@ class Program
 - [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [PDF417 बारकोड में एरर लेवल कैसे सेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [C# में PDF417 बारकोड मेटाडाटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

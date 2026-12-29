@@ -55,10 +55,6 @@ url: /it/java/advanced-settings-and-optimization/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Migliora la leggibilità del codice a barre con dimensioni personalizzate in Java
 
 ## Introduzione
@@ -244,10 +240,3 @@ R: Assolutamente. Usa `BarCodeImageFormat.Png` e imposta il colore di sfondo su 
 - [Impostare la risoluzione dell’immagine del codice a barre](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Impostare l’unità di misura dell’immagine del codice a barre](/barcode/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
 - [Configurare dimensioni personalizzate del codice a barre](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

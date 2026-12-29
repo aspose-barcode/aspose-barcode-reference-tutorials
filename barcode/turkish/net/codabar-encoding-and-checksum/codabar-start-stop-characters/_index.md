@@ -59,10 +59,6 @@ url: /tr/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET'te Başlangıç/Bitiş Karakterleriyle Codabar Barkod Oluşturma
 
 ## Giriş
@@ -209,12 +205,3 @@ A: Hem Aspose mühendislerinden hem de diğer geliştiricilerden destek almak i�
 - [Codabar Başlangıç Bitiş Karakterleri ve Kontrol Toplamı](/barcode/net/codabar-encoding-and-checksum/)
 - [Aspose.BarCode for .NET Kullanarak Codabar Barkodlarına Kontrol Toplamı Nasıl Eklenir](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET'in Kapsamlı Eğitimleri ve Örnekleri](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

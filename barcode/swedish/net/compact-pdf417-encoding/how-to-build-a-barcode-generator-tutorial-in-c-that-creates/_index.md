@@ -68,10 +68,6 @@ title: Hur man bygger en barcodegeneratorhandledning i C# som skapar kompakta PD
 url: /sv/net/compact-pdf417-encoding/how-to-build-a-barcode-generator-tutorial-in-c-that-creates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du bygger en barcode generator‑tutorial i C# som skapar kompakta PDF417‑streckkoder
 
 Om du letar efter en **barcode generator tutorial** som guidar dig genom varje kodrad, har du kommit till rätt ställe. Denna guide visar hur du **generate PDF417 barcode** bilder, **create compact barcode** filer, och demonstrerar bästa praxis för **c# generate pdf417** scenarier.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [Hur man genererar PDF417‑streckkod i C# med anpassade dimensioner](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
 - [Generera PDF417‑streckkod med kompakta inställningar i C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

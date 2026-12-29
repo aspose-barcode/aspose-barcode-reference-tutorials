@@ -32,10 +32,6 @@ title: Hur man anger bredd och genererar en Planet‑streckkod i C#
 url: /sv/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in bredd och genererar en Planet-streckkod i C#
 
 Om du behöver **how to set width** för en Planet-streckkod, visar den här guiden hela processen. Du kommer också att se **how to make empty** staplar, **how to fill bars**, och de exakta stegen för att **generate Planet barcode** med Aspose.BarCode för .NET.
@@ -182,8 +178,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Hur man skapar Code128-streckkod med tomma staplar i Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
 - [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/one-dimensional-barcode-types/one-dimensional-wide-narrow-rati
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一維寬窄比例設定
 
 您是否想要在 .NET 應用程式中輕鬆 **how to generate barcode**？Aspose.BarCode for .NET 讓條碼產生在 Visual Studio 專案中變得簡單且功能強大。在本教學中，我們將示範如何使用自訂寬窄比例建立一維條碼，說明比例的重要性，並展示如何針對不同掃描環境進行調整。
@@ -145,10 +141,3 @@ Aspose.BarCode for .NET 支援廣泛的條碼符號，包括 QR Code、Code 39 �
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

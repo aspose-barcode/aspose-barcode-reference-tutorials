@@ -51,10 +51,6 @@ title: Hoe maak je een PDF417‑barcode en sla je deze op als PNG in C#
 url: /nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode maken en opslaan als PNG in C#
 
 Als je een **PDF417-barcode moet maken** in een .NET‑applicatie, laat deze gids je precies zien hoe je dat doet. Je krijgt een kant‑klaar C#‑fragment dat een hoogwaardige **barcode‑PNG**‑bestand genereert, en je begrijpt elke instelling die de output beïnvloedt.
@@ -246,8 +242,3 @@ Je weet nu hoe je **PDF417‑barcode kunt maken** in C# en **barcode‑PNG‑bes
 * [Hoe PDF417-barcode te maken in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 * [Hoe micro‑PDF417-barcode te genereren in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 * [Hoe PDF417-barcode te maken in C# met compacte modus](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

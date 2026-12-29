@@ -36,10 +36,6 @@ title: إنشاء صورة باركود بارتفاع مخصص في C#
 url: /ar/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود بارتفاع مخصص في C#
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** والتحكم بأبعادها، يوضح لك هذا الدليل بالضبط كيفية ذلك. باستخدام مكتبة Aspose.BarCode .NET يمكنك توليد باركود GS1‑Databar Omni‑Directional، ثم **كيفية تعديل الارتفاع** لتلبية أي متطلبات تخطيط.
@@ -221,8 +217,3 @@ namespace BarcodeHeightDemo
 - [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [مثال مولد باركود – إنشاء باركودات Planet و RM4SCC بارتفاع مخصص](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [كيفية إنشاء باركود rm4scc والتحكم في ارتفاعه في C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

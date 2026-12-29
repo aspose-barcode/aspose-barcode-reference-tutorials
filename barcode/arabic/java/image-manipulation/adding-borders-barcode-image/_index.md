@@ -16,10 +16,6 @@ url: /ar/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود Java – إضافة حد مع Aspose
 
 إنشاء صور الباركود في Java هو طلب شائع، ويتساءل العديد من المطورين **كيف يمكن إضافة حد** لجعل الباركود يبرز في المستندات المطبوعة أو الشاشات. في هذا الدليل ستقوم **بإنشاء صورة باركود java** وتتعلم كيفية **إنشاء باركود مع حد** باستخدام مكتبة Aspose.BarCode، مما يمنحك التحكم الكامل في النمط، العرض، اللون، والهوامش.
@@ -175,10 +171,3 @@ bb.save(dataDir + "barcode-image-borders.jpg");
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

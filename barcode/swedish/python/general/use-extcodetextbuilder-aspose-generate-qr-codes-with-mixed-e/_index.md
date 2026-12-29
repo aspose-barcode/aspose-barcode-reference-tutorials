@@ -52,10 +52,6 @@ title: 'använd extcodetextbuilder aspose: Generera QR‑koder med blandad ECI�
 url: /sv/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # använd extcodetextbuilder aspose – Bygg QR‑koder med blandad ECI‑text
 
 Har du någonsin undrat hur man **använd extcodetextbuilder aspose** för att bädda in både vanlig engelsk och kyrillisk text i en enda QR‑kod? Du är inte ensam. Många utvecklare stöter på problem när de måste blanda ASCII‑ och icke‑ASCII‑data, särskilt när den avsedda scannern förväntar sig korrekta ECI‑markörer (Extended Channel Interpretation).
@@ -229,8 +225,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Skapa streckkod aspose .net – Konfigurera DataMatrix kodtext](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [Aztec kodtextkodning med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

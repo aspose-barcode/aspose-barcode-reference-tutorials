@@ -62,10 +62,6 @@ title: Mã vạch với các ký tự đặc biệt – Hướng dẫn đầy đ
 url: /vi/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã vạch với các ký tự đặc biệt – Hướng dẫn đầy đủ để tạo PDF417 bằng Aspose
 
 Bạn đã bao giờ tự hỏi làm sao tạo **mã vạch với các ký tự đặc biệt** bao gồm dấu phụ, ký hiệu, hoặc thậm chí dấu bản quyền chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi dữ liệu của họ chứa các ký tự như “Å”, “é”, hoặc “©”, và các ví dụ tiêu chuẩn hiếm khi chỉ ra cách xử lý chúng. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ cụ thể không chỉ giải quyết vấn đề đó mà còn minh họa **cách tạo PDF417** bằng thư viện Aspose.BarCode.
@@ -236,17 +232,10 @@ Bạn giờ đã có một công thức toàn diện, từ đầu đến cuối,
 
 Sẵn sàng cho bước tiếp theo? Hãy thử đổi định dạng ảnh sang SVG, thử nghiệm với payload lớn hơn
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Nhận Diện Mã Vạch PDF417 với Ký Tự Trung Quốc trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Nhận Diện Mã Vạch PDF417 với Ký Tự Thổ Nhĩ Kỳ trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

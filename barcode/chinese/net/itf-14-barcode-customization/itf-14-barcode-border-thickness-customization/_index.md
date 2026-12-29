@@ -74,10 +74,6 @@ url: /zh/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 .NET 创建带 ITF-14 边框的产品标签条形码
 
 在本教程中，您将学习如何通过使用 Aspose.BarCode for .NET 定制 ITF‑14 条形码的边框来**创建产品标签条形码**。我们将演示如何设置边框类型、调整其厚度，并将结果保存为高质量的 PNG 图像——非常适合产品标签、运输标签或任何库存管理工作流。
@@ -208,11 +204,3 @@ A: 请求试用许可证 [请求临时许可证](https://purchase.aspose.com/t
 - [如何在 .NET 中创建 ITF-14 条形码 – Aspose.BarCode 综合教程](/barcode/net/)
 - [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [使用 Aspose.BarCode for .NET 生成 PNG 条形码：一维实心条](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

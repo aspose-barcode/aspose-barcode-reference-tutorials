@@ -45,10 +45,6 @@ url: /ja/java/barcode-rendering-techniques/rendering-barcode-image-instance/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.BarCodeを使用してバーコード画像をレンダリングする方法
 
 ## はじめに
@@ -154,11 +150,3 @@ A: はい、一時ライセンスは [temporary license page](https://purchase.a
 - [Javaでバーコードを生成する方法: Aspose.BarCodeでストリームに保存](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Javaでバーコードを生成 – Aspose.BarCodeで画像解像度を設定](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Javaでバーコード画像を作成 – Asposeで枠線を追加](/barcode/java/image-manipulation/adding-borders-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

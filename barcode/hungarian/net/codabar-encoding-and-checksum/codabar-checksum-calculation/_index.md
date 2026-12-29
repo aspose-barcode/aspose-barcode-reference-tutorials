@@ -40,10 +40,6 @@ url: /hu/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar vonalkód generálása ellenőrzőösszeggel (Aspose.BarCode .NET)
 
 ## Gyors válaszok
@@ -142,8 +138,6 @@ Ha bármilyen nehézségbe ütközik, az Aspose.BarCode közösség szívesen se
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -178,8 +172,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [Codabar vonalkód generálása kezdő/álló karakterekkel az Aspose.BarCode for .NET-ben](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Átfogó oktatóanyagok és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
 - [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode-dal](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

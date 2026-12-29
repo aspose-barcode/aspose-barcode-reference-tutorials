@@ -65,10 +65,6 @@ title: Wie man die Lizenz in Aspose.BarCode für Python festlegt – Komplettanl
 url: /de/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Lizenz in Aspose.BarCode für Python setzt – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man die Lizenz** für Aspose.BarCode setzt, wenn Sie in Python .NET programmieren? Sie sind nicht allein – viele Entwickler stoßen sofort auf ein Problem, sobald sie ihr erstes Barcode‑Generierungsskript ausführen, weil die Bibliothek ohne gültige Lizenz nicht funktioniert.  
@@ -226,8 +222,6 @@ Dieser Ansatz ist praktisch für Docker‑Container oder CI‑Pipelines, bei den
 
 Wenn wir alles zusammenfügen, hier ein einzelnes Skript, das Sie sofort ausführen können. Es installiert das Paket (falls nötig), wendet die Lizenz an, prüft sie und erstellt schließlich ein einfaches QR‑Code‑Bild.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -235,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Barcode‑Bild in Java mit Aspose.BarCode erzeugt](/barcode/english/java/barcode-rendering-techniques/)
 - [Barcode in Java generieren – Code‑Text setzen mit Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
 - [Barcode mit Aspose erstellen – X‑ und Y‑Dimensionen in Java setzen](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

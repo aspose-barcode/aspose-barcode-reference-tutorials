@@ -32,10 +32,6 @@ title: Java에서 Databar Expanded 바코드 만들기 – 전체 가이드
 url: /ko/python-java/general/create-databar-expanded-barcode-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Databar Expanded 바코드 만들기 – 전체 가이드
 
 Java에서 **databar expanded barcode**를 생성해야 한다면, 이 튜토리얼에서는 Aspose.BarCode 라이브러리를 사용하여 **databar** 이미지를 정확히 **생성하는 방법**을 보여줍니다. 또한 **barcode generator rows**를 구성하고 PNG 형식으로 **barcode image** 파일을 **내보내는 방법**도 배울 수 있습니다.
@@ -169,8 +165,3 @@ Databar Expanded는 스택 레이아웃에서 열 수를 제어할 수 있게 �
 - [Java에서 바코드 생성하기: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Databar Expanded Stacked 바코드 가이드 – C#에서 생성 및 크기 조정 방법](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [C#에서 전방위 Databar 바코드 만들기](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

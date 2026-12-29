@@ -70,10 +70,6 @@ title: Как получить доступ к классу BuildVersionInfo в 
 url: /ru/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить доступ к классу BuildVersionInfo в Aspose.Barcode для Python
 
 Если вам необходимо **получить доступ к классу BuildVersionInfo** в SDK Aspose.Barcode для Python, это руководство покажет готовое решение, готовое к запуску. Знание точного названия продукта, номера версии и даты выпуска помогает убедиться, что развернута правильная сборка библиотеки, что важно для устранения неполадок и соблюдения требований.
@@ -245,8 +241,3 @@ logger.info("Release date: %s", build_info.RELEASE_DATE)
 Теперь вы знаете, как **получить доступ к классу BuildVersionInfo** в SDK Aspose.Barcode для Python, извлечь название продукта, основные/вспомогательные номера версии и дату выпуска, а также справиться с распространёнными граничными случаями. Внедрение этих метаданных в журналы или UI‑компоненты даёт уверенность в том, что используется правильная сборка SDK, что критично для отладки, соответствия требованиям и автоматизированного тестирования.
 
 Не стесняйтесь адаптировать пример под свои CI‑конвейеры, добавить более сложные проверки версии или объединить вывод с другими возможностями Aspose.Barcode. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

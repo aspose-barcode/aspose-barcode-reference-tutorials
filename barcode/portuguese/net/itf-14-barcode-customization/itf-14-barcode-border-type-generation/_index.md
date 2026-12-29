@@ -64,10 +64,6 @@ url: /pt/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como alterar a borda – geração do tipo de borda do código de barras ITF-14
 
 Neste tutorial você descobrirá **como alterar a borda** para códigos de barras ITF‑14 com Aspose.BarCode para .NET. Seja construindo um sistema de embalagem‑rotulagem ou precisando atender a padrões de impressão específicos, controlar o tipo de borda é essencial. Vamos percorrer um exemplo completo e executável que mostra **geração de código de barras usando C#**, para que você possa gerar códigos de barras ITF‑14 exatamente da maneira que precisar.
@@ -209,11 +205,3 @@ Se você tiver alguma dúvida ou encontrar problemas durante a implementação, 
 - [Personalizar a borda do código de barras para ITF-14 com Aspose.BarCode .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-customization/)
 - [Como definir a borda para personalização de código de barras ITF-14](/barcode/net/itf-14-barcode-customization/)
 - [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

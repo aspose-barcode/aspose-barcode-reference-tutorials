@@ -53,10 +53,6 @@ title: كيفية إنشاء باركود بأحرف خاصة في C#
 url: /ar/net/one-dimensional-barcode-types/how-to-generate-a-barcode-with-special-characters-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود يحتوي على أحرف خاصة في C#
 
 إذا كنت بحاجة إلى إنشاء باركود يحتوي على أحرف خاصة في C#، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ. سواء كنت تشفر حروفًا مُعَجَّبة مثل **Å** أو رموزًا مثل **©**، فإن الخطوات أدناه تمكنك من إنشاء باركود MacroPdf417 يحافظ على كل حرف كما كتبته بالضبط.
@@ -228,8 +224,3 @@ namespace BarcodeSpecialCharsDemo
 - [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
 - [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

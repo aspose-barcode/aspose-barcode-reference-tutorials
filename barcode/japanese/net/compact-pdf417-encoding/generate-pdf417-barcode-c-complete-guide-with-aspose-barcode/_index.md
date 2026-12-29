@@ -64,10 +64,6 @@ title: C#でPDF417バーコードを生成 – Aspose.BarCode 完全ガイド
 url: /ja/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417バーコード C# 生成 – 完全ガイド
 
 物流や文書管理システム向けに **PDF417バーコード C# を生成** する必要がある場合、本チュートリアルでは Aspose.BarCode を使った手順を詳しく解説します。バーコードの設定方法、Macro PDF417 メタデータの埋め込み、そして数行のコードで PNG 画像として保存する方法が分かります。
@@ -233,8 +229,3 @@ namespace Pdf417MacroDemo
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

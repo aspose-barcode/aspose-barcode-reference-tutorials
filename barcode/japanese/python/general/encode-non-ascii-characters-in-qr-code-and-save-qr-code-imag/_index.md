@@ -34,10 +34,6 @@ title: QRコードに非ASCII文字をエンコードし、QRコード画像を�
 url: /ja/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # QRコードで非ASCII文字をエンコードし、QRコード画像を保存する
 
 QRコードで **非ASCII文字をエンコード** する必要がある場合、このガイドではその手順と **QRコード画像をディスクに保存** する方法を正確に示します。ロシア語、中文、絵文字データを扱う場合でも、ExtCodetextBuilder を使用すれば、プレーンテキストと ECI エンコードされたセグメントを手動でバイト操作することなく混在させることができます。
@@ -201,8 +197,3 @@ QR code saved to output/qr_extended.png
 - [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose.Barcode Python で Code128 バーコードを生成する – 完全ガイド](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Python バーコードライブラリで製品名を表示する – ステップバイステップガイド](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

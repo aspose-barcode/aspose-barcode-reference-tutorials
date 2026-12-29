@@ -16,9 +16,7 @@ Make sure not to translate URLs.
 
 Also "ASP.NET" etc keep.
 
-Let's produce final.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final.
 
 # Конфигурация одноразмерного компонента Databar 2D
 
@@ -146,10 +144,3 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.BarCode 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

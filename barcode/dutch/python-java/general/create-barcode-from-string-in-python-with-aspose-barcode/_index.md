@@ -50,10 +50,6 @@ title: Barcode maken van een string in Python met Aspose.BarCode
 url: /nl/python-java/general/create-barcode-from-string-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak barcode van tekenreeks in Python met Aspose.BarCode
 
 Als je een **barcode van string** in Python moet maken, laat deze gids je de exacte stappen zien met Aspose.BarCode. Je leert hoe je een **Code 128 barcode** kunt **genereren**, het uiterlijk kunt aanpassen, en de **barcode PNG** kunt **opslaan** op schijf. De oplossing werkt op elk platform dat Python 3.9+ ondersteunt en vereist slechts een paar regels code.
@@ -218,8 +214,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Code 128 barcode te genereren en barcode‑afbeelding op te slaan met Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Barcode PNG maken in Python – Volledige Aspose.Barcode‑gids](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε μακρο‑κώδικα PDF417 �
 url: /el/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε μακρο‑PDF417 barcode σε C# χρησιμοποιώντας το Aspose.BarCode
 
 Αν χρειάζεστε **να δημιουργήσετε μακρο‑PDF417 barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να ρυθμίσετε την οπτική εμφάνιση, να ορίσετε τη διάταξη PDF417 και να ενσωματώσετε τα μεταδεδομένα macro‑PDF417 ώστε το barcode να μπορεί να χωριστεί σε πολλαπλά αρχεία.
@@ -212,8 +208,3 @@ namespace MacroPdf417Demo
 - [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Δημιουργία μεταδεδομένων PDF417 Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

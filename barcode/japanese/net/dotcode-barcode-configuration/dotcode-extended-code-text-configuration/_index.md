@@ -48,10 +48,6 @@ url: /ja/net/dotcode-barcode-configuration/dotcode-extended-code-text-configurat
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用した 2D マトリックスバーコードの作成方法
 
 ## はじめに
@@ -223,11 +219,3 @@ A: 最新の Aspose.BarCode リリースは .NET 8 と互換性があります�
 - [Aspose.BarCode を使用した DotCode バーコードの作成（自動モード） .NET](/barcode/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/)
 - [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成方法 – ステップバイステップ ガイド](/barcode/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET で Aztec バーコードを作成する方法](/barcode/net/aztec-barcode-encoding/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

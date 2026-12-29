@@ -68,10 +68,6 @@ title: Cách tạo mã vạch trong Python – hướng dẫn chi tiết từng 
 url: /vi/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mã vạch trong Python – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **cách tạo mã vạch** trong một ứng dụng Python, hướng dẫn này sẽ cho bạn đoạn mã chính xác cần thiết. Bạn sẽ học cách **tạo mã vạch từ dữ liệu**, điều chỉnh giao diện của nó, và **xuất hình ảnh mã vạch** dưới dạng tệp PNG — tất cả trong chưa đầy mười dòng mã.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Cách tạo mã vạch Java – Hướng dẫn cấu hình đầy đủ](/barcode/english/java/barcode-configuration/)
 - [Cách tạo hình ảnh mã code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

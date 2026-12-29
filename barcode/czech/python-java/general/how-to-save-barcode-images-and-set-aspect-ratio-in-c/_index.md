@@ -35,10 +35,6 @@ title: Jak uložit obrázky čárových kódů a nastavit poměr stran v C#
 url: /cs/python-java/general/how-to-save-barcode-images-and-set-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit obrázky čárových kódů a nastavit poměr stran v C#
 
 Pokud potřebujete vědět **jak uložit čárový kód** obrázky v C#, tento průvodce vám ukáže přesné kroky. Také se podíváme na **jak nastavit poměr stran** pro DataBar Stacked Omnidirectional čárové kódy, abyste mohli řídit vizuální hustotu generovaných symbolů. Na konci tutoriálu budete mít dva PNG soubory—každý s jiným poměrem stran—uložené ve složce dle vašeho výběru.
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat obrázek čárového kódu v C# s DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
 - [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Jak uložit obrázky čárových kódů v C# pomocí BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

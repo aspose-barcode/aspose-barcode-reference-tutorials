@@ -36,10 +36,6 @@ title: วิธีสร้างภาพบาร์โค้ดด้วย 
 url: /th/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#
 
 หากคุณต้องการ **วิธีสร้างภาพบาร์โค้ด** สำหรับระบบค้าปลีกหรือโลจิสติกส์ คู่มือนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์และพร้อมใช้งานในระดับการผลิต คุณจะได้เห็นวิธีสร้างบาร์โค้ด DataBar Expanded ที่สอดคล้องกับมาตรฐาน GS1 วิธีเปิดและปิดการตรวจสอบ GS1 และวิธีจัดการข้อผิดพลาดการเข้ารหัสอย่างราบรื่น
@@ -259,8 +255,3 @@ Encoding error: The code text does not follow the GS1 format.
 - [วิธีสร้างและปรับความสูงบาร์โค้ดสำหรับ One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET – คู่มือขั้นตอนโดยขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

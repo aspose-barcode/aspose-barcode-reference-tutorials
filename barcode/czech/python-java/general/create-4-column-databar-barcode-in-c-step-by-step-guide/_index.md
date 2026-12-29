@@ -50,10 +50,6 @@ title: Vytvořte čtyřsloupcový databar čárový kód v C# – krok za krokem
 url: /cs/python-java/general/create-4-column-databar-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření 4‑sloupcového databar čárového kódu v C# – krok‑za‑krokem průvodce
 
 Pokud potřebujete **vytvořit 4‑sloupcový databar čárový kód** v C#, tento tutoriál vám ukáže přesně jak. Provedeme vás generováním DataBar Expanded Stacked čárového kódu, nastavením čtyř sloupců a uložením výsledku jako PNG obrázku.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: C#'ta Barkod Oluşturucu Örneği – Sütunları, Satırları Ayarla ve 
 url: /tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barkod Oluşturucu Örneği – Tam Kılavuz
 
 C#'ta **barcode generator example** oluşturup sütunları, satırları ayarlayarak sonucu bir görüntü olarak dışa aktarmayı hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, DataBar Expanded Stacked barkodları özel yerleşim seçenekleriyle hızlı bir şekilde oluşturma ihtiyacında takılıp kalıyor. Bu öğreticide bu sorunu adım adım çözecek, size **how to set columns**, **how to set rows**, ve nihayet **export barcode image** dosyalarını nasıl yapacağınızı göstereceğiz—hepsi temiz, production‑ready kodla.
@@ -278,8 +274,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [C# ile barkod görüntüsü oluştur – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

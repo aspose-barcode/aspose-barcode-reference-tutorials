@@ -9,10 +9,6 @@ url: /tr/net/patch-code-configuration/patch-code-set-customization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Birden Çok Barkod Oluşturma – Patch Code Set Özelleştirme
 
 Bu öğreticide Aspose.BarCode for .NET ile **birden çok barkod** oluşturacaksınız, odak noktası Patch Code ailesi olacak. İster bir belge yönetim sistemi geliştiriyor olun, ister varlıkları etiketlemeniz gerekiyor olsun, birden fazla barkod görüntüsü aynı anda üretmek zaman kazandırır ve hataları azaltır. Gereksinimleri adım adım inceleyecek, gerekli ad alanlarını içe aktaracağız ve ardından **patch barkod** değerlerini **özelleştirmenizi** ve **barkod PNG** dosyalarını diske **kaydetmenizi** sağlayan bir örnek göstereceğiz.
@@ -156,10 +152,3 @@ Evet, Aspose.BarCode forumunda [https://forum.aspose.com/c/barcode/13](https://f
 **Son Güncelleme:** 2026-03-02  
 **Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

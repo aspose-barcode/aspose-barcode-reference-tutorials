@@ -65,10 +65,6 @@ url: /ko/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드 생성 – 호주 포스트 바코드 만들기
 
 ## 소개
@@ -193,10 +189,3 @@ A: 임시 라이선스를 [여기](https://purchase.aspose.com/temporary-license
 - [Java 바코드 생성 – 전체 구성 가이드](/barcode/java/barcode-configuration/)
 - [Aspose.BarCode를 사용한 Java 바코드 이미지 생성](/barcode/java/barcode-rendering-techniques/)
 - [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

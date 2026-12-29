@@ -10,10 +10,6 @@ url: /pt/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjust
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Altura Personalizada de Código de Barras – Códigos de Barras Unidimensionais
 
 Quando você precisa **criar altura personalizada de código de barras** em uma aplicação .NET, o Aspose.BarCode for .NET oferece controle total sobre a aparência visual dos códigos de barras unidimensionais. Seja para etiquetas de inventário, recibos de ponto de venda ou etiquetas de envio, poder ajustar finamente a altura do código de barras garante desempenho de leitura ideal e um visual refinado. Neste guia passo a passo, vamos percorrer tudo o que você precisa saber para ajustar a altura de um código de barras unidimensional usando o Aspose.BarCode for .NET.
@@ -118,10 +114,3 @@ Se você encontrar algum desafio ou tiver perguntas adicionais, sinta‑se à vo
 **Última atualização:** 2026-02-22  
 **Testado com:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

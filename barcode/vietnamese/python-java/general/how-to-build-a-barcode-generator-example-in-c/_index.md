@@ -33,10 +33,6 @@ title: Cách xây dựng ví dụ trình tạo mã vạch bằng C#
 url: /vi/python-java/general/how-to-build-a-barcode-generator-example-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ tạo mã vạch bằng C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần một **ví dụ tạo mã vạch** cho dự án .NET, hướng dẫn này sẽ chỉ cho bạn cách tạo, cấu hình và lưu mã vạch DataBar Omni‑Directional bằng C#. Bạn sẽ học cách thay đổi chiều cao, điều chỉnh kích thước mã vạch và xuất ảnh PNG chất lượng cao — tất cả trong một ứng dụng console có thể chạy ngay.
@@ -268,8 +264,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

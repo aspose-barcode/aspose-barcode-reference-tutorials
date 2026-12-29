@@ -55,10 +55,6 @@ title: Hoe PDF417-barcode lezen in C# – volledige gids voor barcodelezers
 url: /nl/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode lezen in C# – volledige barcode lezer gids
 
 Als je **hoe PDF417-barcode te lezen** in een .NET‑applicatie nodig hebt, laat deze gids je een kant‑klaar werkende oplossing zien. Je ziet hoe je **barcode van afbeelding C#** kunt lezen met een populaire barcode‑bibliotheek en elk Macro PDF417‑attribuut krijgt zonder extra gereedschap.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417 lezen in C# – volledige barcode lezer gids](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Hoe PDF417 decoderen in C# met een barcode reader example](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Hoe PDF417-barcode afbeelding maken in C# met Macro PDF417‑opties](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

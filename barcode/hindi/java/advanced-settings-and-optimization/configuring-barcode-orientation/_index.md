@@ -56,10 +56,6 @@ title: Aspose.BarCode के साथ Java में बारकोड अभ�
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.BarCode के साथ बारकोड अभिविन्यास का पता कैसे लगाएँ
 
 ## परिचय
@@ -189,10 +185,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
 - [छवि से बारकोड पढ़ें – जावा में Aspose.BarCode के साथ बारकोड क्षेत्र निष्कर्षण में महारत हासिल करें](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [जावा में बारकोड पढ़ें: तेज़ छवि प्रसंस्करण के लिए उच्च प्रदर्शन बारकोड रीडर](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
 - [Aspose.BarCode का उपयोग करके जावा में 1D बारकोड कैसे पढ़ें](/barcode/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

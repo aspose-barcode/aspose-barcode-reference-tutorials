@@ -61,10 +61,6 @@ title: 在 C# 中建立 PDF417 條碼中繼資料 – 完整逐步指南
 url: /zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PDF417 條碼中繼資料 – 完整步驟指南
 
 是否曾需要在 C# 中**建立 PDF417 條碼中繼資料**，卻不確定要調整哪些屬性？您並非唯一遇到此問題的人——開發人員常在規格要求檔案 ID、段落計數或自訂時間戳記時卡關。  
@@ -286,10 +282,3 @@ A: Aspose.BarCode 可在單一 Macro PDF417 串流中處理最高 10 MB 的原
 - [使用 Aspose 條碼逐步建立 Pdf417 條碼指南](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose 條碼範例：在 C 中產生 Macro Pdf417](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [如何使用 Aspose 在 C 中產生 Pdf417 條碼影像](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

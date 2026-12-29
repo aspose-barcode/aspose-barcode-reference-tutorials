@@ -39,10 +39,6 @@ url: /zh-hant/net/codabar-encoding-and-checksum/codabar-checksum-calculation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生帶校驗碼的 Codabar 條碼 (Aspose.BarCode .NET)
 
 ## 快速解答
@@ -141,8 +137,6 @@ A: 建立單一個 `BarcodeGenerator`，在每次迭代時更新 `CodeText` 屬�
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using Aspose.BarCode.Generation;
 ```
@@ -177,8 +171,3 @@ gen.Save($"{path}CodabarChecksumMod16.png", BarCodeImageFormat.Png);
 - [在 Aspose.BarCode for .NET 中產生帶起止字元的 Codabar 條碼](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET 的完整教學與範例](/barcode/net/)
 - [產生 DataMatrix 條碼 – Aspose.BarCode 專業指南](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

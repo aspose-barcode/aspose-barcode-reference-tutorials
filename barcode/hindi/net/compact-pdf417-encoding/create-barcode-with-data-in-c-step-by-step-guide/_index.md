@@ -44,10 +44,6 @@ title: C# में डेटा के साथ बारकोड बना�
 url: /hi/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डेटा के साथ बारकोड बनाएं – पूर्ण प्रोग्रामिंग वॉकथ्रू
 
 क्या आपको कभी .NET ऐप में **डेटा के साथ बारकोड बनाना** पड़ा है लेकिन कौन से API कॉल्स इस्तेमाल करने हैं, यह नहीं पता था? आप अकेले नहीं हैं। चाहे आप इन्वेंट्री टैग कर रहे हों, टिकट प्रिंट कर रहे हों, या मोबाइल स्कैन में जानकारी एम्बेड कर रहे हों, बारकोड निर्माण में महारत हासिल करना किसी भी C# डेवलपर के लिए एक उपयोगी कौशल है।
@@ -219,8 +215,3 @@ namespace BarcodeDemo
 - [कैसे बनाएं बारकोड – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode बारकोड इमेज बनाएं – रोज़ और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [बारकोड PNG बनाएं – DataMatrix एस्पेक्ट रेशियो – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

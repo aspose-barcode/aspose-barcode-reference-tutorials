@@ -54,10 +54,6 @@ title: Fullständig guide för att skapa en Planet-streckkod i Python
 url: /sv/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komplett tutorial för streckkodsgenerator – skapa en Planet‑streckkod i Python
 
 Om du behöver en **barcode generator tutorial** som guidar dig genom att skapa en Planet‑streckkod, erbjuder den här guiden en färdig‑att‑köra lösning. Du lär dig hur du skapar en Planet‑streckkod, ställer in stapelbredd, konfigurerar tomma staplar och sparar resultatet som en PNG‑bild – allt i några koncisa steg.
@@ -188,17 +184,10 @@ Dessa utökningar låter dig bygga en fullständig streckkodsskapande motor som 
 
 Genom att följa denna **barcode generator tutorial** vet du nu hur du **create planet barcode**‑bilder med tomma staplar och hur du **generate planet barcode**‑filer som är lämpliga för postarbetsflöden. Experimentera med parametrarna, bädda in generatorn i dina applikationer och njut av pålitlig streckkodsutmatning varje gång.
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

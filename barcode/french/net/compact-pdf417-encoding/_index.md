@@ -54,10 +54,6 @@ url: /fr/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres PDF417 – Encodage Compact PDF417
 
 ## Introduction
@@ -145,9 +141,7 @@ La haute densité de données et la correction d’erreurs robuste du Compact PD
 
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to create barcode image with Aspose Barcode PDF417](./how-to-create-barcode-image-with-aspose-barcode-pdf417/)
-
 
 ### [c# barcode reader tutorial – read Macro PDF417 barcodes step by step](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 
@@ -155,9 +149,7 @@ La haute densité de données et la correction d’erreurs robuste du Compact PD
 
 ### [How to create PDF417 barcode in C# with a barcode generator](./how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
 
-
 ### [How to save barcode as PNG and enable compact mode in C#](./how-to-save-barcode-as-png-and-enable-compact-mode-in-c/)
-
 
 ### [Generate PDF417 barcode and create barcode image C#](./generate-pdf417-barcode-and-create-barcode-image-c/)
 
@@ -173,9 +165,7 @@ La haute densité de données et la correction d’erreurs robuste du Compact PD
 
 ### [Create PDF417 barcode in C# – complete guide](./create-pdf417-barcode-in-c-complete-guide/)
 
-
 ### [Create macro PDF417 barcode with Aspose.BarCode (C#)](./create-macro-pdf417-barcode-with-aspose-barcode-c/)
-
 
 ### [Créer des codes‑bars Compact PDF417](./compact-pdf417-basic-configuration/)
 Apprenez à générer des codes‑bars Compact PDF417 en utilisant Aspose.BarCode pour .NET. Guide complet avec des instructions étape par étape et des exemples de code.
@@ -386,13 +376,6 @@ Guide complet pour créer un code‑bars PDF417 en C# avec Aspose.BarCode, inclu
 ### [Comment créer une image de code‑bars avec PDF417 en utilisant Aspose.BarCode en C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)
 
 ### [Créer des codes‑bars Compact PDF417](./compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [Comment générer un code‑bars PDF417 en C# avec BarcodeGenerator](./how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
 

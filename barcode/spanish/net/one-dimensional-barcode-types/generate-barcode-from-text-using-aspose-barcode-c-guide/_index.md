@@ -60,10 +60,6 @@ title: Generar código de barras a partir de texto usando Aspose.BarCode – Gu�
 url: /es/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras a partir de texto usando Aspose.BarCode – Guía C#
 
 Generar código de barras a partir de texto usando Aspose.BarCode es sorprendentemente simple. En este tutorial recorreremos **cómo generar código de barras**, ajustaremos el diseño de columnas y, finalmente, **guardaremos la imagen del código de barras** como un archivo PNG. Ya sea que estés construyendo un sistema de tickets, una impresora de etiquetas de almacén, o simplemente experimentando con códigos estilo QR, los pasos a continuación te llevarán allí rápidamente.
@@ -236,8 +232,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Generar imagen de código de barras – Code 93 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

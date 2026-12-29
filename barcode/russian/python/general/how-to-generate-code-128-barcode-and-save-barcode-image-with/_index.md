@@ -37,10 +37,6 @@ title: Как сгенерировать штрих‑код Code 128 и со�
 url: /ru/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код Code 128 и сохранить изображение штрих‑кода с помощью Aspose.BarCode
 
 Если вам нужно **сгенерировать штрих‑код Code 128** и **сохранить изображение штрих‑кода** в проекте Python, этот учебник покажет точные шаги. С помощью `ExtCodetextBuilder` из Aspose.BarCode вы можете встроить обычный текст и сегменты Unicode в один полезный груз, а затем отрисовать результат в виде PNG‑файла.
@@ -169,8 +165,3 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /vi/java/advanced-settings-and-optimization/configuring-custom-size-barcode
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước mã vạch tùy chỉnh java với Aspose.BarCode
 
 ## Giới thiệu
@@ -209,11 +205,3 @@ Bằng cách thực hiện bảy bước đơn giản này, bạn có thể ki�
 - [Tạo Mã Vạch với Aspose - Đặt Kích Thước X & Y trong Java](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cách Tạo Mã Vạch trong Java: Tạo và Đặt Kích Thước cho Toàn Bộ Hình Ảnh](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Cách tạo nhãn mã vạch nhỏ trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

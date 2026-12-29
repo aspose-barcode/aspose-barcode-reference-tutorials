@@ -35,10 +35,6 @@ title: Cara membuat barcode pos di C# menggunakan Aspose
 url: /id/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat barcode pos dalam C# menggunakan Aspose
 
 Jika Anda perlu **create postal barcode** untuk alur kerja pengiriman, panduan ini menunjukkan langkah‑langkah tepat. Anda akan melihat cara mengkonfigurasi objek generator barcode C#, menyesuaikan dimensi, dan menghasilkan gambar PNG yang memenuhi standar pos.
@@ -159,8 +155,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Membuat Barcode ITF-14 .NET – Tutorial Komprehensif Aspose.BarCode](/barcode/english/net/)
 - [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Cara membuat zona tenang barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

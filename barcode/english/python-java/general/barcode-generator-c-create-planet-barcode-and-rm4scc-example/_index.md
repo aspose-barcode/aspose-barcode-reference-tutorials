@@ -30,10 +30,6 @@ title: Barcode generator C# – create Planet barcode and RM4SCC example
 url: /python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# – create Planet barcode and RM4SCC example
 
 If you need a **barcode generator C#** that can produce postal‑specific symbols, this guide shows you exactly how to **create Planet barcode** images with Aspose.BarCode. You’ll see how to configure the X‑dimension, generate a matching RM4SCC barcode, and save both as PNG files—all in a few concise steps.
@@ -196,17 +192,10 @@ You now have a **barcode generator C#** solution that can **create Planet barcod
 
 Feel free to adapt the code for batch processing or integrate it into an ASP.NET Core web service that returns barcode images on demand. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

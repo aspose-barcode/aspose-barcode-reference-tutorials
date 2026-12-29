@@ -60,10 +60,6 @@ title: Cách đọc mã vạch PDF417 trong C# – hướng dẫn chi tiết t�
 url: /vi/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc mã vạch PDF417 trong C# – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **cách đọc pdf417** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn mã nguồn chính xác và lý do cần thiết. Sau hai câu đầu tiên, bạn sẽ biết cách đọc ảnh mã vạch C# bằng lớp `BarCodeReader` phổ biến, và sẽ có một ví dụ sẵn sàng chạy để trích xuất mọi siêu dữ liệu Macro PDF417.
@@ -252,8 +248,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

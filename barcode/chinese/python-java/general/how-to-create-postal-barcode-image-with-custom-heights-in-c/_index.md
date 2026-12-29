@@ -30,10 +30,6 @@ title: 如何在 C# 中创建具有自定义高度的邮政条形码图像
 url: /zh/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建自定义高度的邮政条形码图像
 
 如果您需要 **创建邮政条形码图像** 用于邮件标签，本教程将向您展示完整步骤。您将学习如何生成 Planet 条形码、调整条码高度，并将结果保存为 PNG 文件——全部使用 Aspose.BarCode for .NET 库。
@@ -211,8 +207,3 @@ class Program
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

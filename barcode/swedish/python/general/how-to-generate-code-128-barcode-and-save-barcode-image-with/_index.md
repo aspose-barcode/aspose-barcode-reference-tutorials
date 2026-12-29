@@ -35,10 +35,6 @@ title: Hur man genererar Code 128‑streckkod och sparar streckkodsbilden med 
 url: /sv/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar Code 128 streckkod och sparar streckkodsbild med Aspose.BarCode
 
 Om du behöver **generera Code 128 streckkod** och **spara streckkodsbild** i ett Python‑projekt, visar den här handledningen de exakta stegen. Med Aspose.BarCode:s `ExtCodetextBuilder` kan du bädda in vanlig text och Unicode‑segment i en enda payload, och sedan rendera resultatet som en PNG‑fil.
@@ -165,8 +161,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera Code128 streckkod med Aspose.Barcode Python – Fullständig guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Hur man genererar streckkod i Python – komplett steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

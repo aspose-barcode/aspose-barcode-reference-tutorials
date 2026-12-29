@@ -34,10 +34,6 @@ title: Cómo crear un PNG de código de barras con una relación de aspecto pers
 url: /es/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un PNG de código de barras con una relación de aspecto personalizada en C#
 
 Si necesitas **crear un PNG de código de barras** en C#, esta guía te muestra **cómo establecer la relación de aspecto** 15 para un código de barras DataBar apilado omnidireccional. Revisaremos cada llamada a la API, explicaremos por qué la relación de aspecto es importante y te proporcionaremos un ejemplo completo y ejecutable que puedes insertar en cualquier proyecto .NET.
@@ -179,8 +175,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear imágenes PNG de databar con C# y Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
 - [Cómo crear un código de barras databar apilado en C# con Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Personalizar la relación de aspecto del databar apilado omnidireccional en .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

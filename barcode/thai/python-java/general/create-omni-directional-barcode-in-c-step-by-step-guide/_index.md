@@ -56,10 +56,6 @@ title: สร้างบาร์โค้ดหลายทิศทางใ�
 url: /th/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด omni-directional ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยสงสัยไหมว่าการสร้างบาร์โค้ด C# ที่สอดคล้องกับสัญลักษณ์ GS1 DataBar Omni‑Directional เป็นอย่างไร? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะ **สร้างบาร์โค้ด omni-directional** ตั้งแต่ต้น ปรับ X‑dimension และปรับความสูงของบาร์—ทั้งหมดโดยใช้ไลบรารี Aspose.BarCode.
@@ -223,8 +219,3 @@ namespace OmniDirectionalDemo
 - [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hogyan építsünk fel egy vonalkód-generátor példát C#-ban a DataBar
 url: /hu/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vonalkód generátor példa – DataBar Expanded Stacked vonalkódok létrehozása C#-ban
 
 Ha szükséged van egy **barcode generator example**-ra, amely .NET projektben működik, ez az útmutató pontosan megmutatja, hogyan generálj vonalkódot C#-ban az Aspose.BarCode könyvtár segítségével. Megmutatjuk, hogyan konfigurálj egy DataBar Expanded Stacked vonalkódot oszlop‑alapú és sor‑alapú elrendezésben is, és kapsz egy azonnal futtatható kódot, amely PNG képeket állít elő.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása & kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [Aspose.BarCode Databar vonalkód generálása .NET API-val – Sor és oszlop konfiguráció](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Vonalkód generátor példa C#-ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

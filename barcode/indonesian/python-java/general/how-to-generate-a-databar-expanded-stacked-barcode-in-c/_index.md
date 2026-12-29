@@ -67,10 +67,6 @@ title: Cara menghasilkan barcode databar expanded stacked di C#
 url: /id/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode databar expanded stacked di C#
 
 Jika Anda perlu menghasilkan barcode **databar expanded stacked** di C#, panduan ini akan menunjukkan cara melakukannya. Simbologi databar expanded stacked ideal untuk mengkodekan sejumlah besar data dalam bentuk yang kompak, dan Anda dapat membuat gambar hanya dengan beberapa baris kode. Anda juga akan belajar cara **menghasilkan gambar barcode** dalam berbagai format dan menyesuaikan baris atau kolom untuk lingkungan pemindaian Anda.
@@ -299,7 +295,6 @@ namespace DatabarExpandedStackedDemo
 
 **Output yang diharapkan**
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -307,8 +302,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [Cara membuat contoh generator barcode di C# dengan DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

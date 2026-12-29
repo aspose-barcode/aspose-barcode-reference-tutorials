@@ -63,10 +63,6 @@ url: /id/net/codablock-f-encoding/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode 2D ASP.NET dengan Pengkodean Codablock F
 
 Dalam tutorial ini Anda akan **create 2d barcode aspnet** proyek yang menggunakan Codablock F – format linear bertumpuk yang kompak ideal untuk data ber‑kepadatan tinggi. Kami akan membahas cara menyesuaikan rasio aspek, mengonfigurasi baris dan kolom, serta merender barcode sebagai gambar yang dapat Anda sematkan dalam UI .NET apa pun. Pada akhir tutorial Anda akan memiliki potongan kode siap produksi yang dapat Anda masukkan ke dalam aplikasi ASP.NET Core, MVC, atau WebForms.
@@ -143,15 +139,8 @@ A: A valid Aspose.BarCode license is mandatory for production. A free trial is a
 **Diuji Dengan:** Aspose.BarCode for .NET 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menyesuaikan Barcode - Rasio Aspek Codablock F dengan Aspose.BarCode untuk .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

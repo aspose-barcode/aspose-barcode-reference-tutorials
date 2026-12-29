@@ -68,10 +68,6 @@ url: /ru/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить размеры штрихкода в Java с помощью Aspose
 
 Когда вам нужно **create barcode with Aspose** для этикеток, билетов или инвентарных меток, контроль точного размера каждой полосы имеет решающее значение. В этом руководстве вы узнаете **how to customize barcode** размеры — как X‑dimension (ширина узкой полосы), так и Y‑dimension (общая высота полосы) — используя Aspose.BarCode Java API. К концу вы сможете **customize barcode**, **generate barcode image java**, и уверенно **create barcode with aspose** для любого проекта на Java.
@@ -218,10 +214,3 @@ A: Да, временную лицензию можно запросить на 
 - [Настройка размера штрихкода Java — точные размеры с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Как создать небольшие этикетки со штрихкодом в Java с Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [Установка отступов штрихкода Java — настройка интервалов изображения штрихкода с Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

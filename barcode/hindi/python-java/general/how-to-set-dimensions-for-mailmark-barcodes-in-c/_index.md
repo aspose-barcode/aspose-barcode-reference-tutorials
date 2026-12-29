@@ -35,10 +35,6 @@ title: C# में Mailmark बारकोड के आयाम कैसे
 url: /hi/python-java/general/how-to-set-dimensions-for-mailmark-barcodes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Mailmark बारकोड के आयाम कैसे सेट करें
 
 यदि आपको C# में Mailmark बारकोड के **आयाम कैसे सेट करें** की आवश्यकता है, तो यह गाइड सटीक चरण दिखाता है। आप देखेंगे कि X‑dimension और बार की ऊँचाई कैसे कॉन्फ़िगर करें, फिर अतिरिक्त टूलिंग के बिना बारकोड को PNG इमेज के रूप में सहेजें।
@@ -178,8 +174,3 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 - [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/english/net/itf-14-barcode-customization/)
 - [Aspose.BarCode for .NET के साथ पैच कोड बारकोड कैसे कॉन्फ़िगर करें](/barcode/english/net/patch-code-configuration/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

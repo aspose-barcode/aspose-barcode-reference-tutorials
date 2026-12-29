@@ -56,10 +56,6 @@ title: Cara menghasilkan gambar barcode dengan MacroPdf417 di C#
 url: /id/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan gambar barcode dengan MacroPdf417 di C#
 
 Jika Anda perlu **menghasilkan gambar barcode** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya dengan **Aspose.BarCode for .NET**. Kami akan menjelaskan cara membuat **barcode MacroPdf417**, mengonfigurasi metadata-nya, dan menyimpan hasilnya sebagai file PNG.
@@ -184,8 +180,6 @@ Ukuran file gambar akan kira‑kira 30‑40 KB, tergantung pada `XDimension` d
 1. **Pemeriksaan visual** – Barcode harus menampilkan serangkaian kolom bertumpuk dengan zona tenang (margin putih) di sekelilingnya.  
 2. **Uji decoding** – Gunakan aplikasi pemindai barcode atau kelas Aspose.BarCode `BarCodeReader` untuk membaca kembali gambar dan memastikan semua bidang metadata tersemat dengan benar.  
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -193,8 +187,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat gambar barcode PDF417 dengan Aspose.BarCode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Cara menghasilkan barcode dengan teks khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Cara membaca barcode dari gambar menggunakan C# dengan Aspose.BarCode – panduan langkah demi langkah](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

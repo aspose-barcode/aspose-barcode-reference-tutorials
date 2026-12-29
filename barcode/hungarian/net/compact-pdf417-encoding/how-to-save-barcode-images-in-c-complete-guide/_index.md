@@ -56,10 +56,6 @@ title: Hogyan menthetünk vonalkód képeket C#-ban – teljes útmutató
 url: /hu/net/compact-pdf417-encoding/how-to-save-barcode-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a vonalkód képeket C#‑ban – teljes útmutató
 
 Ha **hogyan mentse el a vonalkódot** képeket kell mentenie egy .NET alkalmazásban, ez a bemutató egy kész‑a‑futtatásra megoldást mutat be. Megtanulja, hogyan generáljon PDF417 vonalkódokat, alkalmazzon Code 128 emulációt, és írja a keletkezett PNG fájlokat a lemezre.
@@ -229,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az 
 - [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan mentse el a PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

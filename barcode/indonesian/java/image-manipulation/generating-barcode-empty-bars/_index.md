@@ -15,10 +15,6 @@ url: /id/java/image-manipulation/generating-barcode-empty-bars/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Barcode Code128 dengan Bar Kosong di Java
 
 ## Pendahuluan
@@ -145,10 +141,3 @@ J: Ya – buat instance baru `BarcodeGenerator` di dalam loop Anda atau gunakan 
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.BarCode for Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: كيفية حفظ الباركود وتوليد PDF417 باستخدام A
 url: /ar/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود وإنشاء PDF417 باستخدام Aspose في C#
 
 كيفية حفظ الباركود باستخدام Aspose.BarCode في C# هي حاجة شائعة عندما تحتاج إلى تضمين بيانات في ملف صورة. يوضح هذا الدليل العملية الكاملة لإنشاء باركود PDF417 مع بيانات ماكرو‑metadata وحفظ النتيجة كصورة PNG. في النهاية ستعرف **كيفية إنشاء PDF417**، **كيفية ضبط خيارات PDF417**، والأهم من ذلك، **كيفية حفظ ملفات الباركود** برمجياً.
@@ -189,8 +185,3 @@ Aspose.BarCode يوفّر العديد من المعاملات الخاصة بـ
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء باركود في C# باستخدام Aspose.BarCode وإضافة بيانات ميتا](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

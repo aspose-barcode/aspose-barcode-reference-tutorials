@@ -9,10 +9,6 @@ url: /zh/java/document-barcode-recognition/recognizing-unicode-barcodes/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中识别 Unicode 条形码
 
 ## 介绍
@@ -162,10 +158,3 @@ A: 支持。使用 PDF 文件路径创建 `BarCodeReader`，库会自动遍历�
 **最后更新：** 2025-12-21  
 **测试环境：** Aspose.BarCode for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

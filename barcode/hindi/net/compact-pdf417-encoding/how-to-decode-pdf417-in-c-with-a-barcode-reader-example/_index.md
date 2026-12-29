@@ -32,10 +32,6 @@ title: C# में बारकोड रीडर उदाहरण के �
 url: /hi/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बारकोड रीडर उदाहरण के साथ PDF417 डिकोड कैसे करें
 
 यदि आपको C# में PDF417 डिकोड करने की आवश्यकता है, तो यह गाइड आपको इमेज फ़ाइल से PDF417 डिकोड करने का सटीक तरीका दिखाता है। आप इमेज से बारकोड पढ़ना, विस्तारित Macro PDF417 फ़ील्ड्स तक पहुंचना, और समाधान को किसी भी .NET प्रोजेक्ट में एकीकृत करना सीखेंगे।
@@ -230,8 +226,3 @@ Decoding complete.
 - [C# में PDF417 पढ़ने का तरीका – पूर्ण बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Aspose के साथ C# में PDF417 बारकोड इमेज जेनरेट करना](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [इमेज से बारकोड पढ़ें – C# बारकोड रीडर उदाहरण](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

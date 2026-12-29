@@ -60,10 +60,6 @@ title: Hur man ställer in bredd och justerar höjd för en GS1 DataBar omnidire
 url: /sv/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in bredd och justerar höjd för en GS1 DataBar Omni‑Directional streckkod i C#
 
 Att ställa in bredden på en GS1 DataBar Omni‑Directional streckkod är en vanlig uppgift när du behöver exakt dimensionering för skanningsutrustning. I den här handledningen kommer du också att lära dig **hur man ändrar höjd** så att streckkoden passar din layout perfekt. Guiden går igenom hela processen, från projektuppsättning till ett fullt körbart kodexempel.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Exempel på streckkodsgenerator i C# – ställ in bredd och höjd](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [Hur man använder en streckkodsgenerator i C# för att skapa DataBar Omni‑directional streckkoder](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

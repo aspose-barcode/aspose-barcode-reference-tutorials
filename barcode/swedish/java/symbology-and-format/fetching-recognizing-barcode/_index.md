@@ -16,10 +16,6 @@ url: /sv/java/symbology-and-format/fetching-recognizing-barcode/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs streckkod Java – Hämta och känna igen streckkoder
 
 ## Introduktion
@@ -149,10 +145,3 @@ A: You can get a temporary license **[here](https://purchase.aspose.com/temporar
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

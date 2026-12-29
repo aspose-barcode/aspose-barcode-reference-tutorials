@@ -33,10 +33,6 @@ title: バーコードジェネレーターのチュートリアル：バーコ�
 url: /ja/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バーコードジェネレータチュートリアル：バーコードの作成とカスタマイズ
 
 **barcode generator tutorial** が必要な方へ。このガイドでは、テキストからバーコードを作成し、外観をカスタマイズし、画像としてエクスポートするまでの全工程を解説します。出荷ラベルシステムや製品在庫ツールを構築する場合でも、数行のコードでバーコードのサイズ、色、ファイル形式をカスタマイズする方法が分かります。
@@ -187,8 +183,3 @@ Happy coding!
 - [Aspose.BarCode を使用した Java でのバーコードテキストの生成と配置方法 – テキストとスタイリングのカスタマイズ](/barcode/english/java/text-and-styling/)
 - [Aspose.BarCode を使用した Java での code128 バーコード画像の作成方法](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Aspose.BarCode を使用した Java でのバーコード画像の生成方法](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

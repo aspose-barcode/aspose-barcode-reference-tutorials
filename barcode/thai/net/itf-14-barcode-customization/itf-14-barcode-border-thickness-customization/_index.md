@@ -74,10 +74,6 @@ url: /th/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ดป้ายสินค้าโดยมีขอบ ITF-14 ใน .NET
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **สร้างบาร์โค้ดป้ายสินค้า** โดยการปรับแต่งขอบของบาร์โค้ด ITF‑14 ด้วย Aspose.BarCode สำหรับ .NET เราจะอธิบายการตั้งค่าชนิดของขอบ การปรับความหนา และการบันทึกผลลัพธ์เป็นภาพ PNG คุณภาพสูง—เหมาะสำหรับป้ายสินค้า ป้ายจัดส่ง หรือกระบวนการจัดการสินค้าคงคลังใด ๆ
@@ -208,10 +204,3 @@ A: ขอรับใบอนุญาตทดลอง [request a temporary
 - [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทแนะนำ Aspose.BarCode อย่างครบถ้วน](/barcode/net/)
 - [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [สร้างบาร์โค้ด PNG ด้วย Aspose.BarCode สำหรับ .NET: บาร์มิติเดียวที่เติมเต็ม](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

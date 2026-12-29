@@ -52,10 +52,6 @@ url: /ar/java/barcode-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود جافا باستخدام Aspose.BarCode API
 
 في هذا الدليل الشامل ستتعلم كيفية إنشاء باركود جافا باستخدام Aspose.BarCode، أكثر مكتبة باركود جافا غنية بالميزات في السوق. سواء كنت تبني طابعة ملصقات سطح مكتب، أو نظام جرد ويب، أو خط أنابيب معالجة دفعات آلي، فإن الخطوات أدناه تمنحك تحكمًا كاملاً في اختيار الترميز، الأبعاد البصرية، والخيارات المتقدمة مثل رموز الباتش. في نهاية البرنامج التعليمي ستكون قادرًا على إنشاء باركود عالي الجودة يلتزم بالمواصفات الصناعية ويعمل على نطاق واسع.
@@ -164,11 +160,3 @@ Aspose.BarCode يقدم أداءً قابلًا للقياس: يمكنه إنش�
 - [كيفية إنشاء باركود code128 جافا وضبط ارتفاع الشريط](/barcode/java/barcode-configuration/setting-bars-height/)
 - [إنشاء باركود باستخدام Aspose - ضبط أبعاد X & Y في جافا](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

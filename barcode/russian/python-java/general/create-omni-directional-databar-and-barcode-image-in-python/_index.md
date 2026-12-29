@@ -34,10 +34,6 @@ title: Создайте всенаправленный DataBar и изображ
 url: /ru/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание omni directional databar и изображения штрихкода в Python
 
 Если вам нужно **создать omni directional databar** в проекте на Python, это руководство покажет, как это сделать, а также как **создать изображение штрихкода в Python** с использованием библиотеки Aspose.BarCode. Вы получите готовый к запуску скрипт, который генерирует два PNG‑файла с разными соотношениями сторон.
@@ -212,8 +208,3 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 - [Генерация изображения штрихкода – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Создание изображения штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Как создать изображение штрихкода и отобразить его в Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

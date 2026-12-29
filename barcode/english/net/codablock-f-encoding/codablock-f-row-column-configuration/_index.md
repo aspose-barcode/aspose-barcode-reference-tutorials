@@ -50,10 +50,6 @@ schemas:
       See the docs [here](https://reference.aspose.com/barcode/net/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure Codablock F Rows & Columns in Aspose.BarCode for .NET
 
 In this step‑by‑step tutorial you’ll **create barcode image c#** by configuring Codablock F rows and columns with Aspose.BarCode for .NET. Codablock F is a high‑density 2D barcode widely used for **generate shipping label barcode** applications such as parcel tracking, warehouse inventory, and freight documentation. We’ll walk through each example, explain why each setting matters, and show you how to match the barcode size to your label specifications.
@@ -191,15 +187,8 @@ A: The official documentation provides additional samples and advanced scenarios
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Customize Barcode - Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Comprehensive Tutorials and Examples of Aspose.BarCode for .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

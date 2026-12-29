@@ -61,10 +61,6 @@ title: Comment définir la largeur et ajuster la hauteur d’un code‑barres GS
 url: /fr/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la largeur et ajuster la hauteur d'un code‑barres GS1 DataBar Omni‑Directional en C#
 
 Définir la largeur d'un code‑barres GS1 DataBar Omni‑Directional est une tâche fréquente lorsque vous avez besoin d'une taille précise pour les équipements de lecture. Dans ce tutoriel, vous apprendrez également **comment modifier la hauteur** afin que le code‑barres s'adapte parfaitement à votre mise en page. Le guide vous accompagne tout au long du processus complet, de la configuration du projet à un exemple de code entièrement exécutable.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

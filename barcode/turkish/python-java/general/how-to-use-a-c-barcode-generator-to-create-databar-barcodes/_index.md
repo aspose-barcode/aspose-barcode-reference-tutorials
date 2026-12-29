@@ -35,10 +35,6 @@ title: C# barkod üreteci kullanarak özelleştirilmiş sütun ve satırlarla Da
 url: /tr/python-java/general/how-to-use-a-c-barcode-generator-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# barcode generator kullanarak özel sütun ve satırlarla DataBar barkodları oluşturma
 
 Eğer kesin sütun ve satır yapılandırmalarıyla DataBar barkodları üretebilen bir **c# barcode generator**'a ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Sütun ve satır ayarlamanın neden önemli olduğunu göreceksiniz ve 4 sütunlu ve 3 satırlı bir DataBar Expanded Stacked barkod oluşturan, tamamen çalıştırılabilir bir örnek elde edeceksiniz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

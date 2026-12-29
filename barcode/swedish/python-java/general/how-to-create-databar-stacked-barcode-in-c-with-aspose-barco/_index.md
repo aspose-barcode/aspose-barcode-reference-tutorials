@@ -46,10 +46,6 @@ title: Hur man skapar staplad databar‑streckkod i C# med Aspose.Barcode
 url: /sv/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar databar staplad streckkod i C# med Aspose.Barcode
 
 Om du behöver **skapa databar staplad streckkod** i en .NET‑applikation, ger den här guiden dig en komplett, färdig‑att‑köra‑lösning. Du kommer att se exakt hur du konfigurerar antalet kolumner, justerar rader och sparar resultatet som en PNG‑fil — allt med Aspose.Barcode för .NET‑biblioteket.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Barcode Generator C# – Skapa DataBar Expanded Stacked‑bilder](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [databar expanded stacked barcode guide – hur man genererar och dimensionerar den i C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [Generera Aspose.BarCode Databar‑streckkod med .NET‑API – Rad‑ och kolumnkonfiguration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية إنشاء الباركود في C# – دليل Aspose.BarCod
 url: /ar/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود في C# – دليل Aspose.BarCode الكامل
 
 هل تساءلت يومًا **كيفية إنشاء باركود** في تطبيق .NET دون التعامل مع شفرة الصورة منخفضة المستوى؟ لست الوحيد. في العديد من مشاريع الشركات نحتاج إلى **إنشاء باركود باستخدام Aspose** للفواتير، ملصقات الشحن، أو تتبع المخزون، وتُجعل المكتبة ذلك سهلًا بشكل مدهش.
@@ -241,8 +237,3 @@ Voilà—سيظهر ملفا PNG للباركود بشكل مثالي في ال�
 - [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية تخصيص باركود - نسبة عرض Codablock F باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

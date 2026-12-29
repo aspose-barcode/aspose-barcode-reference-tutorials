@@ -56,10 +56,6 @@ title: Cómo guardar códigos de barras en C# – Generar códigos de barras PDF
 url: /es/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un código de barras en C# – Generar códigos PDF417
 
 ¿Alguna vez te has preguntado **cómo guardar códigos de barras** directamente desde tu aplicación C#? Tal vez estés construyendo un sistema de tickets, un rastreador de inventario, o simplemente necesites una forma rápida de incrustar datos en un formato imprimible. Sea cual sea el caso, has llegado al lugar correcto. En esta guía recorreremos paso a paso los pasos exactos para generar un código de barras PDF417 y guardarlo como archivo PNG—sin bibliotecas misteriosas, sin trucos ocultos.
@@ -221,17 +217,10 @@ Incluso con una biblioteca robusta, los desarrolladores suelen tropezar con algu
 
 4. **
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

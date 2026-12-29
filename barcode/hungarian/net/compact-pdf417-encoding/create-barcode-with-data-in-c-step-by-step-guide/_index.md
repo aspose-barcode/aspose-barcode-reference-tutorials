@@ -45,10 +45,6 @@ title: Vonalkód létrehozása adatokkal C#‑ban – Lépésről lépésre útm
 url: /hu/net/compact-pdf417-encoding/create-barcode-with-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód létrehozása adatokkal C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **vonalkód létrehozására adatokkal** egy .NET alkalmazásban, de nem tudtad, melyik API‑hívásokat kell használni? Nem vagy egyedül. Akár készletet címkézel, jegyeket nyomsz, vagy információt ágyazol be egy mobil szkennelésbe, a vonalkód készítésének elsajátítása hasznos képesség minden C# fejlesztő számára.
@@ -218,8 +214,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Vonalkód PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hu/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot és adjuk hozzá PDF-hez Java-ban
 
 ## Bevezetés
@@ -197,11 +193,3 @@ Fejlessze Java alkalmazásait vonalkód felismeréssel az Aspose.BarCode for Jav
 - [Hogyan olvassunk vonalkódot PDF-ből Java-ban az Aspose.BarCode használatával](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Vonalkód generálása Java-ban az Aspose.BarCode segítségével – Szimbólumkészlet megadása](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Hogyan generáljunk vonalkódot Java-ban: Kép teljes méretének létrehozása és beállítása](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

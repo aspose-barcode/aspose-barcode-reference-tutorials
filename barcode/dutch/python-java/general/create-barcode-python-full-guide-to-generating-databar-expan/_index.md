@@ -60,10 +60,6 @@ title: Barcode maken met Python – Volledige gids voor het genereren van Databa
 url: /nl/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Barcode Python – Volledige Gids voor het Genereren van Databar Expanded Stacked
 
 Heb je ooit **create barcode python** moeten gebruiken maar wist je niet welke bibliotheek je moet kiezen of hoe de API werkt? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst machine‑leesbare symbolen in hun apps willen integreren.  
@@ -284,8 +280,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe barcode java genereren: Maak een exacte barcode‑afbeelding](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Hoe code128 barcode Java maken en balkhoogte instellen](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Hoe Aztec barcode genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

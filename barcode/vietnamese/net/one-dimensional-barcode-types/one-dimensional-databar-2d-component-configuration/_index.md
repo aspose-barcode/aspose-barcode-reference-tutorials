@@ -10,10 +10,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu Hình Thành Phần Databar 2D Một Chiều
 
 Trong hướng dẫn này, bạn sẽ **tạo trình tạo mã vạch Aspose** cho thành phần Databar 2D Một Chiều bằng thư viện Aspose.BarCode .NET. Dù bạn đang xây dựng nhãn bán lẻ, thẻ tồn kho, hay bất kỳ ứng dụng nào cần dữ liệu gọn gàng, mật độ cao, hướng dẫn này sẽ dẫn bạn qua mọi bước — từ thiết lập dự án đến lưu các hình ảnh PNG cuối cùng.
@@ -140,10 +136,3 @@ A: Tăng giá trị `XDimension` và đảm bảo độ tương phản đủ gi�
 **Cập nhật lần cuối:** 2026-02-28  
 **Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

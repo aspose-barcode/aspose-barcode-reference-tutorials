@@ -13,10 +13,6 @@ weight: 17
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dostosować wysokość kodu kreskowego dla jednowymiarowego Databar
 
 W świecie automatycznego etykietowania **jak dostosować wysokość kodu kreskowego** może decydować o sukcesie lub niepowodzeniu skanowania. Dzięki Aspose.BarCode for .NET uzyskasz kontrolę piksel‑po‑pikselu nad każdym elementem, w tym nad wysokością pasków. Ten samouczek przeprowadzi Cię krok po kroku przez zmianę wysokości kodu kreskowego (w pikselach) dla jednowymiarowego Databar, abyś mógł dopasować wynik do wymagań opakowania, druku lub interfejsu użytkownika. Zaczynajmy!
@@ -133,10 +129,3 @@ W tym samouczku omówiliśmy **jak dostosować wysokość kodu kreskowego** dla 
 **Ostatnia aktualizacja:** 2026-02-28  
 **Testowano z:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

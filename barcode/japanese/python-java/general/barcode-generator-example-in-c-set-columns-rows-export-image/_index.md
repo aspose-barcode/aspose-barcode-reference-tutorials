@@ -53,10 +53,6 @@ title: C# バーコードジェネレータの例 – 列・行の設定と画�
 url: /ja/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のバーコードジェネレータ例 – 完全ガイド
 
 DataBar Expanded Stacked バーコードを、列や行のレイアウトを調整しながら画像としてエクスポートする **バーコードジェネレータ例** を作りたいと思ったことはありませんか？同じ悩みを抱える開発者は多いです。カスタムレイアウトオプションを備えた DataBar Expanded Stacked バーコードを手軽に生成する方法が必要です。このチュートリアルでは、**列の設定方法**、**行の設定方法**、そして最終的に **バーコード画像** をエクスポートする手順をステップバイステップで解説し、クリーンで本番環境でも使えるコードを提供します。
@@ -275,8 +271,3 @@ C# でバーコード画像を作成する際の質問や、特定のラベル�
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

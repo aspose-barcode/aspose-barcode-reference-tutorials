@@ -66,10 +66,6 @@ url: /fr/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un code-barres et l'ajouter à un PDF en Java
 
 ## Introduction
@@ -199,10 +195,3 @@ Améliorez vos applications Java avec la reconnaissance de codes-barres grâce �
 - [Comment lire un code-barres depuis un PDF en Java avec Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Générer un code-barres en Java avec Aspose.BarCode – Spécification de la symbologie](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Comment générer un code-barres en Java : création et définition de la taille de l'image complète](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

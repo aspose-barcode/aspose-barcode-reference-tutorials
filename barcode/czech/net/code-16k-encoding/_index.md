@@ -36,10 +36,6 @@ url: /cs/net/code-16k-encoding/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přizpůsobit čárový kód – Kódování Code 16K v .NET
 
 ## Úvod
@@ -113,14 +109,8 @@ A: Použijte metodu `Validate` z Aspose.BarCode nebo jakýkoli třetí nástroj 
 **Testováno s:** Aspose.BarCode 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [tutorial generátoru čárových kódů c# – Přizpůsobit poměry stran čárového kódu Code 16K pomocí Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Komplexní tutoriály a příklady Aspose.BarCode pro .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

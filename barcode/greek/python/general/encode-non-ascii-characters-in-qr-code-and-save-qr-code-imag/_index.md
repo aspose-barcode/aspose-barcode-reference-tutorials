@@ -40,10 +40,6 @@ title: Κωδικοποίηση μη ASCII χαρακτήρων σε κώδικ�
 url: /el/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-imag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κωδικοποίηση μη ASCII χαρακτήρων σε QR code και αποθήκευση εικόνας QR code
 
 Αν χρειάζεται να **κωδικοποιήσετε μη ASCII χαρακτήρες** σε ένα QR code, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε και στη συνέχεια **να αποθηκεύσετε την εικόνα QR code** στο δίσκο. Είτε διαχειρίζεστε ρωσικά, κινέζικα ή emoji, το ExtCodetextBuilder σας επιτρέπει να συνδυάσετε απλό κείμενο και τμήματα κωδικοποιημένα με ECI χωρίς χειροκίνητη διαχείριση byte.
@@ -209,8 +205,3 @@ QR code saved to output/qr_extended.png
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Οδηγός πλήρης](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Δημιουργία barcode Code128 με Aspose.Barcode Python – Οδηγός πλήρης](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
 - [Εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη barcode Python – Οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

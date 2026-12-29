@@ -33,10 +33,6 @@ title: كيفية إنشاء باركود بريدي في C# بأبعاد مخص
 url: /ar/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود بريدي في C# بأبعاد مخصصة
 
 إذا كنت بحاجة إلى إنشاء باركود بريدي في C#، فإن هذا الدليل يوضح لك سير العمل الكامل. ستتعرف على كيفية التحكم في ارتفاع الخط، وضبط بُعد X للباركود، واختيار تنسيق صورة الباركود المناسب.
@@ -231,8 +227,3 @@ class Program
 - [كيفية إنشاء وضبط ارتفاع الباركود لشريط البيانات أحادي البعد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [إنشاء صورة باركود – Code 93 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

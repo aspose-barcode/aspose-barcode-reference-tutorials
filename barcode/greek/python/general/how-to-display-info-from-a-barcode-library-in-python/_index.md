@@ -64,10 +64,6 @@ title: Πώς να εμφανίσετε πληροφορίες από μια β�
 url: /el/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εμφανίσετε πληροφορίες από μια βιβλιοθήκη barcode σε Python
 
 Αν χρειάζεστε **πώς να εμφανίσετε πληροφορίες** από μια βιβλιοθήκη barcode, αυτός ο οδηγός σας δείχνει ακριβώς πώς να ανακτήσετε και να εκτυπώσετε το όνομα προϊόντος, τους αριθμούς έκδοσης, την έκδοση assembly και την ημερομηνία κυκλοφορίας. Η λύση λειτουργεί με το τυπικό πακέτο `barcode` και απαιτεί μόνο λίγες γραμμές κώδικα, ώστε να το προσθέσετε σε οποιοδήποτε script άμεσα.
@@ -269,8 +265,3 @@ print("Python:", sys.version.split()[0])
 - [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Πώς να δημιουργήσετε Barcode σε C# – Πλήρης Οδηγός Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Vytvořte PNG čárový kód v Pythonu – kompletní průvodce
 url: /cs/python-java/general/create-barcode-png-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření barcode PNG v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **create barcode PNG**, ale nebyli jste si jisti, kterou knihovnu nebo nastavení použít? Nejste v tom sami. V mnoha inventárních nebo pokladních systémech je první krok převést surová data na ostrý PNG obrázek, který skenery milují.  
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit code128 čárový kód v Java a nastavit výšku čáry](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Vytvořit Barcode PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

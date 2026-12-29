@@ -54,10 +54,6 @@ title: Hur man genererar en streckkodsbild med MacroPdf417 i C#
 url: /sv/net/compact-pdf417-encoding/how-to-generate-barcode-image-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar streckkodbild med MacroPdf417 i C#
 
 Om du behöver **generera streckkodbild** i en .NET-applikation visar den här guiden exakt hur du gör det med **Aspose.BarCode for .NET**. Vi går igenom att skapa en **MacroPdf417 streckkod**, konfigurera dess metadata och spara resultatet som en PNG‑fil.
@@ -182,8 +178,6 @@ Bildfilens storlek blir ungefär 30‑40 KB, beroende på valt `XDimension` oc
 1. **Visuell inspektion** – Streckkoden ska visa en serie staplade kolumner med ett tyst område (vitt marginal) runt omkring.  
 2. **Avkodningstest** – Använd en streckkodsläsarapp eller Aspose.BarCode `BarCodeReader`‑klassen för att läsa tillbaka bilden och bekräfta att alla metadatafält är korrekt inbäddade.  
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -191,8 +185,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Generera PDF417 streckkodbild med Aspose.BarCode i C# – steg‑för‑steg guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 - [Hur man genererar streckkod med anpassad text med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
 - [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

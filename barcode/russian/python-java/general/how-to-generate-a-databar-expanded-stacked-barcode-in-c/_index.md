@@ -67,10 +67,6 @@ title: Как сгенерировать расширенный штабелир
 url: /ru/python-java/general/how-to-generate-a-databar-expanded-stacked-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код Databar Expanded Stacked на C#
 
 Если вам нужно создать **databar expanded stacked** штрих‑код на C#, это руководство покажет, как это сделать. Символика databar expanded stacked идеальна для кодирования большого объёма данных в компактной форме, и вы можете создать изображение всего в несколько строк кода. Вы также узнаете, как **генерировать файлы изображений штрих‑кода** в разных форматах и настраивать количество строк или колонок под вашу среду сканирования.
@@ -299,17 +295,10 @@ namespace DatabarExpandedStackedDemo
 
 **Ожидаемый вывод**
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
 - [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
 - [How to build a barcode generator example in C# with DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
 - [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

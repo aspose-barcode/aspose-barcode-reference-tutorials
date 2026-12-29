@@ -37,10 +37,6 @@ title: C#'ta özel yükseklikte barkod resmi oluştur
 url: /tr/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Özel Yükseklikte Barkod Görüntüsü Oluşturma
 
 Barkod görüntüsü **oluşturmanız** ve boyutlarını kontrol etmeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.BarCode .NET kütüphanesini kullanarak bir GS1‑Databar Omni‑Directional barkod oluşturabilir, ardından **yüksekliği nasıl ayarlayacağınızı** herhangi bir düzen gereksinimine göre öğrenebilirsiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [C#'ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barkod jeneratör örneği – Planet ve RM4SCC barkodlarını özel yükseklikle oluşturma](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [C#'ta rm4scc barkodu oluşturma ve yüksekliğini kontrol etme](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

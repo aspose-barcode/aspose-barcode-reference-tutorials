@@ -51,10 +51,6 @@ title: Cách tạo hình ảnh mã vạch bằng C# và Aspose.BarCode
 url: /vi/python-java/general/how-to-create-barcode-image-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ảnh mã vạch c# với Aspose.BarCode
 
 Nếu bạn cần **tạo ảnh mã vạch c#** nhanh chóng, hướng dẫn này sẽ đưa bạn qua một ví dụ hoàn chỉnh, có thể chạy ngay. Dù bạn đang xây dựng hệ thống nhãn vận chuyển hay máy quét kho, các bước dưới đây sẽ chỉ cho bạn cách cấu hình mã DataBar Stacked Omnidirectional, điều chỉnh các tham số hình ảnh, và lưu kết quả dưới dạng file PNG.
@@ -206,17 +202,10 @@ Hãy tự do điều chỉnh mã cho quy trình làm việc của bạn—dù b�
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

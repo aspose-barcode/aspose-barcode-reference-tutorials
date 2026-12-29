@@ -32,10 +32,6 @@ title: Planet sembolojisiyle C#’ta bir barkod oluşturucu örneği nasıl olu�
 url: /tr/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-planet-sy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta barkod oluşturucu örneği – Planet barkodu oluşturma ve barkod resmi oluşturma
 
 C#'ta bir **barcode generator example**'a ihtiyacınız varsa, bu kılavuz size sadece birkaç satır kodla Planet barkodu nasıl oluşturacağınızı ve bir barkod resmi nasıl oluşturacağınızı tam olarak gösterir. Herhangi bir .NET projesine ekleyebileceğiniz eksiksiz, çalıştırmaya hazır bir çözüm göreceksiniz.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [planet barkodu resmi oluştur – Adım Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [Barkod oluşturucu C# – Planet barkodu ve RM4SCC örneği oluştur](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [C# ile barkod resmi oluştur – barkod oluşturucu örneği](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

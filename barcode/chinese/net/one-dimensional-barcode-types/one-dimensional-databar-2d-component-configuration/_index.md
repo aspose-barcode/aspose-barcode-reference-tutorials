@@ -8,10 +8,6 @@ url: /zh/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一维 Databar 2D 组件配置
 
 在本教程中，您将 **create barcode generator Aspose** 为一维 Databar 2D 组件使用 Aspose.BarCode .NET 库。无论您是构建零售标签、库存标签，还是任何需要紧凑高密度数据的应用程序，本指南将一步步带您完成从项目设置到保存最终 PNG 图像的全部过程。
@@ -143,10 +139,3 @@ A: 增大 `XDimension` 值并确保条码与背景之间有足够的对比度。
 **最后更新：** 2026-02-28  
 **测试环境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

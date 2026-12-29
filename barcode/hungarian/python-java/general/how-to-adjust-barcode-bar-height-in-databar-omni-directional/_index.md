@@ -37,10 +37,6 @@ title: Hogyan állítsuk be a vonalkód sávmagasságát a DataBar Omni‑Direct
 url: /hu/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-directional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a vonalkód sávmagasságát a DataBar Omni‑Directional generátorban
 
 Ha **a vonalkód sávmagasságát** szeretné módosítani egy DataBar Omni‑Directional vonalkódban, ez az útmutató pontosan megmutatja, hogyan teheti meg. Egy teljes, futtatható Python példát láthat, amely a sávmagasságot 30 px‑ről 60 px‑re változtatja, miközben az X‑dimenziót és a képformátumot változatlanul hagyja.
@@ -198,17 +194,10 @@ Innen tovább kísérletezhet más magasságokkal, különböző modulméretekke
 
 Boldog kódolást, és tartsa a vonalkódjait élesen és tökéletesen méretezve!
 
-
 ## Mit tanuljon meg legközelebb?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
 - [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
 - [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

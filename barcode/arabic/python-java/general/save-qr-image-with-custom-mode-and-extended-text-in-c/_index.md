@@ -62,10 +62,6 @@ title: حفظ صورة QR مع وضع مخصص ونص موسّع في C#
 url: /ar/python-java/general/save-qr-image-with-custom-mode-and-extended-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صورة QR مع وضع مخصص ونص ممتد في C#
 
 إذا كنت بحاجة إلى **حفظ صورة QR** مع التحكم في وضع الترميز، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم كيفية ضبط وضع QR، تخصيص مظهر الباركود، وإنشاء رمز QR ممتد يخلط عدة مجموعات أحرف—بما في ذلك نص UTF‑8.
@@ -237,8 +233,3 @@ Aspose
 - [كيفية حفظ الباركود كصورة – دليل C# كامل](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
 - [إنشاء صورة باركود وحفظها بصيغة PNG في C# باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
 - [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

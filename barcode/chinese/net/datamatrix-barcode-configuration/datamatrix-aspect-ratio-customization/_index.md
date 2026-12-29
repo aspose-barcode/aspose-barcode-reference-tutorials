@@ -58,10 +58,6 @@ url: /zh/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customizat
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 barcode PNG – DataMatrix 长宽比 – Aspose.BarCode
 
 生成具有自定义 DataMatrix 长宽比的 **barcode PNG** 是一种常见需求，当您需要 **create barcode PNG** 文件以符合特定布局约束时。在本教程中，我们将逐步演示使用 Aspose.BarCode for .NET **create barcode PNG** 文件的确切步骤，解释为何需要调整长宽比，并展示如何为您的应用程序微调输出。
@@ -176,15 +172,8 @@ gen.Save($"{path}DataMatrixAspectRatio0.5.png", BarCodeImageFormat.Png);
 **测试环境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [生成 DataMatrix 条码 – Aspose.BarCode 专业指南](/barcode/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [掌握使用 Aspose.BarCode for .NET 的 ASCII 编码 DataMatrix](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

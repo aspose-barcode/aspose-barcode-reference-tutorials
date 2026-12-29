@@ -37,10 +37,6 @@ title: Come utilizzare un generatore di codici a barre C# per creare codici a ba
 url: /it/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare un generatore di barcode C# per creare codici a barre DataBar Omni‑directional
 
 Se ti serve un **barcode generator C#** in grado di produrre immagini PNG di alta qualità, questa guida è quello che fa per te. Imparerai a generare file PNG di barcode, a creare un barcode DataBar Omni‑directional e a regolare l’altezza del barcode senza lasciare l’IDE.
@@ -199,8 +195,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

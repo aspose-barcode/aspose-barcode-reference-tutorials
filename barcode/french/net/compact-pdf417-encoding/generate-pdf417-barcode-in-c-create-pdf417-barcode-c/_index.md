@@ -73,10 +73,6 @@ title: Générer un code‑barres PDF417 en C# – Créer un code‑barres PDF41
 url: /fr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un code‑barres PDF417 en C# – Guide complet de programmation
 
 Vous vous êtes déjà demandé comment **générer un code‑barres PDF417** dans une application C# sans parcourir d'innombrables fils de discussion ? Vous n'êtes pas le seul. Que vous construisiez un système de billetterie, une carte d'identité sécurisée, ou que vous ayez simplement besoin d'un moyen rapide d'intégrer des données dans un format imprimable, maîtriser le format PDF417 peut vous faire gagner des heures d'essais et d'erreurs.
@@ -209,8 +205,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Après l'enregistrement, vous pouvez ouvrir le PNG avec n'importe quel visualiseur d'images. Pour vérifier que le code‑barres encode les données prévues, utilisez le `BarCodeReader` d'Aspose :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -218,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Bibliothèque de code‑barres Java – Ajouter un code‑barres à un PDF avec Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

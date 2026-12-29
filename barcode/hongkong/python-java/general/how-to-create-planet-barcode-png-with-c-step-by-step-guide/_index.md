@@ -45,10 +45,6 @@ title: 如何使用 C# 建立行星條碼 PNG – 步驟指南
 url: /zh-hant/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 建立 Planet 條碼 PNG – 步驟說明指南
 
 如果您需要在 C# 中 **建立 planet 條碼 PNG** 檔案，本指南將向您展示完整步驟。無論您是要建置郵務服務整合或物流儀表板，您都將學會使用 Aspose.BarCode 函式庫 **產生 planet 條碼** 圖片，且支援實心與空心條的兩種樣式。
@@ -227,8 +223,3 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 - [在 C# 中建立 Planet 條碼影像 – 如何產生郵務條碼](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [在 C# 中建立 Planet 條碼 – 完整步驟說明指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
 - [使用 Aspose.BarCode for .NET 產生 PNG 條碼：一維實心條設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

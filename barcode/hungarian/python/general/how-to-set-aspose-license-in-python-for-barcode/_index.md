@@ -59,10 +59,6 @@ title: Hogyan állítsuk be az Aspose licencet Pythonban a vonalkódhoz
 url: /hu/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet Pythonban a vonalkódhoz
 
 Ha kíváncsi vagy arra, **hogyan állítsuk be az Aspose licencet** egy Python projektben, jó helyen vagy. Ez a bemutató pontos lépéseket mutat be, hogyan töltsünk be egy Aspose.BarCode licencet fájlból vagy adatfolyamból, hogy a könyvtár korlátozások nélkül működjön. A végére magabiztosan tudsz majd vonalkódokat generálni, akár helyileg futtatod a kódot, akár egy webszolgáltatáson belül.
@@ -227,8 +223,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Aspose vonalkód licencelési bemutató – licenc beállítása és ellenőrzése Pythonban](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Hogyan állítsuk be az Aspose licencet Pythonban – licenc betöltése io példával](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
 - [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

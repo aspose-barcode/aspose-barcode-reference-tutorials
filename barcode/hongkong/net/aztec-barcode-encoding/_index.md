@@ -61,10 +61,6 @@ url: /zh-hant/net/aztec-barcode-encoding/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aztec 條碼編碼
 
 您是否已準備好深入 Aztec 條碼編碼的世界，並學習如何使用 Aspose.BarCode for .NET **建立 Aztec 條碼** 圖像？此函式庫讓您完全掌控尺寸、錯誤更正與資料表示，適用於從行動票務到庫存追蹤的各種情境。
@@ -166,15 +162,8 @@ A: 可取得免費的評估授權供測試使用；商業授權則是生產部�
 **測試環境：** Aspose.BarCode 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [使用 barcode generator .net 進行 Aztec 位元組編碼](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

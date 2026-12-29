@@ -32,10 +32,6 @@ title: 在 C# 中使用 PDF417 创建条码 PNG – 完整指南
 url: /zh/net/compact-pdf417-encoding/create-barcode-png-with-pdf417-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建 PDF417 条形码 PNG – 完整指南
 
 如果您需要从 C# 代码 **create barcode PNG**，本指南将准确展示如何操作。我们将逐步演示生成 PDF417 条形码、修改行数以及配置所有关键参数，最后将结果保存为 PNG 图像。
@@ -226,8 +222,3 @@ PNG 仍是无损质量的最佳选择，尤其是在条形码需要打印时。
 - [如何在 C# 中创建 PDF417 条形码并导出 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [如何使用 Aspose.BarCode 在 C# 中生成 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
 - [如何在 C# 中使用自定义宽高比创建条形码 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

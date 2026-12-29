@@ -60,10 +60,6 @@ title: Generování PNG čárového kódu v C# s Aspose – průvodce krok za kr
 url: /cs/net/one-dimensional-barcode-types/generate-barcode-png-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu PNG v C# s Aspose – krok za krokem průvodce
 
 Pokud potřebujete **generovat čárový kód PNG** v .NET aplikaci, tento průvodce vám ukáže, jak to provést pomocí Aspose.BarCode. Naučíte se **vytvořit obrázek čárového kódu v C#** kód, upravit rozměry, specifikovat sloupce a uložit výsledek jako soubor PNG.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [Obrázek čárového kódu PNG v C# – generování čárových kódů, změna výšky](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
 - [Jak vytvořit čárový kód PNG v C# pomocí Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Create databar stacked barcode in C# – step‑by‑step guide
 url: /python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create databar stacked barcode in C# – step‑by‑step guide
 
 If you need to **create databar stacked barcode** images in C#, this guide shows you exactly how to do it using the Aspose.BarCode library. You’ll learn to set the X dimension, change the barcode aspect ratio, and save the result as PNG files—all in a few concise steps.
@@ -180,16 +176,9 @@ Each of these topics builds on the same core concepts covered here: initializing
 
 This tutorial demonstrated how to **create databar stacked barcode** images in C# using Aspose.BarCode. You learned to set the **X dimension**, modify the **barcode aspect ratio**, and export the result as **PNG** files with `BarcodeGenerator`. With the optional decoding step, you can also verify that the encoded GS1 data is accurate. Apply these patterns to your own inventory, shipping, or point‑of‑sale applications, and explore the many customization options the library provides. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

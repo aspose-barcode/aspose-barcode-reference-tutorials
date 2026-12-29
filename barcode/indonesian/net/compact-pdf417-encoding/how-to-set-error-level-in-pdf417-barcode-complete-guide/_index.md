@@ -55,10 +55,6 @@ title: Cara Mengatur Tingkat Kesalahan pada Barcode PDF417 – Panduan Lengkap
 url: /id/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Tingkat Kesalahan pada Barcode PDF417 – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengatur kesalahan** saat Anda menghasilkan barcode PDF417? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mereka membutuhkan barcode yang lebih kuat untuk pemindaian di lingkungan yang keras. Kabar baiknya? Menyesuaikan tingkat koreksi kesalahan sangat mudah dengan Aspose.BarCode, dan Anda juga akan belajar **cara menghasilkan PDF417** dengan teks khusus Anda sendiri.
@@ -181,8 +177,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Cara Membuat Barcode Aztec dengan Koreksi Kesalahan di .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
 - [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

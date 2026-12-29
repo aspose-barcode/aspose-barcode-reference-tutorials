@@ -62,10 +62,6 @@ title: Cách tạo hình ảnh mã QR trong Python với Aspose.Barcode – Hư�
 url: /vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Ảnh QR Code trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo hình ảnh QR code** trong Python mà không phải tìm kiếm qua hàng chục thư viện chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để nhúng văn bản đa ngôn ngữ—như tiếng Nga, tiếng Ả Rập, hoặc biểu tượng cảm xúc—trong một QR code, và các thư viện có sẵn thường không đáp ứng được.
@@ -308,8 +304,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách Tạo Hình Ảnh Barcode trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Cách tạo dotcode extended codetext với Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

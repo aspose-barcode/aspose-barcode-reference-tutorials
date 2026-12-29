@@ -44,10 +44,6 @@ title: C# barkod okuyucu örneğiyle görüntüden barkodu çöz
 url: /tr/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden barkod çözümleme C# barkod okuyucu örneği ile
 
 Eğer **görüntüden barkod çözmek** istiyorsanız, bu kılavuz C#'ta bunu nasıl yapacağınızı tam olarak gösterir. Kompakt bir **C# barkod okuyucu örneği** kullanarak sadece birkaç satır kodla Macro PDF417 verilerini okuyacaksınız.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C# ile PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Metin ile barkod oluşturma – Tam PDF417 Macro Rehberi](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
 - [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Adım‑Adım Rehber](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

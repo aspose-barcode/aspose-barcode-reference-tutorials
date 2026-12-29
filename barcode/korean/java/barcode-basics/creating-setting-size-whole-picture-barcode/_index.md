@@ -7,10 +7,6 @@ weight: 11
 url: /ko/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 바코드를 사용하여 전체 그림의 크기 생성 및 설정
 
 ## 소개
@@ -118,9 +114,3 @@ ImageIO.write(img, "png", outputfile);
 ### Q5: 임시 라이선스 옵션이 있나요?
 
  A5: 예, 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

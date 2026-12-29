@@ -9,10 +9,6 @@ url: /vi/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh Mã vạch ITF-14
 
 Nếu bạn đang tìm kiếm một hướng dẫn toàn diện về **cách đặt viền** cho mã vạch ITF-14 và tinh chỉnh các khía cạnh hình ảnh khác, bạn đã đến đúng nơi. Trong bài viết này, chúng tôi sẽ hướng dẫn cách tùy chỉnh độ dày viền, chọn các loại viền khác nhau và cấu hình vùng yên tĩnh (quiet zone) bằng Aspose.BarCode for .NET. Dù bạn mới bắt đầu tạo mã vạch hay đã là một chuyên gia, những hướng dẫn từng bước này sẽ đơn giản hoá quá trình và giúp bao bì của bạn nổi bật.
@@ -94,10 +90,3 @@ A: Tất cả các tính năng đều có trong Aspose.BarCode for .NET 24.x tr�
 **Cập nhật lần cuối:** 2026-02-20  
 **Kiểm tra với:** Aspose.BarCode for .NET 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

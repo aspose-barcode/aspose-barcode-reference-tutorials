@@ -57,10 +57,6 @@ url: /ru/net/dotcode-barcode-configuration/dotcode-encoding-mode-auto/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать штрих‑код DotCode .NET (автоматический режим) с Aspose.BarCode
 
 Когда речь идет о генерации штрих‑кодов в .NET, Aspose.BarCode for .NET выделяется как универсальный и мощный инструмент, позволяющий **create dotcode barcode .net** быстро и надёжно. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, этот учебник пошагово проведет вас через режим автоматического кодирования, чтобы вы могли генерировать высококачественные символы DotCode без лишних усилий.
@@ -171,15 +167,9 @@ gen.Parameters.Barcode.DotCode.ECIEncoding = ECIEncodings.UTF8;
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Связанные учебники
 
 - [Настройка соотношения сторон DotCode с Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
 - [Создание изображения штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Инициализация считывателя DotCode с Aspose.BarCode для .NET](/barcode/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

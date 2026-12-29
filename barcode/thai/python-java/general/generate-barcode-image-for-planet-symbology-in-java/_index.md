@@ -32,10 +32,6 @@ title: สร้างภาพบาร์โค้ดสำหรับสั�
 url: /th/python-java/general/generate-barcode-image-for-planet-symbology-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพบาร์โค้ดสำหรับสัญลักษณ์ Planet ใน Java
 
 หากคุณต้องการ **สร้างภาพบาร์โค้ด** สำหรับสัญลักษณ์ Planet คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด ไม่ว่าคุณจะกำลังสร้างระบบอัตโนมัติด้านไปรษณีย์หรือโซลูชันการติดตามแบบกำหนดเอง คุณจะได้เรียนรู้วิธี **สร้างบาร์โค้ด Planet** ด้วย **ขนาดบาร์โค้ดที่กำหนดเอง** และบาร์แบบโครง (ว่าง)
@@ -195,8 +191,3 @@ public class PlanetBarcodeDemo {
 - [วิธีสร้างบาร์โค้ด Planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [สร้างภาพบาร์โค้ด Planet – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
 - [วิธีสร้างบาร์โค้ด Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

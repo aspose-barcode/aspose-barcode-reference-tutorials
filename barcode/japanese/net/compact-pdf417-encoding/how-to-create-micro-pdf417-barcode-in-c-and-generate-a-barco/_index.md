@@ -31,10 +31,6 @@ title: C#でマイクロPDF417バーコードを作成し、バーコード画�
 url: /ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でマイクロ PDF417 バーコードを作成し、バーコード画像を生成する方法
 
 .NET アプリケーションで **マイクロ PDF417 バーコードを作成** する必要がある場合、本ガイドではその手順と、レポート、ラベル、モバイルアプリで使用できる **C#でバーコード画像を作成** する方法を正確に示します。実行可能な完全なサンプルを確認し、各設定が重要な理由を理解し、さまざまな要件に合わせてコードを調整する方法を学びます。
@@ -218,8 +214,3 @@ foreach (var product in productList)
 - [C#でマイクロ PDF417 バーコードを作成し PNG に変換する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [C#でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [C#でマイクロ PDF417 バーコードを作成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

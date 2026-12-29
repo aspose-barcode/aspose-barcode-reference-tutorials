@@ -61,10 +61,6 @@ title: Hogyan állítsuk be a szélességet és a magasságot egy GS1 DataBar Om
 url: /hu/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a szélességet és módosítsuk a magasságot egy GS1 DataBar Omni‑Directional vonalkód esetén C#‑ban
 
 A GS1 DataBar Omni‑Directional vonalkód **szélességének beállítása** gyakori feladat, ha pontos méretezésre van szükség a szkennelő berendezésekhez. Ebben az útmutatóban megtanulod, hogyan **változtasd meg a magasságot** is, hogy a vonalkód tökéletesen illeszkedjen a layoutodba. A leírás végigvezet a teljes folyamaton, a projekt beállításától egy teljesen futtatható kódmintáig.
@@ -244,8 +240,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

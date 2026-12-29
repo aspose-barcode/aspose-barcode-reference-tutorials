@@ -34,10 +34,6 @@ title: Zobrazit název produktu a informace o verzi v Pythonu
 url: /cs/python/general/display-product-name-and-version-info-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazte název produktu a informace o verzi v Pythonu
 
 Pokud potřebujete **zobrazit název produktu** z knihovny, tento průvodce vám ukáže přesně jak. Také se naučíte **vytisknout datum vydání**, **získat verzi** a **zobrazit minor verzi** pomocí stručného Python kódu.
@@ -238,17 +234,10 @@ Neváhejte experimentovat s různými formáty výstupu nebo rozšířit skript 
 
 ![Terminal output showing product name and version details](image.png "Terminal output")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

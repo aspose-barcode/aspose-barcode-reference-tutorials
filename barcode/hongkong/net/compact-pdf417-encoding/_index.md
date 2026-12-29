@@ -53,10 +53,6 @@ url: /zh-hant/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何產生 PDF417 條碼 – 緊凑型 PDF417 編碼
 
 ## 簡介
@@ -141,7 +137,6 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 
 ## 緊凑式 PDF417 編碼教學
 ### [在 C# 中產生 PDF417 條碼並建立條碼 PNG](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
-
 
 ### [How to generate barcode image with MacroPdf417 in C#](./how-to-generate-barcode-image-with-macropdf417-in-c/)
 
@@ -286,10 +281,3 @@ generator.Save("compact-pdf417.png", BarCodeImageFormat.Png);
 ### [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](./how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 
 ### [如何在 C# 中解碼 PDF417 條碼 – 完整指南](./how-to-decode-pdf417-barcodes-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hur man visar information från ett streckkodsbibliotek i Python
 url: /sv/python/general/how-to-display-info-from-a-barcode-library-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man visar information från ett streckkodsbibliotek i Python
 
 Om du behöver **how to display info** från ett streckkodsbibliotek, visar den här guiden exakt hur du hämtar och skriver ut produktnamnet, versionsnummer, assembly‑version och releasedatum. Lösningen fungerar med standardpaketet `barcode` och kräver bara några få rader kod, så du kan lägga till den i vilket skript som helst omedelbart.
@@ -267,8 +263,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [visa produktnamn med Python streckkodsbibliotek – steg‑för‑steg guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
 - [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Hur man genererar streckkod i C# – Komplett Aspose.Barcode‑guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

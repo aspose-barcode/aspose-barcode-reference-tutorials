@@ -12,9 +12,7 @@ weight: 10
 
  okay.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Egy-dimenziós Code 128 konfiguráció – ellenőrzőösszeggel ellátott vonalkód
 
@@ -136,10 +134,3 @@ V: Segítséget kérhet és megoszthatja tapasztalatait az Aspose.BarCode for .N
 **Utolsó frissítés:** 2026-02-25  
 **Tesztelve:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

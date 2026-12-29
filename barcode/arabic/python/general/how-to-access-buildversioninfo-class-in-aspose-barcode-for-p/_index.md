@@ -68,10 +68,6 @@ title: كيفية الوصول إلى الفئة BuildVersionInfo في Aspose.Ba
 url: /ar/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الوصول إلى فئة BuildVersionInfo في Aspose.Barcode للغة بايثون
 
 إذا كنت بحاجة إلى **الوصول إلى فئة BuildVersionInfo** في Aspose.Barcode Python SDK، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. معرفة اسم المنتج الدقيق، أرقام الإصدارات وتاريخ الإصدار يساعدك على التحقق من أن بناء المكتبة الصحيح تم نشره، وهو أمر أساسي لاستكشاف الأخطاء وإصلاحها والامتثال.
@@ -243,8 +239,3 @@ logger.info("Release date: %s", build_info.RELEASE_DATE)
 أنت الآن تعرف كيف **تصل إلى فئة BuildVersionInfo** في Aspose.Barcode Python SDK، وتسترجع اسم المنتج، الإصدار الرئيسي/الفرعي، وتاريخ الإصدار، وتتعامل مع الحالات الحدية الشائعة. دمج هذه البيانات الوصفية في السجلات أو مكونات الواجهة يمنحك الثقة بأن بناء SDK الصحيح قيد الاستخدام، وهو أمر حيوي للتصحيح، الامتثال، والاختبار الآلي.
 
 لا تتردد في تعديل المثال ليتناسب مع خطوط CI الخاصة بك، إضافة فحوصات إصدار أكثر تعقيدًا، أو دمج المخرجات مع ميزات أخرى في Aspose.Barcode. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

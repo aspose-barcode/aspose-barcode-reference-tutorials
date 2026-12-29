@@ -15,10 +15,6 @@ url: /vi/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mã Vạch Data Matrix với Thư Viện Mã Vạch Java và Đặt Vị Trí Văn Bản Mã
 
 ## Giới thiệu
@@ -141,10 +137,3 @@ Bạn đã học cách **tạo một Data Matrix barcode** trong Java bằng **j
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.BarCode for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

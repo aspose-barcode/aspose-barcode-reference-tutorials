@@ -51,10 +51,6 @@ title: C#로 GS1 바코드 생성 – 완전 단계별 가이드
 url: /ko/net/gs1-barcode-encoding/create-gs1-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GS1 바코드 만들기 – 완전 단계별 가이드
 
 C#으로 **GS1 바코드 만들기**를 시도하면서 머리카락이 빠질까 걱정한 적 있나요? 당신만 그런 것이 아닙니다. 창고 스캔 시스템을 구축하든 모바일 앱에 제품 데이터를 삽입하든, GS1 바코드 생성 기술은 모든 .NET 개발자에게 필수적인 역량입니다.
@@ -247,17 +243,10 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 API 기능과 구현 방식을 단계별 예제로 제공합니다.
 
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

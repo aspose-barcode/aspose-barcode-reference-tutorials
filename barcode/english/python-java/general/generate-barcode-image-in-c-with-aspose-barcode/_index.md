@@ -49,10 +49,6 @@ title: Generate barcode image in C# with Aspose.BarCode
 url: /python-java/general/generate-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate barcode image in C# with Aspose.BarCode
 
 If you need to **generate barcode image** programmatically, this guide shows you exactly how. Whether you are building a retail inventory system or a logistics tracking portal, you’ll see the complete workflow for creating a Databar Omnidirectional barcode, adjusting its dimensions, and saving the result as a PNG file.
@@ -212,17 +208,10 @@ Next, explore related topics such as **embedding barcodes in PDF documents**, **
 
 Happy coding, and may your barcodes scan flawlessly!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

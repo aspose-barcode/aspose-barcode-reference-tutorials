@@ -62,10 +62,6 @@ title: Πώς να αποκωδικοποιήσετε τους κωδικούς 
 url: /el/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **how to decode PDF417** γραμμωτούς κώδικες σε C#, αυτό το tutorial σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα δείτε ένα **barcode reader example** που επιδεικνύει **how to read barcode** εικόνες, εξάγει πληροφορίες macro και εκτυπώνει τα αποτελέσματα στην κονσόλα.
@@ -284,8 +280,3 @@ dotnet run
 - [Πώς να διαβάσετε PDF417 σε C# – πλήρης οδηγός barcode reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 με Aspose – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 με Aspose – πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak zapisać obrazy kodów kreskowych w C# przy użyciu API BarcodeGenera
 url: /pl/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisywać obrazy kodów kreskowych w C# przy użyciu API BarcodeGenerator
 
 Jeśli potrzebujesz **how to save barcode** plików z aplikacji .NET, ten przewodnik pokazuje dokładne kroki. Zobaczysz kompletny **barcode generator example**, który tworzy kod kreskowy DataBar Stacked Omnidirectional, dostosowuje jego współczynnik proporcji i zapisuje dwa pliki PNG.
@@ -244,8 +240,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 
 - [Jak utworzyć obraz kodu kreskowego i dostosować jego współczynnik proporcji w C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
 - [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

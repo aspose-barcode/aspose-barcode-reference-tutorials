@@ -53,10 +53,6 @@ url: /pl/java/advanced-settings-and-optimization/setting-image-resolution-barcod
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naprawić rozmyty kod kreskowy ustawiając DPI w Javie
 
 ## Wprowadzenie
@@ -202,17 +198,8 @@ Postępując zgodnie z tymi krokami, wiesz już **jak naprawić rozmyty kod kres
 **Testowane z:** Aspose.BarCode for Java 24.10  
 **Autor:** Aspose  
 
-
-
 ## Powiązane tutoriale
 
 - [Jak utworzyć kod kreskowy Aspose Java — regulacja jakości obrazu](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Jak tworzyć obrazy kodów 128 w Javie z Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Niestandardowy rozmiar kodu kreskowego Java – zaawansowane ustawienia i optymalizacja](/barcode/java/advanced-settings-and-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

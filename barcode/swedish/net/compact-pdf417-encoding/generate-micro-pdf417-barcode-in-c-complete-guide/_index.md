@@ -68,10 +68,6 @@ title: Generera Micro PDF417‑streckkod i C# – Komplett guide
 url: /sv/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Micro PDF417-streckkod i C# – Komplett guide
 
 Har du någonsin undrat hur man **genererar micro pdf417 barcode** direkt från din C#-applikation? Du är inte ensam. Oavsett om du märker inventarier, kodar korta URL:er eller bygger en anpassad skanningslösning, kan behärskning av denna lilla men kraftfulla 2‑D-kod spara dig mycket krångel.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Skapa DotCode‑streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Generera DataMatrix‑streckkod – Pro‑guide med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

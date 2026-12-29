@@ -9,10 +9,6 @@ url: /de/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuratio
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 Barcode Ruhezone Konfiguration
 
 ## Einführung
@@ -138,10 +134,3 @@ Durch Befolgen der obigen Schritte wissen Sie jetzt, wie Sie **barcode quiet zon
 **Zuletzt aktualisiert:** 2026-02-22  
 **Getestet mit:** Aspose.BarCode 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

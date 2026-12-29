@@ -52,10 +52,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด ITF-14 ด้วย .NET – คำแนะนำโดยละเอียดของ Aspose.BarCode
 
 ในคู่มือนี้คุณจะได้เรียนรู้วิธี **สร้างบาร์โค้ด ITF-14 .NET** ด้วย Aspose.BarCode for .NET ไม่ว่าคุณจะกำลังพัฒนาโซลูชันบรรจุภัณฑ์ ระบบจัดการคลังสินค้า หรือแอปพลิเคชันใด ๆ ที่ต้องการบาร์โค้ด GTIN‑14 14 หลักที่เชื่อถือได้ เราจะพาคุณผ่านแนวคิดสำคัญ ตัวเลือกการปรับแต่ง และเคล็ดลับการปฏิบัติที่ดีที่สุด คุณจะเข้าใจว่าทำไม ITF‑14 จึงเป็นมาตรฐานอุตสาหกรรมสำหรับคอนเทนเนอร์การจัดส่งและ Aspose.BarCode ทำให้การนำไปใช้เป็นเรื่องง่าย
@@ -171,15 +167,8 @@ generator.Save("itf14.png", BarCodeImageFormat.Png);
 **ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ITF-14 Barcode Border Type Generation](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

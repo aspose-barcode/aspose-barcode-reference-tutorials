@@ -34,10 +34,6 @@ title: كيفية حفظ الباركود – دليل مولد C#
 url: /ar/python-java/general/how-to-save-barcode-c-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الباركود – دليل C# الكامل
 
 هل تساءلت يومًا **كيفية حفظ الباركود** مباشرةً من تطبيق C# الخاص بك؟ لست وحدك—المطورون يحتاجون باستمرار إلى طريقة موثوقة لإنشاء DataBar ثم تصدير صورة الباركود للفواتير، التذاكر، أو ملصقات المنتجات. في هذا الدليل سنستعرض حلًا مختصرًا من البداية إلى النهاية يستخدم فئة **BarcodeGenerator**، بحيث يمكنك إنشاء DataBar، تعديل نسبة العرض إلى الارتفاع، وأخيرًا تصدير صورة الباركود ببضع أسطر من الشيفرة فقط.
@@ -234,8 +230,3 @@ namespace BarcodeDemo
 - [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

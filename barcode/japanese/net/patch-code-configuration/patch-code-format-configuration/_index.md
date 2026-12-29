@@ -8,10 +8,6 @@ url: /ja/net/patch-code-configuration/patch-code-format-configuration/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用したパッチコードバーコードの作成
 
 このチュートリアルでは **aspose barcode .net** を使用してパッチコードバーコードを生成する方法を学びます。パッチコードは、巨大なアーカイブ内で文書を整理・検索するのに役立つ二次元シンボルです。このガイドを終える頃には、数行のコードで任意の .NET アプリケーションにパッチコードバーコードを追加できるようになります。
@@ -137,10 +133,3 @@ Aspose.BarCode for .NET は [Aspose website](https://releases.aspose.com/barcode
 **Last Updated:** 2026-03-02  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

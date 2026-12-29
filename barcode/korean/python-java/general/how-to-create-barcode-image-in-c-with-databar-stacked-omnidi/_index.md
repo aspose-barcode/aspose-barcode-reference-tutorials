@@ -31,10 +31,6 @@ title: C#에서 DataBar 스택형 전방향 바코드 이미지를 만드는 방
 url: /ko/python-java/general/how-to-create-barcode-image-in-c-with-databar-stacked-omnidi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DataBar 스택형 전방향 바코드 이미지 생성 방법
 
 .NET 애플리케이션에서 **create barcode image**가 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. **Barcode Generator C#** API를 사용해 스택형 전방향 DataBar를 생성하는 방법을 정확히 확인할 수 있습니다. 이 형식은 *how to generate databar* 쿼리에서 다루는 포맷입니다.
@@ -199,8 +195,3 @@ namespace BarcodeDemo
 - [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
 - [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C#'ta ayarlanabilir yüksekliğe sahip bir barkod PNG dosyası nasıl olu
 url: /tr/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Ayarlanabilir Yüksekliğe Sahip Bir Barkod PNG Dosyası Nasıl Oluşturulur
 
 Eğer C# ile **barkod PNG dosyası** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Barkod oluşturma** örneklerini ve **barkod yüksekliğini ayarlama** yöntemlerini içeren tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -207,7 +203,6 @@ Sonraki adımda, ön renk, kenar boşlukları ve insan‑okunur metin ekleme gib
 
 Keyifli kodlamalar ve barkodlarınızın ilk denemede sorunsuz taranmasını dileriz!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
@@ -215,8 +210,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Barkod Oluşturma - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [Aspose.BarCode for .NET ile Aztec barkodunu özel en-boy oranı ile oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

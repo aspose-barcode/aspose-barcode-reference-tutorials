@@ -64,10 +64,6 @@ title: विशेष अक्षरों के साथ बारकोड
 url: /hi/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशेष अक्षरों के साथ बारकोड – Aspose का उपयोग करके PDF417 जनरेट करने की पूरी गाइड
 
 क्या आपने कभी सोचा है कि **विशेष अक्षरों के साथ बारकोड** कैसे बनाएं जिसमें उच्चारण, प्रतीक या यहाँ तक कि कॉपीराइट चिह्न भी शामिल हों? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके डेटा में “Å”, “é”, या “©” जैसे अक्षर होते हैं, और मानक उदाहरण अक्सर यह नहीं दिखाते कि इन्हें कैसे संभालें। इस ट्यूटोरियल में हम एक ठोस उदाहरण के माध्यम से दिखाएंगे जो न केवल इस समस्या को हल करता है बल्कि **PDF417 कैसे जनरेट करें** को भी Aspose.BarCode लाइब्रेरी का उपयोग करके दर्शाता है।
@@ -240,7 +236,6 @@ You now have a solid, end‑to‑end recipe for creating a **barcode with specia
 
 Ready for the next step? Try swapping the image format to SVG, experiment with larger payloads
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -248,8 +243,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [जावा में चीनी अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [जावा में तुर्की अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

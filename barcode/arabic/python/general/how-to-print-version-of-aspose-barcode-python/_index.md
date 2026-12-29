@@ -46,10 +46,6 @@ title: كيفية طباعة نسخة Aspose.Barcode (Python)
 url: /ar/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية طباعة نسخة Aspose.Barcode (Python)
 
 هل تساءلت يومًا **كيفية طباعة النسخة** لمكتبة Aspose.Barcode أثناء تصحيح الأخطاء أو إعداد خط أنابيب CI؟ إنها خطوة بسيطة، لكن تخطيها قد يؤدي إلى أخطاء غامضة عندما تختلف المكتبة على الخادم عن نسختك المحلية. في هذا الدليل سنستعرض **كيفية الحصول على معلومات النسخة**، وحتى نغطي **كيفية التحقق من توافق النسخة** قبل البدء في إنشاء الباركود.
@@ -251,8 +247,3 @@ else:
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

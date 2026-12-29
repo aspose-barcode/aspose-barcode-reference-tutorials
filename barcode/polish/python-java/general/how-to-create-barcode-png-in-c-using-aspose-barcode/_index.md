@@ -46,10 +46,6 @@ title: Jak utworzyć plik PNG z kodem kreskowym w C# przy użyciu Aspose.Barcode
 url: /pl/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć plik PNG z kodem kreskowym w C# przy użyciu Aspose.Barcode
 
 Jeśli potrzebujesz **utworzyć pliki PNG z kodem kreskowym** z kodu C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Niezależnie od tego, czy tworzysz system etykiet pocztowych, czy aplikację punktu sprzedaży, poznasz kompletny **przykład generatora kodów kreskowych**, który generuje kod Planet, pozwala **dostosować rozmiar kodu kreskowego** i zapisuje wynik jako obraz PNG.
@@ -233,8 +229,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć PNG z kodem kreskowym w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [Jak utworzyć PNG z kodem kreskowym o niestandardowym stosunku wymiarów w C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Jak używać generatora kodów kreskowych w C# do tworzenia kodu Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /hu/net/code-16k-encoding/code-16k-quiet-zone-settings/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkód csendes zónát .NET-ben a Code 16K-hoz az Aspose.BarCode használatával
 
 ## Bevezetés
@@ -164,14 +160,8 @@ Ha bármilyen nehézségbe ütközik, az Aspose.BarCode közösség készen áll
 **Tesztelve ezzel:** Aspose.BarCode 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan testreszabjuk a vonalkódot – Code 16K kódolás .NET-ben](/barcode/net/code-16k-encoding/)
 - [barcode generator tutorial c# – Code 16K vonalkód arányainak testreszabása az Aspose.BarCode for .NET használatával](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Átfogó oktatóanyagok és példák az Aspose.BarCode for .NET-hez](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

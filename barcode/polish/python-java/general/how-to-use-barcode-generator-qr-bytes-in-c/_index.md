@@ -94,10 +94,6 @@ title: Jak używać bajtów QR generatora kodów kreskowych w C#
 url: /pl/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać generatora kodów kreskowych QR bytes w C#
 
 Jeśli potrzebujesz pracować z surowymi danymi bajtowymi w kodzie QR, podejście **barcode generator QR bytes** pozwala zakodować dokładnie to, co podasz. Ten samouczek przeprowadzi Cię przez tworzenie kodu QR z tablicy bajtów oraz **dostosowywanie rozmiaru kodu QR** w C#.
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak kodować bajty Aztec przy użyciu generatora kodów kreskowych .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Jak używać generowania kodów kreskowych Aspose do dostosowywania rozmiaru kodu w C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Samouczek generatora kodów kreskowych: tworzenie i dostosowywanie kodów](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

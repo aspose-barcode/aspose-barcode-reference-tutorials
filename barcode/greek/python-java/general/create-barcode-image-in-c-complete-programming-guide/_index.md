@@ -65,10 +65,6 @@ title: Δημιουργία εικόνας barcode σε C# – πλήρης οδ
 url: /el/python-java/general/create-barcode-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας barcode σε C# – πλήρης οδηγός προγραμματισμού
 
 Αν χρειάζεστε **δημιουργία εικόνας barcode** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς **πώς να δημιουργήσετε barcode** χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode. Θα δείτε πώς να ελέγξετε το **ύψος του barcode σε pixel**, να αποθηκεύσετε την εικόνα και να παράγετε **πολλαπλά barcodes** χωρίς να διπλασιάζετε κώδικα.
@@ -291,7 +287,6 @@ class Program
 
 Η εκτέλεση αυτού του προγράμματος
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -299,8 +294,3 @@ class Program
 - [Δημιουργία προσαρμοσμένου ύψους Barcode – Μονοδιάστατα Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [Δημιουργία εικόνας DotCode barcode – σειρές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

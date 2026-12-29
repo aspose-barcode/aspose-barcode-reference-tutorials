@@ -36,10 +36,6 @@ title: Jak vytvořit poštovní čárový kód v C# pomocí Aspose
 url: /cs/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit poštovní čárový kód v C# pomocí Aspose
 
 Pokud potřebujete **vytvořit poštovní čárový kód** pro poštovní workflow, tento návod vám ukáže přesné kroky. Uvidíte, jak nakonfigurovat objekt generátoru čárových kódů v C#, upravit rozměry a vytvořit PNG obrázek, který splňuje poštovní standardy.
@@ -160,8 +156,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [How to Create ITF-14 Barcode .NET – Comprehensive Aspose.BarCode Tutorials](/barcode/english/net/)
 - [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

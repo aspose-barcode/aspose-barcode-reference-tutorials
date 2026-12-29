@@ -46,10 +46,6 @@ title: Как вывести версию Aspose.Barcode (Python)
 url: /ru/python/general/how-to-print-version-of-aspose-barcode-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вывести версию Aspose.Barcode (Python)
 
 Задумывались ли вы **как вывести версию** библиотеки Aspose.Barcode во время отладки или настройки CI‑конвейера? Это небольшая деталь, но её пропуск может привести к загадочным ошибкам, когда версия библиотеки на сервере отличается от локальной копии. В этом руководстве мы пройдемся по **получению информации о версии**, а также расскажем, **как проверить совместимость версии** перед тем, как начать генерировать штрихкоды.
@@ -251,8 +247,3 @@ else:
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

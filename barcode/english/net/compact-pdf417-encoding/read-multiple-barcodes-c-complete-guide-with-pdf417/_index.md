@@ -62,10 +62,6 @@ title: How to decode PDF417 and read multiple barcodes in C#
 url: /net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to decode PDF417 and read multiple barcodes in C#
 
 Ever wondered how to **read multiple barcodes C#** from a single image? Maybe you have a batch of shipping labels, a ticket collage, or a PDF417 document that packs several codes into one picture. In my day‑to‑day work, I’ve hit exactly that wall—until I discovered Aspose.BarCode’s `BarCodeReader`. This tutorial will walk you through decoding every barcode in an image, figuring out whether each PDF417 is in compact (truncated) mode, and handling the results cleanly.
@@ -268,10 +264,3 @@ A: A single license file can be used on multiple servers as long as the total nu
 **Last Updated:** 2026-10-04  
 **Tested With:** Aspose.BarCode 23.9 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

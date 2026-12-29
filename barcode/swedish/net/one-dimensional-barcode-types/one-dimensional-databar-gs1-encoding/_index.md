@@ -10,10 +10,6 @@ url: /sv/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa endimensionell Databar GS1‑kodning med Aspose.BarCode
 
 I den här handledningen kommer du **att skapa endimensionella databar**‑streckkoder som följer GS1‑standarden, med hjälp av Aspose.BarCode‑biblioteket för .NET. Oavsett om du behöver strikt GS1‑validering eller en mer flexibel streckkod, går vi igenom varje steg – från installation av biblioteket till hantering av kodningsundantag – så att du kan generera pålitliga streckkoder i dina egna applikationer.
@@ -129,10 +125,3 @@ För att köpa en licens för Aspose.BarCode för .NET, besök [purchase page](h
 **Senast uppdaterad:** 2026-03-07  
 **Testad med:** Aspose.BarCode 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

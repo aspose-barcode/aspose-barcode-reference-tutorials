@@ -32,10 +32,6 @@ title: Genereer PDF417-barcode in C# – handleiding voor barcodegenerator
 url: /nl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer PDF417 barcode in C# – barcode generator handleiding
 
 Als je een **PDF417 barcode** moet genereren in een .NET‑applicatie, laat deze gids je precies zien hoe. Met de Aspose.BarCode‑bibliotheek kun je binaire gegevens coderen, de PDF417‑encoder naar binaire modus schakelen en een high‑resolution PNG‑afbeelding genereren in slechts een paar regels C#.
@@ -95,8 +91,6 @@ Binaire modus laat je elke byte‑reeks opslaan — handig voor het insluiten va
 
 ## Stap 4: Initialise de barcode generator en configureer PDF417 voor binaire modus
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -104,8 +98,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een barcode – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hoe PDF417 barcodes te genereren – Compact PDF417 codering](/barcode/english/net/compact-pdf417-encoding/)
 - [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

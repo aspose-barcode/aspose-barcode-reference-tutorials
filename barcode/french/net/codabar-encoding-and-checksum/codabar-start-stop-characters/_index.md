@@ -59,10 +59,6 @@ url: /fr/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code-barres Codabar avec caractères de début/fin dans Aspose.BarCode pour .NET
 
 ## Introduction
@@ -212,11 +208,3 @@ R : Rejoignez la communauté sur le [forum de support Aspose.BarCode pour .NET
 - [Caractères de début/fin Codabar et somme de contrôle](/barcode/net/codabar-encoding-and-checksum/)
 - [Comment ajouter une somme de contrôle aux codes‑barres Codabar avec Aspose.BarCode pour .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Tutoriels complets et exemples d’Aspose.BarCode pour .NET](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -28,10 +28,6 @@ title: PDF417バーコードの生成方法 – 完全プログラミングガ�
 url: /ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417バーコードの生成方法 – 完全プログラミングガイド
 
 PDF417バーコードがUnicode文字を正しく処理できるかどうか、**PDF417の生成方法**を疑問に思ったことはありませんか？ あなたは一人ではありません。多くの在庫管理、チケット、または文書追跡システムでは、**barcode UTF8 encoding** を尊重する Macro PDF417 バーコードが必要です。さもなければ特殊文字は文字化けしてしまいます。
@@ -195,8 +191,3 @@ dotnet run
 - [PDF417バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
 - [バーコードの作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix バーコード（ECC 200）の生成 – Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

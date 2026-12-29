@@ -60,10 +60,6 @@ title: C#でバーコードPNGを作成 – GS1 Micro PDF417 完全ガイド
 url: /ja/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバーコード PNG を作成 – GS1 Micro PDF417 完全ガイド
 
 .NET アプリケーションで **バーコード PNG を作成** する必要がある場合、このガイドで具体的な手順を示します。C# で PDF417 バーコードを生成する方法と、実運用で使える **barcode generator usage** パターンを学びます。
@@ -234,8 +230,3 @@ Happy coding, and let your applications speak the language of machines with cris
 - [バーコード作成 – コンパクト PDF417 (Aspose.BarCode)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [DataMatrix C40 を使用して PNG を保存する方法 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [バーコード生成 – Code 39 設定 (Aspose.BarCode)](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

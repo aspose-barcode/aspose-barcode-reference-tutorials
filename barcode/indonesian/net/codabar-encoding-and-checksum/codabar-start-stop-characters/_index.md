@@ -59,10 +59,6 @@ url: /id/net/codabar-encoding-and-checksum/codabar-start-stop-characters/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Kode Batang Codabar dengan Karakter Mulai/Hentikan di Aspose.BarCode untuk .NET
 
 ## Pendahuluan
@@ -211,12 +207,3 @@ A: Bergabunglah dengan komunitas di [Aspose.BarCode for .NET support forum](http
 - [Karakter Mulai/Hentikan Codabar dan Checksum](/barcode/net/codabar-encoding-and-checksum/)
 - [Cara Menambahkan Checksum ke Kode Batang Codabar Menggunakan Aspose.BarCode untuk .NET](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Tutorial dan Contoh Komprehensif Aspose.BarCode untuk .NET](/barcode/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

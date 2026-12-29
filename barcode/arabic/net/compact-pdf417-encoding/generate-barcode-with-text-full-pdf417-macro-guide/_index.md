@@ -30,10 +30,6 @@ title: إنشاء باركود بالنص – دليل PDF417 ماكرو الك�
 url: /ar/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء باركود بالنص – دليل كامل لـ PDF417 ماكرو
 
 هل تساءلت يومًا **how to generate PDF417** الباركود الذي يدمج أيضًا نصًا مخصصًا؟ في هذا الدرس ستتعرف بالضبط على **generate barcode with text** باستخدام Aspose.BarCode for .NET، وسنستعرض كل الإعدادات التي تحتاجها لرمز Macro PDF417. لا إطالة، مجرد مثال كامل قابل للتنفيذ يمكنك إضافته إلى مشروعك اليوم.
@@ -234,8 +230,3 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 - [كيفية إنشاء باركود PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
 - [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

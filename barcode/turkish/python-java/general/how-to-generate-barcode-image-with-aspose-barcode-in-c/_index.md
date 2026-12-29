@@ -37,10 +37,6 @@ title: C#'ta Aspose.BarCode ile barkod resmi nasıl oluşturulur
 url: /tr/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur
 
 Perakende veya lojistik sistemi için **barkod resmi nasıl oluşturulur**'a ihtiyacınız varsa, bu kılavuz sizi eksiksiz, üretim‑hazır bir çözümle tanıştırır. GS1 standartlarına uygun bir DataBar Expanded barkodu nasıl oluşturacağınızı, GS1 doğrulamasını nasıl açıp kapatacağınızı ve kodlama hatalarını nasıl zarif bir şekilde yakalayacağınızı göreceksiniz.
@@ -260,8 +256,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [Aspose.BarCode for .NET ile Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Aspose.BarCode for .NET ile Özel En/Boy Oranı Kullanarak Aztec Barkodu Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

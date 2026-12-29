@@ -17,10 +17,6 @@ url: /de/java/image-manipulation/adding-borders-barcode-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Barcode-Bild in Java erstellt – Rahmen mit Aspose hinzufügen
 
 Das Erstellen von Barcode-Bildern in Java ist eine gängige Anforderung, und viele Entwickler fragen sich **wie man einen Rahmen hinzufügt**, um den Barcode auf gedruckten Dokumenten oder Bildschirmen hervorzuheben. In diesem Leitfaden werden Sie **barcode image java erstellen** und lernen, wie man **barcode mit Rahmen erzeugt** mithilfe der Aspose.BarCode-Bibliothek, die Ihnen volle Kontrolle über Stil, Breite, Farbe und Ränder gibt.
@@ -174,10 +170,3 @@ Sie haben nun eine vollständige End‑zu‑End‑Lösung für **barcode image j
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.BarCode 24.11 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

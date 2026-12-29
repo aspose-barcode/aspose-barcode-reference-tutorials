@@ -79,10 +79,6 @@ title: Contoh generator barcode – panduan langkah demi langkah untuk ukuran pi
 url: /id/python-java/general/barcode-generator-example-step-by-step-guide-for-custom-pixe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # contoh generator barcode – panduan langkah‑demi‑langkah untuk ukuran piksel khusus
 
 Jika Anda membutuhkan **contoh generator barcode** yang memungkinkan Anda mengontrol setiap piksel, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar mengatur lebar modul, menentukan tinggi bar yang tetap, dan menghasilkan barcode Planet serta RM4SCC dengan dimensi yang dapat diprediksi.
@@ -289,8 +285,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [Cara Menghasilkan Barcode di Java Membuat dan Menetapkan Ukuran untuk Gambar Utuh](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
 - [Cara membuat barcode code128 di Java dan mengatur tinggi bar](/barcode/english/java/barcode-configuration/setting-bars-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

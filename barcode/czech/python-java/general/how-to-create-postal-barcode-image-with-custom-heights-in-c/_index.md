@@ -35,10 +35,6 @@ title: Jak vytvořit obrázek poštovního čárového kódu s vlastními výšk
 url: /cs/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek poštovního čárového kódu s vlastní výškou v C#
 
 Pokud potřebujete **vytvořit obrázek poštovního čárového kódu** pro poštovní štítky, tento tutoriál vám ukáže přesné kroky. Naučíte se, jak vygenerovat Planet čárový kód, upravit výšku čáry a uložit výsledek jako PNG soubor – vše pomocí knihovny Aspose.BarCode pro .NET.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
 - [Vytvořit obrázky poštovních čárových kódů – snadno změnit výšku čárového kódu](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
 - [Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

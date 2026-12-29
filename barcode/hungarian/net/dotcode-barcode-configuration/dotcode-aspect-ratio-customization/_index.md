@@ -47,10 +47,6 @@ url: /hu/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DotCode vonalkód létrehozása .NET – Oldalarány testreszabása
 
 Ha **create DotCode barcode .NET** megoldásokat kell létrehoznod, amelyek szűk helyekhez vagy specifikus elrendezési követelményekhez illeszkednek, az Aspose.BarCode for .NET teljes irányítást biztosít. Ebben az útmutatóban végigvezetünk a DotCode vonalkód generálásának teljes folyamatán, és megmutatjuk, hogyan állítható be az oldalarány, hogy pontosan úgy nézzen ki, ahogy szeretnéd a csomagoláson, címkéken vagy mobil képernyőkön.
@@ -149,12 +145,3 @@ Az Aspose.BarCode átfogó funkciókészletet kínál a DotCode generálásához
 - [DotCode kiterjesztett kódszöveg konfiguráció az Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [DotCode strukturált hozzáfűzési mód konfiguráció az Aspose.BarCode for .NET](/barcode/net/dotcode-barcode-configuration/dotcode-structured-append-mode-configuration/)
 - [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

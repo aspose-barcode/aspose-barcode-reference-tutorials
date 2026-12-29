@@ -35,10 +35,6 @@ title: Generar código de barras PDF417 y crear PNG del código de barras en C#
 url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar código de barras PDF417 y crear PNG del código de barras en C#
 
 Si necesitas **generar un código de barras PDF417** para una tarjeta de embarque, boleto o etiqueta de inventario, esta guía te muestra exactamente cómo hacerlo en C#. En las primeras líneas verás un ejemplo completo y ejecutable que crea un código de barras PDF417 y lo guarda como una imagen PNG. También aprenderás **cómo crear PDF417** con un diseño personalizado para que el código de barras se ajuste al tamaño exacto que requieras.
@@ -230,17 +226,10 @@ El texto se renderizará automáticamente al guardar la imagen.
 
 Ahora sabes cómo **generar un código de barras PDF417** en C# y **crear archivos PNG de códigos de barras** con un diseño personalizado. El ejemplo completo cubre la inicialización, configuración del diseño, ajuste de corrección de errores, resolución de imagen y guardado del archivo. Secciones opcionales
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo generar código de barras PDF417 con Aspose – Guía completa](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Crear un código de barras PDF417 con diseño personalizado en C# usando Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Cómo generar código de barras PDF417 en C# – ejemplo compacto](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

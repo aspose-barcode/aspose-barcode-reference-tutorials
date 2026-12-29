@@ -60,10 +60,6 @@ title: Πώς να αποκωδικοποιήσετε γραμμωτούς κώ�
 url: /el/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-with-barcodereader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# με το BarCodeReader
 
 Αν χρειάζεστε **πώς να αποκωδικοποιήσετε PDF417** γραμμωτούς κώδικες σε μια εφαρμογή .NET, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία. Θα ανακαλύψετε επίσης **πώς να διαβάσετε PDF417** δεδομένα όπως τα αναγνωριστικά αρχείου και τμήματος MacroPdf417, όλα με λίγες γραμμές C#.
@@ -224,8 +220,3 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 - [Πώς να Διαβάσετε PDF417 σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
 - [Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Πώς να Δημιουργήσετε Γραμμωτό Κώδικα PDF417 – Πλήρης Οδηγός Προγραμματισμού](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

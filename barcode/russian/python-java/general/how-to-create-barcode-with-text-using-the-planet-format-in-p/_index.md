@@ -35,10 +35,6 @@ title: Как создать штрих‑код с текстом, исполь
 url: /ru/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать штрих‑код с текстом в формате Planet на Python
 
 Если вам нужно **создать штрих‑код с текстом** для почтовой системы, этот учебник покажет вам точно, как это сделать. Вы увидите лаконичный, полный пример, который генерирует штрих‑код Planet, регулирует разрешение и сохраняет результат в виде PNG‑изображения.
@@ -236,8 +232,3 @@ if __name__ == "__main__":
 - [Как генерировать штрих‑код в Python – полный пошаговый гид](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Создать PNG‑штрих‑код в Python – пошаговый гид](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Как создать PNG‑штрих‑код Planet с помощью Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Créer un code‑barres RM4SCC C# – guide pas à pas
 url: /fr/python-java/general/create-rm4scc-barcode-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un code-barres RM4SCC C# – guide étape par étape
 
 Si vous devez **créer un code-barres RM4SCC C#** rapidement, ce guide vous montre un exemple complet et exécutable. Vous verrez également un **exemple de générateur de code-barres C#** qui démontre **comment générer un code-barres Planet** dans le même projet.  
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Générateur de code-barres C# – créer un code-barres Planet et exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
 - [Créer un code-barres RM4SCC C# et définir la hauteur du code-barres](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
 - [Créer un code-barres Planet en C# – guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

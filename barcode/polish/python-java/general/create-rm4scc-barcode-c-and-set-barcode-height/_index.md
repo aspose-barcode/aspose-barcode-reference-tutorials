@@ -32,10 +32,6 @@ title: Utwórz kod kreskowy RM4SCC w C# i ustaw wysokość kodu
 url: /pl/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kod kreskowy RM4SCC w C# i ustaw wysokość kodu kreskowego
 
 Szybko utwórz kod kreskowy RM4SCC w C# przy użyciu biblioteki Aspose.BarCode. Ten samouczek pokazuje **jak ustawić wysokość kodu kreskowego** i dostosować inne właściwości wizualne, aby kod kreskowy idealnie pasował do Twojego układu.
@@ -144,8 +140,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Skopiuj poniższy kod do pliku `Program.cs`. Zbuduj i uruchom projekt; trzy pliki PNG pojawią się w folderze `GeneratedBarcodes`.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -153,8 +147,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć kod kreskowy code128 w Java i ustawić wysokość pasków](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak utworzyć kod kreskowy Aztec z Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

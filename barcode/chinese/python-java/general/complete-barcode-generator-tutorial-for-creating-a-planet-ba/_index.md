@@ -52,10 +52,6 @@ title: 完整的条码生成器教程：使用 Python 创建 Planet 条码
 url: /zh/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 完整的条形码生成器教程：在 Python 中创建 Planet 条形码
 
 如果您需要一个 **条形码生成器教程**，一步步教您如何制作 Planet 条形码，本指南提供了可直接运行的解决方案。您将学习如何创建 Planet 条形码、设置条宽、配置空白条，并将结果保存为 PNG 图像——全部只需几个简洁的步骤。
@@ -193,8 +189,3 @@ if __name__ == "__main__":
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

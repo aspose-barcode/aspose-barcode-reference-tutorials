@@ -10,10 +10,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Komponen Databar 2D Satu Dimensi
 
 Dalam tutorial ini Anda akan **membuat generator barcode Aspose** untuk komponen Databar 2D Satu Dimensi menggunakan pustaka Aspose.BarCode .NET. Baik Anda membuat label ritel, tag inventaris, atau aplikasi apa pun yang membutuhkan data padat dan berkapasitas tinggi, panduan ini akan memandu Anda melalui setiap langkah—dari penyiapan proyek hingga menyimpan gambar PNG akhir.
@@ -140,10 +136,3 @@ J: Tingkatkan nilai `XDimension` dan pastikan kontras yang cukup antara barcode 
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.BarCode 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

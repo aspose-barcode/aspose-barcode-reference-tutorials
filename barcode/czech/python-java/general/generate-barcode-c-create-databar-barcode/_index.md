@@ -51,10 +51,6 @@ title: Generovat čárový kód v C# – Vytvořit DataBar čárový kód
 url: /cs/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování čárového kódu C# – Vytvoření DataBar čárového kódu
 
 Hledáte **generování čárového kódu C#** bez ztrácení času v nekonečných dokumentacích? Jste na správném místě. V tomto průvodci si ukážeme, jak vytvořit **DataBar čárový kód**, upravit jeho rozměry a nakonec **exportovat obrázek čárového kódu**—vše pomocí několika řádků C#.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

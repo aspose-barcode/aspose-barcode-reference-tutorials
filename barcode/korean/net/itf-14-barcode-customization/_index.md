@@ -9,10 +9,6 @@ url: /ko/net/itf-14-barcode-customization/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 바코드 사용자 정의
 
 ITF-14 바코드의 **테두리 설정 방법** 및 기타 시각적 요소를 세밀하게 조정하는 포괄적인 가이드를 찾고 계시다면, 바로 여기가 맞습니다. 이 문서에서는 Aspose.BarCode for .NET을 사용하여 테두리 두께를 맞춤 설정하고, 다양한 테두리 유형을 선택하며, 조용 영역(quiet zone)을 구성하는 방법을 단계별로 안내합니다. 바코드 생성이 처음이든 숙련된 전문가이든, 이 단계별 튜토리얼은 과정을 단순화하고 포장 디자인을 돋보이게 합니다.
@@ -94,10 +90,3 @@ A: 모든 기능은 Aspose.BarCode for .NET 24.x 이상에서 사용할 수 있�
 **마지막 업데이트:** 2026-02-20  
 **테스트 대상:** Aspose.BarCode for .NET 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

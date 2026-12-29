@@ -54,10 +54,6 @@ title: Hur man läser PDF417‑streckkod i C# – komplett guide för streckkods
 url: /sv/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser PDF417-streckkod i C# – komplett streckkodsläsarguide
 
 Om du behöver **läsa PDF417-streckkod** i en .NET‑applikation, visar den här guiden en färdig‑att‑köra‑lösning. Du får se hur du **läser streckkod från bild C#** med ett populärt streckkodsbibliotek och får alla Macro PDF417‑attribut utan extra verktyg.
@@ -238,17 +234,10 @@ Du vet nu **hur man läser PDF417‑streckkod** i C# med ett koncist **C# streck
 
 ### Nästa
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
 - [Hur man läser PDF417 i C# – komplett streckkodsläsarguide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
 - [Hur man avkodar PDF417 i C# med ett streckkodsläsare‑exempel](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
 - [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

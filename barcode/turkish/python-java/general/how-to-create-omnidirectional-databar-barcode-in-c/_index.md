@@ -52,10 +52,6 @@ title: C#'ta çok yönlü Databar barkodu nasıl oluşturulur
 url: /tr/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta çok yönlü Databar barkod nasıl oluşturulur
 
 Bir .NET uygulamasında **çok yönlü Databar barkod oluşturmanız** gerekiyorsa, bu kılavuz size tam adımları gösterir. DataBar stacked omnidirectional barkodu nasıl başlatacağınızı, X‑boyutunu nasıl yapılandıracağınızı, en‑boy oranını nasıl değiştireceğinizi ve Aspose.BarCode ile PNG görüntülerini nasıl oluşturacağınızı göreceksiniz.
@@ -187,8 +183,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları nasıl oluşturulur](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C#'ta databar stacked omnidirectional barkod – Tam Kılavuz](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [C#'ta barkod nasıl oluşturulur – DataBar Expanded ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: 'Databar expanded stacked: создать изображение штри
 url: /ru/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databar expanded stacked: generate barcode image in C#
 
 Если вам нужно сгенерировать изображение штрих‑кода **databar expanded stacked** в C#, это руководство покажет, **как генерировать штрих‑коды** с пользовательскими расположениями столбцов и строк. Вы увидите, как задать столбцы, как задать строки и как сохранить полученные изображения, не выходя из IDE.
@@ -224,17 +220,10 @@ For deeper customization—such as changing bar color, adding human‑readable t
 
 By following this guide you have mastered the **databar expanded stacked** workflow, learned **how to set columns**, **how to set rows**, and produced two distinct barcode images ready for production use. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /fr/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration de l'espace supplémentaire du coupon GS1
 
 Dans ce tutoriel, vous allez **créer un espace personnalisé pour le code-barres** pour l'Espace Supplémentaire du Coupon GS1 en utilisant Aspose.BarCode pour .NET. Ajuster l'espace supplémentaire est essentiel lorsque vous devez **augmenter la lisibilité du code-barres** sur des scanners à basse résolution ou respecter les marges imposées par les détaillants. À la fin de ce guide, vous comprendrez pourquoi l'espace supplémentaire est important, comment le définir par programme, et comment générer des images avec différentes valeurs de pixels.
@@ -198,11 +194,3 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer un es
 
 - [Générer un code‑barres Databar Aspose.BarCode avec l'API .NET – Configuration des lignes et colonnes](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Comment générer des codes‑barres DataMatrix avec Aspose.BarCode pour .NET – Guide étape par étape](/barcode/net/datamatrix-barcode-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

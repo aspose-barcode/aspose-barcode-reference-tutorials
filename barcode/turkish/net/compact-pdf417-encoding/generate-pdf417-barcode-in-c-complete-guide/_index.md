@@ -34,10 +34,6 @@ title: C#'ta PDF417 barkod görüntüsü nasıl oluşturulur – tam rehber
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF417 barkod görüntüsü nasıl oluşturulur – tam kılavuz
 
 Eğer bir .NET uygulamasında **PDF417 barkod görüntüsü** oluşturmanız gerekiyorsa, doğru yerdesiniz. İster biniş kartı etiketleri basıyor olun, envanter verilerini kodluyor olun ya da mobil biletleme sistemi kuruyor olun, PDF417 yüksek kapasiteli, iki boyutlu barkodlar sunar. Bu kılavuz, görüntüyü Aspose.BarCode ile nasıl oluşturacağınızı ve barkodun mümkün olduğunca kompakt kalması için sütunları nasıl ayarlayacağınızı gösterir.
@@ -231,11 +227,3 @@ dotnet add package Aspose.BarCode
 - [Aspose ile Pdf417 Barkod Oluşturma – Tam Kılavuz](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/)
 - [C ile Aspose Kullanarak Pdf417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [C’de Pdf417 Barkod Oluşturma – Adım Adım Kılavuz](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

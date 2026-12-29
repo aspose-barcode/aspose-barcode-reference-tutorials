@@ -33,10 +33,6 @@ title: วิธีสร้างบาร์โค้ดไปรษณีย�
 url: /th/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยตัวสร้างบาร์โค้ด
 
 หากคุณต้องการ **สร้างบาร์โค้ดไปรษณีย์** สำหรับระบบการส่งจดหมาย คู่มือนี้จะแสดงขั้นตอนการทำงานอย่างครบถ้วน คุณจะได้เห็นวิธีสร้างบาร์โค้ด ตั้งค่าความสูงของบาร์ และบันทึกไฟล์ PNG ที่ได้โดยใช้ตัวสร้างบาร์โค้ด C#
@@ -204,8 +200,3 @@ class Program
 - [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

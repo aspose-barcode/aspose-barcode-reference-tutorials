@@ -30,10 +30,6 @@ title: Skapa poststreckkodsbilder – Ändra streckkodshöjd enkelt
 url: /sv/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa poststreckkods bilder – Ändra streckkodshöjd enkelt
 
 Har du någonsin behövt **skapa poststreckkods bilder** men varit osäker på hur du kontrollerar stapelhöjden? Du är inte ensam; många utvecklare stöter på detta problem när de arbetar med Planet- eller RM4SCC-streckkoder. Den goda nyheten är att du kan justera höjden med bara ett par egenskapsändringar—utan att gräva i oklara dokumentationer.
@@ -214,8 +210,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa anpassad streckkodshöjd – Endimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

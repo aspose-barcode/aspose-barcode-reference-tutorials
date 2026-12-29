@@ -49,10 +49,6 @@ url: /zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-000-140-config
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 建立 DataMatrix 條碼
 
 在現代供應鏈軟件中，您常常需要快速且可靠地 **建立 datamatrix 條碼 aspose**。本教學將帶您使用 Aspose.BarCode for .NET 產生 DataMatrix ECC 000‑140 符號，該函式庫負責編碼、錯誤更正與影像渲染等繁重工作。完成本指南後，您將擁有一段可直接嵌入任何 .NET 庫存管理專案的即用型 C# 程式碼片段。
@@ -167,11 +163,3 @@ A: 當然可以。使用 `generator.Parameters.Barcode.Color` 與 `generator.Par
 - [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [精通 Aspose.BarCode for .NET 的 ASCII DataMatrix 編碼](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
 - [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/net/datamatrix-barcode-reading/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

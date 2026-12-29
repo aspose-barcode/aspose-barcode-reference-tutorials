@@ -66,10 +66,6 @@ url: /th/java/barcode-configuration/managing-x-y-dimension-barcode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับแต่งขนาดบาร์โค้ดใน Java ด้วย Aspose
 
 เมื่อคุณต้องการ **สร้างบาร์โค้ดด้วย Aspose** สำหรับป้าย, ตั๋ว, หรือแท็กสินค้าคงคลัง, การควบคุมขนาดที่แน่นอนของแต่ละบาร์เป็นสิ่งสำคัญ ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีปรับแต่งบาร์โค้ด** ทั้งในด้านมิติ X (ความกว้างบาร์แคบ) และมิติ Y (ความสูงบาร์โดยรวม) โดยใช้ Aspose.BarCode Java API เมื่อเสร็จแล้วคุณจะสามารถ **ปรับแต่งบาร์โค้ด**, **สร้างภาพบาร์โค้ดด้วย Java**, และมั่นใจในการ **สร้างบาร์โค้ดด้วย Aspose** สำหรับโครงการ Java ใด ๆ
@@ -206,11 +202,3 @@ A: ได้, สามารถขอใบอนุญาตชั่วคร
 - [กำหนดขนาดบาร์โค้ดใน Java - ตั้งค่ามิติที่แม่นยำด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [วิธีสร้างป้ายบาร์โค้ดขนาดเล็กใน Java ด้วย Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/getting-minimum-barcode-size/)
 - [ตั้งค่าขอบบาร์โค้ดใน Java – ปรับระยะห่างภาพบาร์โค้ดด้วย Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

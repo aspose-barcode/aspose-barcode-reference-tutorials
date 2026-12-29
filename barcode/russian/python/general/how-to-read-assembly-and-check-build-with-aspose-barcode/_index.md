@@ -50,10 +50,6 @@ title: Как прочитать сборку и проверить её с по
 url: /ru/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать сборку и проверять сборку с Aspose.Barcode
 
 Если вам нужно **как читать сборку** информацию из библиотеки Aspose.Barcode, это руководство предоставляет полное решение. Вы также узнаете **как получить детали версии** и **как проверить даты сборки**, всё это в нескольких строках кода Python.
@@ -254,8 +250,3 @@ Happy coding!
 - [Как вывести версию Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Как установить лицензию в Aspose.Barcode для Python – Полное руководство](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [Как генерировать штрих-код с помощью Aspose.Barcode в Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

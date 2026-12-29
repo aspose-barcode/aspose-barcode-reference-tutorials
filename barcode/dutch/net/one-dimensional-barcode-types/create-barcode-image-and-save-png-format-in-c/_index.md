@@ -34,10 +34,6 @@ title: Barcode-afbeelding maken en opslaan in PNG-formaat in C#
 url: /nl/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode‑afbeelding maken en opslaan in PNG‑formaat in C#
 
 Als je een **barcode‑afbeelding** moet maken in een .NET‑applicatie, laat deze gids zien hoe je een Macro PDF417‑barcode genereert en de **afbeelding opslaat in PNG‑formaat** met Aspose.BarCode. Je krijgt een volledig, uitvoerbaar voorbeeld en een uitleg van elke instelling zodat je de code kunt aanpassen aan je eigen eisen.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een barcode‑afbeelding met Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Hoe maak je een PDF417‑barcode‑afbeelding in C# met Macro PDF417‑opties](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [Hoe lees je barcodes van een afbeelding met C# en Aspose.BarCode – stap‑voor‑stap‑gids](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

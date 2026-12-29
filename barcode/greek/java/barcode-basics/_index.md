@@ -66,10 +66,6 @@ url: /el/java/barcode-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε barcode και να το προσθέσετε σε PDF σε Java
 
 ## Εισαγωγή
@@ -193,11 +189,3 @@ Enhance your Java applications with barcode recognition using Aspose.BarCode for
 - [Πώς να διαβάσετε barcode από PDF σε Java χρησιμοποιώντας Aspose.BarCode](/barcode/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [Δημιουργία Barcode σε Java χρησιμοποιώντας Aspose.BarCode – Καθορισμός Συμβολής](/barcode/java/symbology-and-format/specifying-symbology-barcode/)
 - [Πώς να δημιουργήσετε Barcode σε Java: Δημιουργία και ορισμός μεγέθους για ολόκληρη εικόνα](/barcode/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Vytvořte čárový kód PDF417 pomocí Aspose – kompletní průvodce
 url: /cs/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového kódu PDF417 pomocí Aspose – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit čárový kód PDF417**, ale nebyli jste si jisti, která knihovna zvládne makro metadata bez komplikací? Nejste v tom sami. V tomto tutoriálu vám ukážeme **jak generovat čárový kód PDF417** pomocí knihovny Aspose.BarCode, nastavit všechna makro pole a uložit výsledek jako PNG – vše během několika řádků C#.
@@ -223,8 +219,3 @@ Jste připraveni na další krok? Zkuste vygenerovat sérii segmentovaných čá
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak vytvořit čárový kód – PDF417 kompaktní s Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak použít Aspose.BarCode k vytvoření kompaktního PDF417 čárového kódu](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

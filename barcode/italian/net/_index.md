@@ -52,10 +52,6 @@ url: /it/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare codici a barre ITF-14 .NET – Tutorial completi Aspose.BarCode
 
 In questa guida scoprirai come **creare codici a barre ITF-14 .NET** utilizzando Aspose.BarCode per .NET. Che tu stia costruendo una soluzione di imballaggio, un sistema di gestione magazzino, o qualsiasi applicazione che richieda codici GTIN‑14 affidabili a 14 cifre, ti guideremo attraverso i concetti essenziali, le opzioni di personalizzazione e i consigli delle migliori pratiche. Avrai un quadro chiaro del motivo per cui ITF‑14 è lo standard di settore per i contenitori di spedizione e di come Aspose.BarCode renda l'implementazione semplice.
@@ -171,15 +167,8 @@ A: Assolutamente. Imposta `ImageResolution.DpiX` e `DpiY` a 300 o più per soddi
 **Testato con:** Aspose.BarCode 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Generazione tipo bordo barcode ITF-14](/barcode/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [tutorial generatore barcode c# – Personalizza i rapporti d'aspetto del barcode Code 16K con Aspose.BarCode per .NET](/barcode/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Come generare barcode Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ title: Vytvořte obrázek čárového kódu pomocí generátoru čárových kód
 url: /cs/python-java/general/create-barcode-image-with-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku čárového kódu pomocí generátoru čárových kódů v C# – průvodce
 
 Pokud potřebujete rychle **vytvořit obrázek čárového kódu**, tento průvodce vám ukáže, jak to provést pomocí generátoru čárových kódů v C#. Naučíte se generovat více čárových kódů, měnit poměr stran a uložit každý obrázek jako soubor PNG.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Barcode PNG – DataMatrix Poměr Stran – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
 - [barcode generator tutorial c# – Přizpůsobení poměrů stran Code 16K Barcode s Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
 - [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ar/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان وضع رمز أزتك مع Aspose.BarCode لـ .NET
 
 إذا كنت تبحث عن **إنشاء رمز أزتك .net** بسرعة وموثوقية، فإن Aspose.BarCode لـ .NET يقدم لك واجهة برمجة تطبيقات كاملة تعمل على .NET Framework و .NET Core و .NET 5/6+. في هذا البرنامج التعليمي سنستعرض أوضاع رمز أزتك الأربعة — Auto و FullRange و Compact و Rune — موضحين لك بالضبط كيفية التبديل بينها وحفظ النتيجة كصورة. بنهاية هذا الدرس ستكون قادرًا على دمج رموز أزتك في أي تطبيق .NET ببضع أسطر من الشيفرة فقط.
@@ -172,15 +168,8 @@ gen.Save($"{path}AztecSymbolModeRune.png", BarCodeImageFormat.Png);
 **تم الاختبار مع:** Aspose.BarCode 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [Aztec Bytes Encoding using barcode generator .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

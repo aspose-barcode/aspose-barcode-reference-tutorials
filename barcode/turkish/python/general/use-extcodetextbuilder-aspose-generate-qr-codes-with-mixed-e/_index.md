@@ -53,10 +53,6 @@ title: 'extcodetextbuilder aspose kullanın: Karışık ECI Metinli QR Kodları 
 url: /tr/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extcodetextbuilder aspose kullan – Karışık ECI Metinli QR Kodları Oluştur
 
 Hiç **extcodetextbuilder aspose**'ı kullanarak hem düz İngilizce hem de Kiril karakterlerini tek bir QR Kodu'na gömmeyi düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici, ASCII ve non‑ASCII verileri karıştırmaları gerektiğinde, özellikle hedef tarayıcının doğru ECI (Extended Channel Interpretation) işaretçilerini beklediğinde bir duvara çarpar.  
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java ile Barkod Oluşturma - Aspose.BarCode kullanarak Kod Metnini Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
 - [aspose .net ile barkod oluşturma - DataMatrix Kod Metnini yapılandırma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
 - [.NET için Aspose.BarCode ile Aztec Kod Metni Kodlaması](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

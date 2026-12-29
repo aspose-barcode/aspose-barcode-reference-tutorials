@@ -72,10 +72,6 @@ title: Průvodce čárovým kódem Databar Expanded Stacked – jak jej generova
 url: /cs/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar expanded stacked barcode – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli, jak vygenerovat **databar expanded stacked** čárový kód, aniž byste prohledávali nekonečnou dokumentaci API? Nejste v tom sami. Ať už vytváříte systém pokladny v maloobchodě nebo tiskárnu logistických štítků, zvládnutí tohoto typu čárového kódu vám může ušetřit hodiny pokusů a omylů.
@@ -296,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vygenerovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Jak generovat čárový kód v Javě – Kompletní konfigurační průvodce](/barcode/english/java/barcode-configuration/)
 - [Vytvořit čárový kód s Aspose – nastavit X & Y rozměry v Javě](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Buat gambar kode batang pos dan hasilkan kode batang planet
 url: /id/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar barcode pos dan hasilkan barcode planet
 
 Buat gambar barcode pos dalam C# menggunakan pustaka Aspose.BarCode. Jika Anda perlu menghasilkan barcode planet atau barcode RM4SCC untuk aplikasi pengiriman, tutorial ini menyediakan solusi lengkap yang siap dijalankan.
@@ -167,8 +163,6 @@ Jika ada gambar yang tampak terdistorsi, periksa hal berikut:
 
 Salin kode di bawah ini ke dalam proyek konsol C# baru. Kode ini dapat dikompilasi dengan .NET 6.0 dan secara otomatis menghasilkan keempat gambar barcode.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -176,8 +170,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat gambar barcode pos dengan tinggi khusus dalam C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [Cara membuat barcode RM4SCC dan menghasilkan barcode planet dalam C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Buat gambar barcode pos dalam C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

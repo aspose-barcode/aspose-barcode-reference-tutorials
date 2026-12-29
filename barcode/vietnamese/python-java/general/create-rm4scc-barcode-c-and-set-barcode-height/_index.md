@@ -31,10 +31,6 @@ title: Tạo mã vạch RM4SCC bằng C# và đặt chiều cao mã vạch
 url: /vi/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch RM4SCC C# và đặt chiều cao mã vạch
 
 Tạo mã vạch RM4SCC C# nhanh chóng bằng thư viện Aspose.BarCode. Hướng dẫn này cho thấy **cách đặt chiều cao mã vạch** và tùy chỉnh các thuộc tính hiển thị khác để mã vạch phù hợp chính xác với bố cục của bạn.
@@ -143,8 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Sao chép đoạn mã sau vào `Program.cs`. Biên dịch và chạy dự án; ba tệp PNG sẽ xuất hiện trong thư mục `GeneratedBarcodes`.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -152,8 +146,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo mã vạch code128 Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [Cách tạo vùng yên lặng (quiet zone) cho Code 16K trong .NET bằng Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Cách tạo mã vạch Aztec với Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

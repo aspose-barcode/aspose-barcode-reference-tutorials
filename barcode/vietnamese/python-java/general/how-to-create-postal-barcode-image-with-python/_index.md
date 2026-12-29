@@ -51,10 +51,6 @@ title: Cách tạo hình ảnh mã vạch bưu điện bằng Python
 url: /vi/python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh mã vạch bưu chính bằng Python
 
 Nếu bạn cần **tạo hình ảnh mã vạch bưu chính** cho hệ thống gửi thư, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Bạn sẽ thấy cách **tạo mã vạch với dữ liệu**, điều chỉnh các tham số hiển thị, và cuối cùng lưu thành file PNG chất lượng cao.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Genera codice a barre PDF417 e crea PNG del codice a barre in C#
 url: /it/net/compact-pdf417-encoding/generate-pdf417-barcode-and-create-barcode-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generare codice a barre PDF417 e creare PNG del codice a barre in C#
 
 Se hai bisogno di **generare codice a barre PDF417** per una carta d'imbarco, un biglietto o un'etichetta di inventario, questa guida ti mostra esattamente come farlo in C#. Nelle prime righe vedrai un esempio completo e eseguibile che crea un codice a barre PDF417 e lo salva come immagine PNG. Imparerai anche **come creare PDF417** con un layout personalizzato in modo che il codice a barre si adatti alle dimensioni esatte richieste.
@@ -237,8 +233,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come generare codice a barre PDF417 con Aspose – Guida completa](../how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Creare un codice a barre PDF417 con layout personalizzato in C# usando Aspose.BarCode](../how-to-create-pdf417-barcode-with-custom-layout-in-c/)
 - [Come generare codice a barre PDF417 in C# – esempio compatto](../how-to-generate-pdf417-barcode-in-c-compact-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

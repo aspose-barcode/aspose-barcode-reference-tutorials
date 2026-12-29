@@ -9,10 +9,6 @@ url: /th/net/supplemental-barcode-data/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด EAN-2 ด้วย Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -104,10 +100,3 @@ weight: 27
 **อัปเดตล่าสุด:** 2026-03-07  
 **ทดสอบด้วย:** Aspose.BarCode for .NET 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

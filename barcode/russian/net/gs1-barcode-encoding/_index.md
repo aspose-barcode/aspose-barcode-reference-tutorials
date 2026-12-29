@@ -7,12 +7,7 @@ weight: 23
 url: /ru/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Кодирование штрих-кода GS1
-
 
 ## Введение
 В современном быстро меняющемся мире бизнеса и коммерции потребность в эффективном и точном кодировании штрих-кодов становится более важной, чем когда-либо. Штрих-коды GS1 являются стандартом идентификации и отслеживания продукции, и умение их создавать является ценным навыком. Если вы хотите окунуться в мир штрих-кодов GS1, вы попали по адресу.
@@ -71,10 +66,3 @@ url: /ru/net/gs1-barcode-encoding/
 Узнайте, как генерировать штрих‑коды GS1 в ASP.NET с помощью Aspose.BarCode, следуя пошаговому руководству.
 ### [Как создать изображение штрих‑кода в C# с GS1 MicroPDF417](./how-to-create-barcode-image-in-c-with-gs1-micropdf417/)
 Узнайте, как быстро генерировать изображения штрих‑кода GS1 MicroPDF417 в C# с помощью Aspose.BarCode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

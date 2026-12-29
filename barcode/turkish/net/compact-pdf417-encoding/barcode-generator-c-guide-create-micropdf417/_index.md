@@ -36,10 +36,6 @@ title: 'Barkod oluşturucu C# rehberi: MicroPdf417 oluşturma'
 url: /tr/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barcode generator C# rehberi: MicroPdf417 oluşturma
 
 Eğer .NET projeniz için bir **barcode generator C#**'a ihtiyacınız varsa, bu öğretici size sıfırdan bir MicroPdf417 barkod oluşturmayı adım adım gösterir. **Barkod nasıl oluşturulur**, boyutları nasıl değiştirilir, sütunlar nasıl ayarlanır ve **barkod boyutu nasıl özelleştirilir** konularını zahmetsizce öğreneceksiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [C#'ta Barkod Görüntüsü Nasıl Oluşturulur – MicroPdf417 Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [C#'ta özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

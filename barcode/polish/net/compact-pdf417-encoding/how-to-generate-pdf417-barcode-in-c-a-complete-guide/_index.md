@@ -35,10 +35,6 @@ title: Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik
 url: /pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować kod kreskowy PDF417 w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **wygenerować kod kreskowy PDF417** dla biletu mobilnego, karty identyfikacyjnej lub etykiety inwentaryzacyjnej, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak wygenerować obraz kodu kreskowego, zmniejszyć jego rozmiar i ustawić dokładne wymiary kodu kreskowego przy użyciu zaledwie kilku linii kodu C#.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wygenerować kod kreskowy PDF417 w C# i ustawić rozmiar kodu kreskowego](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [Jak wygenerować kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [Jak wygenerować mikro kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

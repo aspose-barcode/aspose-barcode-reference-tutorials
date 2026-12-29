@@ -30,10 +30,6 @@ title: Vytvořte obrázky poštovních čárových kódů – snadno změňte v�
 url: /cs/python-java/general/create-postal-barcode-images-change-barcode-height-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte obrázky poštovních čárových kódů – snadno změňte výšku čárového kódu
 
 Už jste někdy potřebovali **vytvořit obrázky poštovních čárových kódů**, ale nebyli jste si jisti, jak ovládat výšku proužku? Nejste v tom sami; mnoho vývojářů narazí na tento problém při práci s čárovými kódy Planet nebo RM4SCC. Dobrou zprávou je, že výšku můžete upravit pouhými několika změnami vlastností – není potřeba prohrabovat se v nejasné dokumentaci.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
 - [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

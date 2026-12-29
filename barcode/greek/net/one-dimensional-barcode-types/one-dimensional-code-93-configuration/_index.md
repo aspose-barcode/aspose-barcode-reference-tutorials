@@ -22,9 +22,7 @@ Similarly for others.
 
 Now ensure we keep all shortcodes at top and bottom.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Δημιουργία εικόνας barcode – Μονοδιάστατο Code 93 με Aspose.BarCode
 
@@ -142,10 +140,3 @@ catch (Exception e)
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.BarCode 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

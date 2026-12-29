@@ -47,10 +47,6 @@ title: 如何读取程序集并使用 Aspose.Barcode 检查构建
 url: /zh/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取 Aspose.Barcode 的程序集信息并检查构建版本
 
 如果您需要 **如何读取程序集** 信息（来自 Aspose.Barcode 库），本指南为您提供完整的解决方案。您还将学习 **如何获取版本** 详细信息以及 **如何检查构建** 日期，全部只需几行 Python 代码。
@@ -251,8 +247,3 @@ Release date: 2023-11-15
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
 - [How to generate barcode with Aspose.Barcode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

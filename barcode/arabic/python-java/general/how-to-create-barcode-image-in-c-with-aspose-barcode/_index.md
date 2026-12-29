@@ -33,10 +33,6 @@ title: كيفية إنشاء صورة باركود في C# باستخدام Aspo
 url: /ar/python-java/general/how-to-create-barcode-image-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود في C# باستخدام Aspose.BarCode
 
 إذا كنت بحاجة إلى **إنشاء صورة باركود** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية **إنشاء باركود**، وضبط عدد الأعمدة، وتغيير عدد الصفوف، وحفظ النتائج كملفات PNG—كل ذلك باستخدام مكتبة Aspose.BarCode للغة C#.
@@ -223,8 +219,3 @@ Barcode image creation complete.
 - [كيفية ضبط أعمدة الصفوف للباركود باستخدام C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
 - [كيفية إنشاء باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
 - [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

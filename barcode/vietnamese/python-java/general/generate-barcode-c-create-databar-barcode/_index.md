@@ -50,10 +50,6 @@ title: Tạo mã vạch C# – Tạo mã DataBar
 url: /vi/python-java/general/generate-barcode-c-create-databar-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch C# – Tạo mã DataBar
 
 Bạn đang muốn **tạo mã vạch C#** mà không phải lục lọi qua vô số tài liệu? Bạn đã đến đúng nơi. Trong hướng dẫn này chúng ta sẽ đi qua cách tạo **mã DataBar**, điều chỉnh kích thước của nó, và cuối cùng **xuất ảnh mã vạch**—tất cả chỉ với vài dòng C#.
@@ -214,17 +210,10 @@ Mỗi chủ đề này đều dựa trên cùng một đối tượng `BarcodeGe
 
 **Kết luận**: Bạn đã biết cách **tạo mã vạch C#**, **tùy chỉnh kích thước mã vạch**, **thay đổi kích thước mã vạch**, và **xuất ảnh mã vạch** với Aspose.BarCode. Hãy thử nghiệm các giá trị cột/hàng, thay đổi định dạng ảnh, và tích hợp mã vào hệ thống quản lý kho hoặc POS của bạn. Chúc lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

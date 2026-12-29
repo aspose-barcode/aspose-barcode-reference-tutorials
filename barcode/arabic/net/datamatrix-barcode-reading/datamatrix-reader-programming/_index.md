@@ -65,10 +65,6 @@ url: /ar/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باركود .NET باستخدام Aspose.BarCode لـ DataMatrix
 
 في هذا البرنامج التعليمي ستتعلم كيفية **create barcode image .NET** التطبيقات التي تُنشئ وتقرأ رموز DataMatrix باستخدام Aspose.BarCode. سواء كنت بحاجة إلى تضمين الباركود في ملصقات التصنيع أو أتمتة تتبع المخزون، فإن هذا الدليل يمر بك عبر كل خطوة — من إعداد المشروع إلى قراءة الباركود مرة أخرى — حتى تتمكن من تنفيذ حل موثوق بسرعة.
@@ -196,10 +192,3 @@ A: نعم، تدعم .NET Framework 4.0+، .NET Core 2.0+، و .NET 5/6+.
 - [كيفية قراءة باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-reading/)
 - [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

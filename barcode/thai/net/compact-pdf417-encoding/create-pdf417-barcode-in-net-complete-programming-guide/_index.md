@@ -34,10 +34,6 @@ title: สร้างบาร์โค้ด PDF417 ใน .NET – คู่�
 url: /th/net/compact-pdf417-encoding/create-pdf417-barcode-in-net-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด PDF417 ใน .NET – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้อง **สร้างบาร์โค้ด PDF417** ในแอปพลิเคชัน .NET แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า *จะสร้างบาร์โค้ดอย่างไร* ให้ตรงกับเลย์เอาต์ที่ต้องการโดยไม่ทำให้ไฟล์มีขนาดใหญ่เกินไป  
@@ -197,8 +193,3 @@ Console.WriteLine($"Barcode saved to: {path}");
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

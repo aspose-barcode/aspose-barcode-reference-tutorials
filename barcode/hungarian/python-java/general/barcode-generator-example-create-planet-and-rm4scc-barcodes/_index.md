@@ -51,10 +51,6 @@ title: Vonalkód-generátor példa – Planet és RM4SCC vonalkódok létrehozá
 url: /hu/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalkód-generátor példa – Planet és RM4SCC vonalkódok létrehozása egyedi magassággal
 
 Ha **barcode generator example**-t keres, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Meg fogja látni, **hogyan hozhat létre planet vonalkód** képeket, megtanulja **hogyan állítható be a vonalkód magassága**, és megérti a kis különbségeket az automatikus és a kézi méretezés között.
@@ -228,8 +224,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan menthetünk PNG-t egy vonalkód-generátor példából Pythonban](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Hogyan használjunk C# vonalkód-generátort egy Planet vonalkód létrehozásához](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

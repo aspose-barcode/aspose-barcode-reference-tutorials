@@ -34,10 +34,6 @@ title: Создать почтовый штрих‑код с пользоват
 url: /ru/python-java/general/create-postal-barcode-with-custom-width-and-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание почтового штрихкода с пользовательской шириной и высотой в C#
 
 Если вам нужно **создать почтовый штрихкод** изображения в C#, это руководство покажет, как генерировать штрихкоды Planet и RM4SCC с точными размерами. К концу первых двух предложений вы узнаете точные вызовы API для **установки ширины** и **изменения высоты штрихкода**, чтобы создавать сканируемые штрихкоды, соответствующие спецификациям почтовой службы.
@@ -201,8 +197,3 @@ Both postal barcodes have been saved.
 - [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

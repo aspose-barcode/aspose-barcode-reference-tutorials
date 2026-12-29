@@ -61,10 +61,6 @@ url: /th/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Aztec ด้วยการเข้ารหัสข้อความโดยใช้ Aspose.BarCode สำหรับ .NET
 
 ## บทนำ
@@ -183,10 +179,3 @@ A: ดาวน์โหลดรุ่นทดลองได้จาก [her
 - [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [การเข้ารหัส Aztec Bytes ด้วย barcode generator .net](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [การใช้งาน Aztec Symbol Mode อย่างเชี่ยวชาญกับ Aspose.BarCode สำหรับ .NET](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

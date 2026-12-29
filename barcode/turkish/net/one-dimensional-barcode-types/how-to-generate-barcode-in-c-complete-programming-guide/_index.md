@@ -54,10 +54,6 @@ title: C#'de Barkod Oluşturma – Tam Programlama Rehberi
 url: /tr/net/one-dimensional-barcode-types/how-to-generate-barcode-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Barkod Nasıl Oluşturulur – Tam Programlama Rehberi
 
 C#'ta **barkod nasıl oluşturulur** diye hiç merak ettiniz mi, karmaşık kütüphanelerle uğraşmadan? Tek başınıza değilsiniz. Küçük bir envanter etiketi ya da şık bir bilet QR kodu ihtiyacınız olsun, programatik olarak barkod oluşturmak gerçek bir zaman kazandırıcı olabilir. Bu öğreticide her adımı adım adım ele alacağız—**boyutların nasıl ayarlanacağı**, düzenin nasıl ayarlanacağı ve sonunda **PNG** görüntüler için **barkod üreticisi** dışa aktarılması.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
 - [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

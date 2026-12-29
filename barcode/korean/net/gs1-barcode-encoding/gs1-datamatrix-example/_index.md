@@ -9,10 +9,6 @@ url: /ko/net/gs1-barcode-encoding/gs1-datamatrix-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 DataMatrix 예제
 
 .NET에서 **바코드 이미지 생성 C#**을(를) 덕분에 구현하고 있을 수 있습니다. Aspose.BarCode for .NET이 프로세스를 간단하게 만들 수 있습니다. 이 방어력은 GS1 DataMatrix를 포함한 다양한 구성을 지원하며, 저수준의 다양한 세부 사항 대신에 비즈니스에 집중할 수 있는 수많은 API를 제공합니다. 다음 몇 분 동안 GS1 DataMatrix 컨트롤러를 생성하고, 사용자 정의 설정 후 이미지 파일로 저장하는 전체 작업 샘플을 살펴보겠습니다.
@@ -131,10 +127,3 @@ A: X-dimension을 제외하고, 조용하고(`gen.Parameters.Barcode.Margin`)을
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

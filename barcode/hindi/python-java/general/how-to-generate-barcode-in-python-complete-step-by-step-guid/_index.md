@@ -68,10 +68,6 @@ title: Python में बारकोड कैसे बनाएं – प�
 url: /hi/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बारकोड कैसे जनरेट करें – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आपको **बारकोड कैसे जनरेट करें** Python एप्लिकेशन में चाहिए, तो यह ट्यूटोरियल आपको आवश्यक सटीक कोड दिखाता है। आप सीखेंगे **डेटा से बारकोड बनाना**, उसकी उपस्थिति समायोजित करना, और **बारकोड इमेज एक्सपोर्ट करना** PNG फ़ाइल के रूप में—सभी दस लाइनों से कम कोड में।
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

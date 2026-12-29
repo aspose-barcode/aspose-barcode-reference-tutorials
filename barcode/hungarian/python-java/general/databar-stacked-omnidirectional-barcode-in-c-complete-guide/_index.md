@@ -51,10 +51,6 @@ title: Databar rétegezett mindenirányú vonalkód C#-ban – Teljes útmutató
 url: /hu/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # databar stacked omnidirectional vonalkód C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan állítsd be az arányt, amikor **databar stacked omnidirectional vonalkódot** generálsz C#‑ban? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja finomhangolni ezeket a vonalkódokat kiskereskedelmi vagy logisztikai címkékhez, és a dokumentáció gyakran hiányos.
@@ -234,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

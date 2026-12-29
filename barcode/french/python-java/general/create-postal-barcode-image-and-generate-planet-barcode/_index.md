@@ -34,10 +34,6 @@ title: Créer une image de code-barres postal et générer un code-barres plané
 url: /fr/python-java/general/create-postal-barcode-image-and-generate-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image de code‑barres postal et générer un code‑barres Planet
 
 Créez une image de code‑barres postal en C# en utilisant la bibliothèque Aspose.BarCode. Si vous devez générer des codes‑barres Planet ou RM4SCC pour des applications d’envoi, ce tutoriel fournit une solution complète, prête à l’emploi.
@@ -167,8 +163,6 @@ Si une image semble déformée, vérifiez les points suivants :
 
 Copiez le code ci‑dessous dans un nouveau projet console C#. Il se compile avec .NET 6.0 et produit automatiquement les quatre images de code‑barres.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -176,8 +170,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
 - [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
 - [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan generáljunk PDF417 vonalkódot C#‑ban – kompakt példa
 url: /hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF417 vonalkódot C#‑ban – kompakt példa
 
 Ha **PDF417 vonalkódot** kell generálnod egy C# alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Létrehozunk egy kompakt PDF417 vonalkódot, beállítjuk a modul szélességét, meghatározzuk az oszlopszámot, és PNG képként mentjük el – mindezt az Aspose.BarCode .NET könyvtárral.
@@ -180,7 +176,6 @@ Innen tovább felfedezheted a hibajavítási szint, egyedi színek vagy a vonalk
 
 Boldog kódolást, és legyenek a vonalkódjaid mindig első próbálkozásra olvashatóak!
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek a további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
@@ -188,8 +183,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
 - [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Generate PDF417 Barcode in C# – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

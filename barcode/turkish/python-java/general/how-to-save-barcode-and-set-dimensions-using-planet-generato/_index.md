@@ -53,10 +53,6 @@ title: Planet jeneratörünü kullanarak barkodu kaydetme ve boyutları ayarlama
 url: /tr/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet-generato/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planet jeneratörünü kullanarak barkodu kaydetme ve boyutları ayarlama
 
 **How to save barcode** programlı olarak barkod oluşturduğunuzda sıkça karşılaşılan bir görevdir. Bu öğreticide **boyutları nasıl ayarlayacağınızı** ve **Planet barkod** görsellerini Aspose.BarCode Python API ile oluşturup PNG dosyaları olarak diske nasıl kaydedeceğinizi öğreneceksiniz.
@@ -225,17 +221,10 @@ Artık **barkodu kaydetme**, **boyutları ayarlama** ve Aspose.BarCode Python k�
 
 İyi kodlamalar, ve sadece birkaç Python satırıyla oluşturduğunuz keskin, yazdırılabilir barkodların tadını çıkarın!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

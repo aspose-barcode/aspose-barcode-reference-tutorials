@@ -45,10 +45,6 @@ title: Cách tạo tệp PNG mã vạch với chiều cao có thể điều ch�
 url: /vi/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo file PNG barcode với chiều cao có thể điều chỉnh trong C#
 
 Nếu bạn cần tạo một **file PNG barcode** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, minh họa **cách tạo ảnh barcode** và **cách điều chỉnh chiều cao barcode** cho các trường hợp sử dụng khác nhau.
@@ -212,8 +208,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo và điều chỉnh chiều cao Barcode cho Databar một chiều bằng Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Cách tạo Barcode - Các loại Barcode một chiều](/barcode/english/net/one-dimensional-barcode-types/)
 - [Cách tạo barcode Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

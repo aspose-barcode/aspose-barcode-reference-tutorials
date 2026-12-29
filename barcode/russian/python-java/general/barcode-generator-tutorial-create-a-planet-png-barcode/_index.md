@@ -35,10 +35,6 @@ title: Учебник по генератору штрихкодов – соз
 url: /ru/python-java/general/barcode-generator-tutorial-create-a-planet-png-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по генерации штрихкодов – создание PNG‑штрихкода Planet
 
 Если вы ищете **учебник по генерации штрихкода**, это руководство покажет, как именно создать штрихкод Planet (POSTNET), изменить размер штрихкода и сохранить его как PNG‑изображение с помощью Python. Независимо от того, нужны ли вам штрихкоды для почтовых ярлыков или учёта запасов, вы получите полностью готовый пример, который можно запустить за несколько шагов.
@@ -213,17 +209,10 @@ if __name__ == "__main__":
 
 Счастливого кодинга, и пусть ваши штрихкоды всегда сканируются с первой попытки!
 
-
 ## Что вам стоит изучить дальше?
-
 
 В следующих учебниках рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
 - [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

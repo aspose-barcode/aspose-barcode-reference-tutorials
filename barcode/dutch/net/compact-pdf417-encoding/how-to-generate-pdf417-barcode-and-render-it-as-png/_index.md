@@ -46,10 +46,6 @@ title: Hoe PDF417-barcode te genereren en als PNG weer te geven
 url: /nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF417-barcode te genereren en weer te geven als PNG
 
 Als je een **PDF417-barcode wilt genereren** in een .NET‑applicatie, laat deze tutorial je precies zien hoe. Je ziet hoe je de barcode‑grootte instelt, de lay‑out configureert en **barcode naar afbeelding rendert** met slechts een paar regels C#‑code.
@@ -175,8 +171,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF417-barcode te genereren in C# – volledige stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
 - [Hoe micro‑PDF417-barcode te genereren in C# – stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hoe foutenniveau in PDF417-barcode in te stellen – volledige gids](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

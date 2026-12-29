@@ -7,12 +7,7 @@ weight: 23
 url: /zh/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GS1 条码编码
-
 
 ## 介绍
 在当今快节奏的商业世界中，对高效、准确的条形码编码的需求比以往任何时候都更加重要。 GS1 条形码是产品识别和可追溯性的标准，掌握其创建是一项宝贵的技能。如果您想深入了解 GS1 条形码的世界，那么您来对地方了。
@@ -70,10 +65,3 @@ GS1 DataMatrix 条形码是产品识别和可追溯性的重要组成部分。 A
 ### [在 C# 中创建 GS1 条码并导出为 PNG](./create-barcode-gs1-in-c-and-export-it-as-png/)
 使用 Aspose.BarCode for .NET，在 C# 中生成 GS1 条码并将其保存为 PNG 图像的完整分步指南。
 ### [如何在 ASP.NET 中使用 Aspose.BarCode 创建 GS1 条码](./how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

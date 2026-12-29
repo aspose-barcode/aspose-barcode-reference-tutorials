@@ -10,10 +10,6 @@ url: /id/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan Databar barcode .NET – Konfigurasi Baris & Kolom
 
 Di lingkungan ritel dan logistik yang bergerak cepat saat ini, Anda sering perlu **menghasilkan Databar barcode .NET** gambar yang sesuai dengan batasan tata letak tertentu, seperti jumlah baris atau kolom yang ditentukan. Baik Anda membangun sistem manajemen inventaris dengan pembuatan barcode atau aplikasi point‑of‑sale, Aspose.BarCode for .NET memberikan **contoh generator barcode C#** yang sederhana untuk memenuhi kebutuhan tersebut.
@@ -157,10 +153,3 @@ Jelajahi dokumentasi lengkap [here](https://reference.aspose.com/barcode/net/) u
 **Terakhir Diperbarui:** 2026-02-28  
 **Diuji Dengan:** Aspose.BarCode 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

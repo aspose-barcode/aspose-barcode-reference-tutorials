@@ -63,10 +63,6 @@ title: Πώς να αποθηκεύσετε το γραμμωτό κώδικα �
 url: /el/net/compact-pdf417-encoding/how-to-save-barcode-as-png-and-enable-compact-mode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε barcode ως PNG και να ενεργοποιήσετε τη λειτουργία compact σε C#
 
 Αν χρειάζεστε **how to save barcode** σε μορφή που μπορεί να χρησιμοποιηθεί στο web ή στην εκτύπωση, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να **enable compact mode**, **adjust columns**, και **generate PDF417 barcode** με τη βιβλιοθήκη Aspose.BarCode για .NET.
@@ -228,8 +224,3 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 - [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

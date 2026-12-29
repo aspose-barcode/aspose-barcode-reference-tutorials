@@ -48,10 +48,6 @@ title: Как изменить размер штрих‑кода в C# с по�
 url: /ru/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер штрих‑кода в C# с помощью Aspose.BarCode – пошаговое руководство
 
 Если вам нужно **изменить размер штрих‑кода** в приложении .NET, это руководство показывает точный код, который вы можете скопировать‑вставить и запустить уже сегодня. Вы узнаете, как **генерировать штрих‑код C#**, регулировать высоту полос и **экспортировать изображения штрих‑кода** без выхода из IDE.
@@ -251,8 +247,3 @@ Saved 60‑pixel barcode.
 - [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

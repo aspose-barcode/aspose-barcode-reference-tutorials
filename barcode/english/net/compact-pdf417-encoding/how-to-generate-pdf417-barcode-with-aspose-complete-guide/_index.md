@@ -55,10 +55,6 @@ title: How to Generate PDF417 Barcode with Aspose – Complete Guide
 url: /net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate PDF417 Barcode with Aspose – Complete Guide
 
 Ever wondered **how to generate PDF417** barcode with Aspose without digging through endless API docs? You're not the only one. Whether you're building a ticketing system, a shipping label, or a secure document, mastering **how to generate PDF417** is a handy skill for any .NET developer.
@@ -237,17 +233,10 @@ Loop over your data, increment `MacroPdf417SegmentID` each iteration, keep `Macr
 - **Use `BarCodeImageFormat.Svg`** when you need a vector output for scaling without loss of quality.
 - **Enable `QuietZone`** (`generator.Parameters.Barcode.QZ.X =
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

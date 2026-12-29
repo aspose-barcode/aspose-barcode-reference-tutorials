@@ -34,10 +34,6 @@ title: C# में PDF417 बारकोड कैसे जनरेट क�
 url: /hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF417 बारकोड कैसे जनरेट करें – एक पूर्ण गाइड
 
 यदि आपको मोबाइल टिकट, आईडी कार्ड या इन्वेंट्री लेबल के लिए **PDF417 बारकोड** जनरेट करने की जरूरत है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाएगा कि इसे कैसे किया जाए। आप देखेंगे कि कैसे बारकोड इमेज जनरेट करें, उसका आकार घटाएँ, और कुछ ही C# लाइनों के साथ बारकोड के सटीक आयाम सेट करें।
@@ -223,8 +219,3 @@ class Program
 - [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
 - [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 - [How to generate micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

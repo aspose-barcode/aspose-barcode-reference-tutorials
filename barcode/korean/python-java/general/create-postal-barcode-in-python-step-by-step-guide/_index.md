@@ -30,10 +30,6 @@ title: Python으로 우편 바코드 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 우편 바코드 생성 – 단계별 가이드
 
 우편 발송 애플리케이션을 위해 **우편 바코드 생성**이 필요하다면, 이 가이드는 Python으로 정확히 어떻게 하는지 보여줍니다. 간단한 문자열을 RM4SCC 심볼로 고품질 PNG 이미지로 변환하는 간결하고 실행 가능한 예제를 확인할 수 있습니다.  
@@ -193,17 +189,10 @@ if __name__ == "__main__":
 
 프린터나 스캐너 사양에 맞게 X‑dimension 값과 이미지 포맷을 실험해 보세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
 - [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

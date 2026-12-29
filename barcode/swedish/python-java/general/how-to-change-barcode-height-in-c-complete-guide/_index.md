@@ -50,10 +50,6 @@ title: Hur man ändrar streckkodshöjd i C# – Komplett guide
 url: /sv/python-java/general/how-to-change-barcode-height-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar streckkodshöjd i C# – Komplett guide
 
 Att ändra streckkodshöjd i C# är ett vanligt hinder när du behöver en streckkod som passar en specifik etikett eller förpackningsdesign. I den här handledningen går vi igenom att generera en streckkod, justera dess stapelhöjd och spara den som en PNG‑bild – allt med **barcode generator C#**‑biblioteket.
@@ -226,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ändrar kant – ITF-14 streckkod kanttypsgenerering](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
 - [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
 - [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

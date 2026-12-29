@@ -76,10 +76,6 @@ url: /tr/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ITF-14 kenarlıklı ürün etiketi barkodu .NET'te oluşturun
 
 Bu öğreticide, Aspose.BarCode for .NET kullanarak bir ITF‑14 barkodunun kenarlığını özelleştirerek **ürün etiketi barkodu oluştur** ve kenarlık tipini ayarlamayı, kalınlığını düzenlemeyi ve sonucu yüksek kaliteli PNG görüntüsü olarak kaydetmeyi adım adım göstereceğiz—ürün etiketleri, gönderi etiketleri veya herhangi bir envanter yönetimi iş akışı için mükemmeldir.
@@ -210,10 +206,3 @@ Daha ayrıntılı bilgi için resmi belgeleri [Aspose.BarCode for .NET documen
 - [ITF-14 Barkodunu .NET'te Oluşturma – Kapsamlı Aspose.BarCode Öğreticileri](/barcode/net/)
 - [ITF-14 için Barkod Sessiz Bölgesi Oluşturma – Aspose.BarCode for .NET Kullanarak](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET ile PNG Barkod Oluşturma: Tek Boyutlu Dolu Çubuklar](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /tr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codablock F En Boy Oranını Aspose.BarCode for .NET ile Özelleştirme
 
 ## Giriş
@@ -179,9 +175,3 @@ C: Resmi Aspose.BarCode belgeleri, boyut, renk, metin ve daha fazlası için kap
 - [Codablock F Kodlamasıyla Barkod Özelleştirme - Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Aspose.BarCode for .NET ile Özel En‑Boy Oranı Kullanarak Aztec Barkod Oluşturma](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Aspose.BarCode for .NET ile DotCode En‑Boy Oranı Özelleştirme](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

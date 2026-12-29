@@ -38,10 +38,6 @@ title: Come generare un codice a barre, impostare dimensioni personalizzate e sa
 url: /it/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un set di codici a barre di dimensioni personalizzate e salvare l'immagine in C#
 
 Se hai bisogno di **come generare un codice a barre** in un'applicazione .NET, questo tutorial ti mostra una soluzione completa. Vedrai come regolare la **dimensione personalizzata del codice a barre** e **salvare l'immagine del codice a barre** con poche righe di codice C#.
@@ -196,7 +192,6 @@ Saved DatabarAspectRatio15.jpg
 
 I quattro file immagine appariranno nel programma
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -204,8 +199,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come generare codici DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Come generare il codice a barre PDF417 con Aspose – Guida completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

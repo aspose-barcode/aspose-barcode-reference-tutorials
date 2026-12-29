@@ -46,10 +46,6 @@ title: Como criar PNG de código de barras em C# usando Aspose.Barcode
 url: /pt/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar barcode PNG em C# usando Aspose.Barcode
 
 Se você precisar **criar barcode PNG** arquivos a partir de código C#, este guia mostra exatamente como fazer isso. Seja construindo um sistema de etiquetas de correspondência ou um aplicativo de ponto de venda, você aprenderá um **exemplo completo de gerador de barcode** que produz um barcode Planet, permite que você **personalize o tamanho do barcode**, e salva o resultado como uma imagem PNG.
@@ -233,8 +229,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como criar barcode PNG em C# – guia passo a passo](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
 - [Como criar barcode PNG com proporção personalizada em C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
 - [Como usar um gerador de barcode C# para criar um barcode Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية استخدام مولد الباركود C# لـ Macro PDF417
 url: /ar/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مولد الباركود C# لتقنية Macro PDF417
 
 إذا كنت بحاجة إلى **barcode generator C#** يمكنه إنشاء رمز Macro PDF417 مع بيانات وصفية على مستوى الملف، فإن هذا الدليل يوفر حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية تكوين مظهر الباركود، وإدراج معلومات الماكرو مثل معرف الملف وعدد القطع، وأخيرًا حفظ النتيجة كصورة PNG.
@@ -216,8 +212,3 @@ namespace MacroPdf417Demo
 - [كيفية إنشاء باركود – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [كيفية قراءة باركود من PDF في Java باستخدام Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
 - [إنشاء باركود Codabar باستخدام Aspose.Barcode – واجهة المولد والقارئ](/barcode/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

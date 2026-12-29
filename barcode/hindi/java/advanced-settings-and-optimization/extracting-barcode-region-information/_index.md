@@ -52,10 +52,6 @@ url: /hi/java/advanced-settings-and-optimization/extracting-barcode-region-infor
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में बारकोड कैसे पढ़ें और छवियों से क्षेत्र निकालें
 
 आधुनिक जावा अनुप्रयोगों में, **छवि से बारकोड पढ़ना** एक सामान्य आवश्यकता है—चाहे आप इन्वेंटरी सिस्टम, टिकट वैलिडेटर, या मोबाइल‑फ़र्स्ट समाधान बना रहे हों। Aspose.BarCode for Java इस कार्य को सरल बनाता है, जिससे आप कुछ ही कोड लाइनों के साथ सटीक बारकोड क्षेत्र जानकारी निकाल सकते हैं। इस ट्यूटोरियल में हम एक पूर्ण **java barcode reader example** के माध्यम से चलेंगे, आपको दिखाएंगे कि **छवि में बारकोड कैसे पहचानें**, और समझाएंगे कि बारकोड क्षेत्र निकालना डाउनस्ट्रीम प्रोसेसिंग के लिए क्यों महत्वपूर्ण है।
@@ -179,10 +175,3 @@ for (BarCodeResult result : reader.readBarCodes()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

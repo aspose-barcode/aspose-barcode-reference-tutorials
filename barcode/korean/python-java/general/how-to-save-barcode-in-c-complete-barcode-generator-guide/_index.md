@@ -67,10 +67,6 @@ title: C#에서 바코드 저장 방법 – 완전한 바코드 생성 가이드
 url: /ko/python-java/general/how-to-save-barcode-in-c-complete-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 바코드 저장하기 – 완전한 바코드 생성기 가이드
 
 C#에서 바코드 이미지를 저장하는 것은 청구서, 배송 라벨 또는 재고 태그에 우편 바코드를 삽입해야 할 때 흔히 요구되는 작업입니다. 이 가이드는 실용적인 **c# barcode generator** 워크플로우를 단계별로 안내하며, Planet 바코드 생성부터 채워진 막대와 비어있는 막대 PNG 파일을 내보내는 과정을 다룹니다.
@@ -254,8 +250,3 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 - [Aspose.BarCode를 사용한 DataMatrix C40으로 PNG 저장 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [Aspose.BarCode for .NET으로 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [Aspose.BarCode를 사용한 바코드 생성 – Code 39 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

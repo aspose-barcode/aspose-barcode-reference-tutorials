@@ -78,10 +78,6 @@ title: Aspose.BarCode ile C#'ta barkod oluşturma ve meta veri ekleme
 url: /tr/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.BarCode kullanarak barkod oluşturma ve meta veri ekleme
 
 Eğer bir lojistik veya envanter sistemi için **C# ile barkod oluşturmanız** gerekiyorsa, bu kılavuz size eksiksiz, üretim‑hazır bir çözüm gösterir. Macro PDF417 barkodu nasıl oluşturacağınızı, zengin meta verileri nasıl ekleyeceğinizi ve kesin bir zaman damgasını nasıl ayarlayacağınızı — tüm bunları Aspose.BarCode kütüphanesiyle göreceksiniz.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

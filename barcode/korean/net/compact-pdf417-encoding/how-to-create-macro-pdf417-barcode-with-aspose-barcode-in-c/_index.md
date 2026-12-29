@@ -57,10 +57,6 @@ title: C#에서 Aspose.BarCode를 사용하여 매크로 PDF417 바코드 생성
 url: /ko/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.BarCode를 사용하여 매크로 PDF417 바코드 생성 방법
 
 .NET 애플리케이션에서 **매크로 PDF417 바코드**를 생성해야 한다면, 이 튜토리얼이 정확한 단계들을 보여줍니다. 매크로 전용 메타데이터 설정, 시각적 설정 조정, 그리고 결과를 PNG 파일로 저장하는 방법을 확인할 수 있습니다.
@@ -260,8 +256,3 @@ CCITT‑16 체크섬(`MacroPdf417Checksum`)은 추가 오류 검사 레이어를
 - [C#에서 매크로 PDF417 옵션으로 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [이미지에서 바코드 읽기 C# – 매크로 PDF417 포함 완전 가이드](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
 - [Aspose로 PDF417 바코드 생성 – 단계별 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

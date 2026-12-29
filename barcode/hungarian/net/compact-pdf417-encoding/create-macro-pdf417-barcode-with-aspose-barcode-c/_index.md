@@ -38,10 +38,6 @@ title: Makró PDF417 vonalkód létrehozása az Aspose.BarCode (C#) segítségé
 url: /hu/net/compact-pdf417-encoding/create-macro-pdf417-barcode-with-aspose-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Macro PDF417 vonalkód létrehozása az Aspose.BarCode segítségével (C#)
 
 Ha .NET alkalmazásban **macro PDF417 vonalkódot** kell létrehoznod, ez a tutorial pontosan megmutatja, hogyan teheted ezt az Aspose.BarCode segítségével. Egy teljes, futtatható példát láthatsz, amely **vonalkódot generál az Aspose-dal**, beállítja az összes makró‑specifikus mezőt, és PNG képként menti az eredményt.
@@ -206,8 +202,6 @@ Ez a kódrészlet bemutatja, hogyan lehet programozottan visszaolvasni a makró 
 
 Az alábbiakban a teljes program látható, amelyet másolhatsz, beilleszthetsz és módosítás nélkül futtathatsz (feltéve, hogy a NuGet csomag telepítve van).
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -215,8 +209,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Aspose vonalkód példa: Macro PDF417 generálása C#-ban](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [PDF417 vonalkód metaadatok létrehozása C#-ban – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
 - [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose segítségével](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

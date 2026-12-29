@@ -61,10 +61,6 @@ url: /tr/net/codabar-encoding-and-checksum/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codabar Barkod Görüntüsü Oluştur – Başlangıç/Bitiş ve Kontrol Toplamı
 
 Eğer kütüphanelerde, kan bankalarında veya lojistikte güvenilir şekilde taranan **codabar barkod görüntüsü** dosyaları oluşturmanız gereken bir .NET geliştiricisiyseniz, doğru yerdesiniz. Bu öğreticide, başlangıç/bitiş sembollerinin neden zorunlu olduğunu, Aspose.BarCode for .NET'in kontrol toplamı işlemini nasıl sorunsuz hâle getirdiğini ve barkodlarınızın sektör standartlarına uygun kalmasını sağlayan en iyi uygulama ayarlarını açıklıyoruz.
@@ -156,10 +152,3 @@ A: Kütüphane .NET Framework 4.6+, .NET Core 3.1+, ve .NET 5/6/7 ile ç
 - [Aspose.BarCode for .NET'te Başlangıç/Bitiş Karakterleriyle Codabar Barkodu Oluşturma](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)
 - [Aspose.BarCode for .NET Kullanarak Codabar Barkodlarına Kontrol Toplamı Ekleme](/barcode/net/codabar-encoding-and-checksum/codabar-checksum-calculation/)
 - [Aspose.BarCode for .NET'in Kapsamlı Öğreticileri ve Örnekleri](/barcode/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

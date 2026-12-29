@@ -33,10 +33,6 @@ title: Hogyan generáljunk vonalkód képeket, és exportáljuk őket C#-ban
 url: /hu/python-java/general/how-to-generate-barcode-images-and-export-them-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képeket és exportáljuk őket C#-ban
 
 Ha .NET alkalmazásban **hogyan generáljon vonalkód** képeket kell készítenie, ez az útmutató pontos lépéseket mutat be a Planet és az RM4SCC vonalkódok létrehozásához, majd **hogyan exportálja a vonalkód** fájlokat PNG formátumban. Kész, futtatható kódmintát, minden beállítás leírását és tippeket a gyakori buktatókhoz kap.
@@ -200,8 +196,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode segítségével .NET-hez – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 - [GS1 vonalkód képek létrehozása C#-ban – Hogyan generáljunk vonalkódot C#-ban gyorsan](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
 - [hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

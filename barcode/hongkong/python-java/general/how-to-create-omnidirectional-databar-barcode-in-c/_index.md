@@ -50,10 +50,6 @@ title: 如何在 C# 中建立全向 DataBar 條碼
 url: /zh-hant/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立全向 DataBar 條碼
 
 如果您需要在 .NET 應用程式中 **建立全向 DataBar 條碼**，本指南將向您展示具體步驟。您將看到如何初始化 DataBar 堆疊全向條碼、設定 X‑dimension、變更長寬比，並使用 Aspose.BarCode 產生 PNG 圖片。
@@ -185,8 +181,3 @@ foreach (var ratio in ratios)
 - [如何在 C# 中使用條碼產生器建立 DataBar 全向條碼](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
 - [C# 中的 DataBar 堆疊全向條碼 – 完整指南](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [如何在 C# 中產生條碼 – 使用 DataBar Expanded 建立條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: كيفية إنشاء باركود PNG في C# – دليل خطوة بخ
 url: /ar/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف PNG للباركود في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء ملفات PNG للباركود** من كود C#، فإن هذا الدليل يوضح لك حلاً كاملاً في بضع أسطر فقط. ستتعرف على كيفية ضبط الأعمدة، تعديل حجم الوحدة، وحفظ باركود PDF417 مضغوط كصورة PNG—كل ذلك من خلال مثال واحد سهل القراءة.
@@ -279,8 +275,3 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 - [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
 - [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
 - [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

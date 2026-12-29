@@ -60,10 +60,6 @@ title: Buat Barcode Python – Panduan Lengkap untuk Menghasilkan Databar Expand
 url: /id/python-java/general/create-barcode-python-full-guide-to-generating-databar-expan/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Barcode Python – Panduan Lengkap untuk Menghasilkan Databar Expanded Stacked
 
 Pernah perlu **create barcode python** tetapi tidak yakin pustaka mana yang harus dipilih atau bagaimana API‑nya bekerja? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali mencoba menyematkan simbol yang dapat dibaca mesin ke dalam aplikasi mereka.  
@@ -279,17 +275,10 @@ Setiap topik ini secara alami memperkenalkan kata kunci sekunder seperti **how t
 
 Anda kini memiliki fondasi yang kuat untuk **create barcode python**
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
 - [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

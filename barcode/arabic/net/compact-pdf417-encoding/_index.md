@@ -9,12 +9,6 @@ url: /ar/net/compact-pdf417-encoding/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 (ترميز PDF417 المدمج)
 
 ## المقدمة
@@ -86,9 +80,7 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 ## دروس ترميز PDF417 المدمج
 ### [Generate PDF417 barcode and create barcode PNG in C#](./generate-pdf417-barcode-and-create-barcode-png-in-c/)
 
-
 ### [How to generate PDF417 barcode in C# – a complete guide](./how-to-generate-pdf417-barcode-in-c-a-complete-guide/)
-
 
 ### [How to create barcode image with PDF417 in C# – step‑by‑step guide](./how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
 
@@ -193,12 +185,5 @@ PDF417 المدمج هو رمز ثنائي الأبعاد عالي السعة ي
 ### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
 
 ### [How to create micro PDF417 barcode in C# – دليل شامل](./generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ### [كيفية إنشاء صورة باركود PDF417 باستخدام Aspose.BarCode في C#](./how-to-create-barcode-image-with-pdf417-using-aspose-barcode/)

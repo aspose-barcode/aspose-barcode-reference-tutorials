@@ -30,10 +30,6 @@ title: C#でバーコードリーダーの例を使ってPDF417をデコード�
 url: /ja/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDF417をデコードする方法 – バーコードリーダーの例
 
 C#でPDF417をデコードする必要がある場合、このガイドでは画像ファイルからPDF417をデコードする方法を正確に示します。画像からバーコードを読み取り、拡張Macro PDF417フィールドにアクセスし、ソリューションを任意の.NETプロジェクトに統合する方法を学べます。
@@ -226,8 +222,3 @@ Decoding complete.
 - [C#でPDF417を読み取る方法 – 完全なバーコードリーダー例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [Asposeを使用したC#でPDF417バーコード画像を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [画像からバーコードを読み取る – C# バーコードリーダー例](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Δημιουργία εικόνας ταχυδρομικού barcode σε
 url: /el/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εικόνας Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Ποτέ χρειάστηκε να **δημιουργήσετε εικόνα ταχυδρομικού barcode** σε C# αλλά δεν ήσασταν σίγουροι ποιες ιδιότητες να ρυθμίσετε; Δεν είστε μόνοι σας. Είτε χτίζετε σύστημα ετικετών αποστολής είτε απλώς πειραματίζεστε με ταχυδρομικές συμβολές, η σωστή χρήση των API κάνει τα πάντα εύκολα.
@@ -240,8 +236,3 @@ namespace PostalBarcodeDemo
 - [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
 - [Πώς να Δημιουργήσετε Barcode – Διαμόρφωση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

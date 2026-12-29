@@ -68,10 +68,6 @@ title: Python용 Aspose.Barcode에서 BuildVersionInfo 클래스에 접근하는
 url: /ko/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-for-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Barcode for Python에서 BuildVersionInfo 클래스에 접근하는 방법
 
 Aspose.Barcode Python SDK에서 **BuildVersionInfo 클래스에 접근**해야 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 정확한 제품명, 버전 번호 및 릴리스 날짜를 알면 올바른 라이브러리 빌드가 배포되었는지 확인할 수 있어 문제 해결 및 규정 준수에 필수적입니다.
@@ -243,8 +239,3 @@ logger.info("Release date: %s", build_info.RELEASE_DATE)
 이제 Aspose.Barcode Python SDK에서 **BuildVersionInfo 클래스에 접근**하는 방법을 알고, 제품명, 주요/부 버전, 릴리스 날짜를 가져오고 일반적인 예외 상황을 처리하는 방법을 익혔습니다. 이 메타데이터를 로그나 UI 컴포넌트에 포함하면 올바른 SDK 빌드가 사용되고 있음을 확신할 수 있어 디버깅, 규정 준수, 자동 테스트에 큰 도움이 됩니다.
 
 예시 코드를 CI 파이프라인에 맞게 조정하거나, 더 정교한 버전 검증 로직을 추가하고, 다른 Aspose.Barcode 기능과 결합해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

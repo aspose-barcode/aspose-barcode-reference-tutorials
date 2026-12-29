@@ -71,10 +71,6 @@ url: /vi/java/barcode-configuration/configuring-wide-narrow-ratio/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện khả năng đọc mã vạch với tỷ lệ rộng‑hẹp CODE_128
 
 ## Giới thiệu
@@ -187,15 +183,8 @@ A: Truy cập diễn đàn cộng đồng Aspose.BarCode tại [Aspose.BarCode c
 **Kiểm tra với:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 - [Phát hiện hướng mã vạch trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-barcode-orientation/)
 - [Cách tạo hình ảnh mã code128 trong Java với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

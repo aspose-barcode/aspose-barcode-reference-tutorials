@@ -13,9 +13,7 @@ weight: 19
 
 Make sure not to alter any placeholders.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # डेटाबार बारकोड .NET उत्पन्न करें – पंक्ति और कॉलम कॉन्फ़िगरेशन
 
@@ -161,10 +159,3 @@ Aspose.BarCode for .NET डेवलपर्स को विभिन्न �
 **अंतिम अपडेट:** 2026-02-28  
 **परीक्षण किया गया:** Aspose.BarCode 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

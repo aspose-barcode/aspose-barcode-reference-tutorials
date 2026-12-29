@@ -60,10 +60,6 @@ title: كيفية فك تشفير PDF417 وقراءة عدة باركودات ف
 url: /ar/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فك تشفير PDF417 وقراءة عدة باركودات في C#
 
 هل تساءلت يومًا كيف تقرأ **read multiple barcodes C#** من صورة واحدة؟ ربما لديك مجموعة من ملصقات الشحن، أو مجموعة تذاكر، أو مستند PDF417 يحتوي على عدة رموز في صورة واحدة. في عملي اليومي، واجهت هذا التحدي بالضبط—حتى اكتشفت Aspose.BarCode’s `BarCodeReader`. ستأخذك هذه الدورة عبر فك تشفير كل باركود في الصورة، وتحديد ما إذا كان كل PDF417 في وضع مضغوط (مقتطع)، ومعالجة النتائج بشكل نظيف.
@@ -265,10 +261,3 @@ license.SetLicense("Aspose.BarCode.lic");
 **آخر تحديث:** 2026-10-04  
 **تم الاختبار باستخدام:** Aspose.BarCode 23.9 for .NET  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

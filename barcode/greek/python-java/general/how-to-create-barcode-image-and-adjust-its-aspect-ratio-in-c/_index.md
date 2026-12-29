@@ -64,10 +64,6 @@ title: Πώς να δημιουργήσετε εικόνα barcode και να �
 url: /el/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε εικόνα barcode** προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε ακριβώς **πώς να προσαρμόσετε την αναλογία διαστάσεων** για ένα DataBar stacked omni‑directional barcode, μια απαίτηση που εμφανίζεται συχνά σε εφαρμογές λιανικής και εφοδιαστικής.
@@ -210,8 +206,3 @@ foreach (var gtin in gtins)
 - [Πώς να δημιουργήσετε databar stacked barcode σε C# με το Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
 - [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.Barcode σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [Πώς να προσαρμόσετε το μέγεθος του Barcode – Codablock F Aspect Ratio με το Aspose.BarCode για .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

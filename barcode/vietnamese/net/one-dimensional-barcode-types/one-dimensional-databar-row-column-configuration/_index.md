@@ -9,10 +9,6 @@ url: /vi/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-co
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Databar .NET – Cấu hình Hàng và Cột
 
 Trong môi trường bán lẻ và logistics nhanh chóng hiện nay, bạn thường cần **generate Databar barcode .NET** các hình ảnh phù hợp với các ràng buộc bố cục cụ thể, chẳng hạn như số lượng hàng hoặc cột nhất định. Dù bạn đang xây dựng hệ thống quản lý tồn kho tạo mã vạch hoặc ứng dụng điểm bán hàng, Aspose.BarCode for .NET cung cấp cho bạn một **barcode generator C# example** đơn giản để đáp ứng những nhu cầu đó.
@@ -157,10 +153,3 @@ Khám phá tài liệu chi tiết [here](https://reference.aspose.com/barcode/ne
 **Cập nhật lần cuối:** 2026-02-28  
 **Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

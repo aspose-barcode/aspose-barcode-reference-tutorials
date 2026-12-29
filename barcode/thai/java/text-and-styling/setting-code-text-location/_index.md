@@ -14,10 +14,6 @@ url: /th/java/text-and-styling/setting-code-text-location/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบาร์โค้ด Data Matrix ด้วย Java Barcode Library และกำหนดตำแหน่งข้อความโค้ด
 
 ## บทนำ
@@ -138,10 +134,3 @@ A: ใช้ `generator.getParameters().getBarcode().getCodeTextParameters().set
 **อัปเดตล่าสุด:** 2026-05-04  
 **ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

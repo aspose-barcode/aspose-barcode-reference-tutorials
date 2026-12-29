@@ -72,10 +72,6 @@ title: C#에서 PDF417 바코드 생성 – PDF417 바코드 만들기 C#
 url: /ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF417 바코드 생성 – 완전한 프로그래밍 워크스루
 
 끝없는 포럼 스레드를 뒤져보지 않고도 C# 애플리케이션에서 **PDF417 바코드 생성** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 티켓 발급 시스템, 보안 ID 카드 제작, 혹은 데이터를 인쇄 가능한 형식으로 빠르게 삽입하고 싶을 때, PDF417 포맷을 마스터하면 수시간의 시행착오를 절약할 수 있습니다.
@@ -206,8 +202,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 저장 후에는 PNG 파일을 이미지 뷰어로 열 수 있습니다. 바코드가 의도한 데이터를 정확히 인코딩했는지 다시 확인하려면 Aspose의 `BarCodeReader` 를 사용하세요:
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -215,8 +209,3 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 - [Aspose.BarCode로 컴팩트 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [.NET용 Aspose.BarCode를 사용해 사용자 지정 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [java 바코드 라이브러리 – Aspose를 사용해 PDF에 바코드 추가](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

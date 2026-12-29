@@ -34,10 +34,6 @@ title: كيفية إنشاء مثال لباركود Aspose باستخدام Mac
 url: /ar/net/compact-pdf417-encoding/how-to-build-an-aspose-barcode-example-with-macropdf417-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية بناء مثال Aspose barcode باستخدام MacroPdf417 في C#
 
 إذا كنت بحاجة إلى **مثال Aspose barcode** يقوم بإنشاء شيفرة MacroPdf417 ويقرأ البيانات الوصفية المدمجة، يوضح لك هذا الدليل سير العمل الكامل. ستتعرف على كيفية تكوين المُولد، دمج معلومات مستوى الملف، حفظ الصورة، ثم فك ترميز نفس البيانات باستخدام `BarCodeReader`.
@@ -217,8 +213,3 @@ Terminator: Set
 أصبحت الآن تمتلك **مثال Aspose barcode** كامل الوظائف الذي ينشئ شيفرة MacroPdf417، يدمج **بيانات وصفية غنية للباركود**، يحفظ الصورة، ويقرأ البيانات مرة أخرى باستخدام `BarCodeReader`. باتباع الخطوات أعلاه، يمكنك تعديل الكود لتعامل مع معرفات ملفات مختلفة، طوابع زمنية، أو حتى أنواع باركود أخرى يدعمها Aspose.
 
 لا تتردد في تجربة حقول بيانات وصفية إضافية، تغيير تنسيق الصورة، أو دمج المولد في تطبيق أكبر. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

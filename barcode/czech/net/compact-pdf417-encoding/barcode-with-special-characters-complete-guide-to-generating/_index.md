@@ -64,10 +64,6 @@ title: Čárový kód se speciálními znaky – Kompletní průvodce generován
 url: /cs/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čárový kód se speciálními znaky – Kompletní průvodce generováním PDF417 pomocí Aspose
 
 Už jste se někdy zamysleli, jak vytvořit **čárový kód se speciálními znaky**, který obsahuje diakritiku, symboly nebo dokonce copyrightové značky? Nejste sami. Mnoho vývojářů narazí na problém, když jejich data obsahují znaky jako “Å”, “é” nebo “©”, a standardní příklady málokdy ukazují, jak s nimi pracovat. V tomto tutoriálu projdeme konkrétním příkladem, který nejenže tento problém řeší, ale také ukazuje **jak generovat PDF417** čárové kódy pomocí knihovny Aspose.BarCode.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Rozpoznávání PDF417 čárového kódu s čínskými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
 - [Rozpoznávání PDF417 čárového kódu s tureckými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

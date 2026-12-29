@@ -34,10 +34,6 @@ title: 'Hướng dẫn tạo mã vạch: tạo và tùy chỉnh mã vạch'
 url: /vi/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo mã vạch: tạo và tùy chỉnh mã vạch
 
 Nếu bạn cần một **hướng dẫn tạo mã vạch**, tài liệu này sẽ hướng dẫn bạn qua toàn bộ quy trình tạo mã vạch từ văn bản, tùy chỉnh giao diện và xuất ra dưới dạng hình ảnh. Dù bạn đang xây dựng hệ thống nhãn vận chuyển hay công cụ quản lý tồn kho sản phẩm, bạn sẽ thấy cách tùy chỉnh kích thước, màu sắc và định dạng tệp của mã vạch chỉ trong vài dòng code.
@@ -188,8 +184,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Học Cách Tạo và Định Vị Văn Bản Mã Vạch trong Java với Aspose.BarCode – Tùy Chỉnh Văn Bản và Kiểu Dáng](/barcode/english/java/text-and-styling/)
 - [Cách tạo ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cách Tạo Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

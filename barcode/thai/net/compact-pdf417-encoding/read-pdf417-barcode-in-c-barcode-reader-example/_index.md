@@ -43,10 +43,6 @@ title: สร้างเครื่องสแกนบาร์โค้ด�
 url: /th/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเครื่องสแกนบาร์โค้ดคอนโซลใน C# – ตัวอย่างการอ่านบาร์โค้ด PDF417
 
 `BarCodeReader` เป็นคลาสหลักของ Aspose.BarCode ที่ถอดรหัสบาร์โค้ดจากภาพและส่งคืนเมตาดาต้าโดยละเอียด หากคุณต้องการอ่านข้อมูลบาร์โค้ด PDF417 จากภาพ คู่มือนี้จะแสดงวิธีทำด้วยคลาส **BarCodeReader** ใน C# คุณจะได้เรียนรู้ตัวอย่าง **สร้างเครื่องสแกนบาร์โค้ดคอนโซล** ที่รองรับ macro PDF417 และสามารถอ่านบาร์โค้ดหลายรายการในภาพเดียว
@@ -255,10 +251,3 @@ Aspose.BarCode สามารถถอดรหัส **บาร์โค้�
 - [วิธีอ่าน Pdf417 ใน C ตัวอย่างตัวอ่านบาร์โค้ดเต็มรูปแบบ](/barcode/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
 - [อ่านหลายบาร์โค้ด C คู่มือเต็มรูปแบบกับ Pdf417](/barcode/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
 - [ถอดรหัสบาร์โค้ดจากภาพด้วยตัวอย่าง C Barcode Reader](/barcode/net/compact-pdf417-encoding/decode-barcode-from-image-with-a-c-barcode-reader-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

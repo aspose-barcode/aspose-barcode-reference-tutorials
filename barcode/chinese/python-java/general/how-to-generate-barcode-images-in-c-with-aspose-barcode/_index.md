@@ -48,10 +48,6 @@ title: 如何使用 Aspose.BarCode 在 C# 中生成条形码图像
 url: /zh/python-java/general/how-to-generate-barcode-images-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中生成条形码图像
 
 如果您需要 **如何生成条形码** 图像（从字符串生成）在 .NET 应用程序中，本指南提供了完整、可直接运行的解决方案。您将看到如何生成标准的 Planet 和 RM4SCC 条形码，调整条宽以提升可读性，以及 **创建空白条形码**（条纹未填充）变体。代码适用于最新的 Aspose.BarCode for .NET（v.24.10），并可在 .NET 6 或更高版本上运行。
@@ -291,8 +287,3 @@ namespace BarcodeDemo
 - [如何使用 Aspose.BarCode 在 C# 中创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [如何在 C# 中使用自定义尺寸生成邮政条形码](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
 - [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

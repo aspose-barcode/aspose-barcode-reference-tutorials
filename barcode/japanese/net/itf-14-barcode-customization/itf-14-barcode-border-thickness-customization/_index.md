@@ -74,10 +74,6 @@ url: /ja/net/itf-14-barcode-customization/itf-14-barcode-border-thickness-custom
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で ITF-14 ボーダー付き製品ラベルバーコードを作成する
 
 ## クイック回答
@@ -202,11 +198,3 @@ A: トライアルライセンスをリクエストしてください [request
 - [ITF-14 バーコード .NET の作成方法 – 包括的な Aspose.BarCode チュートリアル](/barcode/net/)
 - [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成方法](/barcode/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Aspose.BarCode for .NET で PNG バーコードを生成: 1 次元塗りつぶしバー](/barcode/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

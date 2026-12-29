@@ -35,10 +35,6 @@ title: Vygenerujte QR kód a uložte obrázek pomocí Pythonu
 url: /cs/python/general/generate-qr-barcode-and-save-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování QR čárového kódu a uložení obrázku pomocí Pythonu
 
 Pokud potřebujete **generovat QR čárový kód** v aplikaci Python, tento návod vám ukáže, jak to provést pomocí knihovny Aspose.Barcode. Také se naučíte správný způsob **uložení obrázku čárového kódu** do místní složky, jak získat podrobnosti o verzi knihovny a jak pracovat s rozšířenými segmenty codetextu.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

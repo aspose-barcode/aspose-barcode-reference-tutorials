@@ -36,10 +36,6 @@ title: C# में कस्टम ऊँचाई के साथ बार�
 url: /hi/python-java/general/create-barcode-image-with-custom-height-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम ऊँचाई के साथ बारकोड इमेज बनाएं
 
 यदि आपको **बारकोड इमेज बनानी** है और उसके आयामों को नियंत्रित करना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे। Aspose.BarCode .NET लाइब्रेरी का उपयोग करके आप एक GS1‑Databar Omni‑Directional बारकोड जेनरेट कर सकते हैं, फिर **ऊँचाई को कैसे समायोजित करें** किसी भी लेआउट आवश्यकता को पूरा करने के लिए।
@@ -221,8 +217,3 @@ namespace BarcodeHeightDemo
 - [C# में बारकोड ऊँचाई बदलने का तरीका – पूर्ण गाइड](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
 - [बारकोड जेनरेटर उदाहरण – कस्टम ऊँचाई के साथ Planet और RM4SCC बारकोड बनाएं](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
 - [C# में rm4scc बारकोड बनाना और उसकी ऊँचाई नियंत्रित करना](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

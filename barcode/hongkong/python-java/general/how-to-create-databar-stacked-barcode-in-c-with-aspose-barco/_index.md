@@ -44,10 +44,6 @@ title: 如何在 C# 中使用 Aspose.Barcode 建立堆疊式 DataBar 條碼
 url: /zh-hant/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Barcode 建立 Databar Stacked 條碼
 
 如果您需要在 .NET 應用程式中 **建立 Databar Stacked 條碼**，本教學提供完整、可直接執行的解決方案。您將會看到如何設定欄位數量、調整列數，並將結果儲存為 PNG 檔案——全部使用 Aspose.Barcode for .NET 函式庫。
@@ -242,8 +238,3 @@ class Program
 - [Barcode Generator C# – 建立 DataBar Expanded Stacked 圖像](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
 - [databar expanded stacked 條碼指南 – 如何在 C# 中產生與調整尺寸](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
 - [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

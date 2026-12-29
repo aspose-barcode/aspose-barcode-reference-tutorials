@@ -83,10 +83,6 @@ url: /pl/net/gs1-barcode-encoding/gs1-coupon-supplement-space-configuration/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja przestrzeni uzupełniającej kuponu GS1
 
 W tym samouczku **utworzysz niestandardową przestrzeń kodu kreskowego** dla przestrzeni uzupełniającej kuponu GS1 przy użyciu Aspose.BarCode dla .NET. Dostosowanie przestrzeni uzupełniającej jest niezbędne, gdy trzeba **zwiększyć czytelność kodu kreskowego** na skanerach o niskiej rozdzielczości lub spełnić wymogi marginesów narzucone przez detalistów. Po zakończeniu tego przewodnika zrozumiesz, dlaczego przestrzeń uzupełniająca ma znaczenie, jak ustawić ją programowo oraz jak generować obrazy o różnych wartościach pikseli.
@@ -200,10 +196,3 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz, jak **utworzyć niestan
 
 - [Generowanie kodu kreskowego Aspose.BarCode Databar przy użyciu .NET API – konfiguracja wierszy i kolumn](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/net/datamatrix-barcode-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

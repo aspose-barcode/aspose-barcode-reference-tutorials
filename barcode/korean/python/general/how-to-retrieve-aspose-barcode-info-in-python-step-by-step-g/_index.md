@@ -35,10 +35,6 @@ title: Python에서 Aspose.Barcode 정보를 가져오는 방법 – 단계별 �
 url: /ko/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.Barcode 정보 가져오기 – 완전 가이드
 
 Python에서 Aspose.Barcode 정보를 가져와야 한다면, 이 문서에서 정확한 방법을 보여드립니다. 가이드를 끝까지 따라가면 제품 이름, 어셈블리 버전, 파일 버전, 주요 및 부 버전 번호, 그리고 릴리스 날짜가 콘솔에 출력되는 것을 확인할 수 있습니다.
@@ -167,8 +163,3 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 - [Aspose.Barcode를 사용하여 Python에서 라이브러리 버전 출력하기](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
 - [Python에서 바코드 라이브러리 정보를 표시하는 방법](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Aspose.BarCode for Python에서 라이선스 설정 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

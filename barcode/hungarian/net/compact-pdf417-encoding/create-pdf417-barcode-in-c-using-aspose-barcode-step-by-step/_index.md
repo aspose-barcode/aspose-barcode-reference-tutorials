@@ -34,10 +34,6 @@ title: PDF417 vonalkód létrehozása C#‑ban az Aspose.BarCode használatával
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása C#-ban az Aspose.BarCode használatával – lépésről‑lépésre útmutató
 
 Ha **PDF417 vonalkódot** kell létrehoznod egy .NET alkalmazásban, ez az útmutató végigvezet a teljes folyamaton. Megmutatjuk, hogyan generálj egy alap vonalkódot, engedélyezd a kompakt módot, adj hozzá makró metaadatokat, és készíts egy mikro változatot – mindezt világos magyarázatokkal és futtatható kóddal.
@@ -235,8 +231,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre pdf417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
 - [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

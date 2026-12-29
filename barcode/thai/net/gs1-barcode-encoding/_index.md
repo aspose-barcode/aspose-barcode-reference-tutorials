@@ -7,12 +7,7 @@ weight: 23
 url: /th/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัสบาร์โค้ด GS1
-
 
 ## การแนะนำ
 ในโลกธุรกิจและการพาณิชย์ที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน ความจำเป็นในการเข้ารหัสบาร์โค้ดที่มีประสิทธิภาพและแม่นยำมีความสำคัญมากกว่าที่เคย บาร์โค้ด GS1 เป็นมาตรฐานในการระบุผลิตภัณฑ์และการตรวจสอบย้อนกลับ และการเชี่ยวชาญในการสร้างสรรค์ผลิตภัณฑ์ถือเป็นทักษะที่มีคุณค่า หากคุณต้องการเจาะลึกโลกของบาร์โค้ด GS1 คุณมาถูกที่แล้ว
@@ -71,10 +66,3 @@ GS1 Code 128 คือสัญลักษณ์บาร์โค้ดที�
 เรียนรู้ขั้นตอนการสร้างภาพบาร์โค้ด GS1 MicroPDF417 ด้วย C# อย่างละเอียดโดยใช้ Aspose.BarCode สำหรับ .NET
 ### [สร้างบาร์โค้ด GS1 ด้วย C# และส่งออกเป็น PNG](./create-barcode-gs1-in-c-and-export-it-as-png/)
 เรียนรู้วิธีสร้างบาร์โค้ด GS1 ด้วย C# และบันทึกเป็นไฟล์ PNG อย่างง่ายดายด้วย Aspose.BarCode สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

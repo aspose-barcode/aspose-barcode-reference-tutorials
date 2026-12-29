@@ -78,10 +78,6 @@ url: /es/java/advanced-settings-and-optimization/saving-barcode-images-different
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear código de barras code128 en Java con Aspose.BarCode
 
 ## Introducción
@@ -219,17 +215,8 @@ BarcodeGenerator bb = new BarcodeGenerator(com.aspose.barcode.EncodeTypes.CODE_1
 bb.save(dataDir + "barcode-image-format.jpg", BarCodeImageFormat.JPEG);
 ```
 
-
-
 ## Tutoriales relacionados
 
 - [Cómo crear código de barras code128 Java y establecer la altura de la barra](/barcode/java/barcode-configuration/setting-bars-height/)
 - [Cómo crear código de barras Aspose Java - Ajustar la calidad de imagen](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
 - [Cómo colorear imágenes de códigos de barras en Java con Aspose.BarCode](/barcode/java/image-manipulation/colorizing-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

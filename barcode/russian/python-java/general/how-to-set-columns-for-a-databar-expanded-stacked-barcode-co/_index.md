@@ -38,10 +38,6 @@ title: Как задать столбцы для штрих‑кода Databar E
 url: /ru/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить столбцы для Databar Expanded Stacked штрихкода – полное руководство на C#
 
 Если вам нужно **как установить столбцы** для Databar Expanded Stacked штрихкода, это руководство покажет точные шаги. Независимо от того, создаёте ли вы систему маркировки розничных товаров или приложение для логистики, управление столбцами и строками позволяет точно настроить размер штрихкода и надёжность сканирования. Кроме того, вы увидите **как генерировать изображения штрихкода**, изменить количество строк и правильно **сохранить файл штрихкода** на диск.
@@ -217,8 +213,3 @@ class Program
 - [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

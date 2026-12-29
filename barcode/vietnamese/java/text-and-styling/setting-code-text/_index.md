@@ -51,10 +51,6 @@ url: /vi/java/text-and-styling/setting-code-text/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mã vạch Code128 Java – Đặt văn bản mã bằng Aspose.BarCode
 
 Trong hướng dẫn này, bạn sẽ học cách **tạo mã vạch Code128 Java** bằng thư viện Aspose.BarCode Java. Cho dù bạn đang xây dựng hệ thống quản lý tồn kho, giải pháp theo dõi tài liệu, hoặc bất kỳ ứng dụng nào cần mã vạch, chúng tôi sẽ hướng dẫn bạn qua mọi bước—từ việc khởi tạo mã vạch **Code128** đến tùy chỉnh văn bản mã và tinh chỉnh độ rộng thanh. Khi hoàn thành, bạn sẽ có một hình ảnh sẵn sàng sử dụng mà bạn có thể nhúng ở bất kỳ nơi nào cần.
@@ -155,18 +151,11 @@ Aspose.BarCode cho Java cung cấp một bộ tính năng toàn diện giúp đ�
 **Đã kiểm tra với:** Aspose.BarCode 24.12 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo mã vạch data matrix và đặt vị trí văn bản mã trong Java](/barcode/java/text-and-styling/setting-code-text-location/)
 - [Cách đặt màu văn bản mã vạch trong Java với Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.barcode.generation.BarcodeGenerator;

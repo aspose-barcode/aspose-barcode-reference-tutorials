@@ -31,10 +31,6 @@ title: 如何设置条形码——完整的 C# 指南
 url: /zh/python-java/general/how-to-set-barcode-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置条形码 – 完整 C# 指南
 
 如果您正在寻找 .NET 项目中 **how to set barcode** 参数的设置方法，本教程将展示您所需的确切步骤。您将学习 **how to generate barcode** 图像的生成、创建 Databar 条形码以及逐像素控制条码高度——全部使用干净、可用于生产的 C# 代码。
@@ -226,8 +222,3 @@ Aspose.Barcode 提供 `PdfGenerator` 类。生成图像后，您可以使用 Asp
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

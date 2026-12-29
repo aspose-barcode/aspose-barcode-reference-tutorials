@@ -31,10 +31,6 @@ title: 使用 C# 建立條碼 PNG – 逐步指南
 url: /zh-hant/net/compact-pdf417-encoding/create-barcode-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立條碼 PNG – 完整程式教學
 
 有沒有想過如何在 C# 中 **create barcode PNG** 檔案而不讓自己抓狂？你並不是唯一有這個困擾的人。無論你需要用於運送標籤的 GS1‑Micro‑PDF417，或是用於行銷傳單的簡單 QR code，精通 **c# barcode generator** 就能讓整個流程變得輕而易舉。
@@ -226,8 +222,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
 - [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

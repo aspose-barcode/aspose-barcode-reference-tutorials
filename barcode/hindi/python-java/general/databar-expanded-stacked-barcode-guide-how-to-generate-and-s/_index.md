@@ -70,10 +70,6 @@ title: डेटाबार विस्तारित स्टैक्ड �
 url: /hi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटाबार विस्तारित स्टैक्ड बारकोड – पूर्ण C# ट्यूटोरियल
 
 क्या आप कभी सोचते थे कि **databar expanded stacked** बारकोड को अनंत API दस्तावेज़ों में गहराई से खोजे बिना कैसे जेनरेट किया जाए? आप अकेले नहीं हैं। चाहे आप रिटेल चेकआउट सिस्टम बना रहे हों या लॉजिस्टिक्स लेबल प्रिंटर, इस बारकोड प्रकार में महारत हासिल करने से आपको परीक्षण‑और‑त्रुटि में कई घंटे बच सकते हैं।
@@ -294,8 +290,3 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
 - [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

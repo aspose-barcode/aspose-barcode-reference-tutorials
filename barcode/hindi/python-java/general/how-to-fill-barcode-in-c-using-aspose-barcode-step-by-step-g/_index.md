@@ -48,10 +48,6 @@ title: Aspose.BarCode का उपयोग करके C# में बार
 url: /hi/python-java/general/how-to-fill-barcode-in-c-using-aspose-barcode-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.BarCode का उपयोग करके बारकोड कैसे भरें
 
 यदि आपको .NET एप्लिकेशन में **बारकोड कैसे भरें** की आवश्यकता है, तो यह ट्यूटोरियल पूरी प्रक्रिया दिखाता है। आप ठोस बार वाले एक पोस्टल प्लैनेट बारकोड जेनरेट करेंगे, फिर उसी बारकोड का खाली‑बार संस्करण बनाएँगे, सब कुछ केवल एक लाइन‑ऑफ़‑कोड परिवर्तन से।
@@ -206,17 +202,10 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 ---
 
-
 ## अब आपको क्या सीखना चाहिए?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
 - [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
 - [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

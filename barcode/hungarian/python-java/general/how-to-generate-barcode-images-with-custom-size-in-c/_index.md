@@ -31,10 +31,6 @@ title: Hogyan generáljunk egyedi méretű vonalkód képeket C#‑ban
 url: /hu/python-java/general/how-to-generate-barcode-images-with-custom-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkód képeket egyedi mérettel C#-ban
 
 Ha **hogyan generáljunk vonalkódot** postai automatizáláshoz, készletkövetéshez vagy eseményjegyekhez, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be C#-ban. Emellett megtanulhatod, hogyan **változtathatod meg a vonalkód méretét** és **exportálhatod a vonalkód képet** PNG formátumban anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -188,8 +184,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
 - [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [Hogyan generáljunk és állítsuk be a vonalkód magasságát egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

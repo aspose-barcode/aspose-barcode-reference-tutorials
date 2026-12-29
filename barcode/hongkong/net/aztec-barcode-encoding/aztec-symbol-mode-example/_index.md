@@ -38,10 +38,6 @@ url: /zh-hant/net/aztec-barcode-encoding/aztec-symbol-mode-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aztec 符號模式與 Aspose.BarCode for .NET
 
 如果您希望快速且可靠地 **create aztec barcode .net**，Aspose.BarCode for .NET 為您提供完整功能的 API，支援 .NET Framework、.NET Core 以及 .NET 5/6+。在本教學中，我們將探討四種 Aztec 符號模式——Auto、FullRange、Compact 與 Rune——並示範如何在它們之間切換並將結果儲存為影像。完成後，您只需幾行程式碼即可在任何 .NET 應用程式中嵌入 Aztec 條碼。
@@ -171,15 +167,8 @@ A: 您可透過前往[此連結](https://purchase.aspose.com/temporary-license/)
 **測試環境：** Aspose.BarCode 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.BarCode for .NET 進行 Aztec 代碼文字編碼](/barcode/net/aztec-barcode-encoding/aztec-code-text-encoding/)
 - [使用 barcode generator .net 進行 Aztec 位元組編碼](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [如何在 .NET 中使用錯誤更正建立 Aztec 條碼](/barcode/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

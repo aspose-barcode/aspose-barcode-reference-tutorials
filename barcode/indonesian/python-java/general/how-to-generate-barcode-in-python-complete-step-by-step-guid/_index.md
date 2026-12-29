@@ -68,10 +68,6 @@ title: Cara menghasilkan barcode di Python – panduan lengkap langkah demi lang
 url: /id/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan barcode di Python – panduan lengkap langkah demi langkah
 
 Jika Anda perlu **cara menghasilkan barcode** dalam aplikasi Python, tutorial ini menunjukkan kode tepat yang Anda butuhkan. Anda akan belajar **membuat barcode dari data**, menyesuaikan tampilannya, dan **mengekspor gambar barcode** sebagai file PNG—semua dalam kurang dari sepuluh baris kode.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
 - [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/english/java/barcode-configuration/)
 - [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

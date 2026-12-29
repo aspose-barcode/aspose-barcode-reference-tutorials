@@ -57,10 +57,6 @@ title: 'Generator barcode C#: buat barcode DataBar khusus'
 url: /id/python-java/general/c-barcode-generator-create-custom-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generator barcode C#: buat barcode DataBar khusus
 
 Jika Anda membutuhkan **c# barcode generator** yang dapat menghasilkan simbol DataBar Expanded Stacked, panduan ini menunjukkan secara tepat cara menghasilkan gambar barcode dengan baris dan kolom khusus. Anda akan belajar mengonfigurasi parameter databar, menyesuaikan ukuran barcode, dan menyimpan hasilnya sebagai file PNG.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk One-Dimensional Databar menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [Hasilkan Barcode 2D One-Dimensional Databar Menggunakan Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
 - [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

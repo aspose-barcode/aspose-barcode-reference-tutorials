@@ -7,12 +7,7 @@ weight: 23
 url: /vi/net/gs1-barcode-encoding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa mã vạch GS1
-
 
 ## Giới thiệu
 Trong thế giới kinh doanh và thương mại phát triển nhanh chóng ngày nay, nhu cầu mã hóa mã vạch hiệu quả và chính xác là quan trọng hơn bao giờ hết. Mã vạch GS1 là tiêu chuẩn để nhận dạng và truy xuất nguồn gốc sản phẩm và việc nắm vững việc tạo mã vạch là một kỹ năng quý giá. Nếu bạn đang muốn tìm hiểu sâu hơn về thế giới mã vạch GS1 thì bạn đã đến đúng nơi.
@@ -72,10 +67,3 @@ Hướng dẫn chi tiết cách tạo hình ảnh mã vạch GS1 MicroPDF417 tro
 Hướng dẫn chi tiết cách tạo mã vạch GS1 bằng C# và lưu dưới dạng PNG với Aspose.BarCode.
 ### [Cách tạo mã vạch GS1 trong ASP.NET với Aspose.BarCode](./how-to-create-gs1-barcode-in-asp-net-with-aspose-barcode/)
 Hướng dẫn tạo mã vạch GS1 trong ASP.NET bằng Aspose.BarCode, bao gồm các bước chi tiết và ví dụ thực tế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

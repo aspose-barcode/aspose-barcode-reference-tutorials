@@ -54,10 +54,6 @@ title: كيفية إنشاء صورة باركود باستخدام Aspose.Barco
 url: /ar/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#
 
 إذا كنت بحاجة إلى **create barcode image** في تطبيق .NET، فإن Aspose.Barcode يجعل الأمر بسيطًا. يوضح هذا البرنامج التعليمي كيفية **generate barcode PNG**، وتخصيص أبعاد الباركود، وحفظ ملفات **save barcode** بشكل صحيح على القرص.
@@ -264,8 +260,3 @@ Happy coding, and enjoy the flexibility that the Aspose.Barcode **generator** pr
 - [كيفية إنشاء صورة باركود مع تخصيص مساحة إضافية باستخدام Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
 - [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C#'te PDF417 barkodu nasıl oluşturulur – tam step‑by‑step kılavu
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF417 barkod nasıl oluşturulur – tam adım‑adım kılavuz
 
 Ever needed to **PDF417 barkod oluştur** but weren’t sure which settings to tweak? You’re not the only one—many developers hit the same wall when they first play with 2‑D barcodes. The good news? With a few lines of C# you can turn any string into a scannable PDF417 image, control its exact size, and even define a custom column‑row layout.
@@ -225,11 +221,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 **Test Edilen:** Aspose.BarCode 24.11 for .NET  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```bash
 dotnet add package Aspose.BarCode
 ```
@@ -239,11 +230,3 @@ dotnet add package Aspose.BarCode
 - [PDF417 Barkodları Oluşturmak İçin Barkod Boyutunu Ayarlama C Kılavuzu](/barcode/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
 - [Aspose Barcode Örneği C'de Makro PDF417 Oluştur](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [C'de Mikro PDF417 Barkod Oluşturma Tam Kılavuz](/barcode/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

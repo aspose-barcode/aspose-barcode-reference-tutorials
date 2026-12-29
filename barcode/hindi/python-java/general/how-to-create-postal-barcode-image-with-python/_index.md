@@ -52,10 +52,6 @@ title: Python का उपयोग करके पोस्टल बार�
 url: /hi/python-java/general/how-to-create-postal-barcode-image-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ पोस्टल बारकोड इमेज कैसे बनाएं
 
 यदि आपको मेलिंग सिस्टम के लिए **create postal barcode image** बनाना है, तो यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा। आप देखेंगे कि **create barcode with data** कैसे बनाएं, दृश्य पैरामीटर को समायोजित करें, और अंत में उच्च‑गुणवत्ता वाली PNG फ़ाइल सहेजें।
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [Python में Aspose.BarCode के साथ पोस्टल बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
 - [Python के साथ प्लैनेट बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Python में Aspose.BarCode के साथ बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cara menggunakan generasi barcode Aspose untuk menyesuaikan ukuran barcod
 url: /id/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan generasi barcode Aspose untuk menyesuaikan ukuran barcode di C#
 
 Jika Anda perlu melakukan generasi barcode Aspose dan mengontrol ukuran tepat outputnya, panduan ini menunjukkan proses lengkapnya. Anda akan melihat cara mengatur lebar modul, mengubah tinggi bar, dan menyimpan hasilnya sebagai gambar PNG—semua dalam beberapa langkah singkat.
@@ -172,8 +168,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menyesuaikan dimensi barcode di Java dengan Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
 - [Cara mengatur ukuran barcode khusus di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
 - [Atur Margin Barcode Java – Sesuaikan Spasi Gambar Barcode dengan Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

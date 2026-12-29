@@ -7,10 +7,6 @@ weight: 11
 url: /ar/java/barcode-basics/creating-setting-size-whole-picture-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتحديد حجم الصورة بأكملها باستخدام الباركود في Java
 
 ## مقدمة
@@ -118,9 +114,3 @@ ImageIO.write(img, "png", outputfile);
 ### س5: هل هناك خيار للترخيص المؤقت؟
 
  ج5: نعم، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

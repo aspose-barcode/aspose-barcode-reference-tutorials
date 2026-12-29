@@ -50,10 +50,6 @@ title: เครื่องสร้างบาร์โค้ด C# – ค�
 url: /th/python-java/general/barcode-generator-c-custom-barcode-dimensions-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวสร้างบาร์โค้ด c# – คู่มือการกำหนดขนาดบาร์โค้ดแบบกำหนดเอง
 
 เคยสงสัยไหมว่าทำอย่างไรให้ **barcode generator c#** สร้างบาร์โค้ดที่มีขนาดพอดีกับที่ต้องการ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะพิมพ์ฉลากสินค้าในโรงงานหรือสร้างแท็กสไตล์ QR สำหรับระบบสินค้าคงคลัง การได้ขนาดที่ถูกต้องเป็นสิ่งสำคัญมาก
@@ -249,8 +245,3 @@ foreach (int h in heights)
 - [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
 - [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /nl/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de aspectverhouding van Codablock F aan met Aspose.BarCode voor .NET
 
 ## Inleiding
@@ -176,10 +172,3 @@ A: De officiële Aspose.BarCode‑documentatie biedt uitgebreide code‑voorbeel
 - [Hoe barcode aanpassen - Codablock F codering met Aspose.BarCode](/barcode/net/codablock-f-encoding/)
 - [Hoe een Aztec barcode genereren met aangepaste aspectverhouding met Aspose.BarCode voor .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [DotCode aspectverhouding aanpassen met Aspose.BarCode voor .NET](/barcode/net/dotcode-barcode-configuration/dotcode-aspect-ratio-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /tr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barkod görüntüsü oluştur – GS1 Kupon UPC‑A Databar
 
 ## Giriş
@@ -194,11 +190,3 @@ Kütüphanenin tam yeteneklerini, renk özelleştirme, DPI ayarları ve toplu ol
 - [Dizeden barkod oluştur – GS1 Kupon UPC-A Code 128](/barcode/net/gs1-barcode-encoding/gs1-coupon-upc-a-code-128-encoding/)
 - [Aspose.BarCode Databar barkodunu .NET API kullanarak oluştur – Satır ve Sütun Yapılandırması](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
 - [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

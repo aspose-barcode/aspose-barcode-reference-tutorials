@@ -34,10 +34,6 @@ title: Tạo hình ảnh mã vạch bằng Python với Aspose – hướng dẫ
 url: /vi/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh mã vạch python với Aspose – hướng dẫn đầy đủ
 
 Nếu bạn cần **tạo hình ảnh mã vạch python**, Aspose.Barcode cung cấp một API sạch sẽ giúp loại bỏ việc đoán mò. Hướng dẫn này sẽ chỉ cho bạn cách tạo mã Planet, tùy chỉnh kích thước, và lưu kết quả dưới dạng tệp PNG—tất cả chỉ trong vài dòng mã Python.
@@ -187,8 +183,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo mã planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Cách tạo hình ảnh QR Code trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Cách tạo mã vạch từ chuỗi trong Python bằng Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

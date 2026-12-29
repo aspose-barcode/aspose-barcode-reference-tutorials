@@ -10,9 +10,7 @@ url: /nl/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-
 weight: 16
 ---
 
- answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ answer.
 
 # Pas de databar stacked omnidirectional aspect ratio aan in .NET
 
@@ -143,10 +141,3 @@ Voor meer verdieping, bekijk de volledige **[documentatie](https://reference.asp
 **Laatst bijgewerkt:** 2026-02-25  
 **Getest met:** Aspose.BarCode 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

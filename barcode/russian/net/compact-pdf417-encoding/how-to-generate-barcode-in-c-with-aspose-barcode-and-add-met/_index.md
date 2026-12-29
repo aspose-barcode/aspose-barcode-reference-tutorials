@@ -78,10 +78,6 @@ title: Как сгенерировать штрих‑код в C# с помощ
 url: /ru/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать штрих‑код в C# с помощью Aspose.BarCode и добавить метаданные
 
 Если вам нужно **сгенерировать штрих‑код в C#** для логистической или складской системы, это руководство покажет полностью готовое к продакшену решение. Вы увидите, как создать Macro PDF417 штрих‑код, прикрепить богатые метаданные и задать точную метку времени — все с использованием библиотеки Aspose.BarCode.
@@ -268,8 +264,3 @@ A: Aspose.BarCode не предоставляет произвольные по�
 - [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
 - [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
 - [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

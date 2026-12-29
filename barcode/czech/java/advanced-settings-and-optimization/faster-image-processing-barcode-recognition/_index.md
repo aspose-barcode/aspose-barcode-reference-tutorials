@@ -84,10 +84,6 @@ url: /cs/java/advanced-settings-and-optimization/faster-image-processing-barcode
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit režim vysokého výkonu pro rychlé čtení čárových kódů v Javě
 
 V moderních Java aplikacích **povolte režim vysokého výkonu**, když potřebujete rychle a spolehlivě číst čárové kódy, zejména na vysoce výkonných skenovacích stanicích nebo při zpracování velkých dávkách obrázků. Aspose.BarCode pro Java poskytuje **čtečku čárových kódů s vysokým výkonem**, která vám umožní přepnout na optimalizovanou konfiguraci, jemně doladit nastavení kvality a udržet přesnost rozpoznávání na špičkové úrovni. Tento průvodce vás provede přesnými kroky, vysvětlí, proč je zvýšení rychlosti důležité, a ukáže, jak řešit běžné problémy s detekcí.
@@ -217,10 +213,3 @@ A: Navštivte oficiální [forum Aspose.BarCode](https://forum.aspose.com/c/barc
 - [Číst čárový kód z obrázku – Ovládání extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 - [Aspose.Barcode Java – Získání kvality rozpoznávání čárových kódů v procentech](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 - [Generovat čárový kód v Javě – Nastavit rozlišení obrázku s Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

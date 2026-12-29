@@ -67,10 +67,6 @@ url: /hu/java/barcode-configuration/generating-australia-post-barcode/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk vonalkódot Java-ban – Ausztrál Posta vonalkód létrehozása Java-ban
 
 ## Bevezetés
@@ -195,11 +191,3 @@ Most már elsajátította, **hogyan generáljon vonalkódot Java-ban** az Aspose
 - [Hogyan generáljunk vonalkódot Java – Teljes konfigurációs útmutató](/barcode/java/barcode-configuration/)
 - [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/java/barcode-rendering-techniques/)
 - [Vonalkód generálás Java – Kép felbontás beállítása az Aspose.BarCode segítségével](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

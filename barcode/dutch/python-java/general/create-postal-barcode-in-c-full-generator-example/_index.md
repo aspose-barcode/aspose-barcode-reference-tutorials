@@ -62,10 +62,6 @@ title: Maak postbarcode in C# – Volledig generatorvoorbeeld
 url: /nl/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak postbarcode in C# – Volledig generatorvoorbeeld
 
 Heb je je ooit afgevraagd hoe je **een postbarcode kunt maken** in een .NET‑project zonder eindeloos door documentatie te zoeken? Je bent niet de enige. Of je nu een systeem voor postzegels maakt of bulk‑postage automatiseert, een nette barcode‑PNG genereren is een onmisbare vaardigheid. In deze tutorial lopen we een compleet **barcode‑generatorvoorbeeld** door dat precies laat zien hoe je **barcode‑afbeeldingsbestanden** kunt **exporteren** in **barcode‑PNG‑formaat**.
@@ -264,7 +260,6 @@ Elk van deze uitbreidingen volgt hetzelfde patroon dat in dit **barcode‑genera
 
 You
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -272,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

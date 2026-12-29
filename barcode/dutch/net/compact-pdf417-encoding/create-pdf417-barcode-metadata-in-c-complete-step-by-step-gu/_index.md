@@ -64,10 +64,6 @@ title: PDF417 barcode-metadata maken in C# – Complete stapsgewijze handleiding
 url: /nl/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PDF417 barcode‑metadata in C# – Complete stapsgewijze handleiding
 
 Heb je ooit **PDF417 barcode‑metadata** moeten maken in C# maar wist je niet welke eigenschappen je moest aanpassen? Je bent niet de enige—ontwikkelaars lopen vaak tegen een muur aan wanneer de specificatie dingen vereist zoals bestands‑ID's, segment‑aantallen of aangepaste tijdstempels.  
@@ -288,10 +284,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF417 barcode maken met Aspose Barcode stap‑voor‑stap gids](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode voorbeeld Macro Pdf417 genereren in C](/barcode/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
 - [Hoe PDF417 barcode‑afbeelding genereren in C met Aspose](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

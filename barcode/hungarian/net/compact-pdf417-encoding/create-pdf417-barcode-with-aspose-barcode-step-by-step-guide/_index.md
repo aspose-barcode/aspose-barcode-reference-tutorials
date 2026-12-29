@@ -32,10 +32,6 @@ title: PDF417 vonalkód létrehozása az Aspose.BarCode segítségével – lép
 url: /hu/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 vonalkód létrehozása az Aspose.BarCode segítségével – lépésről lépésre útmutató
 
 Ha **PDF417 vonalkódot** kell létrehoznia egy .NET alkalmazásban, ez az útmutató megmutatja, hogyan generálhat PDF417 vonalkódot az Aspose.BarCode segítségével. Teljes, azonnal futtatható példát láthat, megértheti, miért fontos minden beállítás, és megtanulhatja, hogyan igazítsa a kódot különböző helyzetekhez.
@@ -222,8 +218,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre vonalkódot – kompakt PDF417 az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hogyan generáljunk PDF417 vonalkódot – kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
 - [Hogyan olvassunk be vonalkódot PDF‑ből Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

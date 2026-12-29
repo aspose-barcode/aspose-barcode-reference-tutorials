@@ -39,10 +39,6 @@ title: Vytvořte vrstvený čárový kód databars v C# – krok za krokem prův
 url: /cs/python-java/general/create-stacked-databars-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vrstveného čárového kódu DataBar v C# – krok za krokem
 
 Pokud potřebujete **vytvořit vrstvený čárový kód DataBar** v projektu .NET, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak nastavit X‑dimenzi, změnit poměr stran a uložit výsledek jako PNG soubory – vše pomocí knihovny Aspose.BarCode.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit vrstvený čárový kód DataBar v C# – krok za krokem](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
 - [DataBar stacked omnidirectional barcode v C# – kompletní průvodce](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
 - [Jak vytvořit PNG obrázky DataBar s C# a Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

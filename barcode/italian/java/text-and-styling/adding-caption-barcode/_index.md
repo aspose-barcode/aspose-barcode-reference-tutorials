@@ -16,10 +16,6 @@ url: /it/java/text-and-styling/adding-caption-barcode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una didascalia al codice a barre in Java usando Aspose.Barcode Java
 
 ## Introduzione
@@ -141,10 +137,3 @@ Il forum della community di Aspose.BarCode è un ottimo luogo per supporto e dis
 **Ultimo aggiornamento:** 2026-05-04  
 **Testato con:** Aspose.BarCode for Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

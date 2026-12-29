@@ -63,10 +63,6 @@ title: Δημιουργία Ταχυδρομικού Γραμμωτού Κώδι
 url: /el/python-java/general/create-postal-barcode-in-c-full-generator-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας
 
 Έχετε αναρωτηθεί ποτέ πώς να **create postal barcode** σε ένα .NET project χωρίς να ψάχνετε σε ατελείωτη τεκμηρίωση; Δεν είστε μόνοι. Είτε δημιουργείτε σύστημα ετικετών αποστολής είτε αυτοματοποιείτε μαζική ταχυδρομική αποστολή, η δημιουργία ενός καθαρού barcode PNG είναι μια απαραίτητη δεξιότητα. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες **barcode generator example** που δείχνει ακριβώς πώς να **export barcode image** αρχεία σε **barcode PNG format**.
@@ -270,8 +266,3 @@ class Program
 - [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Как создать PNG‑штрихкод с помощью Python –
 url: /ru/python/general/how-to-create-barcode-png-using-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PNG‑изображение штрихкода с помощью Python – пошаговое руководство
 
 Если вам нужно **создать PNG‑файлы штрихкода** из произвольных строк, это руководство предоставляет готовое решение. Вы увидите, как сгенерировать штрихкод Code 128, преобразовать текст в изображение штрихкода и сохранить результат в виде PNG‑файла — всё это с помощью нескольких строк кода на Python.
@@ -262,8 +258,3 @@ python generate_barcode.py
 - [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate Code 128 barcode and save barcode image with Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

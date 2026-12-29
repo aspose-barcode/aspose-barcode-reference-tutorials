@@ -31,10 +31,6 @@ title: C#でPDF417バーコードを作成し、サイズを設定する方法
 url: /ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF417 バーコードを作成しサイズを設定する方法
 
 C# で **PDF417 バーコードを作成** したい場合、本ガイドではバーコードの生成方法、サイズの調整方法、画像ファイルとしての保存手順を解説します。チケットシステム、物流ラベル、セキュア認証情報など、さまざまな用途で PDF417 形式をマスターすれば、大量のデータをコンパクトなビジュアルでエンコードできます。
@@ -232,8 +228,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
 - [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

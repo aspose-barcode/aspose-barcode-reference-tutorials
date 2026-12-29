@@ -31,10 +31,6 @@ title: 如何在 C# 中建立微型 PDF417 條碼並產生條碼圖像
 url: /zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-generate-a-barco/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立微型 PDF417 條碼並產生條碼圖像
 
 如果您需要在 .NET 應用程式中**建立微型 PDF417 條碼**，本指南會精確說明如何操作，以及如何**建立 C# 條碼圖像**檔案，可用於報表、標籤或行動應用程式。您將看到完整、可直接執行的範例，了解每個設定為何重要，並學習如何依不同需求調整程式碼。
@@ -218,8 +214,3 @@ foreach (var product in productList)
 - [How to create micro PDF417 barcode and convert it to PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
 - [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
 - [How to create micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

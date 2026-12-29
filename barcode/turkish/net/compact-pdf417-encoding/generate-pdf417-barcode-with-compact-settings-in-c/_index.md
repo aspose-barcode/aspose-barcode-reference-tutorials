@@ -62,10 +62,6 @@ title: C#'ta kompakt ayarlarla PDF417 barkod oluştur
 url: /tr/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta kompakt ayarlarla PDF417 barkod oluşturma
 
 Eğer bir .NET uygulamasında **PDF417 barkod oluşturmanız** gerekiyorsa, bu kılavuz Aspose.Barcode for .NET ile bunu nasıl yapacağınızı gösterir. Oluşturucuyu oluşturma, sütunları, X‑boyutunu yapılandırma ve kompakt modu etkinleştirerek ortaya çıkan sembolün mümkün olduğunca küçük olmasını sağlayacağız.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [PDF417 Barkod Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
 - [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose ile PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Többirányú vonalkód létrehozása C#-ban – Lépésről lépésre ú
 url: /hu/python-java/general/create-omni-directional-barcode-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # omni-directional vonalkód létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan lehet C#‑ban olyan vonalkódot generálni, amely megfelel a GS1 DataBar Omni‑Directional szimbólumnak? Nem vagy egyedül. Ebben az útmutatóban **omni-directional vonalkód** képeket hozunk létre a semmiből, finomhangoljuk az X‑dimenziót, és játszunk a vonalmagassággal – mindezt az Aspose.BarCode könyvtár segítségével.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát ITF-14‑hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 - [Hogyan hozzunk létre vonalkód csendes zónát Code 16K‑hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

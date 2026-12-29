@@ -33,10 +33,6 @@ title: كيفية إنشاء باركود من سلسلة في بايثون با
 url: /ar/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود من سلسلة في بايثون باستخدام Aspose
 
 إذا كنت بحاجة إلى **إنشاء باركود من سلسلة** بسرعة، فإن Aspose.Barcode for Python يجعل العملية مباشرة. في هذا الدليل ستتعرف بالضبط على **كيفية إنشاء صور باركود**، وضبط أبعاد X، وحفظ النتيجة كملف PNG—كل ذلك ببضع أسطر من الشيفرة فقط.
@@ -215,8 +211,3 @@ if __name__ == "__main__":
 - [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

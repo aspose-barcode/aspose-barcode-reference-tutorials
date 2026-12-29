@@ -34,10 +34,6 @@ title: Generatore di codici a barre C# – genera immagine del codice a barre
 url: /it/python-java/general/barcode-generator-c-generate-barcode-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generatore di codici a barre C# – generare immagine del codice a barre
 
 Se hai bisogno di un generatore di codici a barre C# che possa generare un'immagine di codice a barre per DataBar Expanded Stacked, questa guida ti accompagna passo passo nel processo completo. Imparerai come configurare le impostazioni di colonne e righe, salvare il risultato come PNG e adattare il codice ad altre simbologie.
@@ -209,7 +205,6 @@ Queste estensioni ti consentono di costruire una soluzione di codici a barre com
 
 ---
 
-
 ## What Should You Learn Next?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -217,8 +212,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
 - [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

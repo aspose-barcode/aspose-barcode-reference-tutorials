@@ -47,10 +47,6 @@ title: Как создать почтовый штрих‑код в C# с по�
 url: /ru/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать почтовый штрих‑код в C# – пошаговое руководство
 
 Если вам нужно **создать почтовый штрих‑код** для почтовой системы, это руководство покажет полный процесс на C#. Вы увидите, как использовать библиотеку генератора штрих‑кодов для C#, настроить размер модуля для **штрих‑кода пользовательского размера** и экспортировать результат как файл **изображения штрих‑кода PNG**.
@@ -210,8 +206,3 @@ class Program
 - [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
 - [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

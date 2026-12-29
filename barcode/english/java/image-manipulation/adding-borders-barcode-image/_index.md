@@ -14,10 +14,6 @@ keywords:
 - Java barcode generation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Barcode Image Java – Add Border with Aspose
 
 Creating barcode images in Java is a common requirement, and many developers wonder **how to add a border** to make the barcode stand out on printed documents or screens. In this guide you’ll **create barcode image java** and learn how to **generate barcode with border** using the Aspose.BarCode library, giving you full control over style, width, color, and margins.
@@ -173,10 +169,3 @@ You now have a complete, end‑to‑end solution for **creating barcode image ja
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.BarCode 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

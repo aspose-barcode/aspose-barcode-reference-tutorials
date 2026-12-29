@@ -69,10 +69,6 @@ title: Создание штрихкода PDF417 в C# — руководст�
 url: /ru/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-barcode-generator-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание штрихкода PDF417 в C# – Руководство по генератору штрихкодов
 
 Когда‑то вам нужно **создать штрихкод PDF417** в приложении C#, но вы не знаете, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же самым, когда впервые берутся за двумерные штрихкоды. Хорошая новость? С помощью встроенного **C# PDF417 barcode generator** вы можете создать полностью функциональный штрихкод всего в несколько строк кода.
@@ -259,8 +255,3 @@ class Program
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
 - [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

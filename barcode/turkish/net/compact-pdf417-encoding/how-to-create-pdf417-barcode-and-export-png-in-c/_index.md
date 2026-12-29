@@ -34,10 +34,6 @@ title: C#'ta PDF417 barkod nasıl oluşturulur ve PNG olarak dışa aktarılır
 url: /tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF417 barkod oluşturma ve PNG olarak dışa aktarma C#'ta nasıl yapılır
 
 Eğer bir .NET uygulamasında **create PDF417 barcode** yapmanız gerekiyorsa, bu kılavuz size bir barkod görüntüsü oluşturmayı, boyutlarını ayarlamayı ve PNG dosyası olarak kaydetmeyi gösterir. Aspose.BarCode kütüphanesini kullanan tam, çalıştırılabilir bir örnek göreceksiniz, böylece kodu doğrudan kendi projenize kopyalayabilirsiniz.
@@ -187,8 +183,3 @@ Programı çalıştırdığınızda aşağıdaki gibi bir PNG dosyası üretilir
 - [C# ile Aspose kullanarak PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Adım Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [C#'ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ar/java/text-and-styling/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # موضع نص الباركود جافا – تخصيص النص والتنسيق
 
 مرحبًا بكم في دليلنا الشامل حول **position barcode text java** باستخدام مكتبة Aspose.BarCode. سواءً كنت تبني نظام دفع تجزئة، أو تطبيق تتبع مخزون، أو أي حل يطبع الباركود، ستتعلم كيفية التحكم في الموضع الدقيق، اللون، الخط، والتعليق للنص القابل للقراءة من قبل الإنسان الذي يرافق رموز الباركود الخاصة بك.
@@ -166,10 +162,3 @@ weight: 25
 - [إنشاء باركود مصفوفة بيانات وتحديد موقع نص الكود في جافا](/barcode/java/text-and-styling/setting-code-text-location/)
 - [كيفية ضبط لون نص الباركود في جافا باستخدام Aspose.BarCode](/barcode/java/text-and-styling/setting-code-text-foreground-color/)
 - [كيفية إضافة توضيح إلى الباركود في جافا باستخدام Aspose.BarCode](/barcode/java/text-and-styling/adding-caption-barcode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

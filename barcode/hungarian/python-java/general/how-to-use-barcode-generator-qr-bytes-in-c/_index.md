@@ -94,10 +94,6 @@ title: Hogyan használjuk a vonalkód-generátor QR bájtjait C#‑ban
 url: /hu/python-java/general/how-to-use-barcode-generator-qr-bytes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a barcode generator QR bytes-t C#-ban
 
 Ha nyers bájt adatot kell kezelnie egy QR vonalkódon, a **barcode generator QR bytes** megközelítés lehetővé teszi, hogy pontosan azt kódolja, amit megad. Ez az útmutató végigvezet a QR‑kód létrehozásán egy bájt tömbből, valamint a **QR‑kód méretének testreszabásán** C#‑ban.
@@ -251,8 +247,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Encode Aztec Bytes Using Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [How to use Aspose barcode generation to customize barcode size in C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
 - [Barcode generator tutorial: create and customize barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /zh/net/datamatrix-barcode-reading/datamatrix-reader-programming/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建条形码图像 .NET 使用 Aspose.BarCode for DataMatrix
 
 在本教程中，您将学习如何 **创建条形码图像 .NET** 应用程序，使用 Aspose.BarCode 生成和读取 DataMatrix 码。无论您是需要在制造标签中嵌入条形码，还是自动化库存跟踪，本指南都会一步步带您完成——从项目设置到读取条形码——帮助您快速实现可靠的解决方案。
@@ -208,10 +204,3 @@ A: 是的，它支持 .NET Framework 4.0+、.NET Core 2.0+ 和 .NET 5/6+。
 - [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条码](/barcode/net/datamatrix-barcode-reading/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
 - [创建条码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

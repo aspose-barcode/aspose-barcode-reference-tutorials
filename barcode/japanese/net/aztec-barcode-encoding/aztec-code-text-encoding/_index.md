@@ -60,10 +60,6 @@ url: /ja/net/aztec-barcode-encoding/aztec-code-text-encoding/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.BarCode for .NET を使用したテキストエンコーディングによる Aztec バーコードの生成
 
 ## はじめに
@@ -184,11 +180,3 @@ A: [here](https://releases.aspose.com/) からトライアルをダウンロー�
 - [Aspose.BarCode for .NET を使用したカスタムアスペクト比で Aztec バーコードを生成する方法](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 - [barcode generator .net を使用した Aztec バイトエンコーディング](/barcode/net/aztec-barcode-encoding/aztec-bytes-encoding/)
 - [Aspose.BarCode for .NET で Aztec シンボルモードをマスターする](/barcode/net/aztec-barcode-encoding/aztec-symbol-mode-example/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

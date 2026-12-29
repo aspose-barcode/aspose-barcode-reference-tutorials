@@ -34,10 +34,6 @@ title: كيفية إنشاء رمز شريطي PDF417 وتصدير PNG في C#
 url: /ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء باركود PDF417 وتصدير PNG في C#
 
 إذا كنت بحاجة إلى **إنشاء باركود PDF417** في تطبيق .NET، يوضح لك هذا الدليل كيفية إنشاء صورة باركود، ضبط أبعادها، وحفظها كملف PNG. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يستخدم مكتبة Aspose.BarCode، بحيث يمكنك نسخ الشيفرة مباشرةً إلى مشروعك.
@@ -201,8 +197,3 @@ class Program
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء باركود PDF417 مع Aspose – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
 - [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

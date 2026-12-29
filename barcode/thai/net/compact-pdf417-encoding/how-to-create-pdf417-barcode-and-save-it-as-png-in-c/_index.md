@@ -50,10 +50,6 @@ title: วิธีสร้างบาร์โค้ด PDF417 และบ�
 url: /th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างบาร์โค้ด PDF417 และบันทึกเป็น PNG ใน C#
 
 หากคุณต้องการ **สร้างบาร์โค้ด PDF417** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้สคริปต์ C# ที่พร้อมใช้งานซึ่งสร้างไฟล์ **barcode PNG** คุณภาพสูง และคุณจะเข้าใจการตั้งค่าทั้งหมดที่มีผลต่อผลลัพธ์
@@ -255,8 +251,3 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 - [วิธีสร้างบาร์โค้ด pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
 - [วิธีสร้างบาร์โค้ด micro pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยโหมดกะทัดรัด](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

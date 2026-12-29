@@ -36,10 +36,6 @@ title: 'Průvodce generátorem čárových kódů v C#: vytvořte MicroPdf417'
 url: /cs/net/compact-pdf417-encoding/barcode-generator-c-guide-create-micropdf417/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce generátorem čárových kódů C#: vytvoření MicroPdf417
 
 Pokud potřebujete **barcode generator C#** pro váš .NET projekt, tento tutoriál vás provede vytvořením čárového kódu MicroPdf417 od nuly. Naučíte se **jak generovat čárový kód**, měnit rozměry, nastavit sloupce a **přizpůsobit velikost čárového kódu** bez námahy.
@@ -202,15 +198,9 @@ Zkopírujte kód do nového konzolového projektu, obnovte NuGet balíčky a spu
 | **Moje data obsahují emoji—budou zakódována?** | MicroPdf417 podporuje UTF‑8, takže většina emoji se zakóduje správně. Pokud narazíte na chyby, ověřte, že řetězec je správně normalizován (`System.Text.Encoding.UTF8`). |
 | **Jak mohu generovat jiné symbologie?** | Změňte `EncodeTypes.MicroPdf417` na jakoukoli jinou hodnotu z `EncodeTypes` (
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak generovat obrázek čárového kódu v C# – Průvodce MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
 - [Jak generovat PDF417 čárový kód v C# s vlastními rozměry](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

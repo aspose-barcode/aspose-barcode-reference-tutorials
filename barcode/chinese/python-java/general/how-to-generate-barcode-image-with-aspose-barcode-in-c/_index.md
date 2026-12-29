@@ -35,10 +35,6 @@ title: 如何在 C# 中使用 Aspose.BarCode 生成条形码图像
 url: /zh/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.BarCode 在 C# 中生成条形码图像
 
 如果您需要 **如何生成条形码图像** 用于零售或物流系统，本指南将带您完成一个完整的、可投入生产的解决方案。您将看到如何创建符合 GS1 标准的 DataBar Expanded 条码，如何打开和关闭 GS1 验证，以及如何优雅地捕获编码错误。
@@ -258,8 +254,3 @@ Encoding error: The code text does not follow the GS1 format.
 - [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
 - [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

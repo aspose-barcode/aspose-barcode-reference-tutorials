@@ -35,10 +35,6 @@ title: Hogyan lehet vonalkódot létrehozni karakterláncból Pythonban az Aspos
 url: /hu/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vonalkódot karakterláncból Pythonban az Aspose használatával
 
 Ha gyorsan **karakterláncból vonalkódot hozhatsz létre** szeretnél, az Aspose.Barcode for Python egyszerűvé teszi. Ebben az útmutatóban pontosan megmutatjuk, **hogyan generáljunk vonalkódot** képeket, hogyan állíthatod be az X‑dimenziót, és hogyan mentheted el az eredményt PNG fájlként – mindezt csak néhány kódsorral.
@@ -215,8 +211,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk vonalkódot Pythonban – teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
 - [Vonalkód PNG létrehozása Pythonban – Teljes Aspose.Barcode útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Hogyan generáljunk vonalkódot ECI‑vel az Aspose.Barcode Python használatával](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

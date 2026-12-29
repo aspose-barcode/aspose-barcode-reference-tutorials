@@ -33,10 +33,6 @@ title: Cara menggunakan generator barcode C# untuk barcode Planet
 url: /id/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan barcode generator C# untuk Planet barcode
 
 Jika Anda membutuhkan **barcode generator C#** yang dapat menghasilkan Planet barcode, panduan ini memberikan solusi lengkap. Anda akan belajar **cara menghasilkan data barcode**, menyesuaikan tampilan, dan **mengekspor gambar barcode** sebagai file PNG dengan hanya beberapa baris kode.
@@ -189,8 +185,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
 - [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

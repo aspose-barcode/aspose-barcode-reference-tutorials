@@ -55,10 +55,6 @@ title: Comment créer un code‑barres FCC 11 en C# avec Aspose.BarCode
 url: /fr/python-java/general/how-to-create-fcc-11-barcode-in-c-with-aspose-barcode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un code-barres FCC 11 en C# avec Aspose.BarCode
 
 Si vous devez **créer un code-barres FCC 11** dans une application .NET, ce guide vous montre le code exact requis. Vous verrez comment configurer les dimensions du code-barres, choisir la table d’encodage appropriée et enregistrer le résultat sous forme de fichier PNG.
@@ -222,8 +218,6 @@ Ces astuces pratiques proviennent de déploiements réels de solutions de codes-
 
 Voici un programme autonome que vous pouvez copier dans un nouveau projet console (`dotnet new console`) et exécuter sans modification.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -231,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment générer un code-barres Java – code-barres Australia Post avec Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
 - [Créer un encodage Databar unidimensionnel GS1 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
 - [Comment créer une zone silencieuse de code-barres .NET pour Code 16K avec Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

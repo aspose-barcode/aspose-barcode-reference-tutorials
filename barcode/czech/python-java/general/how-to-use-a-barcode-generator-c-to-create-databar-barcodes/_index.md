@@ -34,10 +34,6 @@ title: Jak použít generátor čárových kódů v C# k vytvoření DataBar č�
 url: /cs/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít generátor čárových kódů C# k vytvoření DataBar čárových kódů
 
 Pokud potřebujete **generátor čárových kódů C#** pro tvorbu vysoce kvalitních čárových kódů, tento návod vám ukáže, jak **generovat PNG soubory čárových kódů** a **vytvořit DataBar čárové kódy** s vlastními řádky a sloupci. Ať už budujete systém inventarizace v maloobchodu nebo platformu pro vstupenky, níže uvedené kroky vám umožní vytvořit DataBar Expanded Stacked čárový kód v jednom, samostatném příkladu.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
 - [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
 - [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

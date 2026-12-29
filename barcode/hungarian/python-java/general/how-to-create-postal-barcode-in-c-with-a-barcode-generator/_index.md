@@ -34,10 +34,6 @@ title: Hogyan készítsünk postai vonalkódot C#-ban egy vonalkódgenerátorral
 url: /hu/python-java/general/how-to-create-postal-barcode-in-c-with-a-barcode-generator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk postai vonalkódot C#-ban egy barcode generator segítségével
 
 Ha **postai vonalkódot** kell létrehoznod egy levelezési rendszerhez, ez az útmutató bemutatja a teljes munkafolyamatot. Megmutatjuk, hogyan generálj vonalkódot, állítsd be a vonalmagasságot, és mentsd el a kapott PNG fájlokat egy C# barcode generator segítségével.
@@ -203,8 +199,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan készítsünk postai vonalkód képeket C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
 - [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
 - [Postai vonalkód képek létrehozása – A vonalkód magasságának egyszerű módosítása](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

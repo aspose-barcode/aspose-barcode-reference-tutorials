@@ -63,10 +63,6 @@ title: Cấu hình bố cục mã vạch Databar trong Python – hướng dẫn
 url: /vi/python-java/general/configure-databar-barcode-layout-in-python-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình bố cục mã vạch Databar trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **cấu hình bố cục mã vạch Databar trong Python**, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình. Bạn sẽ thấy cách đặt số cột hoặc hàng cho mã vạch Databar Expanded Stacked và cách lưu hình ảnh kết quả chỉ với một lần gọi tới thư viện tạo mã vạch.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
 - [Tạo ảnh mã vạch c# – Cấu hình Codablock F Hàng & Cột](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
 - [Điều chỉnh chiều cao mã vạch Databar một chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
