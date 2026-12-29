@@ -167,9 +167,9 @@ Se encontrar algum desafio, a comunidade está ativa no [Aspose.BarCode forum](h
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-06-29  
+**Testado com:** Aspose.BarCode 24.12 for .NET  
+**Autor:** Aspose  
 
 ---
 
