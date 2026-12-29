@@ -267,6 +267,7 @@ def main():
 
     # 2️⃣ Apply the license
     if not apply
+```
 
 
 ## Wat moet je hierna leren?

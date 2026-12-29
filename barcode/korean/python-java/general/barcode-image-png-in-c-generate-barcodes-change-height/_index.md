@@ -168,6 +168,7 @@ class Program
                     BarCodeImageFormat.Png);
 
         Console.WriteLine("All barcode PNG files have been generated in " +
+```
 
 
 ## 다음에 배워야 할 내용은?

@@ -105,6 +105,7 @@ class Program
     {
         // Step 4: Initialise the barcode generator for PDF417
         using (var barcodeGenerator = new BarcodeGenerator(EncodeTypes.Pdf417
+```
 
 
 ## What Should You Learn Next?

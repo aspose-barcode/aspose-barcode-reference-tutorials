@@ -239,6 +239,7 @@ namespace BarcodeDemo
 
             // -------------------------------------------------
             // Step 2: Set X‑dimension and initial bar height
+```
 
 
 ## What Should You Learn Next?

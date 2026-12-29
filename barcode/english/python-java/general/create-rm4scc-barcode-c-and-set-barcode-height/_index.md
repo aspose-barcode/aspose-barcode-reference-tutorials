@@ -174,6 +174,7 @@ class Program
         planetEmptyBars.Parameters.Barcode.XDimension.Pixels = 4;
         planetEmptyBars.Parameters.Barcode.FilledBars = false;
         planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", Bar
+```
 
 
 ## What Should You Learn Next?

@@ -100,9 +100,7 @@ S těmito předpoklady jste připraveni začít přizpůsobovat poměry stran va
 Pro začátek musíte importovat potřebné jmenné prostory, abyste získali přístup k funkcionalitě poskytované Aspose.BarCode pro .NET. Zde je postup:
 
 ```csharp
-```csharp
 using Aspose.BarCode.Generation;
-```
 ```
 
 Nyní, když jste importovali požadovaný jmenný prostor, přejděme k vytvoření vlastních čárových kódů Code 16K s různými poměry stran.
@@ -114,9 +112,7 @@ Rozdělíme proces do několika kroků, z nichž každý má jasný nadpis a vys
 Před vytvořením čárových kódů určete cestu ke složce, kam chcete ukládat vygenerované obrázky. To můžete provést nastavením proměnné `path` ve vašem kódu.
 
 ```csharp
-```csharp
 string path = "Your Directory Path";
-```
 ```
 
 Ujistěte se, že `"Your Directory Path"` nahradíte skutečnou cestou ve vašem systému.
@@ -125,7 +121,6 @@ Ujistěte se, že `"Your Directory Path"` nahradíte skutečnou cestou ve vašem
 
 BarCodeGenerator je hlavní třída používaná k vytváření čárových kódů. Poskytuje vlastnosti pro symbologii, rozměry a výstupní formát.
 
-```csharp
 ```csharp
 System.Console.WriteLine("Code16K Aspect Ratio:");
 
@@ -141,7 +136,6 @@ gen.Save($"{path}Code16KAspectRatio10.png", BarCodeImageFormat.Png);
 // Set Code 16K aspect ratio to 20
 gen.Parameters.Barcode.Code16K.AspectRatio = 20;
 gen.Save($"{path}Code16KAspectRatio20.png", BarCodeImageFormat.Png);
-```
 ```
 
 Kód inicializuje generátor čárových kódů, nastaví X‑dimenzi (šířku čar) na 2 pixely a poté vygeneruje čárové kódy Code 16K s poměry stran 10 a 20. Výsledné obrázky jsou uloženy ve vámi určené složce.

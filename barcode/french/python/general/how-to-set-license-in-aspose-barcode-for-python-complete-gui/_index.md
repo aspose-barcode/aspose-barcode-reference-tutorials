@@ -267,6 +267,7 @@ def main():
 
     # 2️⃣ Appliquer la licence
     if not apply
+```
 
 
 ## Que devriez‑vous apprendre ensuite ?

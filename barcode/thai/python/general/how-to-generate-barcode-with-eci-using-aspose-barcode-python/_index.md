@@ -240,6 +240,7 @@ generator.parameters.barcode.quiet_zone = 10
 output_dir = "output"
 os.makedirs(output_dir, exist_ok=True)
 output_path = os.path.join(output_dir, "extended
+```
 
 
 ## สิ่งที่คุณควรเรียนต่อไป

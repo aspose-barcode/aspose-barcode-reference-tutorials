@@ -214,6 +214,7 @@ class Program
             {
                 Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
                 Console.WriteLine($"File ID: {reader.Get
+```
 
 
 ## คุณควรเรียนรู้อะไรต่อไป?

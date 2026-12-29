@@ -242,6 +242,7 @@ class Program
         fcc11.Parameters.Barcode.XDimension.Pixels = 4;
         fcc11.Parameters.Barcode.BarHeight.Pixels = 50;
         fcc11
+```
 
 
 ## Bạn nên học gì tiếp theo?

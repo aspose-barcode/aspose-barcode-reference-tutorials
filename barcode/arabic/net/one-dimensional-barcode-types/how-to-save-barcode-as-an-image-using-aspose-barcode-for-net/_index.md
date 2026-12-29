@@ -212,6 +212,7 @@ class Program
             {
                 Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
                 Console.WriteLine($"File ID: {reader.Get
+```
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 

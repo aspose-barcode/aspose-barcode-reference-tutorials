@@ -168,6 +168,7 @@ class Program
                     BarCodeImageFormat.Png);
 
         Console.WriteLine("All barcode PNG files have been generated in " +
+```
 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
