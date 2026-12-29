@@ -208,6 +208,4 @@ Następnie, eksploruj inne symbologie (`EncodeTypes.Code128`, `EncodeTypes.QR`) 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Utwórz kod kreskowy PNG w Pythonie – pełny przewodnik Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Jak wygenerować kod kreskowy z ECI używając Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

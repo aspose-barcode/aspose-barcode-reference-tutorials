@@ -248,4 +248,3 @@ Happy coding!
 
 - [Aspose.Barcode (Python) 버전 출력 방법](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.Barcode for Python 라이선스 설정 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Python에서 Aspose.Barcode으로 바코드 생성하기](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

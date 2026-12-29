@@ -214,6 +214,4 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود Code 128 وحفظ صورة الباركود باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [كيفية إنشاء باركود PDF417 وحفظه كـ PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

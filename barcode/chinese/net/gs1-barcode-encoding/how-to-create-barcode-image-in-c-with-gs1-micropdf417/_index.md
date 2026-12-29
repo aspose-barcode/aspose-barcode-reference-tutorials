@@ -210,6 +210,4 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [如何在 C# 中使用 Aspose.BarCode 创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [如何在 C# 中创建 PDF417 条形码图像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

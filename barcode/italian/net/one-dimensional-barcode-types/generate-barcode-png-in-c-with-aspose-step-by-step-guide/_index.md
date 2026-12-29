@@ -244,6 +244,3 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Barcode image PNG in C# generate barcodes, change height](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [How to create barcode PNG in C# using Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

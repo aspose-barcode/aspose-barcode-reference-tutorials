@@ -244,6 +244,3 @@ return File(pngBytes, "image/png");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Εικόνα barcode PNG σε C# δημιουργία barcode, αλλαγή ύψους](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Πώς να δημιουργήσετε barcode PNG σε C# χρησιμοποιώντας Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

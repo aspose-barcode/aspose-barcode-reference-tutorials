@@ -185,5 +185,3 @@ Neváhejte experimentovat s dalšími GS1 identifikátory aplikací, různými s
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Vytvořte obrázky GS1 čárových kódů v C# – Jak rychle generovat čárový kód v C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Vytvořte PNG čárového kódu v C# – krok za krokem průvodce](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [Vytvořte obrázek čárového kódu v C# – kompletní programovací průvodce](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

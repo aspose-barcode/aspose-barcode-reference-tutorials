@@ -254,6 +254,3 @@ python generate_barcode.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود PNG في بايثون – دليل خطوة بخطوة](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [إنشاء باركود PNG في بايثون – دليل Aspose.Barcode الكامل](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [كيفية توليد باركود Code 128 وحفظ صورة الباركود باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

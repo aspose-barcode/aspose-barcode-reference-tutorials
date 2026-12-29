@@ -221,6 +221,4 @@ Teraz wiesz, jak generować obrazy kodów kreskowych w Pythonie przy użyciu Asp
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć kod kreskowy Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak stworzyć obraz kodu kreskowego w Pythonie przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Jak wygenerować obraz kodu QR w Pythonie przy użyciu Aspose.Barcode – Pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

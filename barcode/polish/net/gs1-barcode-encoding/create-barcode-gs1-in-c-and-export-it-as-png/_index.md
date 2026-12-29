@@ -185,5 +185,3 @@ Teraz wiesz, jak **utworzyć kod kreskowy GS1** w C# przy użyciu Aspose.BarCode
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz obrazy kodów GS1 w C# – Jak szybko generować kod kreskowy w C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Utwórz PNG kodu kreskowego w C# – przewodnik krok po kroku](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [Utwórz obraz kodu kreskowego w C# – kompletny przewodnik programistyczny](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

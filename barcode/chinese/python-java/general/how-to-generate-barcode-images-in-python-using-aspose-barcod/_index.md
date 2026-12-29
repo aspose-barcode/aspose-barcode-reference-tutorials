@@ -220,6 +220,4 @@ if len(data) > 8:
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术基础上进一步深入。每篇资源均提供完整可运行的代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
 
-- [如何使用 Python 创建 Planet 条形码 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [如何使用 Aspose.BarCode 在 Python 中创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [使用 Aspose.Barcode 在 Python 中生成二维码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

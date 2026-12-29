@@ -210,6 +210,4 @@ Barcode saved to output/barcode.png
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีสร้าง Code 128 barcode และบันทึกภาพบาร์โค้ดด้วย Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [วิธีสร้าง QR Code Image ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [สร้าง barcode png ใน Python – คู่มือ Aspose.Barcode เต็ม](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

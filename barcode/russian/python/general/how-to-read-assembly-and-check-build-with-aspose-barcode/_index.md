@@ -249,4 +249,3 @@ Happy coding!
 
 - [Как вывести версию Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Как установить лицензию в Aspose.Barcode для Python – Полное руководство](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Как генерировать штрих-код с помощью Aspose.Barcode в Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

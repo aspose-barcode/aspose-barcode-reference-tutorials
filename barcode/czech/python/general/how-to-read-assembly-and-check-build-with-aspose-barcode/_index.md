@@ -247,4 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytisknout verzi Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Jak nastavit licenci v Aspose.Barcode pro Python – Kompletní průvodce](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Jak generovat čárový kód pomocí Aspose.Barcode v Pythonu](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -244,6 +244,3 @@ Dále prozkoumejte související témata, jako je **generování čárového kó
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Obrázek čárového kódu PNG v C# – generování čárových kódů, změna výšky](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Jak vytvořit čárový kód PNG v C# pomocí Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

@@ -216,6 +216,5 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Python で Planet バーコード PNG を作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Aspose.Barcode を使用した Python での QR コード画像生成 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose を使用して Python で文字列からバーコードを作成する方法](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

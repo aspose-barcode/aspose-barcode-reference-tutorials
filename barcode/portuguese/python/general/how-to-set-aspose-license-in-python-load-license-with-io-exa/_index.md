@@ -206,4 +206,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 
 - [Tutorial de licenciamento Aspose barcode – configure e verifique sua licença em Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Como aplicar licença no Aspose.BarCode para Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Como gerar código de barras com Aspose.BarCode em Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

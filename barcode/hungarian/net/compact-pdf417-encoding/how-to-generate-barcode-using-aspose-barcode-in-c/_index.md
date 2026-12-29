@@ -242,4 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az 
 
 - [Hogyan generáljunk PDF417 vonalkódot az Aspose-szal – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

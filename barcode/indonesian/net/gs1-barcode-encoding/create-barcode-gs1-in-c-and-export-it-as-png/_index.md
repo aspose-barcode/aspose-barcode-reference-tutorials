@@ -185,5 +185,3 @@ Silakan bereksperimen dengan Identifier Aplikasi GS1 lainnya, simbol barcode yan
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat Gambar Barcode GS1 di C# – Cara Cepat Menghasilkan Barcode C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Buat barcode PNG di C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [Buat gambar barcode di C# – panduan pemrograman lengkap](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

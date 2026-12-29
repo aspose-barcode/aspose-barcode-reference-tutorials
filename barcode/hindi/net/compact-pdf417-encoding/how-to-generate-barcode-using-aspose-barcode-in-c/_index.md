@@ -243,4 +243,3 @@ MicroPdf417 अधिकतम 1 KB डेटा स्टोर कर सक
 
 - [Aspose के साथ PDF417 बारकोड कैसे जेनरेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode के साथ C# में बारकोड इमेज कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

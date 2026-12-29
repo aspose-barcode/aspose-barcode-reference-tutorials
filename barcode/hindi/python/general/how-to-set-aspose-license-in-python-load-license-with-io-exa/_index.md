@@ -205,4 +205,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 
 - [Aspose बारकोड लाइसेंसिंग ट्यूटोरियल – Python में लाइसेंस सेट अप और सत्यापित करें](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Python.NET के लिए Aspose.BarCode में लाइसेंस कैसे लागू करें](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Python में Aspose.BarCode के साथ बारकोड कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

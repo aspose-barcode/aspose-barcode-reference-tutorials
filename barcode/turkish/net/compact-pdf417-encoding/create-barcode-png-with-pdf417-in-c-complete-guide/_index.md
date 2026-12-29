@@ -225,4 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [C#'ta PDF417 barkod oluşturma ve PNG olarak dışa aktarma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Aspose.BarCode ile C#'ta PDF417 barkodları oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [C#'ta özel en‑boy oranı ile barkod PNG oluşturma](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

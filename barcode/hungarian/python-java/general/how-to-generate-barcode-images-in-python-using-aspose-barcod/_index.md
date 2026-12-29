@@ -221,6 +221,4 @@ Most már tudod, hogyan generálj vonalkód képeket Pythonban az Aspose.BarCode
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -181,5 +181,4 @@ Kopieren Sie das komplette Programm unten in ein neues Konsolenprojekt und führ
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Barcode mit Sonderzeichen – Komplett‑Leitfaden zur PDF417‑Erzeugung](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Wie man ein Barcode‑Bild mit Aspose.BarCode in C# erzeugt](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Wie man ein PDF417‑Barcode‑Bild in C# mit Aspose erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

@@ -223,4 +223,3 @@ PNG는 손실 없는 품질을 제공하므로, 특히 바코드를 인쇄할 �
 
 - [C#에서 PDF417 바코드를 생성하고 PNG로 내보내는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Aspose.BarCode를 사용해 C#에서 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [C#에서 사용자 정의 종횡비로 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

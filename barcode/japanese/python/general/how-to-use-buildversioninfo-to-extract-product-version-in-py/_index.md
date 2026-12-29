@@ -195,4 +195,3 @@ if __name__ == "__main__":
 
 - [Aspose.Barcode のバージョンを出力する方法 (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.BarCode for Python のライセンス設定方法 – 完全ガイド](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Python でバーコード PNG を作成 – 完全 Aspose.Barcode ガイド](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

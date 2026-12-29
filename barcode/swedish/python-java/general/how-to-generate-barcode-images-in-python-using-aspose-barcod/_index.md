@@ -221,6 +221,4 @@ Du vet nu hur du genererar streckkodsbilder i Python med Aspose.BarCode, anpassa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hur man skapar streckkodsbilder i Python med Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Hur man genererar QR‑kod‑bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -223,4 +223,3 @@ PNG ยังคงเป็นตัวเลือกที่ดีที่�
 
 - [วิธีสร้างบาร์โค้ด PDF417 และส่งออกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [วิธีสร้างไฟล์ PNG ของบาร์โค้ดด้วยอัตราส่วนภาพที่กำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

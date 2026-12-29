@@ -241,4 +241,3 @@ MicroPdf417 最多可存储 1 KB 数据。若数据更大，请切换到完整
 
 - [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

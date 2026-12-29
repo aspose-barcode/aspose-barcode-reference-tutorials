@@ -152,4 +152,3 @@ Happy coding, and enjoy the flexibility that Aspose.BarCode brings to your .NET 
 
 - [C# में Aspose के साथ PDF417 बारकोड इमेज कैसे जनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose के साथ PDF417 बारकोड कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C# में बारकोड कैसे जनरेट करें – पूर्ण Aspose.BarCode गाइड](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

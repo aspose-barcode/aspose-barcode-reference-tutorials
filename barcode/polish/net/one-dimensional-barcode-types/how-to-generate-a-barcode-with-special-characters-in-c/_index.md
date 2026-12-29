@@ -223,5 +223,4 @@ namespace BarcodeSpecialCharsDemo
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, które pomogą Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Kod kreskowy ze znakami specjalnymi – Kompletny przewodnik po generowaniu PDF417 przy użyciu](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Jak wygenerować obraz kodu kreskowego przy użyciu Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
 - [Jak wygenerować obraz kodu PDF417 w C# z użyciem Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

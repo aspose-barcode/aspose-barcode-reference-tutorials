@@ -242,4 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe PDF417‑barcode te genereren met Aspose – Complete gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode voor .NET – Stap‑voor‑stap gids](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hoe barcode‑afbeelding te genereren met Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

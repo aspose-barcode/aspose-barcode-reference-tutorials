@@ -244,4 +244,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 
 - [Aspose.Barcode Python ile ECI kullanarak barkod oluşturma](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode ile Python'da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Python'da barkod oluşturma – tam adım adım rehber](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

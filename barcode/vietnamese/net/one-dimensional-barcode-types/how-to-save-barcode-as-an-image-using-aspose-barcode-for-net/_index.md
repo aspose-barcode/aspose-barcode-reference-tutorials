@@ -214,6 +214,4 @@ class Program
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Code 128 và lưu hình ảnh mã vạch với Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Cách tạo mã vạch PDF417 và lưu dưới dạng PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

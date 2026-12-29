@@ -185,5 +185,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία εικόνων GS1 Barcode σε C# – Πώς να δημιουργήσετε Barcode C# γρήγορα](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Δημιουργία barcode PNG σε C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [Δημιουργία εικόνας barcode σε C# – πλήρης οδηγός προγραμματισμού](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

@@ -198,4 +198,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.BarCode for Python’da Lisans Ayarlama – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Python’da barcode png oluşturma – Tam Aspose.Barcode Kılavuzu](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

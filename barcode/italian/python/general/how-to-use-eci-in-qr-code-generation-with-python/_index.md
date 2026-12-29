@@ -242,4 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come generare barcode con ECI usando Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Come generare immagine QR Code in Python con Aspose.Barcode – Guida completa](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Come generare barcode in Python – guida completa passo‑passo](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

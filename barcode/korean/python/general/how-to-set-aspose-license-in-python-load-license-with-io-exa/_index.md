@@ -256,4 +256,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 확인](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [Python.NET용 Aspose.BarCode 라이선스 적용 방법](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

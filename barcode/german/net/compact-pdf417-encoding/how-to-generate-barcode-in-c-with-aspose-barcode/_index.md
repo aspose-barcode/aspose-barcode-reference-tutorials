@@ -153,4 +153,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man ein PDF417‑Barcode‑Bild in C# mit Aspose erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Wie man einen PDF417‑Barcode mit Aspose erzeugt – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Wie man einen Barcode in C# erzeugt – Komplett‑Aspose.BarCode‑Leitfaden](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

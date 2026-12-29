@@ -159,5 +159,4 @@ Tiếp theo, khám phá các chủ đề liên quan như **tạo barcode với A
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách in phiên bản thư viện trong Python bằng Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Cách hiển thị thông tin từ thư viện barcode trong Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Cách thiết lập License trong Aspose.BarCode cho Python – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

@@ -246,4 +246,3 @@ Release date: 2023-11-15
 
 - [如何列印 Aspose.Barcode 版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [如何在 Aspose.Barcode for Python 中設定授權 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [如何在 Python 中使用 Aspose.Barcode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -216,6 +216,4 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.BarCode के साथ Code 128 बारकोड जेनरेट करें और बारकोड इमेज सहेजें](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [C# में PDF417 बारकोड बनाएं और PNG के रूप में सहेजें](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Aspose.Barcode के साथ बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

@@ -221,4 +221,3 @@ PNG はロスレス品質を保てるため、特にバーコードを印刷す�
 
 - [C# で PDF417 バーコードを作成し PNG にエクスポートする方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [C# でカスタムアスペクト比のバーコード PNG を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

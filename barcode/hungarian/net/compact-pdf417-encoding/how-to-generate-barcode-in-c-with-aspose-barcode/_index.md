@@ -154,4 +154,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Hogyan generáljunk PDF417 vonalkódot az Aspose‑val – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Hogyan generáljunk vonalkódot C#-ban – Teljes Aspose.BarCode útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

@@ -152,4 +152,3 @@ namespace BarcodeDemo
 
 - [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [كيفية إنشاء باركود في C# – دليل Aspose.BarCode كامل](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

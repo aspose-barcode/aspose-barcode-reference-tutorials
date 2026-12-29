@@ -256,6 +256,3 @@ python generate_barcode.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία barcode PNG σε Python – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Δημιουργία barcode png σε Python – Πλήρης Οδηγός Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Πώς να δημιουργήσετε barcode Code 128 και να αποθηκεύσετε την εικόνα barcode με Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

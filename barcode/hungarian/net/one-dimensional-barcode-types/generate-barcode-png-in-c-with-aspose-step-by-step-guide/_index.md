@@ -244,6 +244,3 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generálj vonalkódot egyedi mérettel és mentsd el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Vonalkód kép PNG C#-ban – vonalkódok generálása, magasság módosítása](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Hogyan hozz létre vonalkód PNG-t C#-ban az Aspose.Barcode használatával](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

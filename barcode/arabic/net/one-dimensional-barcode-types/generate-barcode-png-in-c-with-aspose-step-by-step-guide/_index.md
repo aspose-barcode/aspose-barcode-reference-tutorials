@@ -243,6 +243,3 @@ return File(pngBytes, "image/png");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [صورة باركود PNG في C# إنشاء باركود، تغيير الارتفاع](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [كيفية إنشاء صورة باركود PNG في C# باستخدام Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

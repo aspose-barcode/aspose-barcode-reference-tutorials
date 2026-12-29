@@ -242,4 +242,3 @@ Happy coding, and enjoy creating multilingual QR codes!
 
 - [如何使用 Aspose.Barcode Python 生成带 ECI 的条形码](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [如何在 Python 中生成条形码 – 完整分步指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

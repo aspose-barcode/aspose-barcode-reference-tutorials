@@ -199,4 +199,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak wydrukować wersję Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Jak ustawić licencję w Aspose.BarCode dla Pythona – Kompletny przewodnik](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Utwórz kod kreskowy PNG w Pythonie – Pełny przewodnik Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

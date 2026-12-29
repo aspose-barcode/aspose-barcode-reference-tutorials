@@ -243,4 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használatával](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hogyan generáljunk vonalkódot Pythonban – teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

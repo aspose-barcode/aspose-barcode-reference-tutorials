@@ -151,4 +151,3 @@ namespace BarcodeDemo
 
 - [C# で Aspose を使用して PDF417 バーコード画像を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
 - [Aspose で PDF417 バーコードを生成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C# でバーコードを生成する方法 – 完全 Aspose.BarCode ガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

@@ -243,6 +243,3 @@ Kodlamanın tadını çıkar!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta barkod seti özel boyutta oluşturma ve görüntüyü kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C#'ta Barcode image PNG oluşturma, barkodları üretme, yüksekliği değiştirme](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Aspose.Barcode kullanarak C#'ta barkod PNG oluşturma](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

@@ -208,6 +208,4 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Python でバーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Python でバーコード PNG を作成する – 完全 Aspose.Barcode ガイド](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [Aspose.Barcode Python で ECI を使用してバーコードを生成する方法](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

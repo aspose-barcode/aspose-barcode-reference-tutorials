@@ -196,6 +196,5 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式。
 
-- [如何在 C# 中使用 Aspose.Barcode 建立條碼圖像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
 - [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
 - [如何使用 C# 與 Aspose.BarCode 從圖像讀取條碼 – 步驟說明指南](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

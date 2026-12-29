@@ -213,6 +213,4 @@ Boldog kódolást, és engedd, hogy alkalmazásaid **creating barcode images**-t
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk vonalkód képet az Aspose.Barcode segítségével C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Hogyan készítsünk postai vonalkód képet C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
 - [Hogyan készítsünk PDF417 vonalkód képet C#-ban – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

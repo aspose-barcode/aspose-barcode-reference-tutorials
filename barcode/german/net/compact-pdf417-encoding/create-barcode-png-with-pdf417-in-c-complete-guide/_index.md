@@ -225,4 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man PDF417‑Barcode erstellt und PNG in C# exportiert](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Wie man PDF417‑Barcodes in C# mit Aspose.BarCode generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Wie man Barcode‑PNG mit benutzerdefiniertem Seitenverhältnis in C# erstellt](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

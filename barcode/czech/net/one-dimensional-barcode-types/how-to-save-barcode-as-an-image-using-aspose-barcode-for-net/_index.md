@@ -169,6 +169,4 @@ Níže je kompletní program, který kombinuje všechny kroky. Zkopírujte jej d
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vygenerovat čárový kód Code 128 a uložit obrázek čárového kódu pomocí Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Jak vytvořit PDF417 čárový kód a uložit jej jako PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode – krok za krokem průvodce](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

@@ -214,6 +214,4 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Code 128 barcode te genereren en barcode‑afbeelding op te slaan met Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Hoe een PDF417 barcode te maken en op te slaan als PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Hoe een barcode‑afbeelding te maken met Aspose.Barcode – stap‑voor‑stap gids](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

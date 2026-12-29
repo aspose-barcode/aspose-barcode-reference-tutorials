@@ -169,6 +169,4 @@ Aşağıda tüm adımları birleştiren tam program yer almaktadır. Yeni bir ko
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile Code 128 barkodu oluşturma ve barkod resmini kaydetme](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [C# ile PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Aspose.Barcode ile barkod resmi oluşturma – adım adım rehber](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

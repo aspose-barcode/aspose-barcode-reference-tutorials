@@ -244,6 +244,3 @@ return File(pngBytes, "image/png");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C# でバーコード画像 PNG を生成し高さを変更する方法](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Aspose.Barcode を使用して C# でバーコード PNG を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

@@ -210,6 +210,4 @@ Nyní víte, jak **vytvořit čárový kód ze řetězce** v Pythonu pomocí Asp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vygenerovat Code 128 čárový kód a uložit obrázek čárového kódu pomocí Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Jak vygenerovat QR Code obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Vytvořit barcode png v Pythonu – Kompletní Aspose.Barcode průvodce](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

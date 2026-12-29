@@ -204,6 +204,4 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能並在專案中探索替代實作方式。
 
-- [如何在 Python 中產生條碼 – 完整步驟指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
 - [如何使用 Aspose.Barcode Python 產生帶 ECI 的條碼](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

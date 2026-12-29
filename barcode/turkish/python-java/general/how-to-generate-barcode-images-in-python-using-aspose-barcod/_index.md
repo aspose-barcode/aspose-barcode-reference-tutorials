@@ -220,6 +220,4 @@ Artık Aspose.BarCode ile Python'da barkod görüntüleri nasıl oluşturulacağ
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python ile planet barkod PNG'si nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Python'da Aspose.BarCode ile barkod görüntüsü nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
 - [Python'da Aspose.Barcode ile QR Kod Görüntüsü Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

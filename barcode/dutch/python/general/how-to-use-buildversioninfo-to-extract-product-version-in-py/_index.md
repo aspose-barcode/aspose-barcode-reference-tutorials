@@ -196,4 +196,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe de versie van Aspose.Barcode af te drukken (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hoe een licentie in te stellen in Aspose.BarCode voor Python – Complete gids](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Barcode PNG maken in Python – Volledige Aspose.Barcode‑gids](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

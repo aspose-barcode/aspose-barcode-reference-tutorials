@@ -256,6 +256,3 @@ N’hésitez pas à expérimenter avec les schémas de couleurs, les tailles et 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PNG de code‑barres en Python – guide étape par étape](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Créer un PNG de code‑barres en Python – Guide complet Aspose.BarCode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Comment générer un code‑barres Code 128 et enregistrer l’image du code‑barres avec Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

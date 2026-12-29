@@ -224,4 +224,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Cách tạo PDF417 barcode và xuất PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Cách tạo PDF417 barcode trong C# với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Cách tạo barcode PNG với tỷ lệ khung hình tùy chỉnh trong C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

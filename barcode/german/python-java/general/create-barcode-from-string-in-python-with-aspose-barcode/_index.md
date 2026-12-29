@@ -211,6 +211,4 @@ Viel Spaß beim Programmieren und genießen Sie die Einfachheit der programmgest
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Code 128‑Barcode generiert und das Barcode‑Bild mit Aspose.BarCode speichert](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Wie man ein QR‑Code‑Bild in Python mit Aspose.Barcode generiert – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Barcode‑PNG in Python erstellen – Vollständiger Aspose.Barcode‑Leitfaden](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

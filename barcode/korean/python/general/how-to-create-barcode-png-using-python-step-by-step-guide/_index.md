@@ -254,6 +254,3 @@ python generate_barcode.py
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Python에서 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Python에서 바코드 PNG 만들기 – 전체 Aspose.Barcode 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Aspose.BarCode로 Code 128 바코드 생성 및 이미지 저장 방법](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

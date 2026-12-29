@@ -196,4 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man skriver ut version av Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hur man ställer in licens i Aspose.BarCode för Python – Komplett guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Skapa streckkod png i Python – Fullständig Aspose.Barcode‑guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

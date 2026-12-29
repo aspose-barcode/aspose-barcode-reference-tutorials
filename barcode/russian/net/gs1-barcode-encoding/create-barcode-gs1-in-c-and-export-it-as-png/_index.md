@@ -185,5 +185,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
 - [Создать изображения штрих‑кода GS1 в C# – Как быстро генерировать штрих‑код C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Создать PNG‑штрих‑код в C# – пошаговое руководство](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [Создать изображение штрих‑кода в C# – полное программное руководство](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

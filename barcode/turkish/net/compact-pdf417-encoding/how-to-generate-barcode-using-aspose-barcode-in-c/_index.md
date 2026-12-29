@@ -239,4 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose ile PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode ile C#’ta barkod resmi oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

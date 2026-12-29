@@ -202,4 +202,3 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 
 - [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
 - [如何在 Aspose.BarCode for Python.NET 中套用授權](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [如何在 Python 中使用 Aspose.BarCode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -220,4 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách tạo mã vạch với ECI bằng Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Cách Tạo Hình Ảnh QR Code trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

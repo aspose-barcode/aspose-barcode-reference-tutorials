@@ -220,4 +220,3 @@ ABC123Привет
 
 - [كيفية توليد باركود مع ECI باستخدام Aspose.Barcode بايثون](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [كيفية توليد صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية توليد باركود باستخدام Aspose.BarCode في بايثون](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

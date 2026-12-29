@@ -244,6 +244,3 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code‑barres avec taille personnalisée et enregistrer l'image en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Image PNG de code‑barres en C# : générer des codes‑barres, changer la hauteur](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Comment créer un PNG de code‑barres en C# avec Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

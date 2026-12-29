@@ -169,6 +169,4 @@ Unten finden Sie das komplette Programm, das alle Schritte kombiniert. Kopieren 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit schrittweisen Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Code‑128‑Barcode erzeugt und das Barcode‑Bild mit Aspose.BarCode speichert](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Wie man einen PDF417‑Barcode erstellt und ihn als PNG in C# speichert](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Wie man ein Barcode‑Bild mit Aspose.Barcode erstellt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

@@ -163,5 +163,4 @@ Nästa steg är att utforska relaterade ämnen som **generera streckkoder med As
 Följande handledningar täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man skriver ut biblioteksversion i Python med Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Hur man visar information från ett streckkodsbibliotek i Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Hur man ställer in licens i Aspose.BarCode för Python – komplett guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

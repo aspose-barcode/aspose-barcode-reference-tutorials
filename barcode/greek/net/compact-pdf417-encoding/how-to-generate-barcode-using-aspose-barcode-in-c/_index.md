@@ -246,4 +246,3 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg, 90);
 
 - [Πώς να δημιουργήσετε barcode PDF417 με το Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Πώς να δημιουργήσετε barcode DataMatrix χρησιμοποιώντας το Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.BarCode σε C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

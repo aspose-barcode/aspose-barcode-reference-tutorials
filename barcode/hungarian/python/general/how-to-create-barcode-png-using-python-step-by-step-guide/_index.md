@@ -255,6 +255,3 @@ Nyugodtan kísérletezz színsémákkal, méretekkel és kötegelt feldolgozáss
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Barcode PNG létrehozása Pythonban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Barcode PNG létrehozása Pythonban – Teljes Aspose.Barcode útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Hogyan generáljunk Code 128 barcode-ot és mentsük el a barcode képet az Aspose.BarCode használatával](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

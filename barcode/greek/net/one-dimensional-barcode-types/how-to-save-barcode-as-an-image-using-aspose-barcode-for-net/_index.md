@@ -218,6 +218,4 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Πώς να δημιουργήσετε barcode Code 128 και να αποθηκεύσετε την εικόνα barcode με το Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Πώς να δημιουργήσετε barcode PDF417 και να το αποθηκεύσετε ως PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.Barcode – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

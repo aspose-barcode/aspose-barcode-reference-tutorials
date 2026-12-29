@@ -240,4 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
 - [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Jak generovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

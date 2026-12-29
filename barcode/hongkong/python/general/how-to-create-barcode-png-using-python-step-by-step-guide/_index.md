@@ -252,6 +252,3 @@ python generate_barcode.py
 
 以下教學與本指南緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Python 中建立條碼 PNG – 步驟說明指南](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [如何產生 Code 128 條碼並使用 Aspose.BarCode 儲存條碼影像](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)

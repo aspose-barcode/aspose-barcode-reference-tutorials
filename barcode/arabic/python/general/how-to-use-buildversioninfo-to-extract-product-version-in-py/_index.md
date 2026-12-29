@@ -196,4 +196,3 @@ if __name__ == "__main__":
 
 - [كيفية طباعة نسخة Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [كيفية تعيين الترخيص في Aspose.BarCode للـ Python – دليل كامل](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [إنشاء باركود PNG في Python – دليل Aspose.Barcode الكامل](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

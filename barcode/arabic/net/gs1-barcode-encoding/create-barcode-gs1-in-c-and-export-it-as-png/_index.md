@@ -183,5 +183,3 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء صور رموز شريطية GS1 في C# – كيفية توليد رمز شريطي C# بسرعة](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [إنشاء رمز شريطي PNG في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-barcode-png-in-c-step-by-step-guide/)
-- [إنشاء صورة رمز شريطي في C# – دليل برمجة كامل](/barcode/english/python-java/general/create-barcode-image-in-c-complete-programming-guide/)

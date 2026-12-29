@@ -225,4 +225,3 @@ generator.Save("barcode.jpg", BarCodeImageFormat.Jpeg);
 
 - [Πώς να δημιουργήσετε barcode PDF417 και να εξάγετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Πώς να generate PDF417 barcodes σε C# με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Πώς να δημιουργήσετε barcode PNG με προσαρμοσμένη αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

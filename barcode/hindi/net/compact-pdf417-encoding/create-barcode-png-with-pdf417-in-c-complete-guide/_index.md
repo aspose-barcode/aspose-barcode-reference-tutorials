@@ -221,4 +221,3 @@ PNG लॉस‑लेस क्वालिटी के लिए सबसे
 
 - [C# में PDF417 बारकोड बनाना और PNG एक्सपोर्ट करना](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
 - [Aspose.BarCode के साथ C# में PDF417 बारकोड जेनरेट करना](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [C# में कस्टम आस्पेक्ट रेशियो के साथ बारकोड PNG बनाना](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)

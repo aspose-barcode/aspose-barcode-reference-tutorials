@@ -215,5 +215,4 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [如何在 Python 中使用 Aspose.Barcode 產生 QR 代碼影像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [如何產生 Code 128 條碼並使用 Aspose.BarCode 儲存條碼影像](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [如何在 Python 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)

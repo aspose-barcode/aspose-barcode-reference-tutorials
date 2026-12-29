@@ -249,4 +249,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 
 - [Cara Menampilkan Versi Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Cara Mengatur Lisensi di Aspose.Barcode untuk Python – Panduan Lengkap](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Cara menghasilkan barcode dengan Aspose.Barcode di Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

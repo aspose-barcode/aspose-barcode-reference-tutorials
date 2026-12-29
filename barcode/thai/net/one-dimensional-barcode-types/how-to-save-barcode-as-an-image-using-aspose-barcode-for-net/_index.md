@@ -216,6 +216,4 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีสร้างบาร์โค้ด Code 128 และบันทึกภาพบาร์โค้ดด้วย Aspose.BarCode](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [วิธีสร้างบาร์โค้ด PDF417 และบันทึกเป็น PNG ใน C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

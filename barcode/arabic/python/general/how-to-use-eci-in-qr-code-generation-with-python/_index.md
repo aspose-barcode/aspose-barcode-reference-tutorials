@@ -242,4 +242,3 @@ if __name__ == "__main__":
 
 - [كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية إنشاء باركود في Python – دليل خطوة بخطوة كامل](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

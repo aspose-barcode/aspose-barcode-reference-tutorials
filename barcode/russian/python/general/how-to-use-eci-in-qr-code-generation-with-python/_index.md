@@ -242,4 +242,3 @@ if __name__ == "__main__":
 
 - [Как сгенерировать штрих‑код с ECI, используя Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Как сгенерировать штрих‑код в Python – полное пошаговое руководство](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)

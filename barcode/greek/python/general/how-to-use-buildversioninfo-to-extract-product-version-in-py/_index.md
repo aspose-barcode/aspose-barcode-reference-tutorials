@@ -202,4 +202,3 @@ if __name__ == "__main__":
 
 - [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Πώς να Ορίσετε Άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Δημιουργία barcode png σε Python – Πλήρης Οδηγός Aspose.BarCode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)

@@ -173,6 +173,4 @@ Az alábbiakban a teljes program látható, amely egyesíti az összes lépést.
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljon Code 128 vonalkódot és mentse el a vonalkód képet az Aspose.BarCode segítségével](/barcode/english/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-with/)
 - [Hogyan hozzon létre PDF417 vonalkódot és mentse PNG‑ként C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Hogyan készítsen vonalkód képet az Aspose.Barcode‑dal – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)

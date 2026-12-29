@@ -163,5 +163,4 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **barcodes genereren 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe de bibliotheekversie af te drukken in Python met Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Hoe informatie van een barcode‑bibliotheek weer te geven in Python](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Hoe licentie in te stellen in Aspose.BarCode voor Python – volledige gids](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

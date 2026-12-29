@@ -244,6 +244,3 @@ return File(pngBytes, "image/png");
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать набор штрих‑кодов пользовательского размера и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Изображение штрих‑кода PNG в C# — генерация штрих‑кодов, изменение высоты](/barcode/english/python-java/general/barcode-image-png-in-c-generate-barcodes-change-height/)
-- [Как создать PNG штрих‑кода в C# с использованием Aspose.Barcode](/barcode/english/python-java/general/how-to-create-barcode-png-in-c-using-aspose-barcode/)

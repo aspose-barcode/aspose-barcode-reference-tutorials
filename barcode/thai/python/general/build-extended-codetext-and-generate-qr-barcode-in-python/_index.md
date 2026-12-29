@@ -220,4 +220,3 @@ ABC123Привет
 
 - [วิธีสร้าง barcode พร้อม ECI ด้วย Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [วิธีสร้าง QR Code Image ด้วย Python และ Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [วิธีสร้าง barcode ด้วย Aspose.BarCode ใน Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

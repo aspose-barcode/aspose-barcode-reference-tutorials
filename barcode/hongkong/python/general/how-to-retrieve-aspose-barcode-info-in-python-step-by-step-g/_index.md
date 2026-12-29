@@ -159,5 +159,4 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
 - [如何在 Python 中使用 Aspose.Barcode 列印函式庫版本](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [如何在 Python 中顯示條碼函式庫資訊](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [如何在 Aspose.BarCode for Python 中設定授權 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

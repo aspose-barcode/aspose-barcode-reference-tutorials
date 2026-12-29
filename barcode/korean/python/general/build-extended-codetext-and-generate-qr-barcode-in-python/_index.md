@@ -220,4 +220,3 @@ Unicode 세그먼트가 깨져 보인다면 스캐너가 ECI 26(UTF‑8)을 �
 
 - [Aspose.Barcode Python을 사용한 ECI 바코드 생성 방법](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
 - [Aspose.Barcode을 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Python에서 Aspose.BarCode를 사용한 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -161,5 +161,4 @@ Dále prozkoumejte související témata, jako je **generování čárových kó
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak vytisknout verzi knihovny v Pythonu pomocí Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Jak zobrazit informace z knihovny čárových kódů v Pythonu](/barcode/english/python/general/how-to-display-info-from-a-barcode-library-in-python/)
 - [Jak nastavit licenci v Aspose.BarCode pro Python – kompletní průvodce](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

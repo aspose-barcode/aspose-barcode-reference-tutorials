@@ -177,6 +177,5 @@ PNG 파일을 이미지 뷰어로 열어 바코드 모양을 확인할 수 있�
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python으로 Planet 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
 - [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Aspose를 사용해 Python에서 문자열로 바코드 생성](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
