@@ -276,9 +276,9 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik ya
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-28  
+**Diuji Dengan:** Aspose.BarCode 24.10 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

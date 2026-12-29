@@ -164,9 +164,9 @@ A: 공식 Aspose.BarCode 문서에는 크기, 색상, 텍스트 등 다양한 �
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-29  
+**테스트 환경:** Aspose.BarCode 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

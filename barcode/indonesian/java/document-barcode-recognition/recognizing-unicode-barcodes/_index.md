@@ -155,6 +155,6 @@ Selamat! Anda kini telah menguasai **cara membaca gambar barcode** di Java mengg
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-21  
+**Diuji Dengan:** Aspose.BarCode for Java 24.11  
+**Penulis:** Aspose  

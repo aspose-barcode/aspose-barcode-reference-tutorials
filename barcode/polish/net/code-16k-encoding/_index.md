@@ -104,9 +104,9 @@ A: Skorzystaj z metody `Validate` Aspose.BarCode lub dowolnego zewnętrznego wer
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-24  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane poradniki
 

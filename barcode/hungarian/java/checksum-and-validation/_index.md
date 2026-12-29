@@ -129,9 +129,9 @@ V: A terhelés elhanyagolható a tipikus munkaterhelések esetén; az ellenőrz�
 **K: Mely Java IDE-k kompatibilisek az Aspose.BarCode-dal?**  
 V: Bármely IDE, amely támogatja a Java 8 vagy újabb verziót—IntelliJ IDEA, Eclipse, NetBeans, VS Code és mások—zökkenőmentesen működik.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-25  
+**Tesztelve:** Aspose.BarCode for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó tutorialok
 

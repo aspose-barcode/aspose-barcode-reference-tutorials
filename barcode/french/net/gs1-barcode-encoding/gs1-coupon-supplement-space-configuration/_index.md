@@ -186,9 +186,9 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer un es
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-28  
+**Testé avec :** Aspose.BarCode 24.12 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -130,6 +130,6 @@ Repita estos pasos según sea necesario para afinar los márgenes para diferente
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-04-23  
+**Probado con:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

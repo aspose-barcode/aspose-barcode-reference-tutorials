@@ -191,9 +191,9 @@ A: Aspose menawarkan model lisensi perpetual, berlangganan, dan berbasis cloud. 
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-08  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

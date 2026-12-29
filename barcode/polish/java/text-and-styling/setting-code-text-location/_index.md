@@ -136,6 +136,6 @@ Teraz wiesz, jak **utworzyć kod kreskowy Data Matrix** w Javie przy użyciu **j
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-04  
+**Testowano z:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

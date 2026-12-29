@@ -132,6 +132,6 @@ Dalam tutorial ini, kami mengeksplorasi cara menghasilkan Patch Code barcode men
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-02  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose  

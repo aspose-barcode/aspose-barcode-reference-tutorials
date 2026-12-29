@@ -149,9 +149,9 @@ A: Besök [Aspose.BarCode‑forumet](https://forum.aspose.com/c/barcode/13) för
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.BarCode Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-04  
+**Testad med:** Aspose.BarCode Java 24.12 (latest)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

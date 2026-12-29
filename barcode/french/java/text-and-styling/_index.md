@@ -146,9 +146,9 @@ A: A free trial license works for development and testing; a full license is req
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-09  
+**Testé avec :** Aspose.BarCode for Java 24.12  
+**Auteur :** Aspose  
 
 ## Tutoriels sur le texte et le style
 ### [Adding Caption to Barcode in Java](./adding-caption-barcode/)

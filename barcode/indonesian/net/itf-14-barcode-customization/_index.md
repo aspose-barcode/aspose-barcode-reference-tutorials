@@ -85,6 +85,6 @@ A: Tentu saja. API menyediakan properti DashPattern untuk kontrol penuh atas gay
 **Q: Which version of Aspose.BarCode is required for these features?**  
 A: Semua fitur tersedia di Aspose.BarCode untuk .NET 24.x dan yang lebih baru.
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.BarCode untuk .NET 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.BarCode untuk .NET 24.11  
+**Penulis:** Aspose  

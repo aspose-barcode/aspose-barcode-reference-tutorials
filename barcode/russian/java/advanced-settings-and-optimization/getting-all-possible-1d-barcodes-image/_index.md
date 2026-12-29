@@ -162,9 +162,9 @@ A: Да — вы можете скачать пробную версию со [�
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-30  
+**Тестировано с:** Aspose.BarCode 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

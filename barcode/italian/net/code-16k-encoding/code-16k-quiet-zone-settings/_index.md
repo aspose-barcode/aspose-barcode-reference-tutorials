@@ -158,9 +158,9 @@ Se incontri difficoltà, la community di Aspose.BarCode è pronta ad aiutarti �
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-24  
+**Testato con:** Aspose.BarCode 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

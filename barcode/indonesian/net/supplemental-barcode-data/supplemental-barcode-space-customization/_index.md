@@ -117,6 +117,6 @@ You now have a complete, hands‑on guide to **generate barcode image** files wi
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-05  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose

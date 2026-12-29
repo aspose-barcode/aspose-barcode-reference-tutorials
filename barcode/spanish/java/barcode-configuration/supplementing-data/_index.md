@@ -211,9 +211,9 @@ Genera y guarda cada código de barras inmediatamente, luego descarta la instanc
 
 Obtén el código de barras como un `byte[]` usando `generator.generateBarCodeImage()` e insértalo en un PDF con Aspose.PDF o cualquier otra biblioteca PDF.
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-08-28  
+**Probado con:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

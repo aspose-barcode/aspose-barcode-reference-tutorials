@@ -167,9 +167,9 @@ Durch die Nutzung von **Aspose.Barcode Java** können Sie mühelos den **Barcode
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.Barcode Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-12-13  
+**Getestet mit:** Aspose.Barcode Java 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

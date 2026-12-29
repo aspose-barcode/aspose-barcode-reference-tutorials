@@ -123,6 +123,6 @@ Aspose.BarCode for .NET มีตัวเลือกให้บันทึ�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-28  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
+**ผู้เขียน:** Aspose  

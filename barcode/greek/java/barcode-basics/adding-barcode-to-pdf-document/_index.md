@@ -179,9 +179,9 @@ A: Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκ
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-11-04  
+**Δοκιμή με:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικές οδηγίες
 

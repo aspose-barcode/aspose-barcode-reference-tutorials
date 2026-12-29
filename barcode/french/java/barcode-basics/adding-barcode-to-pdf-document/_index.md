@@ -181,9 +181,9 @@ Vous savez maintenant **how to generate barcode Java** et l’intégrer dans des
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-11-04  
+**Testé avec :** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

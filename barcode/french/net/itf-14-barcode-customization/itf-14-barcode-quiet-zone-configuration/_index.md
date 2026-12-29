@@ -139,6 +139,6 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer des p
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-22  
+**Testé avec :** Aspose.BarCode 24.12 for .NET  
+**Auteur :** Aspose  

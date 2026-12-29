@@ -172,9 +172,9 @@ A: 此函式庫支援 Java 8 至 Java 17。
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java (latest release)  
-**Author:** Aspose
+**最後更新：** 2026-08-28  
+**測試環境：** Aspose.BarCode for Java (latest release)  
+**作者：** Aspose
 
 ## 相關教學
 - [Aspose Barcode Java：建立條碼圖形物件](/barcode/java/barcode-rendering-techniques/rendering-barcode-graphics-object/)

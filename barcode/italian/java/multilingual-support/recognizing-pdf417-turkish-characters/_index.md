@@ -114,6 +114,6 @@ Con Aspose.BarCode per Java, **come leggere PDF417** codici a barre che contengo
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-23  
+**Testato con:** Aspose.BarCode for Java 24.11  
+**Autore:** Aspose  

@@ -120,6 +120,6 @@ GS1 编码是一种标准化的数据结构（例如产品标识符），用于�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-07  
+**测试环境：** Aspose.BarCode 24.11 for .NET  
+**作者：** Aspose  

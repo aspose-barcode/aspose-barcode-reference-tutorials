@@ -275,9 +275,9 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---  
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-28  
+**Testováno s:** Aspose.BarCode 24.10 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

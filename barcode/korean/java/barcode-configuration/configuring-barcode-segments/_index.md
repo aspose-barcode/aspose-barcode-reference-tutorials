@@ -178,7 +178,7 @@ A: 예, [free trial](https://releases.aspose.com/)에 접근하여 Aspose.BarCod
 
 ---
 
-**Last Updated:** 2026-07-28  
+**마지막 업데이트:** 2026-07-28  
 **테스트 환경:** Aspose.BarCode Java 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 

@@ -116,6 +116,6 @@ Mit Aspose.BarCode für Java wird das **Lesen von PDF417**‑Barcodes, die türk
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-23  
+**Getestet mit:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

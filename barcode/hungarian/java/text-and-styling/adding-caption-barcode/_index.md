@@ -133,6 +133,6 @@ Az Aspose.BarCode közösségi fórum kiváló hely a támogatásra és a megbes
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.BarCode for Java 24.11  
+**Szerző:** Aspose  

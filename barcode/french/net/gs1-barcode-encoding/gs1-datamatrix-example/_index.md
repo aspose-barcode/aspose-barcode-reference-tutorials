@@ -122,6 +122,6 @@ Pour plus d’informations et une documentation détaillée, veuillez consulter 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-02-22  
+**Testé avec :** Aspose.BarCode for .NET (latest version)  
+**Auteur :** Aspose

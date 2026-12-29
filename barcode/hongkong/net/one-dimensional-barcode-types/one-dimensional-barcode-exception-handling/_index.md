@@ -126,6 +126,6 @@ Aspose.BarCode for .NET 是一套功能強大的函式庫，讓 .NET 開發人�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-02-22  
+**測試環境：** Aspose.BarCode 24.11 for .NET  
+**作者：** Aspose

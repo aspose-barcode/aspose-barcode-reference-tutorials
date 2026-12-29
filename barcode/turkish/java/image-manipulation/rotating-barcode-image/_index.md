@@ -126,6 +126,6 @@ Artık Aspose.BarCode kullanarak Java'da **barkodu nasıl döndürürsünüz** g
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-04  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
+**Yazar:** Aspose  

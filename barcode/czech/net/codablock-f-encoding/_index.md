@@ -137,9 +137,9 @@ A: Ne. Nastavte `AutoSizeMode = AutoSizeMode.Nearest`, aby Aspose.BarCode automa
 **Q: Existují licenční omezení pro komerční použití?**  
 A: Platná licence Aspose.BarCode je povinná pro produkci. Bezplatná zkušební verze je k dispozici pro hodnocení a testování.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode for .NET 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-04  
+**Testováno s:** Aspose.BarCode for .NET 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

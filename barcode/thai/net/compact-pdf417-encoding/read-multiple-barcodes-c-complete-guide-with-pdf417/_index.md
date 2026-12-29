@@ -258,6 +258,6 @@ A: ไฟล์ไลเซนส์เดียวสามารถใช้�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 23.9 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-04  
+**ทดสอบด้วย:** Aspose.BarCode 23.9 for .NET  
+**ผู้เขียน:** Aspose

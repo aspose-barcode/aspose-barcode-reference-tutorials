@@ -130,6 +130,6 @@ A: Aspose.BarCode for .NET forumunda [buradan](https://forum.aspose.com/c/barcod
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-25  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose  

@@ -122,6 +122,6 @@ Tebrikler! Java'da Çince karakterler içeren PDF417 barkodlarını tanımak iç
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-29  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.12  
+**Yazar:** Aspose  

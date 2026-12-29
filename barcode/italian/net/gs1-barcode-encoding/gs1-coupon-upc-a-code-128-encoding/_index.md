@@ -217,9 +217,9 @@ R: Sì, Aspose.BarCode per .NET supporta un'ampia gamma di tipi di codifica, inc
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-03  
+**Testato con:** Aspose.BarCode for .NET 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

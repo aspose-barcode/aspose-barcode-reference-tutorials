@@ -186,9 +186,9 @@ Yukarıdaki adımları izleyerek **GS1 Kupon Ek Alanı** için **barkod özel al
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-28  
+**Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

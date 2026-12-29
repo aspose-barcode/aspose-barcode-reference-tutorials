@@ -192,9 +192,9 @@ Postupným dodržením těchto kroků nyní víte **jak opravit rozmazaný čár
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-11-18  
+**Testováno s:** Aspose.BarCode for Java 24.10  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

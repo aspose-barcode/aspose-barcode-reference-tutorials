@@ -173,9 +173,9 @@ R: O fórum da comunidade Aspose.BarCode é um local ativo para fazer perguntas 
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-11-18  
+**Testado com:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ````java
 // Try to recognize all possible barcodes in the image

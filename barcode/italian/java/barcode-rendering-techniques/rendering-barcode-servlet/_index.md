@@ -223,9 +223,9 @@ In questa guida abbiamo esplorato come **creare un servlet barcode tomcat** e **
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-25  
+**Testato con:** Aspose.BarCode for Java 24.11 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

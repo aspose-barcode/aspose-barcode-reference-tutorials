@@ -159,9 +159,9 @@ A: Có giấy phép đánh giá miễn phí cho việc thử nghiệm; giấy ph
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-19  
+**Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

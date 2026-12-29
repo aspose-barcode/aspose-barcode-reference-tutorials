@@ -139,9 +139,9 @@ A: È obbligatoria una licenza valida di Aspose.BarCode per la produzione. È di
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode for .NET 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-04  
+**Testato con:** Aspose.BarCode for .NET 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

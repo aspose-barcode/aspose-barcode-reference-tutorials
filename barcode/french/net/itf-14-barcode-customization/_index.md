@@ -88,6 +88,6 @@ R : Toutes les fonctionnalités sont disponibles dans Aspose.BarCode for .NET 
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.BarCode for .NET 24.11  
+**Auteur :** Aspose  

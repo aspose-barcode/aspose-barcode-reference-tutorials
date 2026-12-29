@@ -133,6 +133,6 @@ Artık **java barcode library** kullanarak Java’da bir **Data Matrix barkod** 
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-04  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.11  
+**Yazar:** Aspose  

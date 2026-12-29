@@ -182,9 +182,9 @@ A: आधिकारिक डॉक्यूमेंटेशन अतिर
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

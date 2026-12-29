@@ -134,6 +134,6 @@ generator.save(dataDir + "codetextAbove.png");
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-04  
+**تم الاختبار مع:** Aspose.BarCode for Java 24.11  
+**المؤلف:** Aspose  

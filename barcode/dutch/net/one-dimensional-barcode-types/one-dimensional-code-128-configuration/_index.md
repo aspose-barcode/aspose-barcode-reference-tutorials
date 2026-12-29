@@ -131,6 +131,6 @@ A: U kunt hulp zoeken en uw ervaringen delen op het Aspose.BarCode for .NET‑fo
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose  

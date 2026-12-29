@@ -116,6 +116,6 @@ Teď jste se naučili, jak **nastavit barvu textu čárového kódu** v Javě po
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-04  
+**Testováno s:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose  

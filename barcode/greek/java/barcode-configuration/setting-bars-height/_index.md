@@ -170,9 +170,9 @@ generator.save(dataDir + "barsHeight.jpg");
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-12  
+**Δοκιμή με:** Aspose.BarCode for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

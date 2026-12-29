@@ -172,9 +172,9 @@ Aspose.BarCode анализирует визуальный шаблон штри
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.12 (последняя на момент написания)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-11-18  
+**Тестировано с:** Aspose.BarCode for Java 24.12 (последняя на момент написания)  
+**Автор:** Aspose  
 
 ````java
 // Try to recognize all possible barcodes in the image

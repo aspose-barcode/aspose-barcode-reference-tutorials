@@ -73,6 +73,6 @@ A: Load the PDF with the appropriate password using `BarCodeReader`’s overload
 **Q: Ist die Bibliothek mit Android kompatibel?**  
 A: Yes, Aspose.BarCode for Java works on Android Studio projects with a minimum API level of 21.
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-23  
+**Getestet mit:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose  

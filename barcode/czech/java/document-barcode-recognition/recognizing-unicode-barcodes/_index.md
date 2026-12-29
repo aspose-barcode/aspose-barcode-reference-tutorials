@@ -156,6 +156,6 @@ Gratuluji! Nyní jste zvládli **číst obrázek čárového kódu** v Javě pom
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-21  
+**Testováno s:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

@@ -159,6 +159,6 @@ En suivant les étapes ci‑dessus, vous disposez désormais d'une base solide p
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-12  
+**Testé avec :** Aspose.BarCode 24.11 for Java  
+**Auteur :** Aspose  

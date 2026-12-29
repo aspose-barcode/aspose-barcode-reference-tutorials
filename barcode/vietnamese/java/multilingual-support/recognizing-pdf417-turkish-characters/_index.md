@@ -114,6 +114,6 @@ Với Aspose.BarCode cho Java, **cách đọc PDF417** các mã vạch chứa k�
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-23  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose  

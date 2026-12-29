@@ -179,8 +179,8 @@ A: Ja—rendera streckkoden till ett `Graphics2D`‑objekt hämtat från ett PDF
 A: Biblioteket fungerar med Java 8 till Java 17.
 
 **Senast uppdaterad:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java (latest release)  
-**Author:** Aspose
+**Testad med:** Aspose.BarCode for Java (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

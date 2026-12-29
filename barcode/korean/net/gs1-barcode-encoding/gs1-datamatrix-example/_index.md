@@ -122,8 +122,8 @@ A: X-dimension을 제외하고, 조용하고(`gen.Parameters.Barcode.Margin`)을
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-22  
+**테스트 환경:** Aspose.BarCode for .NET (latest version)  
+**작성자:** Aspose  
 
 ---

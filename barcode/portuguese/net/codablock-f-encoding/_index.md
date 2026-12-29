@@ -137,9 +137,9 @@ R: Não. Defina `AutoSizeMode = AutoSizeMode.Nearest` para que o Aspose.BarCode 
 **P: Existem restrições de licenciamento para uso comercial?**  
 R: Uma licença válida do Aspose.BarCode é obrigatória para produção. Um teste gratuito está disponível para avaliação e testes.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode for .NET 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-07-04  
+**Testado com:** Aspose.BarCode for .NET 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

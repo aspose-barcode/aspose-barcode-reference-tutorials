@@ -178,9 +178,9 @@ A: ได้ คุณสามารถดาวน์โหลดเวอร�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-11-04  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -245,9 +245,9 @@ A: Ative opções de correção de erros, como `reader.RecognitionOptions.Correc
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-10-14  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

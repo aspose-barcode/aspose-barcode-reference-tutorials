@@ -140,9 +140,9 @@ A: 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-license
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.BarCode for Java latest version  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-04  
+**테스트 환경:** Aspose.BarCode for Java latest version  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

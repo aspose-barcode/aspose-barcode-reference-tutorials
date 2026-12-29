@@ -122,9 +122,9 @@ A: Až **1 200** číselných nebo **800** alfanumerických znaků, v závislo
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-14  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriály konfigurace čárových kódů DotCode
 ### [Přizpůsobit poměr stran DotCode](./dotcode-aspect-ratio-customization/)

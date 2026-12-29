@@ -174,7 +174,7 @@ A: Download de proefversie van [hier](https://releases.aspose.com/). Communityâ€
 
 ---
 
-**Last Updated:** 2026-05-19  
+**Laatst bijgewerkt:** 2026-05-19  
 **Getest met:** Aspose.BarCode 24.11 for .NET  
 **Auteur:** Aspose
 

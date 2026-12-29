@@ -152,9 +152,9 @@ A: Trong các trường hợp sử dụng điển hình, tạo một mã Code128
 
 ---
 
-**Last updated:** 2026-09-13  
-**Tested with:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-13  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

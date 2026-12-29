@@ -260,6 +260,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 23.9 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-04  
+**Тестировано с:** Aspose.BarCode 23.9 for .NET  
+**Автор:** Aspose

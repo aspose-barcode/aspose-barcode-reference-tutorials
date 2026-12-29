@@ -179,9 +179,9 @@ A: Destek ve topluluk tartışmaları için [Aspose.BarCode topluluk forumu](htt
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-12  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

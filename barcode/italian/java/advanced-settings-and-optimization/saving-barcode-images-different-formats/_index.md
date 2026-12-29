@@ -188,9 +188,9 @@ Ora hai una guida completa su **come generare codici a barre** che copre la crea
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-12-24  
+**Testato con:** Aspose.BarCode for Java 24.11  
+**Autore:** Aspose  
 
 ```java
 import java.io.IOException;

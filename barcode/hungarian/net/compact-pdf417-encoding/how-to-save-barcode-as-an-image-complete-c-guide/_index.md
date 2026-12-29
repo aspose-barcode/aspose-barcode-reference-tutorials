@@ -218,9 +218,9 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-09  
+**Tesztelve:** Aspose.BarCode 24.10 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

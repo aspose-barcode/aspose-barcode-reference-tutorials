@@ -241,9 +241,9 @@ A: Ο αναγνώστης μπορεί να διαχειριστεί εικόν
 **Q: What if my barcode is partially damaged?**  
 A: Ενεργοποιήστε επιλογές διόρθωσης σφαλμάτων όπως `reader.RecognitionOptions.CorrectErrors = true` για να βελτιώσετε την ανθεκτικότητα σε ζημίες ή θόρυβο.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-14  
+**Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 

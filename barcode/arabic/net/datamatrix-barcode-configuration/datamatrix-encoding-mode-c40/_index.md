@@ -165,9 +165,9 @@ gen.Save($"{path}DataMatrixEncodeModeC40.png", BarCodeImageFormat.Png);
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-09  
+**تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

@@ -186,9 +186,9 @@ R : La documentation officielle fournit des exemples supplémentaires et des s
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-04  
+**Testé avec :** Aspose.BarCode 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -229,9 +229,9 @@ A: Aspose.BarCode は暗号化と透かし機能を提供します。ジェネ�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-09-03  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);

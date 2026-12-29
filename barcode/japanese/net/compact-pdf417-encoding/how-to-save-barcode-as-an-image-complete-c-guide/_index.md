@@ -215,9 +215,9 @@ A: X‑dimension と列設定を確認し、十分なコントラストを確保
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-10-09  
+**テスト環境:** Aspose.BarCode 24.10 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

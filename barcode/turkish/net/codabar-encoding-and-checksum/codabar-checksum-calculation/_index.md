@@ -134,9 +134,9 @@ A: Tek bir `BarcodeGenerator` örneği oluşturun, her yinelemede `CodeText` öz
 
 Herhangi bir zorlukla karşılaşırsanız, Aspose.BarCode topluluğu [Aspose.BarCode forumunda](https://forum.aspose.com/c/barcode/13) size yardımcı olmaya hazırdır.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-29  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 using Aspose.BarCode.Generation;

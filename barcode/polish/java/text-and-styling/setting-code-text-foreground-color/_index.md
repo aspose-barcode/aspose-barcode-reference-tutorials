@@ -116,6 +116,6 @@ Teraz wiesz, jak **ustawić kolor tekstu kodu kreskowego** w Javie przy użyciu 
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-04  
+**Testowano z:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose  

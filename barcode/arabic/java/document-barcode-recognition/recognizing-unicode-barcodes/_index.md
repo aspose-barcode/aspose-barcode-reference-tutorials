@@ -153,6 +153,6 @@ private static String getUnicodeFromCodeText(String cs) throws UnsupportedEncodi
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2025-12-21  
+**تم الاختبار مع:** Aspose.BarCode for Java 24.11  
+**المؤلف:** Aspose  

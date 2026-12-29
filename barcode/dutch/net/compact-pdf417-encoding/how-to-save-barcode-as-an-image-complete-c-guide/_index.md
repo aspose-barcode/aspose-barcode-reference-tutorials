@@ -220,7 +220,7 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 **Laatst bijgewerkt:** 2026-10-09  
 **Getest met:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

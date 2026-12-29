@@ -143,6 +143,6 @@ Untuk eksplorasi lebih dalam, lihat panduan referensi lengkap: **[dokumentasi As
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-07  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose  

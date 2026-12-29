@@ -198,9 +198,9 @@ A: Ναι, το API επεξεργάζεται χιλιάδες barcodes ανά 
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-13  
+**Δοκιμή με:** Aspose.BarCode for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

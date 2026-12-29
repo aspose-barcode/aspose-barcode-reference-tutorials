@@ -188,9 +188,9 @@ A: 可以，您可從 [此處](https://purchase.aspose.com/temporary-license/) �
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-05-30  
+**測試環境：** Aspose.BarCode 24.12 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

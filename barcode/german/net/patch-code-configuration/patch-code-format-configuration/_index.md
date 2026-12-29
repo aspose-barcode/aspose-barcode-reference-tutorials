@@ -132,6 +132,6 @@ In diesem Tutorial haben wir gezeigt, wie man Patch-Code-Barcodes mit **aspose b
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-02  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

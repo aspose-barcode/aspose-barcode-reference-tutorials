@@ -273,9 +273,9 @@ A: Aspose.BarCode는 단일 Macro PDF417 스트림에서 최대 10 MB의 원�
 - [바코드 만들기 – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-28  
+**테스트 환경:** Aspose.BarCode 24.10 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

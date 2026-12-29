@@ -130,6 +130,6 @@ Aspose.BarCode एक `Image` प्रॉपर्टी प्रदान क
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-28  
+**परीक्षित संस्करण:** Aspose.BarCode 24.12 for .NET  
+**लेखक:** Aspose  

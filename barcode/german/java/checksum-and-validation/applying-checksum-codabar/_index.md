@@ -152,6 +152,6 @@ A: Ja, Sie können die Funktionen von Aspose.BarCode testen, indem Sie die koste
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-05  
+**Getestet mit:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose  

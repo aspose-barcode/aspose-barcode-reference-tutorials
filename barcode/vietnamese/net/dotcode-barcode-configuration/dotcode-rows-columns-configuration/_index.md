@@ -177,9 +177,9 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc muốn tìm hiểu sâu hơn
 
 ---
 
-**Last updated:** 2026-08-22  
-**Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-22  
+**Kiểm tra với:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ```csharp
 using Aspose.BarCode.Generation;

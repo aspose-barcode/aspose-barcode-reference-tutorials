@@ -134,9 +134,9 @@ A: De overhead is verwaarloosbaar voor typische workloads; checksum‑berekening
 **Q: Welke Java‑IDE's zijn compatibel met Aspose.BarCode?**  
 A: Elke IDE die Java 8 of hoger ondersteunt—IntelliJ IDEA, Eclipse, NetBeans, VS Code en andere—werkt naadloos.  
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-25  
+**Getest met:** Aspose.BarCode for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

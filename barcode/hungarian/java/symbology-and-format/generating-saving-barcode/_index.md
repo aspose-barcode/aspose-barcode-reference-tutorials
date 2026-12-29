@@ -142,6 +142,6 @@ Gratulálunk! Sikeresen megtanulta, hogyan **generáljon vonalkódot java-ban** 
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.BarCode for Java 24.10  
+**Szerző:** Aspose  

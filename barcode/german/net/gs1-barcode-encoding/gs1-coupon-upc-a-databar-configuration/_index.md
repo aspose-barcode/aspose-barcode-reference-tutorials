@@ -181,9 +181,9 @@ Entdecken Sie die vollen M√∂glichkeiten der Bibliothek in der [Aspose.BarCode f√
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-03  
+**Getestet mit:** Aspose.BarCode 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

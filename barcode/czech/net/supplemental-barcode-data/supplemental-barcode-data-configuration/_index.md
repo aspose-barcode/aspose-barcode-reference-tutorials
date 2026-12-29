@@ -141,6 +141,6 @@ Pro podrobnější průzkum si prohlédněte kompletní referenční příručku
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-07  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

@@ -177,9 +177,9 @@ A: 可以，您可從[發行頁面](https://releases.aspose.com/)下載免費試
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-11-04  
+**測試環境：** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**作者：** Aspose  
 
 ## 相關教學
 

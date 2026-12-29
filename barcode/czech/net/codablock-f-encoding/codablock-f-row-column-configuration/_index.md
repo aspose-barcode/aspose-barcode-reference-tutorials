@@ -185,9 +185,9 @@ A: Oficiální dokumentace poskytuje další ukázky a pokročilé scénáře. V
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-04  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

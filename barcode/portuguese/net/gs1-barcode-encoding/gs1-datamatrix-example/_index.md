@@ -124,8 +124,8 @@ Para mais informações e documentação detalhada, consulte a [documentação d
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**Última atualização:** 2026-02-22  
+**Testado com:** Aspose.BarCode for .NET (latest version)  
+**Autor:** Aspose  
 
 ---

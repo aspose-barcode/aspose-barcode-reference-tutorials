@@ -231,9 +231,9 @@ Ek yetenekleri keşfedin — örneğin hata düzeltme seviyesi ayarı, renk öze
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);

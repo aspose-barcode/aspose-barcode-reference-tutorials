@@ -213,9 +213,9 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-09  
+**Testato con:** Aspose.BarCode 24.10 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

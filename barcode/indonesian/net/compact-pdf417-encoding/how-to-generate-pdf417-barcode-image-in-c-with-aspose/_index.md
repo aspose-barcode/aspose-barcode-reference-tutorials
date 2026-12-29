@@ -191,9 +191,9 @@ Tutorial berikut memperluas teknik yang ditunjukkan di sini dan menunjukkan cara
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-04  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -124,6 +124,6 @@ Hãy thoải mái thử nghiệm với các chiều cao khác nhau, kết hợp 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-28  
+**Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
+**Tác giả:** Aspose  

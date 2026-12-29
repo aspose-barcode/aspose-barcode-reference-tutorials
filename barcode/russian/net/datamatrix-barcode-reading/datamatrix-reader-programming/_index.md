@@ -194,9 +194,9 @@ A: Да, она поддерживает .NET Framework 4.0+, .NET Core 2.0+, и
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-17  
+**Тестировано с:** Aspose.BarCode 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

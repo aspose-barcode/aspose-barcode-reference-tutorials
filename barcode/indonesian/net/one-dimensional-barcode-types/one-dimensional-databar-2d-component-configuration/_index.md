@@ -131,6 +131,6 @@ Tingkatkan nilai `XDimension` dan pastikan kontras yang cukup antara barcode dan
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-28  
+**Diuji Dengan:** Aspose.BarCode 24.12 for .NET  
+**Penulis:** Aspose  

@@ -116,6 +116,6 @@ Du har nu lärt dig hur du **ställer in streckkodstextfärg** i Java med Aspose
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-04  
+**Testad med:** Aspose.BarCode 24.12 for Java  
+**Författare:** Aspose  

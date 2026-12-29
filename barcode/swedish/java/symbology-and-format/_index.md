@@ -110,6 +110,6 @@ A: Ja, du kan skicka en `ByteArrayInputStream` som innehåller bilddata till `Ba
 **Q: Stöder Aspose.BarCode extraktion av streckkoder från flersidiga PDF‑filer?**  
 A: Absolut – biblioteket kan iterera genom varje sida i en PDF och extrahera streckkoder från vilken sida som helst.
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-29  
+**Testad med:** Aspose.BarCode for Java 24.12  
+**Författare:** Aspose  

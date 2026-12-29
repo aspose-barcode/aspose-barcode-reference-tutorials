@@ -198,9 +198,9 @@ A: แน่นอน. ใช้ `bb.save(fileName, BarCodeImageFormat.Jpeg)` �
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-28  
+**ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

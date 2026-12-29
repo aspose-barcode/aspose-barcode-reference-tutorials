@@ -198,9 +198,9 @@ A: Aspose.BarCode plně podporuje Unicode. Ukázka `"Åspóse.Barcóde©"` tuto 
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-14  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

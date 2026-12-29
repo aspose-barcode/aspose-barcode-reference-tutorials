@@ -132,6 +132,6 @@ A fenti lépések követésével most már tudja, hogyan **hozzon létre vonalk�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-22  
+**Tesztelve:** Aspose.BarCode 24.12 for .NET  
+**Szerző:** Aspose  

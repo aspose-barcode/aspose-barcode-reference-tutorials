@@ -197,9 +197,9 @@ A: 예, API는 스트리밍 아키텍처를 사용해 전체 이미지를 메모
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-13  
+**테스트 환경:** Aspose.BarCode for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

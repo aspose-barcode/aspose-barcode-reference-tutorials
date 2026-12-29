@@ -183,9 +183,9 @@ A9: Aspose.BarCode sepenuhnya mendukung Unicode. Contoh `"Åspóse.Barcóde©"` 
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.BarCode 24.11 untuk .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-14  
+**Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -111,6 +111,6 @@ Si vous rencontrez des difficultés ou avez des questions supplémentaires, n’
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-22  
+**Testé avec :** Aspose.BarCode 24.11 for .NET  
+**Auteur :** Aspose  

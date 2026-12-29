@@ -132,6 +132,6 @@ Ebben az útmutatóban megvizsgáltuk, hogyan generáljunk Patch Code vonalkódo
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-02  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose  

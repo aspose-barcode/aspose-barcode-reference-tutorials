@@ -211,9 +211,9 @@ A: नवीनतम Aspose.BarCode रिलीज़ .NET 8 के साथ 
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-28  
+**परीक्षित संस्करण:** Aspose.BarCode 24.12 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -277,9 +277,9 @@ A: MicroPdf417 は最大 **1 KB** のデータをエンコードできます�
 **Q: バーコード内にロゴを埋め込むことは可能ですか？**  
 A: はい。`BarcodeGenerator.Image` プロパティにロゴ画像をロードし、`Save` 前に設定すれば埋め込むことができます。
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-10-09  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose
 
 ## Related Tutorials
 

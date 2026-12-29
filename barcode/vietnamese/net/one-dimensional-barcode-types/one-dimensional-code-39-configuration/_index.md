@@ -114,6 +114,6 @@ Bằng cách làm theo các bước đơn giản này, bạn có thể **tạo h
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 cho .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-25  
+**Kiểm tra với:** Aspose.BarCode 24.11 cho .NET  
+**Tác giả:** Aspose  

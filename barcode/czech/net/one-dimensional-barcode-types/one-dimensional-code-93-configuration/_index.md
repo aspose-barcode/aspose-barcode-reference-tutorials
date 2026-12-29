@@ -122,6 +122,6 @@ A: Komunitní fórum pro podporu a diskuze najdete na [Aspose.BarCode for .NET S
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-25  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

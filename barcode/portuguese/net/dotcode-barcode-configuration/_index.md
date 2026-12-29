@@ -123,9 +123,9 @@ A: Up to **1 200** numeric or **800** alphanumeric characters, depending on th
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-06-14  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais de Configuração de Código de Barras DotCode
 ### [Personalizar Proporção do DotCode](./dotcode-aspect-ratio-customization/)

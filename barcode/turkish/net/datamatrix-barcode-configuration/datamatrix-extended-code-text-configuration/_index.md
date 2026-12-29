@@ -194,9 +194,9 @@ A5: Resmi Aspose.BarCode forumu, yardım almak için en iyi yerdir: **[Aspose.Ba
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-23  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -165,9 +165,9 @@ Als je vragen hebt of verdere hulp nodig hebt, aarzel dan niet om contact op te 
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-24  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

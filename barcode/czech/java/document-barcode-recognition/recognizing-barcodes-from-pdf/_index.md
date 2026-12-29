@@ -150,6 +150,6 @@ Gratulujeme! Naučili jste se **číst čárový kód z PDF v Javě** pomocí As
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-08  
+**Testováno s:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
+**Autor:** Aspose  

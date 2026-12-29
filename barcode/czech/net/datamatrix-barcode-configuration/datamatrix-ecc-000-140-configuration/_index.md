@@ -154,9 +154,9 @@ A: Určitě. Použijte `generator.Parameters.Barcode.Color` a `generator.Paramet
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

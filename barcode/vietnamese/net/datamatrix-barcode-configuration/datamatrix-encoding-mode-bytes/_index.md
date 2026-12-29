@@ -190,9 +190,9 @@ A: Có, bạn có thể nhận giấy phép tạm thời cho Aspose.BarCode cho 
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-30  
+**Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

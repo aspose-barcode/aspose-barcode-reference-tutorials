@@ -175,9 +175,9 @@ Dziękujemy za lekturę i mamy nadzieję, że ten samouczek okaże się pomocny!
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-28  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

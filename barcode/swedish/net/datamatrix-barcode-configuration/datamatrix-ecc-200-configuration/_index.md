@@ -180,9 +180,9 @@ Om du stöter på några problem är communityn redo att hjälpa till på [Aspos
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-02  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

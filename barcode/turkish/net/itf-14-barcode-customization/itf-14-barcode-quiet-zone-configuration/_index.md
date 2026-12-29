@@ -134,6 +134,6 @@ Yukarıdaki adımları izleyerek, Aspose.BarCode for .NET kullanarak bir ITF‑1
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-22  
+**Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
+**Yazar:** Aspose  

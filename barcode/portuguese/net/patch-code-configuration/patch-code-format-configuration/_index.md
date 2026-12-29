@@ -132,6 +132,6 @@ Neste tutorial, exploramos como gerar códigos de barras Patch Code usando **asp
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-02  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

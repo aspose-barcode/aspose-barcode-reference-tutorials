@@ -113,6 +113,6 @@ A: 네, 개인 및 상업용 모두 사용할 수 있으며, 프로젝트에 적
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.BarCode 24.11 for .NET  
+**작성자:** Aspose

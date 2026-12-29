@@ -132,6 +132,6 @@ I den här handledningen utforskade vi hur man genererar Patch Code‑streckkode
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-02  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose  

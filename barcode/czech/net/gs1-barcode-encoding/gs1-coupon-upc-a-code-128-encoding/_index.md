@@ -216,9 +216,9 @@ A: Nastavte `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` a u
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-03  
+**Testováno s:** Aspose.BarCode for .NET 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -181,9 +181,9 @@ Ora hai padroneggiato **come generare barcode Java** usando Aspose.BarCode, gene
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-28  
+**Testato con:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

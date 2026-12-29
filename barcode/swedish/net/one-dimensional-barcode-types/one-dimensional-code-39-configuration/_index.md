@@ -115,6 +115,6 @@ Genom att följa dessa enkla steg kan du **generera streckkod**‑bilder i .NET 
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-25  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose  

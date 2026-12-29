@@ -269,9 +269,9 @@ A: Aspose.PDF を使用して生成した PNG または SVG 画像を PDF ペー
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-10-14  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -132,6 +132,6 @@ Aspose.BarCode for .NET — это мощная библиотека, позво
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-02  
+**Тестировано с:** Aspose.BarCode 24.11 for .NET  
+**Автор:** Aspose  

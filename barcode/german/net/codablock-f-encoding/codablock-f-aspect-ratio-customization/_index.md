@@ -166,9 +166,9 @@ A: Die offizielle Aspose.BarCode‑Dokumentation bietet umfangreiche Code‑Beis
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-29  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

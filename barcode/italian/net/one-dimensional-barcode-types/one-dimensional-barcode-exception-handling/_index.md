@@ -128,6 +128,6 @@ Se hai domande o necessiti di assistenza, puoi visitare il forum di supporto di 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-02-22  
+**Testato con:** Aspose.BarCode 24.11 for .NET  
+**Autore:** Aspose

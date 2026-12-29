@@ -123,8 +123,8 @@ További információkért és részletes dokumentációért tekintse meg a [Asp
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-22  
+**Tesztelve:** Aspose.BarCode for .NET (latest version)  
+**Szerző:** Aspose  
 
 ---

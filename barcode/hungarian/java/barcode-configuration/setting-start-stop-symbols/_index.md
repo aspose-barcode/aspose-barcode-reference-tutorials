@@ -189,9 +189,9 @@ Most már megtanulta, hogyan **create barcode image java** és hogyan **állíts
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-28  
+**Tesztelve:** Aspose.BarCode for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -158,9 +158,9 @@ gen.Save($"{path}Code16KQuietZoneL20R20.png", BarCodeImageFormat.Png);
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-24  
+**Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

@@ -180,9 +180,9 @@ You now know **how to generate barcode Java** and embed it into PDF documents us
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

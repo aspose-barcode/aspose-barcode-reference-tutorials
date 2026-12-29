@@ -175,9 +175,9 @@ A: Anda dapat membeli lisensi dari situs web Aspose [here](https://purchase.aspo
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-09  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

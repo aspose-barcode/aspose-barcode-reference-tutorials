@@ -214,9 +214,9 @@ A: Atur `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` dan ses
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-03  
+**Diuji Dengan:** Aspose.BarCode for .NET 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

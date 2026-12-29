@@ -169,9 +169,9 @@ A: Pobierz wersję próbną [tutaj](https://releases.aspose.com/). Wsparcie spo�
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-19  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

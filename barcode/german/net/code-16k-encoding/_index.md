@@ -104,9 +104,9 @@ A: Use Aspose.BarCode’s `Validate` method or any third‑party barcode verifie
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-24  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

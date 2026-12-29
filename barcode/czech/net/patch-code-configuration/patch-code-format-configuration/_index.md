@@ -132,6 +132,6 @@ V tomto tutoriálu jsme prozkoumali, jak generovat čárové kódy Patch Code po
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-02  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

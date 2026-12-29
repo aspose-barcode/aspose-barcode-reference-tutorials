@@ -239,9 +239,9 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-09  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

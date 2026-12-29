@@ -192,9 +192,9 @@ A: Si tiene alguna pregunta o necesita soporte, puede visitar el foro de Aspose.
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-08-17  
+**Probado con:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

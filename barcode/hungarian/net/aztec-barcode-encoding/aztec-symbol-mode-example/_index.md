@@ -165,9 +165,9 @@ Ha kérdése van vagy további segítségre van szüksége, ne habozzon felkeres
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-24  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

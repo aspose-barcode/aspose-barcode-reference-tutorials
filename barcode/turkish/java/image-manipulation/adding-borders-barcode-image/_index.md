@@ -166,6 +166,6 @@ Artık **java barkod görüntüsü oluştur** için özelleştirilebilir bir ken
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-12  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for Java  
+**Yazar:** Aspose  

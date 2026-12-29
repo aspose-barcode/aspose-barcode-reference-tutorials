@@ -84,6 +84,6 @@ Le tutoriel vous accompagne à chaque étape, décomposant les processus de coda
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-23  
+**Testé avec :** Aspose.BarCode for Java 24.12  
+**Auteur :** Aspose  

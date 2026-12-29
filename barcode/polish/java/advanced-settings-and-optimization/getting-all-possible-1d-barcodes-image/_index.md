@@ -160,9 +160,9 @@ Nauczyłeś się teraz **jak dekodować kody kreskowe** w Javie przy użyciu Asp
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-30  
+**Testowano z:** Aspose.BarCode 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

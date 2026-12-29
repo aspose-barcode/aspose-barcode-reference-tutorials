@@ -75,6 +75,6 @@ weight: 27
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-04-12  
+**測試環境：** Aspose.BarCode for Java 24.11  
+**作者：** Aspose  

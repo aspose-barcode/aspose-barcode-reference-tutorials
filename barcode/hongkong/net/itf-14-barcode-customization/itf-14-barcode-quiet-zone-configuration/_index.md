@@ -131,6 +131,6 @@ Aspose.BarCode for .NET 提供免費試用版，但商業使用需購買授權�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-02-22  
+**測試環境：** Aspose.BarCode 24.12 for .NET  
+**作者：** Aspose  

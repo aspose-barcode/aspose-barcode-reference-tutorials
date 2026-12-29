@@ -133,6 +133,6 @@ Je hebt nu geleerd hoe je een **Data Matrix barcode** kunt **maken** in Java met
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-04  
+**Getest met:** Aspose.BarCode for Java 24.11  
+**Auteur:** Aspose  

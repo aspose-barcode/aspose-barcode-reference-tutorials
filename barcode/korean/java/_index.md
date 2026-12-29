@@ -187,9 +187,9 @@ Unlock the potential of Java barcode generation with Aspose.BarCode. Configure c
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode for Java latest release  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-07  
+**테스트 환경:** Aspose.BarCode for Java latest release  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

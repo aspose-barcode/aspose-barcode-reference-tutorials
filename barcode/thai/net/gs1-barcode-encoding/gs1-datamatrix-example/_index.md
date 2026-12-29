@@ -122,8 +122,8 @@ A: เพิ่ม X‑dimension, เพิ่ม quiet zones (`gen.Parameters.B
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.BarCode for .NET (latest version)  
+**ผู้เขียน:** Aspose  
 
 ---

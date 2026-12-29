@@ -196,9 +196,9 @@ Durch das Befolgen dieser sieben einfachen Schritte können Sie die exakte Breit
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-13  
+**Getestet mit:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

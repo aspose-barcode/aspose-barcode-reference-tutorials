@@ -150,6 +150,6 @@ Tebrikler! Aspose.BarCode kullanarak **Java'da PDF'den barkod okuma**, **Java'da
 
 ---
 
-**Last Updated:** 2026-04-08  
+**Son Güncelleme:** 2026-04-08  
 **Test Edilen:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **Yazar:** Aspose  

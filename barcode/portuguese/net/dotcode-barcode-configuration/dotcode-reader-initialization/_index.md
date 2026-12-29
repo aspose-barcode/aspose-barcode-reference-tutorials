@@ -177,9 +177,9 @@ R5: Sim, você pode baixar uma versão de avaliação gratuita na [página de av
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-08-28  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

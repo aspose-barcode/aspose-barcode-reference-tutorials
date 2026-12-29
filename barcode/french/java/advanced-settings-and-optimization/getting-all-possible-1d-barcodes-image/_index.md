@@ -163,9 +163,9 @@ Vous avez maintenant appris **comment décoder les codes‑barres** en Java avec
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-30  
+**Testé avec :** Aspose.BarCode 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

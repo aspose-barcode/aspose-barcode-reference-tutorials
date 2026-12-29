@@ -188,9 +188,9 @@ Nyní jste se naučili, jak **vytvořit obrázek čárového kódu java** a pře
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-28  
+**Testováno s:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

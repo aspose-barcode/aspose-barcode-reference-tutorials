@@ -167,9 +167,9 @@ Genom att utnyttja **Aspose.Barcode Java** kan du enkelt hämta **streckkodsläs
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.Barcode Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-12-13  
+**Testad med:** Aspose.Barcode Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

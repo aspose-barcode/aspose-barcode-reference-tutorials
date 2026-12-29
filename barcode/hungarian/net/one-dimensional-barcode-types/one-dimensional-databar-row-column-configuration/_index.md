@@ -149,6 +149,6 @@ Fedezze fel a részletes dokumentációt [here](https://reference.aspose.com/bar
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-28  
+**Tesztelve:** Aspose.BarCode 24.12 for .NET  
+**Szerző:** Aspose  

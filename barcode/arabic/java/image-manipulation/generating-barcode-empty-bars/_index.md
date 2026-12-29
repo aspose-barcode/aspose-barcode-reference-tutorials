@@ -137,6 +137,6 @@ A: Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the sa
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-12  
+**تم الاختبار مع:** Aspose.BarCode for Java 24.11  
+**المؤلف:** Aspose  

@@ -200,9 +200,9 @@ Anda kini memiliki contoh lengkap yang siap produksi tentang cara **create barco
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-28  
+**Diuji Dengan:** Aspose.BarCode for Java 24.11  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -132,6 +132,6 @@ Bu öğreticide, **aspose barcode .net** kullanarak Patch Code barkodlarını na
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-02  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose  

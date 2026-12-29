@@ -165,9 +165,9 @@ Podle tohoto **průvodce krok‑za‑krokem** nyní přesně víte **jak generov
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-09  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

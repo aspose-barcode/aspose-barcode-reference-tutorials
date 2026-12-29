@@ -168,9 +168,9 @@ Korzystając z tego **przewodnika krok po kroku**, teraz dokładnie wiesz **jak 
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-09  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

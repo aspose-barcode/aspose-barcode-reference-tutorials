@@ -168,9 +168,9 @@ Aspose.BarCode for .NET dokümantasyon sayfasında kapsamlı dokümantasyon ve �
 ### S5: Aspose.BarCode for .NET'in Ücretsiz Deneme Sürümü Var Mı?
 Evet, satın almadan önce Aspose.BarCode for .NET'in yeteneklerini test etmek için [Aspose.BarCode ücretsiz deneme sayfasından](https://releases.aspose.com/) ücretsiz bir deneme sürümü indirebilirsiniz.
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-28  
+**Test Edilen Versiyon:** Aspose.BarCode 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

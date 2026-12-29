@@ -187,7 +187,7 @@ Artık **create barcode image java** oluşturmayı ve Aspose Barcode Java kullan
 
 ---
 
-**Last Updated:** 2026-08-28  
+**Son Güncelleme:** 2026-08-28  
 **Test Edilen:** Aspose.BarCode for Java 24.12  
 **Yazar:** Aspose
 

@@ -117,6 +117,6 @@ Most már megtanulta, hogyan **állíthatja be a vonalkód szöveg színét** Ja
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.BarCode 24.12 for Java  
+**Szerző:** Aspose  

@@ -122,9 +122,9 @@ A: Up to **1 200** numeric or **800** alphanumeric characters, depending on th
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-14  
+**Тестировано с:** Aspose.BarCode 24.11 for .NET  
+**Автор:** Aspose  
 
 ## Учебные материалы по конфигурации штрихкода DotCode
 ### [Настройка соотношения сторон DotCode](./dotcode-aspect-ratio-customization/)

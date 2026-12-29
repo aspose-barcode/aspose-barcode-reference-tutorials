@@ -138,6 +138,6 @@ A: Sim – instancie um novo `BarcodeGenerator` dentro do seu loop ou reutilize 
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-04-12  
+**Testado com:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

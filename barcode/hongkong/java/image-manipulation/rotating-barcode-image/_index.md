@@ -125,6 +125,6 @@ A：不會。Aspose.BarCode 在旋轉過程中保留條碼資料完整性，標�
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-05-04  
+**測試環境：** Aspose.BarCode for Java 24.11  
+**作者：** Aspose  

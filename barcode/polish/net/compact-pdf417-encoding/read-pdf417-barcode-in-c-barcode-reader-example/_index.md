@@ -241,9 +241,9 @@ A: Czytnik potrafi obsługiwać obrazy zaszyfrowane standardowymi schematami has
 **Q: Co zrobić, jeśli mój kod jest częściowo uszkodzony?**  
 A: Włącz opcje korekcji błędów, takie jak `reader.RecognitionOptions.CorrectErrors = true`, aby zwiększyć odporność na uszkodzenia lub szumy.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-14  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

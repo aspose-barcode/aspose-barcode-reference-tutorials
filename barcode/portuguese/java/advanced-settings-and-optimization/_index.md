@@ -228,9 +228,9 @@ A: Sim. Ajuste `setXDimension` e `setBarHeight` independentemente para obter pro
 **Q: O Aspose.BarCode suporta saída PNG transparente?**  
 A: Absolutamente. Use `BarCodeImageFormat.Png` e defina a cor de fundo como transparente via `setBackgroundColor(Color.getTransparent())`.
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-12-24  
+**Testado com:** Aspose.BarCode for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

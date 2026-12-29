@@ -188,9 +188,9 @@ A: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13) पर जा�
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-12-24  
+**परीक्षित संस्करण:** Aspose.BarCode for Java 24.11  
+**लेखक:** Aspose  
 
 ```java
 import java.io.IOException;

@@ -199,9 +199,9 @@ In deze **barcode generator tutorial Java** heb je geleerd hoe je **kleine barco
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-12-19  
+**Getest met:** Aspose.BarCode 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

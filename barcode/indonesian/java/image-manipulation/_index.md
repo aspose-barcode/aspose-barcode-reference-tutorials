@@ -83,6 +83,6 @@ A: Meskipun Aspose.BarCode dapat menghasilkan gambar statis yang diputar, Anda m
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-12  
+**Diuji Dengan:** Aspose.BarCode for Java 24.11  
+**Penulis:** Aspose  

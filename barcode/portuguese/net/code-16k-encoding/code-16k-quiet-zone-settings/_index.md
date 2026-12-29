@@ -157,9 +157,9 @@ Se você encontrar algum desafio, a comunidade Aspose.BarCode está pronta para 
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-24  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

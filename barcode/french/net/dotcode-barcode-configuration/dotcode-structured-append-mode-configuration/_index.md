@@ -231,9 +231,9 @@ Explorez des capacités supplémentaires — comme le réglage du niveau de 
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-09-03  
+**Testé avec :** Aspose.BarCode 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);

@@ -335,9 +335,9 @@ A: Igen – a `ReadBarCodes()` meghívása után szűrd a gyűjteményt a `resul
 
 ---
 
-**Last updated:** 2026-09-28  
-**Tested with:** Aspose.BarCode 23.12 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-28  
+**Tesztelve:** Aspose.BarCode 23.12 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

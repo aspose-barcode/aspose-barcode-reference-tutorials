@@ -165,9 +165,9 @@ Se você tiver dúvidas ou precisar de mais assistência, não hesite em contata
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-24  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

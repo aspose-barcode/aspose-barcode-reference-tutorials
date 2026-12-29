@@ -122,8 +122,8 @@ A: X‑डायमेंशन बढ़ाएँ, क्वाइट ज़ो
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-22  
+**परीक्षित संस्करण:** Aspose.BarCode for .NET (latest version)  
+**लेखक:** Aspose  
 
 ---

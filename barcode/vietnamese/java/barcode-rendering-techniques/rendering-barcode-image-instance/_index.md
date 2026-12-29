@@ -145,9 +145,9 @@ A: Có, bạn có thể lấy giấy phép tạm thời tại [temporary license
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-03  
+**Kiểm tra với:** Aspose.BarCode for Java 24.12 (latest)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

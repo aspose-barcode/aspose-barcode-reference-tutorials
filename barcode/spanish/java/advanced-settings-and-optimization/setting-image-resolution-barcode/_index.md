@@ -194,9 +194,9 @@ Al seguir estos pasos ahora sabes **cómo corregir códigos de barras borrosos**
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**Última actualización:** 2026-11-18  
+**Probado con:** Aspose.BarCode for Java 24.10  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

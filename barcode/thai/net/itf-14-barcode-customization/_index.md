@@ -87,6 +87,6 @@ A: คุณลักษณะทั้งหมดพร้อมใช้ง�
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-20  
+**ทดสอบด้วย:** Aspose.BarCode for .NET 24.11  
+**ผู้เขียน:** Aspose  

@@ -131,6 +131,6 @@ A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.BarCode 포럼](https
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-04  
+**테스트 환경:** Aspose.BarCode for Java 24.11  
+**작성자:** Aspose  

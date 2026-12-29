@@ -155,9 +155,9 @@ A: Absolutely. Use `generator.Parameters.Barcode.Color` and `generator.Parameter
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-08-17  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose
 
 ## Related Tutorials
 

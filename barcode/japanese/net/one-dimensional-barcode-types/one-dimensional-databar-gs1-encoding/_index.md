@@ -120,6 +120,6 @@ GS1 エンコードは、バーコード内のデータ（例: 製品識別子�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-07  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose  

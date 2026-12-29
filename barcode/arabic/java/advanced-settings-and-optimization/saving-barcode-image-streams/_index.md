@@ -158,9 +158,9 @@ generator.save(outStream, BarCodeImageFormat.JPEG);
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-25  
+**تم الاختبار مع:** Aspose.BarCode 24.12 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

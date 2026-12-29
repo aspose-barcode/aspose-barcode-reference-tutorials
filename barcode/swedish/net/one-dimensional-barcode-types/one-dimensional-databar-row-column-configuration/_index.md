@@ -148,6 +148,6 @@ Utforska den omfattande dokumentationen [here](https://reference.aspose.com/barc
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-28  
+**Testad med:** Aspose.BarCode 24.12 for .NET  
+**Författare:** Aspose  

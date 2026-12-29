@@ -204,9 +204,9 @@ A: Besuchen Sie das offizielle [Aspose.BarCode‑Forum](https://forum.aspose.com
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-07  
+**Getestet mit:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

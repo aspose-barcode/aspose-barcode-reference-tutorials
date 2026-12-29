@@ -210,9 +210,9 @@ A: 최신 Aspose.BarCode 릴리스는 .NET 8과 호환됩니다; 적절한 NuGet
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-28  
+**테스트 환경:** Aspose.BarCode 24.12 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

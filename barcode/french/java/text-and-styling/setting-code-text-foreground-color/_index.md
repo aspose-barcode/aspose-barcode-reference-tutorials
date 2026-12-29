@@ -119,6 +119,6 @@ Vous avez maintenant appris comment **définir la couleur du texte du code‑bar
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-04  
+**Testé avec :** Aspose.BarCode 24.12 for Java  
+**Auteur :** Aspose  

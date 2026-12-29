@@ -82,6 +82,6 @@ A: Mặc dù Aspose.BarCode có thể tạo hình ảnh tĩnh đã quay, bạn s
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose  

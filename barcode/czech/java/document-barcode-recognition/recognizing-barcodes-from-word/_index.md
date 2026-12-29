@@ -145,6 +145,6 @@ A: Refer to the comprehensive documentation [here](https://reference.aspose.com/
 
 ---  
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-12  
+**Testováno s:** Aspose.BarCode 24.11 for Java  
+**Autor:** Aspose  

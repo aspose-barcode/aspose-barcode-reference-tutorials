@@ -209,9 +209,9 @@ Für detailliertere Anleitungen konsultieren Sie erneut die offizielle Aspose.Ba
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-22  
+**Getestet mit:** Aspose.BarCode 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);

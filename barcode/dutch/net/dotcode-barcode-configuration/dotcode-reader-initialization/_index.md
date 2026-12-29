@@ -177,9 +177,9 @@ A5: Ja, je kunt een gratis proefversie downloaden op de [Aspose.BarCode free tri
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

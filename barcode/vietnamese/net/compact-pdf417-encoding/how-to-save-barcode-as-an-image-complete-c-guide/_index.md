@@ -216,9 +216,9 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 ---  
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-09  
+**Kiểm tra với:** Aspose.BarCode 24.10 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -189,9 +189,9 @@ Vous avez maintenant appris comment **créer des images de code‑barres java** 
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.BarCode for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

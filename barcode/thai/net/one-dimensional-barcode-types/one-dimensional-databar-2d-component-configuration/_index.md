@@ -130,6 +130,6 @@ Aspose.BarCode มีคุณสมบัติ `Image` ที่คุณส�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-28  
+**ทดสอบด้วย:** Aspose.BarCode 24.12 for .NET  
+**ผู้เขียน:** Aspose  

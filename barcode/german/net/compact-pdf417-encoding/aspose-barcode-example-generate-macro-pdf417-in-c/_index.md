@@ -239,9 +239,9 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 ---  
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-09  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

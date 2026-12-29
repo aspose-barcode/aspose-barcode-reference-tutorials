@@ -218,9 +218,9 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-09  
+**Testowano z:** Aspose.BarCode 24.10 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

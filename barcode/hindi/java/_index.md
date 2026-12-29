@@ -187,9 +187,9 @@ Aspose.BarCode के साथ Java बारकोड जेनरेशन �
 **Q:** *क्या मैं QR कोड के नीचे दिखाए जाने वाले कैप्शन टेक्स्ट को कस्टमाइज़ कर सकता हूँ?*  
 **A:** हाँ, **barcode text styling** विकल्प आपको कैप्शन जोड़ने, फ़ॉन्ट, साइज और अलाइनमेंट चुनने की अनुमति देते हैं।
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode for Java latest release  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-07  
+**परीक्षित संस्करण:** Aspose.BarCode for Java latest release  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

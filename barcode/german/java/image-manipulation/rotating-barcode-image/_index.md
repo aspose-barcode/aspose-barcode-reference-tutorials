@@ -126,6 +126,6 @@ Sie haben jetzt **wie man Barcodes dreht** Bilder in Java mit Aspose.BarCode gel
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-04  
+**Getestet mit:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  

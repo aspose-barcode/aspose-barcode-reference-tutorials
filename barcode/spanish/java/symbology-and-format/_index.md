@@ -112,6 +112,6 @@ A: Absolutamente, la biblioteca puede iterar a través de cada página de un PDF
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-04-29  
+**Probado con:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose  

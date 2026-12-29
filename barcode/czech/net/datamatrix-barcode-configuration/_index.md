@@ -187,9 +187,9 @@ A: Znovu použijte jedinou instanci `BarCodeGenerator`, povolte vícevláknové 
 **Q: Podporuje Aspose.BarCode .NET Core a .NET 5/6?**  
 A: Rozhodně – knihovna je plně kompatibilní s .NET Framework, .NET Core i nejnovějšími .NET verzemi a nabízí stejnou sadu funkcí napříč všemi platformami.
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-09  
+**Testováno s:** Aspose.BarCode 24.12 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

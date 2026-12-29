@@ -201,9 +201,9 @@ Gratulacje! Masz teraz solidny **przykład generatora kodów kreskowych w java**
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-28  
+**Testowano z:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

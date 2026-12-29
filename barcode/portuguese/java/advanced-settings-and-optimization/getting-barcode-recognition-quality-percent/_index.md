@@ -172,9 +172,9 @@ Ao aproveitar **Aspose.Barcode Java**, você pode recuperar facilmente a **porce
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.Barcode Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-12-13  
+**Testado com:** Aspose.Barcode Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais relacionados
 

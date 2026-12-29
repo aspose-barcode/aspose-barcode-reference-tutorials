@@ -278,9 +278,9 @@ class Program
 **ถาม: สามารถฝังโลโก้ภายในบาร์โค้ดได้หรือไม่?**  
 ตอบ: ได้ ใช้คุณสมบัติ `BarcodeGenerator.Image` เพื่อโหลดภาพโลโก้และกำหนดให้กับ `BarcodeGenerator.Image` ก่อนบันทึก
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-09  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

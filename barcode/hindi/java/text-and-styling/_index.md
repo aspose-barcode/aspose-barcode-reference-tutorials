@@ -143,9 +143,9 @@ A: `new Font("path/to/font.ttf", FontStyle.PLAIN, 12)` से फ़ॉन्ट
 **Q: Do I need a license to use these features in a development environment?**  
 A: विकास और परीक्षण के लिए फ्री ट्रायल लाइसेंस काम करता है; उत्पादन डिप्लॉयमेंट के लिए पूर्ण लाइसेंस आवश्यक है।
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-09  
+**परीक्षित संस्करण:** Aspose.BarCode for Java 24.12  
+**लेखक:** Aspose  
 
 ## टेक्स्ट और स्टाइलिंग ट्यूटोरियल
 ### [जावा में बारकोड में कैप्शन जोड़ना](./adding-caption-barcode/)

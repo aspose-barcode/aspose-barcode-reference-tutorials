@@ -82,6 +82,6 @@ A: Verifiera att streckkodssymbologin stöds och att bildens upplösning uppfyll
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-08  
+**Testad med:** Aspose.BarCode for Java 24.11  
+**Författare:** Aspose  

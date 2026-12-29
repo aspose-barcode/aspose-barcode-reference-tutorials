@@ -140,6 +140,6 @@ A: 您可以在 **[此处](https://purchase.aspose.com/temporary-license/)** 获
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-04-29  
+**测试环境：** Aspose.BarCode for Java 24.11  
+**作者：** Aspose  

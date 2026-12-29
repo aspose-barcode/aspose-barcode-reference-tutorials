@@ -154,6 +154,6 @@ Seguendo i passaggi sopra, ora hai una solida base per **come colorare i codici 
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-12  
+**Testato con:** Aspose.BarCode 24.11 for Java  
+**Autore:** Aspose  

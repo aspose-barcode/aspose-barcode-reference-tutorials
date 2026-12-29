@@ -175,9 +175,9 @@ A: 물론입니다—QR 코드, Code 128, UPC, DataMatrix 등 30개 이상의 
 **Q: 도움을 받거나 질문을 할 수 있는 곳은 어디인가요?**  
 A: 커뮤니티와 직원 지원을 위해 [Aspose.BarCode support forum](https://forum.aspose.com/c/barcode/13)을 이용하세요.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-19  
+**테스트 환경:** Aspose.BarCode 24.11 for .NET  
+**작성자:** Aspose
 
 ```csharp
 using System;

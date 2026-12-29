@@ -150,6 +150,6 @@ while (extractor.hasNextImage()) {
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-08  
+**تم الاختبار مع:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
+**المؤلف:** Aspose  

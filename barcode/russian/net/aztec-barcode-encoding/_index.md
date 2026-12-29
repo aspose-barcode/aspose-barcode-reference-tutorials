@@ -156,9 +156,9 @@ Explore Aztec Symbol Mode in Aspose.BarCode for .NET and learn how to generate v
 **Q: Нужна ли лицензия для разработки и тестирования?**  
 **A:** Бесплатная оценочная лицензия доступна для тестирования; коммерческая лицензия требуется для продакшн‑развертываний.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-19  
+**Тестировано с:** Aspose.BarCode 24.12 for .NET  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

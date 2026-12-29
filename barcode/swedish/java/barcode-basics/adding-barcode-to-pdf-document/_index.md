@@ -177,9 +177,9 @@ Du vet nu **hur man genererar streckkod Java** och bäddar in den i PDF‑dokume
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-11-04  
+**Testad med:** Aspose.BarCode 24.11 for Java, Aspose.PDF 24.11 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

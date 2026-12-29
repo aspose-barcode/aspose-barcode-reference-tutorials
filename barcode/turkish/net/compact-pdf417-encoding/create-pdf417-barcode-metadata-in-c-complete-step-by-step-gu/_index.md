@@ -277,8 +277,8 @@ The following tutorials cover closely related topics that build on the technique
 ---
 
 **Son Güncelleme:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Test Edilen Versiyon:** Aspose.BarCode 24.10 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

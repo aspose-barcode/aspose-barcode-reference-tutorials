@@ -84,6 +84,6 @@ weight: 24
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-20  
+**تم الاختبار مع:** Aspose.BarCode for .NET 24.11  
+**المؤلف:** Aspose  

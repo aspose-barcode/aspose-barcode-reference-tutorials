@@ -191,9 +191,9 @@ A következő oktatóanyagok kibővítik az itt bemutatott technikákat, és meg
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

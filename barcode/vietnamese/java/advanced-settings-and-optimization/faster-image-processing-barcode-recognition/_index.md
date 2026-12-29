@@ -204,9 +204,9 @@ A: Truy cập diễn đàn chính thức của [Aspose.BarCode](https://forum.as
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-07  
+**Kiểm tra với:** Aspose.BarCode 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

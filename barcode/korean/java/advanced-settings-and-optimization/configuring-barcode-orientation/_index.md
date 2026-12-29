@@ -170,9 +170,9 @@ A: Aspose.BarCode 커뮤니티 포럼은 질문을 하고 해결책을 공유할
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-11-18  
+**테스트 환경:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  
 
 ````java
 // Try to recognize all possible barcodes in the image

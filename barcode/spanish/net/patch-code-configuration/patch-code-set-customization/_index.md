@@ -151,6 +151,6 @@ Sí, puede buscar soporte y unirse a discusiones en el foro de Aspose.BarCode en
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-03-02  
+**Probado con:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

@@ -142,7 +142,7 @@ A: Je kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/te
 
 ---
 
-**Last Updated:** 2026-06-04  
+**Laatst bijgewerkt:** 2026-06-04  
 **Getest met:** Aspose.BarCode voor Java nieuwste versie  
 **Auteur:** Aspose  
 

@@ -155,6 +155,6 @@ Chúc mừng! Bạn đã thành thạo **cách đọc ảnh mã vạch** trong J
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-21  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose  

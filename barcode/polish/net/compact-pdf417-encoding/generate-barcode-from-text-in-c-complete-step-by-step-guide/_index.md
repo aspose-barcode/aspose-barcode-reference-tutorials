@@ -279,9 +279,9 @@ O: MicroPdf417 może zakodować do **1 KB** danych; próba przekroczenia tego 
 **P: Czy można osadzić logo wewnątrz kodu kreskowego?**  
 O: Tak. Użyj właściwości `BarcodeGenerator.Image`, aby wczytać obraz logo i przypisać go do `BarcodeGenerator.Image` przed zapisem.
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-09  
+**Testowano z:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -197,9 +197,9 @@ A9: Aspose.BarCode 完全支援 Unicode。示例中的 `"Åspóse.Barcóde©"` �
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-05-14  
+**測試環境：** Aspose.BarCode 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

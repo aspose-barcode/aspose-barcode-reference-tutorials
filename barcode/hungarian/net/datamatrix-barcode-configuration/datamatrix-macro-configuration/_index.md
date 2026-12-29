@@ -193,9 +193,9 @@ A: Ha kérdése van vagy támogatásra van szüksége, felkeresheti az Aspose.Ba
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-17  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

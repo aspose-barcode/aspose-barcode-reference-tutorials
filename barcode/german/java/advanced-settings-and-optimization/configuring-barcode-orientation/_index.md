@@ -171,9 +171,9 @@ A: Temporäre Lizenzen werden für Kurzzeittests bereitgestellt. Fordern Sie ein
 **F: Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**  
 A: Das Aspose.BarCode‑Community‑Forum ist ein aktiver Ort, um Fragen zu stellen und Lösungen zu teilen: [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13).
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-11-18  
+**Getestet mit:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ````java
 // Try to recognize all possible barcodes in the image

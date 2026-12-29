@@ -163,9 +163,9 @@ Nyní jste se naučili **jak dekódovat čárové kódy** v Javě pomocí Aspose
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-30  
+**Testováno s:** Aspose.BarCode 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -177,9 +177,9 @@ Pokud narazíte na jakékoli potíže nebo se chcete ponořit hlouběji, podíve
 
 ---
 
-**Last updated:** 2026-08-22  
-**Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-22  
+**Testováno s:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```csharp
 using Aspose.BarCode.Generation;

@@ -124,6 +124,6 @@ Congratulations! You've learned **how to use Aspose** to recognize PDF417 barcod
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-29  
+**Testato con:** Aspose.BarCode for Java 24.12  
+**Autore:** Aspose  

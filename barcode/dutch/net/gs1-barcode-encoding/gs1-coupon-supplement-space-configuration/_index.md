@@ -184,9 +184,9 @@ Door de bovenstaande stappen te volgen weet u nu hoe u **barcode aangepaste ruim
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-28  
+**Getest met:** Aspose.BarCode 24.12 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

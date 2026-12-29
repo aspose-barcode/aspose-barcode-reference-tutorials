@@ -181,9 +181,9 @@ generator.save(dataDir + "australiaPostBarcode.png");
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-28  
+**Тестировано с:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

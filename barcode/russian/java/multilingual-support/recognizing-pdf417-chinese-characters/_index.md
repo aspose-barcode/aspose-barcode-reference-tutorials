@@ -124,6 +124,6 @@ A: Aspose.BarCode оптимизирован для скорости, но дл�
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-29  
+**Тестировано с:** Aspose.BarCode for Java 24.12  
+**Автор:** Aspose  

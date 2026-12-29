@@ -140,6 +140,6 @@ A：請前往支援論壇 [here](https://forum.aspose.com/c/barcode/13) 取得�
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**最後更新：** 2026-05-04  
+**測試環境：** Aspose.BarCode for Java 24.10  
+**作者：** Aspose  

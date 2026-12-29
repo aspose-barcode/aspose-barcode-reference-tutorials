@@ -138,6 +138,6 @@ R: Sí, la propiedad `WideNarrowRatio` se aplica a todas las simbologías 1D que
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-03-02  
+**Probado con:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

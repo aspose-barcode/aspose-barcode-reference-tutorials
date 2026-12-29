@@ -131,6 +131,6 @@ A: You can seek help and share your experiences on the Aspose.BarCode for .NET f
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-25  
+**परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
+**लेखक:** Aspose  

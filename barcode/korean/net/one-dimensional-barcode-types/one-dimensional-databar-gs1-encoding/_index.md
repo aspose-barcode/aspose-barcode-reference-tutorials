@@ -121,6 +121,6 @@ Aspose 웹사이트의 [purchase page](https://purchase.aspose.com/buy)에서 As
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-07  
+**테스트 환경:** Aspose.BarCode 24.11 for .NET  
+**작성자:** Aspose  

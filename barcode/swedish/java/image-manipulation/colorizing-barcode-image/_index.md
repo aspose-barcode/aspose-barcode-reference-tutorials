@@ -154,6 +154,6 @@ Genom att följa stegen ovan har du nu en solid grund för **hur man färglägge
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-12  
+**Testad med:** Aspose.BarCode 24.11 for Java  
+**Författare:** Aspose  

@@ -231,9 +231,9 @@ Explore capacidades adicionales—como ajuste del nivel de corrección de errore
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-09-03  
+**Probado con:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);

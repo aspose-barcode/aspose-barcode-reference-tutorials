@@ -157,9 +157,9 @@ A: Kesinlikle—Aspose.BarCode'un çözücüsü, okuma sırasında yönü otomat
 **Q: Geliştirme ve test için bir lisansa ihtiyacım var mı?**  
 A: Test için ücretsiz bir değerlendirme lisansı mevcuttur; üretim dağıtımları için ticari bir lisans gereklidir.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

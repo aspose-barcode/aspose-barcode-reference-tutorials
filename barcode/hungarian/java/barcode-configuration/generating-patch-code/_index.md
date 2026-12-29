@@ -213,9 +213,9 @@ A: A dokumentáció elérhető a [Aspose.BarCode for Java documentation](https:/
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-28  
+**Tesztelve:** Aspose.BarCode for Java 24.12 (latest)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

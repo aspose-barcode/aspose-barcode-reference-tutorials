@@ -117,6 +117,6 @@ A: 라이선스를 구매하고 Aspose.BarCode의 모든 기능을 활용하려�
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-04  
+**테스트 환경:** Aspose.BarCode 24.12 for Java  
+**작성자:** Aspose  

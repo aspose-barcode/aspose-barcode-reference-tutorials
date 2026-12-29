@@ -182,9 +182,9 @@ R : La bibliothèque fonctionne avec Java 8 à Java 17.
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.BarCode for Java (latest release)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

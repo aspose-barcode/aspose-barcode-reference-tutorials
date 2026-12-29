@@ -194,9 +194,9 @@ Wenn Sie Fragen haben oder während der Implementierung auf Probleme stoßen, k�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -178,9 +178,9 @@ C: Evet, Aspose.BarCode for .NET için geçici bir lisansı [buradan](https://pu
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-30  
+**Test Edilen Versiyon:** Aspose.BarCode 24.12 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 - [ASCII ile DataMatrix Kodlamasını Aspose.BarCode for .NET ile Öğrenin](/barcode/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)

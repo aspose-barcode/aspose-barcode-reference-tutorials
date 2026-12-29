@@ -154,6 +154,6 @@ A fenti lépések követésével most már szilárd alapot szereztél **hogyan s
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-12  
+**Tesztelve:** Aspose.BarCode 24.11 for Java  
+**Szerző:** Aspose  

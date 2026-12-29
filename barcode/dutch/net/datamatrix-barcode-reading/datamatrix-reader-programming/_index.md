@@ -192,9 +192,9 @@ Voor meer referentiemateriaal, bekijk de officiële [documentatie](https://refer
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-17  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

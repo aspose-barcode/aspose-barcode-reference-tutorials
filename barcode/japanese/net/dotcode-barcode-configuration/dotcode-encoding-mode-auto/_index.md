@@ -160,9 +160,9 @@ A: コミュニティとエキスパートの支援が得られる Aspose.BarCod
 
 さらに高度なカスタマイズ（ヒューマンリーダブルテキストの追加、色変更、PDF 生成との統合など）については、完全なドキュメント [here](https://reference.aspose.com/barcode/net/) をご参照ください。また、最新のライブラリは [this link](https://releases.aspose.com/barcode/net/) からダウンロードでき、評価用の一時ライセンスは [here](https://purchase.aspose.com/temporary-license/) で取得できます。
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-06-14  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeAuto.png", BarCodeImageFormat.Png);

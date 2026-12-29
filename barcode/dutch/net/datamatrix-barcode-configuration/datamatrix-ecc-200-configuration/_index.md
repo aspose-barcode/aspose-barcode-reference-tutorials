@@ -180,9 +180,9 @@ Als je tegen uitdagingen aanloopt, staat de community klaar om te helpen op het 
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-02  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

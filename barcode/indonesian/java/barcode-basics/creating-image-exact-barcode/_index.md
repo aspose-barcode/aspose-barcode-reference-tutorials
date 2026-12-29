@@ -210,9 +210,9 @@ Selamat! Anda kini memiliki contoh **java barcode generator** yang solid yang me
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-28  
+**Diuji Dengan:** Aspose.BarCode for Java 24.11  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

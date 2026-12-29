@@ -176,9 +176,9 @@ A: Teljes mértékben—QR kódok, Code 128, UPC, DataMatrix és több mint 30
 **Q: Hol kaphatok segítséget vagy tehetek fel kérdéseket?**  
 A: Használja a [Aspose.BarCode support forum](https://forum.aspose.com/c/barcode/13) közösségi és személyzet támogatásához.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-19  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose
 
 ```csharp
 using System;

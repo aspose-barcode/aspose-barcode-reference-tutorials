@@ -211,9 +211,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 **ถาม: มีรูปแบบภาพอื่นนอกจาก PNG ที่รองรับหรือไม่?**  
 **ตอบ:** BMP, JPEG, GIF, TIFF, และ SVG ทั้งหมดรองรับผ่าน enumeration `BarCodeImageFormat`
 
-**Last updated:** 2026-09-18  
-**Tested with:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-18  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ```bash
 dotnet add package Aspose.BarCode

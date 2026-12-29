@@ -156,9 +156,9 @@ weight: 21
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.Barcode Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-12-13  
+**Δοκιμή με:** Aspose.Barcode Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά σεμινάρια
 

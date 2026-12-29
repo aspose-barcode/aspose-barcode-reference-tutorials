@@ -160,9 +160,9 @@ Az Aspose.BarCode for Java erőteljes és rugalmas megoldást nyújt a **generat
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-25  
+**Tesztelve:** Aspose.BarCode 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

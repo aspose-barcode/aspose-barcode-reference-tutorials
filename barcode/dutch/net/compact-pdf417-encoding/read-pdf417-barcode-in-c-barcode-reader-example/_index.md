@@ -241,9 +241,9 @@ A: De lezer kan afbeeldingen verwerken die zijn versleuteld met standaard PNG/JP
 **Q: Wat als mijn barcode gedeeltelijk beschadigd is?**  
 A: Schakel fout‑correctie‑opties in, zoals `reader.RecognitionOptions.CorrectErrors = true`, om de veerkracht tegen schade of ruis te verbeteren.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-14  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

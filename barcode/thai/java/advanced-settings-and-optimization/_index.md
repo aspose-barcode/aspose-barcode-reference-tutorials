@@ -236,9 +236,9 @@ A: ได้. ปรับ `setXDimension` และ `setBarHeight` แยกก
 **Q: Aspose.BarCode รองรับการส่งออก PNG แบบโปร่งใสหรือไม่?**  
 A: แน่นอน. ใช้ `BarCodeImageFormat.Png` และตั้งค่าสีพื้นหลังเป็นโปร่งใสผ่าน `setBackgroundColor(Color.getTransparent())`.
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-24  
+**ทดสอบด้วย:** Aspose.BarCode for Java 24.11 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 - [ตั้งค่าความละเอียดภาพบาร์โค้ด](/barcode/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

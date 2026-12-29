@@ -208,9 +208,9 @@ A: コントローラのアクション内でジェネレータをインスタ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-08-22  
+**テスト環境:** Aspose.BarCode 24.10 for .NET  
+**作者:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeEncodeModeBytes.png", BarCodeImageFormat.Png);

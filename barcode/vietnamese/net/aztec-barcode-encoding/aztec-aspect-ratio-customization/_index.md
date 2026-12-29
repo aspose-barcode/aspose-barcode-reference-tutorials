@@ -199,9 +199,9 @@ A9: Aspose.BarCode hỗ trợ đầy đủ Unicode. Ví dụ `"Åspóse.Barcóde
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-14  
+**Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

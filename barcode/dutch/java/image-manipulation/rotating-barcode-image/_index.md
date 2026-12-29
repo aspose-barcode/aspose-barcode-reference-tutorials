@@ -126,6 +126,6 @@ Je hebt nu geleerd **hoe je barcode‑afbeeldingen** in Java kunt roteren met As
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-04  
+**Getest met:** Aspose.BarCode for Java 24.11  
+**Auteur:** Aspose  

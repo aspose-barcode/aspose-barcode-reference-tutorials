@@ -188,9 +188,9 @@ Anda kini memiliki panduan lengkap **cara menghasilkan barcode** yang mencakup p
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-24  
+**Diuji Dengan:** Aspose.BarCode for Java 24.11  
+**Penulis:** Aspose  
 
 ```java
 import java.io.IOException;

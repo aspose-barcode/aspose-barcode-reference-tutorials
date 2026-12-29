@@ -169,6 +169,6 @@ Masz teraz kompletną, kompleksową metodę **tworzenia obrazu kodu kreskowego w
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-12  
+**Testowano z:** Aspose.BarCode 24.11 for Java  
+**Autor:** Aspose  

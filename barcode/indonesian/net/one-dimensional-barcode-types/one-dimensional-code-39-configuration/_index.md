@@ -115,6 +115,6 @@ Dengan mengikuti langkah‑langkah sederhana ini, Anda dapat **menghasilkan barc
 
 ---
 
-**Last Updated:** 2026-02-25  
+**Terakhir Diperbarui:** 2026-02-25  
 **Diuji Dengan:** Aspose.BarCode 24.11 untuk .NET  
 **Penulis:** Aspose  

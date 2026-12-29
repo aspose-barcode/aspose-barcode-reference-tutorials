@@ -173,9 +173,9 @@ A: Az Aspose.BarCode közösségi fórum aktív hely a kérdések feltevésére 
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-18  
+**Tesztelve:** Aspose.BarCode for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ````java
 // Try to recognize all possible barcodes in the image

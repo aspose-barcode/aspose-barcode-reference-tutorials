@@ -169,6 +169,6 @@ You now have a complete, end‑to‑end solution for **creating barcode image ja
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-12  
+**Δοκιμή με:** Aspose.BarCode 24.11 for Java  
+**Συγγραφέας:** Aspose  

@@ -133,9 +133,9 @@ A: नहीं। `AutoSizeMode = AutoSizeMode.Nearest` सेट करें 
 **Q: क्या व्यावसायिक उपयोग के लिए लाइसेंसिंग प्रतिबंध हैं?**  
 A: प्रोडक्शन के लिए वैध Aspose.BarCode लाइसेंस अनिवार्य है। मूल्यांकन और परीक्षण के लिए एक मुफ्त ट्रायल उपलब्ध है।
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.BarCode for .NET 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षित संस्करण:** Aspose.BarCode for .NET 24.12  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

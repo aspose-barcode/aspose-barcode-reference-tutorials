@@ -148,9 +148,9 @@ Aspose.BarCode para Java ofrece un conjunto completo de funciones que simplifica
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-06-09  
+**Probado con:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

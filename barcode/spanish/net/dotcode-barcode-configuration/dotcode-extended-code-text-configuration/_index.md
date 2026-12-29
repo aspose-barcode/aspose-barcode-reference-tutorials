@@ -210,9 +210,9 @@ Si necesita más orientación o tiene preguntas, no dude en visitar la [document
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-09-28  
+**Probado con:** Aspose.BarCode 24.12 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

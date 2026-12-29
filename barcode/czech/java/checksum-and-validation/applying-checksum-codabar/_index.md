@@ -151,6 +151,6 @@ A: Ano, můžete prozkoumat funkce Aspose.BarCode stažením bezplatné zkušebn
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-05  
+**Testováno s:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose  

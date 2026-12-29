@@ -196,9 +196,9 @@ A: Yes, the API processes thousands of barcodes per minute on standard server ha
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-13  
+**ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

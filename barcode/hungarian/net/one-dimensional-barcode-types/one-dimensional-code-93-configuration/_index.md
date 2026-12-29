@@ -122,6 +122,6 @@ V: Közösségi fórumot talál a támogatáshoz és a megbeszélésekhez itt: [
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-25  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose  

@@ -167,9 +167,9 @@ Door deze **stap‑voor‑stap barcode**‑gids te volgen, weet je nu precies **
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-09  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

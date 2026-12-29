@@ -126,9 +126,9 @@ A: 对于典型工作负载来说开销可以忽略不计；校验和计算的�
 **Q: 哪些 Java IDE 与 Aspose.BarCode 兼容？**  
 A: 任何支持 Java 8 或更高版本的 IDE——IntelliJ IDEA、Eclipse、NetBeans、VS Code 等——都能无缝使用。
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-10-25  
+**测试环境：** Aspose.BarCode for Java 24.11  
+**作者：** Aspose  
 
 ## 相关教程
 

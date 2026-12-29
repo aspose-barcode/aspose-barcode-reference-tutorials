@@ -122,9 +122,9 @@ weight: 32
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-14  
+**Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Μαθήματα Διαμόρφωσης Γραμμωτού Κώδικα DotCode
 ### [Προσαρμογή Λόγου Διαστάσεων DotCode](./dotcode-aspect-ratio-customization/)

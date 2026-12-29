@@ -182,9 +182,9 @@ Vous avez maintenant maîtrisé **how to generate barcode java** avec Aspose.Bar
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-28  
+**Testé avec :** Aspose.BarCode for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

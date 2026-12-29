@@ -168,7 +168,7 @@ Seguendo questa **guida passo‑per‑passo**, ora sai esattamente **come genera
 
 ---
 
-**Last Updated:** 2026-06-09  
+**Ultimo aggiornamento:** 2026-06-09  
 **Testato con:** Aspose.BarCode 24.11 per .NET  
 **Autore:** Aspose  
 

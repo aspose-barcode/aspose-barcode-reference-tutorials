@@ -170,9 +170,9 @@ Trong hướng dẫn này, chúng tôi đã trình bày một **barcode generato
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-24  
+**Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

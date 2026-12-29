@@ -188,9 +188,9 @@ A: DPI를 200 또는 그 이상으로 유지하고 저장된 이미지를 스�
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-11-18  
+**테스트 환경:** Aspose.BarCode for Java 24.10  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

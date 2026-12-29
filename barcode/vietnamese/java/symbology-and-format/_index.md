@@ -114,6 +114,6 @@ A: Hoàn toàn có – thư viện có thể duyệt qua từng trang của PDF 
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-29  
+**Kiểm tra với:** Aspose.BarCode for Java 24.12  
+**Tác giả:** Aspose  

@@ -188,9 +188,9 @@ Ahora tienes una guía completa **cómo generar códigos de barras** que cubre l
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-12-24  
+**Probado con:** Aspose.BarCode for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 import java.io.IOException;

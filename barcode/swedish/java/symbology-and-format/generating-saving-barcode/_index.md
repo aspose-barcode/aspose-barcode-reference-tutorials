@@ -142,6 +142,6 @@ Grattis! Du har framgångsrikt lärt dig **how to generate barcode java** och **
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-04  
+**Testad med:** Aspose.BarCode for Java 24.10  
+**Författare:** Aspose  

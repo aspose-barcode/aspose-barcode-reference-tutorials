@@ -203,9 +203,9 @@ Aspose.BarCode for Java를 사용하면 X‑dimension(바 너비)과 Y‑dimensi
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.BarCode for Java 24.8  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-18  
+**테스트 환경:** Aspose.BarCode for Java 24.8  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

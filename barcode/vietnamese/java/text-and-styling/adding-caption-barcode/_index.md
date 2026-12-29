@@ -133,6 +133,6 @@ Diễn đàn cộng đồng Aspose.BarCode là nơi tuyệt vời để nhận h
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-04  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose  

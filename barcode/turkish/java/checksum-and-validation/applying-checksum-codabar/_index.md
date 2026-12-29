@@ -152,6 +152,6 @@ C: Evet, Aspose.BarCode özelliklerini [buradan](https://releases.aspose.com/) �
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-05  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.12  
+**Yazar:** Aspose  

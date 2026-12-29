@@ -141,9 +141,9 @@ A: 该库兼容 .NET Framework 4.6+、.NET Core 3.1+ 以及 .NET 5/6/7�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-06-29  
+**测试环境：** Aspose.BarCode 24.12 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

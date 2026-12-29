@@ -196,9 +196,9 @@ A: Sí, está listo para producción. Compre una licencia en la [página de comp
 **Q5: ¿Dónde puedo buscar ayuda o discutir problemas relacionados con Aspose.BarCode para .NET?**  
 A: Únase a la comunidad en el [foro de soporte de Aspose.BarCode para .NET](https://forum.aspose.com/c/barcode/13) para obtener asistencia tanto de ingenieros de Aspose como de otros desarrolladores.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-24  
+**Probado con:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

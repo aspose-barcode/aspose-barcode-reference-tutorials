@@ -122,6 +122,6 @@ A: Anda dapat menemukan forum komunitas untuk dukungan dan diskusi di [Aspose.Ba
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-25  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose  

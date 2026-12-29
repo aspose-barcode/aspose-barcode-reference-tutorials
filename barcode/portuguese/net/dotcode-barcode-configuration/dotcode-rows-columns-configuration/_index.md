@@ -178,9 +178,9 @@ Se encontrar desafios ou quiser aprofundar, consulte os recursos oficiais:
 
 ---
 
-**Last updated:** 2026-08-22  
-**Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-08-22  
+**Testado com:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```csharp
 using Aspose.BarCode.Generation;

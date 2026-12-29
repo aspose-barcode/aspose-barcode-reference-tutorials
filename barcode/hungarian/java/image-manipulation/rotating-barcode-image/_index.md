@@ -126,6 +126,6 @@ Most már megtanulta, **hogyan forgassa meg a vonalkód képeket** Java-ban az A
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.BarCode for Java 24.11  
+**Szerző:** Aspose  

@@ -139,6 +139,6 @@ För djupare utforskning, kolla in den fullständiga referensguiden: **[Aspose.B
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-07  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose  

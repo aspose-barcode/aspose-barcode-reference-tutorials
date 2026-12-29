@@ -154,6 +154,6 @@ Bezoek het ondersteuningsforum [hier](https://forum.aspose.com/c/barcode/13).
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode 24.10 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-08  
+**Getest met:** Aspose.BarCode 24.10 for Java  
+**Auteur:** Aspose  

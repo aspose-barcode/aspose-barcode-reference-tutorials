@@ -181,9 +181,9 @@ Si vous rencontrez des difficultés, la communauté est prête à aider sur le [
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-02  
+**Testé avec :** Aspose.BarCode 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

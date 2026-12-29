@@ -126,6 +126,6 @@ bb.save(dataDir + "barcode-image-rotate.jpg");
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-04  
+**Δοκιμή με:** Aspose.BarCode for Java 24.11  
+**Συγγραφέας:** Aspose  

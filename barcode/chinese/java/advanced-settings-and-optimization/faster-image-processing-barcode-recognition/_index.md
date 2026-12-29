@@ -201,9 +201,9 @@ for (BarCodeResult result : reader.readBarCodes()) {
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**最后更新：** 2026-12-07  
+**测试环境：** Aspose.BarCode 24.12 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

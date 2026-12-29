@@ -115,6 +115,6 @@ Seguendo questi semplici passaggi, puoi **generare barcode** immagini in .NET co
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-25  
+**Testato con:** Aspose.BarCode 24.11 for .NET  
+**Autore:** Aspose  

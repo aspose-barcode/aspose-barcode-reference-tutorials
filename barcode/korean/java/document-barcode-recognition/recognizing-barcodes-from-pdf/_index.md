@@ -149,6 +149,6 @@ Aspose.BarCode는 다양한 바코드 유형을 지원합니다. 전체 목록�
 
 ---
 
-**Last Updated:** 2026-04-08  
+**마지막 업데이트:** 2026-04-08  
 **테스트 환경:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
 **작성자:** Aspose  

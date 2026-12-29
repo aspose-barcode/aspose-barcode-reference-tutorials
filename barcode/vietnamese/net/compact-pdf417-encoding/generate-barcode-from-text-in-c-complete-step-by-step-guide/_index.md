@@ -279,9 +279,9 @@ A: MicroPdf417 có thể mã hoá tới **1 KB** dữ liệu; cố gắng vư�
 **Q: Có thể nhúng logo vào trong mã vạch không?**  
 A: Có. Sử dụng thuộc tính `BarcodeGenerator.Image` để tải ảnh logo và gán nó cho `BarcodeGenerator.Image` trước khi lưu.
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-09  
+**Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

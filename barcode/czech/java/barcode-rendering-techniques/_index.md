@@ -178,9 +178,9 @@ A: The library works with Java 8 through Java 17.
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode for Java (latest release)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-28  
+**Testováno s:** Aspose.BarCode for Java (latest release)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

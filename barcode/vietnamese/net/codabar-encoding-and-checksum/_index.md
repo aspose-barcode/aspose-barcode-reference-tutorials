@@ -141,9 +141,9 @@ A: Bạn có thể yêu cầu đầu ra PNG/JPEG (raster) hoặc SVG/PDF (vector
 **Q: Các phiên bản .NET nào được hỗ trợ?**  
 A: Thư viện hoạt động với .NET Framework 4.6+, .NET Core 3.1+, và .NET 5/6/7.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-29  
+**Kiểm tra với:** Aspose.BarCode 24.12 for .NET  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

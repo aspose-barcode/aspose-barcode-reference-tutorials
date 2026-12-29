@@ -274,9 +274,9 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.10 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.BarCode 24.10 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

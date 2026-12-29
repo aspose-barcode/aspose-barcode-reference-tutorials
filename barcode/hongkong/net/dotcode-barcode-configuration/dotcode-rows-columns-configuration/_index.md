@@ -174,9 +174,9 @@ DotCode 條碼圖像是 DotCode 二維符號的點陣圖表示，將資料儲存
 
 ---
 
-**Last updated:** 2026-08-22  
-**Tested with:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-08-22  
+**測試環境：** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
+**作者：** Aspose  
 
 ```csharp
 using Aspose.BarCode.Generation;

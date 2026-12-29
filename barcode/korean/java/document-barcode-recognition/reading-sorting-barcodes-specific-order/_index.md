@@ -154,6 +154,6 @@ for (FoundBarCodes barcode : found) {
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode 24.10 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-08  
+**테스트 환경:** Aspose.BarCode 24.10 for Java  
+**작성자:** Aspose  

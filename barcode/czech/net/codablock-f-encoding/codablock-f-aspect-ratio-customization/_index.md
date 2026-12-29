@@ -166,9 +166,9 @@ A: Oficiální dokumentace Aspose.BarCode poskytuje rozsáhlé ukázky kódu pro
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-29  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -178,7 +178,7 @@ A: `gen.Save(Stream, BarCodeImageFormat.Png)` कॉल करें और स�
 
 ---
 
-**Last updated:** 2026-08-22  
+**अंतिम अपडेट:** 2026-08-22  
 **परीक्षण किया गया:** Aspose.BarCode for .NET 24.11 (latest at time of writing)  
 **लेखक:** Aspose  
 

@@ -187,9 +187,9 @@ A: Да, запросите пробную лицензию на сайте [Asp
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-28  
+**Тестировано с:** Aspose.BarCode 24.12 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

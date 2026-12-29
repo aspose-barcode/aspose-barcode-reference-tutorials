@@ -152,9 +152,9 @@ using (BarCodeReader reader = new BarCodeReader(bitmap, DecodeType.DataMatrix))
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-02  
+**Δοκιμή με:** Aspose.BarCode 24.12 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

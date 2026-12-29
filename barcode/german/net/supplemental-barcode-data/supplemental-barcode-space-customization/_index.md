@@ -116,8 +116,8 @@ Sie haben nun eine vollständige, praxisnahe Anleitung, um **Barcode‑Bilder** 
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-05  
+**Getestet mit:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ---

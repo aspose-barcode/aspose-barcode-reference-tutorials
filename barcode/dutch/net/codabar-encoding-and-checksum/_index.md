@@ -143,9 +143,9 @@ A: De bibliotheek werkt met .NET Framework 4.6+, .NET Core 3.1+, en .NET�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-29  
+**Getest met:** Aspose.BarCode 24.12 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde Tutorials
 

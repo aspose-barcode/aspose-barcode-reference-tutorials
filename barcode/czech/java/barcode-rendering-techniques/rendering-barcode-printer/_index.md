@@ -159,6 +159,6 @@ Nyní jste se naučili, jak **generovat čárový kód v Javě**, vykreslit jej 
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-05  
+**Testováno s:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose  

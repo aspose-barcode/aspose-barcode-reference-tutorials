@@ -205,9 +205,9 @@ Gestire le dimensioni X e Y con Aspose.BarCode per Java è semplice. Regolando l
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.BarCode for Java 24.8  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose.BarCode for Java 24.8  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

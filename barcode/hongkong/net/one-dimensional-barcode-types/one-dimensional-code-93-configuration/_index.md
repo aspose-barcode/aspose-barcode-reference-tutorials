@@ -123,6 +123,6 @@ catch (Exception e)
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-02-25  
+**測試環境：** Aspose.BarCode 24.11 for .NET  
+**作者：** Aspose  

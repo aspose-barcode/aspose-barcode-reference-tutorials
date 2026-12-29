@@ -222,9 +222,9 @@ public class RenderBarcodeToServlet extends HttpServlet {
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**最后更新：** 2026-10-25  
+**测试环境：** Aspose.BarCode for Java 24.11 (latest)  
+**作者：** Aspose
 
 ## 相关教程
 

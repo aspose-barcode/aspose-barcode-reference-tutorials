@@ -152,6 +152,6 @@ R : Oui, vous pouvez explorer les fonctionnalités d’Aspose.BarCode en tél�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-05  
+**Testé avec :** Aspose.BarCode for Java 24.12  
+**Auteur :** Aspose  

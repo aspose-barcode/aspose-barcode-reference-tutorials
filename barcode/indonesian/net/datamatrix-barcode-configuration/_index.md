@@ -187,9 +187,9 @@ Pelajari cara mengkonfigurasi barcode Macro DataMatrix dengan Aspose.BarCode unt
 **Q: Apakah Aspose.BarCode mendukung .NET Core dan .NET 5/6?**  
 **A:** Tentu saja – perpustakaan ini sepenuhnya kompatibel dengan .NET Framework, .NET Core, dan rilis .NET terbaru, menawarkan set fitur yang sama di semua platform.
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-09  
+**Diuji Dengan:** Aspose.BarCode 24.12 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

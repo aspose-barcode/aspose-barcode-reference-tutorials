@@ -192,9 +192,9 @@ Om du har några frågor eller stöter på problem under implementeringen, tveka
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-08  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

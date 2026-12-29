@@ -83,6 +83,6 @@ A: Επαληθεύστε ότι η συμβολή του γραμμωτού κ�
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-08  
+**Δοκιμή με:** Aspose.BarCode for Java 24.11  
+**Συγγραφέας:** Aspose  

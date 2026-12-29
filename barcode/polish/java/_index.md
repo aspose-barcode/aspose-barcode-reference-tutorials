@@ -187,7 +187,7 @@ Unlock the potential of Java barcode generation with Aspose.BarCode. Configure c
 **Q:** *Czy mogę dostosować tekst podpisu wyświetlany pod kodem QR?*  
 **A:** Tak, opcje **barcode text styling** pozwalają dodać podpis, wybrać czcionkę, rozmiar i wyrównanie.
 
-**Last Updated:** 2026-12-07  
+**Ostatnia aktualizacja:** 2026-12-07  
 **Testowane z:** Aspose.BarCode for Java latest release  
 **Autor:** Aspose
 

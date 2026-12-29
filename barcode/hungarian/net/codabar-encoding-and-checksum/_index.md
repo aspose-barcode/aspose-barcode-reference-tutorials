@@ -141,9 +141,9 @@ V: PNG/JPEG (raszteres) vagy SVG/PDF (vektor) kimenetet kérhet a megfelelő `Ba
 **K: Mely .NET verziók támogatottak?**  
 V: A könyvtár .NET Framework 4.6+, .NET Core 3.1+, és .NET 5/6/7‑tel működik.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-29  
+**Tesztelve:** Aspose.BarCode 24.12 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

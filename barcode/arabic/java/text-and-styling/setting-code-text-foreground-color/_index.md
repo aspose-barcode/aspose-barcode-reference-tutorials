@@ -118,6 +118,6 @@ generator.save(dataDir + "codeTextForegroundColor.jpg");
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-04  
+**تم الاختبار مع:** Aspose.BarCode 24.12 for Java  
+**المؤلف:** Aspose  

@@ -221,7 +221,7 @@ In diesem Leitfaden haben wir untersucht, wie man ein **Barcode‑Servlet für T
 
 ---
 
-**Last Updated:** 2026-10-25  
+**Zuletzt aktualisiert:** 2026-10-25  
 **Getestet mit:** Aspose.BarCode for Java 24.11 (latest)  
 **Autor:** Aspose
 

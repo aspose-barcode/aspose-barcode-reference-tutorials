@@ -131,6 +131,6 @@ gen.Save($"{path}ITF14QuietZone30.png", BarCodeImageFormat.Png);
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-22  
+**تم الاختبار مع:** Aspose.BarCode 24.12 for .NET  
+**المؤلف:** Aspose  

@@ -142,6 +142,6 @@ A: You can get a temporary license **[here](https://purchase.aspose.com/temporar
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-29  
+**Testad med:** Aspose.BarCode for Java 24.11  
+**Författare:** Aspose  

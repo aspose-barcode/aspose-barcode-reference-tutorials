@@ -334,9 +334,9 @@ A: Ja – efter att ha anropat `ReadBarCodes()` filtrerar du samlingen med `resu
 
 ---
 
-**Last updated:** 2026-09-28  
-**Tested with:** Aspose.BarCode 23.12 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.BarCode 23.12 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

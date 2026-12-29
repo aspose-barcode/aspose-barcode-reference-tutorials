@@ -196,9 +196,9 @@ A: Да, API обрабатывает тысячи штрихкодов в ми�
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-13  
+**Тестировано с:** Aspose.BarCode for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 

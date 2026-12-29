@@ -195,9 +195,9 @@ Aspose.BarCode for Java รองรับ **สัญลักษณ์บา�
 **Q:** *ฉันสามารถปรับแต่งข้อความคำบรรยายที่แสดงใต้ QR Code ได้หรือไม่?*  
 **A:** ได้, ตัวเลือก **barcode text styling** อนุญาตให้เพิ่มคำบรรยาย, เลือกฟอนต์, ขนาด, และการจัดแนว
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.BarCode for Java latest release  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-07  
+**ทดสอบด้วย:** Aspose.BarCode for Java latest release  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

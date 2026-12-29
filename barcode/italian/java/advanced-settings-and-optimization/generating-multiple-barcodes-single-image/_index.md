@@ -232,9 +232,9 @@ A: Verifica che i calcoli di `offset` e delle dimensioni della tela tengano corr
 - [Come generare codice a barre Java: salvare su stream con Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-image-streams/)
 - [Come generare codice a barre Java e stampare il codice a barre con Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-19  
+**Testato con:** Aspose.BarCode for Java 24.11  
+**Autore:** Aspose
 
 ```java
 File outputfile = new File(dataDir + "output.png");

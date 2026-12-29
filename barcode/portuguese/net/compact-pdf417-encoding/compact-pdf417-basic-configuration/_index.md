@@ -179,9 +179,9 @@ Agora você aprendeu **como criar código de barras** usando Aspose.BarCode para
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-30  
+**Testado com:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

@@ -228,9 +228,9 @@ A: Absolutnie. Użyj `BarCodeImageFormat.Png` i ustaw kolor tła na przezroczyst
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-24  
+**Testowano z:** Aspose.BarCode for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

@@ -110,4 +110,4 @@ A: Odkazujte se na oficiální [documentation](https://reference.aspose.com/barc
 
 **Poslední aktualizace:** 2026-04-08  
 **Testováno s:** Aspose.BarCode 24.12 pro Java  
-**Author:** Aspose  
+**Autor:** Aspose  

@@ -258,6 +258,6 @@ R: Un único archivo de licencia puede usarse en varios servidores siempre que e
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 23.9 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-10-04  
+**Probado con:** Aspose.BarCode 23.9 for .NET  
+**Autor:** Aspose

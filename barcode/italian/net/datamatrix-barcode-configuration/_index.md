@@ -191,9 +191,9 @@ A: Absolutely – the library is fully compatible with .NET Framework, .NET Core
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-09  
+**Testato con:** Aspose.BarCode 24.12 for .NET  
+**Autore:** Aspose
 
 ## Related Tutorials
 

@@ -151,9 +151,9 @@ Masz teraz kompletny, gotowy do produkcji przykład, który **odczytuje kod Data
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-02  
+**Testowano z:** Aspose.BarCode 24.12 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

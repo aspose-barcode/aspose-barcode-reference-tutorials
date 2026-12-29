@@ -193,9 +193,9 @@ A9: Aspose.BarCode รองรับ Unicode อย่างเต็มที�
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-14  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

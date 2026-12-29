@@ -189,9 +189,9 @@ A: ใช้ instance ของ `BarCodeGenerator` เดียว, เปิด
 **Q: Aspose.BarCode รองรับ .NET Core และ .NET 5/6 หรือไม่?**  
 A: แน่นอน – ไลบรารีเข้ากันได้เต็มที่กับ .NET Framework, .NET Core, และเวอร์ชัน .NET ล่าสุด พร้อมชุดฟีเจอร์เดียวกันบนทุกแพลตฟอร์ม
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-09  
+**ทดสอบด้วย:** Aspose.BarCode 24.12 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

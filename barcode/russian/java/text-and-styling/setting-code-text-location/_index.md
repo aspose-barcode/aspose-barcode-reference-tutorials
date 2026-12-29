@@ -131,6 +131,6 @@ You’ve now learned how to **create a Data Matrix barcode** in Java using a **j
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-04  
+**Тестировано с:** Aspose.BarCode for Java 24.11  
+**Автор:** Aspose  

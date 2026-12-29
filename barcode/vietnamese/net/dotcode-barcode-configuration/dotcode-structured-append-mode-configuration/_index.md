@@ -231,9 +231,9 @@ Khám phá các khả năng bổ sung—như điều chỉnh mức độ sửa l
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-03  
+**Kiểm tra với:** Aspose.BarCode 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ```csharp
 gen.Save($"{path}DotCodeStructuredAppendMode.png", BarCodeImageFormat.Png);

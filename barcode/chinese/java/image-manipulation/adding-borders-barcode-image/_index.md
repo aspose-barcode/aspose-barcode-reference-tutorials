@@ -166,6 +166,6 @@ A: 是的，您可以通过下载[free trial version](https://releases.aspose.co
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-04-12  
+**测试环境：** Aspose.BarCode 24.11 for Java  
+**作者：** Aspose  

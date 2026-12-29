@@ -243,9 +243,9 @@ A: Aktivera felkorrigeringsalternativ som `reader.RecognitionOptions.CorrectErro
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-14  
+**Testad med:** Aspose.BarCode 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

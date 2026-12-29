@@ -142,6 +142,6 @@ A: 访问[此处](https://forum.aspose.com/c/barcode/13)的支持论坛获取帮
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-05-04  
+**测试环境：** Aspose.BarCode for Java 24.10  
+**作者：** Aspose  

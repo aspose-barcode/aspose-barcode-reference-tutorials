@@ -150,6 +150,6 @@ Congratulazioni! Avete imparato come **leggere un codice a barre da PDF in Java*
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-08  
+**Testato con:** Aspose.BarCode for Java 24.12, Aspose.PDF for Java 24.12  
+**Autore:** Aspose  

@@ -124,6 +124,6 @@ Selamat! Anda telah mempelajari **cara menggunakan Aspose** untuk mengenali barc
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-29  
+**Diuji Dengan:** Aspose.BarCode for Java 24.12  
+**Penulis:** Aspose  

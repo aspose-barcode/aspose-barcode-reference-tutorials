@@ -196,9 +196,9 @@ Bằng cách thực hiện bảy bước đơn giản này, bạn có thể ki�
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-13  
+**Kiểm tra với:** Aspose.BarCode for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

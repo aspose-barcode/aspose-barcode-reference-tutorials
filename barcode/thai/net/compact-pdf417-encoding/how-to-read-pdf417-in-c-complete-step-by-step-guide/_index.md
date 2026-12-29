@@ -332,9 +332,9 @@ A: มี – หลังจากเรียก `ReadBarCodes()` ให้ก
 
 ---
 
-**Last updated:** 2026-09-28  
-**Tested with:** Aspose.BarCode 23.12 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-28  
+**ทดสอบด้วย:** Aspose.BarCode 23.12 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

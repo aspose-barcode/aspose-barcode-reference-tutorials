@@ -189,9 +189,9 @@ Bu adımları izleyerek Aspose.BarCode ile **Java'da barkod oluştururken** **bu
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.BarCode for Java 24.10  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-11-18  
+**Test Edilen Versiyon:** Aspose.BarCode for Java 24.10  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

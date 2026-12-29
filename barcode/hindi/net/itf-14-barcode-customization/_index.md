@@ -88,6 +88,6 @@ Aspose.BarCode for .NET के साथ ITF-14 बारकोड क्वा�
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.BarCode for .NET 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-20  
+**परीक्षित संस्करण:** Aspose.BarCode for .NET 24.11  
+**लेखक:** Aspose  

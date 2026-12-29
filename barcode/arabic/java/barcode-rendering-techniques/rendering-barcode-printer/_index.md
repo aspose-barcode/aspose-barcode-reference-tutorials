@@ -160,6 +160,6 @@ f.setVisible(true);
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-05  
+**تم الاختبار مع:** Aspose.BarCode 24.12 for Java  
+**المؤلف:** Aspose  

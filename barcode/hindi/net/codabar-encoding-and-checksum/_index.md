@@ -141,9 +141,9 @@ A: आप उपयुक्त `BarCodeImageFormat` सेट करके PNG/
 **Q: कौन से .NET संस्करण समर्थित हैं?**  
 A: यह लाइब्रेरी .NET Framework 4.6+, .NET Core 3.1+, और .NET 5/6/7 के साथ काम करती है।
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-29  
+**परीक्षित संस्करण:** Aspose.BarCode 24.12 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 - [Aspose.BarCode for .NET में प्रारंभ/समाप्त अक्षरों के साथ Codabar बारकोड जनरेट करें](/barcode/net/codabar-encoding-and-checksum/codabar-start-stop-characters/)

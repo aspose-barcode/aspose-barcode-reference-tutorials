@@ -142,6 +142,6 @@ U kunt het [Aspose.BarCode‑forum](https://forum.aspose.com/c/barcode/13) bezoe
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-02  
+**Getest met:** Aspose.BarCode 24.11 for .NET  
+**Auteur:** Aspose  

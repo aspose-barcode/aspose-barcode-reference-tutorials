@@ -337,9 +337,9 @@ Ismerje meg, hogyan hozhat létre vonalkódot szöveges adatokból C#‑ban az A
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-01-09  
+**Tesztelve:** Aspose.BarCode 24.11 for .NET  
+**Szerző:** Aspose
 
 ### [PDF417 generátorral PNG vonalkód létrehozása C#‑ban](./create-barcode-png-in-c-using-a-pdf417-generator/)
 ### [PDF417 vonalkód generálása Aspose Barcode Generatorrel – C# útmutató](./generate-pdf417-barcode-with-aspose-barcode-generator-c-guid/)

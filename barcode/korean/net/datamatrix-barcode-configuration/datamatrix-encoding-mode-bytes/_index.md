@@ -190,9 +190,9 @@ A: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-li
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.BarCode 24.12 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-30  
+**테스트 환경:** Aspose.BarCode 24.12 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

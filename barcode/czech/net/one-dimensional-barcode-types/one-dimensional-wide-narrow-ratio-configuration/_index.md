@@ -140,6 +140,6 @@ A: Vyšší poměr může udělat pruhy silnější, což může zlepšit čitel
 **Q: Mohu nastavit poměr i pro jiné symbologie jako Code128?**  
 A: Ano, vlastnost `WideNarrowRatio` se vztahuje na všechny 1D symbologie, které podporují široké a úzké prvky.
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-02  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose  

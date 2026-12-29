@@ -165,9 +165,9 @@ A5: Utforska [Aspose.BarCode-dokumentationen](https://reference.aspose.com/barco
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-23  
+**Testad med:** Aspose.BarCode 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

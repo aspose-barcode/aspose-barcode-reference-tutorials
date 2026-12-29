@@ -200,9 +200,9 @@ In questo **barcode generator tutorial Java**, hai imparato a **generare barcode
 
 ---
 
-**Last Updated:** 2026-12-19  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-12-19  
+**Testato con:** Aspose.BarCode 24.12 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

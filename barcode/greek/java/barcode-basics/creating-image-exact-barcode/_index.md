@@ -201,9 +201,9 @@ Congratulations! You now have a solid **java barcode generator example** that cr
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-28  
+**Δοκιμή με:** Aspose.BarCode for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

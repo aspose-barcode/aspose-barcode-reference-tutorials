@@ -122,8 +122,8 @@ gen.Save($"{path}Gs1DataMatrixExample.png", BarCodeImageFormat.Png);
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.BarCode for .NET (latest version)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-22  
+**Тестировано с:** Aspose.BarCode for .NET (latest version)  
+**Автор:** Aspose  
 
 ---

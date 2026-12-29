@@ -150,6 +150,6 @@ A: Если забыть включить требуемые символы на
 
 ---
 
-**Last updated:** 2026-09-18  
-**Tested with:** Aspose.Barcode 24.11 for .NET & Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-18  
+**Тестировано с:** Aspose.Barcode 24.11 for .NET & Java  
+**Автор:** Aspose

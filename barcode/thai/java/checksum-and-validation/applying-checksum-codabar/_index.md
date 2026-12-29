@@ -151,6 +151,6 @@ for (BarCodeResult result : reader.readBarCodes()) {
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-05  
+**ทดสอบด้วย:** Aspose.BarCode for Java 24.12  
+**ผู้เขียน:** Aspose  

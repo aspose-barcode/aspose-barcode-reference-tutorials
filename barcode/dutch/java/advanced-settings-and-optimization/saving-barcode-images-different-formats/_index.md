@@ -188,9 +188,9 @@ Je hebt nu een volledige **hoe barcode te genereren** walkthrough die het maken 
 
 ---
 
-**Last Updated:** 2026-12-24  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-12-24  
+**Getest met:** Aspose.BarCode for Java 24.11  
+**Auteur:** Aspose  
 
 ```java
 import java.io.IOException;

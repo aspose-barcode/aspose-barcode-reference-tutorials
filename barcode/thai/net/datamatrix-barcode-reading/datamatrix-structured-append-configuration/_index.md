@@ -144,9 +144,9 @@ A5: ใช่, Aspose.BarCode for .NET รองรับประเภทบ�
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-14  
+**ทดสอบด้วย:** Aspose.BarCode 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## Related Tutorials
 - [การเขียนโปรแกรม DataMatrix Reader ด้วย Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/datamatrix-reader-programming/)

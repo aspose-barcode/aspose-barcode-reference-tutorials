@@ -155,6 +155,6 @@ Kunjungi forum dukungan [di sini](https://forum.aspose.com/c/barcode/13).
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.BarCode 24.10 untuk Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-08  
+**Diuji Dengan:** Aspose.BarCode 24.10 untuk Java  
+**Penulis:** Aspose  

@@ -177,9 +177,9 @@ A5: Ano, můžete si stáhnout bezplatnou zkušební verzi na [stránce bezplatn
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-28  
+**Testováno s:** Aspose.BarCode 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

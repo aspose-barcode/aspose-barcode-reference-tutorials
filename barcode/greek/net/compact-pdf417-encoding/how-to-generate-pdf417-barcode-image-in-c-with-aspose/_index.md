@@ -193,9 +193,9 @@ A: Ναι, μπορείτε να κωδικοποιήσετε συμβολοσε
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-04  
+**Δοκιμή με:** Aspose.BarCode 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

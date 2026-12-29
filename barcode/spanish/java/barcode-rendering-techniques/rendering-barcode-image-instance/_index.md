@@ -143,9 +143,9 @@ R: Puede adquirir una licencia en la [página de compra de Aspose.BarCode](https
 **P: ¿Existe una opción de licencia temporal disponible?**  
 R: Sí, se puede obtener una licencia temporal en la [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.BarCode for Java 24.12 (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-09-03  
+**Probado con:** Aspose.BarCode for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

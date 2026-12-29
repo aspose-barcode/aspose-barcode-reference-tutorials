@@ -126,6 +126,6 @@ Ora hai imparato **come ruotare i codici a barre** nelle immagini in Java usando
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-04  
+**Testato con:** Aspose.BarCode for Java 24.11  
+**Autore:** Aspose  

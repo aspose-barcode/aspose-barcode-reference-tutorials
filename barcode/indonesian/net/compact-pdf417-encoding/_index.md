@@ -208,9 +208,9 @@ A: Tidak diperlukan font eksternal; pustaka menangani semua rendering secara int
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-01-09  
+**Diuji Dengan:** Aspose.BarCode 24.11 for .NET  
+**Penulis:** Aspose
 
 ### [How to create PDF417 barcodes with Aspose.BarCode in C#](./how-to-create-pdf417-barcodes-with-aspose-barcode-in-c/)
 

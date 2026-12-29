@@ -160,9 +160,9 @@ Aspose.BarCode für Java bietet eine leistungsstarke und flexible Lösung für *
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-25  
+**Getestet mit:** Aspose.BarCode 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

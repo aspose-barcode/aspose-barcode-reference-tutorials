@@ -182,9 +182,9 @@ Ulepsz swoje aplikacje Java dzięki rozpoznawaniu kodów kreskowych przy użyciu
 **Q:** Jakie opcje licencjonowania są dostępne dla Aspose.BarCode for Java?  
 **A:** Dostępne są licencje deweloperskie, site i enterprise. Do oceny dostępna jest bezpłatna licencja tymczasowa.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-25  
+**Testowano z:** Aspose.BarCode for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

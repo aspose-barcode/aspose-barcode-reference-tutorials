@@ -155,6 +155,6 @@ Congratulations! You've now mastered **how to read barcode image** in Java using
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-21  
+**Getest met:** Aspose.BarCode for Java 24.11  
+**Auteur:** Aspose  

@@ -177,9 +177,9 @@ A5: हाँ, आप [Aspose.BarCode free trial page](https://releases.aspose.c
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-28  
+**परीक्षित संस्करण:** Aspose.BarCode 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

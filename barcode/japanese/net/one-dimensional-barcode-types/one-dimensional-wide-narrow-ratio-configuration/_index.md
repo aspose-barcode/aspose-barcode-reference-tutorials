@@ -141,6 +141,6 @@ A: はい、`WideNarrowRatio` プロパティは、ワイドとナロー要素�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.BarCode 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.BarCode 24.11 for .NET  
+**作者:** Aspose  

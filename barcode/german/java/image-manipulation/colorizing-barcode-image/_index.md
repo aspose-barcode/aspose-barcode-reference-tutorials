@@ -154,6 +154,6 @@ Durch die oben beschriebenen Schritte haben Sie nun eine solide Grundlage, **wie
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.BarCode 24.11 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-12  
+**Getestet mit:** Aspose.BarCode 24.11 for Java  
+**Autor:** Aspose  

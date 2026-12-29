@@ -123,6 +123,6 @@ bb.save(dataDir + "barcode-image-rotate.jpg");
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.BarCode for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-04  
+**ทดสอบด้วย:** Aspose.BarCode for Java 24.11  
+**ผู้เขียน:** Aspose  
