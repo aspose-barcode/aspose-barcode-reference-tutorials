@@ -160,27 +160,20 @@ A: はい、`generator.Parameters.Image.ForeColor` と `BackColor` を任意の 
 **Q: より高度なサンプルはどこで見つけられますか？**  
 A: 公式ドキュメントには、カスタムサイズ、色、エラー訂正レベルなどをカバーする多数のサンプルが掲載されています。
 
-## FAQ
+**Q: C# 以外のプログラミング言語でも Aspose.BarCode for .NET を使用できますか？**  
+A: Aspose.BarCode は複数のプログラミング言語をサポートしていますが、このチュートリアルは C# に焦点を当てています。
 
-### Q1: C# 以外のプログラミング言語でも Aspose.BarCode for .NET を使用できますか？
+**Q: DataMatrix バーコードで利用可能なエンコーディングモードにはどのようなものがありますか？**  
+A: DataMatrix バーコードは ASCII、C40、Text、Base256 などのさまざまなエンコーディングモードをサポートしています。各モードは異なるデータタイプに適しています。
 
-A1: Aspose.BarCode は複数のプログラミング言語をサポートしていますが、このチュートリアルは C# に焦点を当てています。
+**Q: 生成されたバーコードの外観（サイズや色など）をカスタマイズできますか？**  
+A: はい、Aspose.BarCode はサイズ、色など、バーコードの外観をカスタマイズするための豊富なパラメータを提供しています。
 
-### Q2: DataMatrix バーコードで利用可能なエンコーディングモードにはどのようなものがありますか？
+**Q: Aspose.BarCode for .NET の無料トライアル版はありますか？**  
+A: はい、[here](https://releases.aspose.com/) から無料トライアルで Aspose.BarCode for .NET をお試しできます。
 
-A2: DataMatrix バーコードは ASCII、C40、Text、Base256 などのさまざまなエンコーディングモードをサポートしています。各モードは異なるデータタイプに適しています。
-
-### Q3: 生成されたバーコードの外観（サイズや色など）をカスタマイズできますか？
-
-A3: はい、Aspose.BarCode はサイズ、色など、バーコードの外観をカスタマイズするための豊富なパラメータを提供しています。
-
-### Q4: Aspose.BarCode for .NET の無料トライアル版はありますか？
-
-A4: はい、[here](https://releases.aspose.com/) から無料トライアルで Aspose.BarCode for .NET をお試しできます。
-
-### Q5: Aspose.BarCode for .NET のライセンスはどこで購入できますか？
-
-A5: Aspose のウェブサイトの [here](https://purchase.aspose.com/buy) からライセンスを購入できます。
+**Q: Aspose.BarCode for .NET のライセンスはどこで購入できますか？**  
+A: Aspose のウェブサイトの [here](https://purchase.aspose.com/buy) からライセンスを購入できます。
 
 ---
 

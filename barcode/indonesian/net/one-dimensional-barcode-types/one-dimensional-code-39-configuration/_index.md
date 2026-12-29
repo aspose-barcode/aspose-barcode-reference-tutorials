@@ -81,23 +81,6 @@ Anda sekarang memiliki dua gambar barcode siap pakai: `OneCSCode39WithoutChecksu
 | **Karakter tidak valid dalam data** | Code 39 hanya mendukung alfanumerik dan beberapa simbol khusus. | Gunakan Code 39 extended (`Code39Extended`) yang mendukung seluruh set ASCII, seperti yang ditunjukkan di atas. |
 | **Kesalahan checksum** | Lupa mengatur `IsChecksumEnabled` ketika diperlukan. | Secara eksplisit atur flag ke `EnableChecksum.Yes` atau `No` sesuai skenario Anda. |
 
-## Pertanyaan yang Sering Diajukan (FAQ):
-
-### Q: Bisakah saya menggunakan Aspose.BarCode untuk .NET dengan bahasa pemrograman lain?
-A: Aspose.BarCode terutama dirancang untuk .NET, tetapi Aspose juga menawarkan perpustakaan barcode untuk platform lain.
-
-### Q: Apakah ada opsi lisensi yang tersedia untuk Aspose.BarCode untuk .NET?
-A: Ya, Anda dapat menjelajahi opsi lisensi dan meminta lisensi sementara di situs Aspose: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Apakah Aspose.BarCode untuk .NET cocok untuk aplikasi web?
-A: Ya, Aspose.BarCode untuk .NET dapat digunakan dalam aplikasi web, menjadikannya cocok untuk berbagai proyek pengembangan.
-
-### Q: Bisakah saya menyesuaikan tampilan barcode yang dihasilkan?
-A: Tentu saja, Anda dapat menyesuaikan berbagai aspek barcode, termasuk ukuran, warna, dan font.
-
-### Q: Di mana saya dapat mendapatkan dukungan atau mengajukan pertanyaan tentang Aspose.BarCode untuk .NET?
-A: Anda dapat menemukan jawaban atas pertanyaan Anda dan mencari dukungan di forum Aspose.BarCode: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## Pertanyaan Tambahan yang Sering Diajukan
 
 **Q: Apa perbedaan antara barcode dengan checksum dan tanpa checksum?**  
@@ -111,6 +94,21 @@ A: Ya, Aspose.BarCode mendukung JPEG, BMP, GIF, TIFF, dan lainnya—cukup ubah e
 
 **Q: Apakah ada cara menghasilkan barcode di aplikasi web tanpa menulis ke disk?**  
 A: Anda dapat menyimpan ke `MemoryStream` dan mengembalikan array byte langsung ke klien.
+
+**Q: Bisakah saya menggunakan Aspose.BarCode untuk .NET dengan bahasa pemrograman lain?**  
+A: Aspose.BarCode terutama dirancang untuk .NET, tetapi Aspose juga menawarkan perpustakaan barcode untuk platform lain.
+
+**Q: Apakah ada opsi lisensi yang tersedia untuk Aspose.BarCode untuk .NET?**  
+A: Ya, Anda dapat menjelajahi opsi lisensi dan meminta lisensi sementara di situs Aspose: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Apakah Aspose.BarCode untuk .NET cocok untuk aplikasi web?**  
+A: Ya, Aspose.BarCode untuk .NET dapat digunakan dalam aplikasi web, menjadikannya cocok untuk berbagai proyek pengembangan.
+
+**Q: Bisakah saya menyesuaikan tampilan barcode yang dihasilkan?**  
+A: Tentu saja, Anda dapat menyesuaikan berbagai aspek barcode, termasuk ukuran, warna, dan font.
+
+**Q: Di mana saya dapat mendapatkan dukungan atau mengajukan pertanyaan tentang Aspose.BarCode untuk .NET?**  
+A: Anda dapat menemukan jawaban atas pertanyaan Anda dan mencari dukungan di forum Aspose.BarCode: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## Kesimpulan
 Dengan mengikuti langkah‑langkah sederhana ini, Anda dapat **menghasilkan barcode** gambar di .NET dengan kontrol penuh atas penanganan checksum, format gambar, dan gaya visual. Baik Anda mengelola inventaris, memproses pesanan, atau membangun portal web yang mendukung barcode, Aspose.BarCode untuk .NET menyediakan solusi yang andal dan ramah pengembang.

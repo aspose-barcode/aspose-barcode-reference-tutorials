@@ -164,24 +164,22 @@ A2: Ya, Anda dapat menyesuaikan data yang dikodekan dalam kode batang Aztec, mem
 A3: Ya, Aspose.BarCode untuk .NET kompatibel dengan berbagai versi .NET, menjadikannya cocok untuk berbagai proyek pengembangan .NET.
 
 ### Q4: Bagaimana saya dapat menghasilkan kode batang Aztec dengan Aspose.BarCode dalam aplikasi web?
-A5: Anda dapat menggunakan Aspose.BarCode untuk .NET dalam aplikasi web dengan mengintegrasikannya ke dalam kode Anda, serupa dengan contoh aplikasi desktop yang disediakan dalam tutorial ini.
+A4: Anda dapat menggunakan Aspose.BarCode untuk .NET dalam aplikasi web dengan mengintegrasikannya ke dalam kode Anda, serupa dengan contoh aplikasi desktop yang disediakan dalam tutorial ini.
 
 ### Q5: Di mana saya dapat memperoleh lisensi sementara untuk Aspose.BarCode untuk .NET?
 A5: Jika Anda memerlukan lisensi sementara untuk tujuan pengujian atau evaluasi, Anda dapat memperolehnya dari [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah mengubah rasio aspek memengaruhi kecepatan pemindaian?
+A6: Secara umum, kecepatan pemindaian tetap sama, tetapi rasio ekstrem dapat memaksa pemindai menyesuaikan fokus, yang mungkin sedikit memengaruhi kinerja.
 
-**Q: Apakah mengubah rasio aspek memengaruhi kecepatan pemindaian?**  
-A: Secara umum, kecepatan pemindaian tetap sama, tetapi rasio ekstrem dapat memaksa pemindai menyesuaikan fokus, yang mungkin sedikit memengaruhi kinerja.
+### Q7: Bisakah saya menggunakan format gambar lain seperti JPEG atau SVG?
+A7: Tentu saja. Cukup ganti `BarCodeImageFormat.Png` dengan nilai enum format yang diinginkan.
 
-**Q: Bisakah saya menggunakan format gambar lain seperti JPEG atau SVG?**  
-A: Tentu saja. Cukup ganti `BarCodeImageFormat.Png` dengan nilai enum format yang diinginkan.
+### Q8: Apakah lisensi diperlukan untuk build pengembangan?
+A8: Lisensi sementara sudah cukup untuk pengembangan dan pengujian. Untuk produksi, lisensi penuh disarankan.
 
-**Q: Apakah lisensi diperlukan untuk build pengembangan?**  
-A: Lisensi sementara sudah cukup untuk pengembangan dan pengujian. Untuk produksi, lisensi penuh disarankan.
-
-**Q: Bagaimana cara menangani karakter Unicode dalam teks yang dikodekan?**  
-A: Aspose.BarCode sepenuhnya mendukung Unicode. Contoh `"Åspóse.Barcóde©"` menunjukkan kemampuan ini.
+### Q9: Bagaimana cara menangani karakter Unicode dalam teks yang dikodekan?
+A9: Aspose.BarCode sepenuhnya mendukung Unicode. Contoh `"Åspóse.Barcóde©"` menunjukkan kemampuan ini.
 
 ---
 

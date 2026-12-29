@@ -114,22 +114,20 @@ Ha további példákra van szüksége vagy problémába ütközik, az Aspose kö
 ### Hol kaphatok támogatást és segítséget az Aspose.BarCode for .NET‑hez?
 - Segítséget kérhet és csatlakozhat a közösséghez a [Aspose.BarCode for .NET támogatási fórumban](https://forum.aspose.com/c/barcode/13).
 
-## Gyakran feltett kérdések
+### Generálhatok vonalkódot más formátumokban is, mint a PNG?
+Igen, a `Save` metódus támogatja a BMP, JPEG, GIF, TIFF és további formátumokat a megfelelő `BarCodeImageFormat` megadásával.
 
-**Q: Generálhatok vonalkódot más formátumokban is, mint a PNG?**  
-A: Igen, a `Save` metódus támogatja a BMP, JPEG, GIF, TIFF és további formátumokat a megfelelő `BarCodeImageFormat` megadásával.
+### Hogyan alkalmazhatok egyedi színt a vonalkódra?
+Használja a `gen.Parameters.Barcode.ForeColor` és `gen.Parameters.Barcode.BackColor` beállításokat az előtér és háttér színének meghatározásához.
 
-**Q: Hogyan alkalmazhatok egyedi színt a vonalkódra?**  
-A: Használja a `gen.Parameters.Barcode.ForeColor` és `gen.Parameters.Barcode.BackColor` beállításokat az előtér és háttér színének meghatározásához.
+### Lehet logót beágyazni a vonalkód képbe?
+Az Aspose.BarCode rendelkezik egy `Image` tulajdonsággal, ahol a vonalkód generálása után felülhelyezhet egy logót.
 
-**Q: Lehet logót beágyazni a vonalkód képbe?**  
-A: Az Aspose.BarCode rendelkezik egy `Image` tulajdonsággal, ahol a vonalkód generálása után felülhelyezhet egy logót.
+### Mely .NET verziók támogatottak?
+A könyvtár működik .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, és .NET 6+ verziókkal.
 
-**Q: Mely .NET verziók támogatottak?**  
-A: A könyvtár működik .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, és .NET 6+ verziókkal.
-
-**Q: Hogyan javíthatom a szkennelés megbízhatóságát alacsony felbontású nyomatok esetén?**  
-A: Növelje az `XDimension` értékét, és biztosítsa a megfelelő kontrasztot a vonalkód és a háttér között.
+### Hogyan javíthatom a szkennelés megbízhatóságát alacsony felbontású nyomatok esetén?
+Növelje az `XDimension` értékét, és biztosítsa a megfelelő kontrasztot a vonalkód és a háttér között.
 
 ---
 

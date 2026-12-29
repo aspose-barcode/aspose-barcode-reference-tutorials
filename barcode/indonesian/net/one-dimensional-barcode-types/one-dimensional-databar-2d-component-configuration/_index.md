@@ -114,22 +114,20 @@ Jika Anda membutuhkan contoh lebih banyak atau menemui tantangan, komunitas Aspo
 ### Di mana saya dapat mendapatkan dukungan dan bantuan untuk Aspose.BarCode untuk .NET?
 - Anda dapat mencari bantuan dan berinteraksi dengan komunitas di [forum dukungan Aspose.BarCode untuk .NET](https://forum.aspose.com/c/barcode/13).
 
-## Pertanyaan yang Sering Diajukan
+### Bisakah saya menghasilkan barcode dalam format selain PNG?
+Ya, metode `Save` mendukung BMP, JPEG, GIF, TIFF, dan lainnya dengan menentukan `BarCodeImageFormat` yang sesuai.
 
-**T: Bisakah saya menghasilkan barcode dalam format selain PNG?**  
-J: Ya, metode `Save` mendukung BMP, JPEG, GIF, TIFF, dan lainnya dengan menentukan `BarCodeImageFormat` yang sesuai.
+### Bagaimana cara menerapkan warna khusus pada barcode?
+Gunakan `gen.Parameters.Barcode.ForeColor` dan `gen.Parameters.Barcode.BackColor` untuk mengatur warna latar depan dan latar belakang.
 
-**T: Bagaimana cara menerapkan warna khusus pada barcode?**  
-J: Gunakan `gen.Parameters.Barcode.ForeColor` dan `gen.Parameters.Barcode.BackColor` untuk mengatur warna latar depan dan latar belakang.
+### Apakah memungkinkan menyematkan logo dalam gambar barcode?
+Aspose.BarCode menyediakan properti `Image` dimana Anda dapat menambahkan logo setelah barcode dihasilkan.
 
-**T: Apakah memungkinkan menyematkan logo dalam gambar barcode?**  
-J: Aspose.BarCode menyediakan properti `Image` dimana Anda dapat menambahkan logo setelah barcode dihasilkan.
+### Versi .NET apa yang didukung?
+Pustaka ini bekerja dengan .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
 
-**T: Versi .NET apa yang didukung?**  
-J: Pustaka ini bekerja dengan .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
-
-**T: Bagaimana cara meningkatkan keandalan pemindaian untuk cetakan beresolusi rendah?**  
-J: Tingkatkan nilai `XDimension` dan pastikan kontras yang cukup antara barcode dan latar belakang.
+### Bagaimana cara meningkatkan keandalan pemindaian untuk cetakan beresolusi rendah?
+Tingkatkan nilai `XDimension` dan pastikan kontras yang cukup antara barcode dan latar belakang.
 
 ---
 

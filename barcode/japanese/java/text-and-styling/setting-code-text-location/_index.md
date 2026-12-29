@@ -104,23 +104,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **ファイルパスエラー:** `dataDir` が OS に適したファイルセパレータ（`/` または `\\`）で終わっていることを確認してください。  
 - **サポートされていない文字:** Data Matrix は限られた文字セットのみエンコードできるため、ISO/IEC 16022 標準に含まれない特殊記号は使用しないでください。  
 
-## よくある質問 (FAQs)
-
-### Q: 生成されたバーコードの外観をカスタマイズできますか？
-A: はい、Aspose.BarCode は豊富なカスタマイズオプションを提供しており、色、余白、フォントスタイルを制御できます。
-
-### Q: Aspose.BarCode は Java 8 以降のバージョンと互換性がありますか？
-A: はい、ライブラリは Java 8 およびそれ以降のすべてのリリースで動作します。
-
-### Q: 既存の Java プロジェクトに Aspose.BarCode を統合するには？
-A: Aspose.BarCode の JAR ファイルをプロジェクトのクラスパスに追加し、必要なパッケージをインポートすれば、バーコードの生成がすぐに行えます。
-
-### Q: Aspose.BarCode のトライアル版はありますか？
-A: はい、[here](https://releases.aspose.com/) から無料トライアルを取得して Aspose.BarCode の機能を体験できます。
-
-### Q: Aspose.BarCode のサポートやヘルプはどこで得られますか？
-A: コミュニティ支援と公式サポートは [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) をご覧ください。
-
 ## 追加のよくある質問
 
 **Q: テキストをシンボルの下に配置したバーコードを生成できますか？**  
@@ -131,6 +114,21 @@ A: はい、`EncodeTypes.DATA_MATRIX` を `EncodeTypes.QR` に変更するだけ
 
 **Q: バーコードテキストのフォントサイズを変更するには？**  
 A: `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)` を使用します。
+
+**Q: 生成されたバーコードの外観をカスタマイズできますか？**  
+A: はい、Aspose.BarCode は豊富なカスタマイズオプションを提供しており、色、余白、フォントスタイルを制御できます。
+
+**Q: Aspose.BarCode は Java 8 以降のバージョンと互換性がありますか？**  
+A: はい、ライブラリは Java 8 およびそれ以降のすべてのリリースで動作します。
+
+**Q: 既存の Java プロジェクトに Aspose.BarCode を統合するには？**  
+A: Aspose.BarCode の JAR ファイルをプロジェクトのクラスパスに追加し、必要なパッケージをインポートすれば、バーコードの生成がすぐに行えます。
+
+**Q: Aspose.BarCode のトライアル版はありますか？**  
+A: はい、[here](https://releases.aspose.com/) から無料トライアルを取得して Aspose.BarCode の機能を体験できます。
+
+**Q: Aspose.BarCode のサポートやヘルプはどこで得られますか？**  
+A: コミュニティ支援と公式サポートは [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) をご覧ください。
 
 ## 結論
 

@@ -132,16 +132,14 @@ Abszolút! Az Aspose.BarCode for .NET sokoldalú, és használható különféle
 ### Are there any sample projects or code examples available for Aspose.BarCode for .NET?
 Igen, a dokumentáció [here](https://reference.aspose.com/barcode/net/) részletes kódrészleteket és mintaprojekteket tartalmaz, amelyek segítenek a kezdésben.
 
-## További GYIK (Új linkek nélkül)
+### Can I use this approach for other DataBar types?
+Igen, a `EncodeTypes` felsorolást átállíthatja más DataBar változatokra, például `DatabarLimited` vagy `DatabarExpanded`.
 
-**Q: Can I use this approach for other DataBar types?**  
-A: Igen, a `EncodeTypes` felsorolást átállíthatja más DataBar változatokra, például `DatabarLimited` vagy `DatabarExpanded`.
+### Does the row/column configuration affect the encoded data length?
+Nem, az adat tartalma változatlan marad; csak a vizuális elrendezés módosul.
 
-**Q: Does the row/column configuration affect the encoded data length?**  
-A: Nem, az adat tartalma változatlan marad; csak a vizuális elrendezés módosul.
-
-**Q: Is there a limit to the number of rows or columns?**  
-A: Gyakorlatilag a korlátokat a szkenner olvasási képessége és a biztosított kép felbontása határozza meg.
+### Is there a limit to the number of rows or columns?
+Gyakorlatilag a korlátokat a szkenner olvasási képessége és a biztosított kép felbontása határozza meg.
 
 ## Következtetés
 

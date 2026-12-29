@@ -113,22 +113,20 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 ### أين يمكنني الحصول على الدعم والمساعدة بشأن Aspose.BarCode لـ .NET؟
 - يمكنك طلب المساعدة والتفاعل مع المجتمع في [منتدى دعم Aspose.BarCode لـ .NET](https://forum.aspose.com/c/barcode/13).
 
-## أسئلة شائعة
+### هل يمكنني توليد باركود بصيغ غير PNG؟
+نعم، تدعم طريقة `Save` صيغ BMP، JPEG، GIF، TIFF، وغيرها عبر تحديد `BarCodeImageFormat` المناسب.
 
-**س: هل يمكنني توليد باركود بصيغ غير PNG؟**  
-ج: نعم، تدعم طريقة `Save` صيغ BMP، JPEG، GIF، TIFF، وغيرها عبر تحديد `BarCodeImageFormat` المناسب.
+### كيف أطبق لونًا مخصصًا على الباركود؟
+استخدم `gen.Parameters.Barcode.ForeColor` و `gen.Parameters.Barcode.BackColor` لتحديد ألوان المقدمة والخلفية.
 
-**س: كيف أطبق لونًا مخصصًا على الباركود؟**  
-ج: استخدم `gen.Parameters.Barcode.ForeColor` و `gen.Parameters.Barcode.BackColor` لتحديد ألوان المقدمة والخلفية.
+### هل يمكن تضمين شعار داخل صورة الباركود؟
+توفر Aspose.BarCode خاصية `Image` حيث يمكنك وضع شعار فوق الباركود بعد توليده.
 
-**س: هل يمكن تضمين شعار داخل صورة الباركود؟**  
-ج: توفر Aspose.BarCode خاصية `Image` حيث يمكنك وضع شعار فوق الباركود بعد توليده.
+### ما إصدارات .NET المدعومة؟
+تعمل المكتبة مع .NET Framework 4.5+، .NET Core 3.1+، .NET 5+، و .NET 6+.
 
-**س: ما إصدارات .NET المدعومة؟**  
-ج: تعمل المكتبة مع .NET Framework 4.5+، .NET Core 3.1+، .NET 5+، و .NET 6+.
-
-**س: كيف يمكن تحسين موثوقية القراءة للطباعة منخفضة الدقة؟**  
-ج: زيادة قيمة `XDimension` وضمان تباين كافٍ بين الباركود والخلفية.
+### كيف يمكن تحسين موثوقية القراءة للطباعة منخفضة الدقة؟
+زيادة قيمة `XDimension` وضمان تباين كافٍ بين الباركود والخلفية.
 
 ---
 

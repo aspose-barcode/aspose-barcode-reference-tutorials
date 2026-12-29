@@ -142,34 +142,32 @@ Si vous avez des questions, consultez la documentation officielle ou les forums 
 
 ## FAQ
 
-### Q1 : À quoi sert le code-barres Aztec ?
-A1 : Le code-barres Aztec est couramment utilisé pour encoder des données dans diverses applications, notamment la gestion de documents, la billetterie et le transport.
+### Q1: À quoi sert le code-barres Aztec ?
+A1: Le code-barres Aztec est couramment utilisé pour encoder des données dans diverses applications, notamment la gestion de documents, la billetterie et le transport.
 
-### Q2 : Puis-je personnaliser les données encodées dans un code-barres Aztec ?
-A2 : Oui, vous pouvez personnaliser les données encodées dans un code-barres Aztec, ce qui vous permet de stocker des informations telles que du texte, des URL, etc.
+### Q2: Puis-je personnaliser les données encodées dans un code-barres Aztec ?
+A2: Oui, vous pouvez personnaliser les données encodées dans un code-barres Aztec, ce qui vous permet de stocker des informations telles que du texte, des URL, etc.
 
-### Q3 : Aspose.BarCode pour .NET est-il compatible avec différentes versions de .NET ?
-A3 : Oui, Aspose.BarCode pour .NET est compatible avec diverses versions de .NET, ce qui le rend adapté à un large éventail de projets de développement .NET.
+### Q3: Aspose.BarCode pour .NET est-il compatible avec différentes versions de .NET ?
+A3: Oui, Aspose.BarCode pour .NET est compatible avec diverses versions de .NET, ce qui le rend adapté à un large éventail de projets de développement .NET.
 
-### Q4 : Comment générer des codes-barres Aztec avec Aspose.BarCode dans une application web ?
-A5 : Vous pouvez utiliser Aspose.BarCode pour .NET dans des applications web en l'intégrant à votre code, de manière similaire à l'exemple d'application de bureau fourni dans ce tutoriel.
+### Q4: Comment générer des codes-barres Aztec avec Aspose.BarCode dans une application web ?
+A4: Vous pouvez utiliser Aspose.BarCode pour .NET dans des applications web en l'intégrant à votre code, de manière similaire à l'exemple d'application de bureau fourni dans ce tutoriel.
 
-### Q5 : Où puis-je obtenir une licence temporaire pour Aspose.BarCode pour .NET ?
-A5 : Si vous avez besoin d'une licence temporaire pour les tests ou l'évaluation, vous pouvez en obtenir une [ici](https://purchase.aspose.com/temporary-license/).
+### Q5: Où puis-je obtenir une licence temporaire pour Aspose.BarCode pour .NET ?
+A5: Si vous avez besoin d'une licence temporaire pour les tests ou l'évaluation, vous pouvez en obtenir une [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées
+### Q6: Le changement du ratio d'aspect affecte-t-il la vitesse de numérisation ?
+A6: En général, la vitesse de numérisation reste la même, mais des ratios extrêmes peuvent obliger le scanner à ajuster la mise au point, ce qui pourrait affecter légèrement les performances.
 
-**Q : Le changement du ratio d'aspect affecte-t-il la vitesse de numérisation ?**  
-A : En général, la vitesse de numérisation reste la même, mais des ratios extrêmes peuvent obliger le scanner à ajuster la mise au point, ce qui pourrait affecter légèrement les performances.
+### Q7: Puis-je utiliser d'autres formats d'image comme JPEG ou SVG ?
+A7: Absolument. Il suffit de remplacer `BarCodeImageFormat.Png` par la valeur d'énumération du format souhaité.
 
-**Q : Puis-je utiliser d'autres formats d'image comme JPEG ou SVG ?**  
-A : Absolument. Il suffit de remplacer `BarCodeImageFormat.Png` par la valeur d'énumération du format souhaité.
+### Q8: Une licence est‑elle requise pour les builds de développement ?
+A8: Une licence temporaire suffit pour le développement et les tests. Pour la production, une licence complète est recommandée.
 
-**Q : Une licence est‑elle requise pour les builds de développement ?**  
-A : Une licence temporaire suffit pour le développement et les tests. Pour la production, une licence complète est recommandée.
-
-**Q : Comment gérer les caractères Unicode dans le texte encodé ?**  
-A : Aspose.BarCode prend pleinement en charge Unicode. L'exemple `"Åspóse.Barcóde©"` illustre cette capacité.
+### Q9: Comment gérer les caractères Unicode dans le texte encodé ?
+A9: Aspose.BarCode prend pleinement en charge Unicode. L'exemple `"Åspóse.Barcóde©"` illustre cette capacité.
 
 ---
 

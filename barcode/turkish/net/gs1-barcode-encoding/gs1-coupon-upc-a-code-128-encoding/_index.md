@@ -203,15 +203,13 @@ A: Kesinlikle. Aspose.BarCode for .NET, barkodlarınızın görünümünü ve da
 ### Q: Aspose.BarCode for .NET tarafından desteklenen başka kodlama türleri var mı?
 A: Evet, Aspose.BarCode for .NET, UPC‑A, Code 128, QR kodları ve daha fazlası dahil olmak üzere çok çeşitli kodlama türlerini destekler. Tam listeyi belgelerde bulabilirsiniz.
 
-## Ek sıkça sorulan sorular
-
-**Q: Kütüphane .NET Core'u destekliyor mu?**  
+### Q: Kütüphane .NET Core'u destekliyor mu?
 A: Evet, Aspose.BarCode for .NET .NET Core 3.1 ve sonraki sürümleri, ayrıca .NET 5/6'yı tam olarak destekler.
 
-**Q: Vektör formatlarında barkod üretebilir miyim?**  
+### Q: Vektör formatlarında barkod üretebilir miyim?
 A: Kesinlikle. `gen.Save()` çağrısında `BarCodeImageFormat.Svg` veya `Pdf` kullanın.
 
-**Q: Barkodun altına insan tarafından okunabilir bir başlık nasıl eklerim?**  
+### Q: Barkodun altına insan tarafından okunabilir bir başlık nasıl eklerim?
 A: `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` ayarlayın ve yazı tipi ayarlarını `CodeTextParameters` aracılığıyla düzenleyin.
 
 ---

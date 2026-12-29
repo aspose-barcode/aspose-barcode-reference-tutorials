@@ -113,22 +113,20 @@ Als je meer voorbeelden nodig hebt of tegen uitdagingen aanloopt, is de Aspose�
 ### Waar kan ik ondersteuning en hulp krijgen voor Aspose.BarCode voor .NET?
 - Je kunt hulp zoeken en deelnemen aan de community op het [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13).
 
-## Frequently Asked Questions
+### Kan ik barcodes genereren in andere formaten dan PNG?
+Ja, de `Save`‑methode ondersteunt BMP, JPEG, GIF, TIFF en meer door het juiste `BarCodeImageFormat` op te geven.
 
-**Q: Kan ik barcodes genereren in andere formaten dan PNG?**  
-A: Ja, de `Save`‑methode ondersteunt BMP, JPEG, GIF, TIFF en meer door het juiste `BarCodeImageFormat` op te geven.
+### Hoe pas ik een aangepaste kleur toe op de barcode?
+Gebruik `gen.Parameters.Barcode.ForeColor` en `gen.Parameters.Barcode.BackColor` om respectievelijk de voor‑ en achtergrondkleur in te stellen.
 
-**Q: Hoe pas ik een aangepaste kleur toe op de barcode?**  
-A: Gebruik `gen.Parameters.Barcode.ForeColor` en `gen.Parameters.Barcode.BackColor` om respectievelijk de voor‑ en achtergrondkleur in te stellen.
+### Is het mogelijk om een logo in de barcode‑afbeelding te embedden?
+Aspose.BarCode biedt een `Image`‑eigenschap waarmee je na het genereren van de barcode een logo kunt overleggen.
 
-**Q: Is het mogelijk om een logo in de barcode‑afbeelding te embedden?**  
-A: Aspose.BarCode biedt een `Image`‑eigenschap waarmee je na het genereren van de barcode een logo kunt overleggen.
+### Welke .NET‑versies worden ondersteund?
+De bibliotheek werkt met .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
 
-**Q: Welke .NET‑versies worden ondersteund?**  
-A: De bibliotheek werkt met .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
-
-**Q: Hoe kan ik de scan‑betrouwbaarheid verbeteren voor low‑resolution prints?**  
-A: Verhoog de `XDimension`‑waarde en zorg voor voldoende contrast tussen de barcode en de achtergrond.
+### Hoe kan ik de scan‑betrouwbaarheid verbeteren voor low‑resolution prints?
+Verhoog de `XDimension`‑waarde en zorg voor voldoende contrast tussen de barcode en de achtergrond.
 
 ---
 

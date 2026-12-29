@@ -107,23 +107,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **File path errors:** Verifiera att `dataDir` slutar med en filseparator (`/` eller `\\`) som är lämplig för ditt OS.  
 - **Unsupported characters:** Data Matrix kan bara koda en begränsad uppsättning tecken; undvik specialsymboler som inte finns i ISO/IEC 16022‑standarden.  
 
-## Vanliga frågor (FAQ)
-
-### Q: Kan jag anpassa utseendet på den genererade streckkoden?
-A: Ja, Aspose.BarCode erbjuder omfattande anpassningsalternativ som låter dig kontrollera färger, marginaler och typsnittsstilar.
-
-### Q: Är Aspose.BarCode kompatibel med Java 8 och senare versioner?
-A: Absolut, biblioteket fungerar med Java 8 och alla efterföljande versioner.
-
-### Q: Hur kan jag integrera Aspose.BarCode i mitt befintliga Java‑projekt?
-A: Lägg till Aspose.BarCode‑JAR‑filerna i ditt projekts classpath, importera de nödvändiga paketen, så är du redo att generera streckkoder.
-
-### Q: Finns det en provversion tillgänglig för Aspose.BarCode?
-A: Ja, du kan utforska funktionerna i Aspose.BarCode genom att skaffa en gratis provversion [här](https://releases.aspose.com/).
-
-### Q: Var kan jag få hjälp eller support för Aspose.BarCode?
-A: Besök [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) för gemenskapsstöd och officiell support.
-
 ## Ytterligare vanliga frågor
 
 **Q: Kan jag generera en streckkod med text placerad under symbolen?**  
@@ -134,6 +117,21 @@ A: Absolut, ändra helt enkelt `EncodeTypes.DATA_MATRIX` till `EncodeTypes.QR`.
 
 **Q: Hur ändrar jag teckenstorleken för barcode text?**  
 A: Använd `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`.
+
+**Q: Kan jag anpassa utseendet på den genererade streckkoden?**  
+A: Ja, Aspose.BarCode erbjuder omfattande anpassningsalternativ som låter dig kontrollera färger, marginaler och typsnittsstilar.
+
+**Q: Är Aspose.BarCode kompatibel med Java 8 och senare versioner?**  
+A: Absolut, biblioteket fungerar med Java 8 och alla efterföljande versioner.
+
+**Q: Hur kan jag integrera Aspose.BarCode i mitt befintliga Java‑projekt?**  
+A: Lägg till Aspose.BarCode‑JAR‑filerna i ditt projekts classpath, importera de nödvändiga paketen, så är du redo att generera streckkoder.
+
+**Q: Finns det en provversion tillgänglig för Aspose.BarCode?**  
+A: Ja, du kan utforska funktionerna i Aspose.BarCode genom att skaffa en gratis provversion [här](https://releases.aspose.com/).
+
+**Q: Var kan jag få hjälp eller support för Aspose.BarCode?**  
+A: Besök [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) för gemenskapsstöd och officiell support.
 
 ## Slutsats
 

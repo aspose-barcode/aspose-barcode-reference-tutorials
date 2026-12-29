@@ -80,23 +80,6 @@ gen.Save($"{path}OneCSCode39WithChecksum.png", BarCodeImageFormat.Png);
 | **Invalid characters in data** | Code 39는 알파벳·숫자와 몇 가지 특수 기호만 지원합니다. | 전체 ASCII 세트를 지원하는 확장 Code 39(`Code39Extended`)를 사용하세요(위 예시 참고). |
 | **Checksum error** | 필요할 때 `IsChecksumEnabled` 설정을 놓쳤습니다. | 시나리오에 따라 플래그를 `EnableChecksum.Yes` 또는 `No`로 명시적으로 설정하세요. |
 
-## 자주 묻는 질문 (FAQ):
-
-### Q: Aspose.BarCode for .NET을 다른 프로그래밍 언어와 함께 사용할 수 있나요?
-A: Aspose.BarCode는 주로 .NET용으로 설계되었지만, Aspose는 다른 플랫폼용 바코드 라이브러리도 제공합니다.
-
-### Q: Aspose.BarCode for .NET에 대한 라이선스 옵션이 있나요?
-A: 예, Aspose 웹사이트에서 라이선스 옵션을 확인하고 임시 라이선스를 요청할 수 있습니다: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Aspose.BarCode for .NET은 웹 애플리케이션에 적합한가요?
-A: 예, Aspose.BarCode for .NET은 웹 애플리케이션에서도 사용할 수 있어 다양한 개발 프로젝트에 적합합니다.
-
-### Q: 생성된 바코드의 외관을 커스터마이즈할 수 있나요?
-A: 물론입니다. 크기, 색상, 폰트 등 바코드의 다양한 속성을 사용자 정의할 수 있습니다.
-
-### Q: Aspose.BarCode for .NET에 대한 지원이나 질문은 어디서 받을 수 있나요?
-A: Aspose.BarCode 포럼에서 질문을 올리고 답변을 받을 수 있습니다: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## 추가 자주 묻는 질문
 
 **Q: 체크섬이 있는 바코드와 없는 바코드의 차이는 무엇인가요?**  
@@ -110,6 +93,21 @@ A: 예, Aspose.BarCode는 JPEG, BMP, GIF, TIFF 등 다양한 형식을 지원합
 
 **Q: 디스크에 저장하지 않고 웹 앱에서 바코드를 생성할 방법이 있나요?**  
 A: `MemoryStream`에 저장한 뒤 바이트 배열을 직접 클라이언트에 반환하면 됩니다.
+
+**Q: Aspose.BarCode for .NET을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+A: Aspose.BarCode는 주로 .NET용으로 설계되었지만, Aspose는 다른 플랫폼용 바코드 라이브러리도 제공합니다.
+
+**Q: Aspose.BarCode for .NET에 대한 라이선스 옵션이 있나요?**  
+A: 예, Aspose 웹사이트에서 라이선스 옵션을 확인하고 임시 라이선스를 요청할 수 있습니다: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Aspose.BarCode for .NET은 웹 애플리케이션에 적합한가요?**  
+A: 예, Aspose.BarCode for .NET은 웹 애플리케이션에서도 사용할 수 있어 다양한 개발 프로젝트에 적합합니다.
+
+**Q: 생성된 바코드의 외관을 커스터마이즈할 수 있나요?**  
+A: 물론입니다. 크기, 색상, 폰트 등 바코드의 다양한 속성을 사용자 정의할 수 있습니다.
+
+**Q: Aspose.BarCode for .NET에 대한 지원이나 질문은 어디서 받을 수 있나요?**  
+A: Aspose.BarCode 포럼에서 질문을 올리고 답변을 받을 수 있습니다: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## 결론
 이 간단한 단계를 따라 하면 .NET에서 체크섬 처리, 이미지 형식, 시각적 스타일을 완벽히 제어하면서 **바코드 이미지**를 생성할 수 있습니다. 재고 관리, 주문 처리, 바코드 기반 웹 포털 구축 등 어떤 시나리오에서도 Aspose.BarCode for .NET은 신뢰할 수 있는 개발자 친화적인 솔루션을 제공합니다.

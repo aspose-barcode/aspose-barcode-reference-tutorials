@@ -157,22 +157,20 @@ A: Ja, pas `generator.Parameters.Image.ForeColor` en `BackColor` aan naar elke `
 **V: Waar kan ik meer geavanceerde voorbeelden vinden?**  
 A: De officiële documentatie bevat tientallen voorbeelden die aangepaste groottes, kleuren en foutcorrectieniveaus behandelen.
 
-## Veelgestelde vragen
+**V: Kan ik Aspose.BarCode for .NET gebruiken met andere programmeertalen naast C#?**  
+A: Aspose.BarCode ondersteunt meerdere programmeertalen, maar deze tutorial richt zich op C#.
 
-### V1: Kan ik Aspose.BarCode for .NET gebruiken met andere programmeertalen naast C#?
-A1: Aspose.BarCode ondersteunt meerdere programmeertalen, maar deze tutorial richt zich op C#.
+**V: Wat zijn de verschillende coderingsmodi beschikbaar in DataMatrix barcodes?**  
+A: DataMatrix barcodes ondersteunen verschillende coderingsmodi, waaronder ASCII, C40, Text en Base256. Elke modus is geschikt voor verschillende soorten gegevens.
 
-### V2: Wat zijn de verschillende coderingsmodi beschikbaar in DataMatrix barcodes?
-A2: DataMatrix barcodes ondersteunen verschillende coderingsmodi, waaronder ASCII, C40, Text en Base256. Elke modus is geschikt voor verschillende soorten gegevens.
+**V: Kan ik het uiterlijk van de gegenereerde barcode aanpassen, zoals de grootte en kleur?**  
+A: Ja, Aspose.BarCode biedt een breed scala aan parameters om het uiterlijk van de barcode aan te passen, inclusief grootte, kleur en meer.
 
-### V3: Kan ik het uiterlijk van de gegenereerde barcode aanpassen, zoals de grootte en kleur?
-A3: Ja, Aspose.BarCode biedt een breed scala aan parameters om het uiterlijk van de barcode aan te passen, inclusief grootte, kleur en meer.
+**V: Is er een gratis proefversie van Aspose.BarCode for .NET beschikbaar?**  
+A: Ja, je kunt Aspose.BarCode for .NET verkennen met een gratis proefversie via [hier](https://releases.aspose.com/).
 
-### V4: Is er een gratis proefversie van Aspose.BarCode for .NET beschikbaar?
-A4: Ja, je kunt Aspose.BarCode for .NET verkennen met een gratis proefversie via [hier](https://releases.aspose.com/).
-
-### V5: Waar kan ik een licentie voor Aspose.BarCode for .NET kopen?
-A5: Je kunt een licentie kopen op de Aspose-website [hier](https://purchase.aspose.com/buy).
+**V: Waar kan ik een licentie voor Aspose.BarCode for .NET kopen?**  
+A: Je kunt een licentie kopen op de Aspose-website [hier](https://purchase.aspose.com/buy).
 
 ---
 

@@ -114,22 +114,20 @@ Se hai bisogno di altri esempi o incontri difficoltà, la community di Aspose è
 ### Dove posso ottenere supporto e assistenza per Aspose.BarCode per .NET?
 - Puoi chiedere aiuto e interagire con la community sul [forum di supporto Aspose.BarCode per .NET](https://forum.aspose.com/c/barcode/13).
 
-## Domande frequenti
+### Posso generare codici a barre in formati diversi da PNG?
+Sì, il metodo `Save` supporta BMP, JPEG, GIF, TIFF e altri specificando il `BarCodeImageFormat` appropriato.
 
-**D: Posso generare codici a barre in formati diversi da PNG?**  
-R: Sì, il metodo `Save` supporta BMP, JPEG, GIF, TIFF e altri specificando il `BarCodeImageFormat` appropriato.
+### Come applico un colore personalizzato al codice a barre?
+Usa `gen.Parameters.Barcode.ForeColor` e `gen.Parameters.Barcode.BackColor` per impostare i colori di primo piano e di sfondo.
 
-**D: Come applico un colore personalizzato al codice a barre?**  
-R: Usa `gen.Parameters.Barcode.ForeColor` e `gen.Parameters.Barcode.BackColor` per impostare i colori di primo piano e di sfondo.
+### È possibile inserire un logo nell'immagine del codice a barre?
+Aspose.BarCode fornisce una proprietà `Image` dove è possibile sovrapporre un logo dopo che il codice a barre è stato generato.
 
-**D: È possibile inserire un logo nell'immagine del codice a barre?**  
-R: Aspose.BarCode fornisce una proprietà `Image` dove è possibile sovrapporre un logo dopo che il codice a barre è stato generato.
+### Quali versioni di .NET sono supportate?
+La libreria funziona con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
 
-**D: Quali versioni di .NET sono supportate?**  
-R: La libreria funziona con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
-
-**D: Come posso migliorare l'affidabilità della scansione per stampe a bassa risoluzione?**  
-R: Aumenta il valore di `XDimension` e assicurati di avere un contrasto sufficiente tra il codice a barre e lo sfondo.
+### Come posso migliorare l'affidabilità della scansione per stampe a bassa risoluzione?
+Aumenta il valore di `XDimension` e assicurati di avere un contrasto sufficiente tra il codice a barre e lo sfondo.
 
 ---
 

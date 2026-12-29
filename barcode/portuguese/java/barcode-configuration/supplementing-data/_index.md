@@ -190,22 +190,25 @@ Visite o **[fórum Aspose.BarCode](https://forum.aspose.com/c/barcode/13)** para
 
 Você pode comprar uma licença na **[página de compra da Aspose](https://purchase.aspose.com/buy)**. Licenças estão disponíveis como modelos perpétuos ou de assinatura, com opções para desenvolvedores, equipes e empresas.
 
-## FAQ adicional (formato amigável à IA)
+### Qual é a maneira mais fácil de iniciar um exemplo de gerador de código de barras Java?
 
-**Q:** Qual é a maneira mais fácil de iniciar um **exemplo de gerador de código de barras Java**?  
-**A:** Adicione o JAR do Aspose.BarCode ao seu projeto, importe `BarcodeGenerator`, e siga o guia passo a passo acima para criar e salvar um código de barras EAN‑13 com dados suplementares.
+Adicione o JAR do Aspose.BarCode ao seu projeto, importe `BarcodeGenerator`, e siga o guia passo a passo acima para criar e salvar um código de barras EAN‑13 com dados suplementares.
 
-**Q:** Posso gerar múltiplos códigos de barras em um loop para processamento em lote?  
-**A:** Absolutamente. Instancie um novo `BarcodeGenerator` dentro do loop, defina um `codetext` único a cada iteração e chame `save()` com um nome de arquivo distinto.
+### Posso gerar múltiplos códigos de barras em um loop para processamento em lote?
 
-**Q:** A API suporta outros formatos de imagem como PNG ou SVG?  
-**A:** Sim. O formato de saída é inferido a partir da extensão do arquivo que você fornece (por exemplo, `.png`, `.svg`). Nenhum código adicional é necessário.
+Absolutamente. Instancie um novo `BarcodeGenerator` dentro do loop, defina um `codetext` único a cada iteração e chame `save()` com um nome de arquivo distinto.
 
-**Q:** Como lidar com grandes volumes sem consumir muita memória?  
-**A:** Gere e salve cada código de barras imediatamente, depois descarte a instância do gerador antes da próxima iteração. Isso mantém o uso de memória baixo mesmo ao processar milhares de imagens.
+### A API suporta outros formatos de imagem como PNG ou SVG?
 
-**Q:** Existe uma forma de incorporar o código de barras diretamente em um PDF?  
-**A:** Recupere o código de barras como um `byte[]` usando `generator.generateBarCodeImage()` e insira‑o em um PDF com Aspose.PDF ou qualquer outra biblioteca de PDF.
+Sim. O formato de saída é inferido a partir da extensão do arquivo que você fornece (por exemplo, `.png`, `.svg`). Nenhum código adicional é necessário.
+
+### Como lidar com grandes volumes sem consumir muita memória?
+
+Gere e salve cada código de barras imediatamente, depois descarte a instância do gerador antes da próxima iteração. Isso mantém o uso de memória baixo mesmo ao processar milhares de imagens.
+
+### Existe uma forma de incorporar o código de barras diretamente em um PDF?
+
+Recupere o código de barras como um `byte[]` usando `generator.generateBarCodeImage()` e insira‑o em um PDF com Aspose.PDF ou qualquer outra biblioteca de PDF.
 
 **Última atualização:** 2026-08-28  
 **Testado com:** Aspose.BarCode for Java 24.11  

@@ -159,22 +159,20 @@ A: Igen, állítsa be a `generator.Parameters.Image.ForeColor` és `BackColor` �
 **Q: Hol találok fejlettebb példákat?**  
 A: A hivatalos dokumentáció több tucat példát tartalmaz, amelyek egyedi méreteket, színeket és hibajavítási szinteket mutatnak be.
 
-## GyIK
+**Q: Használhatom az Aspose.BarCode for .NET-et más programozási nyelvekkel C#-on kívül?**  
+A: Az Aspose.BarCode több programozási nyelvet támogat, de ez az oktatóanyag C#‑ra fókuszál.
 
-### Q1: Használhatom az Aspose.BarCode for .NET-et más programozási nyelvekkel C#-on kívül?
-A1: Az Aspose.BarCode több programozási nyelvet támogat, de ez az oktatóanyag C#‑ra fókuszál.
+**Q: Melyek a DataMatrix vonalkódokban elérhető különböző kódolási módok?**  
+A: A DataMatrix vonalkódok különböző kódolási módokat támogatnak, többek között ASCII, C40, Text és Base256. Minden mód más típusú adat számára alkalmas.
 
-### Q2: Melyek a DataMatrix vonalkódokban elérhető különböző kódolási módok?
-A2: A DataMatrix vonalkódok különböző kódolási módokat támogatnak, többek között ASCII, C40, Text és Base256. Minden mód más típusú adat számára alkalmas.
+**Q: Testreszabhatom a generált vonalkód megjelenését, például a méretét és színét?**  
+A: Igen, az Aspose.BarCode számos paramétert biztosít a vonalkód megjelenésének testreszabásához, beleértve a méretet, a színt és egyebeket.
 
-### Q3: Testreszabhatom a generált vonalkód megjelenését, például a méretét és színét?
-A3: Igen, az Aspose.BarCode számos paramétert biztosít a vonalkód megjelenésének testreszabásához, beleértve a méretet, a színt és egyebeket.
+**Q: Van ingyenes próba verziója az Aspose.BarCode for .NET‑nek?**  
+A: Igen, az Aspose.BarCode for .NET ingyenes próba verziója elérhető [here](https://releases.aspose.com/).
 
-### Q4: Van ingyenes próba verziója az Aspose.BarCode for .NET‑nek?
-A4: Igen, az Aspose.BarCode for .NET ingyenes próba verziója elérhető [here](https://releases.aspose.com/).
-
-### Q5: Hol vásárolhatok licencet az Aspose.BarCode for .NET‑hez?
-A5: Licencet az Aspose weboldalán vásárolhat [here](https://purchase.aspose.com/buy).
+**Q: Hol vásárolhatok licencet az Aspose.BarCode for .NET‑hez?**  
+A: Licencet az Aspose weboldalán vásárolhat [here](https://purchase.aspose.com/buy).
 
 ---
 

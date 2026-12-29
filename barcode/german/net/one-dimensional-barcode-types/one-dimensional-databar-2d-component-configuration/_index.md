@@ -114,22 +114,20 @@ Wenn Sie weitere Beispiele benötigen oder auf Herausforderungen stoßen, ist di
 ### Wo kann ich Unterstützung und Hilfe für Aspose.BarCode für .NET erhalten?
 - Sie können Hilfe erhalten und sich mit der Community im [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13) austauschen.
 
-## Häufig gestellte Fragen
+### Kann ich Barcodes in anderen Formaten als PNG erzeugen?
+Ja, die `Save`‑Methode unterstützt BMP, JPEG, GIF, TIFF und mehr, indem das passende `BarCodeImageFormat` angegeben wird.
 
-**Q: Kann ich Barcodes in anderen Formaten als PNG erzeugen?**  
-A: Ja, die `Save`‑Methode unterstützt BMP, JPEG, GIF, TIFF und mehr, indem das passende `BarCodeImageFormat` angegeben wird.
+### Wie wende ich eine benutzerdefinierte Farbe auf den Barcode an?
+Verwenden Sie `gen.Parameters.Barcode.ForeColor` und `gen.Parameters.Barcode.BackColor`, um Vorder‑ und Hintergrundfarbe festzulegen.
 
-**Q: Wie wende ich eine benutzerdefinierte Farbe auf den Barcode an?**  
-A: Verwenden Sie `gen.Parameters.Barcode.ForeColor` und `gen.Parameters.Barcode.BackColor`, um Vorder‑ und Hintergrundfarbe festzulegen.
+### Ist es möglich, ein Logo in das Barcode‑Bild einzubetten?
+Aspose.BarCode stellt eine `Image`‑Eigenschaft bereit, mit der Sie nach der Barcode‑Erstellung ein Logo überlagern können.
 
-**Q: Ist es möglich, ein Logo in das Barcode‑Bild einzubetten?**  
-A: Aspose.BarCode stellt eine `Image`‑Eigenschaft bereit, mit der Sie nach der Barcode‑Erstellung ein Logo überlagern können.
+### Welche .NET‑Versionen werden unterstützt?
+Die Bibliothek funktioniert mit .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
 
-**Q: Welche .NET‑Versionen werden unterstützt?**  
-A: Die Bibliothek funktioniert mit .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
-
-**Q: Wie kann ich die Scan‑Zuverlässigkeit bei Niedrigauflösungs‑Drucken verbessern?**  
-A: Erhöhen Sie den `XDimension`‑Wert und sorgen Sie für ausreichenden Kontrast zwischen Barcode und Hintergrund.
+### Wie kann ich die Scan‑Zuverlässigkeit bei Niedrigauflösungs‑Drucken verbessern?
+Erhöhen Sie den `XDimension`‑Wert und sorgen Sie für ausreichenden Kontrast zwischen Barcode und Hintergrund.
 
 ---
 

@@ -203,15 +203,13 @@ A: Absolut. Aspose.BarCode for .NET bietet verschiedene Parameter und Einstellun
 ### Q: Gibt es weitere von Aspose.BarCode for .NET unterstützte Kodierungstypen?
 A: Ja, Aspose.BarCode for .NET unterstützt eine breite Palette von Kodierungstypen, einschließlich UPC‑A, Code 128, QR‑Codes und vielen mehr. Die vollständige Liste finden Sie in der Dokumentation.
 
-## Weitere häufig gestellte Fragen
-
-**Q: Unterstützt die Bibliothek .NET Core?**  
+### Q: Unterstützt die Bibliothek .NET Core?
 A: Ja, Aspose.BarCode for .NET unterstützt .NET Core 3.1 und höher sowie .NET 5/6 vollständig.
 
-**Q: Kann ich Barcodes in Vektorformaten erzeugen?**  
+### Q: Kann ich Barcodes in Vektorformaten erzeugen?
 A: Absolut. Verwenden Sie `BarCodeImageFormat.Svg` oder `Pdf`, wenn Sie `gen.Save()` aufrufen.
 
-**Q: Wie füge ich eine menschenlesbare Beschriftung unterhalb des Barcodes hinzu?**  
+### Q: Wie füge ich eine menschenlesbare Beschriftung unterhalb des Barcodes hinzu?
 A: Setzen Sie `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` und passen Sie die Schriftarteinstellungen über `CodeTextParameters` an.
 
 **Letzte Aktualisierung:** 2026-09-03  

@@ -174,25 +174,27 @@ A3: Sì, Aspose.BarCode per .NET è compatibile con varie versioni di .NET, rend
 
 ### Q4: Come posso generare codici a barre Aztec con Aspose.BarCode in un'applicazione web?
 
-A5: Puoi usare Aspose.BarCode per .NET nelle applicazioni web incorporandolo nel tuo codice, similmente all'esempio di applicazione desktop fornito in questo tutorial.
+A4: Puoi usare Aspose.BarCode per .NET nelle applicazioni web incorporandolo nel tuo codice, similmente all'esempio di applicazione desktop fornito in questo tutorial.
 
 ### Q5: Dove posso ottenere una licenza temporanea per Aspose.BarCode per .NET?
 
 A5: Se hai bisogno di una licenza temporanea per test o valutazione, puoi ottenerla da [qui](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
+### Q6: Cambiare il rapporto d'aspetto influisce sulla velocità di scansione?
 
-**Q: Cambiare il rapporto d'aspetto influisce sulla velocità di scansione?**  
-A: Generalmente la velocità di scansione rimane la stessa, ma rapporti estremi possono richiedere allo scanner di regolare la messa a fuoco, influenzando marginalmente le prestazioni.
+A6: Generalmente la velocità di scansione rimane la stessa, ma rapporti estremi possono richiedere allo scanner di regolare la messa a fuoco, influenzando marginalmente le prestazioni.
 
-**Q: Posso usare altri formati immagine come JPEG o SVG?**  
-A: Assolutamente. Basta sostituire `BarCodeImageFormat.Png` con il valore enum del formato desiderato.
+### Q7: Posso usare altri formati immagine come JPEG o SVG?
 
-**Q: È necessaria una licenza per le build di sviluppo?**  
-A: Una licenza temporanea è sufficiente per sviluppo e test. Per la produzione, è consigliata una licenza completa.
+A7: Assolutamente. Basta sostituire `BarCodeImageFormat.Png` con il valore enum del formato desiderato.
 
-**Q: Come gestisco i caratteri Unicode nel testo codificato?**  
-A: Aspose.BarCode supporta pienamente Unicode. Il campione `"Åspóse.Barcóde©"` dimostra questa capacità.
+### Q8: È necessaria una licenza per le build di sviluppo?
+
+A8: Una licenza temporanea è sufficiente per sviluppo e test. Per la produzione, è consigliata una licenza completa.
+
+### Q9: Come gestisco i caratteri Unicode nel testo codificato?
+
+A9: Aspose.BarCode supporta pienamente Unicode. Il campione `"Åspóse.Barcóde©"` dimostra questa capacità.
 
 ---
 

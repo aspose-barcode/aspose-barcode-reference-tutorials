@@ -132,16 +132,14 @@ Zdecydowanie! Aspose.BarCode for .NET jest wszechstronny i może być używany w
 ### Czy dostępne są przykładowe projekty lub przykłady kodu dla Aspose.BarCode for .NET?
 Tak, dokumentacja [tutaj](https://reference.aspose.com/barcode/net/) zawiera szczegółowe przykłady kodu oraz projekty demonstracyjne, które pomogą Ci rozpocząć pracę.
 
-## Dodatkowe FAQ (brak nowych linków)
+### Czy mogę używać tego podejścia dla innych typów DataBar?
+Tak, możesz zmienić wyliczenie `EncodeTypes` na inne warianty DataBar, takie jak `DatabarLimited` lub `DatabarExpanded`.
 
-**P: Czy mogę używać tego podejścia dla innych typów DataBar?**  
-O: Tak, możesz zmienić wyliczenie `EncodeTypes` na inne warianty DataBar, takie jak `DatabarLimited` lub `DatabarExpanded`.
+### Czy konfiguracja wierszy/kolumn wpływa na długość zakodowanych danych?
+Nie, zawartość danych pozostaje niezmieniona; zmienia się jedynie układ wizualny.
 
-**P: Czy konfiguracja wierszy/kolumn wpływa na długość zakodowanych danych?**  
-O: Nie, zawartość danych pozostaje niezmieniona; zmienia się jedynie układ wizualny.
-
-**P: Czy istnieje limit liczby wierszy lub kolumn?**  
-O: Praktycznie limity określa zdolność skanera do odczytu kodu oraz rozdzielczość obrazu, którą dostarczasz.
+### Czy istnieje limit liczby wierszy lub kolumn?
+Praktycznie limity określa zdolność skanera do odczytu kodu oraz rozdzielczość obrazu, którą dostarczasz.
 
 ## Zakończenie
 

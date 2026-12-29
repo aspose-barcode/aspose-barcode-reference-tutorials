@@ -189,22 +189,25 @@ Odwiedź **[forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13)**, aby 
 
 Licencję można zakupić na **[stronie zakupu Aspose](https://purchase.aspose.com/buy)**. Licencje dostępne są w modelu wieczystym lub subskrypcyjnym, z opcjami dla programistów, zespołów i przedsiębiorstw.
 
-## Dodatkowe FAQ (format przyjazny AI)
+### Jaki jest najprostszy sposób, aby rozpocząć przykład generatora kodów kreskowych w Javie?
 
-**Q:** Jaki jest najprostszy sposób, aby rozpocząć **przykład generatora kodów kreskowych w Javie**?  
-**A:** Dodaj plik JAR Aspose.BarCode do swojego projektu, zaimportuj `BarcodeGenerator` i postępuj zgodnie z powyższym przewodnikiem krok po kroku, aby utworzyć i zapisać kod EAN‑13 z danymi dodatkowymi.
+Dodaj plik JAR Aspose.BarCode do swojego projektu, zaimportuj `BarcodeGenerator` i postępuj zgodnie z powyższym przewodnikiem krok po kroku, aby utworzyć i zapisać kod EAN‑13 z danymi dodatkowymi.
 
-**Q:** Czy mogę generować wiele kodów kreskowych w pętli w celu przetwarzania wsadowego?  
-**A:** Oczywiście. Utwórz nową instancję `BarcodeGenerator` wewnątrz pętli, ustaw unikalny `codetext` w każdej iteracji i wywołaj `save()` z odrębną nazwą pliku.
+### Czy mogę generować wiele kodów kreskowych w pętli w celu przetwarzania wsadowego?
 
-**Q:** Czy API obsługuje inne formaty obrazów, takie jak PNG lub SVG?  
-**A:** Tak. Format wyjściowy jest określany na podstawie podanego rozszerzenia pliku (np. `.png`, `.svg`). Nie wymaga dodatkowego kodu.
+Oczywiście. Utwórz nową instancję `BarcodeGenerator` wewnątrz pętli, ustaw unikalny `codetext` w każdej iteracji i wywołaj `save()` z odrębną nazwą pliku.
 
-**Q:** Jak radzić sobie z dużymi wolumenami bez zużywania zbyt dużo pamięci?  
-**A:** Generuj i natychmiast zapisuj każdy kod kreskowy, a następnie odrzuć instancję generatora przed kolejną iteracją. Dzięki temu zużycie pamięci pozostaje niskie, nawet przy przetwarzaniu tysięcy obrazów.
+### Czy API obsługuje inne formaty obrazów, takie jak PNG lub SVG?
 
-**Q:** Czy istnieje sposób, aby osadzić kod kreskowy bezpośrednio w pliku PDF?  
-**A:** Pobierz kod kreskowy jako `byte[]` przy użyciu `generator.generateBarCodeImage()` i wstaw go do PDF-a za pomocą Aspose.PDF lub dowolnej innej biblioteki PDF.
+Tak. Format wyjściowy jest określany na podstawie podanego rozszerzenia pliku (np. `.png`, `.svg`). Nie wymaga dodatkowego kodu.
+
+### Jak radzić sobie z dużymi wolumenami bez zużywania zbyt dużo pamięci?
+
+Generuj i natychmiast zapisuj każdy kod kreskowy, a następnie odrzuć instancję generatora przed kolejną iteracją. Dzięki temu zużycie pamięci pozostaje niskie, nawet przy przetwarzaniu tysięcy obrazów.
+
+### Czy istnieje sposób, aby osadzić kod kreskowy bezpośrednio w pliku PDF?
+
+Pobierz kod kreskowy jako `byte[]` przy użyciu `generator.generateBarCodeImage()` i wstaw go do PDF-a za pomocą Aspose.PDF lub dowolnej innej biblioteki PDF.
 
 ---
 

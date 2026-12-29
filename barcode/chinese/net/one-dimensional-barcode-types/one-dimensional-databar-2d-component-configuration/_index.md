@@ -117,22 +117,25 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 
 - 您可以在 [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13) 寻求帮助并与社区互动。
 
-## 常见问题
+### 我可以生成除 PNG 之外的其他格式的条码吗？
 
-**Q: 我可以生成除 PNG 之外的其他格式的条码吗？**  
-A: 可以，`Save` 方法通过指定相应的 `BarCodeImageFormat` 支持 BMP、JPEG、GIF、TIFF 等多种格式。
+可以，`Save` 方法通过指定相应的 `BarCodeImageFormat` 支持 BMP、JPEG、GIF、TIFF 等多种格式。
 
-**Q: 如何为条码应用自定义颜色？**  
-A: 使用 `gen.Parameters.Barcode.ForeColor` 和 `gen.Parameters.Barcode.BackColor` 设置前景色和背景色。
+### 如何为条码应用自定义颜色？
 
-**Q: 能否在条码图像中嵌入徽标？**  
-A: Aspose.BarCode 提供 `Image` 属性，您可以在条码生成后叠加徽标。
+使用 `gen.Parameters.Barcode.ForeColor` 和 `gen.Parameters.Barcode.BackColor` 设置前景色和背景色。
 
-**Q: 支持哪些 .NET 版本？**  
-A: 该库兼容 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
+### 能否在条码图像中嵌入徽标？
 
-**Q: 如何提升低分辨率打印的扫描可靠性？**  
-A: 增大 `XDimension` 值并确保条码与背景之间有足够的对比度。
+Aspose.BarCode 提供 `Image` 属性，您可以在条码生成后叠加徽标。
+
+### 支持哪些 .NET 版本？
+
+该库兼容 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
+
+### 如何提升低分辨率打印的扫描可靠性？
+
+增大 `XDimension` 值并确保条码与背景之间有足够的对比度。
 
 ---
 

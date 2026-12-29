@@ -131,16 +131,14 @@ Sí, Aspose.BarCode for .NET ofrece amplias opciones de personalización para ge
 ### ¿Hay proyectos de muestra o ejemplos de código disponibles para Aspose.BarCode for .NET?
 Sí, la documentación [aquí](https://reference.aspose.com/barcode/net/) proporciona ejemplos de código detallados y proyectos de muestra para ayudarle a comenzar.
 
-## Preguntas frecuentes adicionales (Sin nuevos enlaces)
+### ¿Puedo usar este enfoque para otros tipos de DataBar?
+Sí, puede cambiar la enumeración `EncodeTypes` a otras variantes de DataBar como `DatabarLimited` o `DatabarExpanded`.
 
-**Q: ¿Puedo usar este enfoque para otros tipos de DataBar?**  
-A: Sí, puede cambiar la enumeración `EncodeTypes` a otras variantes de DataBar como `DatabarLimited` o `DatabarExpanded`.
+### ¿La configuración de filas/columnas afecta la longitud de los datos codificados?
+No, el contenido de los datos permanece igual; solo cambia el diseño visual.
 
-**Q: ¿La configuración de filas/columnas afecta la longitud de los datos codificados?**  
-A: No, el contenido de los datos permanece igual; solo cambia el diseño visual.
-
-**Q: ¿Existe un límite para el número de filas o columnas?**  
-A: Prácticamente, los límites están definidos por la capacidad del escáner para leer el código de barras y la resolución de imagen que proporcione.
+### ¿Existe un límite para el número de filas o columnas?
+Prácticamente, los límites están definidos por la capacidad del escáner para leer el código de barras y la resolución de imagen que proporcione.
 
 ## Conclusión
 

@@ -191,22 +191,25 @@ Evet, Aspose.BarCode, ön plan/arka plan renkleri, insan tarafından okunabilir 
 
 Lisansı **[Aspose purchase page](https://purchase.aspose.com/buy)** üzerinden satın alabilirsiniz. Lisanslar kalıcı veya abonelik modelleri olarak sunulur; geliştiriciler, ekipler ve işletmeler için seçenekler bulunur.
 
-## Ek SSS (AI‑dostu format)
+### barcode generator example Java başlatmanın en kolay yolu nedir?
 
-**S:** **barcode generator example Java** başlatmanın en kolay yolu nedir?  
-**C:** Aspose.BarCode JAR'ını projenize ekleyin, `BarcodeGenerator` sınıfını içe aktarın ve yukarıdaki adım adım kılavuzu izleyerek ek veri içeren bir EAN‑13 barkodu oluşturup kaydedin.
+Aspose.BarCode JAR'ını projenize ekleyin, `BarcodeGenerator` sınıfını içe aktarın ve yukarıdaki adım adım kılavuzu izleyerek ek veri içeren bir EAN‑13 barkodu oluşturup kaydedin.
 
-**S:** Döngü içinde toplu işleme için birden fazla barkod üretebilir miyim?  
-**C:** Kesinlikle. Döngü içinde yeni bir `BarcodeGenerator` örneği oluşturun, her yinelemede benzersiz bir `codetext` ayarlayın ve farklı bir dosya adıyla `save()` çağırın.
+### Döngü içinde toplu işleme için birden fazla barkod üretebilir miyim?
 
-**S:** API PNG veya SVG gibi diğer görüntü formatlarını destekliyor mu?  
-**C:** Evet. Çıktı formatı, sağladığınız dosya uzantısından otomatik olarak belirlenir (ör. `.png`, `.svg`). Ek bir kod gerekmez.
+Kesinlikle. Döngü içinde yeni bir `BarcodeGenerator` örneği oluşturun, her yinelemede benzersiz bir `codetext` ayarlayın ve farklı bir dosya adıyla `save()` çağırın.
 
-**S:** Büyük hacimleri çok fazla bellek tüketmeden nasıl yönetebilirim?  
-**C:** Her barkodu hemen oluşturup kaydedin, ardından bir sonraki yinelemeye geçmeden önce oluşturucu örneğini serbest bırakın. Bu, binlerce görüntü işlenirken bellek kullanımını düşük tutar.
+### API PNG veya SVG gibi diğer görüntü formatlarını destekliyor mu?
 
-**S:** Barkodu doğrudan bir PDF'ye gömebilir miyim?  
-**C:** `generator.generateBarCodeImage()` ile barkodu bir `byte[]` olarak alın ve Aspose.PDF veya başka bir PDF kütüphanesi kullanarak PDF'ye ekleyin.
+Evet. Çıktı formatı, sağladığınız dosya uzantısından otomatik olarak belirlenir (ör. `.png`, `.svg`). Ek bir kod gerekmez.
+
+### Büyük hacimleri çok fazla bellek tüketmeden nasıl yönetebilirim?
+
+Her barkodu hemen oluşturup kaydedin, ardından bir sonraki yinelemeye geçmeden önce oluşturucu örneğini serbest bırakın. Bu, binlerce görüntü işlenirken bellek kullanımını düşük tutar.
+
+### Barkodu doğrudan bir PDF'ye gömebilir miyim?
+
+`generator.generateBarCodeImage()` ile barkodu bir `byte[]` olarak alın ve Aspose.PDF veya başka bir PDF kütüphanesi kullanarak PDF'ye ekleyin.
 
 ---
 

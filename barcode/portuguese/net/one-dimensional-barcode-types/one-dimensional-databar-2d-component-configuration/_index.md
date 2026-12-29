@@ -114,22 +114,20 @@ Se precisar de mais exemplos ou encontrar desafios, a comunidade Aspose é um ó
 ### Onde posso obter suporte e assistência para o Aspose.BarCode para .NET?
 - Você pode buscar ajuda e interagir com a comunidade no [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13).
 
-## Perguntas Frequentes
+### Posso gerar códigos de barras em formatos diferentes de PNG?
+Sim, o método `Save` suporta BMP, JPEG, GIF, TIFF e mais, bastando especificar o `BarCodeImageFormat` adequado.
 
-**Q: Posso gerar códigos de barras em formatos diferentes de PNG?**  
-A: Sim, o método `Save` suporta BMP, JPEG, GIF, TIFF e mais, bastando especificar o `BarCodeImageFormat` adequado.
+### Como aplico uma cor personalizada ao código de barras?
+Use `gen.Parameters.Barcode.ForeColor` e `gen.Parameters.Barcode.BackColor` para definir as cores de primeiro plano e de fundo.
 
-**Q: Como aplico uma cor personalizada ao código de barras?**  
-A: Use `gen.Parameters.Barcode.ForeColor` e `gen.Parameters.Barcode.BackColor` para definir as cores de primeiro plano e de fundo.
+### É possível incorporar um logotipo na imagem do código de barras?
+O Aspose.BarCode fornece a propriedade `Image` onde você pode sobrepor um logotipo após a geração do código de barras.
 
-**Q: É possível incorporar um logotipo na imagem do código de barras?**  
-A: O Aspose.BarCode fornece a propriedade `Image` onde você pode sobrepor um logotipo após a geração do código de barras.
+### Quais versões do .NET são suportadas?
+A biblioteca funciona com .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, e .NET 6+.
 
-**Q: Quais versões do .NET são suportadas?**  
-A: A biblioteca funciona com .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, e .NET 6+.
-
-**Q: Como melhorar a confiabilidade de leitura em impressões de baixa resolução?**  
-A: Aumente o valor de `XDimension` e garanta contraste suficiente entre o código de barras e o fundo.
+### Como melhorar a confiabilidade de leitura em impressões de baixa resolução?
+Aumente o valor de `XDimension` e garanta contraste suficiente entre o código de barras e o fundo.
 
 ---
 

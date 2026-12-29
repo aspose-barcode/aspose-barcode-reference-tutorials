@@ -114,22 +114,20 @@ Si necesita más ejemplos o se encuentra con desafíos, la comunidad de Aspose e
 ### ¿Dónde puedo obtener soporte y asistencia con Aspose.BarCode para .NET?
 - Puede buscar ayuda y participar en la comunidad en el [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13).
 
-## Preguntas frecuentes adicionales
+### ¿Puedo generar códigos de barras en formatos diferentes a PNG?
+Sí, el método `Save` soporta BMP, JPEG, GIF, TIFF y más, especificando el `BarCodeImageFormat` correspondiente.
 
-**P: ¿Puedo generar códigos de barras en formatos diferentes a PNG?**  
-R: Sí, el método `Save` soporta BMP, JPEG, GIF, TIFF y más, especificando el `BarCodeImageFormat` correspondiente.
+### ¿Cómo aplico un color personalizado al código de barras?
+Use `gen.Parameters.Barcode.ForeColor` y `gen.Parameters.Barcode.BackColor` para establecer los colores de primer plano y fondo.
 
-**P: ¿Cómo aplico un color personalizado al código de barras?**  
-R: Use `gen.Parameters.Barcode.ForeColor` y `gen.Parameters.Barcode.BackColor` para establecer los colores de primer plano y fondo.
+### ¿Es posible incrustar un logotipo en la imagen del código de barras?
+Aspose.BarCode proporciona una propiedad `Image` donde puede superponer un logotipo después de generar el código de barras.
 
-**P: ¿Es posible incrustar un logotipo en la imagen del código de barras?**  
-R: Aspose.BarCode proporciona una propiedad `Image` donde puede superponer un logotipo después de generar el código de barras.
+### ¿Qué versiones de .NET son compatibles?
+La biblioteca funciona con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, y .NET 6+.
 
-**P: ¿Qué versiones de .NET son compatibles?**  
-R: La biblioteca funciona con .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, y .NET 6+.
-
-**P: ¿Cómo puedo mejorar la fiabilidad de escaneo para impresiones de baja resolución?**  
-R: Aumente el valor de `XDimension` y asegúrese de que haya suficiente contraste entre el código de barras y el fondo.
+### ¿Cómo puedo mejorar la fiabilidad de escaneo para impresiones de baja resolución?
+Aumente el valor de `XDimension` y asegúrese de que haya suficiente contraste entre el código de barras y el fondo.
 
 ---
 

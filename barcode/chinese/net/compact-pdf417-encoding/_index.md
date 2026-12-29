@@ -260,6 +260,21 @@ Aspose.BarCode 允许您设置 `ErrorLevel` 属性（0‑8）。更高的级别�
 
 ## 常见问题解答
 
+**问：在紧凑 PDF417 条形码中，我可以存储的最大数据量是多少？**  
+答：这取决于错误纠正级别和字符集，但通常可以编码数千字节的数据。
+
+**问：PDF417 的错误纠正与其他条形码类型有何不同？**  
+答：PDF417 使用 Reed‑Solomon 码，您可以在 0（无纠正）到 8（高冗余）之间选择级别，从而对可靠性进行细粒度控制。
+
+**问：我可以在 .NET Core 控制台应用中生成紧凑 PDF417 条形码吗？**  
+答：可以。Aspose.BarCode for .NET 完全支持 .NET Core 3.1 及更高版本。
+
+**问：是否可以自定义条形码的前景色和背景色？**  
+答：当然。使用生成器的 `ForeColor` 和 `BackColor` 属性即可匹配您的 UI 主题。
+
+**问：是否需要安装额外的字体或资源？**  
+答：不需要外部字体；库内部已处理所有渲染。
+
 提供在 C# 环境下使用 Aspose.BarCode for .NET 生成 PDF417 条码的完整分步教程。
 ### [生成 PDF417 条形码 C# – Aspose.BarCode 完整指南](./generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)
 
@@ -288,23 +303,6 @@ Aspose.BarCode 允许您设置 `ErrorLevel` 属性（0‑8）。更高的级别�
 ### [如何在 C# 中使用 Aspose.Barcode 生成条形码](./how-to-generate-barcode-using-aspose-barcode-in-c/)
 
 ### [C# 条码读取器教程 – 步骤读取宏 PDF417 条码](./c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-
-## 常见问题
-
-**问：在紧凑 PDF417 条形码中，我可以存储的最大数据量是多少？**  
-答：这取决于错误纠正级别和字符集，但通常可以编码数千字节的数据。
-
-**问：PDF417 的错误纠正与其他条形码类型有何不同？**  
-答：PDF417 使用 Reed‑Solomon 码，您可以在 0（无纠正）到 8（高冗余）之间选择级别，从而对可靠性进行细粒度控制。
-
-**问：我可以在 .NET Core 控制台应用中生成紧凑 PDF417 条形码吗？**  
-答：可以。Aspose.BarCode for .NET 完全支持 .NET Core 3.1 及更高版本。
-
-**问：是否可以自定义条形码的前景色和背景色？**  
-答：当然。使用生成器的 `ForeColor` 和 `BackColor` 属性即可匹配您的 UI 主题。
-
-**问：是否需要安装额外的字体或资源？**  
-答：不需要外部字体；库内部已处理所有渲染。
 
 ---
 

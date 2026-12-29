@@ -157,27 +157,20 @@ A: 是的，调整 `generator.Parameters.Image.ForeColor` 和 `BackColor` 为任
 **Q: 我在哪里可以找到更高级的示例？**  
 A: 官方文档包含数十个示例，涵盖自定义尺寸、颜色和错误纠正级别等。
 
-## 常见问答
+**Q: 我可以在 C# 之外的其他编程语言中使用 Aspose.BarCode for .NET 吗？**  
+A: Aspose.BarCode 支持多种编程语言，但本教程侧重于 C#。
 
-### Q1: 我可以在 C# 之外的其他编程语言中使用 Aspose.BarCode for .NET 吗？
+**Q: DataMatrix 条码有哪些不同的编码模式？**  
+A: DataMatrix 条码支持多种编码模式，包括 ASCII、C40、Text 和 Base256。每种模式适用于不同类型的数据。
 
-A1: Aspose.BarCode 支持多种编程语言，但本教程侧重于 C#。
+**Q: 我可以自定义生成的条码外观，例如尺寸和颜色吗？**  
+A: 是的，Aspose.BarCode 提供广泛的参数来自定义条码外观，包括尺寸、颜色等。
 
-### Q2: DataMatrix 条码有哪些不同的编码模式？
+**Q: 是否提供 Aspose.BarCode for .NET 的免费试用版？**  
+A: 是的，您可以从[此处](https://releases.aspose.com/)获取 Aspose.BarCode for .NET 的免费试用版。
 
-A2: DataMatrix 条码支持多种编码模式，包括 ASCII、C40、Text 和 Base256。每种模式适用于不同类型的数据。
-
-### Q3: 我可以自定义生成的条码外观，例如尺寸和颜色吗？
-
-A3: 是的，Aspose.BarCode 提供广泛的参数来自定义条码外观，包括尺寸、颜色等。
-
-### Q4: 是否提供 Aspose.BarCode for .NET 的免费试用版？
-
-A4: 是的，您可以从[此处](https://releases.aspose.com/)获取 Aspose.BarCode for .NET 的免费试用版。
-
-### Q5: 我可以在哪里购买 Aspose.BarCode for .NET 的许可证？
-
-A5: 您可以在 Aspose 网站的[此处](https://purchase.aspose.com/buy)购买许可证。
+**Q: 我可以在哪里购买 Aspose.BarCode for .NET 的许可证？**  
+A: 您可以在 Aspose 网站的[此处](https://purchase.aspose.com/buy)购买许可证。
 
 ---
 

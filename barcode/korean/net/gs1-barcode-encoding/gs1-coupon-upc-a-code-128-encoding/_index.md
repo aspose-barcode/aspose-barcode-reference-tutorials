@@ -201,15 +201,13 @@ A: 물론입니다. Aspose.BarCode for .NET은 바코드 외관 및 동작을 �
 ### Q: Aspose.BarCode for .NET이 지원하는 다른 인코딩 유형이 있나요?
 A: 네, Aspose.BarCode for .NET은 UPC‑A, Code 128, QR 코드 등 다양한 인코딩 유형을 지원합니다. 전체 목록은 문서에서 확인할 수 있습니다.
 
-## 추가 자주 묻는 질문
-
-**Q: 라이브러리가 .NET Core를 지원하나요?**  
+### Q: 라이브러리가 .NET Core를 지원하나요?
 A: 네, Aspose.BarCode for .NET은 .NET Core 3.1 및 이후 버전, 그리고 .NET 5/6을 완전히 지원합니다.
 
-**Q: 벡터 형식으로 바코드를 생성할 수 있나요?**  
+### Q: 벡터 형식으로 바코드를 생성할 수 있나요?
 A: 물론입니다. `gen.Save()` 호출 시 `BarCodeImageFormat.Svg` 또는 `Pdf`를 사용하면 벡터 형식으로 저장할 수 있습니다.
 
-**Q: 바코드 아래에 사람이 읽을 수 있는 캡션을 추가하려면 어떻게 해야 하나요?**  
+### Q: 바코드 아래에 사람이 읽을 수 있는 캡션을 추가하려면 어떻게 해야 하나요?
 A: `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` 로 설정하고 `CodeTextParameters`를 통해 글꼴 등을 조정하면 됩니다.
 
 ---

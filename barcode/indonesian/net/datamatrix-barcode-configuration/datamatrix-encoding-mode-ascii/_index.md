@@ -158,27 +158,20 @@ A: Ya, sesuaikan `generator.Parameters.Image.ForeColor` dan `BackColor` ke nilai
 **Q: Di mana saya dapat menemukan contoh yang lebih lanjutan?**  
 A: Dokumentasi resmi berisi puluhan contoh yang mencakup ukuran khusus, warna, dan tingkat koreksi kesalahan.
 
-## FAQ
+**Q: Bisakah saya menggunakan Aspose.BarCode untuk .NET dengan bahasa pemrograman lain selain C#?**  
+A: Aspose.BarCode mendukung beberapa bahasa pemrograman, tetapi tutorial ini berfokus pada C#.
 
-### Q1: Bisakah saya menggunakan Aspose.BarCode untuk .NET dengan bahasa pemrograman lain selain C#?
+**Q: Apa saja mode enkoding yang tersedia dalam kode batang DataMatrix?**  
+A: Kode batang DataMatrix mendukung berbagai mode enkoding, termasuk ASCII, C40, Text, dan Base256. Setiap mode cocok untuk jenis data yang berbeda.
 
-A1: Aspose.BarCode mendukung beberapa bahasa pemrograman, tetapi tutorial ini berfokus pada C#.
+**Q: Bisakah saya menyesuaikan tampilan kode batang yang dihasilkan, seperti ukuran dan warnanya?**  
+A: Ya, Aspose.BarCode menyediakan beragam parameter untuk menyesuaikan tampilan kode batang, termasuk ukuran, warna, dan lainnya.
 
-### Q2: Apa saja mode enkoding yang tersedia dalam kode batang DataMatrix?
+**Q: Apakah ada versi percobaan gratis Aspose.BarCode untuk .NET yang tersedia?**  
+A: Ya, Anda dapat menjelajahi Aspose.BarCode untuk .NET dengan versi percobaan gratis dari [here](https://releases.aspose.com/).
 
-A2: Kode batang DataMatrix mendukung berbagai mode enkoding, termasuk ASCII, C40, Text, dan Base256. Setiap mode cocok untuk jenis data yang berbeda.
-
-### Q3: Bisakah saya menyesuaikan tampilan kode batang yang dihasilkan, seperti ukuran dan warnanya?
-
-A3: Ya, Aspose.BarCode menyediakan beragam parameter untuk menyesuaikan tampilan kode batang, termasuk ukuran, warna, dan lainnya.
-
-### Q4: Apakah ada versi percobaan gratis Aspose.BarCode untuk .NET yang tersedia?
-
-A4: Ya, Anda dapat menjelajahi Aspose.BarCode untuk .NET dengan versi percobaan gratis dari [here](https://releases.aspose.com/).
-
-### Q5: Di mana saya dapat membeli lisensi untuk Aspose.BarCode untuk .NET?
-
-A5: Anda dapat membeli lisensi dari situs web Aspose [here](https://purchase.aspose.com/buy).
+**Q: Di mana saya dapat membeli lisensi untuk Aspose.BarCode untuk .NET?**  
+A: Anda dapat membeli lisensi dari situs web Aspose [here](https://purchase.aspose.com/buy).
 
 ---
 

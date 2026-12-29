@@ -187,22 +187,25 @@ Aspose.BarCode for Java 設計可在 Java 8 至 Java 21 之間運作，涵�
 
 您可於 **[Aspose purchase page](https://purchase.aspose.com/buy)** 購買授權。授權提供永久或訂閱模式，並有針對開發者、團隊與企業的方案。
 
-## 其他常見問答（AI 友好格式）
+### 開始 barcode generator example Java 最簡單的方法是什麼？
 
-**Q:** 開始 **barcode generator example Java** 最簡單的方法是什麼？  
-**A:** 將 Aspose.BarCode JAR 加入專案，匯入 `BarcodeGenerator`，並依照上述逐步指南建立並儲存帶有補充資料的 EAN‑13 條碼。
+將 Aspose.BarCode JAR 加入專案，匯入 `BarcodeGenerator`，並依照上述逐步指南建立並儲存帶有補充資料的 EAN‑13 條碼。
 
-**Q:** 我可以在迴圈中批次產生多個條碼嗎？  
-**A:** 當然可以。在迴圈內實例化新的 `BarcodeGenerator`，每次設定唯一的 `codetext`，並以不同的檔名呼叫 `save()`。
+### 我可以在迴圈中批次產生多個條碼嗎？
 
-**Q:** API 是否支援其他影像格式，如 PNG 或 SVG？  
-**A:** 支援。輸出格式會根據您提供的檔案副檔名自動推斷（例如 `.png`、`.svg`），不需額外程式碼。
+當然可以。在迴圈內實例化新的 `BarcodeGenerator`，每次設定唯一的 `codetext`，並以不同的檔名呼叫 `save()`。
 
-**Q:** 如何在處理大量條碼時避免過度佔用記憶體？  
-**A:** 立即產生並儲存每個條碼，然後在下一次迭代前釋放產生器實例。即使處理數千張影像，也能保持低記憶體使用量。
+### API 是否支援其他影像格式，如 PNG 或 SVG？
 
-**Q:** 有沒有方法直接將條碼嵌入 PDF？  
-**A:** 使用 `generator.generateBarCodeImage()` 取得 `byte[]`，再以 Aspose.PDF 或其他 PDF 函式庫將其插入 PDF 中。
+支援。輸出格式會根據您提供的檔案副檔名自動推斷（例如 `.png`、`.svg`），不需額外程式碼。
+
+### 如何在處理大量條碼時避免過度佔用記憶體？
+
+立即產生並儲存每個條碼，然後在下一次迭代前釋放產生器實例。即使處理數千張影像，也能保持低記憶體使用量。
+
+### 有沒有方法直接將條碼嵌入 PDF？
+
+使用 `generator.generateBarCodeImage()` 取得 `byte[]`，再以 Aspose.PDF 或其他 PDF 函式庫將其插入 PDF 中。
 
 **最後更新：** 2026-08-28  
 **測試環境：** Aspose.BarCode for Java 24.11  

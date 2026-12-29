@@ -100,23 +100,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **Lỗi đường dẫn tệp:** Kiểm tra `dataDir` kết thúc bằng dấu phân tách tệp (`/` hoặc `\\`) phù hợp với hệ điều hành của bạn.  
 - **Ký tự không được hỗ trợ:** Data Matrix chỉ có thể mã hoá một tập ký tự hạn chế; tránh các ký hiệu đặc biệt không có trong tiêu chuẩn ISO/IEC 16022.  
 
-## Câu hỏi thường gặp (FAQs)
-
-### H: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo không?
-A: Có, Aspose.BarCode cung cấp các tùy chọn tùy chỉnh phong phú, cho phép bạn kiểm soát màu sắc, lề và kiểu phông chữ.
-
-### H: Aspose.BarCode có tương thích với Java 8 và các phiên bản sau không?
-A: Hoàn toàn, thư viện hoạt động với Java 8 và tất cả các phiên bản tiếp theo.
-
-### H: Làm thế nào tôi có thể tích hợp Aspose.BarCode vào dự án Java hiện có của mình?
-A: Thêm các tệp JAR của Aspose.BarCode vào classpath của dự án, nhập các gói cần thiết, và bạn đã sẵn sàng tạo mã vạch.
-
-### H: Có phiên bản dùng thử cho Aspose.BarCode không?
-A: Có, bạn có thể khám phá các tính năng của Aspose.BarCode bằng cách nhận bản dùng thử miễn phí [tại đây](https://releases.aspose.com/).
-
-### H: Tôi có thể tìm kiếm trợ giúp hoặc hỗ trợ cho Aspose.BarCode ở đâu?
-A: Truy cập [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) để nhận hỗ trợ cộng đồng và hỗ trợ chính thức.
-
 ## Các câu hỏi thường gặp bổ sung
 
 **H: Tôi có thể tạo mã vạch với văn bản nằm dưới biểu tượng không?**  
@@ -127,6 +110,21 @@ A: Chắc chắn, chỉ cần thay đổi `EncodeTypes.DATA_MATRIX` thành `Enco
 
 **H: Làm thế nào để thay đổi kích thước phông chữ của văn bản mã vạch?**  
 A: Sử dụng `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`.
+
+**H: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo không?**  
+A: Có, Aspose.BarCode cung cấp các tùy chọn tùy chỉnh phong phú, cho phép bạn kiểm soát màu sắc, lề và kiểu phông chữ.
+
+**H: Aspose.BarCode có tương thích với Java 8 và các phiên bản sau không?**  
+A: Hoàn toàn, thư viện hoạt động với Java 8 và tất cả các phiên bản tiếp theo.
+
+**H: Làm thế nào tôi có thể tích hợp Aspose.BarCode vào dự án Java hiện có của mình?**  
+A: Thêm các tệp JAR của Aspose.BarCode vào classpath của dự án, nhập các gói cần thiết, và bạn đã sẵn sàng tạo mã vạch.
+
+**H: Có phiên bản dùng thử cho Aspose.BarCode không?**  
+A: Có, bạn có thể khám phá các tính năng của Aspose.BarCode bằng cách nhận bản dùng thử miễn phí [tại đây](https://releases.aspose.com/).
+
+**H: Tôi có thể tìm kiếm trợ giúp hoặc hỗ trợ cho Aspose.BarCode ở đâu?**  
+A: Truy cập [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) để nhận hỗ trợ cộng đồng và hỗ trợ chính thức.
 
 ## Kết luận
 

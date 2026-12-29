@@ -186,23 +186,6 @@ Aspose.BarCode för .NET erbjuder en mångsidig och användarvänlig lösning f�
 
 Om du har frågor eller behöver ytterligare hjälp, tveka inte att besöka [Aspose.BarCode‑dokumentationen](https://reference.aspose.com/barcode/net/) eller söka stöd i [Aspose.BarCode‑forumet](https://forum.aspose.com/c/barcode/13).
 
-## Vanliga frågor (FAQ)
-
-### Q: Kan jag använda Aspose.BarCode för .NET i kommersiella projekt?
-A: Ja, Aspose.BarCode för .NET är lämpligt för både personliga och kommersiella projekt. Du kan köpa en licens på [Aspose.BarCode‑licensköpssida](https://purchase.aspose.com/buy).
-
-### Q: Finns det en gratis provversion av Aspose.BarCode för .NET?
-A: Ja, du kan ladda ner en gratis provversion på [Aspose.BarCode‑gratis provnedladdning](https://releases.aspose.com/). Den låter dig testa bibliotekets funktioner innan du köper.
-
-### Q: Hur kan jag få en tillfällig licens för Aspose.BarCode för .NET?
-A: Om du behöver en tillfällig licens för utvärdering eller testning kan du begära en på [tillfällig licens‑förfrågningssida](https://purchase.aspose.com/temporary-license/).
-
-### Q: Kan jag anpassa utseendet på genererade streckkoder ytterligare?
-A: Absolut. Aspose.BarCode för .NET erbjuder olika parametrar och inställningar för att anpassa både utseende och beteende för dina streckkoder. Du kan utforska dokumentationen för fler detaljer.
-
-### Q: Finns det andra kodningstyper som stöds av Aspose.BarCode för .NET?
-A: Ja, Aspose.BarCode för .NET stödjer ett brett spektrum av kodningstyper, inklusive UPC‑A, Code 128, QR‑koder och många fler. Den kompletta listan finns i dokumentationen.
-
 ## Ytterligare vanliga frågor
 
 **Q: Stöder biblioteket .NET Core?**  
@@ -213,6 +196,21 @@ A: Absolut. Använd `BarCodeImageFormat.Svg` eller `Pdf` när du anropar `gen.Sa
 
 **Q: Hur lägger jag till en människoläsbar bildtext under streckkoden?**  
 A: Sätt `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` och justera teckensnittsinställningarna via `CodeTextParameters`.
+
+**Q: Kan jag använda Aspose.BarCode för .NET i kommersiella projekt?**  
+A: Ja, Aspose.BarCode för .NET är lämpligt för både personliga och kommersiella projekt. Du kan köpa en licens på [Aspose.BarCode‑licensköpssida](https://purchase.aspose.com/buy).
+
+**Q: Finns det en gratis provversion av Aspose.BarCode för .NET?**  
+A: Ja, du kan ladda ner en gratis provversion på [Aspose.BarCode‑gratis provnedladdning](https://releases.aspose.com/). Den låter dig testa bibliotekets funktioner innan du köper.
+
+**Q: Hur kan jag få en tillfällig licens för Aspose.BarCode för .NET?**  
+A: Om du behöver en tillfällig licens för utvärdering eller testning kan du begära en på [tillfällig licens‑förfrågningssida](https://purchase.aspose.com/temporary-license/).
+
+**Q: Kan jag anpassa utseendet på genererade streckkoder ytterligare?**  
+A: Absolut. Aspose.BarCode för .NET erbjuder olika parametrar och inställningar för att anpassa både utseende och beteende för dina streckkoder. Du kan utforska dokumentationen för fler detaljer.
+
+**Q: Finns det andra kodningstyper som stöds av Aspose.BarCode för .NET?**  
+A: Ja, Aspose.BarCode för .NET stödjer ett brett spektrum av kodningstyper, inklusive UPC‑A, Code 128, QR‑koder och många fler. Den kompletta listan finns i dokumentationen.
 
 ---
 

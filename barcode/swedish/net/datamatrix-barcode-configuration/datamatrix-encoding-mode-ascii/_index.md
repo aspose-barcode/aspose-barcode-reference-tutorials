@@ -157,22 +157,20 @@ A: Ja, justera `generator.Parameters.Image.ForeColor` och `BackColor` till valfr
 **Q: Var kan jag hitta mer avancerade exempel?**  
 A: Den officiella dokumentationen innehåller dussintals exempel som täcker anpassade storlekar, färger och felkorrigeringsnivåer.
 
-## FAQ:s
+**Q: Kan jag använda Aspose.BarCode för .NET med andra programmeringsspråk än C#?**  
+A: Aspose.BarCode stödjer flera programmeringsspråk, men den här handledningen fokuserar på C#.
 
-### Q1: Kan jag använda Aspose.BarCode för .NET med andra programmeringsspråk än C#?
-A1: Aspose.BarCode stödjer flera programmeringsspråk, men den här handledningen fokuserar på C#.
+**Q: Vilka olika kodningslägen finns tillgängliga i DataMatrix-streckkoder?**  
+A: DataMatrix-streckkoder stödjer olika kodningslägen, inklusive ASCII, C40, Text och Base256. Varje läge är lämpligt för olika typer av data.
 
-### Q2: Vilka olika kodningslägen finns tillgängliga i DataMatrix-streckkoder?
-A2: DataMatrix-streckkoder stödjer olika kodningslägen, inklusive ASCII, C40, Text och Base256. Varje läge är lämpligt för olika typer av data.
+**Q: Kan jag anpassa utseendet på den genererade streckkoden, såsom dess storlek och färg?**  
+A: Ja, Aspose.BarCode erbjuder ett brett utbud av parametrar för att anpassa streckkodens utseende, inklusive storlek, färg och mer.
 
-### Q3: Kan jag anpassa utseendet på den genererade streckkoden, såsom dess storlek och färg?
-A3: Ja, Aspose.BarCode erbjuder ett brett utbud av parametrar för att anpassa streckkodens utseende, inklusive storlek, färg och mer.
+**Q: Finns det en gratis provversion av Aspose.BarCode för .NET tillgänglig?**  
+A: Ja, du kan utforska Aspose.BarCode för .NET med en gratis provversion från [here](https://releases.aspose.com/).
 
-### Q4: Finns det en gratis provversion av Aspose.BarCode för .NET tillgänglig?
-A4: Ja, du kan utforska Aspose.BarCode för .NET med en gratis provversion från [here](https://releases.aspose.com/).
-
-### Q5: Var kan jag köpa en licens för Aspose.BarCode för .NET?
-A5: Du kan köpa en licens från Aspose-webbplatsen [here](https://purchase.aspose.com/buy).
+**Q: Var kan jag köpa en licens för Aspose.BarCode för .NET?**  
+A: Du kan köpa en licens från Aspose-webbplatsen [here](https://purchase.aspose.com/buy).
 
 ---
 

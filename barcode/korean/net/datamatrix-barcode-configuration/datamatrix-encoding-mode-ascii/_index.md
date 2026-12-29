@@ -157,22 +157,20 @@ A: Yes, adjust `generator.Parameters.Image.ForeColor` and `BackColor` to any `Sy
 **Q: Where can I find more advanced examples?**  
 A: The official documentation contains dozens of samples covering custom sizes, colors, and error‑correction levels.
 
-## FAQ
+**Q: C# 외의 다른 프로그래밍 언어와 함께 Aspose.BarCode for .NET을 사용할 수 있나요?**  
+A: Aspose.BarCode는 여러 프로그래밍 언어를 지원하지만, 이 튜토리얼은 C#에 초점을 맞추고 있습니다.
 
-### Q1: C# 외의 다른 프로그래밍 언어와 함께 Aspose.BarCode for .NET을 사용할 수 있나요?
-A1: Aspose.BarCode는 여러 프로그래밍 언어를 지원하지만, 이 튜토리얼은 C#에 초점을 맞추고 있습니다.
+**Q: DataMatrix 바코드에서 사용할 수 있는 다양한 인코딩 모드는 무엇인가요?**  
+A: DataMatrix 바코드는 ASCII, C40, Text, Base256 등 다양한 인코딩 모드를 지원합니다. 각 모드는 데이터 유형에 따라 최적화됩니다.
 
-### Q2: DataMatrix 바코드에서 사용할 수 있는 다양한 인코딩 모드는 무엇인가요?
-A2: DataMatrix 바코드는 ASCII, C40, Text, Base256 등 다양한 인코딩 모드를 지원합니다. 각 모드는 데이터 유형에 따라 최적화됩니다.
+**Q: 생성된 바코드의 크기와 색상 등 외관을 맞춤 설정할 수 있나요?**  
+A: 예, Aspose.BarCode는 크기, 색상 및 기타 외관을 맞춤 설정할 수 있는 다양한 매개변수를 제공합니다.
 
-### Q3: 생성된 바코드의 크기와 색상 등 외관을 맞춤 설정할 수 있나요?
-A3: 예, Aspose.BarCode는 크기, 색상 및 기타 외관을 맞춤 설정할 수 있는 다양한 매개변수를 제공합니다.
+**Q: Aspose.BarCode for .NET의 무료 체험 버전이 있나요?**  
+A: 예, [여기](https://releases.aspose.com/)에서 무료 체험판을 이용해 볼 수 있습니다.
 
-### Q4: Aspose.BarCode for .NET의 무료 체험 버전이 있나요?
-A4: 예, [여기](https://releases.aspose.com/)에서 무료 체험판을 이용해 볼 수 있습니다.
-
-### Q5: Aspose.BarCode for .NET 라이선스는 어디서 구매할 수 있나요?
-A5: Aspose 웹사이트 [여기](https://purchase.aspose.com/buy)에서 라이선스를 구매할 수 있습니다.
+**Q: Aspose.BarCode for .NET 라이선스는 어디서 구매할 수 있나요?**  
+A: Aspose 웹사이트 [여기](https://purchase.aspose.com/buy)에서 라이선스를 구매할 수 있습니다.
 
 ---
 

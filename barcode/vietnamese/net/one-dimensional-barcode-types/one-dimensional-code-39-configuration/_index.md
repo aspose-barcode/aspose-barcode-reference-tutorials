@@ -80,23 +80,6 @@ Bạn giờ đã có hai hình ảnh mã vạch sẵn sàng sử dụng: `OneCSC
 | **Ký tự không hợp lệ trong dữ liệu** | Code 39 chỉ hỗ trợ các ký tự chữ và số và một vài ký tự đặc biệt. | Sử dụng Code 39 mở rộng (`Code39Extended`) hỗ trợ toàn bộ bộ ASCII, như đã trình bày ở trên. |
 | **Lỗi checksum** | Quên thiết lập `IsChecksumEnabled` khi cần. | Thiết lập rõ ràng cờ thành `EnableChecksum.Yes` hoặc `No` tùy trường hợp. |
 
-## Câu hỏi thường gặp (FAQs):
-
-### Q: Tôi có thể sử dụng Aspose.BarCode cho .NET với các ngôn ngữ lập trình khác không?
-A: Aspose.BarCode chủ yếu được thiết kế cho .NET, nhưng Aspose cũng cung cấp các thư viện mã vạch cho các nền tảng khác.
-
-### Q: Có các tùy chọn cấp phép nào cho Aspose.BarCode cho .NET không?
-A: Có, bạn có thể khám phá các tùy chọn cấp phép và yêu cầu giấy phép tạm thời trên trang web của Aspose: [Cấp phép Aspose.BarCode](https://purchase.aspose.com/temporary-license/).
-
-### Q: Aspose.BarCode cho .NET có phù hợp với các ứng dụng web không?
-A: Có, Aspose.BarCode cho .NET có thể được sử dụng trong các ứng dụng web, phù hợp với nhiều dự án phát triển khác nhau.
-
-### Q: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo không?
-A: Chắc chắn, bạn có thể tùy chỉnh nhiều khía cạnh của mã vạch, bao gồm kích thước, màu sắc và phông chữ.
-
-### Q: Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi về Aspose.BarCode cho .NET ở đâu?
-A: Bạn có thể tìm câu trả lời và nhận hỗ trợ trên diễn đàn Aspose.BarCode: [Diễn đàn Aspose.BarCode](https://forum.aspose.com/c/barcode/13).
-
 ## Các câu hỏi thường gặp bổ sung
 
 **Q: Sự khác nhau giữa mã vạch có checksum và không có checksum là gì?**  
@@ -110,6 +93,21 @@ A: Có, Aspose.BarCode hỗ trợ JPEG, BMP, GIF, TIFF và nhiều định dạn
 
 **Q: Có cách nào tạo mã vạch trong ứng dụng web mà không ghi vào đĩa không?**  
 A: Bạn có thể lưu vào một `MemoryStream` và trả về mảng byte trực tiếp cho client.
+
+**Q: Tôi có thể sử dụng Aspose.BarCode cho .NET với các ngôn ngữ lập trình khác không?**  
+A: Aspose.BarCode chủ yếu được thiết kế cho .NET, nhưng Aspose cũng cung cấp các thư viện mã vạch cho các nền tảng khác.
+
+**Q: Có các tùy chọn cấp phép nào cho Aspose.BarCode cho .NET không?**  
+A: Có, bạn có thể khám phá các tùy chọn cấp phép và yêu cầu giấy phép tạm thời trên trang web của Aspose: [Cấp phép Aspose.BarCode](https://purchase.aspose.com/temporary-license/).
+
+**Q: Aspose.BarCode cho .NET có phù hợp với các ứng dụng web không?**  
+A: Có, Aspose.BarCode cho .NET có thể được sử dụng trong các ứng dụng web, phù hợp với nhiều dự án phát triển khác nhau.
+
+**Q: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo không?**  
+A: Chắc chắn, bạn có thể tùy chỉnh nhiều khía cạnh của mã vạch, bao gồm kích thước, màu sắc và phông chữ.
+
+**Q: Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi về Aspose.BarCode cho .NET ở đâu?**  
+A: Bạn có thể tìm câu trả lời và nhận hỗ trợ trên diễn đàn Aspose.BarCode: [Diễn đàn Aspose.BarCode](https://forum.aspose.com/c/barcode/13).
 
 ## Kết luận
 Bằng cách làm theo các bước đơn giản này, bạn có thể **tạo hình ảnh mã vạch** trong .NET với khả năng kiểm soát đầy đủ checksum, định dạng ảnh và kiểu dáng trực quan. Dù bạn đang quản lý tồn kho, xử lý đơn hàng, hay xây dựng một cổng thông tin web hỗ trợ mã vạch, Aspose.BarCode cho .NET cung cấp giải pháp đáng tin cậy và thân thiện với nhà phát triển.

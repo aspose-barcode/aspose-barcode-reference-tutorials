@@ -192,22 +192,25 @@ Látogassa meg a **[Aspose.BarCode fórumot](https://forum.aspose.com/c/barcode/
 
 Licencet vásárolhat a **[Aspose purchase page](https://purchase.aspose.com/buy)** oldalon. A licencek elérhetők örökös vagy előfizetéses modellben, fejlesztők, csapatok és vállalkozások számára egyaránt.
 
-## További GYIK (AI‑barát formátum)
+### Mi a legegyszerűbb módja egy barcode generator example Java elindításának?
 
-**Q:** Mi a legegyszerűbb módja egy **barcode generator example Java** elindításának?  
-**A:** Adja hozzá az Aspose.BarCode JAR‑t a projektjéhez, importálja a `BarcodeGenerator`‑t, és kövesse a fenti lépésről‑lépésre útmutatót egy EAN‑13 vonalkód létrehozásához és mentéséhez kiegészítő adatokkal.
+Adja hozzá az Aspose.BarCode JAR‑t a projektjéhez, importálja a `BarcodeGenerator`‑t, és kövesse a fenti lépésről‑lépésre útmutatót egy EAN‑13 vonalkód létrehozásához és mentéséhez kiegészítő adatokkal.
 
-**Q:** Generálhatok több vonalkódot egy ciklusban kötegelt feldolgozáshoz?  
-**A:** Természetesen. Hozzon létre egy új `BarcodeGenerator`‑t a cikluson belül, minden iterációban állítson be egy egyedi `codetext`‑et, és hívja a `save()`‑t egyedi fájlnévvel.
+### Generálhatok több vonalkódot egy ciklusban kötegelt feldolgozáshoz?
 
-**Q:** Támogatja az API más képformátumokat, például PNG vagy SVG?  
-**A:** Igen. A kimeneti formátum a megadott fájlkiterjesztésből (pl. `.png`, `.svg`) lesz meghatározva. Nincs szükség további kódra.
+Természetesen. Hozzon létre egy új `BarcodeGenerator`‑t a cikluson belül, minden iterációban állítson be egy egyedi `codetext`‑et, és hívja a `save()`‑t egyedi fájlnévvel.
 
-**Q:** Hogyan kezeljem a nagy mennyiségű adatot anélkül, hogy túl sok memóriát fogyasztana?  
-**A:** Minden vonalkódot azonnal generáljon és mentse, majd dobja el a generator példányt a következő iteráció előtt. Így a memóriahasználat alacsony marad még több ezer kép feldolgozása esetén is.
+### Támogatja az API más képformátumokat, például PNG vagy SVG?
 
-**Q:** Van mód a vonalkód közvetlen beágyazására PDF‑be?  
-**A:** A vonalkódot `byte[]`‑ként kérheti le a `generator.generateBarCodeImage()` metódussal, majd beillesztheti egy PDF‑be az Aspose.PDF vagy bármely más PDF könyvtár segítségével.
+Igen. A kimeneti formátum a megadott fájlkiterjesztésből (pl. `.png`, `.svg`) lesz meghatározva. Nincs szükség további kódra.
+
+### Hogyan kezeljem a nagy mennyiségű adatot anélkül, hogy túl sok memóriát fogyasztana?
+
+Minden vonalkódot azonnal generáljon és mentse, majd dobja el a generator példányt a következő iteráció előtt. Így a memóriahasználat alacsony marad még több ezer kép feldolgozása esetén is.
+
+### Van mód a vonalkód közvetlen beágyazására PDF‑be?
+
+A vonalkódot `byte[]`‑ként kérheti le a `generator.generateBarCodeImage()` metódussal, majd beillesztheti egy PDF‑be az Aspose.PDF vagy bármely más PDF könyvtár segítségével.
 
 ---
 

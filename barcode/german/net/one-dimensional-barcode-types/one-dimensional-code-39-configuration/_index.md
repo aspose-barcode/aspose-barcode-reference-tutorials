@@ -81,23 +81,6 @@ Sie haben jetzt zwei einsatzbereite Barcode‑Bilder: `OneCSCode39WithoutChecksu
 | **Invalid characters in data** | Code 39 unterstützt nur alphanumerische Zeichen und einige Sonderzeichen. | Verwenden Sie das erweiterte Code 39 (`Code39Extended`), das den gesamten ASCII‑Bereich unterstützt, wie oben gezeigt. |
 | **Checksum error** | Vergessen, `IsChecksumEnabled` zu setzen, wenn erforderlich. | Setzen Sie das Flag explizit auf `EnableChecksum.Yes` oder `No`, je nach Szenario. |
 
-## Häufig gestellte Fragen (FAQs):
-
-### Q: Kann ich Aspose.BarCode für .NET mit anderen Programmiersprachen verwenden?
-A: Aspose.BarCode ist primär für .NET konzipiert, aber Aspose bietet Barcode‑Bibliotheken für andere Plattformen an.
-
-### Q: Gibt es Lizenzoptionen für Aspose.BarCode für .NET?
-A: Ja, Sie können Lizenzoptionen erkunden und eine temporäre Lizenz auf der Aspose‑Website anfordern: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Ist Aspose.BarCode für .NET für Webanwendungen geeignet?
-A: Ja, Aspose.BarCode für .NET kann in Webanwendungen eingesetzt werden und ist damit für ein breites Spektrum an Entwicklungsprojekten geeignet.
-
-### Q: Kann ich das Aussehen der erzeugten Barcodes anpassen?
-A: Absolut, Sie können verschiedene Aspekte des Barcodes anpassen, einschließlich Größe, Farben und Schriftarten.
-
-### Q: Wo finde ich Support oder kann Fragen zu Aspose.BarCode für .NET stellen?
-A: Antworten und Support erhalten Sie im Aspose.BarCode‑Forum: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## Zusätzliche häufig gestellte Fragen
 
 **Q: Was ist der Unterschied zwischen einem Barcode mit Prüfsumme und einem ohne?**  
@@ -111,6 +94,21 @@ A: Ja, Aspose.BarCode unterstützt JPEG, BMP, GIF, TIFF und mehr – ändern
 
 **Q: Gibt es eine Möglichkeit, Barcodes in einer Web‑App zu erzeugen, ohne sie auf die Festplatte zu schreiben?**  
 A: Sie können in einen `MemoryStream` speichern und das Byte‑Array direkt an den Client zurückgeben.
+
+**Q: Kann ich Aspose.BarCode für .NET mit anderen Programmiersprachen verwenden?**  
+A: Aspose.BarCode ist primär für .NET konzipiert, aber Aspose bietet Barcode‑Bibliotheken für andere Plattformen an.
+
+**Q: Gibt es Lizenzoptionen für Aspose.BarCode für .NET?**  
+A: Ja, Sie können Lizenzoptionen erkunden und eine temporäre Lizenz auf der Aspose‑Website anfordern: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Ist Aspose.BarCode für .NET für Webanwendungen geeignet?**  
+A: Ja, Aspose.BarCode für .NET kann in Webanwendungen eingesetzt werden und ist damit für ein breites Spektrum an Entwicklungsprojekten geeignet.
+
+**Q: Kann ich das Aussehen der erzeugten Barcodes anpassen?**  
+A: Absolut, Sie können verschiedene Aspekte des Barcodes anpassen, einschließlich Größe, Farben und Schriftarten.
+
+**Q: Wo finde ich Support oder kann Fragen zu Aspose.BarCode für .NET stellen?**  
+A: Antworten und Support erhalten Sie im Aspose.BarCode‑Forum: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## Fazit
 Durch Befolgen dieser einfachen Schritte können Sie **Barcodes generieren** – mit voller Kontrolle über Prüfsummen, Bildformat und visuelle Gestaltung. Ob Sie Inventar verwalten, Bestellungen bearbeiten oder ein barcode‑fähiges Webportal bauen, Aspose.BarCode für .NET bietet eine zuverlässige und entwicklerfreundliche Lösung.

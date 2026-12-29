@@ -227,20 +227,25 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 ## Preguntas frecuentes
 
-**P: ¿Puedo usar este escáner en un entorno de producción?**  
-**R: Sí. Compra una licencia comercial de Aspose.BarCode para eliminar la marca de agua de evaluación y obtener soporte completo.**
+**¿Puedo usar este escáner en un entorno de producción?**
 
-**P: ¿La biblioteca funciona en Linux y macOS?**  
-**R: Absolutamente. Aspose.BarCode para .NET es multiplataforma y se ejecuta en .NET 6+ en Windows, Linux y macOS.**
+**Sí. Compra una licencia comercial de Aspose.BarCode para eliminar la marca de agua de evaluación y obtener soporte completo.**
 
-**P: ¿Cómo manejo imágenes muy grandes sin agotar la memoria?**  
-**R: Usa el constructor `LoadOptions` para habilitar el modo de transmisión, que procesa la imagen en fragmentos en lugar de cargarla completamente en RAM.**
+**¿La biblioteca funciona en Linux y macOS?**
 
-**P: ¿Es posible decodificar imágenes cifradas o protegidas con contraseña?**  
-**R: El lector puede manejar imágenes cifradas con los esquemas de contraseña estándar PNG/JPEG; simplemente proporciona la contraseña mediante `reader.ImagePassword`.**
+**Absolutamente. Aspose.BarCode para .NET es multiplataforma y se ejecuta en .NET 6+ en Windows, Linux y macOS.**
 
-**P: ¿Qué pasa si mi código de barras está parcialmente dañado?**  
-**R: Habilita opciones de corrección de errores como `reader.RecognitionOptions.CorrectErrors = true` para mejorar la resistencia contra daños o ruido.**
+**¿Cómo manejo imágenes muy grandes sin agotar la memoria?**
+
+**Usa el constructor `LoadOptions` para habilitar el modo de transmisión, que procesa la imagen en fragmentos en lugar de cargarla completamente en RAM.**
+
+**¿Es posible decodificar imágenes cifradas o protegidas con contraseña?**
+
+**El lector puede manejar imágenes cifradas con los esquemas de contraseña estándar PNG/JPEG; simplemente proporciona la contraseña mediante `reader.ImagePassword`.**
+
+**¿Qué pasa si mi código de barras está parcialmente dañado?**
+
+**Habilita opciones de corrección de errores como `reader.RecognitionOptions.CorrectErrors = true` para mejorar la resistencia contra daños o ruido.**
 
 ---
 

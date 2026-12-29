@@ -157,22 +157,20 @@ A: Có, điều chỉnh `generator.Parameters.Image.ForeColor` và `BackColor` t
 **Q: Tôi có thể tìm các ví dụ nâng cao hơn ở đâu?**  
 A: Tài liệu chính thức chứa hàng chục mẫu ví dụ về kích thước tùy chỉnh, màu sắc và mức độ sửa lỗi.
 
-## Câu hỏi thường gặp
+**Q: Câu hỏi 1: Tôi có thể sử dụng Aspose.BarCode cho .NET với các ngôn ngữ lập trình khác ngoài C# không?**  
+A: Aspose.BarCode hỗ trợ nhiều ngôn ngữ lập trình, nhưng hướng dẫn này tập trung vào C#.
 
-### Câu hỏi 1: Tôi có thể sử dụng Aspose.BarCode cho .NET với các ngôn ngữ lập trình khác ngoài C# không?
-A1: Aspose.BarCode hỗ trợ nhiều ngôn ngữ lập trình, nhưng hướng dẫn này tập trung vào C#.
+**Q: Câu hỏi 2: Các chế độ mã hóa khác nhau có sẵn trong mã vạch DataMatrix là gì?**  
+A: Mã vạch DataMatrix hỗ trợ nhiều chế độ mã hóa, bao gồm ASCII, C40, Text và Base256. Mỗi chế độ phù hợp với các loại dữ liệu khác nhau.
 
-### Câu hỏi 2: Các chế độ mã hóa khác nhau có sẵn trong mã vạch DataMatrix là gì?
-A2: Mã vạch DataMatrix hỗ trợ nhiều chế độ mã hóa, bao gồm ASCII, C40, Text và Base256. Mỗi chế độ phù hợp với các loại dữ liệu khác nhau.
+**Q: Câu hỏi 3: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo, như kích thước và màu sắc không?**  
+A: Có, Aspose.BarCode cung cấp nhiều tham số để tùy chỉnh giao diện mã vạch, bao gồm kích thước, màu sắc và hơn thế nữa.
 
-### Câu hỏi 3: Tôi có thể tùy chỉnh giao diện của mã vạch được tạo, như kích thước và màu sắc không?
-A3: Có, Aspose.BarCode cung cấp nhiều tham số để tùy chỉnh giao diện mã vạch, bao gồm kích thước, màu sắc và hơn thế nữa.
+**Q: Câu hỏi 4: Có phiên bản dùng thử miễn phí của Aspose.BarCode cho .NET không?**  
+A: Có, bạn có thể khám phá Aspose.BarCode cho .NET với bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 
-### Câu hỏi 4: Có phiên bản dùng thử miễn phí của Aspose.BarCode cho .NET không?
-A4: Có, bạn có thể khám phá Aspose.BarCode cho .NET với bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-### Câu hỏi 5: Tôi có thể mua giấy phép cho Aspose.BarCode cho .NET ở đâu?
-A5: Bạn có thể mua giấy phép từ trang web Aspose [đây](https://purchase.aspose.com/buy).
+**Q: Câu hỏi 5: Tôi có thể mua giấy phép cho Aspose.BarCode cho .NET ở đâu?**  
+A: Bạn có thể mua giấy phép từ trang web Aspose [đây](https://purchase.aspose.com/buy).
 
 ---
 

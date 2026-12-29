@@ -100,23 +100,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **File path errors:** 確認 `dataDir` 以適合您作業系統的檔案分隔符（`/` 或 `\\`）結尾。  
 - **Unsupported characters:** Data Matrix 只能編碼有限的字元集；請避免使用 ISO/IEC 16022 標準未包含的特殊符號。  
 
-## 常見問題 (FAQs)
-
-### Q：我可以自訂產生的條碼外觀嗎？
-A：可以，Aspose.BarCode 提供廣泛的自訂選項，讓您控制顏色、邊距與字型樣式。
-
-### Q：Aspose.BarCode 是否相容於 Java 8 及更高版本？
-A：當然，該函式庫支援 Java 8 以及之後的所有版本。
-
-### Q：我該如何將 Aspose.BarCode 整合到現有的 Java 專案中？
-A：將 Aspose.BarCode 的 JAR 檔案加入專案的 classpath，匯入所需套件，即可開始產生條碼。
-
-### Q：是否提供 Aspose.BarCode 的試用版？
-A：是的，您可透過取得免費試用版於 [here](https://releases.aspose.com/) 來體驗 Aspose.BarCode 的功能。
-
-### Q：我可以在哪裡尋求 Aspose.BarCode 的協助或支援？
-A：請前往 [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) 取得社群協助與官方支援。
-
 ## 其他常見問題
 
 **Q：我可以產生文字位於符號下方的條碼嗎？**  
@@ -127,6 +110,21 @@ A：當然，只需將 `EncodeTypes.DATA_MATRIX` 改為 `EncodeTypes.QR`。
 
 **Q：我該如何變更條碼文字的字型大小？**  
 A：使用 `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`。
+
+**Q: 我可以自訂產生的條碼外觀嗎？**  
+A: 可以，Aspose.BarCode 提供廣泛的自訂選項，讓您控制顏色、邊距與字型樣式。
+
+**Q: Aspose.BarCode 是否相容於 Java 8 及更高版本？**  
+A: 當然，該函式庫支援 Java 8 以及之後的所有版本。
+
+**Q: 我該如何將 Aspose.BarCode 整合到現有的 Java 專案中？**  
+A: 將 Aspose.BarCode 的 JAR 檔案加入專案的 classpath，匯入所需套件，即可開始產生條碼。
+
+**Q: 是否提供 Aspose.BarCode 的試用版？**  
+A: 是的，您可透過取得免費試用版於 [here](https://releases.aspose.com/) 來體驗 Aspose.BarCode 的功能。
+
+**Q: 我可以在哪裡尋求 Aspose.BarCode 的協助或支援？**  
+A: 請前往 [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) 取得社群協助與官方支援。
 
 ## 結論
 

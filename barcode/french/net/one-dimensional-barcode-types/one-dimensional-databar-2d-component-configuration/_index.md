@@ -112,22 +112,20 @@ Si vous avez besoin de plus d'exemples ou rencontrez des difficultés, la commun
 ### Où puis‑je obtenir du support et de l'aide pour Aspose.BarCode pour .NET ?
 - Vous pouvez demander de l'aide et interagir avec la communauté sur le [forum de support Aspose.BarCode pour .NET](https://forum.aspose.com/c/barcode/13).
 
-## Questions fréquemment posées
+### Puis‑je générer des codes‑barres dans des formats autres que PNG ?
+Oui, la méthode `Save` prend en charge BMP, JPEG, GIF, TIFF, et plus en spécifiant le `BarCodeImageFormat` approprié.
 
-**Q : Puis‑je générer des codes‑barres dans des formats autres que PNG ?**  
-A : Oui, la méthode `Save` prend en charge BMP, JPEG, GIF, TIFF, et plus en spécifiant le `BarCodeImageFormat` approprié.
+### Comment appliquer une couleur personnalisée au code‑barres ?
+Utilisez `gen.Parameters.Barcode.ForeColor` et `gen.Parameters.Barcode.BackColor` pour définir les couleurs de premier plan et d'arrière‑plan.
 
-**Q : Comment appliquer une couleur personnalisée au code‑barres ?**  
-A : Utilisez `gen.Parameters.Barcode.ForeColor` et `gen.Parameters.Barcode.BackColor` pour définir les couleurs de premier plan et d'arrière‑plan.
+### Est‑il possible d'intégrer un logo dans l'image du code‑barres ?
+Aspose.BarCode fournit une propriété `Image` où vous pouvez superposer un logo après la génération du code‑barres.
 
-**Q : Est‑il possible d'intégrer un logo dans l'image du code‑barres ?**  
-A : Aspose.BarCode fournit une propriété `Image` où vous pouvez superposer un logo après la génération du code‑barres.
+### Quelles versions de .NET sont prises en charge ?
+La bibliothèque fonctionne avec .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
 
-**Q : Quelles versions de .NET sont prises en charge ?**  
-A : La bibliothèque fonctionne avec .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
-
-**Q : Comment améliorer la fiabilité du scan pour des impressions basse résolution ?**  
-A : Augmentez la valeur de `XDimension` et assurez un contraste suffisant entre le code‑barres et l'arrière‑plan.
+### Comment améliorer la fiabilité du scan pour des impressions basse résolution ?
+Augmentez la valeur de `XDimension` et assurez un contraste suffisant entre le code‑barres et l'arrière‑plan.
 
 ---
 

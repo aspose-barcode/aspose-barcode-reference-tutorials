@@ -114,22 +114,20 @@ Daha fazla örnek ya da sorunla karşılaşırsanız, Aspose topluluğu sorular�
 ### Aspose.BarCode for .NET ile ilgili destek ve yardım nereden alınabilir?
 - [Aspose.BarCode for .NET destek forumu](https://forum.aspose.com/c/barcode/13) üzerinden toplulukla iletişime geçebilir ve yardım alabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### PNG dışındaki formatlarda barkod üretebilir miyim?
+Evet, `Save` yöntemi uygun `BarCodeImageFormat` değerini belirterek BMP, JPEG, GIF, TIFF ve daha fazlasını destekler.
 
-**S: PNG dışındaki formatlarda barkod üretebilir miyim?**  
-C: Evet, `Save` yöntemi uygun `BarCodeImageFormat` değerini belirterek BMP, JPEG, GIF, TIFF ve daha fazlasını destekler.
+### Barkoda özel bir renk uygulayabilir miyim?
+`gen.Parameters.Barcode.ForeColor` ve `gen.Parameters.Barcode.BackColor` kullanarak ön ve arka plan renklerini ayarlayabilirsiniz.
 
-**S: Barkoda özel bir renk uygulayabilir miyim?**  
-C: `gen.Parameters.Barcode.ForeColor` ve `gen.Parameters.Barcode.BackColor` kullanarak ön ve arka plan renklerini ayarlayabilirsiniz.
+### Barkod görüntüsüne bir logo gömebilir miyim?
+Aspose.BarCode, barkod oluşturulduktan sonra bir logo yerleştirmenize olanak tanıyan `Image` özelliği sağlar.
 
-**S: Barkod görüntüsüne bir logo gömebilir miyim?**  
-C: Aspose.BarCode, barkod oluşturulduktan sonra bir logo yerleştirmenize olanak tanıyan `Image` özelliği sağlar.
+### Hangi .NET sürümleri destekleniyor?
+Kütüphane .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ ile çalışır.
 
-**S: Hangi .NET sürümleri destekleniyor?**  
-C: Kütüphane .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ ile çalışır.
-
-**S: Düşük çözünürlüklü baskılarda tarama güvenilirliğini nasıl artırabilirim?**  
-C: `XDimension` değerini artırın ve barkod ile arka plan arasındaki kontrastın yeterli olduğundan emin olun.
+### Düşük çözünürlüklü baskılarda tarama güvenilirliğini nasıl artırabilirim?
+`XDimension` değerini artırın ve barkod ile arka plan arasındaki kontrastın yeterli olduğundan emin olun.
 
 ---
 

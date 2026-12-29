@@ -157,27 +157,20 @@ Kodu çalıştırdıktan sonra, belirttiğiniz klasörde `datamatrix_ascii.png` 
 **S: Daha gelişmiş örnekleri nerede bulabilirim?**  
 **C:** Resmi dokümantasyon, özel boyutlar, renkler ve hata‑düzeltme seviyeleriyle ilgili onlarca örnek içerir.
 
-## SSS
+**S: Aspose.BarCode for .NET'i C# dışındaki diğer programlama dilleriyle kullanabilir miyim?**  
+**C:** Aspose.BarCode birden fazla programlama dilini destekler, ancak bu öğreticide C# odaklanılmıştır.
 
-### S1: Aspose.BarCode for .NET'i C# dışındaki diğer programlama dilleriyle kullanabilir miyim?
+**S: DataMatrix barkodlarında hangi kodlama modları mevcuttur?**  
+**C:** DataMatrix barkodları ASCII, C40, Text ve Base256 dahil olmak üzere çeşitli kodlama modlarını destekler. Her mod farklı veri tipleri için uygundur.
 
-**C1:** Aspose.BarCode birden fazla programlama dilini destekler, ancak bu öğreticide C# odaklanılmıştır.
+**S: Oluşturulan barkodun boyutu ve rengi gibi görünümünü özelleştirebilir miyim?**  
+**C:** Evet, Aspose.BarCode barkod görünümünü özelleştirmek için boyut, renk ve daha fazlasını kapsayan geniş bir parametre yelpazesi sunar.
 
-### S2: DataMatrix barkodlarında hangi kodlama modları mevcuttur?
+**S: Aspose.BarCode for .NET'in ücretsiz deneme sürümü mevcut mu?**  
+**C:** Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) keşfedebilirsiniz.
 
-**C2:** DataMatrix barkodları ASCII, C40, Text ve Base256 dahil olmak üzere çeşitli kodlama modlarını destekler. Her mod farklı veri tipleri için uygundur.
-
-### S3: Oluşturulan barkodun boyutu ve rengi gibi görünümünü özelleştirebilir miyim?
-
-**C3:** Evet, Aspose.BarCode barkod görünümünü özelleştirmek için boyut, renk ve daha fazlasını kapsayan geniş bir parametre yelpazesi sunar.
-
-### S4: Aspose.BarCode for .NET'in ücretsiz deneme sürümü mevcut mu?
-
-**C4:** Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) keşfedebilirsiniz.
-
-### S5: Aspose.BarCode for .NET için lisansı nereden satın alabilirim?
-
-**C5:** Lisansı Aspose web sitesinden [burada](https://purchase.aspose.com/buy) satın alabilirsiniz.
+**S: Aspose.BarCode for .NET için lisansı nereden satın alabilirim?**  
+**C:** Lisansı Aspose web sitesinden [burada](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
 ---
 

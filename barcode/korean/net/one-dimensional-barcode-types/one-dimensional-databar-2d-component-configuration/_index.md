@@ -113,22 +113,20 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 ### Aspose.BarCode for .NET에 대한 지원 및 도움을 어디서 받을 수 있나요?
 - [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13)에서 도움을 받고 커뮤니티와 소통할 수 있습니다.
 
-## 자주 묻는 질문
+### PNG 외의 형식으로 바코드를 생성할 수 있나요?
+예, `Save` 메서드는 적절한 `BarCodeImageFormat`을 지정하여 BMP, JPEG, GIF, TIFF 등 다양한 형식을 지원합니다.
 
-**Q: PNG 외의 형식으로 바코드를 생성할 수 있나요?**  
-A: 예, `Save` 메서드는 적절한 `BarCodeImageFormat`을 지정하여 BMP, JPEG, GIF, TIFF 등 다양한 형식을 지원합니다.
+### 바코드에 사용자 정의 색상을 적용하려면 어떻게 해야 하나요?
+`gen.Parameters.Barcode.ForeColor`와 `gen.Parameters.Barcode.BackColor`를 사용하여 전경색과 배경색을 설정합니다.
 
-**Q: 바코드에 사용자 정의 색상을 적용하려면 어떻게 해야 하나요?**  
-A: `gen.Parameters.Barcode.ForeColor`와 `gen.Parameters.Barcode.BackColor`를 사용하여 전경색과 배경색을 설정합니다.
+### 바코드 이미지에 로고를 삽입할 수 있나요?
+Aspose.BarCode는 바코드 생성 후 로고를 오버레이할 수 있는 `Image` 속성을 제공합니다.
 
-**Q: 바코드 이미지에 로고를 삽입할 수 있나요?**  
-A: Aspose.BarCode는 바코드 생성 후 로고를 오버레이할 수 있는 `Image` 속성을 제공합니다.
+### 지원되는 .NET 버전은 무엇인가요?
+이 라이브러리는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+와 호환됩니다.
 
-**Q: 지원되는 .NET 버전은 무엇인가요?**  
-A: 이 라이브러리는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+와 호환됩니다.
-
-**Q: 저해상도 인쇄물에서 스캔 신뢰성을 향상시키려면 어떻게 해야 하나요?**  
-A: `XDimension` 값을 증가시키고 바코드와 배경 사이에 충분한 대비를 확보하십시오.
+### 저해상도 인쇄물에서 스캔 신뢰성을 향상시키려면 어떻게 해야 하나요?
+`XDimension` 값을 증가시키고 바코드와 배경 사이에 충분한 대비를 확보하십시오.
 
 ---
 

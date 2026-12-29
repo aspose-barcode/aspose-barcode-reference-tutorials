@@ -209,16 +209,17 @@ R : Absolument. Aspose.BarCode for .NET offre divers paramètres et réglages 
 
 R : Oui, Aspose.BarCode for .NET prend en charge un large éventail de types d’encodage, y compris UPC‑A, Code 128, QR codes, et bien d’autres. Vous trouverez la liste complète dans la documentation.
 
-## Questions fréquemment posées supplémentaires
+### Q: La bibliothèque prend‑elle en charge .NET Core ?
 
-**Q : La bibliothèque prend‑elle en charge .NET Core ?**  
-R : Oui, Aspose.BarCode for .NET prend entièrement en charge .NET Core 3.1 et versions ultérieures, ainsi que .NET 5/6.
+R: Oui, Aspose.BarCode for .NET prend entièrement en charge .NET Core 3.1 et versions ultérieures, ainsi que .NET 5/6.
 
-**Q : Puis‑je générer des codes‑barres en formats vectoriels ?**  
-R : Absolument. Utilisez `BarCodeImageFormat.Svg` ou `Pdf` lors de l’appel à `gen.Save()`.
+### Q: Puis‑je générer des codes‑barres en formats vectoriels ?
 
-**Q : Comment ajouter une légende lisible par l’homme sous le code‑barres ?**  
-R : Définissez `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` et ajustez les paramètres de police via `CodeTextParameters`.
+R: Absolument. Utilisez `BarCodeImageFormat.Svg` ou `Pdf` lors de l’appel à `gen.Save()`.
+
+### Q: Comment ajouter une légende lisible par l’homme sous le code‑barres ?
+
+R: Définissez `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` et ajustez les paramètres de police via `CodeTextParameters`.
 
 ---
 

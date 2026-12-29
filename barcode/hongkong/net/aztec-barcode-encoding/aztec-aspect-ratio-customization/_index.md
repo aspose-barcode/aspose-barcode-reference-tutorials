@@ -173,25 +173,27 @@ A3: 是的，Aspose.BarCode for .NET 相容於多種 .NET 版本，適用於廣�
 
 ### Q4: 如何在 Web 應用程式中使用 Aspose.BarCode 產生 Aztec 條碼？
 
-A5: 您可以在 Web 應用程式中加入 Aspose.BarCode for .NET，使用方式與本教學的桌面範例相同。
+A4: 您可以在 Web 應用程式中加入 Aspose.BarCode for .NET，使用方式與本教學的桌面範例相同。
 
 ### Q5: 哪裡可以取得 Aspose.BarCode for .NET 的臨時授權？
 
 A5: 若需測試或評估用的臨時授權，可從 [here](https://purchase.aspose.com/temporary-license/) 取得。
 
-## 常見問題
+### Q6: 更改長寬比會影響掃描速度嗎？
 
-**Q: 更改長寬比會影響掃描速度嗎？**  
-A: 通常掃描速度不會改變，但極端比例可能需要掃描器調整對焦，略微影響效能。
+A6: 通常掃描速度不會改變，但極端比例可能需要掃描器調整對焦，略微影響效能。
 
-**Q: 可以使用 JPEG 或 SVG 等其他圖像格式嗎？**  
-A: 當然可以，只需將 `BarCodeImageFormat.Png` 替換為相應的格式列舉值。
+### Q7: 可以使用 JPEG 或 SVG 等其他圖像格式嗎？
 
-**Q: 開發版需要授權嗎？**  
-A: 開發與測試階段使用臨時授權即可；正式上線建議使用完整授權。
+A7: 當然可以，只需將 `BarCodeImageFormat.Png` 替換為相應的格式列舉值。
 
-**Q: 如何處理編碼文字中的 Unicode 字元？**  
-A: Aspose.BarCode 完全支援 Unicode。示例中的 `"Åspóse.Barcóde©"` 即展示了此功能。
+### Q8: 開發版需要授權嗎？
+
+A8: 開發與測試階段使用臨時授權即可；正式上線建議使用完整授權。
+
+### Q9: 如何處理編碼文字中的 Unicode 字元？
+
+A9: Aspose.BarCode 完全支援 Unicode。示例中的 `"Åspóse.Barcóde©"` 即展示了此功能。
 
 ---
 

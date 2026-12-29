@@ -130,16 +130,14 @@ Aspose.BarCode for .NET 是一个强大的库，允许 .NET 开发者创建、�
 ### 有没有可用的示例项目或代码示例？
 有，文档 [here](https://reference.aspose.com/barcode/net/) 提供了详细的代码示例和示例项目，帮助您快速入门。
 
-## 其他 FAQ（无新链接）
+### 我可以将此方法用于其他 DataBar 类型吗？
+可以，您只需将 `EncodeTypes` 枚举切换为其他 DataBar 变体，如 `DatabarLimited` 或 `DatabarExpanded`。
 
-**Q: 我可以将此方法用于其他 DataBar 类型吗？**  
-A: 可以，您只需将 `EncodeTypes` 枚举切换为其他 DataBar 变体，如 `DatabarLimited` 或 `DatabarExpanded`。
+### 行/列配置会影响编码数据的长度吗？
+不会，数据内容保持不变，仅改变视觉布局。
 
-**Q: 行/列配置会影响编码数据的长度吗？**  
-A: 不会，数据内容保持不变，仅改变视觉布局。
-
-**Q: 行或列的数量是否有限制？**  
-A: 实际上，限制取决于扫描仪的读取能力以及您提供的图像分辨率。
+### 行或列的数量是否有限制？
+实际上，限制取决于扫描仪的读取能力以及您提供的图像分辨率。
 
 ## 结论
 

@@ -112,22 +112,20 @@ If you need more examples or run into challenges, the Aspose community is a grea
 ### Where can I get support and assistance with Aspose.BarCode for .NET?
 - You can seek help and engage with the community at the [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13).
 
-## Frequently asked questions
+### Can I generate barcodes in formats other than PNG?
+Yes, the `Save` method supports BMP, JPEG, GIF, TIFF, and more by specifying the appropriate `BarCodeImageFormat`.
 
-**Q: Can I generate barcodes in formats other than PNG?**  
-A: Yes, the `Save` method supports BMP, JPEG, GIF, TIFF, and more by specifying the appropriate `BarCodeImageFormat`.
+### How do I apply a custom color to the barcode?
+Use `gen.Parameters.Barcode.ForeColor` and `gen.Parameters.Barcode.BackColor` to set foreground and background colors.
 
-**Q: How do I apply a custom color to the barcode?**  
-A: Use `gen.Parameters.Barcode.ForeColor` and `gen.Parameters.Barcode.BackColor` to set foreground and background colors.
+### Is it possible to embed a logo in the barcode image?
+Aspose.BarCode provides a `Image` property where you can overlay a logo after the barcode is generated.
 
-**Q: Is it possible to embed a logo in the barcode image?**  
-A: Aspose.BarCode provides a `Image` property where you can overlay a logo after the barcode is generated.
+### What .NET versions are supported?
+The library works with .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
 
-**Q: What .NET versions are supported?**  
-A: The library works with .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
-
-**Q: How can I improve scanning reliability for low‑resolution prints?**  
-A: Increase the `XDimension` value and ensure sufficient contrast between the barcode and background.
+### How can I improve scanning reliability for low‑resolution prints?
+Increase the `XDimension` value and ensure sufficient contrast between the barcode and background.
 
 ---
 

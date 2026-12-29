@@ -203,15 +203,13 @@ A: Tentu saja. Aspose.BarCode untuk .NET menyediakan berbagai parameter dan peng
 ### Q: Apakah ada tipe enkoding lain yang didukung oleh Aspose.BarCode untuk .NET?
 A: Ya, Aspose.BarCode untuk .NET mendukung beragam tipe enkoding, termasuk UPC‑A, Code 128, QR code, dan banyak lagi. Daftar lengkapnya dapat ditemukan di dokumentasi.
 
-## Pertanyaan tambahan yang sering diajukan
-
-**Q: Apakah library ini mendukung .NET Core?**  
+### Q: Apakah library ini mendukung .NET Core?
 A: Ya, Aspose.BarCode untuk .NET sepenuhnya mendukung .NET Core 3.1 dan versi lebih baru, serta .NET 5/6.
 
-**Q: Dapatkah saya menghasilkan barcode dalam format vektor?**  
+### Q: Dapatkah saya menghasilkan barcode dalam format vektor?
 A: Tentu. Gunakan `BarCodeImageFormat.Svg` atau `Pdf` saat memanggil `gen.Save()`.
 
-**Q: Bagaimana cara menambahkan caption yang dapat dibaca manusia di bawah barcode?**  
+### Q: Bagaimana cara menambahkan caption yang dapat dibaca manusia di bawah barcode?
 A: Atur `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` dan sesuaikan pengaturan font melalui `CodeTextParameters`.
 
 ---

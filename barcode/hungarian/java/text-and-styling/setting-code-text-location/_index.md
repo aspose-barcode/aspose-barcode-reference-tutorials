@@ -101,23 +101,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **Fájl útvonal hibák:** Ellenőrizze, hogy a `dataDir` a megfelelő fájl elválasztóval (`/` vagy `\\`) végződik az operációs rendszernek megfelelően.  
 - **Nem támogatott karakterek:** A Data Matrix csak korlátozott karakterkészletet kódol; kerülje a speciális szimbólumokat, amelyek nincsenek az ISO/IEC 16022 szabványban.  
 
-## Gyakran Ismételt Kérdések (GYIK)
-
-### K: Testreszabhatom a generált vonalkód megjelenését?
-Igen, az Aspose.BarCode kiterjedt testreszabási lehetőségeket biztosít, lehetővé téve a színek, margók és betűstílusok szabályozását.
-
-### K: Az Aspose.BarCode kompatibilis a Java 8 és újabb verziókkal?
-Természetesen, a könyvtár működik a Java 8‑al és minden későbbi kiadással.
-
-### K: Hogyan integrálhatom az Aspose.BarCode-ot a meglévő Java projektembe?
-Adja hozzá az Aspose.BarCode JAR fájlokat a projekt classpath‑jához, importálja a szükséges csomagokat, és már kész a vonalkódok generálására.
-
-### K: Elérhető próba verzió az Aspose.BarCode-hoz?
-Igen, a Aspose.BarCode képességeit ingyenes próba [here](https://releases.aspose.com/) segítségével ismerheti meg.
-
-### K: Hol kaphatok segítséget vagy támogatást az Aspose.BarCode-hoz?
-Látogassa meg az [Aspose.BarCode fórumot](https://forum.aspose.com/c/barcode/13) a közösségi segítségért és hivatalos támogatásért.
-
 ## További gyakran ismételt kérdések
 
 **K: Generálhatok vonalkódot, amelynek a szövege a szimbólum alatt helyezkedik el?**  
@@ -128,6 +111,21 @@ Természetesen, egyszerűen változtassa meg a `EncodeTypes.DATA_MATRIX`‑t `En
 
 **K: Hogyan változtathatom meg a vonalkód szöveg betűméretét?**  
 Használja a `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)` metódust.
+
+**K: Testreszabhatom a generált vonalkód megjelenését?**  
+Igen, az Aspose.BarCode kiterjedt testreszabási lehetőségeket biztosít, lehetővé téve a színek, margók és betűstílusok szabályozását.
+
+**K: Az Aspose.BarCode kompatibilis a Java 8 és újabb verziókkal?**  
+Természetesen, a könyvtár működik a Java 8‑al és minden későbbi kiadással.
+
+**K: Hogyan integrálhatom az Aspose.BarCode-ot a meglévő Java projektembe?**  
+Adja hozzá az Aspose.BarCode JAR fájlokat a projekt classpath‑jához, importálja a szükséges csomagokat, és már kész a vonalkódok generálására.
+
+**K: Elérhető próba verzió az Aspose.BarCode-hoz?**  
+Igen, a Aspose.BarCode képességeit ingyenes próba [here](https://releases.aspose.com/) segítségével ismerheti meg.
+
+**K: Hol kaphatok segítséget vagy támogatást az Aspose.BarCode-hoz?**  
+Látogassa meg az [Aspose.BarCode fórumot](https://forum.aspose.com/c/barcode/13) a közösségi segítségért és hivatalos támogatásért.
 
 ## Következtetés
 

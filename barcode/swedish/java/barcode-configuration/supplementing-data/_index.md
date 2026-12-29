@@ -189,22 +189,25 @@ Besök **[Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13)** för at
 
 Du kan köpa en licens på **[Aspose purchase page](https://purchase.aspose.com/buy)**. Licenser finns som evig licens eller prenumerationsmodeller, med alternativ för utvecklare, team och företag.
 
-## Ytterligare FAQ (AI‑vänligt format)
+### Vad är det enklaste sättet att starta ett barcode generator example Java?
 
-**Q:** Vad är det enklaste sättet att starta ett **barcode generator example Java**?  
-**A:** Lägg till Aspose.BarCode‑JAR‑filen i ditt projekt, importera `BarcodeGenerator`, och följ steg‑för‑steg‑guiden ovan för att skapa och spara en EAN‑13‑streckkod med supplementdata.
+Lägg till Aspose.BarCode‑JAR‑filen i ditt projekt, importera `BarcodeGenerator`, och följ steg‑för‑steg‑guiden ovan för att skapa och spara en EAN‑13‑streckkod med supplementdata.
 
-**Q:** Kan jag generera flera streckkoder i en loop för batch‑bearbetning?  
-**A:** Absolut. Instansiera en ny `BarcodeGenerator` i loopen, sätt ett unikt `codetext` för varje iteration, och anropa `save()` med ett unikt filnamn.
+### Kan jag generera flera streckkoder i en loop för batch‑bearbetning?
 
-**Q:** Stöder API‑et andra bildformat som PNG eller SVG?  
-**A:** Ja. Utdataformatet härleds från filändelsen du anger (t.ex. `.png`, `.svg`). Ingen extra kod behövs.
+Absolut. Instansiera en ny `BarcodeGenerator` i loopen, sätt ett unikt `codetext` för varje iteration, och anropa `save()` med ett unikt filnamn.
 
-**Q:** Hur hanterar jag stora volymer utan att använda för mycket minne?  
-**A:** Generera och spara varje streckkod omedelbart, sedan släpp generator‑instansen innan nästa iteration. Detta håller minnesanvändningen låg även vid bearbetning av tusentals bilder.
+### Stöder API‑et andra bildformat som PNG eller SVG?
 
-**Q:** Finns det ett sätt att bädda in streckkoden direkt i en PDF?  
-**A:** Hämta streckkoden som en `byte[]` med `generator.generateBarCodeImage()` och infoga den i en PDF med Aspose.PDF eller något annat PDF‑bibliotek.
+Ja. Utdataformatet härleds från filändelsen du anger (t.ex. `.png`, `.svg`). Ingen extra kod behövs.
+
+### Hur hanterar jag stora volymer utan att använda för mycket minne?
+
+Generera och spara varje streckkod omedelbart, sedan släpp generator‑instansen innan nästa iteration. Detta håller minnesanvändningen låg även vid bearbetning av tusentals bilder.
+
+### Finns det ett sätt att bädda in streckkoden direkt i en PDF?
+
+Hämta streckkoden som en `byte[]` med `generator.generateBarCodeImage()` och infoga den i en PDF med Aspose.PDF eller något annat PDF‑bibliotek.
 
 ---
 

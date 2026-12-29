@@ -203,15 +203,13 @@ A: Természetesen. Az Aspose.BarCode for .NET különféle paramétereket és be
 ### K: Vannak más kódolási típusok is, amelyeket az Aspose.BarCode for .NET támogat?
 A: Igen, az Aspose.BarCode for .NET számos kódolási típust támogat, beleértve az UPC‑A, Code 128, QR kódokat és még sok mást. A teljes listát a dokumentációban találod.
 
-## További gyakran ismételt kérdések
-
-**Q: Támogatja a könyvtár a .NET Core-t?**  
+### K: Támogatja a könyvtár a .NET Core-t?
 A: Igen, az Aspose.BarCode for .NET teljes mértékben támogatja a .NET Core 3.1-et és későbbi verziókat, valamint a .NET 5/6-ot.
 
-**Q: Generálhatok vonalkódokat vektoros formátumokban?**  
+### K: Generálhatok vonalkódokat vektoros formátumokban?
 A: Természetesen. Használd a `BarCodeImageFormat.Svg` vagy `Pdf` értéket a `gen.Save()` hívásakor.
 
-**Q: Hogyan adhatok ember által olvasható feliratot a vonalkód alá?**  
+### K: Hogyan adhatok ember által olvasható feliratot a vonalkód alá?
 A: Állítsd be a `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;`-t és a betűtípus beállításait a `CodeTextParameters` segítségével.
 
 ---

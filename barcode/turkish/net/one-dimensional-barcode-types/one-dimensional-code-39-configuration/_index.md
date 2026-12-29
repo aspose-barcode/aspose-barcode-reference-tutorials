@@ -81,23 +81,6 @@ Artık iki kullanıma hazır barkod görüntünüz var: `OneCSCode39WithoutCheck
 | **Veride geçersiz karakterler** | Code 39 yalnızca alfanümerik ve birkaç özel sembolü destekler. | Yukarıda gösterildiği gibi tam ASCII desteği sağlayan genişletilmiş Code 39 (`Code39Extended`) kullanın. |
 | **Kontrol toplamı hatası** | Gerekli olduğunda `IsChecksumEnabled` ayarının unutulması. | Senaryonuza göre bayrağı `EnableChecksum.Yes` veya `No` olarak açıkça ayarlayın. |
 
-## Sık Sorulan Sorular (SSS):
-
-### S: Aspose.BarCode for .NET’i başka programlama dilleriyle kullanabilir miyim?
-C: Aspose.BarCode öncelikle .NET için tasarlanmıştır, ancak Aspose diğer platformlar için de barkod kütüphaneleri sunar.
-
-### S: Aspose.BarCode for .NET için lisans seçenekleri mevcut mu?
-C: Evet, lisans seçeneklerini inceleyebilir ve Aspose web sitesinden geçici bir lisans talep edebilirsiniz: [Aspose.BarCode Lisanslama](https://purchase.aspose.com/temporary-license/).
-
-### S: Aspose.BarCode for .NET web uygulamaları için uygun mu?
-C: Evet, Aspose.BarCode for .NET web uygulamalarında kullanılabilir ve geniş bir geliştirme projesi yelpazesi için uygundur.
-
-### S: Oluşturulan barkodların görünümünü özelleştirebilir miyim?
-C: Kesinlikle, barkodun boyutu, renkleri ve yazı tipleri gibi çeşitli yönlerini özelleştirebilirsiniz.
-
-### S: Aspose.BarCode for .NET hakkında destek alabilir veya soru sorabilir miyim?
-C: Sorularınıza yanıt bulabilir ve destek alabilirsiniz; bunun için Aspose.BarCode forumunu ziyaret edin: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## Ek Sık Sorulan Sorular
 
 **S: Kontrol toplamlı bir barkod ile olmayan bir barkod arasındaki fark nedir?**  
@@ -111,6 +94,21 @@ C: Evet, Aspose.BarCode JPEG, BMP, GIF, TIFF ve daha fazlasını destekler—sad
 
 **S: Web uygulamasında diske yazmadan barkod üretmek mümkün mü?**  
 C: Bir `MemoryStream`’e kaydedebilir ve bayt dizisini doğrudan istemciye dönebilirsiniz.
+
+**S: Aspose.BarCode for .NET’i başka programlama dilleriyle kullanabilir miyim?**  
+C: Aspose.BarCode öncelikle .NET için tasarlanmıştır, ancak Aspose diğer platformlar için de barkod kütüphaneleri sunar.
+
+**S: Aspose.BarCode for .NET için lisans seçenekleri mevcut mu?**  
+C: Evet, lisans seçeneklerini inceleyebilir ve Aspose web sitesinden geçici bir lisans talep edebilirsiniz: [Aspose.BarCode Lisanslama](https://purchase.aspose.com/temporary-license/).
+
+**S: Aspose.BarCode for .NET web uygulamaları için uygun mu?**  
+C: Evet, Aspose.BarCode for .NET web uygulamalarında kullanılabilir ve geniş bir geliştirme projesi yelpazesi için uygundur.
+
+**S: Oluşturulan barkodların görünümünü özelleştirebilir miyim?**  
+C: Kesinlikle, barkodun boyutu, renkleri ve yazı tipleri gibi çeşitli yönlerini özelleştirebilirsiniz.
+
+**S: Aspose.BarCode for .NET hakkında destek alabilir veya soru sorabilir miyim?**  
+C: Sorularınıza yanıt bulabilir ve destek alabilirsiniz; bunun için Aspose.BarCode forumunu ziyaret edin: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## Sonuç
 Bu basit adımları izleyerek .NET içinde **barkod görüntüleri** oluşturabilir, kontrol toplamı yönetimi, görüntü formatı ve görsel stil üzerinde tam kontrol sağlayabilirsiniz. İster envanter yönetimi, sipariş işleme, ister barkod‑destekli bir web portalı geliştirme olsun, Aspose.BarCode for .NET güvenilir ve geliştirici‑dostu bir çözümdür.

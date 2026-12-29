@@ -153,23 +153,22 @@ A2: Evet, Aztec barkodda kodlanan veriyi özelleştirebilir, metin, URL'ler ve d
 A3: Evet, Aspose.BarCode for .NET çeşitli .NET sürümleriyle uyumludur ve bu da geniş bir .NET geliştirme projesi yelpazesi için uygundur.
 
 ### Q4: Aspose.BarCode ile bir web uygulamasında Aztec barkod nasıl oluşturulur?
-A5: Aspose.BarCode for .NET'i web uygulamalarında kodunuza entegre ederek kullanabilirsiniz; bu, bu öğreticide verilen masaüstü uygulama örneğine benzer bir yaklaşımdır.
+A4: Aspose.BarCode for .NET'i web uygulamalarında kodunuza entegre ederek kullanabilirsiniz; bu, bu öğreticide verilen masaüstü uygulama örneğine benzer bir yaklaşımdır.
 
 ### Q5: Aspose.BarCode for .NET için geçici lisansı nereden alabilirim?
 A5: Test veya değerlendirme amaçları için geçici bir lisansa ihtiyacınız varsa, bunu [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
 
-## Sık Sorulan Sorular
-**Q: En‑boy oranını değiştirmek tarama hızını etkiler mi?**  
-A: Genel olarak tarama hızı aynı kalır, ancak aşırı oranlar tarayıcının odak ayarlaması yapmasını gerektirebilir ve bu da performansı hafifçe etkileyebilir.
+### Q6: En‑boy oranını değiştirmek tarama hızını etkiler mi?
+A6: Genel olarak tarama hızı aynı kalır, ancak aşırı oranlar tarayıcının odak ayarlaması yapmasını gerektirebilir ve bu da performansı hafifçe etkileyebilir.
 
-**Q: JPEG veya SVG gibi başka görüntü formatları kullanabilir miyim?**  
-A: Kesinlikle. `BarCodeImageFormat.Png` ifadesini istediğiniz format enum değeriyle değiştirmeniz yeterlidir.
+### Q7: JPEG veya SVG gibi başka görüntü formatları kullanabilir miyim?
+A7: Kesinlikle. `BarCodeImageFormat.Png` ifadesini istediğiniz format enum değeriyle değiştirmeniz yeterlidir.
 
-**Q: Geliştirme sürümleri için lisans gerekli mi?**  
-A: Geliştirme ve test için geçici bir lisans yeterlidir. Üretim için tam lisans önerilir.
+### Q8: Geliştirme sürümleri için lisans gerekli mi?
+A8: Geliştirme ve test için geçici bir lisans yeterlidir. Üretim için tam lisans önerilir.
 
-**Q: Kodlanmış metinde Unicode karakterlerini nasıl yönetirim?**  
-A: Aspose.BarCode Unicode’u tam olarak destekler. `"Åspóse.Barcóde©"` örneği bu yeteneği gösterir.
+### Q9: Kodlanmış metinde Unicode karakterlerini nasıl yönetirim?
+A9: Aspose.BarCode Unicode’u tam olarak destekler. `"Åspóse.Barcóde©"` örneği bu yeteneği gösterir.
 
 ---
 

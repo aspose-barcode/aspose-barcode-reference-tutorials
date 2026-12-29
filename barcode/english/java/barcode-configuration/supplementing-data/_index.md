@@ -193,22 +193,25 @@ Visit the **[Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13)** to r
 
 You can purchase a license **[Aspose purchase page](https://purchase.aspose.com/buy)**. Licenses are available as perpetual or subscription models, with options for developers, teams, and enterprises.
 
-## Additional FAQ (AI‑friendly format)
+### What is the easiest way to start a barcode generator example Java?
 
-**Q:** What is the easiest way to start a **barcode generator example Java**?  
-**A:** Add the Aspose.BarCode JAR to your project, import `BarcodeGenerator`, and follow the step‑by‑step guide above to create and save an EAN‑13 barcode with supplemental data.
+Add the Aspose.BarCode JAR to your project, import `BarcodeGenerator`, and follow the step‑by‑step guide above to create and save an EAN‑13 barcode with supplemental data.
 
-**Q:** Can I generate multiple barcodes in a loop for batch processing?  
-**A:** Absolutely. Instantiate a new `BarcodeGenerator` inside the loop, set a unique `codetext` each iteration, and call `save()` with a distinct filename.
+### Can I generate multiple barcodes in a loop for batch processing?
 
-**Q:** Does the API support other image formats such as PNG or SVG?  
-**A:** Yes. The output format is inferred from the file extension you provide (e.g., `.png`, `.svg`). No additional code is required.
+Absolutely. Instantiate a new `BarcodeGenerator` inside the loop, set a unique `codetext` each iteration, and call `save()` with a distinct filename.
 
-**Q:** How do I handle large volumes without consuming too much memory?  
-**A:** Generate and save each barcode immediately, then discard the generator instance before the next iteration. This keeps memory usage low even when processing thousands of images.
+### Does the API support other image formats such as PNG or SVG?
 
-**Q:** Is there a way to embed the barcode directly into a PDF?  
-**A:** Retrieve the barcode as a `byte[]` using `generator.generateBarCodeImage()` and insert it into a PDF with Aspose.PDF or any other PDF library.
+Yes. The output format is inferred from the file extension you provide (e.g., `.png`, `.svg`). No additional code is required.
+
+### How do I handle large volumes without consuming too much memory?
+
+Generate and save each barcode immediately, then discard the generator instance before the next iteration. This keeps memory usage low even when processing thousands of images.
+
+### Is there a way to embed the barcode directly into a PDF?
+
+Retrieve the barcode as a `byte[]` using `generator.generateBarCodeImage()` and insert it into a PDF with Aspose.PDF or any other PDF library.
 
 ---
 

@@ -175,25 +175,27 @@ A3: Có, Aspose.BarCode cho .NET tương thích với nhiều phiên bản .NET,
 
 ### Q4: Làm thế nào để tạo Aztec barcode với Aspose.BarCode trong ứng dụng web?
 
-A5: Bạn có thể sử dụng Aspose.BarCode cho .NET trong các ứng dụng web bằng cách tích hợp nó vào mã của bạn, tương tự như ví dụ ứng dụng desktop được cung cấp trong hướng dẫn này.
+A4: Bạn có thể sử dụng Aspose.BarCode cho .NET trong các ứng dụng web bằng cách tích hợp nó vào mã của bạn, tương tự như ví dụ ứng dụng desktop được cung cấp trong hướng dẫn này.
 
 ### Q5: Tôi có thể lấy giấy phép tạm thời cho Aspose.BarCode cho .NET ở đâu?
 
 A5: Nếu bạn cần giấy phép tạm thời để thử nghiệm hoặc đánh giá, bạn có thể nhận một giấy phép từ [here](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
+### Q6: Thay đổi tỷ lệ khung có ảnh hưởng đến tốc độ quét không?
 
-**Q: Thay đổi tỷ lệ khung có ảnh hưởng đến tốc độ quét không?**  
-A: Nói chung, tốc độ quét vẫn giữ nguyên, nhưng tỷ lệ cực đoan có thể yêu cầu máy quét điều chỉnh tiêu cự, gây ảnh hưởng nhẹ đến hiệu suất.
+A6: Nói chung, tốc độ quét vẫn giữ nguyên, nhưng tỷ lệ cực đoan có thể yêu cầu máy quét điều chỉnh tiêu cự, gây ảnh hưởng nhẹ đến hiệu suất.
 
-**Q: Tôi có thể sử dụng các định dạng ảnh khác như JPEG hoặc SVG không?**  
-A: Chắc chắn. Chỉ cần thay thế `BarCodeImageFormat.Png` bằng giá trị enum của định dạng mong muốn.
+### Q7: Tôi có thể sử dụng các định dạng ảnh khác như JPEG hoặc SVG không?
 
-**Q: Có cần giấy phép cho bản dựng phát triển không?**  
-A: Giấy phép tạm thời đủ cho phát triển và thử nghiệm. Đối với môi trường sản xuất, nên sử dụng giấy phép đầy đủ.
+A7: Chắc chắn. Chỉ cần thay thế `BarCodeImageFormat.Png` bằng giá trị enum của định dạng mong muốn.
 
-**Q: Làm sao xử lý ký tự Unicode trong văn bản đã mã hoá?**  
-A: Aspose.BarCode hỗ trợ đầy đủ Unicode. Ví dụ `"Åspóse.Barcóde©"` minh họa khả năng này.
+### Q8: Có cần giấy phép cho bản dựng phát triển không?
+
+A8: Giấy phép tạm thời đủ cho phát triển và thử nghiệm. Đối với môi trường sản xuất, nên sử dụng giấy phép đầy đủ.
+
+### Q9: Làm sao xử lý ký tự Unicode trong văn bản đã mã hoá?
+
+A9: Aspose.BarCode hỗ trợ đầy đủ Unicode. Ví dụ `"Åspóse.Barcóde©"` minh họa khả năng này.
 
 ---
 

@@ -114,22 +114,20 @@ Aspose.BarCode được thiết kế thân thiện với người dùng, phù h�
 ### Tôi có thể nhận hỗ trợ và trợ giúp cho Aspose.BarCode cho .NET ở đâu?
 Bạn có thể tìm kiếm trợ giúp và tham gia cộng đồng tại [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13).
 
-## Câu hỏi thường gặp
+### Tôi có thể tạo mã vạch ở định dạng khác ngoài PNG không?
+Có, phương thức `Save` hỗ trợ BMP, JPEG, GIF, TIFF và hơn nữa bằng cách chỉ định `BarCodeImageFormat` phù hợp.
 
-**Q: Tôi có thể tạo mã vạch ở định dạng khác ngoài PNG không?**  
-A: Có, phương thức `Save` hỗ trợ BMP, JPEG, GIF, TIFF và hơn nữa bằng cách chỉ định `BarCodeImageFormat` phù hợp.
+### Làm thế nào để áp dụng màu tùy chỉnh cho mã vạch?
+Sử dụng `gen.Parameters.Barcode.ForeColor` và `gen.Parameters.Barcode.BackColor` để đặt màu nền và màu nền (foreground và background).
 
-**Q: Làm thế nào để áp dụng màu tùy chỉnh cho mã vạch?**  
-A: Sử dụng `gen.Parameters.Barcode.ForeColor` và `gen.Parameters.Barcode.BackColor` để đặt màu nền và màu nền (foreground và background).
+### Có thể nhúng logo vào hình ảnh mã vạch không?
+Aspose.BarCode cung cấp thuộc tính `Image` cho phép bạn chồng logo lên sau khi mã vạch được tạo.
 
-**Q: Có thể nhúng logo vào hình ảnh mã vạch không?**  
-A: Aspose.BarCode cung cấp thuộc tính `Image` cho phép bạn chồng logo lên sau khi mã vạch được tạo.
+### Các phiên bản .NET nào được hỗ trợ?
+Thư viện hoạt động với .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ và .NET 6+.
 
-**Q: Các phiên bản .NET nào được hỗ trợ?**  
-A: Thư viện hoạt động với .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ và .NET 6+.
-
-**Q: Làm sao cải thiện độ tin cậy khi quét các bản in độ phân giải thấp?**  
-A: Tăng giá trị `XDimension` và đảm bảo độ tương phản đủ giữa mã vạch và nền.
+### Làm sao cải thiện độ tin cậy khi quét các bản in độ phân giải thấp?
+Tăng giá trị `XDimension` và đảm bảo độ tương phản đủ giữa mã vạch và nền.
 
 ---
 

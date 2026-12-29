@@ -131,16 +131,14 @@ Kesinlikle! Aspose.BarCode for .NET, web uygulamaları dahil olmak üzere çeşi
 ### Aspose.BarCode for .NET için örnek projeler veya kod örnekleri var mı?
 Evet, [buradaki](https://reference.aspose.com/barcode/net/) dokümantasyon, başlamanıza yardımcı olacak ayrıntılı kod örnekleri ve örnek projeler içerir.
 
-## Ek SSS (Yeni bağlantı yok)
+### Bu yaklaşımı diğer DataBar tipleri için kullanabilir miyim?
+Evet, `EncodeTypes` enum'ını `DatabarLimited` veya `DatabarExpanded` gibi diğer DataBar varyantlarına değiştirebilirsiniz.
 
-**S: Bu yaklaşımı diğer DataBar tipleri için kullanabilir miyim?**  
-**C:** Evet, `EncodeTypes` enum'ını `DatabarLimited` veya `DatabarExpanded` gibi diğer DataBar varyantlarına değiştirebilirsiniz.
+### Satır/sütun yapılandırması kodlanan veri uzunluğunu etkiler mi?
+Hayır, veri içeriği aynı kalır; sadece görsel düzen değişir.
 
-**S: Satır/sütun yapılandırması kodlanan veri uzunluğunu etkiler mi?**  
-**C:** Hayır, veri içeriği aynı kalır; sadece görsel düzen değişir.
-
-**S: Satır veya sütun sayısı için bir limit var mı?**  
-**C:** Pratikte, limitler tarayıcının barkodu okuyabilme yeteneği ve sağladığınız görüntü çözünürlüğü tarafından belirlenir.
+### Satır veya sütun sayısı için bir limit var mı?
+Pratikte, limitler tarayıcının barkodu okuyabilme yeteneği ve sağladığınız görüntü çözünürlüğü tarafından belirlenir.
 
 ## Sonuç
 

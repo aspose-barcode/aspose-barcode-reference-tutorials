@@ -101,23 +101,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **Errori di percorso file:** Verify that `dataDir` ends with a file separator (`/` or `\\`) appropriate for your OS.  
 - **Caratteri non supportati:** Data Matrix can encode only a limited set of characters; avoid special symbols not in the ISO/IEC 16022 standard.  
 
-## Domande frequenti (FAQ)
-
-### Q: Posso personalizzare l'aspetto del codice a barre generato?
-A: Sì, Aspose.BarCode fornisce ampie opzioni di personalizzazione, consentendo di controllare colori, margini e stili di font.
-
-### Q: Aspose.BarCode è compatibile con Java 8 e versioni successive?
-A: Assolutamente, la libreria funziona con Java 8 e tutte le versioni successive.
-
-### Q: Come posso integrare Aspose.BarCode nel mio progetto Java esistente?
-A: Aggiungi i file JAR di Aspose.BarCode al classpath del tuo progetto, importa i pacchetti necessari e sei pronto a generare codici a barre.
-
-### Q: È disponibile una versione di prova per Aspose.BarCode?
-A: Sì, puoi esplorare le funzionalità di Aspose.BarCode ottenendo una prova gratuita [qui](https://releases.aspose.com/).
-
-### Q: Dove posso cercare aiuto o supporto per Aspose.BarCode?
-A: Visita il [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) per assistenza della community e supporto ufficiale.
-
 ## Ulteriori domande frequenti
 
 **Q: Posso generare un codice a barre con il testo posizionato sotto il simbolo?**  
@@ -128,6 +111,21 @@ A: Assolutamente, basta cambiare `EncodeTypes.DATA_MATRIX` in `EncodeTypes.QR`.
 
 **Q: Come modifico la dimensione del font del testo del codice a barre?**  
 A: Usa `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`.
+
+**Q: Posso personalizzare l'aspetto del codice a barre generato?**  
+A: Sì, Aspose.BarCode fornisce ampie opzioni di personalizzazione, consentendo di controllare colori, margini e stili di font.
+
+**Q: Aspose.BarCode è compatibile con Java 8 e versioni successive?**  
+A: Assolutamente, la libreria funziona con Java 8 e tutte le versioni successive.
+
+**Q: Come posso integrare Aspose.BarCode nel mio progetto Java esistente?**  
+A: Aggiungi i file JAR di Aspose.BarCode al classpath del tuo progetto, importa i pacchetti necessari e sei pronto a generare codici a barre.
+
+**Q: È disponibile una versione di prova per Aspose.BarCode?**  
+A: Sì, puoi esplorare le funzionalità di Aspose.BarCode ottenendo una prova gratuita [qui](https://releases.aspose.com/).
+
+**Q: Dove posso cercare aiuto o supporto per Aspose.BarCode?**  
+A: Visita il [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) per assistenza della community e supporto ufficiale.
 
 ## Conclusione
 

@@ -199,15 +199,13 @@ A: 當然可以。Aspose.BarCode for .NET 提供多種參數與設定，讓您�
 ### Q: Aspose.BarCode for .NET 還支援其他編碼類型嗎？
 A: 有，Aspose.BarCode for .NET 支援多種編碼類型，包括 UPC‑A、Code 128、QR 码等。完整清單請參閱文件。
 
-## 其他常見問答
-
-**Q: 此函式庫是否支援 .NET Core？**  
+### Q: 此函式庫是否支援 .NET Core？
 A: 有，Aspose.BarCode for .NET 完全支援 .NET Core 3.1 及以上版本，亦支援 .NET 5/6。
 
-**Q: 我能產生向量格式的條碼嗎？**  
+### Q: 我能產生向量格式的條碼嗎？
 A: 當然可以。呼叫 `gen.Save()` 時使用 `BarCodeImageFormat.Svg` 或 `Pdf`。
 
-**Q: 如何在條碼下方加入可讀的說明文字？**  
+### Q: 如何在條碼下方加入可讀的說明文字？
 A: 設定 `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;`，並透過 `CodeTextParameters` 調整字型設定。
 
 **最後更新：** 2026-09-03  

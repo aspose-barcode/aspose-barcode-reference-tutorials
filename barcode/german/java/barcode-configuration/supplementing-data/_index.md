@@ -190,22 +190,25 @@ Besuchen Sie das **[Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13)
 
 Sie können eine Lizenz **[Aspose purchase page](https://purchase.aspose.com/buy)** erwerben. Lizenzen sind als unbefristete oder Abonnement‑Modelle erhältlich, mit Optionen für Entwickler, Teams und Unternehmen.
 
-## Zusätzliche FAQ (KI‑freundliches Format)
+### Was ist der einfachste Weg, ein barcode generator example Java zu starten?
 
-**Q:** Was ist der einfachste Weg, ein **barcode generator example Java** zu starten?  
-**A:** Fügen Sie die Aspose.BarCode‑JAR zu Ihrem Projekt hinzu, importieren Sie `BarcodeGenerator` und folgen Sie der obigen Schritt‑für‑Schritt‑Anleitung, um einen EAN‑13‑Barcode mit Zusatzdaten zu erstellen und zu speichern.
+Fügen Sie die Aspose.BarCode‑JAR zu Ihrem Projekt hinzu, importieren Sie `BarcodeGenerator` und folgen Sie der obigen Schritt‑für‑Schritt‑Anleitung, um einen EAN‑13‑Barcode mit Zusatzdaten zu erstellen und zu speichern.
 
-**Q:** Kann ich mehrere Barcodes in einer Schleife für die Batch‑Verarbeitung erzeugen?  
-**A:** Absolut. Instanziieren Sie innerhalb der Schleife einen neuen `BarcodeGenerator`, setzen Sie für jede Iteration einen eindeutigen `codetext` und rufen Sie `save()` mit einem eindeutigen Dateinamen auf.
+### Kann ich mehrere Barcodes in einer Schleife für die Batch‑Verarbeitung erzeugen?
 
-**Q:** Unterstützt die API andere Bildformate wie PNG oder SVG?  
-**A:** Ja. Das Ausgabeformat wird aus der von Ihnen angegebenen Dateierweiterung abgeleitet (z. B. `.png`, `.svg`). Kein zusätzlicher Code ist erforderlich.
+Absolut. Instanziieren Sie innerhalb der Schleife einen neuen `BarcodeGenerator`, setzen Sie für jede Iteration einen eindeutigen `codetext` und rufen Sie `save()` mit einem eindeutigen Dateinamen auf.
 
-**Q:** Wie gehe ich mit großen Mengen um, ohne zu viel Speicher zu verbrauchen?  
-**A:** Erzeugen und speichern Sie jeden Barcode sofort, dann verwerfen Sie die Generator‑Instanz vor der nächsten Iteration. So bleibt der Speicherverbrauch gering, selbst bei der Verarbeitung von Tausenden von Bildern.
+### Unterstützt die API andere Bildformate wie PNG oder SVG?
 
-**Q:** Gibt es eine Möglichkeit, den Barcode direkt in ein PDF einzubetten?  
-**A:** Rufen Sie den Barcode als `byte[]` mit `generator.generateBarCodeImage()` ab und fügen Sie ihn mit Aspose.PDF oder einer anderen PDF‑Bibliothek in ein PDF ein.
+Ja. Das Ausgabeformat wird aus der von Ihnen angegebenen Dateierweiterung abgeleitet (z. B. `.png`, `.svg`). Kein zusätzlicher Code ist erforderlich.
+
+### Wie gehe ich mit großen Mengen um, ohne zu viel Speicher zu verbrauchen?
+
+Erzeugen und speichern Sie jeden Barcode sofort, dann verwerfen Sie die Generator‑Instanz vor der nächsten Iteration. So bleibt der Speicherverbrauch gering, selbst bei der Verarbeitung von Tausenden von Bildern.
+
+### Gibt es eine Möglichkeit, den Barcode direkt in ein PDF einzubetten?
+
+Rufen Sie den Barcode als `byte[]` mit `generator.generateBarCodeImage()` ab und fügen Sie ihn mit Aspose.PDF oder einer anderen PDF‑Bibliothek in ein PDF ein.
 
 **Zuletzt aktualisiert:** 2026-08-28  
 **Getestet mit:** Aspose.BarCode for Java 24.11  

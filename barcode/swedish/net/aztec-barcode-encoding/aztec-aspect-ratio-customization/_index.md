@@ -176,25 +176,27 @@ A3: Ja, Aspose.BarCode för .NET är kompatibel med olika .NET‑versioner, vilk
 
 ### Q4: Hur kan jag generera Aztec‑streckkoder med Aspose.BarCode i en webbapplikation?
 
-A5: Du kan använda Aspose.BarCode för .NET i webbapplikationer genom att integrera det i din kod, på liknande sätt som desktop‑applikationsexemplet som ges i den här handledningen.
+A4: Du kan använda Aspose.BarCode för .NET i webbapplikationer genom att integrera det i din kod, på liknande sätt som desktop‑applikationsexemplet som ges i den här handledningen.
 
 ### Q5: Var kan jag få en tillfällig licens för Aspose.BarCode för .NET?
 
 A5: Om du behöver en tillfällig licens för testning eller utvärderingsändamål kan du skaffa en från [here](https://purchase.aspose.com/temporary-license/).
 
-## Vanliga frågor
+### Q6: Påverkar förändring av bildförhållandet skanningshastigheten?
 
-**Q: Påverkar förändring av bildförhållandet skanningshastigheten?**  
-A: Generellt förblir skanningshastigheten densamma, men extrema förhållanden kan kräva att skannern justerar fokus, vilket kan påverka prestandan marginellt.
+A6: Generellt förblir skanningshastigheten densamma, men extrema förhållanden kan kräva att skannern justerar fokus, vilket kan påverka prestandan marginellt.
 
-**Q: Kan jag använda andra bildformat som JPEG eller SVG?**  
-A: Absolut. Byt bara ut `BarCodeImageFormat.Png` mot det önskade format‑enum‑värdet.
+### Q7: Kan jag använda andra bildformat som JPEG eller SVG?
 
-**Q: Krävs en licens för utvecklingsbyggen?**  
-A: En tillfällig licens räcker för utveckling och testning. För produktion rekommenderas en full licens.
+A7: Absolut. Byt bara ut `BarCodeImageFormat.Png` mot det önskade format‑enum‑värdet.
 
-**Q: Hur hanterar jag Unicode‑tecken i den kodade texten?**  
-A: Aspose.BarCode har fullt stöd för Unicode. Exemplet `"Åspóse.Barcóde©"` visar denna funktion.
+### Q8: Krävs en licens för utvecklingsbyggen?
+
+A8: En tillfällig licens räcker för utveckling och testning. För produktion rekommenderas en full licens.
+
+### Q9: Hur hanterar jag Unicode‑tecken i den kodade texten?
+
+A9: Aspose.BarCode har fullt stöd för Unicode. Exemplet `"Åspóse.Barcóde©"` visar denna funktion.
 
 ---
 

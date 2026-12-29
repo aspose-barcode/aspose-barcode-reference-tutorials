@@ -131,16 +131,14 @@ Tentu saja! Aspose.BarCode for .NET bersifat serbaguna dan dapat digunakan dalam
 ### Apakah ada proyek contoh atau contoh kode yang tersedia untuk Aspose.BarCode for .NET?
 Ya, dokumentasi [here](https://reference.aspose.com/barcode/net/) menyediakan contoh kode terperinci dan proyek contoh untuk membantu Anda memulai.
 
-## FAQ Tambahan (Tidak ada tautan baru)
+### Bisakah saya menggunakan pendekatan ini untuk tipe DataBar lain?
+Ya, Anda dapat mengganti enumerasi `EncodeTypes` ke varian DataBar lain seperti `DatabarLimited` atau `DatabarExpanded`.
 
-**Q: Bisakah saya menggunakan pendekatan ini untuk tipe DataBar lain?**  
-**A:** Ya, Anda dapat mengganti enumerasi `EncodeTypes` ke varian DataBar lain seperti `DatabarLimited` atau `DatabarExpanded`.
+### Apakah konfigurasi baris/kolom memengaruhi panjang data yang dikodekan?
+Tidak, konten data tetap sama; hanya tata letak visual yang berubah.
 
-**Q: Apakah konfigurasi baris/kolom memengaruhi panjang data yang dikodekan?**  
-**A:** Tidak, konten data tetap sama; hanya tata letak visual yang berubah.
-
-**Q: Apakah ada batasan jumlah baris atau kolom?**  
-**A:** Secara praktis, batasannya ditentukan oleh kemampuan pemindai membaca barcode dan resolusi gambar yang Anda sediakan.
+### Apakah ada batasan jumlah baris atau kolom?
+Secara praktis, batasannya ditentukan oleh kemampuan pemindai membaca barcode dan resolusi gambar yang Anda sediakan.
 
 ## Kesimpulan
 

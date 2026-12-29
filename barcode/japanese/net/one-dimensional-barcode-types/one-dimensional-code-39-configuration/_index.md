@@ -80,23 +80,6 @@ gen.Save($"{path}OneCSCode39WithChecksum.png", BarCodeImageFormat.Png);
 | **Invalid characters in data** | Code 39 は英数字と一部の特殊記号しかサポートしていません。 | 上記のように拡張 Code 39 (`Code39Extended`) を使用すれば、全 ASCII 文字セットを扱えます。 |
 | **Checksum error** | 必要なときに `IsChecksumEnabled` を設定し忘れています。 | シナリオに応じてフラグを `EnableChecksum.Yes` または `No` に明示的に設定してください。 |
 
-## Frequently Asked Questions (FAQs):
-
-### Q: Can I use Aspose.BarCode for .NET with other programming languages?
-A: Aspose.BarCode is primarily designed for .NET, but Aspose offers barcode libraries for other platforms as well.
-
-### Q: Are there any licensing options available for Aspose.BarCode for .NET?
-A: Yes, you can explore licensing options and request a temporary license on the Aspose website: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Is Aspose.BarCode for .NET suitable for web applications?
-A: Yes, Aspose.BarCode for .NET can be used in web applications, making it suitable for a wide range of development projects.
-
-### Q: Can I customize the appearance of the generated barcodes?
-A: Absolutely, you can customize various aspects of the barcode, including size, colors, and fonts.
-
-### Q: Where can I get support or ask questions about Aspose.BarCode for .NET?
-A: You can find answers to your questions and seek support on the Aspose.BarCode forum: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## 追加のよくある質問
 
 **Q: チェックサム付きバーコードとなしバーコードの違いは何ですか？**  
@@ -110,6 +93,21 @@ A: はい、Aspose.BarCode は JPEG、BMP、GIF、TIFF などをサポートし�
 
 **Q: ディスクに書き込まずに Web アプリでバーコードを生成する方法はありますか？**  
 A: `MemoryStream` に保存し、バイト配列を直接クライアントに返すことで実現できます。
+
+**Q: Can I use Aspose.BarCode for .NET with other programming languages?**  
+A: Aspose.BarCode is primarily designed for .NET, but Aspose offers barcode libraries for other platforms as well.
+
+**Q: Are there any licensing options available for Aspose.BarCode for .NET?**  
+A: Yes, you can explore licensing options and request a temporary license on the Aspose website: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Is Aspose.BarCode for .NET suitable for web applications?**  
+A: Yes, Aspose.BarCode for .NET can be used in web applications, making it suitable for a wide range of development projects.
+
+**Q: Can I customize the appearance of the generated barcodes?**  
+A: Absolutely, you can customize various aspects of the barcode, including size, colors, and fonts.
+
+**Q: Where can I get support or ask questions about Aspose.BarCode for .NET?**  
+A: You can find answers to your questions and seek support on the Aspose.BarCode forum: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## 結論
 これらのシンプルな手順に従うだけで、.NET で **バーコードを生成** でき、チェックサムの有無、画像形式、ビジュアルスタイルをフルコントロールできます。在庫管理、注文処理、バーコード対応の Web ポータル構築など、さまざまなシナリオで Aspose.BarCode for .NET は信頼性の高い開発者フレンドリーなソリューションを提供します。

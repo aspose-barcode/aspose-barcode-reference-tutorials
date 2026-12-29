@@ -99,23 +99,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **파일 경로 오류:** `dataDir`이 OS에 맞는 파일 구분자(`/` 또는 `\\`)로 끝나는지 확인하세요.  
 - **지원되지 않는 문자:** Data Matrix는 제한된 문자 집합만 인코딩할 수 있으니 ISO/IEC 16022 표준에 포함되지 않은 특수 기호는 피하세요.  
 
-## 자주 묻는 질문 (FAQ)
-
-### Q: 생성된 바코드의 모양을 사용자 정의할 수 있나요?
-A: 예, Aspose.BarCode는 색상, 여백 및 글꼴 스타일을 제어할 수 있는 광범위한 사용자 정의 옵션을 제공합니다.
-
-### Q: Aspose.BarCode는 Java 8 및 이후 버전과 호환되나요?
-A: 네, 이 라이브러리는 Java 8 및 이후 모든 릴리스와 호환됩니다.
-
-### Q: 기존 Java 프로젝트에 Aspose.BarCode를 어떻게 통합할 수 있나요?
-A: Aspose.BarCode JAR 파일을 프로젝트 클래스패스에 추가하고, 필요한 패키지를 가져오면 바코드 생성 준비가 완료됩니다.
-
-### Q: Aspose.BarCode의 체험판이 있나요?
-A: 예, 무료 체험판을 [here](https://releases.aspose.com/)에서 받을 수 있습니다.
-
-### Q: Aspose.BarCode에 대한 도움이나 지원을 어디서 받을 수 있나요?
-A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.BarCode 포럼](https://forum.aspose.com/c/barcode/13)을 방문하세요.
-
 ## 추가 자주 묻는 질문
 
 **Q: 바코드 텍스트를 심볼 아래에 배치하여 바코드를 생성할 수 있나요?**  
@@ -126,6 +109,21 @@ A: 네, `EncodeTypes.DATA_MATRIX`를 `EncodeTypes.QR`로 변경하면 됩니다.
 
 **Q: 바코드 텍스트의 글꼴 크기를 어떻게 변경하나요?**  
 A: `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`를 사용하세요.
+
+**Q: 생성된 바코드의 모양을 사용자 정의할 수 있나요?**  
+A: 예, Aspose.BarCode는 색상, 여백 및 글꼴 스타일을 제어할 수 있는 광범위한 사용자 정의 옵션을 제공합니다.
+
+**Q: Aspose.BarCode는 Java 8 및 이후 버전과 호환되나요?**  
+A: 네, 이 라이브러리는 Java 8 및 이후 모든 릴리스와 호환됩니다.
+
+**Q: 기존 Java 프로젝트에 Aspose.BarCode를 어떻게 통합할 수 있나요?**  
+A: Aspose.BarCode JAR 파일을 프로젝트 클래스패스에 추가하고, 필요한 패키지를 가져오면 바코드 생성 준비가 완료됩니다.
+
+**Q: Aspose.BarCode의 체험판이 있나요?**  
+A: 예, 무료 체험판을 [here](https://releases.aspose.com/)에서 받을 수 있습니다.
+
+**Q: Aspose.BarCode에 대한 도움이나 지원을 어디서 받을 수 있나요?**  
+A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.BarCode 포럼](https://forum.aspose.com/c/barcode/13)을 방문하세요.
 
 ## 결론
 

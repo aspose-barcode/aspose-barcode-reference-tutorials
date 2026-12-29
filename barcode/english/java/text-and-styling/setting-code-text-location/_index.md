@@ -98,23 +98,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **File path errors:** Verify that `dataDir` ends with a file separator (`/` or `\\`) appropriate for your OS.  
 - **Unsupported characters:** Data Matrix can encode only a limited set of characters; avoid special symbols not in the ISO/IEC 16022 standard.  
 
-## Frequently Asked Questions (FAQs)
-
-### Q: Can I customize the appearance of the generated barcode?
-A: Yes, Aspose.BarCode provides extensive customization options, allowing you to control colors, margins, and font styles.
-
-### Q: Is Aspose.BarCode compatible with Java 8 and later versions?
-A: Absolutely, the library works with Java 8 and all subsequent releases.
-
-### Q: How can I integrate Aspose.BarCode into my existing Java project?
-A: Add the Aspose.BarCode JAR files to your project’s classpath, import the required packages, and you’re ready to generate barcodes.
-
-### Q: Is there a trial version available for Aspose.BarCode?
-A: Yes, you can explore the capabilities of Aspose.BarCode by obtaining a free trial [here](https://releases.aspose.com/).
-
-### Q: Where can I seek help or support for Aspose.BarCode?
-A: Visit the [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) for community assistance and official support.
-
 ## Additional Frequently Asked Questions
 
 **Q: Can I generate a barcode with text positioned below the symbol?**  
@@ -125,6 +108,21 @@ A: Absolutely, simply change `EncodeTypes.DATA_MATRIX` to `EncodeTypes.QR`.
 
 **Q: How do I change the font size of the barcode text?**  
 A: Use `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`.
+
+**Q: Can I customize the appearance of the generated barcode?**  
+A: Yes, Aspose.BarCode provides extensive customization options, allowing you to control colors, margins, and font styles.
+
+**Q: Is Aspose.BarCode compatible with Java 8 and later versions?**  
+A: Absolutely, the library works with Java 8 and all subsequent releases.
+
+**Q: How can I integrate Aspose.BarCode into my existing Java project?**  
+A: Add the Aspose.BarCode JAR files to your project’s classpath, import the required packages, and you’re ready to generate barcodes.
+
+**Q: Is there a trial version available for Aspose.BarCode?**  
+A: Yes, you can explore the capabilities of Aspose.BarCode by obtaining a free trial [here](https://releases.aspose.com/).
+
+**Q: Where can I seek help or support for Aspose.BarCode?**  
+A: Visit the [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) for community assistance and official support.
 
 ## Conclusion
 

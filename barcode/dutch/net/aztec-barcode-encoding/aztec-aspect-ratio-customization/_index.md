@@ -172,24 +172,22 @@ A2: Ja, je kunt de gegevens die in een Aztec-barcode worden gecodeerd aanpassen,
 A3: Ja, Aspose.BarCode voor .NET is compatibel met verschillende .NET-versies, waardoor het geschikt is voor een breed scala aan .NET‑ontwikkelingsprojecten.
 
 ### Q4: Hoe kan ik Aztec-barcodes genereren met Aspose.BarCode in een webapplicatie?
-A5: Je kunt Aspose.BarCode voor .NET gebruiken in webapplicaties door het in je code op te nemen, vergelijkbaar met het desktop‑applicatie‑voorbeeld dat in deze tutorial wordt gegeven.
+A4: Je kunt Aspose.BarCode voor .NET gebruiken in webapplicaties door het in je code op te nemen, vergelijkbaar met het desktop‑applicatie‑voorbeeld dat in deze tutorial wordt gegeven.
 
 ### Q5: Waar kan ik een tijdelijke licentie voor Aspose.BarCode voor .NET krijgen?
 A5: Als je een tijdelijke licentie nodig hebt voor test‑ of evaluatiedoeleinden, kun je er een verkrijgen via [hier](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Q6: Heeft het wijzigen van de beeldverhouding invloed op de scansnelheid?
+A6: Over het algemeen blijft de scansnelheid gelijk, maar extreme ratio's kunnen de scanner dwingen de focus aan te passen, wat de prestaties marginaal kan beïnvloeden.
 
-**Q: Heeft het wijzigen van de beeldverhouding invloed op de scansnelheid?**  
-A: Over het algemeen blijft de scansnelheid gelijk, maar extreme ratio's kunnen de scanner dwingen de focus aan te passen, wat de prestaties marginaal kan beïnvloeden.
+### Q7: Kan ik andere afbeeldingsformaten gebruiken, zoals JPEG of SVG?
+A7: Zeker. Vervang gewoon `BarCodeImageFormat.Png` door de gewenste formaat‑enumwaarde.
 
-**Q: Kan ik andere afbeeldingsformaten gebruiken, zoals JPEG of SVG?**  
-A: Zeker. Vervang gewoon `BarCodeImageFormat.Png` door de gewenste formaat‑enumwaarde.
+### Q8: Is een licentie vereist voor ontwikkel‑builds?
+A8: Een tijdelijke licentie is voldoende voor ontwikkeling en testen. Voor productie wordt een volledige licentie aanbevolen.
 
-**Q: Is een licentie vereist voor ontwikkel‑builds?**  
-A: Een tijdelijke licentie is voldoende voor ontwikkeling en testen. Voor productie wordt een volledige licentie aanbevolen.
-
-**Q: Hoe ga ik om met Unicode‑tekens in de gecodeerde tekst?**  
-A: Aspose.BarCode ondersteunt Unicode volledig. Het voorbeeld `"Åspóse.Barcóde©"` toont deze mogelijkheid.
+### Q9: Hoe ga ik om met Unicode‑tekens in de gecodeerde tekst?
+A9: Aspose.BarCode ondersteunt Unicode volledig. Het voorbeeld `"Åspóse.Barcóde©"` toont deze mogelijkheid.
 
 ---
 

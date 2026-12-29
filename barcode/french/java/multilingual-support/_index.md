@@ -62,20 +62,25 @@ Le tutoriel vous accompagne à chaque étape, décomposant les processus de coda
 
 ## Questions fréquemment posées
 
-**Q : Puis‑je décoder des codes‑barres PDF417 qui mélangent plusieurs langues dans un même symbole ?**  
-**R : Oui. Le moteur Unicode d’Aspose.BarCode gère automatiquement les données multilingues.**
+**Puis‑je décoder des codes‑barres PDF417 qui mélangent plusieurs langues dans un même symbole ?**
 
-**Q : Y a‑t‑il une limite au nombre de caractères que je peux décoder ?**  
-**R : PDF417 peut stocker jusqu’à 1 850 caractères texte ; la bibliothèque renverra la chaîne décodée complète tant que le code‑barres n’est pas endommagé.**
+**Oui. Le moteur Unicode d’Aspose.BarCode gère automatiquement les données multilingues.**
 
-**Q : Dois‑je définir des options spéciales pour les caractères turcs ?**  
-**R : Aucune option spéciale n’est requise ; la prise en charge Unicode par défaut couvre les caractères turcs dès le départ.**
+**Y a‑t‑il une limite au nombre de caractères que je peux décoder ?**
 
-**Q : Comment gérer les fichiers PDF protégés par mot de passe contenant des codes‑barres PDF417 ?**  
-**R : Chargez le PDF avec le mot de passe approprié en utilisant la surcharge de `BarCodeReader` qui accepte un objet `PdfDocument`.**
+**PDF417 peut stocker jusqu’à 1 850 caractères texte ; la bibliothèque renverra la chaîne décodée complète tant que le code‑barres n’est pas endommagé.**
 
-**Q : La bibliothèque est‑elle compatible avec Android ?**  
-**R : Oui, Aspose.BarCode pour Java fonctionne sur les projets Android Studio avec un niveau d’API minimum de 21.**
+**Dois‑je définir des options spéciales pour les caractères turcs ?**
+
+**Aucune option spéciale n’est requise ; la prise en charge Unicode par défaut couvre les caractères turcs dès le départ.**
+
+**Comment gérer les fichiers PDF protégés par mot de passe contenant des codes‑barres PDF417 ?**
+
+**Chargez le PDF avec le mot de passe approprié en utilisant la surcharge de `BarCodeReader` qui accepte un objet `PdfDocument`.**
+
+**La bibliothèque est‑elle compatible avec Android ?**
+
+**Oui, Aspose.BarCode pour Java fonctionne sur les projets Android Studio avec un niveau d’API minimum de 21.**
 
 ---
 

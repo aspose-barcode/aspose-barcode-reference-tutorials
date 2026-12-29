@@ -79,23 +79,6 @@ gen.Save($"{path}OneCSCode39WithChecksum.png", BarCodeImageFormat.Png);
 | **資料中有無效字元** | Code 39 只支援英數字與少數特殊符號。 | 使用擴充的 Code 39 (`Code39Extended`) 以支援完整 ASCII 集，如上例所示。 |
 | **檢查碼錯誤** | 未在需要時設定 `IsChecksumEnabled`。 | 依需求明確設定旗標為 `EnableChecksum.Yes` 或 `No`。 |
 
-## 常見問答 (FAQs)
-
-### Q: 可以在其他程式語言中使用 Aspose.BarCode for .NET 嗎？
-A: Aspose.BarCode 主要設計給 .NET 使用，但 Aspose 亦提供其他平台的條碼函式庫。
-
-### Q: Aspose.BarCode for .NET 有哪些授權方案？
-A: 有，您可以在 Aspose 官網上探索授權選項，並申請臨時授權：[Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/)。
-
-### Q: Aspose.BarCode for .NET 適合用於 Web 應用程式嗎？
-A: 適合，Aspose.BarCode for .NET 可在 Web 應用程式中使用，適用於各種開發專案。
-
-### Q: 我可以自訂產生條碼的外觀嗎？
-A: 當然可以，您可以自訂條碼的尺寸、顏色、字型等多項屬性。
-
-### Q: 我該向哪裡取得支援或提問關於 Aspose.BarCode for .NET 的問題？
-A: 您可前往 Aspose.BarCode 論壇取得答案與支援：[Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13)。
-
 ## 其他常見問答
 
 **Q: 含檢查碼的條碼與不含檢查碼的條碼有何差異？**  
@@ -109,6 +92,21 @@ A: 可以，Aspose.BarCode 支援 JPEG、BMP、GIF、TIFF 等，只要更改 `Ba
 
 **Q: 有沒有辦法在 Web 應用程式中直接產生條碼而不寫入磁碟？**  
 A: 可以將條碼儲存至 `MemoryStream`，再將位元組陣列直接回傳給客戶端。
+
+**Q: 可以在其他程式語言中使用 Aspose.BarCode for .NET 嗎？**  
+A: Aspose.BarCode 主要設計給 .NET 使用，但 Aspose 亦提供其他平台的條碼函式庫。
+
+**Q: Aspose.BarCode for .NET 有哪些授權方案？**  
+A: 有，您可以在 Aspose 官網上探索授權選項，並申請臨時授權：[Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/)。
+
+**Q: Aspose.BarCode for .NET 適合用於 Web 應用程式嗎？**  
+A: 適合，Aspose.BarCode for .NET 可在 Web 應用程式中使用，適用於各種開發專案。
+
+**Q: 我可以自訂產生條碼的外觀嗎？**  
+A: 當然可以，您可以自訂條碼的尺寸、顏色、字型等多項屬性。
+
+**Q: 我該向哪裡取得支援或提問關於 Aspose.BarCode for .NET 的問題？**  
+A: 您可前往 Aspose.BarCode 論壇取得答案與支援：[Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13)。
 
 ## 結論
 依照上述簡易步驟，您即可在 .NET 中 **產生條碼** 圖片，並完整掌控檢查碼、影像格式與視覺樣式。無論是管理庫存、處理訂單，或建置條碼功能的 Web 入口，Aspose.BarCode for .NET 都提供可靠且友善開發者的解決方案。

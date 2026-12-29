@@ -81,23 +81,6 @@ Most már két használatra kész vonalkód képe van: `OneCSCode39WithoutChecks
 | **Érvénytelen karakterek az adatokban** | A Code 39 csak alfanumerikus karaktereket és néhány speciális szimbólumot támogat. | Használja a kiterjesztett Code 39‑et (`Code39Extended`), amely a teljes ASCII készletet támogatja, ahogy fent is látható. |
 | **Checksum hiba** | Elfelejtette beállítani a `IsChecksumEnabled` értéket, ha szükséges. | Állítsa be kifejezetten a jelzőt `EnableChecksum.Yes` vagy `No` értékre a szituációtól függően. |
 
-## Gyakran Ismételt Kérdések (GYIK):
-
-### Q: Használhatom az Aspose.BarCode for .NET-et más programozási nyelvekkel?
-A: Az Aspose.BarCode elsősorban .NET‑hez készült, de az Aspose más platformokra is kínál vonalkód könyvtárakat.
-
-### Q: Vannak licencelési lehetőségek az Aspose.BarCode for .NET‑hez?
-A: Igen, a licencelési lehetőségeket megtekintheti és ideiglenes licencet kérhet az Aspose weboldalán: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Alkalmas‑e az Aspose.BarCode for .NET webalkalmazásokhoz?
-A: Igen, az Aspose.BarCode for .NET használható webalkalmazásokban, így széles körű fejlesztési projektekhez is alkalmas.
-
-### Q: Testreszabhatom a generált vonalkódok megjelenését?
-A: Természetesen, testreszabhatja a vonalkód különböző aspektusait, beleértve a méretet, színeket és betűtípusokat.
-
-### Q: Hol kaphatok támogatást vagy tehetek fel kérdéseket az Aspose.BarCode for .NET‑ről?
-A: Válaszokat és támogatást találhat az Aspose.BarCode fórumon: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## További Gyakran Ismételt Kérdések
 
 **Q: Mi a különbség egy ellenőrzőösszeggel ellátott és egy anélküli vonalkód között?**  
@@ -111,6 +94,21 @@ A: Igen, az Aspose.BarCode támogatja a JPEG, BMP, GIF, TIFF és további formá
 
 **Q: Van mód vonalkódot generálni webalkalmazásban anélkül, hogy lemezre írnánk?**  
 A: Menthet egy `MemoryStream`‑be, és közvetlenül visszaküldheti a bájt tömböt a kliensnek.
+
+**Q: Használhatom az Aspose.BarCode for .NET-et más programozási nyelvekkel?**  
+A: Az Aspose.BarCode elsősorban .NET‑hez készült, de az Aspose más platformokra is kínál vonalkód könyvtárakat.
+
+**Q: Vannak licencelési lehetőségek az Aspose.BarCode for .NET‑hez?**  
+A: Igen, a licencelési lehetőségeket megtekintheti és ideiglenes licencet kérhet az Aspose weboldalán: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Alkalmas‑e az Aspose.BarCode for .NET webalkalmazásokhoz?**  
+A: Igen, az Aspose.BarCode for .NET használható webalkalmazásokban, így széles körű fejlesztési projektekhez is alkalmas.
+
+**Q: Testreszabhatom a generált vonalkódok megjelenését?**  
+A: Természetesen, testreszabhatja a vonalkód különböző aspektusait, beleértve a méretet, színeket és betűtípusokat.
+
+**Q: Hol kaphatok támogatást vagy tehetek fel kérdéseket az Aspose.BarCode for .NET‑ről?**  
+A: Válaszokat és támogatást találhat az Aspose.BarCode fórumon: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## Összegzés
 Ezeket az egyszerű lépéseket követve **vonalkód** képeket generálhat .NET‑ben, teljes ellenőrzőösszeg‑kezeléssel, képfájl formátummal és vizuális stílussal. Akár készletkezelést, megrendelésfeldolgozást vagy vonalkód‑támogatott webportált épít, az Aspose.BarCode for .NET megbízható és fejlesztőbarát megoldást nyújt.

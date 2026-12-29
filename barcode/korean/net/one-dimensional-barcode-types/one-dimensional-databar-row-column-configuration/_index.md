@@ -130,16 +130,14 @@ Aspose.BarCode for .NET 라이선스는 [this link](https://purchase.aspose.com/
 ### Aspose.BarCode for .NET용 샘플 프로젝트나 코드 예제가 있나요?
 예, 문서 [here](https://reference.aspose.com/barcode/net/)에 자세한 코드 예제와 샘플 프로젝트가 제공되어 시작하는 데 도움이 됩니다.
 
-## 추가 FAQ (새 링크 없음)
+### 다른 DataBar 유형에도 이 접근 방식을 사용할 수 있나요?
+예, `EncodeTypes` 열거형을 `DatabarLimited` 또는 `DatabarExpanded`와 같은 다른 DataBar 변형으로 전환할 수 있습니다.
 
-**Q: 다른 DataBar 유형에도 이 접근 방식을 사용할 수 있나요?**  
-A: 예, `EncodeTypes` 열거형을 `DatabarLimited` 또는 `DatabarExpanded`와 같은 다른 DataBar 변형으로 전환할 수 있습니다.
+### 행/열 구성이 인코딩된 데이터 길이에 영향을 줍니까?
+아니요, 데이터 내용은 동일하게 유지되며 시각적 레이아웃만 변경됩니다.
 
-**Q: 행/열 구성이 인코딩된 데이터 길이에 영향을 줍니까?**  
-A: 아니요, 데이터 내용은 동일하게 유지되며 시각적 레이아웃만 변경됩니다.
-
-**Q: 행 또는 열 수에 제한이 있나요?**  
-A: 실질적으로 제한은 스캐너가 바코드를 읽을 수 있는 능력과 제공하는 이미지 해상도에 따라 결정됩니다.
+### 행 또는 열 수에 제한이 있나요?
+실질적으로 제한은 스캐너가 바코드를 읽을 수 있는 능력과 제공하는 이미지 해상도에 따라 결정됩니다.
 
 ## 결론
 

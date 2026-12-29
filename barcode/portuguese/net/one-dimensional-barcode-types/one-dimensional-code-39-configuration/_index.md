@@ -81,23 +81,6 @@ Agora você tem duas imagens de código de barras prontas para uso: `OneCSCode39
 | **Caracteres inválidos nos dados** | Code 39 suporta apenas alfanuméricos e alguns símbolos especiais. | Use o Code 39 estendido (`Code39Extended`) que suporta o conjunto completo ASCII, como mostrado acima. |
 | **Erro de checksum** | Esquecer de definir `IsChecksumEnabled` quando necessário. | Defina explicitamente a flag para `EnableChecksum.Yes` ou `No` conforme seu cenário. |
 
-## Perguntas Frequentes (FAQs):
-
-### Q: Posso usar Aspose.BarCode para .NET com outras linguagens de programação?
-A: Aspose.BarCode foi projetado principalmente para .NET, mas a Aspose oferece bibliotecas de código de barras para outras plataformas também.
-
-### Q: Existem opções de licenciamento disponíveis para Aspose.BarCode para .NET?
-A: Sim, você pode explorar as opções de licenciamento e solicitar uma licença temporária no site da Aspose: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
-
-### Q: Aspose.BarCode para .NET é adequado para aplicações web?
-A: Sim, Aspose.BarCode para .NET pode ser usado em aplicações web, sendo adequado para uma ampla gama de projetos de desenvolvimento.
-
-### Q: Posso personalizar a aparência dos códigos de barras gerados?
-A: Absolutamente, você pode personalizar vários aspectos do código de barras, incluindo tamanho, cores e fontes.
-
-### Q: Onde posso obter suporte ou fazer perguntas sobre Aspose.BarCode para .NET?
-A: Você pode encontrar respostas e buscar suporte no fórum do Aspose.BarCode: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
-
 ## Perguntas Frequentes Adicionais
 
 **Q: Qual a diferença entre um código de barras com checksum e um sem checksum?**  
@@ -111,6 +94,21 @@ A: Sim, Aspose.BarCode suporta JPEG, BMP, GIF, TIFF e mais—basta alterar o enu
 
 **Q: Existe uma forma de gerar códigos de barras em uma aplicação web sem gravar no disco?**  
 A: Você pode salvar em um `MemoryStream` e retornar o array de bytes diretamente ao cliente.
+
+**Q: Posso usar Aspose.BarCode para .NET com outras linguagens de programação?**  
+A: Aspose.BarCode foi projetado principalmente para .NET, mas a Aspose oferece bibliotecas de código de barras para outras plataformas também.
+
+**Q: Existem opções de licenciamento disponíveis para Aspose.BarCode para .NET?**  
+A: Sim, você pode explorar as opções de licenciamento e solicitar uma licença temporária no site da Aspose: [Aspose.BarCode Licensing](https://purchase.aspose.com/temporary-license/).
+
+**Q: Aspose.BarCode para .NET é adequado para aplicações web?**  
+A: Sim, Aspose.BarCode para .NET pode ser usado em aplicações web, sendo adequado para uma ampla gama de projetos de desenvolvimento.
+
+**Q: Posso personalizar a aparência dos códigos de barras gerados?**  
+A: Absolutamente, você pode personalizar vários aspectos do código de barras, incluindo tamanho, cores e fontes.
+
+**Q: Onde posso obter suporte ou fazer perguntas sobre Aspose.BarCode para .NET?**  
+A: Você pode encontrar respostas e buscar suporte no fórum do Aspose.BarCode: [Aspose.BarCode Forum](https://forum.aspose.com/c/barcode/13).
 
 ## Conclusão
 Seguindo estas etapas simples, você pode **gerar código de barras** imagens em .NET com controle total sobre o manejo de checksum, formato de imagem e estilo visual. Seja gerenciando inventário, processando pedidos ou construindo um portal web habilitado para códigos de barras, Aspose.BarCode para .NET oferece uma solução confiável e amigável ao desenvolvedor.

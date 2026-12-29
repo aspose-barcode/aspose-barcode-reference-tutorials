@@ -101,23 +101,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **Dosya yolu hataları:** `dataDir`'in işletim sisteminize uygun bir dosya ayırıcı (`/` veya `\\`) ile bittiğini kontrol edin.  
 - **Desteklenmeyen karakterler:** Data Matrix yalnızca sınırlı bir karakter seti kodlayabilir; ISO/IEC 16022 standardında yer almayan özel sembollerden kaçının.  
 
-## Sık Sorulan Sorular (SSS)
-
-### S: Oluşturulan barkodun görünümünü özelleştirebilir miyim?
-C: Evet, Aspose.BarCode renkler, kenar boşlukları ve yazı tipi stilleri gibi geniş özelleştirme seçenekleri sunar.
-
-### S: Aspose.BarCode Java 8 ve sonraki sürümlerle uyumlu mu?
-C: Kesinlikle, kütüphane Java 8 ve sonraki tüm sürümlerle çalışır.
-
-### S: Aspose.BarCode'u mevcut Java projemle nasıl entegre ederim?
-C: Aspose.BarCode JAR dosyalarını projenizin sınıf yoluna ekleyin, gerekli paketleri içe aktarın ve barkod üretmeye hazırsınız.
-
-### S: Aspose.BarCode için deneme sürümü mevcut mu?
-C: Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) alabilirsiniz.
-
-### S: Aspose.BarCode için yardım veya destek nereden alınır?
-C: Topluluk yardımı ve resmi destek için [Aspose.BarCode forumunu](https://forum.aspose.com/c/barcode/13) ziyaret edin.
-
 ## Ek Sık Sorulan Sorular
 
 **S: Metin sembolün altında olacak şekilde bir barkod oluşturabilir miyim?**  
@@ -128,6 +111,21 @@ C: Kesinlikle, sadece `EncodeTypes.DATA_MATRIX` yerine `EncodeTypes.QR` kullanma
 
 **S: Barkod metninin yazı tipi boyutunu nasıl değiştiririm?**  
 C: `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)` metodunu kullanın.
+
+**S: Oluşturulan barkodun görünümünü özelleştirebilir miyim?**  
+C: Evet, Aspose.BarCode renkler, kenar boşlukları ve yazı tipi stilleri gibi geniş özelleştirme seçenekleri sunar.
+
+**S: Aspose.BarCode Java 8 ve sonraki sürümlerle uyumlu mu?**  
+C: Kesinlikle, kütüphane Java 8 ve sonraki tüm sürümlerle çalışır.
+
+**S: Aspose.BarCode'u mevcut Java projemle nasıl entegre ederim?**  
+C: Aspose.BarCode JAR dosyalarını projenizin sınıf yoluna ekleyin, gerekli paketleri içe aktarın ve barkod üretmeye hazırsınız.
+
+**S: Aspose.BarCode için deneme sürümü mevcut mu?**  
+C: Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) alabilirsiniz.
+
+**S: Aspose.BarCode için yardım veya destek nereden alınır?**  
+C: Topluluk yardımı ve resmi destek için [Aspose.BarCode forumunu](https://forum.aspose.com/c/barcode/13) ziyaret edin.
 
 ## Sonuç
 

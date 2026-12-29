@@ -203,15 +203,13 @@ A: Chắc chắn. Aspose.BarCode cho .NET cung cấp nhiều tham số và cài 
 ### Q: Có các loại mã hoá khác được Aspose.BarCode cho .NET hỗ trợ không?
 A: Có, Aspose.BarCode cho .NET hỗ trợ nhiều loại mã hoá, bao gồm UPC‑A, Code 128, mã QR và nhiều hơn nữa. Bạn có thể tìm danh sách đầy đủ trong tài liệu.
 
-## Các câu hỏi thường gặp bổ sung
-
-**Q: Thư viện có hỗ trợ .NET Core không?**  
+### Q: Thư viện có hỗ trợ .NET Core không?
 A: Có, Aspose.BarCode cho .NET hoàn toàn hỗ trợ .NET Core 3.1 và các phiên bản sau, cũng như .NET 5/6.  
 
-**Q: Tôi có thể tạo mã vạch ở định dạng vector không?**  
+### Q: Tôi có thể tạo mã vạch ở định dạng vector không?
 A: Chắc chắn. Sử dụng `BarCodeImageFormat.Svg` hoặc `Pdf` khi gọi `gen.Save()`.  
 
-**Q: Làm thế nào để thêm chú thích có thể đọc được bởi con người dưới mã vạch?**  
+### Q: Làm thế nào để thêm chú thích có thể đọc được bởi con người dưới mã vạch?
 A: Đặt `gen.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;` và điều chỉnh cài đặt phông chữ qua `CodeTextParameters`.  
 
 ---

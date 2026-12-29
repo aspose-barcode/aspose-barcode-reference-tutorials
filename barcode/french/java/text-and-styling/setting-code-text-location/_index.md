@@ -101,23 +101,6 @@ generator.save(dataDir + "codetextAbove.png");
 - **Erreurs de chemin de fichier :** Vérifiez que `dataDir` se termine par un séparateur de fichiers (`/` ou `\\`) approprié à votre OS.  
 - **Caractères non pris en charge :** Data Matrix ne peut encoder qu’un ensemble limité de caractères ; évitez les symboles spéciaux qui ne figurent pas dans la norme ISO/IEC 16022.  
 
-## Questions fréquentes (FAQ)
-
-### Q : Puis‑je personnaliser l’apparence du code‑barres généré ?
-R : Oui, Aspose.BarCode offre de nombreuses options de personnalisation, vous permettant de contrôler les couleurs, les marges et les styles de police.
-
-### Q : Aspose.BarCode est‑il compatible avec Java 8 et les versions ultérieures ?
-R : Absolument, la bibliothèque fonctionne avec Java 8 et toutes les versions suivantes.
-
-### Q : Comment intégrer Aspose.BarCode dans mon projet Java existant ?
-R : Ajoutez les fichiers JAR d’Aspose.BarCode à votre classpath, importez les packages requis, et vous êtes prêt à générer des codes‑barres.
-
-### Q : Existe‑t‑il une version d’essai d’Aspose.BarCode ?
-R : Oui, vous pouvez explorer les capacités d’Aspose.BarCode en obtenant un essai gratuit [ici](https://releases.aspose.com/).
-
-### Q : Où puis‑je obtenir de l’aide ou du support pour Aspose.BarCode ?
-R : Consultez le [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) pour l’assistance communautaire et le support officiel.
-
 ## Questions fréquentes supplémentaires
 
 **Q : Puis‑je générer un code‑barres avec le texte positionné en dessous du symbole ?**  
@@ -128,6 +111,21 @@ R : Absolument, il suffit de remplacer `EncodeTypes.DATA_MATRIX` par `EncodeTy
 
 **Q : Comment modifier la taille de police du texte du code‑barres ?**  
 R : Utilisez `generator.getParameters().getBarcode().getCodeTextParameters().setFontSize(double size)`.
+
+**Q: Puis‑je personnaliser l’apparence du code‑barres généré ?**  
+R: Oui, Aspose.BarCode offre de nombreuses options de personnalisation, vous permettant de contrôler les couleurs, les marges et les styles de police.
+
+**Q: Aspose.BarCode est‑il compatible avec Java 8 et les versions ultérieures ?**  
+R: Absolument, la bibliothèque fonctionne avec Java 8 et toutes les versions suivantes.
+
+**Q: Comment intégrer Aspose.BarCode dans mon projet Java existant ?**  
+R: Ajoutez les fichiers JAR d’Aspose.BarCode à votre classpath, importez les packages requis, et vous êtes prêt à générer des codes‑barres.
+
+**Q: Existe‑t‑il une version d’essai d’Aspose.BarCode ?**  
+R: Oui, vous pouvez explorer les capacités d’Aspose.BarCode en obtenant un essai gratuit [ici](https://releases.aspose.com/).
+
+**Q: Où puis‑je obtenir de l’aide ou du support pour Aspose.BarCode ?**  
+R: Consultez le [forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13) pour l’assistance communautaire et le support officiel.
 
 ## Conclusion
 

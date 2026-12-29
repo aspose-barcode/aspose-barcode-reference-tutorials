@@ -114,22 +114,20 @@ Jeśli potrzebujesz więcej przykładów lub napotkasz trudności, społecznoś�
 ### Gdzie mogę uzyskać wsparcie i pomoc w sprawie Aspose.BarCode dla .NET?
 - Pomoc i dyskusje znajdziesz na [forum wsparcia Aspose.BarCode dla .NET](https://forum.aspose.com/c/barcode/13).
 
-## Najczęściej zadawane pytania
+### Czy mogę generować kody kreskowe w formatach innych niż PNG?
+Tak, metoda `Save` obsługuje BMP, JPEG, GIF, TIFF i inne, wystarczy podać odpowiedni `BarCodeImageFormat`.
 
-**P: Czy mogę generować kody kreskowe w formatach innych niż PNG?**  
-O: Tak, metoda `Save` obsługuje BMP, JPEG, GIF, TIFF i inne, wystarczy podać odpowiedni `BarCodeImageFormat`.
+### Jak zastosować własny kolor w kodzie kreskowym?
+Użyj `gen.Parameters.Barcode.ForeColor` oraz `gen.Parameters.Barcode.BackColor`, aby ustawić kolory pierwszego planu i tła.
 
-**P: Jak zastosować własny kolor w kodzie kreskowym?**  
-O: Użyj `gen.Parameters.Barcode.ForeColor` oraz `gen.Parameters.Barcode.BackColor`, aby ustawić kolory pierwszego planu i tła.
+### Czy można osadzić logo w obrazie kodu kreskowego?
+Aspose.BarCode udostępnia właściwość `Image`, w której po wygenerowaniu kodu możesz nałożyć logo.
 
-**P: Czy można osadzić logo w obrazie kodu kreskowego?**  
-O: Aspose.BarCode udostępnia właściwość `Image`, w której po wygenerowaniu kodu możesz nałożyć logo.
+### Jakie wersje .NET są obsługiwane?
+Biblioteka działa z .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, oraz .NET 6+.
 
-**P: Jakie wersje .NET są obsługiwane?**  
-O: Biblioteka działa z .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, oraz .NET 6+.
-
-**P: Jak poprawić niezawodność skanowania przy niskiej rozdzielczości druku?**  
-O: Zwiększ wartość `XDimension` i zapewnij wystarczający kontrast między kodem a tłem.
+### Jak poprawić niezawodność skanowania przy niskiej rozdzielczości druku?
+Zwiększ wartość `XDimension` i zapewnij wystarczający kontrast między kodem a tłem.
 
 ---
 

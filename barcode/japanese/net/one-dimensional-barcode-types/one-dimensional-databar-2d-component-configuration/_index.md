@@ -110,22 +110,20 @@ gen.Save($"{path}Databar2DComponentEnabled.png", BarCodeImageFormat.Png);
 ### Aspose.BarCode for .NET のサポートや支援はどこで受けられますか？
 - [Aspose.BarCode for .NET support forum](https://forum.aspose.com/c/barcode/13) でコミュニティに参加し、質問や情報交換が可能です。
 
-## Frequently Asked Questions
+### PNG 以外の形式でバーコードを生成できますか？
+はい、`Save` メソッドで適切な `BarCodeImageFormat` を指定すれば、BMP、JPEG、GIF、TIFF など多数の形式に対応しています。
 
-**Q: PNG 以外の形式でバーコードを生成できますか？**  
-A: はい、`Save` メソッドで適切な `BarCodeImageFormat` を指定すれば、BMP、JPEG、GIF、TIFF など多数の形式に対応しています。
+### バーコードにカスタムカラーを適用するには？
+`gen.Parameters.Barcode.ForeColor` と `gen.Parameters.Barcode.BackColor` を使用して前景色と背景色を設定できます。
 
-**Q: バーコードにカスタムカラーを適用するには？**  
-A: `gen.Parameters.Barcode.ForeColor` と `gen.Parameters.Barcode.BackColor` を使用して前景色と背景色を設定できます。
+### バーコード画像にロゴを埋め込むことは可能ですか？
+Aspose.BarCode の `Image` プロパティを利用すれば、バーコード生成後にロゴをオーバーレイできます。
 
-**Q: バーコード画像にロゴを埋め込むことは可能ですか？**  
-A: Aspose.BarCode の `Image` プロパティを利用すれば、バーコード生成後にロゴをオーバーレイできます。
+### 対応している .NET バージョンは？
+.NET Framework 4.5 以降、.NET Core 3.1 以降、.NET 5 以降、.NET 6 以降で動作します。
 
-**Q: 対応している .NET バージョンは？**  
-A: .NET Framework 4.5 以降、.NET Core 3.1 以降、.NET 5 以降、.NET 6 以降で動作します。
-
-**Q: 低解像度印刷時のスキャン信頼性を向上させるには？**  
-A: `XDimension` の値を上げ、バーコードと背景のコントラストを十分に確保してください。
+### 低解像度印刷時のスキャン信頼性を向上させるには？
+`XDimension` の値を上げ、バーコードと背景のコントラストを十分に確保してください。
 
 ---
 

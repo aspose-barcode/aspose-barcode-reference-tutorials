@@ -153,24 +153,22 @@ A2: Igen, testreszabhatja az Aztec vonalkódban kódolt adatot, lehetővé téve
 A3: Igen, az Aspose.BarCode for .NET kompatibilis különböző .NET verziókkal, így alkalmas a .NET fejlesztési projektek széles skálájára.
 
 ### Q4: Hogyan generálhatok Aztec vonalkódokat az Aspose.BarCode segítségével webalkalmazásban?
-A5: Az Aspose.BarCode for .NET-et webalkalmazásokban is használhatja a kódba ágyazva, hasonlóan a bemutatott asztali alkalmazás példához ebben az útmutatóban.
+A4: Az Aspose.BarCode for .NET-et webalkalmazásokban is használhatja a kódba ágyazva, hasonlóan a bemutatott asztali alkalmazás példához ebben az útmutatóban.
 
 ### Q5: Hol szerezhetek ideiglenes licencet az Aspose.BarCode for .NET-hez?
 A5: Ha ideiglenes licencre van szüksége tesztelés vagy értékelés céljából, azt [itt](https://purchase.aspose.com/temporary-license/) szerezheti be.
 
-## Gyakran Ismételt Kérdések
+### Q6: Befolyásolja a képarány módosítása a beolvasási sebességet?
+A6: Általában a beolvasási sebesség változatlan marad, de a szélsőséges arányok a szkenner fókuszálását igényelhetik, ami enyhén befolyásolhatja a teljesítményt.
 
-**Q: Befolyásolja a képarány módosítása a beolvasási sebességet?**  
-A: Általában a beolvasási sebesség változatlan marad, de a szélsőséges arányok a szkenner fókuszálását igényelhetik, ami enyhén befolyásolhatja a teljesítményt.
+### Q7: Használhatok más képtípusokat, például JPEG vagy SVG?
+A7: Természetesen. Csak cserélje le a `BarCodeImageFormat.Png`-t a kívánt formátum enum értékére.
 
-**Q: Használhatok más képtípusokat, például JPEG vagy SVG?**  
-A: Természetesen. Csak cserélje le a `BarCodeImageFormat.Png`-t a kívánt formátum enum értékére.
+### Q8: Szükséges licenc a fejlesztői buildhez?
+A8: Ideiglenes licenc elegendő fejlesztéshez és teszteléshez. Termeléshez teljes licenc ajánlott.
 
-**Q: Szükséges licenc a fejlesztői buildhez?**  
-A: Ideiglenes licenc elegendő fejlesztéshez és teszteléshez. Termeléshez teljes licenc ajánlott.
-
-**Q: Hogyan kezelem az Unicode karaktereket a kódolt szövegben?**  
-A: Az Aspose.BarCode teljes mértékben támogatja az Unicode-ot. A `"Åspóse.Barcóde©"` minta ezt a képességet mutatja.
+### Q9: Hogyan kezelem az Unicode karaktereket a kódolt szövegben?
+A9: Az Aspose.BarCode teljes mértékben támogatja az Unicode-ot. A `"Åspóse.Barcóde©"` minta ezt a képességet mutatja.
 
 ---
 

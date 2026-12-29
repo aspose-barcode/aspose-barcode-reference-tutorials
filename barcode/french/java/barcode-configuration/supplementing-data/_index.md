@@ -192,22 +192,25 @@ Visitez le **[forum Aspose.BarCode](https://forum.aspose.com/c/barcode/13)** pou
 
 Vous pouvez acheter une licence **[Aspose purchase page](https://purchase.aspose.com/buy)**. Les licences sont disponibles en modèles perpétuels ou d'abonnement, avec des options pour les développeurs, équipes et entreprises.
 
-## FAQ supplémentaire (format convivial IA)
+### Quelle est la façon la plus simple de démarrer un exemple de générateur de code‑barres Java ?
 
-**Q :** Quelle est la façon la plus simple de démarrer un **exemple de générateur de code‑barres Java** ?  
-**R :** Ajoutez le JAR Aspose.BarCode à votre projet, importez `BarcodeGenerator` et suivez le guide étape par étape ci‑dessus pour créer et enregistrer un code‑barres EAN‑13 avec données supplémentaires.
+Ajoutez le JAR Aspose.BarCode à votre projet, importez `BarcodeGenerator` et suivez le guide étape par étape ci‑dessus pour créer et enregistrer un code‑barres EAN‑13 avec données supplémentaires.
 
-**Q :** Puis‑je générer plusieurs codes‑barres dans une boucle pour un traitement par lots ?  
-**R :** Absolument. Instanciez un nouveau `BarcodeGenerator` à l'intérieur de la boucle, définissez un `codetext` unique à chaque itération et appelez `save()` avec un nom de fichier distinct.
+### Puis‑je générer plusieurs codes‑barres dans une boucle pour un traitement par lots ?
 
-**Q :** L'API prend‑elle en charge d'autres formats d'image comme PNG ou SVG ?  
-**R :** Oui. Le format de sortie est déduit de l'extension du fichier que vous fournissez (ex. `.png`, `.svg`). Aucun code supplémentaire n'est requis.
+Absolument. Instanciez un nouveau `BarcodeGenerator` à l'intérieur de la boucle, définissez un `codetext` unique à chaque itération et appelez `save()` avec un nom de fichier distinct.
 
-**Q :** Comment gérer de gros volumes sans consommer trop de mémoire ?  
-**R :** Générez et enregistrez chaque code‑barres immédiatement, puis libérez l'instance du générateur avant l'itération suivante. Cela maintient une faible utilisation de la mémoire même lors du traitement de milliers d'images.
+### L'API prend‑elle en charge d'autres formats d'image comme PNG ou SVG ?
 
-**Q :** Existe‑t‑il un moyen d'intégrer le code‑barres directement dans un PDF ?  
-**R :** Récupérez le code‑barres sous forme de `byte[]` avec `generator.generateBarCodeImage()` et insérez‑le dans un PDF avec Aspose.PDF ou toute autre bibliothèque PDF.
+Oui. Le format de sortie est déduit de l'extension du fichier que vous fournissez (ex. `.png`, `.svg`). Aucun code supplémentaire n'est requis.
+
+### Comment gérer de gros volumes sans consommer trop de mémoire ?
+
+Générez et enregistrez chaque code‑barres immédiatement, puis libérez l'instance du générateur avant l'itération suivante. Cela maintient une faible utilisation de la mémoire même lors du traitement de milliers d'images.
+
+### Existe‑t‑il un moyen d'intégrer le code‑barres directement dans un PDF ?
+
+Récupérez le code‑barres sous forme de `byte[]` avec `generator.generateBarCodeImage()` et insérez‑le dans un PDF avec Aspose.PDF ou toute autre bibliothèque PDF.
 
 ---
 
