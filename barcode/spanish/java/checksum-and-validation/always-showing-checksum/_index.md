@@ -110,8 +110,6 @@ generator.save(dataDir + "checksum.jpg");
 
 El método `save` escribe la imagen del código de barras generado en la ruta de archivo especificada en el formato elegido (p. ej., PNG, JPEG). Asegúrese de que el directorio exista y tenga permisos de escritura antes de invocar este método.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## ¿Por qué mostrar el checksum?
 
 Un checksum es un código de detección de errores calculado a partir de los datos codificados en el código de barras. Mostrar el checksum directamente en el código de barras le brinda una capa adicional de validación sin necesidad de software adicional. Es especialmente útil en:

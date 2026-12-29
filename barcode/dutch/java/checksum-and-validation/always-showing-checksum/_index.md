@@ -109,8 +109,6 @@ generator.save(dataDir + "checksum.jpg");
 
 De `save`‑methode schrijft de gegenereerde barcode‑afbeelding naar het opgegeven bestandspad in het gekozen formaat (bijv. PNG, JPEG). Zorg ervoor dat de map bestaat en schrijfrechten heeft voordat je deze methode aanroept.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Waarom de checksum weergeven?
 
 Een checksum is een foutdetectiecode die wordt berekend uit de data die in de barcode is gecodeerd. Het direct weergeven van de checksum op de barcode geeft je een extra validatielaag zonder extra software. Het is vooral nuttig in:

@@ -110,8 +110,6 @@ generator.save(dataDir + "checksum.jpg");
 
 Die Methode `save` schreibt das erzeugte Barcode‑Bild in den angegebenen Dateipfad im gewählten Format (z. B. PNG, JPEG). Stellen Sie sicher, dass das Verzeichnis existiert und Schreibrechte hat, bevor Sie diese Methode aufrufen.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Warum die Prüfsumme anzeigen?
 
 Eine Prüfsumme ist ein Fehlererkennungscode, der aus den im Barcode codierten Daten berechnet wird. Die Anzeige der Prüfsumme direkt auf dem Barcode bietet Ihnen eine zusätzliche Validierungsebene, ohne zusätzliche Software zu benötigen. Sie ist besonders nützlich bei:

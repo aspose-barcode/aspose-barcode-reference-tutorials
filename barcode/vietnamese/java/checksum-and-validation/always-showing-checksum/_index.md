@@ -110,8 +110,6 @@ generator.save(dataDir + "checksum.jpg");
 
 Phương thức `save` ghi hình ảnh mã vạch đã tạo vào đường dẫn tệp tin được chỉ định ở định dạng đã chọn (ví dụ: PNG, JPEG). Đảm bảo thư mục tồn tại và có quyền ghi trước khi gọi phương thức này.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Tại sao lại hiển thị checksum?
 
 Checksum là một mã phát hiện lỗi được tính từ dữ liệu đã mã hoá trong mã vạch. Việc hiển thị checksum trực tiếp trên mã vạch cung cấp một lớp xác thực bổ sung mà không cần phần mềm thêm. Điều này đặc biệt hữu ích trong:
