@@ -10,32 +10,6 @@ url: /cs/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration
 weight: 11
 ---
 
- "What the code does" -> "Co kód dělá"
-
-Translate bullet points.
-
-Translate "Common Issues and Solutions" etc.
-
-Translate table headers: Issue, Why it Happens, Fix -> "Problém", "Proč se to děje", "Řešení"
-
-Translate rows.
-
-Translate FAQs.
-
-Translate Q/A.
-
-Translate Additional FAQs.
-
-Translate Conclusion.
-
-Translate "Last Updated", "Tested With", "Author".
-
-Make sure not to translate code placeholders.
-
-Also keep markdown formatting.
-
-Let's produce final content.
-
 # Jednorozměrná konfigurace Code 39
 
 ## Úvod

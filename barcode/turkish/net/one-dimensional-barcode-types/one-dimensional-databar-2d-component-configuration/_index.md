@@ -10,10 +10,6 @@ url: /tr/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
- end.
-
-Let's produce final content.
-
 # One-Dimensional Databar 2D Bileşen Yapılandırması
 
 Bu öğreticide, Aspose.BarCode .NET kütüphanesini kullanarak One‑Dimensional Databar 2D bileşeni için **barcode generator Aspose** oluşturacaksınız. Perakende etiketleri, envanter etiketleri ya da kompakt, yüksek yoğunluklu veri gerektiren herhangi bir uygulama geliştiriyor olun, bu kılavuz proje kurulumundan son PNG görüntülerinin kaydedilmesine kadar her adımı size gösterecek.

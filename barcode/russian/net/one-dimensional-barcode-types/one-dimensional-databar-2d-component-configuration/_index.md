@@ -10,14 +10,6 @@ url: /ru/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-
 weight: 15
 ---
 
-Translate bullet points.
-
-Make sure not to translate URLs.
-
-Also "ASP.NET" etc keep.
-
-Let's produce final.
-
 # Конфигурация одноразмерного компонента Databar 2D
 
 В этом руководстве вы **создадите генератор штрих‑кодов Aspose** для одноразмерного компонента Databar 2D, используя библиотеку Aspose.BarCode .NET. Независимо от того, создаёте ли вы розничные этикетки, инвентарные теги или любое приложение, требующее компактных, высокоплотных данных, это руководство проведёт вас через каждый шаг — от настройки проекта до сохранения готовых PNG‑изображений.
