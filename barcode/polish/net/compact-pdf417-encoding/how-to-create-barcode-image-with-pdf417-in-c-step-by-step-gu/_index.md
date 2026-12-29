@@ -146,8 +146,6 @@ namespace Pdf417Demo
 
 When you run the program (`dotnet run`), it creates `CustomPdf417.png` in the project folder. The PNG looks like this:
 
-![Wygenerowany obraz kodu kreskowego PDF417](https://example.com/images/pdf417-sample.png "Zrzut ekranu wygenerowanego obrazu kodu kreskowego stworzonego przy użyciu PDF417 w C#")
-
 *Alt text:* **utworzyć obraz kodu kreskowego** – kod kreskowy PDF417 wygenerowany w C# i zapisany jako PNG.
 
 ---

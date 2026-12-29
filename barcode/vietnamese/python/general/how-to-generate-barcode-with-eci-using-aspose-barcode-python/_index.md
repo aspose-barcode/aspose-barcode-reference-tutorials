@@ -165,8 +165,6 @@ print(f"Barcode saved as {output_path}")
 
 Khi bạn mở `extended_codetext.png`, bạn sẽ thấy một mã vạch Code 128 mã hoá chuỗi số `1234567890` tiếp theo là các ký tự Trung Quốc “特殊字符”. Quét mã vạch bằng một máy quét hiện đại hỗ trợ ECI sẽ trả về chuỗi hỗn hợp gốc.
 
-![Mã vạch được tạo với ví dụ cách tạo mã vạch](https://example.com/images/barcode-sample.png){: .align-center alt="Mã vạch được tạo với ví dụ cách tạo mã vạch"}
-
 ## Câu hỏi thường gặp và các trường hợp đặc biệt
 
 ### Nếu tôi cần một bộ ký tự khác thì sao?

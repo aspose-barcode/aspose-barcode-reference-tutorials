@@ -121,8 +121,6 @@ class Program
 
 ### Αναμενόμενο αποτέλεσμα
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Περιγραφή εικόνας*: Ένα μαύρο‑σε‑λευκό barcode RM4SCC με πλάτος περίπου 120 px και ύψος 30 px, αποθηκευμένο ως αρχείο PNG.
 
 ## Κατανόηση του API του barcode generator C#

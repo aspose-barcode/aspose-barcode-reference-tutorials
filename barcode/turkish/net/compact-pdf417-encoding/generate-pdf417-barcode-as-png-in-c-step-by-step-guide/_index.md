@@ -113,8 +113,6 @@ Jeneratör tam olarak yapılandırıldıktan sonra barkodu PNG dosyası olarak k
 
 Programı çalıştırmak, uygulamanın çalışma dizininde **CustomLayout.png** adlı bir dosya oluşturur. Dosyayı açtığınızda dört sütun ve dokuz satırdan oluşan dikdörtgen bir PDF417 barkodu göreceksiniz; bu barkod `"Sample"` dizesini kodlar.
 
-![PDF417 barkodu PNG olarak oluştur](https://example.com/images/pdf417-custom.png "PDF417 barkodu PNG olarak oluştur")
-
 *Görsel alt metni*: **PDF417 barkodu PNG olarak oluştur** – öğretici kodu tarafından üretilen bir barkod görüntüsü.
 
 ## Adım 5: Barkodu doğrulayın ve yaygın sorunları giderin

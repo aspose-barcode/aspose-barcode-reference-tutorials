@@ -186,8 +186,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 When you run the program, you’ll find a PNG file that looks similar to the illustration below.
 
-![MacroPdf417 barcode generated with Aspose in C#](placeholder-image.png){.img-fluid alt="how to generate barcode with Aspose in C#"}
-
 > **Expected output:** A 300 × 150 pixel PNG showing a MacroPdf417 barcode that encodes the text “Sample” together with the macro metadata you supplied.
 
 ## Full, runnable example

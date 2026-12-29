@@ -108,8 +108,6 @@ När du kör programmet visas en fil med namnet **LayoutPdf417.png** i utmatning
 
 ### Förväntat resultat
 
-![Skärmdump av en PDF417‑streckkod genererad i C#](placeholder-image.png "PDF417‑streckkod skapad med C#")
-
 *Bild alt‑text:* **Skärmdump av en PDF417‑streckkod genererad i C#** (matchar `og_image_alt` för tillgänglighet).
 
 ## Fullt, körbart exempel

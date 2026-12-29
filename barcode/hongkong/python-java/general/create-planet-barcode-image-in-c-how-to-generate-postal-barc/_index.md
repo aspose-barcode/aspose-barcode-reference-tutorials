@@ -191,8 +191,6 @@ dotnet run
 
 以下為實心版本的視覺示例（僅供說明；實際輸出可能因 DPI 設定略有差異）。
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: 示範建立 planet 條碼圖像的範例，顯示實心條紋的 Planet 條碼 PNG 圖片。*
 
 ## 步驟 4：微調條碼 – 常見變化

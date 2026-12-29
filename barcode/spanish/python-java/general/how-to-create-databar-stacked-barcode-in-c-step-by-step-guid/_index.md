@@ -123,8 +123,6 @@ El método `Save` escribe un archivo PNG en la carpeta definida anteriormente. E
 
 El `DatabarAspectRatio15.png` generado se parece a la ilustración a continuación.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Texto alternativo:* `imagen de código de barras databar apilado guardada con relación de aspecto 15`
 
 ## Paso 6: Cambiar la relación de aspecto y guardar una segunda imagen
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Resultado esperado para la relación de aspecto 30
 
 La imagen `DatabarAspectRatio30.png` es más alta, preservando el mismo ancho mientras aumenta la legibilidad para escáneres a distancia.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Texto alternativo:* `imagen de código de barras databar apilado guardada con relación de aspecto 30`
 

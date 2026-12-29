@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Kör programmet (`dotnet run`) och öppna den resulterande `LayoutPdf417.png`. Du bör se en ren PDF417‑streckkod som kodar texten *Layout demo*.
 
-![Exempel på genererad PDF417-streckkod](image-placeholder.png){: .responsive-img alt="Genererad PDF417-streckkod sparad som PNG"}
-
 *Förväntat resultat*: En PNG‑fil på ungefär 150 × 300 pixlar (storleken varierar med X‑dimensionen) som innehåller en skannbar PDF417‑streckkod.
 
 ## Vanliga variationer och kantfall

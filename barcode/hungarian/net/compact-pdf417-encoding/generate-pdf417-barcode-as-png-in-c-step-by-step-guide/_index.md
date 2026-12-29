@@ -113,8 +113,6 @@ A vonalkód PNG fájlként való mentése egy egyetlen soros művelet, amint a g
 
 A program futtatása létrehoz egy **CustomLayout.png** nevű fájlt az alkalmazás munkakönyvtárában. A fájl megnyitása egy négyszögletes PDF417 vonalkódot mutat négy oszloppal és kilenc sorral, amely a `"Sample"` karakterláncot kódolja.
 
-![PDF417 vonalkód generálása PNG-ként](https://example.com/images/pdf417-custom.png "PDF417 vonalkód generálása PNG-ként")
-
 *Kép alternatív szövege*: **PDF417 vonalkód generálása PNG-ként** – a tutorial kód által előállított vonalkód kép.
 
 ## 5. lépés: A vonalkód ellenőrzése és gyakori problémák hibaelhárítása

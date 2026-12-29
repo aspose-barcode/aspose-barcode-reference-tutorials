@@ -173,8 +173,6 @@ class Program
 
 **Oczekiwany wynik** – Po uruchomieniu programu znajdziesz plik `CompactPdf417.png` w folderze wykonywania. Obraz zawiera trzy‑kolumnowy kod PDF417, który jest na tyle kompaktowy, że zmieści się na standardowej etykiecie 2 × 2 cm, pozostając w pełni skanowalnym.
 
-![Przykład tworzenia kodu kreskowego PNG](placeholder.png){alt="Utworzyć kod kreskowy PNG przy użyciu C#"}
-
 ## Jak ustawić kolumny dla różnych rozmiarów danych (słowo kluczowe drugorzędne)
 
 Liczba kolumn wpływa zarówno na szerokość, jak i czytelność kodu kreskowego:

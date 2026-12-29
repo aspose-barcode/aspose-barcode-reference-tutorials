@@ -127,8 +127,6 @@ jython create_planet_barcode.py
 
 คุณควรเห็นบรรทัดยืนยันและไฟล์ `Planet_100px.png` ในโฟลเดอร์ `output` เปิดด้วยโปรแกรมดูภาพใดก็ได้ – คุณจะเห็น Planet barcode ที่คมชัดพร้อมสแกน
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *Image alt text: “Screenshot of a generated Planet barcode saved as a PNG file”* – นี้เป็นการตอบสนองต่อข้อกำหนด image‑alt
 
 ## Generate barcode from data – การเจาะลึก

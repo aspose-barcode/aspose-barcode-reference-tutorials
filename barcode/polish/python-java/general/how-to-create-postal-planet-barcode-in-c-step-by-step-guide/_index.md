@@ -103,8 +103,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Oczekiwany wynik**: `PostalPlanetFilledBars.png` przedstawia klasyczny kod Planet, w którym każdy pasek jest wypełniony.  
 
-![Przykład utworzonego kodu Planet pocztowego z wypełnionymi paskami](https://example.com/filled-bars.png "Przykład utworzonego kodu Planet pocztowego z wypełnionymi paskami")
-
 *Dlaczego to ważne*: Wypełnione paski są standardowym wyglądem w większości skanerów pocztowych. Użycie PNG zapewnia, że obraz pozostanie ostry po wydrukowaniu.
 
 ## Krok 5: Utwórz drugi generator dla pustych pasków
@@ -138,8 +136,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Oczekiwany wynik**: `PostalPlanetEmptyBars.png` wyświetla ten sam wzór Planet, ale paski są puste (białe), a tło czarne.
-
-![Przykład utworzonego kodu Planet pocztowego z pustymi paskami](https://example.com/empty-bars.png "Przykład utworzonego kodu Planet pocztowego z pustymi paskami")
 
 ## Zweryfikuj wyniki
 

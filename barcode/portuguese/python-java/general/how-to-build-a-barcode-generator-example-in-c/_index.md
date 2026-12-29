@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 Executar este programa gera um arquivo PNG que se parece com isto (ilustração):
 
-![Código de barras DataBar Omni‑Directional gerado em C#](https://example.com/og-image.png "Código de barras DataBar Omni‑Directional gerado em C#")
-
 *Texto alternativo da imagem*: **Código de barras DataBar Omni‑Directional gerado em C#** (corresponde a `og_image_alt`).
 
 ## Conclusão

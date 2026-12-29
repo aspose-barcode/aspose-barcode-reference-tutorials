@@ -172,8 +172,6 @@ Nakonec zapíšeme obrázek na disk. Knihovna podporuje PNG, JPEG, BMP a několi
 
 Ujistěte se, že `YOUR_DIRECTORY` existuje a je zapisovatelný. Po spuštění programu byste měli vidět soubor podobný snímku obrazovky níže.
 
-![Generated PDF417 barcode created with C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Generated PDF417 barcode created with C# PDF417 barcode generator")
-
 ---
 
 ## Použití **C# PDF417 barcode generator** — hlubší pohled

@@ -134,8 +134,6 @@ Efter körning hittar du **MicroPdf417.png** i `Barcodes`‑mappen på ditt skri
 
 Den sparade bilden ser liknande ut som illustrationen nedan (det faktiska mönstret beror på den kodade texten).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt text:* generera micro pdf417 streckkod sparad som PNG‑bild
 
 ## Fullt, körbart exempel

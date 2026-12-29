@@ -194,8 +194,6 @@ Powinieneś zobaczyć komunikaty w konsoli potwierdzające zapisanie dwóch plik
 
 Poniżej znajduje się wizualna reprezentacja wypełnionej wersji (obraz jest jedynie ilustracją; rzeczywisty wynik może nieco różnić się w zależności od ustawień DPI).
 
-![przykład tworzenia obrazu kodu kreskowego planet](https://example.com/planet-filled.png)
-
 *Tekst alternatywny: przykład tworzenia obrazu kodu kreskowego Planet, pokazujący PNG kodu Planet z wypełnionymi paskami.*
 
 ## Krok 4: Dostosowywanie kodu kreskowego – Typowe wariacje

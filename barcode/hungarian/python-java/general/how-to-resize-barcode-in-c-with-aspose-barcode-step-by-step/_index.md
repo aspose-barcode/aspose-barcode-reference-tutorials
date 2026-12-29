@@ -113,8 +113,6 @@ Most **exportálhatod a vonalkód képét** PNG fájlba. A `Save` metódus autom
 barcode.Parameters.Barcode.BarHeight.Pixels = 60;
 ```
 
-![Hogyan méretezhetünk át vonalkód példája](https://example.com/images/databar-30px.png){: .align-center alt="Hogyan méretezhetünk át vonalkód példája – 30 pixel magasság"}
-
 ## 5. lépés: A vonalmagasság módosítása nagyobb vonalkód létrehozásához
 
 A **hogyan méretezhetünk át vonalkódot** dinamikusan bemutatva, állítsd be a `BarHeight` tulajdonságot és mentsd újra. Ez **nem** igényel új `BarcodeGenerator` példány létrehozását; egyszerűen módosítod a meglévő objektumot.
@@ -140,8 +138,8 @@ Most már két PNG fájlod van – egy 30 px, egy 60 px magasságú – amel
 
 | Fájlnév | Vonalmagasság (px) | Vizuális eredmény |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30 | ![30 px vonalkód](https://example.com/images/databar-30px.png){: alt="30 pixel DataBar Omni‑directional vonalkód"} |
-| `DatabarBarHeight60Pixels.png`| 60 | ![60 px vonalkód](https://example.com/images/databar-60px.png){: alt="60 pixel DataBar Omni‑directional vonalkód"} |
+| `DatabarBarHeight30Pixels.png`| 30 |  |
+| `DatabarBarHeight60Pixels.png`| 60 |  |
 
 Mindkét kép érvényes GS1‑128 DataBar vonalkód, amely készen áll a beolvasásra.
 

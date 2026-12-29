@@ -176,8 +176,6 @@ if __name__ == "__main__":
 
 Menjalankan `python planet_barcode.py` menghasilkan PNG yang ditampilkan di bawah.
 
-![PNG barcode Planet yang dihasilkan oleh tutorial generator barcode](https://example.com/planet_barcode.png "PNG barcode Planet yang dihasilkan oleh tutorial generator barcode")
-
 *Teks alt gambar:* **PNG barcode Planet yang dihasilkan oleh tutorial generator barcode** (memenuhi panjang teks alt yang diperlukan).
 
 ## Variasi umum dan kasus tepi

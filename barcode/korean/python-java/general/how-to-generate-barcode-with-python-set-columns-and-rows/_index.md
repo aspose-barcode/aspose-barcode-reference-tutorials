@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 `DatabarExpandedStacked_4x3.png` 파일을 열면 4 × 3 매트릭스를 가진 고대비 흑백 바코드가 표시됩니다. 표준 바코드 리더기로 이미지를 스캔하면 원본 텍스트 `"Databar Expanded Stacked long"`이 반환됩니다.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Databar Expanded Stacked 바코드를 보여주는 Python 바코드 생성기 출력"}
-
 ## 전체 실행 가능한 스크립트
 
 모든 요소를 하나로 합하면 복사·붙여넣기·실행이 가능한 단일 스크립트가 완성됩니다:

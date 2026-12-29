@@ -80,8 +80,6 @@ url: /ko/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-s
 
 > **Pro tip:** 프로젝트 루트에 상대적인 폴더에 이미지를 배치하고 **Copy to Output Directory** 속성을 *Copy if newer* 로 설정하면 디버깅 중에 경로가 정상적으로 작동합니다.
 
-![How to read PDF417 barcode using C#](https://example.com/placeholder-image.png)
-
 ## C#에서 PDF417 바코드 읽는 방법 – 전체 코드
 
 아래는 콘솔 애플리케이션에 붙여넣을 수 있는 독립 실행형 프로그램입니다. 바코드 리더를 생성하고, 모든 디코딩 결과를 순회하며 표준 및 확장 Macro PDF417 필드를 출력합니다.

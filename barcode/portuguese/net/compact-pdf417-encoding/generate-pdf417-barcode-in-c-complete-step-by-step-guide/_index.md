@@ -40,7 +40,6 @@ Já precisou **gerar código de barras PDF417** mas não tinha certeza de quais 
 
 Neste tutorial vamos percorrer como **gerar código de barras a partir de texto**, ajustar o tamanho do código de barras e definir dimensões personalizadas — tudo usando a popular biblioteca Aspose.BarCode. Ao final, você terá um exemplo pronto para executar que pode ser inserido em qualquer projeto .NET.
 
-![Exemplo de geração de código de barras PDF417](https://example.com/og-image.png "Exemplo de geração de código de barras PDF417")
 [Exemplo de geração de código de barras PDF417](https://example.com/og-image.png "Exemplo de geração de código de barras PDF417")
 
 ## Respostas rápidas

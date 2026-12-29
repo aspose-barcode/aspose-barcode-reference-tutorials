@@ -124,8 +124,6 @@ A szkript futtatásakor egy megerősítő üzenetet látsz, és egy `PostalPlane
 
 A kapott PNG így néz ki (illusztratív helyőrző):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Képernyőképe egy generált Planet postai vonalkódról, PNG formátumban mentve"}
-
 *A kép egy sötét‑fehér vonalkódot mutat tiszta függőleges sávokkal, amely megfelel a Planet specifikációnak.*
 
 ## Gyakori változatok kezelése

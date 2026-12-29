@@ -123,8 +123,6 @@ A program futtatása létrehozza a `PostalPlanetBarHeight100.png` fájlt a megad
 
 A mentett PNG hasonló lesz az alábbi illusztrációhoz (a tényleges kép a gépeden lesz generálva):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **vonalkód kép létrehozása** – egy Planet postai vonalkód 4 px modul szélességgel és 100 px magassággal.
 
 ## 6. lépés: Opcionális – További vizuális tulajdonságok beállítása

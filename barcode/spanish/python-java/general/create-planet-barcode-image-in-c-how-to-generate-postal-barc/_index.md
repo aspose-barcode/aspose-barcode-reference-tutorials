@@ -199,8 +199,6 @@ Deberías ver mensajes en la consola confirmando que los dos archivos se guardar
 
 A continuación se muestra una representación visual de cómo se ve la versión rellena (la imagen es solo ilustrativa; tu salida real puede variar ligeramente según la configuración de DPI).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Texto alternativo: ejemplo de crear imagen de código de barras planet que muestra un PNG de un código de barras Planet con barras rellenas.*
 
 ## Paso 4: Ajustar el código de barras – Variaciones comunes

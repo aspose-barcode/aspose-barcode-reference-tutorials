@@ -174,8 +174,6 @@ class Program
 
 **Sortie attendue** – Après avoir exécuté le programme, vous trouverez `CompactPdf417.png` dans le dossier d'exécution. L'image contient un code-barres PDF417 à trois colonnes, suffisamment compact pour tenir sur une étiquette standard de 2 × 2 cm tout en restant entièrement lisible.
 
-![Create barcode PNG example](placeholder.png){alt="Créer un PNG de code-barres avec C#"}
-
 ## Comment définir les colonnes pour différentes tailles de données (mot‑clé secondaire)
 
 Le nombre de colonnes influence à la fois la largeur et la lisibilité du code-barres :

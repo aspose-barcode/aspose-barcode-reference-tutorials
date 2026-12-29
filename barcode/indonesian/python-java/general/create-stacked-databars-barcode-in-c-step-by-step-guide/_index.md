@@ -162,8 +162,6 @@ Menjalankan program akan membuat dua file di folder eksekusi:
 
 Anda dapat membuka file PNG dengan penampil gambar apa pun untuk memverifikasi bahwa barcode terrender dengan benar.
 
-![Contoh barcode databars bertumpuk](placeholder-image.png){alt="Contoh barcode databars bertumpuk"}
-
 ## Pertanyaan umum dan kasus tepi
 
 | Pertanyaan | Jawaban |

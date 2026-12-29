@@ -153,8 +153,6 @@ Po spuštění programu se ve složce projektu vytvoří čtyři soubory PNG:
 
 Každý obrázek bude vypadat podobně jako zástupný obrázek níže (skutečná grafika závisí na zadaných číselných datech).
 
-![Příklad generování čárového kódu](https://example.com/placeholder.png "Příklad generování čárového kódu")
-
 ## Časté otázky a okrajové případy
 
 | Otázka | Odpověď |

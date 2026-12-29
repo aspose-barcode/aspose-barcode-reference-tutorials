@@ -183,8 +183,6 @@ class Program
 
 執行程式後會在專案根目錄產生 `CompactPdf417.png`。使用任何影像檢視器開啟，即可看到緊密排列的 PDF417 條碼，編碼內容為 *Åspóse.Barcóde©*。
 
-![使用 Aspose.BarCode 產生的 PDF417 條碼截圖](placeholder-image.png "產生的 PDF417 條碼")
-
 *圖片替代文字：使用 Aspose.BarCode 產生的 PDF417 條碼截圖* – 此替代文字包含主要關鍵字，以提升可及性與 SEO。
 
 ## 驗證結果

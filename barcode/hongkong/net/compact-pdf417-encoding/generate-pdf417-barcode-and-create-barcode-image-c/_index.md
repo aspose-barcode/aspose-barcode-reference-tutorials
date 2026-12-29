@@ -152,8 +152,6 @@ namespace Pdf417Demo
 
 執行程式 (`dotnet run`) 並開啟產生的 `LayoutPdf417.png`。您應該會看到一個乾淨的 PDF417 條碼，編碼的文字為 *Layout demo*。
 
-![已儲存為 PNG 的產生 PDF417 條碼範例](image-placeholder.png){: .responsive-img alt="已儲存為 PNG 的產生 PDF417 條碼範例"}
-
 *預期輸出*：一個 PNG 檔案，尺寸約為 150 × 300 像素（大小會隨 X‑dimension 而變），內含可掃描的 PDF417 條碼。
 
 ## 常見變化與邊緣案例

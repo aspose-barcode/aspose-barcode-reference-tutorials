@@ -107,8 +107,6 @@ print(f"Barcode saved to {output_path}")
 
 Po spuštění skriptu byste měli vidět soubor podobný obrázku níže:
 
-![Příklad vytvořeného poštovního čárového kódu uloženého jako PNG soubor](https://example.com/images/postal-rm4scc.png "Vytvořený poštovní čárový kód ve formátu PNG")
-
 Obrázek obsahuje sérii čtyřstavových čar představujících řetězec `123456`. Načtení PNG čtečkou čárových kódů vrátí původní data.
 
 ## Řešení běžných okrajových případů

@@ -131,8 +131,6 @@ class Program
 
 تشغيل البرنامج ينشئ الملف `LayoutPdf417.png` في مجلد الإخراج الخاص بالمشروع. ستبدو الصورة كالتالي:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="مثال على إنشاء باركود PDF417 يظهر 4 أعمدة و9 صفوف"}
-
 *نصيحة*: إذا كنت تحتاج إلى تنسيق صورة مختلف (JPEG، BMP، TIFF)، استبدل `BarCodeImageFormat.Png` بالقيمة المناسبة من التعداد.
 
 ## كيفية إنشاء PDF417 – مصادر بيانات بديلة

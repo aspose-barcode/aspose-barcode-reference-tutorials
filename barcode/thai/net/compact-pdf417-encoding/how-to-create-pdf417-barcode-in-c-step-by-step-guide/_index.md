@@ -107,8 +107,6 @@ PDF417 อนุญาตให้คุณระบุจำนวนคอล�
 
 ### ผลลัพธ์ที่คาดหวัง
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *Image alt text:* **Screenshot of a PDF417 barcode generated in C#** (matches `og_image_alt` for accessibility).
 
 ## ตัวอย่างเต็มที่สามารถรันได้

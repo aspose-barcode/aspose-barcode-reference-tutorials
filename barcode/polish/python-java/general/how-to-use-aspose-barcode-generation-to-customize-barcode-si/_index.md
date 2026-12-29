@@ -145,8 +145,6 @@ namespace BarcodeDemo
 
 **Oczekiwany wynik:** Po uruchomieniu programu znajdziesz plik `DatabarBarHeight30Pixels.png` w folderze projektu. Obraz przedstawia wyraźny kod GS1 DataBar Omni‑Directional o szerokości proporcjonalnej do długości danych i wysokości 30 px. Możesz otworzyć plik dowolną przeglądarką obrazów, aby potwierdzić wymiary.
 
-![przykład generowania kodu kreskowego Aspose pokazujący dostosowany rozmiar kodu kreskowego](https://example.com/placeholder.png "przykład generowania kodu kreskowego Aspose pokazujący dostosowany rozmiar kodu kreskowego")
-
 *Tekst alternatywny obrazu:* *przykład generowania kodu kreskowego Aspose pokazujący dostosowany rozmiar kodu kreskowego* – opisuje wizualny wynik tutorialu.
 
 ## Praktyczne wskazówki i typowe pułapki

@@ -229,8 +229,6 @@ Open either file with your favorite image viewer. Youâ€™ll notice a clean, highâ
 
 Below is a placeholder image that illustrates what the generated barcode looks like:
 
-![create barcode python example](placeholder.png){alt="Screenshot of create barcode python output showing a Databar Expanded Stacked barcode image"}
-
 If you want to verify readability, use a free smartphone barcode scanner app and point it at the PNG. It should decode the embedded numeric string (the library uses a default placeholder; you can replace it by setting `generator.Text = "123456789012"` before saving).
 
 ---

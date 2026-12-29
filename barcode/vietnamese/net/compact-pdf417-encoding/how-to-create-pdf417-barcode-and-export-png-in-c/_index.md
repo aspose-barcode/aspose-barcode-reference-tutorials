@@ -154,8 +154,6 @@ class Program
 
 Chạy chương trình sẽ tạo ra một tệp PNG trông như sau:
 
-![Ví dụ mã vạch PDF417 đã tạo](https://example.com/placeholder-image.png "Mã vạch PDF417 được tạo với kích thước tùy chỉnh và lưu dưới dạng PNG")
-
 *Văn bản thay thế*: **Mã vạch PDF417 mẫu được tạo bằng C# với kích thước tùy chỉnh và lưu dưới dạng PNG** – điều này đáp ứng yêu cầu **tạo mã vạch PDF417** cho khả năng truy cập hình ảnh.
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

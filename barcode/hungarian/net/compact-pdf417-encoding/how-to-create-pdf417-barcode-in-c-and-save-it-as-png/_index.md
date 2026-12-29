@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 A program futtatásakor a konzol kiírja a PNG fájl abszolút útvonalát, és a fájl egy tiszta PDF417 vonalkódot tartalmaz, amely hasonló az alábbi képen láthatóhoz.
 
-![PDF417 vonalkód létrehozása példa](image-placeholder.png "PDF417 vonalkód mentve PNG-ként")
-
 A PNG-t bármely PDF417‑kompatibilis szkennerrel (mobilalkalmazások, hardveres olvasók) beolvashatod, hogy ellenőrizd, a kódolt szöveg `"Sample"`.
 
 ## Szélsőséges esetek és gyakori buktatók kezelése

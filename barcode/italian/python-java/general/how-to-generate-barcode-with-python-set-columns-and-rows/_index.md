@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Aprendo `DatabarExpandedStacked_4x3.png` vedrai un codice a barre ad alto contrasto bianco‑su‑nero con una matrice 4 × 3. La scansione dell'immagine con un lettore di codici a barre standard dovrebbe restituire il testo originale `"Databar Expanded Stacked long"`.
 
-![Output del generatore di codici a barre Python che mostra il codice a barre Databar Expanded Stacked](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Output del generatore di codici a barre Python che mostra il codice a barre Databar Expanded Stacked"}
-
 ## Script completo, eseguibile
 
 Unendo tutti i pezzi ottieni un unico script che puoi copiare, incollare ed eseguire:

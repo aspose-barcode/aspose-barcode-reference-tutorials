@@ -152,8 +152,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 كل صورة ستشبه العنصر النائب أدناه (الرسم الفعلي يعتمد على البيانات الرقمية التي قدمتها).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 *يتضمن نص alt للصورة الكلمة المفتاحية الأساسية لتحسين الوصول وتحسين محركات البحث.*
 
 ## أسئلة شائعة وحالات خاصة

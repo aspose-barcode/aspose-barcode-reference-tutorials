@@ -127,8 +127,6 @@ PDF417 では列数と行数を定義でき、バーコードの形状とエラ�
 
 プログラムを実行すると、プロジェクトの出力フォルダーに `LayoutPdf417.png` が作成されます。画像は以下のようになります:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="4 列と 9 行を示す PDF417 バーコード生成例"}
-
 *Tip*: 別の画像形式（JPEG、BMP、TIFF）が必要な場合は、`BarCodeImageFormat.Png` を適切な列挙値に置き換えてください。
 
 ## PDF417 の生成方法 – 代替データソース

@@ -121,8 +121,6 @@ Phương thức `Save` ghi tệp PNG vào thư mục đã định nghĩa trướ
 
 Hình ảnh `DatabarAspectRatio15.png` được tạo trông tương tự như minh họa dưới đây.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Văn bản thay thế:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Bước 6: Thay đổi tỷ lệ khung hình và lưu hình ảnh thứ hai
@@ -138,8 +136,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Kết quả mong đợi cho tỷ lệ khung hình 30
 
 Hình ảnh `DatabarAspectRatio30.png` cao hơn, giữ nguyên chiều rộng trong khi tăng khả năng đọc cho các máy quét ở khoảng cách xa.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Văn bản thay thế:* `create databar stacked barcode image saved with aspect ratio 30`
 

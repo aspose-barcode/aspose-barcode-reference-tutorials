@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Programı çalıştırın (`dotnet run`) ve ortaya çıkan `LayoutPdf417.png` dosyasını açın. *Layout demo* metnini kodlayan temiz bir PDF417 barkod görmelisiniz.
 
-![Oluşturulmuş PDF417 barkod örneği](image-placeholder.png){: .responsive-img alt="PNG olarak kaydedilmiş oluşturulmuş PDF417 barkodu"}
-
 *Beklenen çıktı*: X‑dimension'a bağlı olarak boyutu değişen, yaklaşık 150 × 300 piksel bir PNG dosyası ve taranabilir bir PDF417 barkodu içerir.
 
 ## Yaygın varyasyonlar ve uç durumlar

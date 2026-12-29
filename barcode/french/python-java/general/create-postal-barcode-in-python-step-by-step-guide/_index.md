@@ -107,8 +107,6 @@ print(f"Barcode saved to {output_path}")
 
 Après avoir exécuté le script, vous devriez voir un fichier similaire à l'image ci‑dessous :
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 L'image contient une série de barres à quatre états représentant la chaîne `123456`. Scanner le PNG avec un lecteur de code‑barres renvoie les données originales.
 
 ## Gestion des cas limites courants

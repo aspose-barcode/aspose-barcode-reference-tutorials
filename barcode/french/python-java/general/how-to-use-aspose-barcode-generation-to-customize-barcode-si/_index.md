@@ -143,8 +143,6 @@ namespace BarcodeDemo
 
 **Résultat attendu :** Après avoir exécuté le programme, vous trouverez `DatabarBarHeight30Pixels.png` dans le dossier du projet. L’image montre un code-barres GS1 DataBar Omni‑Directional net, avec une largeur proportionnelle à la longueur des données et une hauteur de 30 px. Vous pouvez ouvrir le fichier avec n’importe quel visualiseur d’images pour confirmer les dimensions.
 
-![exemple de génération de code-barres Aspose montrant la taille personnalisée du code-barres](https://example.com/placeholder.png "exemple de génération de code-barres Aspose montrant la taille personnalisée du code-barres")
-
 *Texte alternatif de l’image :* *exemple de génération de code-barres Aspose montrant la taille personnalisée du code-barres* – cela décrit le résultat visuel du tutoriel.
 
 ## Conseils pratiques et pièges courants

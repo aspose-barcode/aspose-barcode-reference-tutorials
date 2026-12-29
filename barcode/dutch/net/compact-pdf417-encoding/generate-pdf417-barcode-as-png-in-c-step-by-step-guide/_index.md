@@ -114,8 +114,6 @@ Het opslaan van de barcode als PNG‑bestand is een één‑regelige bewerking z
 
 Het uitvoeren van het programma maakt een bestand genaamd **CustomLayout.png** aan in de werkmap van de applicatie. Het openen van het bestand toont een rechthoekige PDF417‑barcode met vier kolommen en negen rijen, die de tekenreeks `"Sample"` codeert.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *Afbeeldings‑alt‑tekst*: **PDF417-barcode genereren als PNG** – een barcode‑afbeelding geproduceerd door de tutorial‑code.
 
 ## Stap 5: Verifieer de barcode en los veelvoorkomende problemen op

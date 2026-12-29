@@ -145,8 +145,6 @@ namespace Pdf417Demo
 
 Khi bạn chạy chương trình (`dotnet run`), nó sẽ tạo `CustomPdf417.png` trong thư mục dự án. PNG trông như sau:
 
-![Generated PDF417 barcode image](https://example.com/images/pdf417-sample.png "Screenshot of generated barcode image created with PDF417 using C#")
-
 *Alt text:* **tạo hình ảnh mã vạch** – Mã vạch PDF417 được tạo bằng C# và lưu dưới dạng PNG.
 
 ---

@@ -185,8 +185,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 Po spuštění programu najdete PNG soubor, který vypadá podobně jako ilustrace níže.
 
-![MacroPdf417 čárový kód vygenerovaný pomocí Aspose v C#](placeholder-image.png){.img-fluid alt="jak vygenerovat čárový kód pomocí Aspose v C#"}
-
 > **Očekávaný výstup:** PNG o rozměrech 300 × 150 pixelů zobrazující čárový kód MacroPdf417, který kóduje text „Sample“ spolu s makro‑metadaty, jež jste zadali.
 
 ## Kompletní spustitelný příklad

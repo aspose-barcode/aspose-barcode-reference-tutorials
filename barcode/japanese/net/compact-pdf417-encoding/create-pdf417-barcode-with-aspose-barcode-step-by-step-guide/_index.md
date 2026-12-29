@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 プログラムを実行すると、以下のイラストに似た PNG ファイルが生成されます。
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *この画像は、3 列でモジュール幅が 2 px の明瞭な PDF417 バーコードを示しています。*
 
 ## カスタムデータ長で PDF417 バーコードを生成する方法

@@ -218,8 +218,6 @@ Cada uno de estos temas se basa en los mismos fundamentos de **barcode generator
 
 ---
 
-![Salida del generador de códigos de barras en C# mostrando imágenes DataBar con diferentes relaciones de aspecto](placeholder.png)
-
 *Imagen alt: Salida del generador de códigos de barras en C# mostrando imágenes DataBar con diferentes relaciones de aspecto.*
 
 ---

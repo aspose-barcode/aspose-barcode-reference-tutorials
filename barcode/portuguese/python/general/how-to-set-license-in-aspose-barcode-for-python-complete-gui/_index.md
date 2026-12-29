@@ -79,8 +79,6 @@ Neste tutorial, vamos percorrer os passos exatos para **definir licença aspose*
 - Dicas para usar caminhos relativos vs. absolutos ao **definir caminho da licença**  
 - Verificação rápida de que a licença realmente foi carregada  
 
-![Como definir licença no exemplo Aspose.BarCode Python](image-placeholder.png "como definir licença no exemplo Aspose.BarCode Python")
-
 ## Como Definir Licença – Visão Geral e Pré-requisitos
 
 Antes de mergulharmos no código, vamos garantir que o ambiente esteja pronto:

@@ -115,8 +115,6 @@ Das Speichern des Barcodes als PNG‑Datei ist ein Einzeiler, sobald der Generat
 
 Das Ausführen des Programms erzeugt eine Datei namens **CustomLayout.png** im Arbeitsverzeichnis der Anwendung. Öffnet man die Datei, sieht man einen rechteckigen PDF417‑Barcode mit vier Spalten und neun Zeilen, der den String `"Sample"` kodiert.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *Bild‑Alt‑Text*: **Generate PDF417 barcode as PNG** – ein Barcode‑Bild, das durch den Tutorial‑Code erzeugt wurde.
 
 ## Schritt 5: Barcode überprüfen und häufige Probleme beheben

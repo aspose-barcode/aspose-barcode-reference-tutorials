@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 Abrir `DatabarExpandedStacked_4x3.png` mostrará um código de barras preto‑sobre‑branco de alto contraste com uma matriz 4 × 3. Escanear a imagem com um leitor de código de barras padrão deve retornar o texto original `"Databar Expanded Stacked long"`.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Saída do gerador de código de barras Python mostrando o código de barras Databar Expanded Stacked"}
-
 ## Script completo e executável
 
 Juntando todas as peças, você obtém um único script que pode copiar, colar e executar:

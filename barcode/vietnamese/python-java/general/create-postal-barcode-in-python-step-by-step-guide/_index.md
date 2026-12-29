@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 Sau khi chạy script, bạn sẽ thấy một tệp tương tự như hình ảnh dưới đây:
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 Hình ảnh chứa một loạt các thanh bốn trạng thái đại diện cho chuỗi `123456`. Quét PNG bằng đầu đọc mã vạch sẽ trả về dữ liệu gốc.
 
 ## Xử lý các trường hợp ngoại lệ phổ biến

@@ -185,8 +185,6 @@ class Program
 
 Running the program produces `CompactPdf417.png` in the project's root folder. Open the file with any image viewer; you’ll see a tightly packed PDF417 barcode that encodes the string *Åspóse.Barcóde©*.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *Image alt text: Screenshot of generated PDF417 barcode using Aspose.BarCode* – this alt text contains the primary keyword for accessibility and SEO.
 
 ## Verifying the result

@@ -161,8 +161,6 @@ Chạy chương trình sẽ tạo hai tệp trong thư mục thực thi:
 
 Bạn có thể mở các tệp PNG bằng bất kỳ trình xem ảnh nào để xác nhận mã vạch được render đúng.
 
-![Create stacked databars barcode example](placeholder-image.png){alt="Ví dụ tạo mã vạch stacked databars"}
-
 ## Các câu hỏi thường gặp và trường hợp đặc biệt
 
 | Câu hỏi | Trả lời |

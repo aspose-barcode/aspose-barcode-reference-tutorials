@@ -109,8 +109,6 @@ Ao executar o programa, um arquivo chamado **LayoutPdf417.png** aparece no diret
 
 ### Saída esperada
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *Texto alternativo da imagem:* **Captura de tela de um código de barras PDF417 gerado em C#** (corresponde a `og_image_alt` para acessibilidade).
 
 ## Exemplo completo, executável

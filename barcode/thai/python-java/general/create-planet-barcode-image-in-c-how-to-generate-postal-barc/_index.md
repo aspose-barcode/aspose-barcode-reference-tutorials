@@ -194,8 +194,6 @@ dotnet run
 
 ด้านล่างเป็นภาพตัวอย่างของเวอร์ชันที่เติมเต็ม (ภาพนี้ใช้เพื่ออธิบายเท่านั้น; ผลลัพธ์จริงของคุณอาจแตกต่างเล็กน้อยตามการตั้งค่า DPI)
 
-![ตัวอย่างการสร้างภาพ planet barcode](https://example.com/planet-filled.png)
-
 *Alt text: ตัวอย่างการสร้างภาพ planet barcode แสดง PNG ของ Planet barcode ที่บาร์เต็ม*
 
 ## Step 4: Tweaking the Barcode – Common Variations

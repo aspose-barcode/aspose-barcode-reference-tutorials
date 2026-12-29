@@ -146,8 +146,6 @@ namespace Pdf417Demo
 
 Po spuštění programu (`dotnet run`) se v kořenové složce projektu vytvoří soubor `CustomPdf417.png`. PNG vypadá takto:
 
-![Vygenerovaný obrázek čárového kódu PDF417](https://example.com/images/pdf417-sample.png "Snímek obrazovky vygenerovaného obrázku čárového kódu vytvořeného pomocí PDF417 v C#")
-
 *Alt text:* **vytvořit obrázek čárového kódu** – PDF417 čárový kód vygenerovaný v C# a uložený jako PNG.
 
 ---

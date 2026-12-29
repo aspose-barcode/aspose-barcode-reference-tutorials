@@ -218,8 +218,6 @@ Ognuno di questi argomenti si basa sugli stessi fondamenti di **barcode generato
 
 ---
 
-![Output del generatore di codici a barre C# che mostra immagini DataBar con diversi rapporti d'aspetto](placeholder.png)
-
 *Immagine: Output del generatore di codici a barre C# che mostra immagini DataBar con diversi rapporti d'aspetto.*
 
 ---

@@ -82,8 +82,6 @@ Pokud potřebujete **how to read pdf417** v .NET aplikaci, tento průvodce vám 
 
 > **Tip:** Umístěte obrázek do složky relativní k kořenu projektu a nastavte jeho vlastnost **Copy to Output Directory** na *Copy if newer*, aby cesta fungovala během ladění.
 
-![Jak číst PDF417 čárový kód pomocí C#](https://example.com/placeholder-image.png)
-
 ## Jak číst PDF417 čárový kód v C# – kompletní kód
 
 Níže je samostatný program, který můžete vložit do konzolové aplikace. Vytvoří čtečku čárových kódů, iteruje přes každý dekódovaný výsledek a vypíše jak standardní, tak rozšířená pole Macro PDF417.

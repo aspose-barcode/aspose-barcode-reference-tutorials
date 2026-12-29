@@ -101,8 +101,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Erwartete Ausgabe**: `PostalPlanetFilledBars.png` zeigt einen klassischen Planet‑Barcode, bei dem jeder Balken gefüllt ist.  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *Warum das wichtig ist*: Gefüllte Balken sind das branchenübliche Aussehen für die meisten Post‑Scanner. Die Verwendung von PNG stellt sicher, dass das Bild beim Druck scharf bleibt.
 
 ## Schritt 5: Einen zweiten Generator für leere Balken erstellen
@@ -136,8 +134,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Erwartete Ausgabe**: `PostalPlanetEmptyBars.png` zeigt dasselbe Planet‑Muster, jedoch sind die Balken leer (weiß), während der Hintergrund schwarz ist.
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## Ergebnisse überprüfen
 

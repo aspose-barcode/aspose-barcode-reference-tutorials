@@ -157,8 +157,6 @@ namespace StackedDataBarDemo
 | `DatabarAspectRatio15.png`    | 15           | 較短且較平坦的堆疊條碼 |
 | `DatabarAspectRatio30.png`    | 30           | 較高且較細長的堆疊條碼 |
 
-![Create stacked databars barcode example](placeholder-image.png){alt="建立堆疊式 DataBar 條碼範例"}
-
 ## 常見問題與邊緣情況
 
 | 問題 | 答案 |

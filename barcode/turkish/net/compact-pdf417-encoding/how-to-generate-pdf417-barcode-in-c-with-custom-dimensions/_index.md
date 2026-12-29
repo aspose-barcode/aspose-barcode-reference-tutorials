@@ -132,8 +132,6 @@ Son olarak, oluşturulan barkodu bir dosyaya yazın. PNG, kayıpsız kaliteyi ko
 
 Programı çalıştırdığınızda, `Pdf417Layout.png` proje çıktısı klasöründe görünür. Görüntü şu şekildedir:
 
-![Özel boyutlarla oluşturulmuş PDF417 barkod görüntüsü](og_image_placeholder.png)
-
 *Görsel alt metni: Özel boyutlarla oluşturulmuş PDF417 barkod görüntüsü*  
 
 **Neden önemli:** PNG olarak kaydetmek, ayarladığınız tam modül boyutlarının korunmasını sağlar; bu, sonraki tarama uygulamaları için kritik öneme sahiptir.

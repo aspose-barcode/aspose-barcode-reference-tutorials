@@ -162,8 +162,6 @@ if __name__ == "__main__":
 * **Mengapa fungsi?** – Mengenkapsulasi logika membuat **contoh generator barcode** dapat digunakan kembali. Anda dapat memanggil `create_postal_barcode` dari modul lain, mengirimkan string data yang berbeda, atau mengubah format output (mis., `BarCodeImageFormat.Jpeg`) tanpa menulis ulang langkah inti.
 * **Output yang diharapkan** – File PNG serupa dengan tangkapan layar di bawah (gambar sebenarnya tidak ditampilkan di sini, tetapi Anda akan melihat barcode Planet yang bersih saat membuka file).
 
-![Python script creating a postal barcode using Aspose.BarCode](placeholder-image.png "create postal barcode example")
-
 ## Pertanyaan umum dan penanganan kasus tepi
 
 | Pertanyaan | Jawaban |

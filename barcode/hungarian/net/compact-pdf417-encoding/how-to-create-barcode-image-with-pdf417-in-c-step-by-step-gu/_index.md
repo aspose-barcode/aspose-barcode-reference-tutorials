@@ -147,8 +147,6 @@ namespace Pdf417Demo
 
 A program futtatásakor (`dotnet run`) a projekt mappájában létrejön a `CustomPdf417.png`. A PNG így néz ki:
 
-![Generated PDF417 barcode image](https://example.com/images/pdf417-sample.png "Screenshot of generated barcode image created with PDF417 using C#")
-
 *Alt text:* **vonalkód képet** – PDF417 vonalkód generálva C#‑ban és PNG‑ként mentve.
 
 ---

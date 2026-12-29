@@ -124,8 +124,6 @@ Betik çalıştırıldığında, bir onay mesajı ve `output` klasöründe `Post
 
 Oluşan PNG şu şekilde görünür (örnek yer tutucu):
 
-![Planet posta barkodu PNG olarak kaydedildi](placeholder-image.png){: .align-center width="400" alt="Oluşturulan bir Planet posta barkodunun PNG olarak kaydedildiği ekran görüntüsü"}
-
 *Görüntü, Planet spesifikasyonuna uygun olarak net dikey çubuklarla koyu‑üzerine‑açık bir barkodu gösterir.*
 
 ## Yaygın varyasyonları ele alma

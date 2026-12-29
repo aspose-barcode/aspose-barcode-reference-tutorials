@@ -124,8 +124,6 @@ När du kör skriptet får du ett bekräftelsemeddelande och en fil med namnet `
 
 Den resulterande PNG‑filen ser ut så här (illustrativ platshållare):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Skärmdump av en genererad Planet poststreckkod sparad som PNG"}
-
 *Bilden visar en mörk‑på‑ljus streckkod med tydliga vertikala staplar, i enlighet med Planet‑specifikationen.*
 
 ## Hantera vanliga variationer

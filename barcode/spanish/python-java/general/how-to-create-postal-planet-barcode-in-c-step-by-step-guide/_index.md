@@ -103,8 +103,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Salida esperada**: `PostalPlanetFilledBars.png` muestra un clásico código de barras Planet donde cada barra está rellena.  
 
-![Ejemplo de un código de barras postal planet creado con barras rellenas](https://example.com/filled-bars.png "Ejemplo de un código de barras postal planet creado con barras rellenas")
-
 *Por qué es importante*: Las barras rellenas son la apariencia estándar de la industria para la mayoría de los escáneres postales. Usar PNG garantiza que la imagen se mantenga nítida al imprimirse.
 
 ## Paso 5: Crear un segundo generador para barras vacías
@@ -138,8 +136,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Salida esperada**: `PostalPlanetEmptyBars.png` muestra el mismo patrón Planet, pero las barras están vacías (blancas) mientras que el fondo es negro.
-
-![Ejemplo de un código de barras postal planet creado con barras vacías](https://example.com/empty-bars.png "Ejemplo de un código de barras postal planet creado con barras vacías")
 
 ## Verificar los resultados
 

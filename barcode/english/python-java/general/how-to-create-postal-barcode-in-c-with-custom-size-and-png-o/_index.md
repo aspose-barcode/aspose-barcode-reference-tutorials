@@ -121,8 +121,6 @@ When you run the program, the file `PostalRM4SCCCustomSize.png` appears in the s
 
 ### Expected output
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Image description*: A black‑on‑white RM4SCC barcode with a width of approximately 120 px and a height of 30 px, saved as a PNG file.
 
 ## Understanding the barcode generator C# API

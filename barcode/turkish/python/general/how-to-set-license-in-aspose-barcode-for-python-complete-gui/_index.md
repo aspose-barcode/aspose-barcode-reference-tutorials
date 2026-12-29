@@ -81,8 +81,6 @@ Bu öğreticide, **aspose lisansını ayarlama**, doğru **lisans yolu ayarlama*
 
 ---
 
-![Aspose.BarCode Python örneğinde lisans nasıl ayarlanır](image-placeholder.png "Aspose.BarCode Python örneğinde lisans nasıl ayarlanır")
-
 ## Lisans Nasıl Ayarlanır – Genel Bakış ve Ön Koşullar
 
 Koda dalmadan önce, ortamın hazır olduğundan emin olalım:

@@ -118,8 +118,6 @@ barcodeGenerator.Save(fcc11Path, BarCodeImageFormat.Png);
 
 Após executar o programa, você encontrará `PostalAustraliaPostFCC11.png` na pasta `Barcodes`. A imagem se parece com isto:
 
-![exemplo de criação de código de barras FCC 11](https://example.com/fcc11.png "Código de barras FCC 11 gerado pelo Aspose.BarCode")
-
 ## Etapa 4: Criar códigos de barras adicionais da Australia Post (opcional)
 
 Embora o objetivo principal seja **criar código de barras FCC 11**, muitas vezes você precisa de códigos de barras FCC 59 ou FCC 62 para diferentes classes de correspondência. O código abaixo reutiliza a mesma instância `BarcodeGenerator`, alterando apenas a sequência de dados e a tabela de codificação opcional.

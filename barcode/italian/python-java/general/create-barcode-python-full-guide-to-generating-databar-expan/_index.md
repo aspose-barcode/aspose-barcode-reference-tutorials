@@ -228,8 +228,6 @@ Dopo aver eseguito lo script, dovresti vedere due file PNG nella cartella `outpu
 
 Apri uno dei file con il tuo visualizzatore di immagini preferito. Noterai un pattern pulito e ad alto contrasto che gli scanner possono leggere da qualche centimetro di distanza.
 
-![esempio di creazione barcode python](placeholder.png){alt="Screenshot dell'output di create barcode python che mostra un'immagine di barcode Databar Expanded Stacked"}
-
 Se vuoi verificare la leggibilità, usa un'app gratuita di scansione barcode per smartphone e puntala sul PNG. Dovrebbe decodificare la stringa numerica incorporata (la libreria usa un segnaposto predefinito; puoi sostituirlo impostando `generator.Text = "123456789012"` prima di salvare).
 
 ---

@@ -216,8 +216,6 @@ namespace BarcodeDemo
 
 ---
 
-![C# बारकोड जेनरेटर आउटपुट जिसमें विभिन्न aspect ratios वाले DataBar इमेज दिखाए गए हैं](placeholder.png)
-
 *छवि विवरण: C# बारकोड जेनरेटर आउटपुट जिसमें विभिन्न aspect ratios वाले DataBar इमेज दिखाए गए हैं।*
 
 ---

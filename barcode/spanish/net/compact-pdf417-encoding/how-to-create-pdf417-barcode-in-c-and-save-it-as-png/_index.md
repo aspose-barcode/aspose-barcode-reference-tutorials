@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 Al ejecutar el programa, la consola muestra la ruta absoluta al archivo PNG, y el archivo contiene un código de barras PDF417 claro que se parece a la imagen a continuación.
 
-![ejemplo de creación de código de barras PDF417](image-placeholder.png "Código de barras PDF417 guardado como PNG")
-
 Puedes escanear el PNG con cualquier escáner compatible con PDF417 (aplicaciones móviles, lectores de hardware) para verificar que el texto codificado es `"Sample"`.
 
 ## Manejo de casos límite y errores comunes

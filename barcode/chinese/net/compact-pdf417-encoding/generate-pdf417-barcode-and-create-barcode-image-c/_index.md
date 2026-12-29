@@ -152,8 +152,6 @@ namespace Pdf417Demo
 
 运行程序（`dotnet run`）并打开生成的 `LayoutPdf417.png`。您应当看到一个清晰的 PDF417 条形码，编码文本为 *Layout demo*。
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="已保存为 PNG 的 PDF417 条形码示例"}
-
 *预期输出*：一个约 150 × 300 像素的 PNG 文件（尺寸随 X‑dimension 而变化），其中包含可扫描的 PDF417 条形码。
 
 ## 常见变体与边缘情况

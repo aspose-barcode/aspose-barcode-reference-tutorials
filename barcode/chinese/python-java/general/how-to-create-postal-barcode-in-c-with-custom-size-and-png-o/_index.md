@@ -119,8 +119,6 @@ class Program
 
 ### 预期输出
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *图片说明*：一张黑底白字的 RM4SCC 条形码，宽约 120 px，高约 30 px，已保存为 PNG 文件。
 
 ## 理解条形码生成器 C# API

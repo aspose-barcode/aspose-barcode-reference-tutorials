@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 A `DatabarExpandedStacked_4x3.png` megnyitása egy nagy kontrasztú fekete-fehér vonalkódot mutat 4 × 3 mátrixszal. A kép standard vonalkódolvasóval történő beolvasása vissza kell adja az eredeti szöveget: "Databar Expanded Stacked long".
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python vonalkód generátor kimenete, amely a Databar Expanded Stacked vonalkódot mutatja"}
-
 ## Teljes, futtatható szkript
 
 Az összes részegység összeállításával egyetlen szkriptet kap, amelyet másolhat, beilleszthet és futtathat:

@@ -107,8 +107,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 الصورة الناتجة تبدو هكذا:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="مثال على كيفية تغيير حجم الباركود – ارتفاع 30 بكسل"}
-
 ## الخطوة 5: تغيير ارتفاع الخط لإنشاء باركود أكبر
 
 لإظهار **كيفية تغيير حجم الباركود** ديناميكيًا، اضبط خاصية `BarHeight` وأعد الحفظ. هذا لا يتطلب إنشاء كائن `BarcodeGenerator` جديد؛ فقط عدل الكائن الموجود.
@@ -131,8 +129,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | اسم الملف                     | ارتفاع الخط (بكسل) | النتيجة البصرية |
 |-------------------------------|--------------------|-------------------|
-| `DatabarBarHeight30Pixels.png`| 30                 | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="باركود DataBar Omni‑directional بارتفاع 30 بكسل"} |
-| `DatabarBarHeight60Pixels.png`| 60                 | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="باركود DataBar Omni‑directional بارتفاع 60 بكسل"} |
+| `DatabarBarHeight30Pixels.png`| 30                 |  |
+| `DatabarBarHeight60Pixels.png`| 60                 |  |
 
 كلا الصورتين باركودات GS1‑128 DataBar صالحة جاهزة للمسح.
 

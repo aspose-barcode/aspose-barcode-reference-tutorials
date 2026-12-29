@@ -121,8 +121,6 @@ Menjalankan program akan membuat `PostalPlanetBarHeight100.png` di lokasi yang d
 
 PNG yang disimpan terlihat mirip dengan ilustrasi di bawah (gambar sebenarnya akan dihasilkan pada mesin Anda):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **create barcode image** – barcode pos Planet dengan lebar modul 4 px dan tinggi 100 px.
 
 ## Langkah 6: Opsional – Sesuaikan properti visual tambahan

@@ -128,8 +128,6 @@ jython create_planet_barcode.py
 
 आपको पुष्टि संदेश और `output` फ़ोल्डर में एक `Planet_100px.png` फ़ाइल दिखनी चाहिए। इसे किसी भी इमेज व्यूअर से खोलें – आपको स्कैनिंग के लिए तैयार एक स्पष्ट Planet बारकोड दिखेगा।
 
-![बारकोड PNG उदाहरण](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "बारकोड PNG उदाहरण")
-
 *Image alt text: “Generated Planet barcode को PNG फ़ाइल के रूप में सहेजा गया स्क्रीनशॉट”* – यह image‑alt आवश्यकता को पूरा करता है।
 
 ## डेटा से बारकोड जेनरेट करना – गहरा विश्लेषण

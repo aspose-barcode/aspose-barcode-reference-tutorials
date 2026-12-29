@@ -39,7 +39,6 @@ url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 ในบทแนะนำนี้ เราจะอธิบายขั้นตอนการ **สร้างบาร์โค้ดจากข้อความ**, ปรับขนาดบาร์โค้ด, และกำหนดมิติของบาร์โค้ดแบบกำหนดเอง — ทั้งหมดโดยใช้ไลบรารี Aspose.BarCode ที่เป็นที่นิยม เมื่อเสร็จคุณจะได้ตัวอย่างที่พร้อมใช้งานซึ่งสามารถนำไปใส่ในโครงการ .NET ใดก็ได้
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## คำตอบสั้น

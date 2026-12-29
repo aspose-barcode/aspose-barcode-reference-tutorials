@@ -108,8 +108,6 @@ A program futtatásakor a **LayoutPdf417.png** nevű fájl megjelenik a kimeneti
 
 ### Várt eredmény
 
-![Képernyőkép egy C#‑ban generált PDF417 vonalkódról](placeholder-image.png "PDF417 vonalkód létrehozva C#‑val")
-
 *Kép alt szöveg:* **Képernyőkép egy C#‑ban generált PDF417 vonalkódról** (megegyezik a `og_image_alt` értékkel a hozzáférhetőség érdekében).
 
 ## Teljes, futtatható példa

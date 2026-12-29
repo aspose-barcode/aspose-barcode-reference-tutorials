@@ -145,8 +145,6 @@ namespace BarcodeDemo
 
 **Saída esperada:** Após executar o programa, você encontrará `DatabarBarHeight30Pixels.png` na pasta do projeto. A imagem mostra um código de barras GS1 DataBar Omni‑Directional claro com uma largura proporcional ao comprimento dos dados e altura de 30 px. Você pode abrir o arquivo com qualquer visualizador de imagens para confirmar as dimensões.
 
-![exemplo de geração de código de barras Aspose mostrando tamanho de código de barras personalizado](https://example.com/placeholder.png "exemplo de geração de código de barras Aspose mostrando tamanho de código de barras personalizado")
-
 *Texto alternativo da imagem:* *exemplo de geração de código de barras Aspose mostrando tamanho de código de barras personalizado* – isso descreve o resultado visual do tutorial.
 
 ## Dicas práticas e armadilhas comuns

@@ -125,8 +125,6 @@ jython create_planet_barcode.py
 
 実行すると確認メッセージが表示され、`output` フォルダに `Planet_100px.png` が生成されます。任意の画像ビューアで開くと、スキャン可能なクリアな Planet バーコードが確認できます。
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *画像代替テキスト: 「生成された Planet バーコードが PNG ファイルとして保存されたスクリーンショット」* – これで画像の alt 要件を満たしています。
 
 ## データからバーコードを生成 – 詳細解説

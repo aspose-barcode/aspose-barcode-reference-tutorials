@@ -81,8 +81,6 @@ In questo tutorial percorreremo i passaggi esatti per **impostare la licenza asp
 
 Alla fine avrai uno script autonomo che potrai inserire in qualsiasi progetto, e saprai esattamente perché ogni riga è importante.
 
-![Come impostare la licenza in Aspose.BarCode esempio Python](image-placeholder.png "come impostare la licenza in Aspose.BarCode esempio Python")
-
 ## Come impostare la licenza – Panoramica e prerequisiti
 
 Prima di immergerci nel codice, assicuriamoci che l'ambiente sia pronto:

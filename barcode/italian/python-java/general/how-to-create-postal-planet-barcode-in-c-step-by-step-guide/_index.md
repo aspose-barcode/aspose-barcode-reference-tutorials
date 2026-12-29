@@ -101,8 +101,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Output previsto**: `PostalPlanetFilledBars.png` mostra un classico codice a barre Planet in cui ogni barra è piena.  
 
-![Esempio di un codice a barre planetario postale creato con barre piene](https://example.com/filled-bars.png "Esempio di un codice a barre planetario postale creato con barre piene")
-
 *Perché è importante*: le barre piene sono lo standard di settore per la maggior parte degli scanner postali. L'uso del PNG garantisce che l'immagine rimanga nitida quando stampata.
 
 ## Passo 5: Crea un secondo generatore per barre vuote
@@ -136,8 +134,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Output previsto**: `PostalPlanetEmptyBars.png` visualizza lo stesso pattern Planet, ma le barre sono vuote (bianche) mentre lo sfondo è nero.
-
-![Esempio di un codice a barre planetario postale creato con barre vuote](https://example.com/empty-bars.png "Esempio di un codice a barre planetario postale creato con barre vuote")
 
 ## Verifica i risultati
 

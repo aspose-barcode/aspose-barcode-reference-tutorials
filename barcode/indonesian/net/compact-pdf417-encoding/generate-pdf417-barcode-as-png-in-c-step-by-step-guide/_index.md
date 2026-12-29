@@ -114,8 +114,6 @@ Menyimpan kode batang sebagai file PNG adalah operasi satu baris setelah generat
 
 Menjalankan program membuat file bernama **CustomLayout.png** di direktori kerja aplikasi. Membuka file tersebut menampilkan kode batang PDF417 berbentuk persegi panjang dengan empat kolom dan sembilan baris, mengkodekan string `"Sample"`.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *​Teks alt gambar*: **Generate PDF417 barcode as PNG** – gambar kode batang yang dihasilkan oleh kode tutorial.
 
 ## Langkah 5: Verifikasi kode batang dan selesaikan masalah umum

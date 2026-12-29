@@ -174,8 +174,6 @@ class Program
 
 **Erwartete Ausgabe** – Nach dem Ausführen des Programms finden Sie `CompactPdf417.png` im Ausführungsordner. Das Bild enthält einen dreispaltigen PDF417‑Barcode, der kompakt genug ist, um auf ein Standard‑2 × 2 cm‑Label zu passen und dennoch vollständig scanbar bleibt.
 
-![Create barcode PNG example](placeholder.png){alt="Barcode PNG mit C# erstellen"}
-
 ## Wie man Spalten für unterschiedliche Datenmengen festlegt (sekundäres Schlüsselwort)
 
 Die Anzahl der Spalten beeinflusst sowohl die Breite als auch die Lesbarkeit des Barcodes:

@@ -186,8 +186,6 @@ class Program
 
 Η εκτέλεση του προγράμματος παράγει το `CompactPdf417.png` στο ριζικό φάκελο του έργου. Ανοίξτε το αρχείο με οποιονδήποτε προβολέα εικόνων· θα δείτε ένα πυκνά τοποθετημένο PDF417 barcode που κωδικοποιεί τη συμβολοσειρά *Åspóse.Barcóde©*.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *Image alt text: Screenshot of generated PDF417 barcode using Aspose.BarCode* – αυτό το alt text περιέχει τη βασική λέξη‑κλειδί για προσβασιμότητα και SEO.
 
 ## Επαλήθευση του αποτελέσματος

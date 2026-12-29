@@ -186,8 +186,6 @@ class Program
 
 Po spuštění programu se v kořenové složce projektu vytvoří soubor `CompactPdf417.png`. Otevřete jej v libovolném prohlížeči obrázků; uvidíte těsně zabalený PDF417 čárový kód, který kóduje řetězec *Åspóse.Barcóde©*.
 
-![Screenshot vygenerovaného PDF417 čárového kódu pomocí Aspose.BarCode](placeholder-image.png "Vygenerovaný PDF417 čárový kód")
-
 *Alt text obrázku: Screenshot vygenerovaného PDF417 čárového kódu pomocí Aspose.BarCode* – tento alt text obsahuje hlavní klíčové slovo pro přístupnost a SEO.
 
 ## Ověření výsledku

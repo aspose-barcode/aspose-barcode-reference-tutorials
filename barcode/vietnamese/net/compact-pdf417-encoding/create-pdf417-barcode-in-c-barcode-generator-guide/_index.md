@@ -169,8 +169,6 @@ Cuối cùng, ghi hình ảnh ra đĩa. Thư viện hỗ trợ PNG, JPEG, BMP v�
 
 Đảm bảo `YOUR_DIRECTORY` tồn tại và có quyền ghi. Sau khi chạy chương trình, bạn sẽ thấy một tệp tương tự như ảnh chụp màn hình bên dưới.
 
-![Mã vạch PDF417 được tạo bằng trình tạo mã vạch C# PDF417](https://example.com/images/pdf417-extended.png "Mã vạch PDF417 được tạo bằng trình tạo mã vạch C# PDF417")
-
 ## Sử dụng **trình tạo mã vạch PDF417 C#** – khám phá sâu hơn
 
 ### Xử lý Unicode và ký tự đặc biệt

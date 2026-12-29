@@ -163,8 +163,6 @@ print(f"Barcode saved as {output_path}")
 
 `extended_codetext.png` を開くと、数値文字列 `1234567890` の後に中国語文字「特殊字符」をエンコードした Code 128 バーコードが表示されます。ECI を認識する最新のスキャナーで読み取ると、元の混合文字列が返ります。
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="バーコード生成例の画像"}
-
 ## よくある質問とエッジケース
 
 ### 別の文字セットが必要な場合は？

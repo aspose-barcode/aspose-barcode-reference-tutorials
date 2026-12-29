@@ -187,8 +187,6 @@ class Program
 
 Uruchomienie programu tworzy plik `CompactPdf417.png` w katalogu głównym projektu. Otwórz go w dowolnym przeglądarce obrazów; zobaczysz ściśle upakowany kod PDF417, który koduje ciąg *Åspóse.Barcóde©*.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *Image alt text: Screenshot of generated PDF417 barcode using Aspose.BarCode* – ten tekst alternatywny zawiera główne słowo kluczowe dla dostępności i SEO.
 
 ## Weryfikacja wyniku

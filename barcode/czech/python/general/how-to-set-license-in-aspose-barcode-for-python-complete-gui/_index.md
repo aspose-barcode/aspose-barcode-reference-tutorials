@@ -83,8 +83,6 @@ Na konci budete mít samostatný skript, který můžete vložit do libovolného
 
 ---
 
-![Jak nastavit licenci v Aspose.BarCode Python příklad](image-placeholder.png "jak nastavit licenci v Aspose.BarCode Python příklad")
-
 ## Jak nastavit licenci – Přehled a předpoklady
 
 Než se ponoříme do kódu, ujistěme se, že je prostředí připravené:

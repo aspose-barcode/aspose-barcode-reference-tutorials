@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Você deverá ver a linha de confirmação e um arquivo `Planet_100px.png` na pasta `output`. Abra‑o com qualquer visualizador de imagens – você verá um barcode Planet nítido pronto para leitura.
 
-![Exemplo de criação de barcode png](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Exemplo de criação de barcode png")
-
 *Texto alternativo da imagem: “Captura de tela de um barcode Planet gerado e salvo como arquivo PNG”* – isso satisfaz o requisito de texto‑alt da imagem.
 
 ## Gerar barcode a partir de dados – mergulho profundo

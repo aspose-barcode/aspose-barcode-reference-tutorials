@@ -146,8 +146,6 @@ namespace Pdf417Demo
 
 जब आप प्रोग्राम (`dotnet run`) चलाते हैं, तो यह प्रोजेक्ट फ़ोल्डर में `CustomPdf417.png` बनाता है। PNG इस प्रकार दिखेगा:
 
-![Generated PDF417 barcode image](https://example.com/images/pdf417-sample.png "Screenshot of generated barcode image created with PDF417 using C#")
-
 *Alt text:* **create barcode image** – PDF417 barcode generated in C# and saved as PNG.
 
 ---

@@ -40,7 +40,6 @@ Kiedykolwiek potrzebowałeś **wygenerować kod kreskowy PDF417**, ale nie byłe
 
 W tym samouczku przejdziemy przez **generowanie kodu kreskowego z tekstu**, dostosujemy rozmiar kodu oraz ustawimy niestandardowe wymiary kodu — wszystko przy użyciu popularnej biblioteki Aspose.BarCode. Po zakończeniu będziesz mieć gotowy przykład, który możesz wkleić do dowolnego projektu .NET.
 
-![Przykład generowania kodu kreskowego PDF417](https://example.com/og-image.png "Przykład generowania kodu kreskowego PDF417")
 [Przykład generowania kodu kreskowego PDF417](https://example.com/og-image.png "Przykład generowania kodu kreskowego PDF417")
 
 ## Szybkie odpowiedzi

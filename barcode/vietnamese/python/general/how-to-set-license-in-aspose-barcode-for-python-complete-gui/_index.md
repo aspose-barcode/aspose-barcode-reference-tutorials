@@ -83,8 +83,6 @@ Khi hoàn thành, bạn sẽ có một script tự chứa có thể đưa vào b
 
 ---
 
-![Cách đặt giấy phép trong ví dụ Aspose.BarCode Python](image-placeholder.png "cách đặt giấy phép trong ví dụ Aspose.BarCode Python")
-
 ## Cách Đặt Giấy Phép – Tổng Quan và Các Yêu Cầu Trước
 
 Trước khi đi vào code, hãy chắc chắn môi trường đã sẵn sàng:

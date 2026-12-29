@@ -125,8 +125,6 @@ Teraz, gdy kod jest skonfigurowany, musimy **jak zapisać kod kreskowy** do plik
 
 Uruchomienie programu tworzy plik o nazwie `Pdf417ReaderInit.png` w katalogu roboczym wykonywalnego pliku. Otwórz go, a zobaczysz coś takiego:
 
-![Kod kreskowy PDF417 wygenerowany przez kod C#](https://example.com/placeholder-image.png){: .center-image alt="Obraz kodu kreskowego PDF417 wygenerowany przez przykład w C#"}
-
 *Tekst alternatywny obrazu:* **Kod kreskowy PDF417 pokazujący trzy kolumny, wzorzec inicjalizacji czytnika oraz zakodowany tekst „Aspose”.** (Tekst alternatywny spełnia wymóg SEO dla atrybutu alt.)
 
 ### Oczekiwany wynik

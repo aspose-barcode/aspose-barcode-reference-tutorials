@@ -156,8 +156,6 @@ class Program
 
 Executar o programa produz um arquivo PNG que se parece com isto:
 
-![Exemplo de código de barras PDF417 gerado](https://example.com/placeholder-image.png "Código de barras PDF417 gerado com dimensões personalizadas salvo como PNG")
-
 *Texto alternativo*: **Exemplo de código de barras PDF417 gerado com C# mostrando dimensões personalizadas salvo como PNG** – isso satisfaz o requisito de **criar código de barras PDF417** para acessibilidade de imagem.
 
 ## Variações comuns e casos de borda

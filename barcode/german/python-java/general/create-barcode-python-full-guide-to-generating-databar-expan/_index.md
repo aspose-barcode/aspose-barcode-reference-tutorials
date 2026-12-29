@@ -226,8 +226,6 @@ Nach dem Ausführen des Skripts sollten Sie zwei PNG‑Dateien im Ordner `output
 
 Unten sehen Sie ein Platzhalter‑Bild, das zeigt, wie der erzeugte Barcode aussieht:
 
-![create barcode python example](placeholder.png){alt="Screenshot der create barcode python Ausgabe, der ein Databar Expanded Stacked Barcode‑Bild zeigt"}
-
 Wenn Sie die Lesbarkeit überprüfen möchten, verwenden Sie eine kostenlose Smartphone‑Barcode‑Scanner‑App und richten Sie sie auf das PNG. Sie sollte die eingebettete numerische Zeichenkette dekodieren (die Bibliothek verwendet einen Standard‑Platzhalter; Sie können ihn ersetzen, indem Sie vor dem Speichern `generator.Text = "123456789012"` setzen).
 
 ## Erweiterung des Beispiels – Von PNG zu PDF oder SVG

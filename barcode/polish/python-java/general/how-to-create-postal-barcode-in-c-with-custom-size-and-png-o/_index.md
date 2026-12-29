@@ -123,8 +123,6 @@ Gdy uruchomisz program, plik `PostalRM4SCCCustomSize.png` pojawi się w określo
 
 ### Oczekiwany wynik
 
-![Wygenerowany obraz kodu kreskowego pocztowego PNG](https://example.com/assets/postal-rm4scc.png "Wygenerowany obraz kodu kreskowego pocztowego PNG")
-
 *Opis obrazu*: Czarny na białym kod kreskowy RM4SCC o szerokości około 120 px i wysokości 30 px, zapisany jako plik PNG.
 
 ## Zrozumienie API generatora kodów kreskowych C#

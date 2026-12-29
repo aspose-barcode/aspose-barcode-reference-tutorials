@@ -146,8 +146,6 @@ namespace Pdf417Demo
 
 Wenn Sie das Programm ausführen (`dotnet run`), erstellt es `CustomPdf417.png` im Projektordner. Das PNG sieht folgendermaßen aus:
 
-![Generiertes PDF417‑Barcode‑Bild](https://example.com/images/pdf417-sample.png "Screenshot des generierten Barcode‑Bildes, erstellt mit PDF417 in C#")
-
 *Alt‑Text:* **Barcode‑Bild erstellen** – PDF417‑Barcode in C# erzeugt und als PNG gespeichert.
 
 ---

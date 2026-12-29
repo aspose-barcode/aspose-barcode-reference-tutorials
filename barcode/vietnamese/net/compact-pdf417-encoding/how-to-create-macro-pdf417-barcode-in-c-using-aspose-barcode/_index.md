@@ -140,8 +140,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![Macro PDF417 barcode được tạo bởi Aspose.BarCode trong C#](placeholder-image.png "Macro PDF417 barcode được tạo bằng C#")
-
 *Văn bản thay thế cho ảnh (SEO và khả năng tiếp cận):* **tạo macro PDF417 barcode** – ảnh chụp màn hình của macro PDF417 barcode được tạo bằng C#.
 
 ## Ví dụ đầy đủ, có thể chạy ngay

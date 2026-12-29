@@ -173,8 +173,6 @@ class Program
 
 **Saída esperada** – Após executar o programa, você encontrará `CompactPdf417.png` na pasta de execução. A imagem contém um barcode PDF417 de três colunas que é compacto o suficiente para caber em uma etiqueta padrão de 2 × 2 cm, permanecendo totalmente legível.
 
-![Create barcode PNG example](placeholder.png){alt="Criar barcode PNG usando C#"}
-
 ## Como definir colunas para diferentes tamanhos de dados (palavra‑chave secundária)
 
 O número de colunas influencia tanto a largura quanto a legibilidade do barcode:

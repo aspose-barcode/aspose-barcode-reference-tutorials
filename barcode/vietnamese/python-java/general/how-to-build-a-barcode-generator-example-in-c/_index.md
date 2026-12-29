@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 Chạy chương trình này sẽ tạo ra một tệp PNG trông như sau (minh hoạ):
 
-![Mã vạch DataBar Omni‑Directional được tạo bằng C#](https://example.com/og-image.png "Mã vạch DataBar Omni‑Directional được tạo bằng C#")
-
 *Văn bản alt hình ảnh*: **Mã vạch DataBar Omni‑Directional được tạo bằng C#** (matches `og_image_alt`).
 
 ## Kết luận

@@ -175,8 +175,6 @@ class Program
 
 **Várható kimenet** – A program futtatása után a `CompactPdf417.png` fájlt megtalálod a végrehajtási mappában. A kép egy háromoszlopos PDF417 vonalkódot tartalmaz, amely elég kompakt ahhoz, hogy egy szabványos 2 × 2 cm-es címkén elférjen, miközben teljesen beolvasható marad.
 
-![Vonalkód PNG létrehozása példa](placeholder.png){alt="Vonalkód PNG létrehozása C#‑ban"}
-
 ## Hogyan állítsuk be az oszlopokat különböző adatméretekhez (másodlagos kulcsszó)
 
 Az oszlopok száma befolyásolja a vonalkód szélességét és olvashatóságát is:

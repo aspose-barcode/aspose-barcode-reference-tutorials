@@ -163,8 +163,6 @@ Programı çalıştırmak, yürütme klasöründe iki dosya oluşturur:
 
 PNG dosyalarını herhangi bir görüntüleyici ile açarak barkodun doğru şekilde oluşturulduğunu doğrulayabilirsiniz.
 
-![Yığılmış veri çubukları barkodu örneği](placeholder-image.png){alt="Yığılmış veri çubukları barkodu örneği"}
-
 ## Yaygın sorular ve uç durumlar
 
 | Soru | Cevap |

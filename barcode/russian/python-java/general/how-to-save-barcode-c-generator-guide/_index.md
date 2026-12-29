@@ -218,8 +218,6 @@ namespace BarcodeDemo
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Изображение: вывод генератора штрих‑кодов C# с изображениями DataBar разных соотношений сторон.*
 
 ---

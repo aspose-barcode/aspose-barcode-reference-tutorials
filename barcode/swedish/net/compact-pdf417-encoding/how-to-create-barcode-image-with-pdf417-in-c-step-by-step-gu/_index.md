@@ -145,8 +145,6 @@ namespace Pdf417Demo
 
 När du kör programmet (`dotnet run`) skapas `CustomPdf417.png` i projektmappen. PNG‑filen ser ut så här:
 
-![Genererad PDF417‑streckkodbild](https://example.com/images/pdf417-sample.png "Skärmdump av genererad streckkod bild skapad med PDF417 i C#")
-
 *Alt text:* **skapa streckkodbild** – PDF417‑streckkod genererad i C# och sparad som PNG.
 
 ---

@@ -83,8 +83,6 @@ Pada akhir tutorial, Anda akan memiliki skrip mandiri yang dapat Anda masukkan k
 
 ---
 
-![Cara mengatur lisensi di contoh Aspose.BarCode Python](image-placeholder.png "cara mengatur lisensi di contoh Aspose.BarCode Python")
-
 ## Cara Mengatur Lisensi – Ikhtisar dan Prasyarat
 
 Sebelum kita masuk ke kode, pastikan lingkungan sudah siap:

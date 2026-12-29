@@ -112,8 +112,6 @@ Lưu mã vạch dưới dạng tệp PNG là một thao tác một dòng duy nh�
 
 Chạy chương trình sẽ tạo một tệp có tên **CustomLayout.png** trong thư mục làm việc của ứng dụng. Mở tệp sẽ hiển thị một mã vạch PDF417 hình chữ nhật với bốn cột và chín hàng, mã hoá chuỗi `"Sample"`.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *Văn bản thay thế hình ảnh*: **Generate PDF417 barcode as PNG** – một hình ảnh mã vạch được tạo bởi mã trong hướng dẫn.
 
 ## Bước 5: Xác minh mã vạch và khắc phục các vấn đề thường gặp

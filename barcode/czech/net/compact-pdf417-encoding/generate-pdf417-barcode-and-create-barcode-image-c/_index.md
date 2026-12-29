@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Spusťte program (`dotnet run`) a otevřete vzniklý soubor `LayoutPdf417.png`. Měli byste vidět čistý PDF417 čárový kód, který kóduje text *Layout demo*.
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="Vygenerovaný PDF417 čárový kód uložený jako PNG"}
-
 *Očekávaný výstup*: PNG soubor o rozměrech přibližně 150 × 300 pixelů (velikost se mění podle X‑dimenze) obsahující skenovatelný PDF417 čárový kód.
 
 ## Běžné varianty a okrajové případy

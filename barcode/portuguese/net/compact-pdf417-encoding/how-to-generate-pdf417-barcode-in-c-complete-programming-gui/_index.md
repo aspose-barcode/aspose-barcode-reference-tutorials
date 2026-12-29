@@ -144,8 +144,6 @@ Para confirmar que o código de barras codifica os dados pretendidos, você pode
 
 **Saída esperada** – uma imagem PNG semelhante a esta (ilustrativa):
 
-![Código de barras PDF417 gerado salvo como PNG – exemplo de geração de pdf417 barcode](https://example.com/assets/pdf417-sample.png "gerar código de barras pdf417")
-
 *O texto alternativo acima satisfaz o requisito de alt‑image para a palavra‑chave principal.*
 
 ## Variações comuns e casos de borda

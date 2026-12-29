@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 Na het uitvoeren van het script zou je een bestand moeten zien dat lijkt op de afbeelding hieronder:
 
-![Voorbeeld van een gemaakte postale barcode opgeslagen als PNG‑bestand](https://example.com/images/postal-rm4scc.png "Gemaakte postale barcode in PNG‑formaat")
-
 De afbeelding bevat een reeks vier‑toestand‑balken die de tekenreeks `123456` weergeven. Het scannen van de PNG met een barcodelezer geeft de oorspronkelijke gegevens terug.
 
 ## Veelvoorkomende randgevallen afhandelen

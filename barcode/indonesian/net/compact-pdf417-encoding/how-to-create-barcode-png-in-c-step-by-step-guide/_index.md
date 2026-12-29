@@ -173,8 +173,6 @@ class Program
 
 **Output yang diharapkan** – Setelah menjalankan program, Anda akan menemukan `CompactPdf417.png` di folder eksekusi. Gambar tersebut berisi barcode PDF417 tiga kolom yang cukup kompak untuk muat pada label standar 2 × 2 cm sekaligus tetap dapat dipindai sepenuhnya.
 
-![Create barcode PNG example](placeholder.png){alt="Create barcode PNG using C#"}
-
 ## Cara mengatur kolom untuk ukuran data yang berbeda (kata kunci sekunder)
 
 Jumlah kolom memengaruhi baik lebar maupun keterbacaan barcode:

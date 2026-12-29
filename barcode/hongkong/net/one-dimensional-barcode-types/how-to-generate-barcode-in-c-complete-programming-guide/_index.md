@@ -148,7 +148,6 @@ namespace BarcodeDemo
 
 2. 執行完成後，會在主控台顯示 `MicroPdf417.png` 的完整路徑。開啟該檔案——你的條碼應該會類似下圖：
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *圖片說明文字：已儲存為 PNG 檔案的 MicroPDF417 條碼截圖。*
 
 > **注意：** 此佔位網址僅作示範用途。如有自行託管的圖片，請改為實際的圖片 URL。

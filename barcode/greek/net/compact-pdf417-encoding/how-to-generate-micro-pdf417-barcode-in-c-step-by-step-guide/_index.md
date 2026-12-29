@@ -134,8 +134,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 Η αποθηκευμένη εικόνα μοιάζει με την παρακάτω εικονογράφηση (το πραγματικό μοτίβο εξαρτάται από το κωδικοποιημένο κείμενο).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt text:* generate micro pdf417 barcode saved as PNG image
 
 ## Πλήρες, εκτελέσιμο παράδειγμα

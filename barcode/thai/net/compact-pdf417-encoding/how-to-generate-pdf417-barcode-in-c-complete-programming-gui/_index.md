@@ -142,8 +142,6 @@ barcodeGenerator.Save(outputPath, BarCodeImageFormat.Png);
 
 **Expected output** – ภาพ PNG ที่คล้ายกับนี้ (เพื่อเป็นตัวอย่าง):
 
-![Generated PDF417 barcode saved as PNG – generate pdf417 barcode example](https://example.com/assets/pdf417-sample.png "generate pdf417 barcode")
-
 *ข้อความ alt ด้านบนเป็นการตอบสนองต่อข้อกำหนด image‑alt สำหรับคีย์เวิร์ดหลัก.*
 
 ## ความแปรผันทั่วไปและกรณีขอบ

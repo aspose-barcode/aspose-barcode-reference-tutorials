@@ -40,7 +40,6 @@ url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 En este tutorial recorreremos cómo **generar un código de barras a partir de texto**, ajustar el tamaño del código y establecer dimensiones personalizadas — todo usando la popular biblioteca Aspose.BarCode. Al final tendrás un ejemplo listo para ejecutar que puedes incorporar a cualquier proyecto .NET.
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Ejemplo de generación de código de barras PDF417](https://example.com/og-image.png "Ejemplo de generación de código de barras PDF417")
 
 ## Respuestas rápidas

@@ -194,8 +194,6 @@ Konsolda iki dosyanın kaydedildiğini onaylayan mesajları görmelisiniz. Proje
 
 Aşağıda dolu versiyonun görsel temsili yer alıyor (görsel sadece örnek amaçlıdır; gerçek çıktınız DPI ayarlarına bağlı olarak biraz farklı olabilir).
 
-![create planet barcode image örneği](https://example.com/planet-filled.png)
-
 *Alt metin: create planet barcode image örneği, dolu çubuklarla bir Planet barkodunun PNG'sini gösterir.*
 
 ## Adım 4: Barkodu Ayarlama – Yaygın Varyasyonlar

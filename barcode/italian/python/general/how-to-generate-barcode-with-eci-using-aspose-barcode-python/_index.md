@@ -167,8 +167,6 @@ Assicurati che la cartella `output` esista o creala con `os.makedirs("output", e
 
 Quando apri `extended_codetext.png`, dovresti vedere un barcode Code 128 che codifica la stringa numerica `1234567890` seguita dai caratteri cinesi “特殊字符”. Scansionando il barcode con uno scanner moderno che rispetta l'ECI, otterrai la stringa mista originale.
 
-![Barcode generato con l'esempio di come generare barcode](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode generato con l'esempio di come generare barcode"}
-
 ## Domande comuni e casi particolari
 
 ### E se ho bisogno di un diverso set di caratteri?

@@ -102,8 +102,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Očekávaný výstup**: `PostalPlanetFilledBars.png` zobrazuje klasický Planet barcode, kde je každý pruh vyplněný.  
 
-![Příklad vytvořeného poštovního planet barcode s vyplněnými pruhy](https://example.com/filled-bars.png "Příklad vytvořeného poštovního planet barcode s vyplněnými pruhy")
-
 *Proč je to důležité*: Vyplněné pruhy jsou průmyslovým standardem pro většinu poštovních skenerů. Použití PNG zajišťuje, že obrázek zůstane ostrý při tisku.
 
 ## Krok 5: Vytvořte druhý generátor pro prázdné pruhy
@@ -137,8 +135,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Očekávaný výstup**: `PostalPlanetEmptyBars.png` zobrazuje stejný Planet vzor, ale pruhy jsou prázdné (bílé) a pozadí černé.
-
-![Příklad vytvořeného poštovního planet barcode s prázdnými pruhy](https://example.com/empty-bars.png "Příklad vytvořeného poštovního planet barcode s prázdnými pruhy")
 
 ## Ověřte výsledky
 

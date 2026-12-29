@@ -127,8 +127,6 @@ Po uruchomieniu skryptu zobaczysz komunikat potwierdzający oraz plik o nazwie `
 
 Wygenerowany PNG wygląda następująco (przykładowy placeholder):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Zrzut ekranu wygenerowanego kodu Planet zapisanego jako PNG"}
-
 *Obraz przedstawia ciemny na jasnym kod kreskowy z wyraźnymi pionowymi paskami, zgodny ze specyfikacją Planet.*
 
 ## Obsługa typowych wariacji

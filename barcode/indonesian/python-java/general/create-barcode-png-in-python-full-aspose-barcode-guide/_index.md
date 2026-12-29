@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Anda akan melihat baris konfirmasi dan file `Planet_100px.png` di folder `output`. Buka dengan penampil gambar apa pun – Anda akan melihat barcode Planet yang tajam siap dipindai.
 
-![Contoh barcode png](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Contoh barcode png")
-
 *Teks alt gambar: “Tangkapan layar barcode Planet yang dihasilkan dan disimpan sebagai file PNG”* – ini memenuhi persyaratan alt gambar.
 
 ## Menghasilkan barcode dari data – penjelasan mendalam

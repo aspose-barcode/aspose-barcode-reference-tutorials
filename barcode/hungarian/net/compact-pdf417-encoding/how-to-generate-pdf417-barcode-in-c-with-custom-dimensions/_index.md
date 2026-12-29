@@ -132,8 +132,6 @@ Végül írd a generált vonalkódot egy fájlba. A PNG veszteségmentes minős�
 
 A program futtatásakor a `Pdf417Layout.png` megjelenik a projekt kimeneti mappájában. A kép a következőképpen néz ki:
 
-![Generált PDF417 vonalkód kép egyedi méretekkel](og_image_placeholder.png)
-
 *Kép alternatív szövege: Generált PDF417 vonalkód kép egyedi méretekkel*  
 
 **Miért fontos:** PNG formátumban mentve biztosítja, hogy a beállított modulméretek pontosan megmaradjanak, ami kritikus a későbbi beolvasó alkalmazások számára.

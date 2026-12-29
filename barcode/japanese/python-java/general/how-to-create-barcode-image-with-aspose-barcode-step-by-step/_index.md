@@ -116,8 +116,6 @@ Aspose.Barcode は PNG、JPEG、BMP、GIF、TIFF をサポートしています�
 
 保存された PNG は以下のイラストに似たものになります（実際の画像はご使用のマシンで生成されます）:
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **バーコード画像を作成** – 4 px のモジュール幅、100 px の高さを持つ Planet 郵便バーコード。
 
 ## 手順 6: オプション – 追加のビジュアルプロパティを調整

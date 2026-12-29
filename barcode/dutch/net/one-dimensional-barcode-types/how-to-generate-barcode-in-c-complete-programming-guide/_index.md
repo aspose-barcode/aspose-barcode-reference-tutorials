@@ -150,7 +150,6 @@ namespace BarcodeDemo
 
 2. Na uitvoering zie je een console‑bericht met het volledige pad naar `MicroPdf417.png`. Open het bestand—je barcode zou er ongeveer zo uit moeten zien:
 
-![Screenshot van gegenereerde MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode opgeslagen als PNG")  
 *Afbeeldings‑alt‑tekst: Screenshot van een MicroPDF417‑barcode opgeslagen als PNG‑bestand.*
 
 > **Opmerking:** De placeholder‑URL is alleen voor illustratie. Vervang deze door een daadwerkelijke afbeeldings‑URL als je er een host.

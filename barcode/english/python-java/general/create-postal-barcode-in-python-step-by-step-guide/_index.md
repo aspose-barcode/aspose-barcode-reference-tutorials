@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 After running the script, you should see a file similar to the image below:
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 The image contains a series of four‑state bars representing the string `123456`. Scanning the PNG with a barcode reader returns the original data.
 
 ## Handling common edge cases

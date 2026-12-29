@@ -106,8 +106,6 @@ PDF417 允許您指定條碼使用的欄數與列數，這會影響尺寸與資�
 
 ### 預期輸出
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *圖片替代文字:* **在 C# 中產生的 PDF417 條碼螢幕截圖** (matches `og_image_alt` for accessibility).
 
 ## 完整、可執行的範例

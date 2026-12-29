@@ -141,8 +141,6 @@ namespace BarcodeDemo
 
 **Expected output:** After running the program, you will find `DatabarBarHeight30Pixels.png` in the project folder. The image shows a clear GS1 DataBar Omni‑Directional barcode with a width proportional to the data length and a height of 30 px. You can open the file with any image viewer to confirm the dimensions.
 
-![aspose barcode generation example showing customized barcode size](https://example.com/placeholder.png "aspose barcode generation example showing customized barcode size")
-
 *Image alt text:* *aspose barcode generation example showing customized barcode size* – this describes the visual result of the tutorial.
 
 ## Practical tips and common pitfalls

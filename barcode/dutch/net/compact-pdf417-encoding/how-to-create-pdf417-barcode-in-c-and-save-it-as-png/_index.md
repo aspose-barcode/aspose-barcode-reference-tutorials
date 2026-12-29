@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Wanneer je het programma uitvoert, print de console het absolute pad naar het PNG‑bestand, en het bestand bevat een duidelijke PDF417 barcode die lijkt op de afbeelding hieronder.
 
-![create PDF417 barcode example](image-placeholder.png "PDF417 barcode saved as PNG")
-
 Je kunt de PNG scannen met elke PDF417‑compatibele scanner (mobiele apps, hardware‑lezers) om te verifiëren dat de gecodeerde tekst `"Sample"` is.
 
 ## Omgaan met randgevallen en veelvoorkomende valkuilen

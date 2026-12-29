@@ -122,8 +122,6 @@ A `Save` metódus PNG fájlt ír a korábban meghatározott mappába. A fájlné
 
 Az előállított `DatabarAspectRatio15.png` hasonló a lenti ábrához.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Alt szöveg:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## 6. lépés: A képarány módosítása és a második kép mentése
@@ -139,8 +137,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Várható kimenet a 30‑as képarányhoz
 
 A `DatabarAspectRatio30.png` kép magasabb, megtartva ugyanazt a szélességet, miközben növeli a távoli szkennerek olvashatóságát.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Alt szöveg:* `create databar stacked barcode image saved with aspect ratio 30`
 

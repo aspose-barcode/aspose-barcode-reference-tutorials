@@ -121,8 +121,6 @@ class Program
 
 ### अपेक्षित आउटपुट
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *इमेज विवरण*: काली‑पर‑सफ़ेद RM4SCC बारकोड जिसकी चौड़ाई लगभग 120 px और ऊँचाई 30 px है, PNG फ़ाइल के रूप में सहेजी गई।
 
 ## बारकोड जेनरेटर C# API को समझना

@@ -167,8 +167,6 @@ Ujistěte se, že složka `output` existuje, nebo ji vytvořte pomocí `os.maked
 
 Když otevřete `extended_codetext.png`, měli byste vidět Code 128 čárový kód, který kóduje číselný řetězec `1234567890` následovaný čínskými znaky „特殊字符“. Skenování čárového kódu moderním skenerem, který respektuje ECI, vrátí původní smíšený řetězec.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="Čárový kód vygenerovaný příkladem jak generovat čárový kód"}
-
 ## Časté otázky a okrajové případy
 
 ### Co když potřebuji jinou znakovou sadu?

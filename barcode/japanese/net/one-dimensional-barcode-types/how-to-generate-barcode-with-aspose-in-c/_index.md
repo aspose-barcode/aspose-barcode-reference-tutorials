@@ -184,8 +184,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 プログラムを実行すると、以下のイラストに似た PNG ファイルが生成されます。
 
-![MacroPdf417 barcode generated with Aspose in C#](placeholder-image.png){.img-fluid alt="Aspose を使用した C# でのバーコード生成方法"}
-
 > **期待される出力:** 300 × 150 ピクセルの PNG で、テキスト “Sample” と提供したマクロメタデータをエンコードした MacroPdf417 バーコードが表示されます。
 
 ## 完全な実行可能サンプル

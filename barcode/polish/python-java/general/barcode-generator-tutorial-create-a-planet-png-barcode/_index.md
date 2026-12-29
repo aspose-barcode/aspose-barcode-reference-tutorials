@@ -179,8 +179,6 @@ if __name__ == "__main__":
 
 Uruchomienie `python planet_barcode.py` wygeneruje PNG pokazany poniżej.
 
-![PNG kodu kreskowego Planet wygenerowany w samouczku generatora kodów kreskowych](https://example.com/planet_barcode.png "PNG kodu kreskowego Planet wygenerowany w samouczku generatora kodów kreskowych")
-
 *Tekst alternatywny obrazu:* **PNG kodu kreskowego Planet wygenerowany w samouczku generatora kodów kreskowych** (zgodny z wymaganą długością tekstu alt).
 
 ## Typowe wariacje i przypadki brzegowe

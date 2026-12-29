@@ -150,7 +150,6 @@ namespace BarcodeDemo
 
 2. निष्पादन के बाद, आपको `MicroPdf417.png` का पूर्ण पथ वाला कंसोल संदेश दिखेगा। फ़ाइल खोलें—आपका बारकोड कुछ इस तरह दिखना चाहिए:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *छवि वैकल्पिक पाठ: एक PNG फ़ाइल के रूप में सहेजे गए MicroPDF417 बारकोड का स्क्रीनशॉट।*
 
 > **नोट:** प्लेसहोल्डर URL केवल उदाहरण के लिए है। यदि आप होस्ट करते हैं तो इसे वास्तविक इमेज URL से बदलें।

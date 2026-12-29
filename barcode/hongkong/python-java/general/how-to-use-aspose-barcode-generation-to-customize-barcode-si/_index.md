@@ -139,8 +139,6 @@ namespace BarcodeDemo
 
 **預期輸出：** 執行程式後，您會在專案資料夾中看到 `DatabarBarHeight30Pixels.png`。該影像顯示一個寬度與資料長度成比例、 高度為 30 px 的清晰 GS1 DataBar Omni‑Directional 條碼。您可以使用任何影像檢視器開啟檔案，以確認尺寸是否正確。
 
-![aspose barcode generation example showing customized barcode size](https://example.com/placeholder.png "aspose barcode generation example showing customized barcode size")
-
 *Image alt text:* *aspose barcode generation example showing customized barcode size* – 這段文字說明了教學的視覺結果。
 
 ## 實用技巧與常見陷阱

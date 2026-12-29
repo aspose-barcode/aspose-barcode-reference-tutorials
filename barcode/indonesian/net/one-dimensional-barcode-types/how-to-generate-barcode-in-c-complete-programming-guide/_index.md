@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. Setelah eksekusi, Anda akan melihat pesan konsol dengan jalur lengkap ke `MicroPdf417.png`. Buka file—barcode Anda akan terlihat seperti ini:
 
-![Tangkapan layar barcode MicroPDF417 yang dihasilkan PNG](https://example.com/placeholder.png "Barcode MicroPDF417 disimpan sebagai PNG")  
 *Teks alt gambar: Tangkapan layar barcode MicroPDF417 yang disimpan sebagai file PNG.*
 
 > **Catatan:** URL placeholder hanya untuk ilustrasi. Ganti dengan URL gambar yang sebenarnya jika Anda menghostingnya.

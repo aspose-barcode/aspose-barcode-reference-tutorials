@@ -216,8 +216,6 @@ Elk van deze onderwerpen bouwt voort op dezelfde **barcode generator c#** basisp
 
 ---
 
-![C# barcode generator output die DataBar‑afbeeldingen met verschillende beeldverhoudingen toont](placeholder.png)
-
 *Afbeeldingsalt: C# barcode generator output die DataBar‑afbeeldingen met verschillende beeldverhoudingen toont.*
 
 ### Samenvatting

@@ -230,8 +230,6 @@ Betik çalıştıktan sonra `output` klasörünün içinde iki PNG dosyası gör
 
 Aşağıda oluşturulan barkodun nasıl göründüğünü gösteren bir yer tutucu görüntü yer alıyor:
 
-![create barcode python example](placeholder.png){alt="Databar Expanded Stacked barkod görüntüsü gösteren create barcode python çıktısının ekran görüntüsü"}
-
 Okunabilirliği doğrulamak isterseniz, ücretsiz bir akıllı telefon barkod tarayıcı uygulamasıyla PNG'ye odaklayın. Kütüphane varsayılan bir yer tutucu dize kullanır; kaydetmeden önce `generator.Text = "123456789012"` şeklinde ayarlayarak gerçek bir değerle değiştirebilirsiniz.
 
 ---

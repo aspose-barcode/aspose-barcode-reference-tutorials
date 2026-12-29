@@ -170,8 +170,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Pdf417, ext
 
 `YOUR_DIRECTORY`가 존재하고 쓰기 가능한지 확인하세요. 프로그램을 실행하면 아래 스크린샷과 유사한 파일이 생성됩니다.
 
-![C# PDF417 바코드 생성기로 만든 PDF417 바코드 이미지](https://example.com/images/pdf417-extended.png "C# PDF417 바코드 생성기로 만든 PDF417 바코드 이미지")
-
 ---
 
 ## **C# PDF417 바코드 생성기** 사용 – 심층 탐구

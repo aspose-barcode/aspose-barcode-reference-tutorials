@@ -81,8 +81,6 @@ Att läsa PDF417‑streckkoder är ett vanligt krav när man bearbetar fraktetik
 
 > **Pro tip:** Placera bilden i en mapp relativt till projektroten och sätt dess **Copy to Output Directory**‑egenskap till *Copy if newer* så att sökvägen fungerar under felsökning.
 
-![Hur man läser PDF417‑streckkod med C#](https://example.com/placeholder-image.png)
-
 ## Hur man läser PDF417‑streckkod i C# – den kompletta koden
 
 Nedan är ett självständigt program som du kan klistra in i en konsolapplikation. Det skapar en streckkodsläsare, itererar över varje avkodad resultat och skriver ut både standard‑ och utökade Macro PDF417‑fält.

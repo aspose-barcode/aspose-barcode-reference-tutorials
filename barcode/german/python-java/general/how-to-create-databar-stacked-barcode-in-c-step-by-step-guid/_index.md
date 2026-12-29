@@ -123,8 +123,6 @@ Die Methode `Save` schreibt eine PNG‑Datei in den zuvor definierten Ordner. De
 
 Das erzeugte `DatabarAspectRatio15.png` sieht ähnlich aus wie die Abbildung unten.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Alt-Text:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Schritt 6: Seitenverhältnis ändern und zweites Bild speichern
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Erwartete Ausgabe für Seitenverhältnis 30
 
 Das Bild `DatabarAspectRatio30.png` ist höher, behält die gleiche Breite bei und erhöht die Lesbarkeit für entfernte Scanner.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Alt-Text:* `create databar stacked barcode image saved with aspect ratio 30`
 

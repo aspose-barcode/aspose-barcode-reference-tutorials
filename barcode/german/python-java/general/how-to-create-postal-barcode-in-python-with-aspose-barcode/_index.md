@@ -164,8 +164,6 @@ if __name__ == "__main__":
 * **Warum eine Funktion?** – Das Kapseln der Logik macht das **Barcode‑Generator‑Beispiel** wiederverwendbar. Sie können `create_postal_barcode` aus anderen Modulen aufrufen, verschiedene Datenstrings übergeben oder das Ausgabeformat (z. B. `BarCodeImageFormat.Jpeg`) ändern, ohne die Kernschritte neu zu schreiben.
 * **Erwartete Ausgabe** – Eine PNG‑Datei ähnlich dem Screenshot unten (das eigentliche Bild wird hier nicht angezeigt, aber Sie sehen einen sauberen Planet‑Barcode, wenn Sie die Datei öffnen).
 
-![Python‑Skript, das einen Post‑Barcode mit Aspose.BarCode erstellt](placeholder-image.png "Beispiel für das Erstellen eines Post‑Barcodes")
-
 ## Häufige Fragen und Edge‑Case‑Behandlung
 
 | Frage | Antwort |

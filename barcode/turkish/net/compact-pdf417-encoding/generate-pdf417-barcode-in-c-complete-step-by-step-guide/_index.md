@@ -41,7 +41,6 @@ Ever needed to **PDF417 barkod oluştur** but weren’t sure which settings to t
 
 In this tutorial we’ll walk through how to **metinden barkod oluştur**, adjust the barcode size, and set custom barcode dimensions — all using the popular Aspose.BarCode library. By the end you’ll have a ready‑to‑run sample you can drop into any .NET project.
 
-![PDF417 barkod örneği oluştur](https://example.com/og-image.png "PDF417 barkod örneği oluştur")
 [PDF417 barkod örneği oluştur](https://example.com/og-image.png "PDF417 barkod örneği oluştur")
 
 ## Hızlı cevaplar

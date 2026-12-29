@@ -155,8 +155,6 @@ class Program
 
 A program futtatása egy ilyen kinézetű PNG fájlt hoz létre:
 
-![Generált PDF417 vonalkód példa](https://example.com/placeholder-image.png "PDF417 vonalkód, amely egyedi méretekkel lett generálva és PNG-ként mentve")
-
 *Alt szöveg*: **Minta PDF417 vonalkód, amely C#-ban lett generálva, egyedi méretekkel, PNG-ként mentve** – ez teljesíti a **PDF417 vonalkód létrehozása** követelményt a kép hozzáférhetőségéhez.
 
 ## Gyakori variációk és szélsőséges esetek

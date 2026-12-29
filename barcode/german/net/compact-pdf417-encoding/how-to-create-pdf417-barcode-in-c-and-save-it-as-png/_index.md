@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 Wenn Sie das Programm ausführen, gibt die Konsole den absoluten Pfad zur PNG‑Datei aus, und die Datei enthält einen klaren PDF417‑Barcode, der dem Bild unten ähnlich sieht.
 
-![Beispiel für das Erstellen eines PDF417-Barcodes](image-placeholder.png "PDF417-Barcode als PNG gespeichert")
-
 Sie können das PNG mit jedem PDF417‑kompatiblen Scanner (Mobile‑Apps, Hardware‑Lesegeräte) scannen, um zu prüfen, dass der kodierte Text `"Sample"` ist.
 
 ## Umgang mit Sonderfällen und häufigen Fallstricken

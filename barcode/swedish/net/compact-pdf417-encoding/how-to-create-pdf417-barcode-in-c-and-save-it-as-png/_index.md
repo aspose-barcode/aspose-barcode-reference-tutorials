@@ -153,8 +153,6 @@ namespace Pdf417Demo
 
 När du kör programmet skriver konsolen ut den absoluta sökvägen till PNG‑filen, och filen innehåller en tydlig PDF417‑streckkod som ser liknande ut som bilden nedan.
 
-![exempel på skapad PDF417 streckkod](image-placeholder.png "PDF417 streckkod sparad som PNG")
-
 ## Hantera kantfall och vanliga fallgropar
 
 | Situation | Vad att se upp för | Rekommenderad åtgärd |

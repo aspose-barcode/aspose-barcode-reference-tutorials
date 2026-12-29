@@ -108,8 +108,6 @@ Khi bạn chạy chương trình, một tệp có tên **LayoutPdf417.png** sẽ
 
 ### Kết quả mong đợi
 
-![Ảnh chụp màn hình của mã vạch PDF417 được tạo trong C#](placeholder-image.png "Mã vạch PDF417 được tạo bằng C#")
-
 *Văn bản thay thế hình ảnh:* **Ảnh chụp màn hình của mã vạch PDF417 được tạo trong C#** (khớp `og_image_alt` để hỗ trợ truy cập).
 
 ## Ví dụ đầy đủ, có thể chạy

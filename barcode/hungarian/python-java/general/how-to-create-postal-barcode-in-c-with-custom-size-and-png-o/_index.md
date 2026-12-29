@@ -119,8 +119,6 @@ A program futtatásakor a `PostalRM4SCCCustomSize.png` fájl megjelenik a megado
 
 ### Várt kimenet
 
-![Generált postai vonalkód PNG kép](https://example.com/assets/postal-rm4scc.png "Generált postai vonalkód PNG kép")
-
 *Kép leírása*: Fekete‑fehér RM4SCC vonalkód, körülbelül 120 px széles és 30 px magas, PNG fájlként mentve.
 
 ## A barcode generator C# API megértése

@@ -131,8 +131,6 @@ PDF417은 열과 행 수를 정의할 수 있어 바코드 형태와 오류 보�
 
 프로그램을 실행하면 프로젝트 출력 폴더에 `LayoutPdf417.png`가 생성됩니다. 이미지 예시는 다음과 같습니다:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="4개의 열과 9개의 행을 보여주는 PDF417 바코드 생성 예시"}
-
 *팁*: 다른 이미지 형식(JPEG, BMP, TIFF)이 필요하면 `BarCodeImageFormat.Png`를 해당 열거값으로 교체하면 됩니다.
 
 ## PDF417 생성 – 대체 데이터 소스

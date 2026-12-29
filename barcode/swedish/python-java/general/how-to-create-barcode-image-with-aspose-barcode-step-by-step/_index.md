@@ -122,8 +122,6 @@ När programmet körs skapas `PostalPlanetBarHeight100.png` på den angivna plat
 
 Den sparade PNG‑filen ser ut ungefär som illustrationen nedan (den faktiska bilden genereras på din maskin):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt‑text:* **create barcode image** – en Planet‑poststreckkod med 4 px modulbredd och 100 px höjd.
 
 ## Steg 6: Valfritt – Justera ytterligare visuella egenskaper

@@ -161,8 +161,6 @@ if __name__ == "__main__":
 * **为什么使用函数？** – 将逻辑封装为函数可使 **条形码生成器示例** 可复用。您可以在其他模块中调用 `create_postal_barcode`，传入不同的数据字符串，或更改输出格式（例如 `BarCodeImageFormat.Jpeg`），而无需重写核心步骤。
 * **预期输出** – 一个类似下方截图的 PNG 文件（此处未显示实际图像，但打开文件后您会看到一个干净的 Planet 条形码）。
 
-![使用 Aspose.BarCode 创建邮政条形码的 Python 脚本](placeholder-image.png "创建邮政条形码示例")
-
 ## 常见问题与边缘情况处理
 
 | 问题 | 答案 |

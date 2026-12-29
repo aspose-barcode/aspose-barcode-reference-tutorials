@@ -134,8 +134,6 @@ Schrijf tenslotte de gegenereerde barcode naar een bestand. PNG behoudt verliesv
 
 Wanneer je het programma uitvoert, verschijnt `Pdf417Layout.png` in de output‑map van het project. Het beeld ziet er als volgt uit:
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *Afbeeldingsalt‑tekst: Gegenereerde PDF417 barcode‑afbeelding met aangepaste afmetingen*  
 
 **Waarom dit belangrijk is:** Opslaan als PNG zorgt ervoor dat de exacte module‑afmetingen die je hebt ingesteld behouden blijven, wat cruciaal is voor downstream‑scan‑toepassingen.

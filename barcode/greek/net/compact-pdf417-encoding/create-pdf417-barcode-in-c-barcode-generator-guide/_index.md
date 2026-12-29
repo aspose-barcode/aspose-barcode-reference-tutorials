@@ -174,8 +174,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Pdf417, ext
 
 Βεβαιωθείτε ότι το `YOUR_DIRECTORY` υπάρχει και είναι εγγράψιμο. Μετά την εκτέλεση του προγράμματος θα πρέπει να δείτε ένα αρχείο παρόμοιο με το στιγμιότυπο παρακάτω.
 
-![Δημιουργημένο barcode PDF417 με τη γεννήτρια barcode PDF417 για C#](https://example.com/images/pdf417-extended.png "Δημιουργημένο barcode PDF417 με τη γεννήτρια barcode PDF417 για C#")
-
 ---
 
 ## Χρήση της **γεννήτριας barcode PDF417 για C#** – πιο βαθιά ανάλυση

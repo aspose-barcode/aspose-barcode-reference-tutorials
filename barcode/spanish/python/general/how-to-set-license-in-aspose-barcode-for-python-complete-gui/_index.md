@@ -85,8 +85,6 @@ Al final tendrás un script autónomo que podrás insertar en cualquier proyecto
 
 ---
 
-![Cómo establecer la licencia en Aspose.BarCode Python ejemplo](image-placeholder.png "cómo establecer la licencia en Aspose.BarCode Python ejemplo")
-
 ## Cómo establecer la licencia – Visión general y requisitos previos
 
 Antes de sumergirnos en el código, asegurémonos de que el entorno esté listo:

@@ -80,8 +80,6 @@ url: /zh-hant/python/general/how-to-set-license-in-aspose-barcode-for-python-com
 
 ---
 
-![How to set license in Aspose.BarCode Python example](image-placeholder.png "how to set license in Aspose.BarCode Python example")
-
 ## 設定授權 – 概觀與先決條件
 
 在深入程式碼之前，先確保環境已就緒：

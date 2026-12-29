@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Uruchom program (`dotnet run`) i otwórz powstały plik `LayoutPdf417.png`. Powinieneś zobaczyć czysty kod kreskowy PDF417, który koduje tekst *Layout demo*.
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="Wygenerowany kod kreskowy PDF417 zapisany jako PNG"}
-
 *Oczekiwany wynik*: Plik PNG o przybliżonych wymiarach 150 × 300 pikseli (rozmiar zależy od wymiaru X) zawierający skanowalny kod kreskowy PDF417.
 
 ## Typowe wariacje i przypadki brzegowe

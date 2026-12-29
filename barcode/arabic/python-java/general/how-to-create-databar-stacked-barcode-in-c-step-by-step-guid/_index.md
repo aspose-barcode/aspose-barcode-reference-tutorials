@@ -123,8 +123,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 الصورة المُولدة `DatabarAspectRatio15.png` تشبه الشكل التالي.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *نص بديل:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## الخطوة 6: تغيير نسبة العرض إلى الارتفاع وحفظ صورة ثانية
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### النتيجة المتوقعة لنسبة العرض إلى الارتفاع 30
 
 صورة `DatabarAspectRatio30.png` أطول، مع الحفاظ على نفس العرض وزيادة القابلية للقراءة للمسحات البعيدة.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *نص بديل:* `create databar stacked barcode image saved with aspect ratio 30`
 

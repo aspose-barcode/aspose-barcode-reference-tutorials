@@ -81,8 +81,6 @@ Nếu bạn cần **cách đọc pdf417** trong một ứng dụng .NET, hướn
 
 > **Mẹo chuyên nghiệp:** Đặt ảnh vào một thư mục tương đối với thư mục gốc dự án và đặt thuộc tính **Copy to Output Directory** thành *Copy if newer* để đường dẫn hoạt động khi gỡ lỗi.
 
-![How to read PDF417 barcode using C#](https://example.com/placeholder-image.png)
-
 ## Cách đọc mã vạch PDF417 trong C# – mã hoàn chỉnh
 
 Dưới đây là một chương trình tự chứa mà bạn có thể dán vào ứng dụng console. Nó tạo một trình đọc mã vạch, lặp qua mọi kết quả đã giải mã, và in cả các trường chuẩn và mở rộng của Macro PDF417.

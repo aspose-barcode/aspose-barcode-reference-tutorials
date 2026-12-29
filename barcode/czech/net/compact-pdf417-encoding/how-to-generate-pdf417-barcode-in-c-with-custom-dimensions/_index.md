@@ -134,8 +134,6 @@ Nakonec zapíšete vygenerovaný čárový kód do souboru. PNG zachovává bezz
 
 Po spuštění programu se v výstupní složce projektu objeví soubor `Pdf417Layout.png`. Obrázek vypadá takto:
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *Alt text obrázku: Vygenerovaný obrázek čárového kódu PDF417 s vlastními rozměry*  
 
 **Proč je to důležité:** Uložení jako PNG zajišťuje, že přesně nastavené rozměry modulů zůstanou zachovány, což je klíčové pro následné skenovací aplikace.

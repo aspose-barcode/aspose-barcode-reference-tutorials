@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 `DatabarExpandedStacked_4x3.png` dosyasını açtığınızda, 4 × 3 matrisli yüksek kontrastlı siyah‑beyaz bir barkod göreceksiniz. Standart bir barkod okuyucu ile görüntüyü taradığınızda, orijinal metin `"Databar Expanded Stacked long"` dönecektir.
 
-![Python barkod üreteci çıktısı, Databar Expanded Stacked barkodu gösteriyor](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python barkod üreteci çıktısı, Databar Expanded Stacked barkodu gösteriyor"}
-
 ## Tam, çalıştırılabilir betik
 
 Tüm parçaları bir araya getirdiğinizde kopyalayıp yapıştırabileceğiniz ve çalıştırabileceğiniz tek bir betik elde edersiniz:

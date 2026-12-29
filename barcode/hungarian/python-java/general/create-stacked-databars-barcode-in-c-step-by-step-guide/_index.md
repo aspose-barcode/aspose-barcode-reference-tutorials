@@ -162,8 +162,6 @@ A program futtatása két fájlt hoz létre a végrehajtási mappában:
 
 A PNG fájlokat bármely képmegjelenítővel megnyithatod, hogy ellenőrizd, a vonalkód helyesen jelenik‑e meg.
 
-![Create stacked databars barcode example](placeholder-image.png){alt="Rétegezett DataBar vonalkód példa"}
-
 ## Gyakori kérdések és szélhelyzetek
 
 | Kérdés | Válasz |

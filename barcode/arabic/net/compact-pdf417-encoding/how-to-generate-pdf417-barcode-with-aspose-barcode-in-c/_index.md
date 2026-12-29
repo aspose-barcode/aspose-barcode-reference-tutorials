@@ -185,7 +185,6 @@ class Program
 
 تشغيل البرنامج ينتج ملف `CompactPdf417.png` في مجلد المشروع الجذر. افتح الملف بأي عارض صور؛ سترى باركود PDF417 مضغوط يرمّز السلسلة *Åspóse.Barcóde©*.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
 *نص بديل للصورة: لقطة شاشة للباركود PDF417 المُولّد باستخدام Aspose.BarCode* – يحتوي هذا النص البديل على الكلمة المفتاحية الأساسية لتحسين الوصولية وتحسين محركات البحث.
 
 ## التحقق من النتيجة

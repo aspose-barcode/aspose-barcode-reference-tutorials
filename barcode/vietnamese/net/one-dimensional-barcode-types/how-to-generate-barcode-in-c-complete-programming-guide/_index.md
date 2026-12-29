@@ -151,7 +151,6 @@ namespace BarcodeDemo
 
 2. Sau khi thực thi, bạn sẽ thấy một thông báo console với đường dẫn đầy đủ tới `MicroPdf417.png`. Mở file—mã vạch của bạn sẽ trông giống như sau:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *Văn bản thay thế ảnh: Ảnh chụp màn hình một mã vạch MicroPDF417 được lưu dưới dạng PNG.*
 
 > **Lưu ý:** URL placeholder chỉ để minh họa. Thay thế bằng URL ảnh thực tế nếu bạn có.

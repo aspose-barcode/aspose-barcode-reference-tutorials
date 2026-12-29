@@ -152,8 +152,6 @@ A program futtatása négy PNG fájlt hoz létre a projekt mappájában:
 
 Minden kép hasonló lesz az alábbi helyőrzőhöz (a tényleges grafika a megadott numerikus adatoktól függ).
 
-![Hogyan generáljunk vonalkód példát](https://example.com/placeholder.png "Hogyan generáljunk vonalkód példát")
-
 ## Gyakori kérdések és szélhelyzetek
 
 | Kérdés | Válasz |

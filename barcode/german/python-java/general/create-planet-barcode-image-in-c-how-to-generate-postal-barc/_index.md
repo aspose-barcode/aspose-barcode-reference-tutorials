@@ -195,8 +195,6 @@ Sie sollten Konsolennachrichten sehen, die bestätigen, dass die beiden Dateien 
 
 Unten sehen Sie eine visuelle Darstellung, wie die ausgefüllte Version aussieht (das Bild dient nur zur Veranschaulichung; Ihre tatsächliche Ausgabe kann je nach DPI‑Einstellungen leicht abweichen).
 
-![Beispiel für das Erstellen eines Planet‑Barcode‑Bildes](https://example.com/planet-filled.png)
-
 *Alt‑Text: Beispiel für das Erstellen eines Planet‑Barcode‑Bildes, das ein PNG eines Planet‑Barcodes mit ausgefüllten Balken zeigt.*
 
 ## Schritt 4: Barcode anpassen – Häufige Variationen

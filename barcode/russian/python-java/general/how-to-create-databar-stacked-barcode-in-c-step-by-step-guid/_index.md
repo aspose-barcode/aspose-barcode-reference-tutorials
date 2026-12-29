@@ -123,8 +123,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 Сгенерированный `DatabarAspectRatio15.png` выглядит аналогично иллюстрации ниже.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Текст alt:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Шаг 6: Изменение соотношения сторон и сохранение второго изображения
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Ожидаемый результат для соотношения сторон 30
 
 Изображение `DatabarAspectRatio30.png` выше, сохраняет ту же ширину, одновременно повышая читаемость для сканеров на расстоянии.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Текст alt:* `create databar stacked barcode image saved with aspect ratio 30`
 

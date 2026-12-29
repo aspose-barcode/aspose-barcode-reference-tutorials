@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Chạy chương trình sẽ tạo ra một tệp PNG tương tự như hình minh họa dưới đây.
 
-![Ví dụ tạo mã vạch PDF417](https://example.com/images/pdf417-sample.png "Ví dụ tạo mã vạch PDF417")
-
 *Hình ảnh cho thấy một mã vạch PDF417 rõ ràng với ba cột và độ rộng mô-đun là 2 px.*
 
 ## Cách tạo mã vạch PDF417 với độ dài dữ liệu tùy chỉnh

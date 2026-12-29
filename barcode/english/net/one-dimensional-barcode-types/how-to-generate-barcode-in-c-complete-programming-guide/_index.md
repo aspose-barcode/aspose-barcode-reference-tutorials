@@ -150,7 +150,6 @@ namespace BarcodeDemo
 
 2. After execution, you’ll see a console message with the full path to `MicroPdf417.png`. Open the file—your barcode should look something like this:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *Image alt text: Screenshot of a MicroPDF417 barcode saved as a PNG file.*
 
 > **Note:** The placeholder URL is just for illustration. Replace it with an actual image URL if you host one.

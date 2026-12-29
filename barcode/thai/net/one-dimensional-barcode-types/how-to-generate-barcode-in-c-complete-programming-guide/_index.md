@@ -148,7 +148,6 @@ namespace BarcodeDemo
 
 2. หลังจากทำงานเสร็จ คุณจะเห็นข้อความในคอนโซลที่แสดงพาธเต็มไปยัง `MicroPdf417.png`. เปิดไฟล์—บาร์โค้ดของคุณควรมีลักษณะประมาณนี้:
 
-![ภาพหน้าจอของ MicroPDF417 barcode PNG ที่สร้างขึ้น](https://example.com/placeholder.png "บาร์โค้ด MicroPDF417 บันทึกเป็น PNG")  
 *Image alt text: Screenshot of a MicroPDF417 barcode saved as a PNG file.*
 
 > **หมายเหตุ:** URL ตัวอย่างนี้ใช้เพื่ออธิบายเท่านั้น ให้แทนที่ด้วย URL ของภาพจริงหากคุณอัปโหลดไว้  

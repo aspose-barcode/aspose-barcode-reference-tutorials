@@ -132,8 +132,6 @@ Akhirnya, tulis barcode yang dihasilkan ke sebuah file. PNG mempertahankan kuali
 
 Saat Anda menjalankan program, `Pdf417Layout.png` muncul di folder output proyek. Gambar tersebut terlihat seperti ini:
 
-![Gambar barcode PDF417 yang dihasilkan dengan dimensi khusus](og_image_placeholder.png)
-
 *Gambar alt: Gambar barcode PDF417 yang dihasilkan dengan dimensi khusus*  
 
 **Mengapa ini penting:** Menyimpan sebagai PNG memastikan bahwa dimensi modul tepat yang Anda atur tetap dipertahankan, yang penting untuk aplikasi pemindaian selanjutnya.

@@ -104,8 +104,6 @@ print(f"Barcode saved to {output_path}")
 
 執行腳本後，您應該會看到類似下圖的檔案：
 
-![建立的郵政條碼 PNG 圖片範例](https://example.com/images/postal-rm4scc.png "已建立的郵政條碼 PNG 格式")
-
 圖中是一系列四態條紋，代表字串 `123456`。使用條碼讀取器掃描此 PNG 會回傳原始資料。
 
 ## 處理常見邊緣情況

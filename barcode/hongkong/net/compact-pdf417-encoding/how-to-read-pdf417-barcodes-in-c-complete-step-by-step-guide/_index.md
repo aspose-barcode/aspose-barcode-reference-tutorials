@@ -78,8 +78,6 @@ url: /zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-compl
 
 > **專業小技巧：** 將影像放在相對於專案根目錄的資料夾中，並將其 **Copy to Output Directory** 屬性設為 *Copy if newer*，以確保除錯時路徑正確。
 
-![如何使用 C# 讀取 PDF417 條碼](https://example.com/placeholder-image.png)
-
 ## 如何在 C# 中讀取 PDF417 條碼 – 完整程式碼
 
 以下是一個可直接貼入主控台應用程式的完整範例。它會建立條碼讀取器、遍歷每個解碼結果，並印出標準與延伸的 Macro PDF417 欄位。

@@ -159,8 +159,6 @@ namespace Pdf417Demo
 
 Η εκτέλεση του προγράμματος παράγει ένα αρχείο PNG παρόμοιο με την παρακάτω εικονογράφηση.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *Η εικόνα δείχνει ένα καθαρό barcode PDF417 με τρεις στήλες και πλάτος μονάδας 2 px.*
 
 ## Πώς να δημιουργήσετε barcode PDF417 με προσαρμοσμένα μήκη δεδομένων

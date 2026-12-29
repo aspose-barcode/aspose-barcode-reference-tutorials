@@ -159,8 +159,6 @@ namespace StackedDataBarDemo
 
 您可以使用任意图像查看器打开 PNG 文件，以验证条形码是否正确渲染。
 
-![Create stacked databars barcode example](placeholder-image.png){alt="创建堆叠式 DataBar 条形码示例"}
-
 ## 常见问题与边缘情况
 
 | 问题 | 答案 |

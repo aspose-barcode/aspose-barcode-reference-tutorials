@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Ejecuta el programa (`dotnet run`) y abre el archivo `LayoutPdf417.png` resultante. Deberías ver un código de barras PDF417 limpio que codifica el texto *Layout demo*.
 
-![Ejemplo de código de barras PDF417 generado](image-placeholder.png){: .responsive-img alt="Código de barras PDF417 generado y guardado como PNG"}
-
 *Salida esperada*: Un archivo PNG de aproximadamente 150 × 300 píxeles (el tamaño varía con la dimensión X) que contiene un código de barras PDF417 escaneable.
 
 ## Variaciones comunes y casos límite

@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. 실행 후, `MicroPdf417.png`의 전체 경로가 콘솔에 표시됩니다. 파일을 열면 바코드가 다음과 같이 보일 것입니다:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *이미지 대체 텍스트: PNG 파일로 저장된 MicroPDF417 바코드 스크린샷.*
 
 > **참고:** 자리표시자 URL은 예시일 뿐입니다. 실제 이미지를 호스팅한다면 해당 URL을 실제 이미지 URL로 교체하세요.

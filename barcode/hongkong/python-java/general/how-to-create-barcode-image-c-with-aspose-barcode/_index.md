@@ -174,8 +174,6 @@ namespace BarcodeDemo
 
 兩張影像皆包含清晰的 DataBar Stacked Omnidirectional 條碼，編碼的 GTIN‑14 值為 `12345678901231`。您可使用任何影像檢視器開啟 PNG，驗證視覺品質。
 
-![Sample barcode image created with C# using Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="使用 C# 及 Aspose.BarCode 建立的樣本條碼圖像"}
-
 *上述 alt 文字包含主要關鍵字，有助於搜尋引擎與螢幕閱讀器。*
 
 ## 其他考量與最佳實踐建議

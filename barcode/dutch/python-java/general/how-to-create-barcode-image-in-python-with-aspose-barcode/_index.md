@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 Het uitvoeren van het script produceert `generated_barcodes/DatabarOmni30.png`. De afbeelding ziet er als volgt uit (alleen illustratief):
 
-![Schermafbeelding van een gegenereerde barcode‑afbeelding in Python met Aspose.BarCode](https://example.com/og-image.png "Barcode‑afbeelding gegenereerd door Aspose.BarCode")
-
 *De alt‑tekst bevat het primaire zoekwoord, wat zowel SEO als toegankelijkheid helpt.*
 
 ## Hoe barcode in Python te genereren – alternatieve symbologieën

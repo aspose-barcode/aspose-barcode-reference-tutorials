@@ -153,8 +153,6 @@ Beim Ausführen des Programms werden vier PNG‑Dateien im Projektordner erstell
 
 Jedes Bild sieht ähnlich wie der Platzhalter unten aus (die tatsächliche Grafik hängt von den von Ihnen bereitgestellten numerischen Daten ab).
 
-![Wie man Barcode erzeugt Beispiel](https://example.com/placeholder.png "Wie man Barcode erzeugt Beispiel")
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword für Barrierefreiheit und SEO.*
 
 ## Häufige Fragen und Sonderfälle

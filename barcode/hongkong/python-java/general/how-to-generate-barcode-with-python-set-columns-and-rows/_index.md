@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 開啟 `DatabarExpandedStacked_4x3.png` 後，會看到一個高對比度的黑白條碼，矩陣為 4 × 3。使用標準條碼閱讀器掃描此圖像，應回傳原始文字 `"Databar Expanded Stacked long"`。
 
-![Python 條碼產生器輸出顯示 Databar Expanded Stacked 條碼](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python 條碼產生器輸出顯示 Databar Expanded Stacked 條碼"}
-
 ## 完整、可執行的腳本
 
 將所有步驟整合後，即可得到一個可直接複製、貼上並執行的單一腳本：

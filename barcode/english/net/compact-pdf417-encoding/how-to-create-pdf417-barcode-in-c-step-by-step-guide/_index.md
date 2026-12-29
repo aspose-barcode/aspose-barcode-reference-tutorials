@@ -108,8 +108,6 @@ When you run the program, a file named **LayoutPdf417.png** appears in the outpu
 
 ### Expected output
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *Image alt text:* **Screenshot of a PDF417 barcode generated in C#** (matches `og_image_alt` for accessibility).
 
 ## Full, runnable example

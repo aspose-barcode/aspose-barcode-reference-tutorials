@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 이 프로그램을 실행하면 다음과 같은 PNG 파일이 생성됩니다 (예시):
 
-![C#에서 생성된 DataBar Omni‑Directional 바코드](https://example.com/og-image.png "C#에서 생성된 DataBar Omni‑Directional 바코드")
-
 *이미지 대체 텍스트*: **C#에서 생성된 DataBar Omni‑Directional 바코드** ( `og_image_alt`와 일치).
 
 ## 결론

@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 L'esecuzione del programma produce un file PNG simile all'illustrazione qui sotto.
 
-![Esempio di creazione codice a barre PDF417](https://example.com/images/pdf417-sample.png "Esempio di creazione codice a barre PDF417")
-
 *L'immagine mostra un chiaro codice a barre PDF417 con tre colonne e una larghezza del modulo di 2 px.*
 
 ## Come generare un codice a barre PDF417 con lunghezze di dati personalizzate

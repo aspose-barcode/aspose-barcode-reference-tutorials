@@ -144,8 +144,6 @@ Aby potwierdzić, że kod kreskowy zawiera zamierzone dane, możesz użyć dowol
 
 **Oczekiwany wynik** – obraz PNG podobny do tego (ilustrujący):
 
-![Wygenerowany kod kreskowy PDF417 zapisany jako PNG – generowanie kodu kreskowego pdf417](https://example.com/assets/pdf417-sample.png "generuj kod kreskowy pdf417")
-
 *Tekst alternatywny powyżej spełnia wymóg alt‑textu dla głównego słowa kluczowego.*
 
 ## Typowe warianty i przypadki brzegowe

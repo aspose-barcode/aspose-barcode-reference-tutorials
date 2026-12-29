@@ -123,8 +123,6 @@ print(f"Barcode saved to {output_path}")
 
 生成された PNG のイメージ例（イラスト的プレースホルダー）：
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="生成された Planet 郵便バーコードの PNG スクリーンショット"}
-
 *画像は、Planet 仕様に合致した暗色‑明色のバーコードで、縦棒がはっきりと表示されています。*
 
 ## 一般的なバリエーションへの対応

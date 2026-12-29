@@ -154,8 +154,6 @@ class Program
 
 När programmet körs genereras en PNG-fil som ser ut så här:
 
-![Genererat PDF417 streckkodsexempel](https://example.com/placeholder-image.png "PDF417 streckkod genererad med anpassade dimensioner sparad som PNG")
-
 *Alt‑text*: **Sample PDF417 barcode generated with C# showing custom dimensions saved as PNG** – detta uppfyller kravet **create PDF417 barcode** för bildåtkomst.
 
 ## Vanliga variationer och kantfall

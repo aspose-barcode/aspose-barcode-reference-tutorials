@@ -108,8 +108,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Het resulterende bestand ziet er als volgt uit:
 
-![Voorbeeld van hoe een barcode te schalen](https://example.com/images/databar-30px.png){: .align-center alt="Voorbeeld van hoe een barcode te schalen – 30 pixel hoogte"}
-
 ## Stap 5: Verhoog de balkhoogte om een grotere barcode te maken
 
 Om **een barcode verkleinen/vergroten** dynamisch te demonstreren, pas je de `BarHeight`‑eigenschap aan en sla je opnieuw op. Dit **vereist niet** dat je een nieuw `BarcodeGenerator`‑object maakt; je wijzigt simpelweg het bestaande object.
@@ -132,8 +130,8 @@ Je hebt nu twee PNG‑bestanden—een van 30 px en een van 60 px—die laten
 
 | Bestandsnaam                     | Balkhoogte (px) | Visueel resultaat |
 |----------------------------------|----------------|-------------------|
-| `DatabarBarHeight30Pixels.png`   | 30             | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 pixel DataBar Omni‑directional barcode"} |
-| `DatabarBarHeight60Pixels.png`   | 60             | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 pixel DataBar Omni‑directional barcode"} |
+| `DatabarBarHeight30Pixels.png`   | 30             |  |
+| `DatabarBarHeight60Pixels.png`   | 60             |  |
 
 Beide afbeeldingen zijn geldige GS1‑128 DataBar‑barcodes die klaar zijn om te scannen.
 

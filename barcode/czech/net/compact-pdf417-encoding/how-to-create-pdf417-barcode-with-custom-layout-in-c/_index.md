@@ -98,8 +98,6 @@ class Pdf417Demo
 
 Spusťte program (`dotnet run`). V složce projektu najdete `Pdf417Default.png`. Otevřením obrázku uvidíte standardní PDF417 čárový kód připravený ke skenování.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Příklad vytvoření PDF417 čárového kódu ukazující výchozí rozvržení"}
-
 ## Krok 3: Jak vygenerovat PDF417 s vlastními rozměry
 
 Někdy štítek s pevnou velikostí nebo UI komponenta vyžaduje specifickou stopu čárového kódu. V takovém případě je **jak vygenerovat pdf417** s vlastními sloupci a řádky nezbytné.

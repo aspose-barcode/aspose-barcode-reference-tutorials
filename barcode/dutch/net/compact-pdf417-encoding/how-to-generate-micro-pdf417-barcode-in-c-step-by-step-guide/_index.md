@@ -132,8 +132,6 @@ Na uitvoering vind je **MicroPdf417.png** in de `Barcodes`‑map op je bureaubla
 
 De opgeslagen afbeelding ziet er vergelijkbaar uit met de illustratie hieronder (het daadwerkelijke patroon hangt af van de gecodeerde tekst).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt‑tekst:* micro pdf417 barcode gegenereerd en opgeslagen als PNG‑afbeelding
 
 ## Volledig, uitvoerbaar voorbeeld

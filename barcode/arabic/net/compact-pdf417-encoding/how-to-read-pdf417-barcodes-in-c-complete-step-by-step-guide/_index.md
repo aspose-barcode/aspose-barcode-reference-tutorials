@@ -80,8 +80,6 @@ url: /ar/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-s
 
 > **نصيحة احترافية:** ضع الصورة في مجلد نسبي لجذر مشروعك واضبط خاصية **Copy to Output Directory** إلى *Copy if newer* حتى يعمل المسار أثناء التصحيح.
 
-![كيفية قراءة باركود PDF417 باستخدام C#](https://example.com/placeholder-image.png)
-
 ## كيفية قراءة باركود PDF417 في C# – الكود الكامل
 
 فيما يلي برنامج مستقل يمكنك لصقه في تطبيق Console. يقوم بإنشاء قارئ باركود، يتكرر على كل نتيجة مفككة، ويطبع كل من الحقول القياسية والموسعة لـ Macro PDF417.

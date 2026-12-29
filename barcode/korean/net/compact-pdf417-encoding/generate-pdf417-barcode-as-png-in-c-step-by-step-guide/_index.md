@@ -113,8 +113,6 @@ PDF417 바코드는 매트릭스를 조정하여 커스터마이징할 수 있�
 
 프로그램을 실행하면 애플리케이션 작업 디렉터리에 **CustomLayout.png**라는 파일이 생성됩니다. 파일을 열면 네 개의 열과 아홉 개의 행을 가진 직사각형 PDF417 바코드가 표시되며, 문자열 `"Sample"`이 인코딩됩니다.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *이미지 대체 텍스트*: **PDF417 바코드를 PNG로 생성** – 튜토리얼 코드가 만든 바코드 이미지.
 
 ## 5단계: 바코드 검증 및 일반적인 문제 해결

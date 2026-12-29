@@ -139,8 +139,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![Macro PDF417-streckkod genererad av Aspose.BarCode i C#](placeholder-image.png "Macro PDF417-streckkod skapad med C#")
-
 *Bildens alt‑text (för SEO och tillgänglighet):* **skapa macro PDF417-streckkod** – skärmdump av en genererad macro PDF417-streckkod skapad med C#.
 
 ## Fullt, körbart exempel

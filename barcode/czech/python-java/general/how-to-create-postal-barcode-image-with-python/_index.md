@@ -125,8 +125,6 @@ Po spuštění skriptu uvidíte potvrzovací zprávu a soubor pojmenovaný `Post
 
 Výsledný PNG vypadá takto (ilustrační zástupný obrázek):
 
-![Planet poštovní čárový kód uložený jako PNG](placeholder-image.png){: .align-center width="400" alt="Snímek obrazovky vygenerovaného Planet poštovního čárového kódu uloženého jako PNG"}
-
 *Obrázek ukazuje tmavý na světlém čárovém kódu s jasnými vertikálními pruhy, odpovídající specifikaci Planet.*
 
 ## Řešení běžných variant

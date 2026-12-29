@@ -165,8 +165,6 @@ Make sure the `output` folder exists or create it with `os.makedirs("output", ex
 
 When you open `extended_codetext.png`, you should see a Code 128 barcode that encodes the numeric string `1234567890` followed by the Chinese characters “特殊字符”. Scanning the barcode with a modern scanner that respects ECI will return the original mixed string.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode generated with how to generate barcode example"}
-
 ## Common questions and edge cases
 
 ### What if I need a different character set?

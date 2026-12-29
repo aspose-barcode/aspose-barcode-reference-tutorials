@@ -144,8 +144,6 @@ Pour confirmer que le code‑barres encode les données prévues, vous pouvez ut
 
 **Sortie attendue** – une image PNG similaire à celle‑ci (illustrative) :
 
-![Code‑barres PDF417 généré enregistré en PNG – exemple de génération de code‑barres pdf417](https://example.com/assets/pdf417-sample.png "générer pdf417 barcode")
-
 *Le texte alternatif ci‑dessus satisfait à l’exigence d’alt‑image pour le mot‑clé principal.*
 
 ## Variations courantes et cas limites

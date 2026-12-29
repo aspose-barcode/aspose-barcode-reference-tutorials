@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Das Öffnen von `DatabarExpandedStacked_4x3.png` zeigt einen hochkontrastiven Schwarz‑auf‑Weiß‑Barcode mit einer 4 × 3‑Matrix. Das Scannen des Bildes mit einem Standard‑Barcode‑Leser sollte den ursprünglichen Text `"Databar Expanded Stacked long"` zurückgeben.
 
-![Python‑Barcode‑Generator‑Ausgabe, die den Databar Expanded Stacked‑Barcode zeigt](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python‑Barcode‑Generator‑Ausgabe, die den Databar Expanded Stacked‑Barcode zeigt"}
-
 ## Vollständiges, ausführbares Skript
 
 Alle Teile zusammenzufügen ergibt ein einzelnes Skript, das Sie kopieren, einfügen und ausführen können:

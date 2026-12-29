@@ -151,8 +151,6 @@ Het uitvoeren van het programma maakt vier PNG‑bestanden aan in de projectmap:
 
 Elke afbeelding zal lijken op de onderstaande placeholder (de daadwerkelijke grafiek hangt af van de numerieke gegevens die je hebt opgegeven).
 
-![Voorbeeld van barcode‑generatie](https://example.com/placeholder.png "Voorbeeld van barcode‑generatie")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord voor toegankelijkheid en SEO.*
 
 ## Veelgestelde vragen en randgevallen

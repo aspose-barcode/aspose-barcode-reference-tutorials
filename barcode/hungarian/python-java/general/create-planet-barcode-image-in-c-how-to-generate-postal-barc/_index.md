@@ -195,8 +195,6 @@ A konzolon üzeneteket kell látnod, amelyek megerősítik, hogy a két fájl el
 
 Az alábbiakban egy vizuális ábrázolás látható a kitöltött változatról (a kép csak illusztráció; a tényleges kimenet kissé eltérhet a DPI beállításoktól függően).
 
-![planet vonalkód kép példa, amely egy kitöltött vonalakkal rendelkező Planet vonalkód PNG-jét mutatja](https://example.com/planet-filled.png)
-
 ## 4. lépés: A vonalkód finomhangolása – Gyakori variációk
 
 ### Az adat terhelésének módosítása

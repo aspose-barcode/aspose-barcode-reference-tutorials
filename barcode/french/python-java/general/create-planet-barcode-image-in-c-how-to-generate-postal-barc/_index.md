@@ -199,8 +199,6 @@ Vous devriez voir des messages dans la console confirmant que les deux fichiers 
 
 Voici une représentation visuelle de l'apparence de la version remplie (l'image est uniquement à titre d'illustration ; votre sortie réelle peut différer légèrement selon les paramètres DPI).
 
-![exemple de création d'image de code-barres Planet montrant un PNG d'un code-barres Planet avec des barres remplies](https://example.com/planet-filled.png)
-
 ## Étape 4 : Ajuster le code-barres – Variations courantes
 
 ### Modifier la charge de données

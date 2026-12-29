@@ -131,8 +131,6 @@ Cuối cùng, ghi mã vạch đã tạo ra vào một tệp. PNG giữ nguyên c
 
 Khi bạn chạy chương trình, tệp `Pdf417Layout.png` sẽ xuất hiện trong thư mục đầu ra của dự án. Hình ảnh trông như sau:
 
-![Hình ảnh mã vạch PDF417 được tạo với kích thước tùy chỉnh](og_image_placeholder.png)
-
 *Văn bản thay thế hình ảnh: Hình ảnh mã vạch PDF417 được tạo với kích thước tùy chỉnh*
 
 **Tại sao điều này quan trọng:** Lưu dưới dạng PNG đảm bảo rằng các kích thước mô-đun chính xác mà bạn đã đặt được giữ nguyên, điều này rất quan trọng cho các ứng dụng quét sau này.

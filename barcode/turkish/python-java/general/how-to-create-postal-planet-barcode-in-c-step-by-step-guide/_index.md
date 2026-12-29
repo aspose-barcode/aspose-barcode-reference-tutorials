@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Beklenen çıktı**: `PostalPlanetFilledBars.png`, her çubuğun doldurulduğu klasik bir Planet barkodunu gösterir.  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *Neden önemli*: Doldurulmuş çubuklar, çoğu posta tarayıcısı için endüstri standardı görünümdür. PNG kullanmak, görüntünün yazdırıldığında net kalmasını sağlar.
 
 ## Adım 5: Boş çubuklar için ikinci bir üreteç oluşturma
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Beklenen çıktı**: `PostalPlanetEmptyBars.png` aynı Planet desenini gösterir, ancak çubuklar boş (beyaz) ve arka plan siyah olur.
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## Sonuçları doğrulama
 

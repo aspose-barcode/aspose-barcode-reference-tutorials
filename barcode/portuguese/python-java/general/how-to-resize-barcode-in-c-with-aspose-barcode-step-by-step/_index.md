@@ -110,8 +110,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 O arquivo resultante se parece com isto:
 
-![Exemplo de redimensionamento de código de barras](https://example.com/images/databar-30px.png){: .align-center alt="Exemplo de redimensionamento de código de barras – altura de 30 pixels"}
-
 ## Etapa 5: Alterar a altura da barra para criar um código de barras maior
 
 Para demonstrar **como redimensionar código de barras** dinamicamente, ajuste a propriedade `BarHeight` e salve novamente. Isso **não** requer a criação de uma nova instância `BarcodeGenerator`; basta modificar o objeto existente.
@@ -134,8 +132,8 @@ Agora você tem dois arquivos PNG—um com 30 px e outro com 60 px—mostran
 
 | Nome do arquivo                     | Altura da barra (px) | Resultado visual |
 |-------------------------------------|----------------------|------------------|
-| `DatabarBarHeight30Pixels.png`      | 30                   | ![código de barras 30 px](https://example.com/images/databar-30px.png){: alt="Código de barras DataBar Omni‑directional de 30 pixels"} |
-| `DatabarBarHeight60Pixels.png`      | 60                   | ![código de barras 60 px](https://example.com/images/databar-60px.png){: alt="Código de barras DataBar Omni‑directional de 60 pixels"} |
+| `DatabarBarHeight30Pixels.png`      | 30                   |  |
+| `DatabarBarHeight60Pixels.png`      | 60                   |  |
 
 Ambas as imagens são códigos de barras GS1‑128 DataBar válidos e prontos para leitura.
 

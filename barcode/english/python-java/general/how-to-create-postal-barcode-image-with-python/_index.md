@@ -124,8 +124,6 @@ When you run the script, you’ll see a confirmation message and a file named `P
 
 The resulting PNG looks like this (illustrative placeholder):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Screenshot of a generated Planet postal barcode saved as PNG"}
-
 *The image shows a dark‑on‑light barcode with clear vertical bars, matching the Planet specification.*
 
 ## Handling common variations

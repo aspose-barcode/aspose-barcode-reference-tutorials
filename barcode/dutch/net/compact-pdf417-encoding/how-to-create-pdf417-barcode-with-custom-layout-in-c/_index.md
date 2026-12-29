@@ -99,8 +99,6 @@ class Pdf417Demo
 
 Voer het programma uit (`dotnet run`). Je vindt `Pdf417Default.png` in de projectmap. Het openen van de afbeelding toont een standaard PDF417‑barcode klaar om te scannen.
 
-![Voorbeeld van PDF417 barcode](https://example.com/images/pdf417-default.png){:alt="Voorbeeld van PDF417 barcode met standaard lay-out"}
-
 ## Stap 3: PDF417 genereren met aangepaste afmetingen
 
 Soms vereist een label met vaste afmeting of een UI‑component een specifiek barcode‑voetafdruk. Dan is **hoe je pdf417 genereert** met aangepaste kolommen en rijen essentieel.

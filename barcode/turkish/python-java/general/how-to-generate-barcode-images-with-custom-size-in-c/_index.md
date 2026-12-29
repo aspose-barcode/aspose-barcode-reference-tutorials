@@ -154,8 +154,6 @@ Programı çalıştırmak proje klasöründe dört PNG dosyası oluşturur:
 
 Her görüntü aşağıdaki yer tutucuya benzer görünecek (gerçek grafik, sağladığınız sayısal verilere bağlıdır).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 ## Yaygın sorular ve uç durumlar
 
 | Question | Answer |

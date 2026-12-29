@@ -121,8 +121,6 @@ class Program
 
 Το αποθηκευμένο PNG φαίνεται παρόμοιο με την παρακάτω εικονογράφηση (η πραγματική εικόνα θα δημιουργηθεί στον υπολογιστή σας):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **create barcode image** – ένα Planet ταχυδρομικό barcode με πλάτος μονάδας 4 px και ύψος 100 px.
 
 ## Βήμα 6: Προαιρετικό – Προσαρμογή πρόσθετων οπτικών ιδιοτήτων

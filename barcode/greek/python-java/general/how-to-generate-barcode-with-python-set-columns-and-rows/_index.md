@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 Το άνοιγμα του `DatabarExpandedStacked_4x3.png` θα εμφανίσει ένα barcode υψηλής αντίθεσης μαύρο‑σε‑λευκό με πλέγμα 4 × 3. Η σάρωση της εικόνας με έναν τυπικό αναγνώστη barcode θα πρέπει να επιστρέψει το αρχικό κείμενο `"Databar Expanded Stacked long"`.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Αποτέλεσμα δημιουργίας barcode Python που εμφανίζει barcode Databar Expanded Stacked"}
-
 ## Πλήρες, εκτελέσιμο σενάριο
 
 Συνδυάζοντας όλα τα κομμάτια παίρνετε ένα ενιαίο σενάριο που μπορείτε να αντιγράψετε, να επικολλήσετε και να εκτελέσετε:

@@ -100,8 +100,6 @@ class Pdf417Demo
 
 Execute o programa (`dotnet run`). Você encontrará `Pdf417Default.png` na pasta do projeto. Ao abrir a imagem, verá um código de barras PDF417 padrão pronto para leitura.
 
-![Exemplo de criação de código de barras PDF417](https://example.com/images/pdf417-default.png){:alt="Exemplo de criação de código de barras PDF417 mostrando layout padrão"}
-
 ## Etapa 3: Como gerar PDF417 com dimensões personalizadas
 
 Às vezes, um rótulo de tamanho fixo ou um componente de UI requer uma área de código de barras específica. É aí que **como gerar pdf417** com colunas e linhas personalizadas se torna essencial.

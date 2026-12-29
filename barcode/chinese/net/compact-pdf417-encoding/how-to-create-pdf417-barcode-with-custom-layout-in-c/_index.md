@@ -96,8 +96,6 @@ class Pdf417Demo
 
 运行程序（`dotnet run`）。您将在项目文件夹中看到 `Pdf417Default.png`。打开该图像即可看到一个标准的 PDF417 条码，已准备好进行扫描。
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="创建 PDF417 条码示例，显示默认布局"}
-
 ## 第三步：如何使用自定义尺寸生成 PDF417
 
 有时固定尺寸的标签或 UI 组件需要特定的条码占位大小。这时 **如何生成 pdf417** 并自定义列数和行数就显得尤为重要。

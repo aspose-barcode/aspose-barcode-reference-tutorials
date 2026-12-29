@@ -114,8 +114,6 @@ Saving the barcode as a PNG file is a single‑line operation once the generator
 
 Running the program creates a file named **CustomLayout.png** in the application’s working directory. Opening the file shows a rectangular PDF417 barcode with four columns and nine rows, encoding the string `"Sample"`.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *Image alt text*: **Generate PDF417 barcode as PNG** – a barcode image produced by the tutorial code.
 
 ## Step 5: Verify the barcode and troubleshoot common issues

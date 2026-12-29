@@ -131,8 +131,6 @@ Infine, scrivi il codice a barre su un file. Qui usiamo PNG perché conserva bor
 
 Eseguendo il programma viene creato `LayoutPdf417.png` nella cartella di output del progetto. L'immagine avrà questo aspetto:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="genera esempio di codice a barre PDF417 che mostra 4 colonne e 9 righe"}
-
 *Suggerimento*: Se hai bisogno di un formato immagine diverso (JPEG, BMP, TIFF), sostituisci `BarCodeImageFormat.Png` con il valore enum appropriato.
 
 ## Come generare PDF417 – fonti dati alternative

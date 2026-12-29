@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 프로그램을 실행하면 아래와 같은 PNG 파일이 생성됩니다.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *이미지는 3개의 컬럼과 모듈 폭 2 px인 선명한 PDF417 바코드를 보여줍니다.*
 
 ## How to generate PDF417 barcode with custom data lengths

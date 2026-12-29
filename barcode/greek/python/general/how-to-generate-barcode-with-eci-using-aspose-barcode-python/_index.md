@@ -168,8 +168,6 @@ print(f"Barcode saved as {output_path}")
 
 Όταν ανοίξετε το `extended_codetext.png`, θα πρέπει να δείτε ένα barcode Code 128 που κωδικοποιεί τη αριθμητική συμβολοσειρά `1234567890` ακολουθούμενη από τους κινέζους χαρακτήρες “特殊字符”. Η σάρωση του barcode με έναν σύγχρονο σαρωτή που σέβεται το ECI θα επιστρέψει την αρχική μεικτή συμβολοσειρά.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode που δημιουργήθηκε με το παράδειγμα πώς να δημιουργήσετε barcode"}
-
 ## Συχνές ερωτήσεις και ειδικές περιπτώσεις
 
 ### Τι κάνω αν χρειάζομαι διαφορετικό σύνολο χαρακτήρων;

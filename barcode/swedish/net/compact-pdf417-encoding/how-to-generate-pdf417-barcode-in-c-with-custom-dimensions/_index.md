@@ -134,8 +134,6 @@ Slutligen skriver du den genererade streckkoden till en fil. PNG bevarar förlus
 
 När du kör programmet visas `Pdf417Layout.png` i projektets output‑mapp. Bilden ser ut så här:
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *Bild alt text: Genererad PDF417‑streckkod med anpassade dimensioner*  
 
 **Varför detta är viktigt:** Att spara som PNG säkerställer att de exakta modul‑dimensionerna du ställt in behålls, vilket är avgörande för efterföljande skanningsapplikationer.

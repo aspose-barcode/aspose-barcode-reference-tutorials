@@ -156,8 +156,6 @@ class Program
 
 تشغيل البرنامج ينتج ملف PNG يبدو هكذا:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *نص بديل*: **باركود PDF417 مثال تم إنشاؤه باستخدام C# يظهر أبعادًا مخصصة محفوظًا كملف PNG** – هذا يفي بمتطلب **إنشاء باركود PDF417** من حيث إمكانية الوصول إلى الصورة.
 
 ## الاختلافات الشائعة وحالات الحافة

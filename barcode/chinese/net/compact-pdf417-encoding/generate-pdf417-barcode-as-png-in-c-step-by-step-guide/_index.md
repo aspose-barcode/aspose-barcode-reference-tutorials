@@ -111,8 +111,6 @@ class Program
 
 运行程序后，会在应用程序的工作目录中创建名为 **CustomLayout.png** 的文件。打开该文件可看到一个矩形的 PDF417 条码，具有四列九行，编码字符串为 `"Sample"`。
 
-![生成 PDF417 条码为 PNG](https://example.com/images/pdf417-custom.png "生成 PDF417 条码为 PNG")
-
 *图片替代文字*：**生成 PDF417 条码为 PNG** – 由教程代码生成的条码图像。
 
 ## 第五步：验证条码并排查常见问题

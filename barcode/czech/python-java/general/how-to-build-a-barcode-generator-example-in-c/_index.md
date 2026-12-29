@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 Spuštěním tohoto programu vznikne PNG soubor, který vypadá takto (ilustrační):
 
-![DataBar Omni‑Directional barcode generated in C#](https://example.com/og-image.png "DataBar Omni‑Directional barcode generated in C#")
-
 *Alt text obrázku*: **DataBar Omni‑Directional barcode generated in C#** (odpovídá `og_image_alt`).
 
 ## Závěr

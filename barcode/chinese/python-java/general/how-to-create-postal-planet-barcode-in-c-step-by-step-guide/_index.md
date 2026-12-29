@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **预期输出**：`PostalPlanetFilledBars.png` 显示经典的 Planet 条形码，所有条均为填充状态。  
 
-![已创建的邮政 Planet 条形码（填充条）](https://example.com/filled-bars.png "已创建的邮政 Planet 条形码（填充条）")
-
 *为什么重要*：填充条是大多数邮政扫描仪的行业标准外观。使用 PNG 可确保图像在打印时保持清晰。
 
 ## 第 5 步：为空条创建第二个生成器
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **预期输出**：`PostalPlanetEmptyBars.png` 显示相同的 Planet 图案，但条为白色（空），背景为黑色。
-
-![已创建的邮政 Planet 条形码（空条）](https://example.com/empty-bars.png "已创建的邮政 Planet 条形码（空条）")
 
 ## 验证结果
 

@@ -175,8 +175,6 @@ namespace BarcodeDemo
 
 كلا الصورتين يحتويان على باركود DataBar Stacked Omnidirectional واضح يُشفّر قيمة GTIN‑14 `12345678901231`. يمكنك فتح ملفات PNG بأي عارض صور للتحقق من الجودة البصرية.
 
-![Sample barcode image created with C# using Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="صورة عينة للباركود تم إنشاؤها باستخدام C# و Aspose.BarCode"}
-
 *النص البديل أعلاه يتضمن الكلمة المفتاحية الأساسية، مما يساعد كلًا من محركات البحث وقارئات الشاشة.*
 
 ## اعتبارات إضافية ونصائح أفضل الممارسات

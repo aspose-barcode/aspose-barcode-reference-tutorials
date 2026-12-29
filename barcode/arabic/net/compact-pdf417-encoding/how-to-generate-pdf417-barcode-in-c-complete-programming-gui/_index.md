@@ -143,8 +143,6 @@ barcodeGenerator.Save(outputPath, BarCodeImageFormat.Png);
 
 **الناتج المتوقع** – صورة PNG مشابهة لهذه (توضيحية):
 
-![رمز شريطي PDF417 تم إنشاؤه وحفظه كملف PNG – مثال على إنشاء رمز شريطي pdf417](https://example.com/assets/pdf417-sample.png "إنشاء رمز شريطي pdf417")
-
 *النص البديل أعلاه يفي بمتطلبات alt للصور للكلمة المفتاحية الأساسية.*
 
 ## تنوعات شائعة وحالات حافة

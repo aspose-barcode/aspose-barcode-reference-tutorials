@@ -186,8 +186,6 @@ class Program
 
 Het uitvoeren van het programma genereert `CompactPdf417.png` in de hoofdmap van het project. Open het bestand met een willekeurige afbeeldingsviewer; je ziet een compact PDF417‑barcode die de string *Åspóse.Barcóde©* codeert.
 
-![Schermafbeelding van gegenereerde PDF417-barcode met Aspose.BarCode](placeholder-image.png "Gegenereerde PDF417 barcode")
-
 *Afbeeldings‑alt‑tekst: Schermafbeelding van gegenereerde PDF417‑barcode met Aspose.BarCode* – deze alt‑tekst bevat het primaire zoekwoord voor toegankelijkheid en SEO.
 
 ## Het resultaat verifiëren

@@ -120,8 +120,6 @@ Aspose.Barcode PNG, JPEG, BMP, GIF, और TIFF को सपोर्ट कर
 
 सेव किया गया PNG नीचे की चित्रण जैसा दिखेगा (वास्तविक इमेज आपके मशीन पर जेनरेट होगी):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **बारकोड इमेज बनाना** – 4 px मॉड्यूल चौड़ाई और 100 px ऊँचाई वाला Planet पोस्टल बारकोड।
 
 ## चरण 6: वैकल्पिक – अतिरिक्त दृश्य गुण समायोजित करें

@@ -161,8 +161,6 @@ namespace StackedDataBarDemo
 
 आप किसी भी इमेज व्यूअर से PNG फ़ाइलें खोलकर यह सत्यापित कर सकते हैं कि बारकोड सही ढंग से रेंडर हुआ है।
 
-![Create stacked databars barcode example](placeholder-image.png){alt="स्टैक्ड डेटाबार्स बारकोड उदाहरण"}
-
 ## सामान्य प्रश्न और किनारे के मामलों
 
 | प्रश्न | उत्तर |

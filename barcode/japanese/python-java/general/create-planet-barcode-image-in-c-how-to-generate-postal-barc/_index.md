@@ -194,8 +194,6 @@ dotnet run
 
 以下は塗りつぶしバージョンの視覚的イメージです（イラスト用です。実際の出力は DPI 設定により若干異なる場合があります）。
 
-![planet バーコード画像例](https://example.com/planet-filled.png)
-
 *Alt text: 塗りつぶしバー付きの Planet バーコード PNG の例を示す画像。*
 
 ## Step 4: Tweaking the Barcode – Common Variations

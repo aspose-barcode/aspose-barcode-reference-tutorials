@@ -98,8 +98,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **예상 출력**: `PostalPlanetFilledBars.png`는 모든 바가 채워진 클래식한 Planet 바코드를 보여줍니다.  
 
-![채워진 바가 적용된 생성된 Postal Planet 바코드 예시](https://example.com/filled-bars.png "채워진 바가 적용된 생성된 Postal Planet 바코드 예시")
-
 *왜 중요한가*: Filled bars는 대부분의 우편 스캐너에서 표준적인 외관입니다. PNG를 사용하면 인쇄 시 이미지가 선명하게 유지됩니다.
 
 ## 단계 5: 비어있는 바를 위한 두 번째 생성기 만들기
@@ -133,8 +131,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **예상 출력**: `PostalPlanetEmptyBars.png`는 동일한 Planet 패턴을 보여주지만, 바는 비어있고(흰색) 배경은 검은색입니다.
-
-![비어있는 바가 적용된 생성된 Postal Planet 바코드 예시](https://example.com/empty-bars.png "비어있는 바가 적용된 생성된 Postal Planet 바코드 예시")
 
 ## 결과 확인
 

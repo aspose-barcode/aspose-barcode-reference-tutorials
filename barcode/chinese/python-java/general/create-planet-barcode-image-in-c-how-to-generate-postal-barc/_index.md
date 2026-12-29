@@ -193,8 +193,6 @@ dotnet run
 
 下面是填充版本的视觉示例（仅供参考；实际输出可能因 DPI 设置略有差异）。
 
-![创建 planet 条形码图像示例，显示填充条的 Planet 条形码 PNG](https://example.com/planet-filled.png)
-
 *Alt text: 创建 planet 条形码图像示例，显示填充条的 Planet 条形码 PNG。*
 
 ## 第四步：微调条形码 – 常见变体

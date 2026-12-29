@@ -186,8 +186,6 @@ class Program
 
 Exécuter le programme génère `CompactPdf417.png` dans le répertoire racine du projet. Ouvrez le fichier avec n’importe quel visualiseur d’images ; vous verrez un code‑barres PDF417 très compact qui encode la chaîne *Åspóse.Barcóde©*.
 
-![Capture d’écran du code‑barres PDF417 généré avec Aspose.BarCode](placeholder-image.png "Code‑barres PDF417 généré")
-
 *Texte alternatif de l’image : Capture d’écran du code‑barres PDF417 généré avec Aspose.BarCode* – ce texte alternatif contient le mot‑clé principal pour l’accessibilité et le SEO.
 
 ## Vérification du résultat

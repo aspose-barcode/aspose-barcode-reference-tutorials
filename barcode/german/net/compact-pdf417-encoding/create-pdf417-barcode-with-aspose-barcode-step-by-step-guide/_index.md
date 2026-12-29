@@ -158,8 +158,6 @@ namespace Pdf417Demo
 
 Das Ausführen des Programms erzeugt eine PNG‑Datei, die der untenstehenden Abbildung ähnelt.
 
-![PDF417‑Barcode‑Beispiel erstellen](https://example.com/images/pdf417-sample.png "PDF417‑Barcode‑Beispiel erstellen")
-
 *Das Bild zeigt einen klaren PDF417‑Barcode mit drei Spalten und einer Modulbreite von 2 px.*
 
 ## Wie man PDF417‑Barcode mit benutzerdefinierten Datenlängen generiert

@@ -152,8 +152,6 @@ PNG로 내보내는 것이 가장 일반적인 선택이며, 선명한 가장자
 
 각 이미지는 아래의 플레이스홀더와 유사하게 표시됩니다 (실제 그래픽은 제공한 숫자 데이터에 따라 달라집니다).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 *이미지 대체 텍스트에는 접근성과 SEO를 위한 주요 키워드가 포함되어 있습니다.*
 
 ## 일반적인 질문 및 엣지 케이스

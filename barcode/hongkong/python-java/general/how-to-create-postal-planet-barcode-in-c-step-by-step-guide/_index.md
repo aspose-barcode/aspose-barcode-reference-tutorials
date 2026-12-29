@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **預期輸出**：`PostalPlanetFilledBars.png` 顯示經典的 Planet 條碼，所有條皆為實心。
 
-![已建立的郵政 Planet 條碼（實心條）範例](https://example.com/filled-bars.png "已建立的郵政 Planet 條碼（實心條）範例")
-
 *為什麼重要*：實心條是大多數郵政掃描器的行業標準外觀。使用 PNG 可確保列印時圖像保持銳利。
 
 ## 步驟 5：建立第二個產生器以產生空心條
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **預期輸出**：`PostalPlanetEmptyBars.png` 呈現相同的 Planet 圖樣，但條為空心（白色），背景為黑色。
-
-![已建立的郵政 Planet 條碼（空心條）範例](https://example.com/empty-bars.png "已建立的郵政 Planet 條碼（空心條）範例")
 
 ## 驗證結果
 

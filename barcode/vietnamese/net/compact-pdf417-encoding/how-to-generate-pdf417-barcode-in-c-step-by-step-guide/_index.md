@@ -129,8 +129,6 @@ Cuối cùng, ghi mã vạch ra file. Ở đây chúng ta sử dụng PNG vì n�
 
 Chạy chương trình sẽ tạo ra `LayoutPdf417.png` trong thư mục đầu ra của dự án. Hình ảnh sẽ trông như sau:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="ví dụ tạo mã vạch PDF417 với 4 cột và 9 hàng"}
-
 *Tip*: Nếu bạn cần định dạng ảnh khác (JPEG, BMP, TIFF), hãy thay `BarCodeImageFormat.Png` bằng giá trị enum tương ứng.
 
 ## Cách tạo PDF417 – nguồn dữ liệu thay thế

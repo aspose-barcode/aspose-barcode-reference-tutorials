@@ -159,8 +159,6 @@ namespace Pdf417Demo
 
 Uruchomienie programu generuje plik PNG podobny do ilustracji poniżej.
 
-![Przykład tworzenia kodu PDF417](https://example.com/images/pdf417-sample.png "Przykład tworzenia kodu PDF417")
-
 *Obraz przedstawia wyraźny kod PDF417 z trzema kolumnami i szerokością modułu 2 px.*
 
 ## Jak generować kod PDF417 z niestandardowymi długościami danych

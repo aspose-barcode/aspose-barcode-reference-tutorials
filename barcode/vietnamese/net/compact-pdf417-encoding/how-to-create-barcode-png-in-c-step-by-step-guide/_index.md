@@ -173,8 +173,6 @@ class Program
 
 **Kết quả mong đợi** – Sau khi chạy chương trình, bạn sẽ thấy file `CompactPdf417.png` trong thư mục thực thi. Ảnh chứa một barcode PDF417 ba cột, đủ compact để vừa trên nhãn tiêu chuẩn 2 × 2 cm mà vẫn có thể quét được đầy đủ.
 
-![Create barcode PNG example](placeholder.png){alt="Tạo barcode PNG bằng C#"}
-
 ## Cách đặt cột cho các kích thước dữ liệu khác nhau (từ khóa phụ)
 
 Số cột ảnh hưởng đến cả chiều rộng và khả năng đọc của barcode:

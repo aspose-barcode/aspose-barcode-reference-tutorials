@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 When you run the program, the console prints the absolute path to the PNG file, and the file contains a clear PDF417 barcode that looks similar to the image below.
 
-![create PDF417 barcode example](image-placeholder.png "PDF417 barcode saved as PNG")
-
 You can scan the PNG with any PDF417‑compatible scanner (mobile apps, hardware readers) to verify that the encoded text is `"Sample"`.
 
 ## Handling edge cases and common pitfalls

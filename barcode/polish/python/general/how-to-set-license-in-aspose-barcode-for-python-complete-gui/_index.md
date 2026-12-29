@@ -83,8 +83,6 @@ Po zakończeniu będziesz mieć samodzielny skrypt, który możesz wkleić do do
 
 ---
 
-![Jak ustawić licencję w Aspose.BarCode Python – przykład](image-placeholder.png "Jak ustawić licencję w Aspose.BarCode Python – przykład")
-
 ## Jak ustawić licencję – przegląd i wymagania wstępne
 
 Zanim przejdziemy do kodu, upewnijmy się, że środowisko jest gotowe:

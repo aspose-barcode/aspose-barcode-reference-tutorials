@@ -121,8 +121,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 ไฟล์ `DatabarAspectRatio15.png` ที่สร้างขึ้นจะมีลักษณะคล้ายกับภาพด้านล่าง.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *ข้อความแทนภาพ:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## ขั้นตอนที่ 6: เปลี่ยนอัตราส่วนภาพและบันทึกรูปที่สอง
@@ -138,8 +136,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### ผลลัพธ์ที่คาดหวังสำหรับอัตราส่วนภาพ 30
 
 ภาพ `DatabarAspectRatio30.png` จะสูงขึ้น โดยคงความกว้างเดิมและเพิ่มความอ่านได้สำหรับสแกนเนอร์ที่อยู่ห่างไกล.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *ข้อความแทนภาพ:* `create databar stacked barcode image saved with aspect ratio 30`
 

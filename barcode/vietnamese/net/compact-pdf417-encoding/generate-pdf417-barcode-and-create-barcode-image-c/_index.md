@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Chạy chương trình (`dotnet run`) và mở file `LayoutPdf417.png` tạo ra. Bạn sẽ thấy một mã vạch PDF417 sạch sẽ mã hoá văn bản *Layout demo*.
 
-![Mẫu mã vạch PDF417 đã tạo](image-placeholder.png){: .responsive-img alt="Mã vạch PDF417 đã tạo và lưu dưới dạng PNG"}
-
 *Kết quả mong đợi*: Một file PNG có kích thước khoảng 150 × 300 pixel (kích thước thay đổi tùy theo X‑dimension) chứa mã vạch PDF417 có thể quét được.
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

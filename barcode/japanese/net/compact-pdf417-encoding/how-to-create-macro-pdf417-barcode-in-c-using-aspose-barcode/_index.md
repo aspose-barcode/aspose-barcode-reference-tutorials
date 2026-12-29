@@ -139,8 +139,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![Aspose.BarCode によって C# で生成された Macro PDF417 バーコード](placeholder-image.png "C# で作成された Macro PDF417 バーコード")
-
 *Image alt text (for SEO and accessibility):* **create macro PDF417 barcode** – C# で作成されたマクロ PDF417 バーコードのスクリーンショット。
 
 ## Full, runnable example

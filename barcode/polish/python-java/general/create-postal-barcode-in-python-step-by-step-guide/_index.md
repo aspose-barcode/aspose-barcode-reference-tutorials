@@ -107,8 +107,6 @@ print(f"Barcode saved to {output_path}")
 
 Po uruchomieniu skryptu powinieneś zobaczyć plik podobny do obrazu poniżej:
 
-![Przykład utworzonego kodu kreskowego pocztowego zapisanego jako plik PNG](https://example.com/images/postal-rm4scc.png "Utworzony kod kreskowy pocztowy w formacie PNG")
-
 Obraz zawiera serię czterostanowych pasków reprezentujących ciąg `123456`. Skanowanie pliku PNG czytnikiem kodów kreskowych zwraca pierwotne dane.
 
 ## Obsługa typowych przypadków brzegowych

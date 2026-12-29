@@ -136,8 +136,6 @@ Después de la ejecución, encontrarás **MicroPdf417.png** en la carpeta `Barco
 
 La imagen guardada se asemeja a la ilustración a continuación (el patrón real depende del texto codificado).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Texto alternativo:* generar código de barras micro pdf417 guardado como imagen PNG
 
 ## Ejemplo completo y ejecutable

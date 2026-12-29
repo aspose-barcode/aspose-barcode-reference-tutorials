@@ -134,8 +134,6 @@ Après exécution, vous trouverez **MicroPdf417.png** dans le dossier `Barcodes`
 
 L’image enregistrée ressemble à l’illustration ci‑dessous (le motif réel dépend du texte encodé).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Texte alternatif :* code‑barres micro pdf417 généré enregistré en image PNG
 
 ## Exemple complet, exécutable

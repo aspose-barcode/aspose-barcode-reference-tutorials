@@ -167,8 +167,6 @@ Stellen Sie sicher, dass der Ordner `output` existiert oder erstellen Sie ihn mi
 
 Wenn Sie `extended_codetext.png` öffnen, sollten Sie einen Code 128‑Barcode sehen, der die numerische Zeichenkette `1234567890` gefolgt von den chinesischen Zeichen „特殊字符“ kodiert. Das Scannen des Barcodes mit einem modernen Scanner, der ECI respektiert, liefert die ursprüngliche gemischte Zeichenkette zurück.
 
-![Barcode erzeugt mit dem Beispiel zur Barcode-Generierung](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode erzeugt mit dem Beispiel zur Barcode-Generierung"}
-
 ## Häufige Fragen und Sonderfälle
 
 ### Was tun, wenn ich einen anderen Zeichensatz benötige?

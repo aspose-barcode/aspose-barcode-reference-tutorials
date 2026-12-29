@@ -150,8 +150,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 每张图片的效果类似下方占位图（实际图形取决于您提供的数字数据）。
 
-![如何生成条形码示例](https://example.com/placeholder.png "如何生成条形码示例")
-
 ## 常见问题与边缘情况
 
 | 问题 | 答案 |

@@ -125,8 +125,6 @@ Nu när streckkoden är konfigurerad måste vi **hur man sparar streckkoden** ti
 
 När programmet körs skapas en fil med namnet `Pdf417ReaderInit.png` i programmets arbetskatalog. Öppna den så ser du något liknande:
 
-![PDF417‑streckkod genererad av C#‑kod](https://example.com/placeholder-image.png){: .center-image alt="PDF417‑streckkod bild genererad av C#‑exemplet"}
-
 *Bild‑alt‑text:* **PDF417‑streckkod som visar tre kolumner, läsarinitieringsmönster och den kodade texten “Aspose”.** (Alt‑texten uppfyller SEO‑kravet för bild‑alt.)
 
 ### Förväntat resultat

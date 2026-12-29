@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 `DatabarExpandedStacked_4x3.png` खोलने पर आपको 4 × 3 मैट्रिक्स वाला हाई‑कॉन्ट्रास्ट ब्लैक‑ऑन‑व्हाइट बारकोड दिखेगा। मानक बारकोड रीडर से इमेज स्कैन करने पर मूल टेक्स्ट `"Databar Expanded Stacked long"` वापस मिलना चाहिए।
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python barcode generator output showing Databar Expanded Stacked barcode"}
-
 ## पूर्ण, चलाने योग्य स्क्रिप्ट
 
 सभी हिस्सों को एक साथ जोड़ने से आपको एक स्क्रिप्ट मिलती है जिसे आप कॉपी, पेस्ट और रन कर सकते हैं:

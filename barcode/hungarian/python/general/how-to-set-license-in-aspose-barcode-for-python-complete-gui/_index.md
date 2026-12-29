@@ -81,8 +81,6 @@ Ebben az útmutatóban végigvezetünk a pontos lépéseken, hogy **set aspose l
 
 A végére egy önálló szkripted lesz, amelyet bármely projektbe beilleszthetsz, és pontosan tudni fogod, miért fontos minden egyes sor.
 
-![Hogyan állítsuk be a licencet az Aspose.BarCode Python példában](image-placeholder.png "hogyan állítsuk be a licencet az Aspose.BarCode Python példában")
-
 ## Licenc beállítása – Áttekintés és előfeltételek
 
 Mielőtt a kódba merülnénk, győződjünk meg róla, hogy a környezet készen áll:

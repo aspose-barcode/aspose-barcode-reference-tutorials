@@ -150,8 +150,6 @@ PNG でエクスポートするのが最も一般的な選択です。鮮明な�
 
 各画像は以下のプレースホルダーに似た外観になります（実際のグラフィックは提供した数値データに依存します）。
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 ## よくある質問とエッジケース
 
 | Question | Answer |

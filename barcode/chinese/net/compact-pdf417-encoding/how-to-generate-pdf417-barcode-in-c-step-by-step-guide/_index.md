@@ -129,8 +129,6 @@ PDF417 允许您定义列数和行数，这会影响条码的形状以及错误�
 
 运行程序后会在项目的输出文件夹中生成 `LayoutPdf417.png`。图像效果如下：
 
-![生成 PDF417 条码示例，显示 4 列和 9 行](https://example.com/images/pdf417-sample.png){#barcode-image alt="生成 PDF417 条码示例，显示 4 列和 9 行"}
-
 *提示*：如果需要其他图像格式（JPEG、BMP、TIFF），请将 `BarCodeImageFormat.Png` 替换为相应的枚举值。
 
 ## 如何生成 PDF417 – 替代数据来源

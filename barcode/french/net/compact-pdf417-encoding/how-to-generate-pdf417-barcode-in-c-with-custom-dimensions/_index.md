@@ -132,8 +132,6 @@ Enfin, écrivez le code-barres généré dans un fichier. PNG conserve une quali
 
 Lorsque vous exécutez le programme, `Pdf417Layout.png` apparaît dans le dossier de sortie du projet. L’image ressemble à ceci :
 
-![Image du code-barres PDF417 généré avec des dimensions personnalisées](og_image_placeholder.png)
-
 *Texte alternatif de l’image : Image du code-barres PDF417 généré avec des dimensions personnalisées*  
 
 **Pourquoi c’est important :** En enregistrant au format PNG, vous vous assurez que les dimensions exactes des modules que vous avez définies sont conservées, ce qui est crucial pour les applications de numérisation en aval.

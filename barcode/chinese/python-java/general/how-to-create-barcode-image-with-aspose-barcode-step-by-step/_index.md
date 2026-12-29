@@ -118,8 +118,6 @@ Aspose.Barcode 支持 PNG、JPEG、BMP、GIF 和 TIFF。PNG 为无损格式，�
 
 保存的 PNG 与下图类似（实际图像将在您的机器上生成）：
 
-![使用 Aspose.Barcode 生成的示例条形码图像，展示 Planet 邮政条形码](https://example.com/placeholder.png "使用 Aspose.Barcode 生成的示例条形码图像，展示 Planet 邮政条形码")
-
 *Alt text:* **创建条形码图像** – 一个模块宽度为 4 px、高度为 100 px 的 Planet 邮政条形码。
 
 ## 第六步：可选 – 调整其他视觉属性

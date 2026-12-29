@@ -40,7 +40,6 @@ url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 Σε αυτό το μάθημα θα περάσουμε από το **πώς να δημιουργήσετε γραμμωτό κώδικα από κείμενο**, να προσαρμόσουμε το μέγεθος του κώδικα και να ορίσουμε προσαρμοσμένες διαστάσεις — όλα χρησιμοποιώντας τη δημοφιλή βιβλιοθήκη Aspose.BarCode. Στο τέλος θα έχετε ένα έτοιμο δείγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο .NET.
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## Γρήγορες απαντήσεις

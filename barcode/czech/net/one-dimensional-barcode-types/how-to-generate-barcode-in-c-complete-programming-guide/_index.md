@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. After execution, you’ll see a console message with the full path to `MicroPdf417.png`. Open the file—your barcode should look something like this:
 
-![Snímek vygenerovaného MicroPDF417 čárového kódu PNG](https://example.com/placeholder.png "MicroPDF417 čárový kód uložený jako PNG")  
 *Text alt obrázku: Snímek MicroPDF417 čárového kódu uloženého jako PNG soubor.*
 
 > **Poznámka:** URL adresa placeholderu slouží jen jako ilustrace. Nahraďte ji skutečnou URL adresou obrázku, pokud jej hostujete.

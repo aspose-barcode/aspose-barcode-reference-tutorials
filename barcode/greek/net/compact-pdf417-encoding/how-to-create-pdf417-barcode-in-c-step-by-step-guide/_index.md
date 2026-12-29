@@ -109,8 +109,6 @@ using (var barcodeGenerator = new BarcodeGenerator(EncodeTypes.Pdf417, "Layout d
 
 ### Αναμενόμενο αποτέλεσμα
 
-![Στιγμιότυπο οθόνης ενός PDF417 barcode που δημιουργήθηκε σε C#](placeholder-image.png "PDF417 barcode δημιουργήθηκε με C#")
-
 *Κείμενο εναλλακτικής εικόνας:* **Στιγμιότυπο οθόνης ενός PDF417 barcode που δημιουργήθηκε σε C#** (ταιριάζει με `og_image_alt` για προσβασιμότητα).
 
 ## Πλήρες, εκτελέσιμο παράδειγμα

@@ -110,8 +110,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Kết quả sẽ trông như sau:
 
-![Ví dụ cách thay đổi kích thước mã vạch](https://example.com/images/databar-30px.png){: .align-center alt="Ví dụ cách thay đổi kích thước mã vạch – chiều cao 30 pixel"}
-
 ## Bước 5: Thay đổi chiều cao thanh để tạo mã vạch lớn hơn
 
 Để minh họa **cách thay đổi kích thước mã vạch** một cách động, điều chỉnh thuộc tính `BarHeight` và lưu lại. Điều này **không** yêu cầu tạo một thể hiện `BarcodeGenerator` mới; bạn chỉ cần sửa đổi đối tượng hiện có.
@@ -134,8 +132,8 @@ Bạn giờ đã có hai tệp PNG—một ở 30 px và một ở 60 px—c
 
 | Tên tệp                     | Chiều cao thanh (px) | Kết quả hình ảnh |
 |-----------------------------|----------------------|------------------|
-| `DatabarBarHeight30Pixels.png`| 30 | ![mã vạch 30 px](https://example.com/images/databar-30px.png){: alt="Mã vạch DataBar Omni‑directional 30 pixel"} |
-| `DatabarBarHeight60Pixels.png`| 60 | ![mã vạch 60 px](https://example.com/images/databar-60px.png){: alt="Mã vạch DataBar Omni‑directional 60 pixel"} |
+| `DatabarBarHeight30Pixels.png`| 30 |  |
+| `DatabarBarHeight60Pixels.png`| 60 |  |
 
 Cả hai ảnh đều là mã vạch GS1‑128 DataBar hợp lệ, sẵn sàng để quét.
 

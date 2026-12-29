@@ -153,8 +153,6 @@ class Program
 
 프로그램을 실행하면 다음과 같은 PNG 파일이 생성됩니다:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt text*: **C#로 생성된 샘플 PDF417 바코드로, 사용자 정의 차원으로 PNG 저장** – 이는 이미지 접근성을 위한 **PDF417 바코드 생성** 요구 사항을 충족합니다.
 
 ## 일반적인 변형 및 엣지 케이스

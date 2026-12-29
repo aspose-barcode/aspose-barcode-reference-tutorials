@@ -161,8 +161,6 @@ Executar o programa cria dois arquivos na pasta de execução:
 | `DatabarAspectRatio15.png`    | 15        | Código de barras empilhado mais curto e plano      |
 | `DatabarAspectRatio30.png`    | 30        | Código de barras empilhado mais alto e alongado    |
 
-![Exemplo de código de barras stacked databars](placeholder-image.png){alt="Exemplo de código de barras stacked databars"}
-
 ## Perguntas comuns e casos de borda
 
 | Pergunta                                            | Resposta |

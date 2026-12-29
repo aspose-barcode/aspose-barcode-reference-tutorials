@@ -109,8 +109,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Oluşan dosya şu şekilde görünür:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="Barkodu yeniden boyutlandırma örneği – 30 piksel yükseklik"}
-
 ## Adım 5: Çubuk yüksekliğini değiştirerek daha büyük bir barkod oluşturun
 
 **Barkodu yeniden boyutlandırma**yı dinamik olarak göstermek için `BarHeight` özelliğini ayarlayın ve tekrar kaydedin. Bu, yeni bir `BarcodeGenerator` örneği oluşturmayı **gerektirmez**; sadece mevcut nesneyi değiştirirsiniz.
@@ -133,8 +131,8 @@ Artık iki PNG dosyanız var—biri 30 px, diğeri 60 px—ve aynı verinin 
 
 | Dosya adı                     | Çubuk yüksekliği (px) | Görsel sonuç |
 |-------------------------------|-----------------------|--------------|
-| `DatabarBarHeight30Pixels.png`| 30                    | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 piksel DataBar Omni‑directional barkodu"} |
-| `DatabarBarHeight60Pixels.png`| 60                    | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 piksel DataBar Omni‑directional barkodu"} |
+| `DatabarBarHeight30Pixels.png`| 30                    |  |
+| `DatabarBarHeight60Pixels.png`| 60                    |  |
 
 Her iki görüntü de taramaya hazır geçerli GS1‑128 DataBar barkodlarıdır.
 

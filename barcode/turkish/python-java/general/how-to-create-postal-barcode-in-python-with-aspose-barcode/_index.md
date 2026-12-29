@@ -164,8 +164,6 @@ if __name__ == "__main__":
 * **Neden bir fonksiyon?** – Mantığı bir fonksiyon içinde kapsüllemek, **barkod üretici örneği**ni yeniden kullanılabilir kılar. `create_postal_barcode` fonksiyonunu diğer modüllerden çağırabilir, farklı veri dizeleri geçirebilir veya çıktıyı (ör. `BarCodeImageFormat.Jpeg`) yeniden yazmadan değiştirebilirsiniz.
 * **Beklenen çıktı** – Aşağıdaki ekran görüntüsüne benzer bir PNG dosyası (gerçek görüntü burada gösterilmemiştir, dosyayı açtığınızda temiz bir Planet barkodu göreceksiniz).
 
-![Aspose.BarCode kullanarak Python betiğiyle posta barkodu oluşturma](placeholder-image.png "posta barkodu örneği oluşturma")
-
 ## Yaygın sorular ve kenar‑durum yönetimi
 
 | Soru | Cevap |

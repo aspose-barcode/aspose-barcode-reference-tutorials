@@ -127,8 +127,6 @@ Barkod artık yapılandırıldı, şimdi **barkodu nasıl kaydedeceğinizi** bir
 
 Program çalıştırıldığında çalıştırılabilir dosyanın çalışma dizininde `Pdf417ReaderInit.png` adlı bir dosya oluşturulur. Açın, aşağıdaki gibi bir şey göreceksiniz:
 
-![C# kodu ile oluşturulan PDF417 barkod](https://example.com/placeholder-image.png){: .center-image alt="C# örneği tarafından oluşturulan PDF417 barkod resmi"}
-
 *Görsel alt metni:* **Üç sütun, okuyucu başlatma deseni ve “Aspose” kodlu metni gösteren PDF417 barkod.** (Alt metin, görsel SEO gereksinimini karşılar.)
 
 ### Beklenen Çıktı

@@ -143,8 +143,6 @@ print(f"Barcode image saved to: {output_path}")
 
 Uruchomienie skryptu tworzy plik `generated_barcodes/DatabarOmni30.png`. Obraz wygląda następująco (tylko ilustracja):
 
-![Zrzut ekranu wygenerowanego obrazu kodu kreskowego Python przy użyciu Aspose.BarCode](https://example.com/og-image.png "Obraz kodu kreskowego wygenerowany przez Aspose.BarCode")
-
 ## Jak generować kod kreskowy python – alternatywne symbologie
 
 Choć przykład używa **Databar Omni‑directional**, Aspose.BarCode obsługuje dziesiątki innych standardów, takich jak QR Code, Code128 i EAN13. Zmiana symbologii jest tak prosta, jak podmiana wartości w wyliczeniu `EncodeTypes`:

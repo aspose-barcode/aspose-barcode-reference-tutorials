@@ -170,8 +170,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Pdf417, ext
 
 請確認 `YOUR_DIRECTORY` 已存在且可寫入。執行程式後，你應該會看到類似下圖的檔案。
 
-![使用 C# PDF417 條碼產生器產生的 PDF417 條碼](https://example.com/images/pdf417-extended.png "使用 C# PDF417 條碼產生器產生的 PDF417 條碼")
-
 ---
 
 ## 使用 **C# PDF417 條碼產生器** – 深入探討

@@ -173,8 +173,6 @@ class Program
 
 **Verwachte output** – Na het uitvoeren van het programma vind je `CompactPdf417.png` in de uitvoermap. De afbeelding bevat een drie‑koloms PDF417‑barcode die compact genoeg is om op een standaard 2 × 2 cm‑label te passen en toch volledig scanbaar blijft.
 
-![Voorbeeld van barcode PNG maken](placeholder.png){alt="Barcode PNG maken met C#"}
-
 ## Hoe kolommen in te stellen voor verschillende gegevensgroottes (secundaire zoekterm)
 
 Het aantal kolommen beïnvloedt zowel de breedte als de leesbaarheid van de barcode:

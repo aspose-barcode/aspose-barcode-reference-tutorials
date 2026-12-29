@@ -146,7 +146,6 @@ namespace BarcodeDemo
 
 2. 実行後、`MicroPdf417.png` のフルパスがコンソールに表示されます。ファイルを開くと、バーコードは次のように表示されます：
 
-![生成された MicroPDF417 バーコード PNG のスクリーンショット](https://example.com/placeholder.png "PNG として保存された MicroPDF417 バーコード")  
 *画像の代替テキスト: PNG ファイルとして保存された MicroPDF417 バーコードのスクリーンショット*
 
 > **Note:** プレースホルダー URL は例示用です。実際にホストする画像の URL に置き換えてください。

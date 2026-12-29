@@ -126,8 +126,6 @@ Quando esegui lo script, vedrai un messaggio di conferma e un file chiamato `Pos
 
 Il PNG risultante appare così (segnaposto illustrativo):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Screenshot di un codice a barre Planet postale generato e salvato come PNG"}
-
 *L’immagine mostra un codice a barre scuro su sfondo chiaro con barre verticali nitide, conforme alla specifica Planet.*
 
 ## Gestire variazioni comuni

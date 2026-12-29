@@ -112,8 +112,6 @@ Salvare il codice a barre come file PNG è un'operazione a singola riga una volt
 
 Eseguendo il programma viene creato un file chiamato **CustomLayout.png** nella directory di lavoro dell'applicazione. Aprendo il file si vede un codice a barre PDF417 rettangolare con quattro colonne e nove righe, che codifica la stringa "Sample".
 
-![Genera codice a barre PDF417 come PNG](https://example.com/images/pdf417-custom.png "Genera codice a barre PDF417 come PNG")
-
 *Testo alternativo dell'immagine*: **Genera codice a barre PDF417 come PNG** – un'immagine di codice a barre prodotta dal codice del tutorial.
 
 ## Passo 5: Verifica il codice a barre e risolvi i problemi comuni

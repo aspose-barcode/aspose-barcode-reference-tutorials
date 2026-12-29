@@ -124,8 +124,6 @@ Wenn Sie das Programm ausführen, erscheint die Datei `PostalRM4SCCCustomSize.pn
 
 ### Erwartete Ausgabe
 
-![Generiertes postal barcode PNG‑Bild](https://example.com/assets/postal-rm4scc.png "Generiertes postal barcode PNG‑Bild")
-
 *Bildbeschreibung*: Ein Schwarz‑auf‑Weiß‑RM4SCC‑Barcode mit einer Breite von etwa 120 px und einer Höhe von 30 px, gespeichert als PNG‑Datei.
 
 ## Verständnis der Barcode‑Generator‑C#‑API

@@ -127,8 +127,6 @@ print(f"Barcode saved to {output_path}")
 
 การเปิดไฟล์ `DatabarExpandedStacked_4x3.png` จะเห็นบาร์โค้ดสีดำบนพื้นขาวที่คอนทราสต์สูงพร้อมเมทริกซ์ 4 × 3 การสแกนภาพด้วยเครื่องอ่านบาร์โค้ดมาตรฐานควรคืนข้อความต้นฉบับ `"Databar Expanded Stacked long"`.
 
-![ผลลัพธ์ของตัวสร้างบาร์โค้ด Python แสดงบาร์โค้ด Databar Expanded Stacked](https://example.com/images/databar-expanded-stacked.png){.align-center alt="ผลลัพธ์ของตัวสร้างบาร์โค้ด Python แสดงบาร์โค้ด Databar Expanded Stacked"}
-
 ## สคริปต์เต็มที่สามารถรันได้
 
 การรวมส่วนต่าง ๆ เข้าด้วยกันจะให้สคริปต์เดียวที่คุณสามารถคัดลอก, วาง, และรันได้:

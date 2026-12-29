@@ -150,7 +150,6 @@ namespace BarcodeDemo
 
 2. بعد التنفيذ، ستظهر رسالة في الطرفية تحتوي على المسار الكامل للملف `MicroPdf417.png`. افتح الملف—يجب أن يبدو الباركود كالتالي:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *نص بديل للصورة: لقطة شاشة لباركود MicroPDF417 محفوظ كملف PNG.*
 
 > **ملاحظة:** عنوان URL الوهمي هو للتوضيح فقط. استبدله بعنوان صورة حقيقي إذا قمت باستضافتها.

@@ -134,8 +134,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 الصورة المحفوظة تشبه الشكل الموضح أدناه (النمط الفعلي يعتمد على النص المُرمّز).
 
-![الباركود micro pdf417 المُولد محفوظ كملف PNG](https://example.com/placeholder-micro-pdf417.png "لقطة شاشة لباركود micro pdf417 المُولد محفوظ كملف PNG")
-
 *Alt text:* باركود micro pdf417 مُولد محفوظ كصورة PNG
 
 ## مثال كامل قابل للتنفيذ

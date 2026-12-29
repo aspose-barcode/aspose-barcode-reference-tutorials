@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Otwarcie `DatabarExpandedStacked_4x3.png` pokaże wysokokontrastowy czarno‑biały kod kreskowy z macierzą 4 × 3. Zeskanowanie obrazu standardowym czytnikiem kodów kreskowych powinno zwrócić oryginalny tekst `"Databar Expanded Stacked long"`.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python barcode generator output showing Databar Expanded Stacked barcode"}
-
 ## Pełny, uruchamialny skrypt
 
 Połączenie wszystkich elementów daje Ci pojedynczy skrypt, który możesz skopiować, wkleić i uruchomić:

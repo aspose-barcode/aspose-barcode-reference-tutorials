@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 Running this program produces a PNG file that looks like this (illustrative):
 
-![DataBar Omni‑Directional barcode generated in C#](https://example.com/og-image.png "DataBar Omni‑Directional barcode generated in C#")
-
 *Image alt text*: **DataBar Omni‑Directional barcode generated in C#** (matches `og_image_alt`).
 
 ## Conclusion

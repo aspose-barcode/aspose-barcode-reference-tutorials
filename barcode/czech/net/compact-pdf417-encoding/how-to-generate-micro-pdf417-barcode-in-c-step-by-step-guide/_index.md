@@ -134,8 +134,6 @@ Po spuštění najdete **MicroPdf417.png** ve složce `Barcodes` na ploše. Otev
 
 Uložený obrázek vypadá podobně jako ilustrace níže (skutečný vzor závisí na zakódovaném textu).
 
-![Vygenerovaný mikro pdf417 čárový kód uložený jako PNG](https://example.com/placeholder-micro-pdf417.png "Snímek obrazovky vygenerovaného mikro pdf417 čárového kódu uloženého jako PNG soubor")
-
 *Alt text:* vygenerovat mikro pdf417 čárový kód uložený jako PNG obrázek
 
 ## Kompletní, spustitelný příklad

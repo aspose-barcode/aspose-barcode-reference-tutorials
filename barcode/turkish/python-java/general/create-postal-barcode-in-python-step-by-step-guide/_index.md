@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 Betik çalıştırıldıktan sonra aşağıdaki görüntüye benzer bir dosya görmelisiniz:
 
-![Oluşturulan posta barkodunun PNG dosyası olarak kaydedilmiş örneği](https://example.com/images/postal-rm4scc.png "PNG formatında oluşturulan posta barkodu")
-
 Görüntü, `123456` dizesini temsil eden dört‑durumlu çubuklardan oluşur. PNG’yi bir barkod okuyucu ile taradığınızda orijinal veri geri döner.
 
 ## Yaygın kenar durumlarını ele alma

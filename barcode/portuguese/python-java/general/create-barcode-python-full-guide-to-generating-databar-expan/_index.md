@@ -232,8 +232,6 @@ Abra qualquer um dos arquivos com seu visualizador de imagens favorito. Você no
 
 Abaixo está uma imagem de placeholder que ilustra como o código de barras gerado se parece:
 
-![create barcode python example](placeholder.png){alt="Screenshot of create barcode python output showing a Databar Expanded Stacked barcode image"}
-
 Se quiser verificar a legibilidade, use um aplicativo gratuito de scanner de códigos de barras no smartphone e aponte para o PNG. Ele deve decodificar a string numérica incorporada (a biblioteca usa um placeholder padrão; você pode substituí‑lo definindo `generator.Text = "123456789012"` antes de salvar).
 
 ---

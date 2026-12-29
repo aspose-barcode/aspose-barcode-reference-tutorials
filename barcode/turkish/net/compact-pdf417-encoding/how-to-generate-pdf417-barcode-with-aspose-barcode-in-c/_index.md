@@ -186,7 +186,6 @@ class Program
 
 Programı çalıştırdığınızda proje kök klasöründe `CompactPdf417.png` oluşur. Dosyayı herhangi bir görüntü görüntüleyiciyle açın; *Åspóse.Barcóde©* dizesini kodlayan sıkı bir PDF417 barkodu göreceksiniz.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
 *Image alt text: Aspose.BarCode kullanılarak oluşturulan PDF417 barkodunun ekran görüntüsü* – bu alt metin erişilebilirlik ve SEO için anahtar kelimeyi içerir.
 
 ## Sonucu doğrulama

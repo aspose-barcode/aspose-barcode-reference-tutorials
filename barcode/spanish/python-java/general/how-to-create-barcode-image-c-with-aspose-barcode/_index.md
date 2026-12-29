@@ -177,8 +177,6 @@ Ejecutar el programa crea dos archivos PNG:
 
 Ambas imágenes contienen un código de barras DataBar Stacked Omnidirectional nítido que codifica el valor GTIN‑14 `12345678901231`. Puedes abrir los PNG en cualquier visor de imágenes para verificar la calidad visual.
 
-![Imagen de código de barras de ejemplo creada con C# usando Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="Imagen de código de barras de ejemplo creada con C# usando Aspose.BarCode"}
-
 *El texto alternativo anterior incluye la palabra clave principal, ayudando tanto a los motores de búsqueda como a los lectores de pantalla.*
 
 ## Consideraciones adicionales y consejos de buenas prácticas

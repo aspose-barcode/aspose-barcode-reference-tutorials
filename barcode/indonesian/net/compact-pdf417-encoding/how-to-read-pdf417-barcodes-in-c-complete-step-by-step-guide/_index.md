@@ -82,8 +82,6 @@ Membaca barcode PDF417 adalah kebutuhan umum saat memproses label pengiriman, bo
 
 > **Pro tip:** Tempatkan gambar di folder yang relatif terhadap root proyek Anda dan atur properti **Copy to Output Directory** menjadi *Copy if newer* sehingga jalur berfungsi saat debugging.
 
-![Cara membaca barcode PDF417 menggunakan C#](https://example.com/placeholder-image.png)
-
 ## Cara membaca barcode PDF417 di C# – kode lengkap
 
 Di bawah ini adalah program mandiri yang dapat Anda tempelkan ke aplikasi konsol. Program ini membuat pembaca barcode, mengiterasi setiap hasil dekode, dan mencetak baik bidang standar maupun bidang ekstensi Macro PDF417.

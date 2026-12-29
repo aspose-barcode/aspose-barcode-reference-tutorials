@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Když spustíte program, konzole vypíše absolutní cestu k PNG souboru a soubor bude obsahovat čistý PDF417 čárový kód, který vypadá podobně jako obrázek níže.
 
-![create PDF417 barcode example](image-placeholder.png "PDF417 barcode saved as PNG")
-
 PNG můžete naskenovat libovolným PDF417‑kompatibilním skenerem (mobilní aplikace, hardwarové čtečky), abyste ověřili, že zakódovaný text je `"Sample"`.
 
 ## Řešení okrajových případů a běžných úskalí

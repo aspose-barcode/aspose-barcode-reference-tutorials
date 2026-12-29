@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 Chạy script sẽ tạo ra `generated_barcodes/DatabarOmni30.png`. Hình ảnh trông như sau (chỉ mang tính minh họa):
 
-![Ảnh chụp màn hình của hình ảnh mã vạch được tạo bằng Python sử dụng Aspose.BarCode](https://example.com/og-image.png "Hình ảnh mã vạch được tạo bởi Aspose.BarCode")
-
 ## Cách tạo mã vạch Python – các biểu tượng thay thế
 
 Mặc dù ví dụ sử dụng **Databar Omni‑directional**, Aspose.BarCode hỗ trợ hàng chục tiêu chuẩn khác, như QR Code, Code128 và EAN13. Thay đổi biểu tượng chỉ cần thay đổi enum `EncodeTypes`:

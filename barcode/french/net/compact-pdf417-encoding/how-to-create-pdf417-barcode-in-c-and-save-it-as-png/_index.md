@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 Lorsque vous exécutez le programme, la console affiche le chemin absolu du fichier PNG, et le fichier contient un code-barres PDF417 net qui ressemble à l'image ci‑dessous.
 
-![exemple de création de code-barres PDF417](image-placeholder.png "Code-barres PDF417 enregistré en PNG")
-
 Vous pouvez scanner le PNG avec n'importe quel lecteur compatible PDF417 (applications mobiles, lecteurs matériels) pour vérifier que le texte encodé est `"Sample"`.
 
 ## Gestion des cas limites et des pièges courants

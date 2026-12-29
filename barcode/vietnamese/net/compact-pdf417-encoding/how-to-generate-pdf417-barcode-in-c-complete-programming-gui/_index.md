@@ -143,8 +143,6 @@ Khi mã chạy, bạn sẽ thấy `Pdf417Basic.png` trên desktop. Mở tệp s�
 
 **Kết quả mong đợi** – một hình PNG tương tự như sau (để minh họa):
 
-![Mã vạch PDF417 đã tạo và lưu dưới dạng PNG – ví dụ tạo mã vạch pdf417](https://example.com/assets/pdf417-sample.png "tạo mã vạch pdf417")
-
 *Văn bản thay thế (alt text) ở trên đáp ứng yêu cầu alt‑image cho từ khóa chính.*
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

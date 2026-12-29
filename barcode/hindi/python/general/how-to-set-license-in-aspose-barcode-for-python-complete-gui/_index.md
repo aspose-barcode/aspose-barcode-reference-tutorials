@@ -83,8 +83,6 @@ url: /hi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete
 
 ---
 
-![Aspose.BarCode Python उदाहरण में लाइसेंस कैसे सेट करें](image-placeholder.png "Aspose.BarCode Python उदाहरण में लाइसेंस कैसे सेट करें")
-
 ## लाइसेंस कैसे सेट करें – अवलोकन और पूर्वापेक्षाएँ
 
 कोड में डुबकी लगाने से पहले, चलिए सुनिश्चित करते हैं कि पर्यावरण तैयार है:

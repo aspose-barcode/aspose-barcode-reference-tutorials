@@ -174,8 +174,6 @@ Zum Schluss schreiben wir das Bild auf die Festplatte. Die Bibliothek unterstüt
 
 Stellen Sie sicher, dass `YOUR_DIRECTORY` existiert und beschreibbar ist. Nach dem Ausführen des Programms sollten Sie eine Datei sehen, die dem Screenshot unten ähnelt.
 
-![Generierter PDF417 Barcode erstellt mit dem C# PDF417 Barcode-Generator](https://example.com/images/pdf417-extended.png "Generierter PDF417 Barcode erstellt mit dem C# PDF417 Barcode-Generator")
-
 ---
 
 ## Verwendung des **C# PDF417 Barcode‑Generators** – tiefergehender Einblick

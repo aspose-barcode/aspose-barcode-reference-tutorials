@@ -117,8 +117,6 @@ Programı çalıştırdığınızda belirtilen konumda `PostalPlanetBarHeight100
 
 Kaydedilen PNG aşağıdaki illüstrasyona benzer (gerçek görüntü makinenizde oluşturulacaktır):
 
-![Aspose.Barcode ile oluşturulmuş örnek barkod resmi, Planet posta barkodunu gösteriyor](https://example.com/placeholder.png "Aspose.Barcode ile oluşturulmuş örnek barkod resmi, Planet posta barkodunu gösteriyor")
-
 *Alt metin:* **create barcode image** – 4 px modül genişliği ve 100 px yükseklikte bir Planet posta barkodu.
 
 ## Adım 6: İsteğe Bağlı – Ek görsel özellikleri ayarlama

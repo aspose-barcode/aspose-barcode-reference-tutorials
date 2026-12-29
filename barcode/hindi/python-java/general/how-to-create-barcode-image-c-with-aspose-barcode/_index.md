@@ -176,8 +176,6 @@ namespace BarcodeDemo
 
 दोनों इमेज में एक तेज़ DataBar Stacked Omnidirectional बारकोड होता है जो GTIN‑14 वैल्यू `12345678901231` को एन्कोड करता है। आप PNG को किसी भी इमेज व्यूअर में खोलकर दृश्य गुणवत्ता की जाँच कर सकते हैं।
 
-![Sample barcode image created with C# using Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="C# और Aspose.BarCode से बनाई गई नमूना बारकोड इमेज"}
-
 *ऊपर का alt टेक्स्ट मुख्य कीवर्ड शामिल करता है, जिससे सर्च इंजन और स्क्रीन रीडर दोनों को मदद मिलती है।*
 
 ## अतिरिक्त विचार और बेस्ट‑प्रैक्टिस टिप्स

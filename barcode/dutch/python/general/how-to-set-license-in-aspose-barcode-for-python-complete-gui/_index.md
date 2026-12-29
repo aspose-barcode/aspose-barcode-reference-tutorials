@@ -83,8 +83,6 @@ Aan het einde heb je een zelf‑contain script dat je in elk project kunt plaats
 
 ---
 
-![Hoe licentie in te stellen in Aspose.BarCode Python voorbeeld](image-placeholder.png "hoe licentie in te stellen in Aspose.BarCode Python voorbeeld")
-
 ## Hoe licentie in te stellen – Overzicht en vereisten
 
 Voordat we in de code duiken, laten we ervoor zorgen dat de omgeving klaar is:

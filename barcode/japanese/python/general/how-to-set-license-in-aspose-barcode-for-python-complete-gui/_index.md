@@ -77,8 +77,6 @@ Python .NETでコーディングしているときに Aspose.BarCode の **ラ
 
 最後まで読むと、任意のプロジェクトに組み込める自己完結型スクリプトが手に入り、各行がなぜ重要なのか正確に理解できるようになります。
 
-![Aspose.BarCode Python のライセンス設定方法例](image-placeholder.png "Aspose.BarCode Python のライセンス設定方法例")
-
 ## ライセンス設定方法 – 概要と前提条件
 
 コードに入る前に、環境が整っていることを確認しましょう：

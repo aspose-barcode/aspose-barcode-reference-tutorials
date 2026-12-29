@@ -164,8 +164,6 @@ print(f"Barcode saved as {output_path}")
 
 `extended_codetext.png` 파일을 열면 숫자 문자열 `1234567890` 뒤에 중국어 문자 “特殊字符”가 인코딩된 Code 128 바코드가 표시됩니다. ECI를 인식하는 최신 스캐너로 바코드를 스캔하면 원래의 혼합 문자열이 반환됩니다.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="바코드 생성 예제와 함께 생성된 바코드"}
-
 ## Common questions and edge cases
 
 ### What if I need a different character set?

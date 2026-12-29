@@ -186,8 +186,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 Khi bạn chạy chương trình, bạn sẽ tìm thấy một file PNG trông tương tự như hình minh họa dưới đây.
 
-![MacroPdf417 barcode generated with Aspose in C#](placeholder-image.png){.img-fluid alt="cách tạo mã vạch với Aspose trong C#"}
-
 > **Kết quả mong đợi:** Một ảnh PNG kích thước 300 × 150 pixel hiển thị mã vạch MacroPdf417 mã hoá văn bản “Sample” cùng với siêu dữ liệu macro bạn đã cung cấp.
 
 ## Full, runnable example

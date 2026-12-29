@@ -143,8 +143,6 @@ Barkodun istenen veriyi kodladığını doğrulamak için herhangi bir ücretsiz
 
 **Beklenen çıktı** – aşağıdaki gibi bir PNG görüntüsü (örnek):
 
-![PNG olarak kaydedilmiş oluşturulmuş PDF417 barkodu – pdf417 barkod örneği oluşturma](https://example.com/assets/pdf417-sample.png "pdf417 barkod oluştur")
-
 *Yukarıdaki alt metin, birincil anahtar kelime için görüntü‑alt gereksinimini karşılamaktadır.*
 
 ## Yaygın varyasyonlar ve uç durumlar

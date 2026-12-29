@@ -108,8 +108,6 @@ Programı çalıştırdığınızda, çıktı dizininde **LayoutPdf417.png** adl
 
 ### Beklenen çıktı
 
-![C# içinde oluşturulan PDF417 barkodunun ekran görüntüsü](placeholder-image.png "C# ile oluşturulan PDF417 barkodu")
-
 *Image alt text:* **C# içinde oluşturulan PDF417 barkodunun ekran görüntüsü** (matches `og_image_alt` for accessibility).
 
 ## Tam, çalıştırılabilir örnek

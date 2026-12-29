@@ -195,8 +195,6 @@ dotnet run
 
 아래는 채워진 버전이 어떻게 보이는지 시각적으로 나타낸 예시입니다(이미지는 설명용이며 실제 출력은 DPI 설정에 따라 약간 다를 수 있습니다).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: 채워진 바가 있는 Planet 바코드 PNG 예시를 보여주는 이미지.*
 
 ## 4단계: 바코드 조정 – 일반적인 변형

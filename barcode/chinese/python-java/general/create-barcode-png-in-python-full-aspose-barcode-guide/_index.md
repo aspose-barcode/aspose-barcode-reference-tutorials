@@ -125,8 +125,6 @@ jython create_planet_barcode.py
 
 你应该会看到确认信息，并在 `output` 文件夹中生成 `Planet_100px.png` 文件。使用任意图像查看器打开——即可看到一张清晰的 Planet 条形码，已准备好扫描。
 
-![创建条形码 PNG 示例](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "创建条形码 PNG 示例")
-
 *图片替代文字：“生成的 Planet 条形码保存为 PNG 文件的截图”* – 这满足了图片 alt 要求。
 
 ## 从数据生成条形码 – 深入解析

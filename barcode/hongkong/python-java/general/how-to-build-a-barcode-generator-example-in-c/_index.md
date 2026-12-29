@@ -243,8 +243,6 @@ namespace BarcodeDemo
 
 執行此程式會產生如下圖示的 PNG 檔（示意圖）：
 
-![在 C# 中產生的 DataBar Omni‑Directional 條碼](https://example.com/og-image.png "在 C# 中產生的 DataBar Omni‑Directional 條碼")
-
 *圖片替代文字*：**在 C# 中產生的 DataBar Omni‑Directional 條碼**（符合 `og_image_alt`）。
 
 ## 結論

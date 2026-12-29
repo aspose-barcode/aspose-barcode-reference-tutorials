@@ -82,8 +82,6 @@ By the end you’ll have a self‑contained script that you can drop into any pr
 
 ---
 
-![How to set license in Aspose.BarCode Python example](image-placeholder.png "how to set license in Aspose.BarCode Python example")
-
 ## How to Set License – Overview and Prerequisites
 
 Before we dive into code, let’s make sure the environment is ready:

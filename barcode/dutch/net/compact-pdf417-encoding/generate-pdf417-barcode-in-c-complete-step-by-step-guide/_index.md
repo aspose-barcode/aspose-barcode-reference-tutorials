@@ -40,7 +40,6 @@ Heb je ooit **PDF417 barcode** moeten genereren maar wist je niet welke instelli
 
 In deze tutorial lopen we stap voor stap door hoe je **barcode van tekst** genereert, de barcode‑grootte aanpast en aangepaste barcode‑afmetingen instelt — alles met de populaire Aspose.BarCode‑bibliotheek. Aan het einde heb je een kant‑klaar voorbeeld dat je in elk .NET‑project kunt gebruiken.
 
-![Voorbeeld van PDF417 barcode genereren](https://example.com/og-image.png "Voorbeeld van PDF417 barcode genereren")
 [Voorbeeld van PDF417 barcode genereren](https://example.com/og-image.png "Voorbeeld van PDF417 barcode genereren")
 
 ## Snelle antwoorden

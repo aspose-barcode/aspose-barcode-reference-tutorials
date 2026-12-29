@@ -214,8 +214,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 A continuación hay una imagen de marcador de posición que ilustra cómo se ve la salida final de **crear código de barras GS1**.
 
-![Código de barras GS1 Micro PDF417 generado por código C# – crear imagen de código de barras](https://example.com/gs1-micro-pdf417-sample.png)
-
 *Texto alternativo:* **Código de barras GS1 Micro PDF417 generado por código C# – crear imagen de código de barras**
 
 ---

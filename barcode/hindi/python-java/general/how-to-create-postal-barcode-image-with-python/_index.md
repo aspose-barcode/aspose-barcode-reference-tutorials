@@ -123,8 +123,6 @@ print(f"Barcode saved to {output_path}")
 
 परिणामी PNG इस प्रकार दिखता है (चित्रात्मक प्लेसहोल्डर):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="PNG के रूप में सहेजा गया Planet पोस्टल बारकोड का स्क्रीनशॉट"}
-
 *छवि में एक डार्क‑ऑन‑लाइट बारकोड दिखाया गया है जिसमें स्पष्ट वर्टिकल बार हैं, जो Planet स्पेसिफिकेशन से मेल खाता है।*
 
 ## सामान्य विविधताओं को संभालना

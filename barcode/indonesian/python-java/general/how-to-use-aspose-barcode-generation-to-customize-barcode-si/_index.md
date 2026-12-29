@@ -144,8 +144,6 @@ namespace BarcodeDemo
 
 **Output yang diharapkan:** Setelah menjalankan program, Anda akan menemukan `DatabarBarHeight30Pixels.png` di folder proyek. Gambar tersebut menampilkan barcode GS1 DataBar Omni‑Directional yang jelas dengan lebar proporsional terhadap panjang data dan tinggi 30 px. Anda dapat membuka file tersebut dengan penampil gambar apa pun untuk mengonfirmasi dimensi.
 
-![contoh generasi barcode Aspose yang menunjukkan ukuran barcode yang disesuaikan](https://example.com/placeholder.png "contoh generasi barcode Aspose yang menunjukkan ukuran barcode yang disesuaikan")
-
 *Teks alt gambar:* *contoh generasi barcode Aspose yang menunjukkan ukuran barcode yang disesuaikan* – ini menggambarkan hasil visual tutorial.
 
 ## Tips praktis dan jebakan umum

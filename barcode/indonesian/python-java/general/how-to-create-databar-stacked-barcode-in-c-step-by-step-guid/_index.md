@@ -123,8 +123,6 @@ Metode `Save` menulis file PNG ke folder yang telah ditentukan sebelumnya. Nama 
 
 File `DatabarAspectRatio15.png` yang dihasilkan terlihat mirip dengan ilustrasi di bawah.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Teks alternatif:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Langkah 6: Ubah aspect ratio dan simpan gambar kedua
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Output yang diharapkan untuk aspect ratio 30
 
 Gambar `DatabarAspectRatio30.png` lebih tinggi, mempertahankan lebar yang sama sambil meningkatkan keterbacaan untuk pemindai yang berada jauh.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Teks alternatif:* `create databar stacked barcode image saved with aspect ratio 30`
 

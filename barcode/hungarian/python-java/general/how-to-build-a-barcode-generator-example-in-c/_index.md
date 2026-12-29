@@ -247,8 +247,6 @@ namespace BarcodeDemo
 
 A program futtatása egy PNG fájlt hoz létre, amely így néz ki (illusztráció):
 
-![DataBar Omni‑Directional barcode generated in C#](https://example.com/og-image.png "DataBar Omni‑Directional barcode generated in C#")
-
 *Image alt text*: **DataBar Omni‑Directional barcode generated in C#** (matches `og_image_alt`).
 
 ## Conclusion

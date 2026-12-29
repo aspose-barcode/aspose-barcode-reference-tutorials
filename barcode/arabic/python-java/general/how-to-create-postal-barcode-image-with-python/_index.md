@@ -122,8 +122,6 @@ print(f"Barcode saved to {output_path}")
 
 الصورة PNG الناتجة تبدو هكذا (صورة توضيحية):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="لقطة شاشة لباركود Planet البريدي المُولد المحفوظ كـ PNG"}
-
 *الصورة تُظهر باركودًا داكنًا على خلفية فاتحة مع أشرطة رأسية واضحة، مطابقة لمواصفات Planet.*
 
 ## التعامل مع التغييرات الشائعة

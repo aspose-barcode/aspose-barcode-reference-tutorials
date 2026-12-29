@@ -121,8 +121,6 @@ Metoda `Save` zapíše PNG soubor do dříve definované složky. Název souboru
 
 Vygenerovaný soubor `DatabarAspectRatio15.png` vypadá podobně jako ilustrace níže.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Alt text:* `vytvořit databar stacked barcode obrázek uložený s poměrem stran 15`
 
 ## Krok 6: Změna poměru stran a uložení druhého obrázku
@@ -138,8 +136,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Očekávaný výstup pro poměr stran 30
 
 Obrázek `DatabarAspectRatio30.png` je vyšší, zachovává stejnou šířku a zvyšuje čitelnost pro vzdálené skenery.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Alt text:* `vytvořit databar stacked barcode obrázek uložený s poměrem stran 30`
 

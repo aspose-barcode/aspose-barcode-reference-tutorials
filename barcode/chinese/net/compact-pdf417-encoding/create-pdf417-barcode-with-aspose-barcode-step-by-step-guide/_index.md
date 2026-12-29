@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 运行程序后会生成一个类似下图的 PNG 文件。
 
-![创建 PDF417 条形码示例](https://example.com/images/pdf417-sample.png "创建 PDF417 条形码示例")
-
 *该图显示了一个清晰的 PDF417 条形码，具有三列且模块宽度为 2 px。*
 
 ## 如何使用自定义数据长度生成 PDF417 条形码

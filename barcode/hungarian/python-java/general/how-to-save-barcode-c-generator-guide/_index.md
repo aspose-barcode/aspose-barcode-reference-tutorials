@@ -219,8 +219,6 @@ Ezek a témák mind a ma bemutatott **barcode generator c#** alapokra épülnek.
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Kép alt: C# vonalkód generátor kimenete, amely különböző képarányú DataBar képeket mutat.*
 
 ---

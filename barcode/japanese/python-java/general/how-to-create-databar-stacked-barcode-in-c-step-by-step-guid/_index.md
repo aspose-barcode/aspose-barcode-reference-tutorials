@@ -121,8 +121,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 生成された `DatabarAspectRatio15.png` は、以下の図と同様の外観です。
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *代替テキスト:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## 手順 6: アスペクト比を変更して2枚目の画像を保存
@@ -138,8 +136,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### アスペクト比 30 の期待出力
 
 `DatabarAspectRatio30.png` の画像は高さが増えており、幅は同じままで遠距離スキャナーでも読み取りやすくなっています。
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *代替テキスト:* `create databar stacked barcode image saved with aspect ratio 30`
 

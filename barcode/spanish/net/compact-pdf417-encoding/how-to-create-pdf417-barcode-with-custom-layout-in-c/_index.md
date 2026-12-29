@@ -100,8 +100,6 @@ class Pdf417Demo
 
 Ejecuta el programa (`dotnet run`). Encontrarás `Pdf417Default.png` en la carpeta del proyecto. Al abrir la imagen verás un código de barras PDF417 estándar listo para escanear.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Create PDF417 barcode example showing default layout"}
-
 ## Paso 3: Cómo generar PDF417 con dimensiones personalizadas
 
 A veces una etiqueta de tamaño fijo o un componente de UI requiere una huella de código de barras específica. Ahí es donde **how to generate pdf417** con columnas y filas personalizadas se vuelve esencial.

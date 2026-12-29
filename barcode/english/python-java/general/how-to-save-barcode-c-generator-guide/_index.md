@@ -218,8 +218,6 @@ Each of these topics builds on the same **barcode generator c#** fundamentals we
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Image alt: C# barcode generator output showing DataBar images with different aspect ratios.*
 
 ---

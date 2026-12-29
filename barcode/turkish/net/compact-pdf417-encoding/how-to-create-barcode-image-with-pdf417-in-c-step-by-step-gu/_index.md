@@ -145,8 +145,6 @@ namespace Pdf417Demo
 
 Programı çalıştırdığınızda (`dotnet run`), proje klasöründe `CustomPdf417.png` dosyasını oluşturur. PNG şu şekilde görünür:
 
-![Generated PDF417 barcode image](https://example.com/images/pdf417-sample.png "Screenshot of generated barcode image created with PDF417 using C#")
-
 *Alt metin:* **barkod resmi oluştur** – C#’ta oluşturulan PDF417 barkodu PNG olarak kaydedildi.
 
 ---

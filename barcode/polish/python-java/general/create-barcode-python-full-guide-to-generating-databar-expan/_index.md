@@ -232,8 +232,6 @@ Otwórz dowolny z plików w ulubionym przeglądarce obrazów. Zauważysz czysty,
 
 Poniżej znajduje się przykładowy obraz ilustrujący, jak wygląda wygenerowany kod kreskowy:
 
-![create barcode python example](placeholder.png){alt="Zrzut ekranu wyniku create barcode python pokazujący kod kreskowy Databar Expanded Stacked"}
-
 Jeśli chcesz zweryfikować czytelność, użyj darmowej aplikacji skanującej kody kreskowe na smartfonie i skieruj ją na PNG. Powinna zdekodować wbudowany ciąg liczbowy (biblioteka używa domyślnego placeholdera; możesz go zamienić, ustawiając `generator.Text = "123456789012"` przed zapisem).
 
 ---

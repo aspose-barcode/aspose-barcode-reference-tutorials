@@ -39,7 +39,6 @@ Har du någonsin behövt **generera PDF417‑streckkod** men varit osäker på v
 
 I den här handledningen går vi igenom hur du **genererar streckkod från text**, justerar streckkodens storlek och ställer in anpassade streckkodsdimensioner — allt med det populära Aspose.BarCode‑biblioteket. När du är klar har du ett färdigt exempel som du kan klistra in i vilket .NET‑projekt som helst.
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## Snabba svar

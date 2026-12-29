@@ -156,8 +156,6 @@ class Program
 
 Η εκτέλεση του προγράμματος παράγει ένα αρχείο PNG που φαίνεται ως εξής:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt text*: **Sample PDF417 barcode generated with C# showing custom dimensions saved as PNG** – this satisfies the **create PDF417 barcode** requirement for image accessibility.
 
 ## Συνηθισμένες παραλλαγές και ειδικές περιπτώσεις

@@ -99,8 +99,6 @@ class Pdf417Demo
 
 Chạy chương trình (`dotnet run`). Bạn sẽ thấy `Pdf417Default.png` trong thư mục dự án. Mở ảnh sẽ hiển thị một mã vạch PDF417 tiêu chuẩn, sẵn sàng để quét.
 
-![Ví dụ tạo mã vạch PDF417](https://example.com/images/pdf417-default.png){:alt="Ví dụ tạo mã vạch PDF417 hiển thị bố cục mặc định"}
-
 ## Bước 3: Cách tạo PDF417 với kích thước tùy chỉnh
 
 Đôi khi một nhãn có kích thước cố định hoặc một thành phần UI yêu cầu một diện tích mã vạch nhất định. Đó là lúc **cách tạo pdf417** với các cột và hàng tùy chỉnh trở nên quan trọng.

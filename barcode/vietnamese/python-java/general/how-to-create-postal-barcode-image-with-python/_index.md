@@ -124,8 +124,6 @@ Khi chạy script, bạn sẽ thấy thông báo xác nhận và một file tên
 
 File PNG tạo ra trông như sau (hình mẫu):
 
-![Mã vạch bưu chính Planet được lưu dưới dạng PNG](placeholder-image.png){: .align-center width="400" alt="Ảnh chụp màn hình của mã vạch Planet bưu chính được tạo và lưu dưới dạng PNG"}
-
 *Hình ảnh hiển thị mã vạch màu đen trên nền sáng với các thanh dọc rõ ràng, tuân theo tiêu chuẩn Planet.*
 
 ## Xử lý các biến thể thường gặp

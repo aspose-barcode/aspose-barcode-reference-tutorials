@@ -139,8 +139,6 @@ namespace BarcodeDemo
 
 **예상 출력:** 프로그램을 실행하면 프로젝트 폴더에 `DatabarBarHeight30Pixels.png` 파일이 생성됩니다. 이미지에는 데이터 길이에 비례한 너비와 30 px 높이를 가진 명확한 GS1 DataBar Omni‑Directional 바코드가 표시됩니다. 이미지 뷰어로 열어 차원을 확인할 수 있습니다.
 
-![맞춤형 바코드 크기를 보여주는 Aspose 바코드 생성 예제](https://example.com/placeholder.png "맞춤형 바코드 크기를 보여주는 Aspose 바코드 생성 예제")
-
 *이미지 대체 텍스트:* *맞춤형 바코드 크기를 보여주는 Aspose 바코드 생성 예제* – 이 튜토리얼의 시각적 결과를 설명합니다.
 
 ## 실용적인 팁 및 흔히 발생하는 실수

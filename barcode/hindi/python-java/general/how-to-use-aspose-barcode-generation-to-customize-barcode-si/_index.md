@@ -143,8 +143,6 @@ namespace BarcodeDemo
 
 **Expected output:** प्रोग्राम चलाने के बाद, आपको प्रोजेक्ट फ़ोल्डर में `DatabarBarHeight30Pixels.png` मिलेगा। इमेज में एक स्पष्ट GS1 DataBar Omni‑Directional बारकोड दिखेगा जिसकी चौड़ाई डेटा लंबाई के अनुपात में होगी और ऊँचाई 30 px होगी। आप किसी भी इमेज व्यूअर से फ़ाइल खोलकर आयामों की पुष्टि कर सकते हैं।
 
-![aspose barcode generation example showing customized barcode size](https://example.com/placeholder.png "aspose barcode generation example showing customized barcode size")
-
 *Image alt text:* *aspose barcode generation example showing customized barcode size* – यह ट्यूटोरियल के विज़ुअल परिणाम का वर्णन करता है।
 
 ## Practical tips and common pitfalls

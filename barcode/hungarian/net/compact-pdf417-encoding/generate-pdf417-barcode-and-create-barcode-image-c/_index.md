@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Futtassa a programot (`dotnet run`), és nyissa meg a keletkezett `LayoutPdf417.png` fájlt. Egy tiszta PDF417 vonalkódot kell látnia, amely a *Layout demo* szöveget kódolja.
 
-![Generált PDF417 vonalkód példa](image-placeholder.png){: .responsive-img alt="Generált PDF417 vonalkód PNG‑ként mentve"}
-
 *Várt kimenet*: Egy PNG fájl körülbelül 150 × 300 pixel (méret az X‑dimenziótól függ) scannelhető PDF417 vonalkóddal.
 
 ## Gyakori változatok és szélsőséges esetek

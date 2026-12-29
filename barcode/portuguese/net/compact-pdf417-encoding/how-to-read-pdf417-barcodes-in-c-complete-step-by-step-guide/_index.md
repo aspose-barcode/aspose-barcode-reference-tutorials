@@ -83,8 +83,6 @@ Ler códigos de barras PDF417 é uma necessidade comum ao processar etiquetas de
 
 > **Dica profissional:** Coloque a imagem em uma pasta relativa à raiz do seu projeto e defina a propriedade **Copy to Output Directory** como *Copy if newer* para que o caminho funcione durante a depuração.
 
-![Como ler código de barras PDF417 usando C#](https://example.com/placeholder-image.png)
-
 ## Como ler código de barras PDF417 em C# – o código completo
 
 Abaixo está um programa autônomo que você pode colar em uma aplicação console. Ele cria um leitor de código de barras, itera sobre cada resultado decodificado e imprime tanto os campos padrão quanto os estendidos do Macro PDF417.

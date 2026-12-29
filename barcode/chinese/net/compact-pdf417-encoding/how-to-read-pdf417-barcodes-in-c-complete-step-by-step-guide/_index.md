@@ -78,8 +78,6 @@ url: /zh/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-s
 
 > **专业提示：** 将图像放在相对于项目根目录的文件夹中，并将其 **Copy to Output Directory** 属性设置为 *Copy if newer*，以便在调试期间路径有效。
 
-![使用 C# 读取 PDF417 条码](https://example.com/placeholder-image.png)
-
 ## 如何在 C# 中读取 PDF417 条码 – 完整代码
 
 下面是一个可直接粘贴到控制台应用程序中的独立程序。它创建条码读取器，遍历每个解码结果，并打印标准和扩展的 Macro PDF417 字段。

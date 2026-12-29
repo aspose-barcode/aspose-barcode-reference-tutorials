@@ -140,8 +140,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![C#와 Aspose.BarCode로 생성된 매크로 PDF417 바코드](placeholder-image.png "C#로 만든 매크로 PDF417 바코드")
-
 *이미지 대체 텍스트(SEO 및 접근성을 위해):* **create macro PDF417 barcode** – C#로 생성된 매크로 PDF417 바코드의 스크린샷.
 
 ## Full, runnable example

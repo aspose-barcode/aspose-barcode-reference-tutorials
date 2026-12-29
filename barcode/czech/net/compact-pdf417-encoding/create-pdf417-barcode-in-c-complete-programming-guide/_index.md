@@ -125,8 +125,6 @@ Nyní, když je čárový kód nakonfigurován, potřebujeme **jak uložit čár
 
 Spuštěním programu se vytvoří soubor s názvem `Pdf417ReaderInit.png` v pracovním adresáři spustitelného souboru. Otevřete jej a uvidíte něco podobného:
 
-![PDF417 čárový kód vygenerovaný kódem v C#](https://example.com/placeholder-image.png){: .center-image alt="Obrázek čárového kódu PDF417 vygenerovaný příkladem v C#"}
-
 *Text alternativy obrázku:* **Čárový kód PDF417 zobrazující tři sloupce, vzor inicializace čtečky a zakódovaný text „Aspose“.**
 
 ### Očekávaný výstup

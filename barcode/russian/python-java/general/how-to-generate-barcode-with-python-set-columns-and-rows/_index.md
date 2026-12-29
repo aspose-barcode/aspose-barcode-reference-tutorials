@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Открытие `DatabarExpandedStacked_4x3.png` покажет высококонтрастный чёрно‑белый штрих‑код с матрицей 4 × 3. Сканирование изображения стандартным считывателем штрих‑кодов должно вернуть исходный текст "Databar Expanded Stacked long".
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Вывод генератора штрих‑кода Python, показывающий штрих‑код Databar Expanded Stacked"}
-
 ## Полный, исполняемый скрипт
 
 Собрав все части вместе, вы получаете единый скрипт, который можно скопировать, вставить и запустить:

@@ -176,8 +176,6 @@ A program futtatása két PNG fájlt hoz létre:
 
 Mindkét kép egy tiszta DataBar Stacked Omnidirectional vonalkódot tartalmaz, amely a GTIN‑14 értéket `12345678901231` kódolja. A PNG‑ket bármely képnézőben megnyithatod a vizuális minőség ellenőrzéséhez.
 
-![Sample barcode image created with C# using Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="Minta vonalkód kép, amelyet C#-ban az Aspose.BarCode segítségével hoztak létre"}
-
 *Az alt szöveg tartalmazza a fő kulcsszót, ami segíti a keresőmotorokat és a képernyőolvasókat.*
 
 ## További szempontok és bevált gyakorlatok

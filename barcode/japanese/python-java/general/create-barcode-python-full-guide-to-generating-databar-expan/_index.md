@@ -226,8 +226,6 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 
 好きな画像ビューアでいずれかのファイルを開いてください。数センチ離れた位置からでもスキャナが読み取れる、クリーンで高コントラストなパターンが確認できます。
 
-![create barcode python example](placeholder.png){alt="create barcode python の出力例を示すスクリーンショット（Databar Expanded Stacked バーコード画像）"}
-
 読み取り可能か確認したい場合は、無料のスマートフォン用バーコードスキャナアプリを使用し、PNG をスキャンしてください。埋め込まれた数値文字列がデコードされます（ライブラリはデフォルトのプレースホルダーを使用しています。保存前に `generator.Text = \"123456789012\"` と設定すれば置き換え可能です）。
 
 ---

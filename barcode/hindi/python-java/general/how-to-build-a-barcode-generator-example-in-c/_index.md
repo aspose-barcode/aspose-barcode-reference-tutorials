@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 इस प्रोग्राम को चलाने पर एक PNG फ़ाइल बनती है जो इस प्रकार दिखती है (उदाहरणात्मक):
 
-![C# में उत्पन्न DataBar Omni‑Directional बारकोड](https://example.com/og-image.png "C# में उत्पन्न DataBar Omni‑Directional बारकोड")
-
 *Image alt text*: **C# में उत्पन्न DataBar Omni‑Directional बारकोड** (matches `og_image_alt`)।
 
 ## निष्कर्ष

@@ -163,8 +163,6 @@ Spuštěním programu se vytvoří dva soubory ve složce spuštění:
 
 Můžete otevřít PNG soubory v libovolném prohlížeči obrázků a ověřit, že čárový kód je vykreslen správně.
 
-![Příklad vytvoření vrstveného čárového kódu databars](placeholder-image.png){alt="Příklad vytvoření vrstveného čárového kódu databars"}
-
 ## Časté otázky a okrajové případy
 
 | Otázka | Odpověď |

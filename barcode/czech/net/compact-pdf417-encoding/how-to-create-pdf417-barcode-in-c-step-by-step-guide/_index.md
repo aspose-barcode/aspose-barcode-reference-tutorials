@@ -109,8 +109,6 @@ Když spustíte program, v výstupním adresáři se objeví soubor s názvem **
 
 ### Očekávaný výstup
 
-![Snímek obrazovky PDF417 čárového kódu vygenerovaného v C#](placeholder-image.png "PDF417 čárový kód vytvořený v C#")
-
 *Text alternativy obrázku:* **Snímek obrazovky PDF417 čárového kódu vygenerovaného v C#** (odpovídá `og_image_alt` pro přístupnost).
 
 ## Kompletní, spustitelný příklad

@@ -96,8 +96,6 @@ class Pdf417Demo
 
 プログラムを実行します (`dotnet run`)。プロジェクトフォルダーに `Pdf417Default.png` が生成されます。画像を開くと、スキャン可能な標準的な PDF417 バーコードが表示されます。
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="デフォルトレイアウトを示す PDF417 バーコード作成例"}
-
 ## ステップ 3: カスタム寸法で PDF417 を生成する方法
 
 固定サイズのラベルや UI コンポーネントで特定のバーコード領域が必要になることがあります。そのような場合、カスタム列と行で **pdf417 を生成する方法** が重要になります。

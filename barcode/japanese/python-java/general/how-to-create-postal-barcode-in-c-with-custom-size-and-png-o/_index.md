@@ -117,8 +117,6 @@ class Program
 
 ### 期待される出力
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Image description*: 幅約 120 px、高さ 30 px の黒地白の RM4SCC バーコードで、PNG ファイルとして保存されています。
 
 ## バーコードジェネレータ C# API の理解

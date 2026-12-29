@@ -98,8 +98,6 @@ class Pdf417Demo
 
 Run the program (`dotnet run`). You’ll find `Pdf417Default.png` in the project folder. Opening the image shows a standard PDF417 barcode ready for scanning.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Create PDF417 barcode example showing default layout"}
-
 ## Step 3: How to generate PDF417 with custom dimensions
 
 Sometimes a fixed‑size label or a UI component requires a specific barcode footprint. That’s where **how to generate pdf417** with custom columns and rows becomes essential.

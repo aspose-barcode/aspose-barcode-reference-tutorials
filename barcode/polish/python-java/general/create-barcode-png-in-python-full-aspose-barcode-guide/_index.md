@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Powinieneś zobaczyć komunikat potwierdzający oraz plik `Planet_100px.png` w folderze `output`. Otwórz go w dowolnym przeglądarce obrazów – zobaczysz wyraźny kod kreskowy Planet gotowy do skanowania.
 
-![Przykład tworzenia kodu kreskowego PNG](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Przykład tworzenia kodu kreskowego PNG")
-
 *Tekst alternatywny obrazu: „Zrzut ekranu wygenerowanego kodu kreskowego Planet zapisanego jako plik PNG”* – spełnia wymóg alt‑tekstu obrazu.
 
 ## Generowanie kodu kreskowego z danych – szczegółowe omówienie

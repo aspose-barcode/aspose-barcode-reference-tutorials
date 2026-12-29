@@ -132,8 +132,6 @@ Akhirnya, tulis barcode ke sebuah file. Di sini kami menggunakan PNG karena memp
 
 Menjalankan program akan membuat `LayoutPdf417.png` di folder output proyek. Gambar akan terlihat seperti ini:
 
-![contoh menghasilkan barcode PDF417 menampilkan 4 kolom dan 9 baris](https://example.com/images/pdf417-sample.png){#barcode-image alt="contoh menghasilkan barcode PDF417 menampilkan 4 kolom dan 9 baris"}
-
 *Tip*: Jika Anda memerlukan format gambar lain (JPEG, BMP, TIFF), ganti `BarCodeImageFormat.Png` dengan nilai enum yang sesuai.
 
 ## How to generate PDF417 – alternative data sources

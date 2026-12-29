@@ -132,8 +132,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 保存的图像类似下方示例（实际图案取决于编码的文本）。
 
-![已生成的 micro pdf417 条码已保存为 PNG](https://example.com/placeholder-micro-pdf417.png "已生成的 micro pdf417 条码保存为 PNG 文件的截图")
-
 *Alt text:* 生成的 micro pdf417 条码已保存为 PNG 图像
 
 ## 完整、可运行的示例

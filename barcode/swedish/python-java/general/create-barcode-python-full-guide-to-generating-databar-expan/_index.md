@@ -228,8 +228,6 @@ Efter att ha kört skriptet bör du se två PNG‑filer i mappen `output`:
 
 Nedan är en platshållarbild som illustrerar hur den genererade streckkoden ser ut:
 
-![create barcode python example](placeholder.png){alt="Skärmdump av create barcode python-utdata som visar en Databar Expanded Stacked streckkodsbild"}
-
 Om du vill verifiera läsbarheten, använd en gratis smartphone‑streckkodsskanner och rikta den mot PNG‑filen. Den bör avkoda den inbäddade numeriska strängen (biblioteket använder en standard‑platshållare; du kan ersätta den genom att sätta `generator.Text = "123456789012"` innan du sparar).
 
 ## Utöka exemplet – Från PNG till PDF eller SVG

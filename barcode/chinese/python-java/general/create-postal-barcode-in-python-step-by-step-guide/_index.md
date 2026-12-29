@@ -104,8 +104,6 @@ print(f"Barcode saved to {output_path}")
 
 运行脚本后，您应该会看到类似下图的文件：
 
-![已创建的邮政条形码 PNG 文件示例](https://example.com/images/postal-rm4scc.png "已创建的 PNG 格式邮政条形码")
-
 该图像包含一系列表示字符串 `123456` 的四状态条。使用条形码阅读器扫描该 PNG 可返回原始数据。
 
 ## 处理常见的边缘情况

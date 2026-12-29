@@ -100,8 +100,6 @@ class Pdf417Demo
 
 Jalankan program (`dotnet run`). Anda akan menemukan `Pdf417Default.png` di folder proyek. Membuka gambar menampilkan barcode PDF417 standar yang siap dipindai.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Contoh pembuatan barcode PDF417 yang menunjukkan tata letak default"}
-
 ## Langkah 3: Cara menghasilkan PDF417 dengan dimensi khusus
 
 Kadang label berukuran tetap atau komponen UI memerlukan jejak barcode tertentu. Di sinilah **cara menghasilkan pdf417** dengan kolom dan baris khusus menjadi penting.

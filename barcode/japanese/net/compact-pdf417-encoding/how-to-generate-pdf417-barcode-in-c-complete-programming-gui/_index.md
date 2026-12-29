@@ -141,8 +141,6 @@ barcodeGenerator.Save(outputPath, BarCodeImageFormat.Png);
 
 **期待される出力** – 以下のような PNG 画像（イラスト例）:
 
-![PNG として保存された生成済み PDF417 バーコード – PDF417 バーコード生成例](https://example.com/assets/pdf417-sample.png "PDF417 バーコードを生成")
-
 *上記の alt テキストは、主要キーワードに対する画像 alt 要件を満たしています。*
 
 ## 一般的なバリエーションとエッジケース

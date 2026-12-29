@@ -137,8 +137,6 @@ namespace BarcodeDemo
 
 **Expected output:** プログラムを実行すると、プロジェクトフォルダーに `DatabarBarHeight30Pixels.png` が作成されます。画像には、データ長に比例した幅と 30 px の高さを持つクリアな GS1 DataBar Omni‑Directional バーコードが表示されます。任意の画像ビューアで開き、寸法を確認できます。
 
-![カスタマイズされたバーコードサイズを示す Aspose バーコード生成例](https://example.com/placeholder.png "カスタマイズされたバーコードサイズを示す Aspose バーコード生成例")
-
 *画像の代替テキスト:* *カスタマイズされたバーコードサイズを示す Aspose バーコード生成例* – これはチュートリアルの視覚的結果を説明しています。
 
 ## 実用的なヒントと一般的な落とし穴

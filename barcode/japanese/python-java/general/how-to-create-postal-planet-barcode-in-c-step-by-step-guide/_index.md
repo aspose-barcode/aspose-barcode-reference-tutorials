@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **期待される出力**: `PostalPlanetFilledBars.png` は、すべてのバーが塗りつぶされた従来の Planet バーコードを示します。  
 
-![filled bars が適用された郵便プラネットバーコードの例](https://example.com/filled-bars.png "filled bars が適用された郵便プラネットバーコードの例")
-
 *重要ポイント*: filled bars はほとんどの郵便スキャナーで標準的な外観です。PNG を使用することで、印刷時に画像が鮮明に保たれます。
 
 ## 手順 5: empty bars 用に別のジェネレータを作成する
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **期待される出力**: `PostalPlanetEmptyBars.png` は同じ Planet パターンですが、バーが空（白）で背景が黒になっています。
-
-![empty bars が適用された郵便プラネットバーコードの例](https://example.com/empty-bars.png "empty bars が適用された郵便プラネットバーコードの例")
 
 ## 結果を確認する
 

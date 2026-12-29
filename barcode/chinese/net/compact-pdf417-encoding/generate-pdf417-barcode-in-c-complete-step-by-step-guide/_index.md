@@ -38,7 +38,6 @@ url: /zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 在本教程中，我们将逐步演示如何**从文本生成条形码**、调整条形码大小以及设置自定义条形码尺寸 — 全部使用流行的 Aspose.BarCode 库。完成后，你将拥有一个可直接运行的示例，能够嵌入任何 .NET 项目中。
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## 快速答案

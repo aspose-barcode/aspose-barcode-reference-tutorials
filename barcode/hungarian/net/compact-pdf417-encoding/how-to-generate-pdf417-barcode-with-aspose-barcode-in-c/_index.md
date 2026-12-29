@@ -187,8 +187,6 @@ class Program
 
 A program futtatása `CompactPdf417.png`‑t hoz létre a projekt gyökérmappájában. Nyisd meg a fájlt bármely képmegjelenítővel; egy szorosan elrendezett PDF417 vonalkódot látsz, amely a *Åspóse.Barcóde©* karakterláncot kódolja.
 
-![Képernyőkép a generált PDF417 vonalkódról az Aspose.BarCode használatával](placeholder-image.png "Generált PDF417 vonalkód")
-
 *Image alt text: Képernyőkép a generált PDF417 vonalkódról az Aspose.BarCode használatával* – ez az alt szöveg tartalmazza a fő kulcsszót a hozzáférhetőség és SEO érdekében.
 
 ## Az eredmény ellenőrzése

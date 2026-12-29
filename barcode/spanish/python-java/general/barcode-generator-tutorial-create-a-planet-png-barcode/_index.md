@@ -181,8 +181,6 @@ if __name__ == "__main__":
 
 Ejecutar `python planet_barcode.py` produce el PNG que se muestra a continuación.
 
-![Código de barras Planet PNG generado por el tutorial de generador de códigos de barras](https://example.com/planet_barcode.png "Código de barras Planet PNG generado por el tutorial de generador de códigos de barras")
-
 *Texto alternativo de la imagen:* **Código de barras Planet PNG generado por el tutorial de generador de códigos de barras** (coincide con la longitud requerida del texto alternativo).
 
 ## Variaciones comunes y casos límite

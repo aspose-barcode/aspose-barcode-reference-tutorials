@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Quando esegui il programma, la console stampa il percorso assoluto del file PNG, e il file contiene un chiaro codice a barre PDF417 che assomiglia all'immagine qui sotto.
 
-![create PDF417 barcode example](image-placeholder.png "PDF417 barcode saved as PNG")
-
 Puoi scansionare il PNG con qualsiasi scanner compatibile PDF417 (app mobile, lettori hardware) per verificare che il testo codificato sia `"Sample"`.
 
 ## Gestione di casi limite e problemi comuni

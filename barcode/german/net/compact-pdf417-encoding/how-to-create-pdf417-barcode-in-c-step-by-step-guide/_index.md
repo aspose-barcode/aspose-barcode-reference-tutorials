@@ -109,8 +109,6 @@ Wenn Sie das Programm ausführen, erscheint im Ausgabeverzeichnis eine Datei nam
 
 ### Erwartete Ausgabe
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *Bild‑Alt‑Text:* **Screenshot eines in C# generierten PDF417‑Barcodes** (entspricht `og_image_alt` für Barrierefreiheit).
 
 ## Vollständiges, ausführbares Beispiel

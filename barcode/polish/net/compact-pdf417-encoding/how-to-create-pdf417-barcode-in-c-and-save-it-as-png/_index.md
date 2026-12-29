@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Po uruchomieniu programu konsola wypisuje pełną ścieżkę do pliku PNG, a plik zawiera wyraźny kod kreskowy PDF417, który wygląda podobnie do obrazu poniżej.
 
-![przykład tworzenia kodu kreskowego PDF417](image-placeholder.png "Kod kreskowy PDF417 zapisany jako PNG")
-
 Możesz zeskanować PNG dowolnym skanerem kompatybilnym z PDF417 (aplikacje mobilne, czytniki sprzętowe), aby zweryfikować, że zakodowany tekst to `"Sample"`.
 
 ## Obsługa przypadków brzegowych i typowych pułapek

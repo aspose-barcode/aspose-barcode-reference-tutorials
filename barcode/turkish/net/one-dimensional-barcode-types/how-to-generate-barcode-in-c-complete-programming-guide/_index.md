@@ -148,7 +148,6 @@ namespace BarcodeDemo
 
 2. Çalıştırmadan sonra, `MicroPdf417.png` dosyasının tam yolunu gösteren bir konsol mesajı göreceksiniz. Dosyayı açın—barkodunuz aşağıdaki gibi görünmelidir:
 
-![Oluşturulan MicroPDF417 barkod PNG'sinin ekran görüntüsü](https://example.com/placeholder.png "MicroPDF417 barkod PNG olarak kaydedildi")  
 *Görsel alt metni: PNG olarak kaydedilmiş bir MicroPDF417 barkodunun ekran görüntüsü.*
 
 > **Not:** Yer tutucu URL sadece örnek amaçlıdır. Eğer bir görsel barındırıyorsanız gerçek bir görsel URL'si ile değiştirin.

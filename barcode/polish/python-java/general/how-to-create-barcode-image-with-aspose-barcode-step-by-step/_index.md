@@ -122,8 +122,6 @@ Uruchomienie programu tworzy plik `PostalPlanetBarHeight100.png` w określonym m
 
 Zapisany plik PNG wygląda podobnie do ilustracji poniżej (rzeczywisty obraz zostanie wygenerowany na Twoim komputerze):
 
-![Przykładowy obraz kodu kreskowego wygenerowany przy użyciu Aspose.Barcode, przedstawiający kod pocztowy Planet](https://example.com/placeholder.png "Przykładowy obraz kodu kreskowego wygenerowany przy użyciu Aspose.Barcode, przedstawiający kod pocztowy Planet")
-
 *Tekst alternatywny:* **create barcode image** – kod pocztowy Planet o szerokości modułu 4 px i wysokości 100 px.
 
 ## Krok 6: Opcjonalnie – Dostosuj dodatkowe właściwości wizualne

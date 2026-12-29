@@ -157,8 +157,6 @@ class Program
 
 Running the program produces a PNG file that looks like this:
 
-![Wygenerowany przykład kodu kreskowego PDF417](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt text*: **Sample PDF417 barcode generated with C# showing custom dimensions saved as PNG** – spełnia wymóg **create PDF417 barcode** dotyczący dostępności obrazu.
 
 ## Typowe warianty i przypadki brzegowe

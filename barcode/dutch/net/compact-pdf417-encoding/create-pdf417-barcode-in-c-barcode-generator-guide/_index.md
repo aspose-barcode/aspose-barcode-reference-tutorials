@@ -174,8 +174,6 @@ Schrijf tenslotte de afbeelding naar schijf. De bibliotheek ondersteunt PNG, JPE
 
 Zorg dat `YOUR_DIRECTORY` bestaat en beschrijfbaar is. Na het uitvoeren van het programma zie je een bestand dat lijkt op de screenshot hieronder.
 
-![PDF417‑barcode gegenereerd met C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "PDF417‑barcode gegenereerd met C# PDF417 barcode generator")
-
 ---
 
 ## Werken met de **C# PDF417 barcode generator** – dieper ingaan

@@ -229,8 +229,6 @@ Otevřete kterýkoli soubor ve svém oblíbeném prohlížeči obrázků. Všimn
 
 Níže je zástupný obrázek, který ilustruje, jak vygenerovaný čárový kód vypadá:
 
-![příklad vytvoření čárového kódu v Pythonu](placeholder.png){alt="Snímek obrazovky výstupu create barcode python ukazující obrázek čárového kódu Databar Expanded Stacked"}
-
 Pokud chcete ověřit čitelnost, použijte bezplatnou aplikaci pro skenování čárových kódů na chytrém telefonu a nasměrujte ji na PNG. Měla by dekódovat vložený číselný řetězec (knihovna používá výchozí zástupný text; můžete jej nahradit nastavením `generator.Text = "123456789012"` před uložením).
 
 ## Rozšíření příkladu – Z PNG na PDF nebo SVG

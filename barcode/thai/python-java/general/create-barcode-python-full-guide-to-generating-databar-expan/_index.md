@@ -228,8 +228,6 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 
 ด้านล่างเป็นภาพตัวอย่างที่แสดงให้เห็นว่า barcode ที่สร้างขึ้นมีลักษณะอย่างไร:
 
-![create barcode python example](placeholder.png){alt="ภาพหน้าจอของผลลัพธ์ create barcode python แสดงภาพ Databar Expanded Stacked barcode"}
-
 หากต้องการตรวจสอบความสามารถในการอ่าน ให้ใช้แอปสแกน barcode ฟรีบนสมาร์ทโฟนและชี้ไปที่ PNG มันควรถอดรหัสสตริงตัวเลขที่ฝังอยู่ (ไลบรารีใช้ค่า placeholder เริ่มต้น; คุณสามารถเปลี่ยนได้โดยตั้ง `generator.Text = "123456789012"` ก่อนบันทึก)
 
 ---

@@ -125,8 +125,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 Oluşturulan `DatabarAspectRatio15.png` aşağıdaki görsele benzer.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Alt metin:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Adım 6: En‑boy oranını değiştirin ve ikinci resmi kaydedin
@@ -142,8 +140,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### En‑boy oranı 30 için beklenen çıktı
 
 `DatabarAspectRatio30.png` görüntüsü daha uzundur, aynı genişliği korurken uzak tarayıcılar için okunabilirliği artırır.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Alt metin:* `create databar stacked barcode image saved with aspect ratio 30`
 

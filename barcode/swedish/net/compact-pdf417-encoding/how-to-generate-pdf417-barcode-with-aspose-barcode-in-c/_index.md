@@ -185,8 +185,6 @@ class Program
 
 När programmet körs skapas `CompactPdf417.png` i projektets rotmapp. Öppna filen med någon bildvisare; du kommer att se en kompakt PDF417 streckkod som kodar strängen *Åspóse.Barcóde©*.
 
-![Skärmdump av genererad PDF417 streckkod med Aspose.BarCode](placeholder-image.png "Genererad PDF417 streckkod")
-
 *Bildens alt‑text: Skärmdump av genererad PDF417 streckkod med Aspose.BarCode* – denna alt‑text innehåller huvudnyckelordet för tillgänglighet och SEO.
 
 ## Verifiera resultatet

@@ -215,8 +215,6 @@ namespace BarcodeDemo
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *画像の代替テキスト: C# バーコードジェネレータの出力 – 異なるアスペクト比の DataBar 画像を表示*
 
 ---

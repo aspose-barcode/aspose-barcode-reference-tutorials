@@ -82,8 +82,6 @@ Reading PDF417 barcodes is a common requirement when processing shipping labels,
 
 > **Pro tip:** Place the image in a folder relative to your project root and set its **Copy to Output Directory** property to *Copy if newer* so the path works during debugging.
 
-![How to read PDF417 barcode using C#](https://example.com/placeholder-image.png)
-
 ## C#でPDF417バーコードを読む方法 – 完全コード
 
 Below is a self‑contained program you can paste into a console application. It creates a barcode reader, iterates over every decoded result, and prints both standard and extended Macro PDF417 fields.

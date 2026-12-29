@@ -132,8 +132,6 @@ Son olarak, barkodu bir dosyaya yazın. Burada PNG kullanıyoruz çünkü keskin
 
 Programı çalıştırdığınızda proje çıktısı klasöründe `LayoutPdf417.png` oluşturulur. Görüntü şu şekilde görünecektir:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="4 sütun ve 9 satır gösteren PDF417 barkod örneği"}
-
 *İpucu*: Farklı bir görüntü formatına (JPEG, BMP, TIFF) ihtiyacınız varsa, `BarCodeImageFormat.Png` ifadesini uygun enum değeriyle değiştirin.
 
 ## PDF417 nasıl oluşturulur – alternatif veri kaynakları

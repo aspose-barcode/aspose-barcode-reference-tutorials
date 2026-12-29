@@ -161,8 +161,6 @@ namespace StackedDataBarDemo
 
 PNG 파일을 어떤 이미지 뷰어로든 열어 바코드가 올바르게 렌더링되는지 확인할 수 있습니다.
 
-![스택형 데이터바 바코드 예시](placeholder-image.png){alt="스택형 데이터바 바코드 예시"}
-
 ## 일반적인 질문 및 엣지 케이스
 
 | 질문 | 답변 |

@@ -196,8 +196,6 @@ dotnet run
 
 नीचे एक विज़ुअल प्रतिनिधित्व है कि फ़िल्ड वर्ज़न कैसी दिखती है (इमेज केवल उदाहरण के लिए है; आपका वास्तविक आउटपुट DPI सेटिंग्स के आधार पर थोड़ा अलग हो सकता है)।
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: create planet barcode image example showing a PNG of a Planet barcode with filled bars.*
 
 ## Step 4: Tweaking the Barcode – Common Variations

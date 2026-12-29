@@ -154,8 +154,6 @@ class Program
 
 Spuštěním programu vznikne soubor PNG, který vypadá takto:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt text*: **Ukázkový PDF417 čárový kód vygenerovaný v C# s vlastními rozměry uložený jako PNG** – to splňuje požadavek **vytvořit PDF417 čárový kód** pro přístupnost obrázku.
 
 ## Běžné varianty a okrajové případy

@@ -119,8 +119,6 @@ Programı çalıştırdığınızda, `PostalRM4SCCCustomSize.png` dosyası belir
 
 ### Beklenen çıktı
 
-![Oluşturulan posta barkodu PNG görüntüsü](https://example.com/assets/postal-rm4scc.png "Oluşturulan posta barkodu PNG görüntüsü")
-
 *Görsel açıklaması*: Yaklaşık 120 px genişliğinde ve 30 px yüksekliğinde, siyah‑beyaz bir RM4SCC barkodu, PNG dosyası olarak kaydedilmiştir.
 
 ## Barkod üretici C# API'sini anlama

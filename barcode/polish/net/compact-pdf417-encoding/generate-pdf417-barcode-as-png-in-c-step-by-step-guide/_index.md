@@ -114,8 +114,6 @@ Zapisanie kodu jako pliku PNG to jednowierszowa operacja, gdy generator jest w p
 
 Uruchomienie programu tworzy plik o nazwie **CustomLayout.png** w katalogu roboczym aplikacji. Otworzenie pliku pokazuje prostokątny kod PDF417 z czterema kolumnami i dziewięcioma wierszami, kodujący ciąg `"Sample"`.
 
-![Generate PDF417 barcode as PNG](https://example.com/images/pdf417-custom.png "Generate PDF417 barcode as PNG")
-
 *Tekst alternatywny obrazu*: **Generate PDF417 barcode as PNG** – obraz kodu kreskowego wygenerowany przez kod tutoriala.
 
 ## Krok 5: Weryfikacja kodu i rozwiązywanie typowych problemów

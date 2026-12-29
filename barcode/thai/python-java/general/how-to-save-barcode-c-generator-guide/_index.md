@@ -215,8 +215,6 @@ namespace BarcodeDemo
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Image alt: ผลลัพธ์ของ C# barcode generator แสดงภาพ DataBar ที่มีอัตราส่วนต่างกัน*
 
 ---

@@ -145,8 +145,6 @@ namespace Pdf417Demo
 
 عند تشغيل البرنامج (`dotnet run`)، يتم إنشاء `CustomPdf417.png` في مجلد المشروع. تبدو صورة PNG كما يلي:
 
-![صورة باركود PDF417 التي تم إنشاؤها](https://example.com/images/pdf417-sample.png "لقطة شاشة لصورة الباركود التي تم إنشاؤها باستخدام PDF417 في C#")
-
 *نص بديل:* **create barcode image** – تم إنشاء باركود PDF417 في C# وحفظه كملف PNG.
 
 ---

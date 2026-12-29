@@ -185,8 +185,6 @@ class Program
 
 เมื่อรันโปรแกรมจะสร้างไฟล์ `CompactPdf417.png` ในโฟลเดอร์รากของโปรเจกต์ เปิดไฟล์ด้วยโปรแกรมดูรูปใดก็ได้ คุณจะเห็นบาร์โค้ด PDF417 ที่บีบอัดอย่างแน่นหนาซึ่งเข้ารหัสสตริง *Åspóse.Barcóde©*
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *ข้อความแทนภาพ: ภาพหน้าจอของบาร์โค้ด PDF417 ที่สร้างด้วย Aspose.BarCode* – ข้อความแทนภาพนี้มีคีย์เวิร์ดหลักสำหรับการเข้าถึงและ SEO
 
 ## การตรวจสอบผลลัพธ์

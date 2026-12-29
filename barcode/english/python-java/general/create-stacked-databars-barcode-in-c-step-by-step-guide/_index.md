@@ -161,8 +161,6 @@ Running the program creates two files in the execution folder:
 
 You can open the PNG files with any image viewer to verify that the barcode renders correctly.
 
-![Create stacked databars barcode example](placeholder-image.png){alt="Create stacked databars barcode example"}
-
 ## Common questions and edge cases
 
 | Question | Answer |

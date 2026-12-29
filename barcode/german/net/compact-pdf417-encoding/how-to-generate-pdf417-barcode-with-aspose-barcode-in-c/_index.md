@@ -186,8 +186,6 @@ class Program
 
 Wenn Sie das Programm ausführen, wird `CompactPdf417.png` im Stammverzeichnis des Projekts erzeugt. Öffnen Sie die Datei mit einem beliebigen Bildbetrachter; Sie sehen einen dicht gepackten PDF417‑Barcode, der den String *Åspóse.Barcóde©* codiert.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *Bild‑Alt‑Text: Screenshot des erzeugten PDF417‑Barcodes mit Aspose.BarCode* – dieser Alt‑Text enthält das Haupt‑Keyword für Barrierefreiheit und SEO.
 
 ## Ergebnis überprüfen

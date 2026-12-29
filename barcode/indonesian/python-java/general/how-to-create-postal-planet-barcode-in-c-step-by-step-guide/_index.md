@@ -103,8 +103,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Output yang diharapkan**: `PostalPlanetFilledBars.png` menampilkan barcode Planet klasik di mana setiap bar terisi.  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *Mengapa ini penting*: Bar terisi adalah tampilan standar industri untuk sebagian besar pemindai pos. Menggunakan PNG memastikan gambar tetap tajam saat dicetak.
 
 ## Langkah 5: Buat generator kedua untuk bar kosong
@@ -138,8 +136,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Output yang diharapkan**: `PostalPlanetEmptyBars.png` menampilkan pola Planet yang sama, tetapi bar‑nya kosong (putih) sementara latar belakangnya hitam.
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## Verifikasi hasil
 

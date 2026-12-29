@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 فتح الملف `DatabarExpandedStacked_4x3.png` سيظهر باركودًا عالي التباين بالأبيض والأسود بمصفوفة 4 × 3. يجب أن يُعيد قارئ الباركود القياسي النص الأصلي `"Databar Expanded Stacked long"` عند مسحه.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="مخرجات مولّد باركود Python تُظهر باركود Databar Expanded Stacked"}
-
 ## البرنامج الكامل القابل للتنفيذ
 
 جمع جميع القطع معًا يمنحك سكربتًا واحدًا يمكنك نسخه، لصقه، وتشغيله:

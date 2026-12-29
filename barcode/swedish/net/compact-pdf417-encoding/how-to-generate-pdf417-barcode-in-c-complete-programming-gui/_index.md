@@ -143,8 +143,6 @@ För att bekräfta att streckkoden kodar den avsedda datan kan du använda någo
 
 **Förväntat resultat** – en PNG-bild liknande denna (illustrativ):
 
-![Genererad PDF417-streckkod sparad som PNG – exempel på generera pdf417-streckkod](https://example.com/assets/pdf417-sample.png "generera pdf417 streckkod")
-
 *Alt‑texten ovan uppfyller bild‑alt‑kravet för huvudnyckelordet.*
 
 ## Vanliga varianter och kantfall

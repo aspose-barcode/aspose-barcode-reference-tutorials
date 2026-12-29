@@ -126,8 +126,6 @@ Wenn Sie das Skript ausführen, erhalten Sie eine Bestätigungsmeldung und eine 
 
 Das resultierende PNG sieht etwa so aus (illustrativer Platzhalter):
 
-![Planet-Post-Barcode als PNG gespeichert](placeholder-image.png){: .align-center width="400" alt="Screenshot eines generierten Planet-Post-Barcode, gespeichert als PNG"}
-
 *Das Bild zeigt einen dunklen‑auf‑hellen Barcode mit klaren vertikalen Strichen, der der Planet‑Spezifikation entspricht.*
 
 ## Umgang mit gängigen Variationen

@@ -134,8 +134,6 @@ Dopo l'esecuzione, troverai **MicroPdf417.png** nella cartella `Barcodes` sul de
 
 L'immagine salvata appare simile all'illustrazione qui sotto (il pattern reale dipende dal testo codificato).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Testo alternativo:* genera codice a barre micro pdf417 salvato come immagine PNG
 
 ## Esempio completo, eseguibile

@@ -170,8 +170,6 @@ Enfin, écrivez l’image sur le disque. La bibliothèque prend en charge PNG, J
 
 Assurez‑vous que `YOUR_DIRECTORY` existe et est accessible en écriture. Après l’exécution du programme, vous devriez voir un fichier similaire à la capture d’écran ci‑dessous.
 
-![Code-barres PDF417 généré avec le générateur de code-barres PDF417 C#](https://example.com/images/pdf417-extended.png "Code-barres PDF417 généré avec le générateur de code-barres PDF417 C#")
-
 ---
 
 ## Utiliser le **générateur de code-barres PDF417 C#** – approfondissement

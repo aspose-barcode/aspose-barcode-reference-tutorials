@@ -134,8 +134,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 सेव्ड इमेज नीचे दिखाए गए इल्युस्ट्रेशन जैसा दिखेगी (वास्तविक पैटर्न एन्कोड किए गए टेक्स्ट पर निर्भर करता है)।
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt text:* PNG इमेज के रूप में सेव्ड माइक्रो PDF417 बारकोड
 
 ## Full, runnable example

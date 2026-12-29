@@ -106,8 +106,6 @@ PDF417 ではバーコードが使用する列数と行数を指定できます�
 
 ### 期待される出力
 
-![Screenshot of a PDF417 barcode generated in C#](placeholder-image.png "PDF417 barcode created with C#")
-
 *画像の代替テキスト:* **C# で生成された PDF417 バーコードのスクリーンショット** (`og_image_alt` に一致)  
 
 ## 完全な実行可能サンプル

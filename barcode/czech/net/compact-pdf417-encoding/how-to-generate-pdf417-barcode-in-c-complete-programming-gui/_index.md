@@ -143,8 +143,6 @@ Pro potvrzení, že čárový kód kóduje požadovaná data, můžete použít 
 
 **Očekávaný výstup** – PNG obrázek podobný tomuto (ilustrační):
 
-![Vygenerovaný PDF417 čárový kód uložený jako PNG – příklad generování pdf417 čárového kódu](https://example.com/assets/pdf417-sample.png "generovat pdf417 čárový kód")
-
 *Alt text výše splňuje požadavek na alt obrázku pro primární klíčové slovo.*
 
 ## Běžné varianty a okrajové případy

@@ -121,8 +121,6 @@ Saat Anda menjalankan skrip, Anda akan melihat pesan konfirmasi dan file bernama
 
 ### Output yang diharapkan
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Tangkapan layar barcode pos Planet yang dihasilkan dan disimpan sebagai PNG"}
-
 *Gambar ini menampilkan barcode berwarna gelap pada latar terang dengan batang vertikal yang jelas, sesuai dengan spesifikasi Planet.*
 
 ## Menangani variasi umum

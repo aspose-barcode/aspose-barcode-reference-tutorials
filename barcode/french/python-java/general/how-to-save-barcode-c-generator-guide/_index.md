@@ -214,8 +214,6 @@ Maintenant que vous avez maîtrisé **how to save barcode** images, vous pourrie
 
 Chacun de ces sujets s'appuie sur les mêmes fondamentaux **barcode generator c#** que nous avons abordés aujourd'hui.
 
-![Sortie du générateur de code-barres C# affichant des images DataBar avec différents ratios d'aspect](placeholder.png)
-
 *Texte alternatif de l'image : sortie du générateur de code-barres C# affichant des images DataBar avec différents ratios d'aspect.*
 
 ### Conclusion

@@ -119,8 +119,6 @@ Po spuštění programu se v určeném adresáři objeví soubor `PostalRM4SCCCu
 
 ### Očekávaný výstup
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Popis obrázku*: Černobílý RM4SCC čárový kód o šířce přibližně 120 px a výšce 30 px, uložený jako soubor PNG.
 
 ## Porozumění API generátoru čárových kódů v C#

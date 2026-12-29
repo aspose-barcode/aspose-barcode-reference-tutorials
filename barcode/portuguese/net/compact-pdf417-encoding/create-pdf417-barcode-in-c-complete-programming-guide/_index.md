@@ -125,8 +125,6 @@ Agora que o código de barras está configurado, precisamos **como salvar o cód
 
 Executar o programa cria um arquivo chamado `Pdf417ReaderInit.png` no diretório de trabalho do executável. Abra-o, e você verá algo como isto:
 
-![Código de barras PDF417 gerado por código C#](https://example.com/placeholder-image.png){: .center-image alt="Imagem de código de barras PDF417 gerada pelo exemplo em C#"}
-
 *Texto alternativo da imagem:* **Código de barras PDF417 mostrando três colunas, padrão de inicialização do leitor e texto codificado “Aspose”.** (O texto alternativo satisfaz o requisito de SEO para alt de imagem.)
 
 ### Saída esperada

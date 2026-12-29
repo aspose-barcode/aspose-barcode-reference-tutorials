@@ -40,7 +40,6 @@ Bạn đã bao giờ cần **generate PDF417 barcode** nhưng không chắc ph�
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách **generate barcode from text**, điều chỉnh kích thước mã vạch, và đặt kích thước mã vạch tùy chỉnh — tất cả đều sử dụng thư viện Aspose.BarCode phổ biến. Khi kết thúc, bạn sẽ có một mẫu sẵn sàng chạy mà bạn có thể chèn vào bất kỳ dự án .NET nào.
 
-![Ví dụ mã vạch PDF417](https://example.com/og-image.png "Ví dụ mã vạch PDF417")
 [Ví dụ mã vạch PDF417](https://example.com/og-image.png "Ví dụ mã vạch PDF417")
 
 ## Câu trả lời nhanh

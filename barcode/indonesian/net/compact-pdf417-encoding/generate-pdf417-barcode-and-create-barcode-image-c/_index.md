@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Jalankan program (`dotnet run`) dan buka `LayoutPdf417.png` yang dihasilkan. Anda akan melihat barcode PDF417 yang bersih yang mengenkode teks *Layout demo*.
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="Barcode PDF417 yang dihasilkan disimpan sebagai PNG"}
-
 *Output yang diharapkan*: File PNG berukuran kira-kira 150 × 300 piksel (ukuran bervariasi dengan X‑dimension) yang berisi barcode PDF417 yang dapat dipindai.
 
 ## Variasi umum dan kasus tepi

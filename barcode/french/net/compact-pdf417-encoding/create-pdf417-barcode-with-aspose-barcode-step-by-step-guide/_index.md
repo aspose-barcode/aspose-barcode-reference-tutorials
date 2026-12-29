@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 L'exécution du programme produit un fichier PNG similaire à l'illustration ci‑dessous.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *L'image montre un code-barres PDF417 clair avec trois colonnes et une largeur de module de 2 px.*
 
 ## Comment générer un code-barres PDF417 avec des longueurs de données personnalisées

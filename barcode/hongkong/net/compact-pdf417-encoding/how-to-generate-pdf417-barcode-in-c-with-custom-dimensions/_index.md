@@ -129,8 +129,6 @@ PDF417 允許您透過指定欄數與列數來影響矩陣形狀，這會影響�
 
 執行程式後，`Pdf417Layout.png` 會出現在專案的輸出資料夾中。圖像如下所示：
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *圖片說明文字：產生具自訂尺寸的 PDF417 條碼圖像*  
 
 **為什麼這很重要：** 以 PNG 儲存可確保您設定的模組尺寸完整保留，這對後續的掃描應用至關重要。

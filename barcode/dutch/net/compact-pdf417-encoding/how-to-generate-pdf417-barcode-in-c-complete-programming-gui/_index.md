@@ -143,8 +143,6 @@ Om te bevestigen dat de barcode de beoogde gegevens codeert, kun je een gratis P
 
 **Verwachte output** – een PNG‑afbeelding vergelijkbaar met deze (illustratief):
 
-![gegenereerde PDF417 barcode opgeslagen als PNG – voorbeeld van pdf417 barcode genereren](https://example.com/assets/pdf417-sample.png "genereer pdf417 barcode")
-
 *De bovenstaande alt‑tekst voldoet aan de image‑alt‑vereiste voor het primaire zoekwoord.*
 
 ## Veelvoorkomende variaties en randgevallen

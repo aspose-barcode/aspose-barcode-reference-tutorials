@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. Po wykonaniu zobaczysz komunikat w konsoli z pełną ścieżką do `MicroPdf417.png`. Otwórz plik — Twój kod kreskowy powinien wyglądać mniej więcej tak:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *Tekst alternatywny obrazu: Zrzut ekranu kodu MicroPDF417 zapisanego jako plik PNG.*
 
 > **Uwaga:** Powyższy adres URL to jedynie przykład. Zamień go na rzeczywisty adres obrazu, jeśli go hostujesz.

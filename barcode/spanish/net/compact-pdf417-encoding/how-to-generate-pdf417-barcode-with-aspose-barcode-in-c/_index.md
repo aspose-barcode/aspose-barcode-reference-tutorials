@@ -186,8 +186,6 @@ class Program
 
 Ejecutar el programa genera `CompactPdf417.png` en la carpeta raíz del proyecto. Abra el archivo con cualquier visor de imágenes; verá un código de barras PDF417 densamente empaquetado que codifica la cadena *Åspóse.Barcóde©*.
 
-![Captura de pantalla del código de barras PDF417 generado con Aspose.BarCode](placeholder-image.png "Código de barras PDF417 generado")
-
 *Texto alternativo de la imagen: Captura de pantalla del código de barras PDF417 generado con Aspose.BarCode* – este texto alternativo contiene la palabra clave principal para accesibilidad y SEO.
 
 ## Verificando el resultado

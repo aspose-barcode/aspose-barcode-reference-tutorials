@@ -174,8 +174,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Pdf417, ext
 
 Убедитесь, что `YOUR_DIRECTORY` существует и доступен для записи. После запуска программы вы должны увидеть файл, похожий на скриншот ниже.
 
-![Созданный штрихкод PDF417 с помощью C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Созданный штрихкод PDF417 с помощью C# PDF417 barcode generator")
-
 ---
 
 ## Использование **C# PDF417 barcode generator** – более глубокий взгляд

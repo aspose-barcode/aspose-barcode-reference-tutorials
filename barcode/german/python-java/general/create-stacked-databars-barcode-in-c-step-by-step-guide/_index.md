@@ -163,8 +163,6 @@ Das Ausführen des Programms erstellt zwei Dateien im Ausführungsordner:
 
 Sie können die PNG‑Dateien mit jedem Bildbetrachter öffnen, um zu überprüfen, dass der Barcode korrekt gerendert wird.
 
-![Gestapelte Databar-Barcode Beispiel](placeholder-image.png){alt="Gestapelte Databar-Barcode Beispiel"}
-
 ## Häufige Fragen und Sonderfälle
 
 | Frage | Antwort |

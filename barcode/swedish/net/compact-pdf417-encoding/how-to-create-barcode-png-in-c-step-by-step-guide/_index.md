@@ -173,8 +173,6 @@ class Program
 
 **Förväntad output** – Efter att ha kört programmet hittar du `CompactPdf417.png` i körningsmappen. Bilden innehåller en PDF417‑streckkod med tre kolumner som är tillräckligt kompakt för att passa på en standard 2 × 2 cm‑etikett samtidigt som den förblir fullt läsbar.
 
-![Create barcode PNG example](placeholder.png){alt="Skapa streckkod PNG med C#"}
-
 ## Hur man ställer in kolumner för olika datastorlekar (sekundärt nyckelord)
 
 Antalet kolumner påverkar både bredden och läsbarheten av streckkoden:

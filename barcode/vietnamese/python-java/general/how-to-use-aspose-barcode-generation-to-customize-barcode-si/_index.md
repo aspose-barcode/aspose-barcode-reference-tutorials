@@ -141,8 +141,6 @@ namespace BarcodeDemo
 
 **Kết quả mong đợi:** Sau khi chạy chương trình, bạn sẽ thấy tệp `DatabarBarHeight30Pixels.png` trong thư mục dự án. Hình ảnh hiển thị một mã GS1 DataBar Omni‑Directional rõ ràng với độ rộng tỷ lệ thuận với độ dài dữ liệu và chiều cao 30 px. Bạn có thể mở tệp bằng bất kỳ trình xem ảnh nào để xác nhận kích thước.
 
-![ví dụ tạo mã vạch Aspose hiển thị kích thước mã vạch tùy chỉnh](https://example.com/placeholder.png "ví dụ tạo mã vạch Aspose hiển thị kích thước mã vạch tùy chỉnh")
-
 *Văn bản thay thế hình ảnh:* *ví dụ tạo mã vạch Aspose hiển thị kích thước mã vạch tùy chỉnh* – mô tả kết quả hình ảnh của hướng dẫn.
 
 ## Mẹo thực tế và các lỗi thường gặp

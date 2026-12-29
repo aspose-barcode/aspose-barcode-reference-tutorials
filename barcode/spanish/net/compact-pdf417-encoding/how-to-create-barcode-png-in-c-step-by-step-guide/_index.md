@@ -175,8 +175,6 @@ class Program
 
 **Salida esperada** – Después de ejecutar el programa, encontrarás `CompactPdf417.png` en la carpeta de ejecución. La imagen contiene un código de barras PDF417 de tres columnas que es lo suficientemente compacto como para caber en una etiqueta estándar de 2 × 2 cm y sigue siendo totalmente escaneable.
 
-![Create barcode PNG example](placeholder.png){alt="Crear PNG de código de barras usando C#"}
-
 ## Cómo establecer columnas para diferentes tamaños de datos (palabra clave secundaria)
 
 El número de columnas influye tanto en el ancho como en la legibilidad del código de barras:

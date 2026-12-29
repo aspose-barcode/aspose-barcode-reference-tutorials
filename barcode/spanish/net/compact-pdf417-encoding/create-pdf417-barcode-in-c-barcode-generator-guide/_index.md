@@ -174,8 +174,6 @@ Finalmente, escribe la imagen en disco. La biblioteca admite PNG, JPEG, BMP y va
 
 Asegúrate de que `YOUR_DIRECTORY` exista y sea escribible. Después de ejecutar el programa deberías ver un archivo similar a la captura de pantalla a continuación.
 
-![Código de barras PDF417 generado con el generador de códigos de barras PDF417 para C#](https://example.com/images/pdf417-extended.png "Código de barras PDF417 generado con el generador de códigos de barras PDF417 para C#")
-
 ---
 
 ## Uso del **generador de códigos de barras PDF417 para C#** – análisis profundo

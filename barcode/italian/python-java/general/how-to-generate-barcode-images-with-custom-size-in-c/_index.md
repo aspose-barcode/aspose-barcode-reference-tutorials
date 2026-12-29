@@ -155,8 +155,6 @@ Eseguendo il programma vengono creati quattro file PNG nella cartella del proget
 
 Ogni immagine avrà un aspetto simile al segnaposto qui sotto (il grafico reale dipende dai dati numerici forniti).
 
-![Esempio di come generare barcode](https://example.com/placeholder.png "Esempio di come generare barcode")
-
 ## Domande comuni e casi limite
 
 | Domanda | Risposta |

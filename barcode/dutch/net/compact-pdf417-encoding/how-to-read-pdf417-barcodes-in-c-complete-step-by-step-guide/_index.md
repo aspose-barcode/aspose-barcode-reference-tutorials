@@ -81,8 +81,6 @@ PDF417 barcodes lezen is een veelvoorkomende eis bij het verwerken van verzendet
 
 > **Pro tip:** Plaats de afbeelding in een map relatief ten opzichte van de project‑root en stel de eigenschap **Copy to Output Directory** in op *Copy if newer* zodat het pad werkt tijdens het debuggen.
 
-![Hoe PDF417 barcode lezen met C#](https://example.com/placeholder-image.png)
-
 ## Hoe PDF417 barcode lezen in C# – de volledige code
 
 Hieronder staat een zelfstandige programma‑snippet die je in een console‑applicatie kunt plakken. Het maakt een barcode‑lezer aan, doorloopt elk gedecodeerd resultaat en print zowel standaard‑ als uitgebreide Macro PDF417‑velden.

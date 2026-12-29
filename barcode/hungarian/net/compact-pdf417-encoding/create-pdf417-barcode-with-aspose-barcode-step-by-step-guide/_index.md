@@ -158,8 +158,6 @@ namespace Pdf417Demo
 
 A program futtatása egy az alábbi ábrához hasonló PNG fájlt hoz létre.
 
-![PDF417 vonalkód létrehozása példa](https://example.com/images/pdf417-sample.png "PDF417 vonalkód létrehozása példa")
-
 *A kép egy tiszta PDF417 vonalkódot mutat három oszloppal és 2 px modulszélességgel.*
 
 ## PDF417 vonalkód generálása egyedi adathosszakkal

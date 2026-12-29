@@ -161,8 +161,6 @@ if __name__ == "__main__":
 * **Why a function?** – Việc đóng gói logic thành hàm làm cho **ví dụ barcode generator** có thể tái sử dụng. Bạn có thể gọi `create_postal_barcode` từ các module khác, truyền các chuỗi dữ liệu khác nhau, hoặc thay đổi định dạng đầu ra (ví dụ, `BarCodeImageFormat.Jpeg`) mà không cần viết lại các bước cốt lõi.
 * **Expected output** – Một tệp PNG tương tự như ảnh chụp màn hình bên dưới (hình ảnh thực tế không được hiển thị ở đây, nhưng bạn sẽ thấy một mã vạch Planet sạch sẽ khi mở tệp).
 
-![Python script creating a postal barcode using Aspose.BarCode](placeholder-image.png "create postal barcode example")
-
 ## Các câu hỏi thường gặp và xử lý trường hợp đặc biệt
 
 | Question | Answer |

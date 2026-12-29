@@ -245,8 +245,6 @@ namespace BarcodeDemo
 
 تشغيل هذا البرنامج ينتج ملف PNG يبدو هكذا (توضيحي):
 
-![باركود DataBar Omni‑Directional تم إنشاؤه في C#](https://example.com/og-image.png "باركود DataBar Omni‑Directional تم إنشاؤه في C#")
-
 *نص بديل للصورة*: **باركود DataBar Omni‑Directional تم إنشاؤه في C#** (يتطابق مع `og_image_alt`).
 
 ## الخلاصة

@@ -167,8 +167,6 @@ Assurez‑vous que le dossier `output` existe ou créez‑le avec `os.makedirs("
 
 Lorsque vous ouvrez `extended_codetext.png`, vous devez voir un code‑barres Code 128 qui encode la chaîne numérique `1234567890` suivie des caractères chinois « 特殊字符 ». Scanner le code‑barres avec un lecteur moderne qui respecte l'ECI renverra la chaîne mixte originale.
 
-![Code‑barres généré avec l'exemple de génération de code‑barres](https://example.com/images/barcode-sample.png){: .align-center alt="Code‑barres généré avec l'exemple de génération de code‑barres"}
-
 ## Questions fréquentes et cas particuliers
 
 ### Et si j'ai besoin d'un jeu de caractères différent ?

@@ -82,8 +82,6 @@ A PDF417 vonalkódok olvasása gyakori igény szállítmánycímkék, beszálló
 
 > **Pro tipp:** Helyezze a képet a projekt gyökérkönyvtárához relatív mappába, és állítsa be a **Copy to Output Directory** tulajdonságot *Copy if newer* értékre, hogy az útvonal hibátlanul működjön hibakeresés közben.
 
-![Hogyan olvassuk be a PDF417 vonalkódot C#‑ban](https://example.com/placeholder-image.png)
-
 ## Hogyan olvassuk be a PDF417 vonalkódot C#‑ban – a teljes kód
 
 Az alábbi önálló programot beillesztheti egy konzolalkalmazásba. Létrehozza a vonalkódolvasót, végigiterál minden dekódolt eredményen, és kiírja a szabványos és a kiterjesztett Macro PDF417 mezőket.

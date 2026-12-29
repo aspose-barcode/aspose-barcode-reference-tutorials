@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Du bör se bekräftelseraden och en `Planet_100px.png`‑fil i `output`‑mappen. Öppna den med någon bildvisare – du ser en skarp Planet‑streckkod redo för skanning.
 
-![Skapa barcode png exempel](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Skapa barcode png exempel")
-
 *Bild‑alternativtext: “Skärmdump av en genererad Planet‑streckkod sparad som en PNG‑fil”* – detta uppfyller kravet på bild‑alt.
 
 ## Generera streckkod från data – djupare genomgång

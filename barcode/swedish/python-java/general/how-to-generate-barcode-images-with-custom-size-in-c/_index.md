@@ -152,8 +152,6 @@ När programmet körs skapas fyra PNG-filer i projektmappen:
 
 Varje bild kommer att se liknande ut som platshållaren nedan (den faktiska grafiken beror på de numeriska data du angav).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 *Bildens alt‑text innehåller huvudnyckelordet för tillgänglighet och SEO.*
 
 ## Vanliga frågor och edge cases

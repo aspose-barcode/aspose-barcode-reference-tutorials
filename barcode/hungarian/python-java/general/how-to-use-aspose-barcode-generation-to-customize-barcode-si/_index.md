@@ -142,8 +142,6 @@ namespace BarcodeDemo
 
 **Várható kimenet:** A program futtatása után megtalálod a `DatabarBarHeight30Pixels.png` fájlt a projekt mappájában. A kép egy tiszta GS1 DataBar Omni‑Directional vonalkódot mutat, amelynek szélessége arányos az adat hosszával, magassága pedig 30 px. A fájlt bármely képnézővel megnyithatod a méretek ellenőrzéséhez.
 
-![aspose vonalkódgenerálási példa a testreszabott vonalkód méretével](https://example.com/placeholder.png "aspose vonalkódgenerálási példa a testreszabott vonalkód méretével")
-
 *Kép alt szöveg:* *aspose vonalkódgenerálási példa a testreszabott vonalkód méretével* – ez leírja a tutorial vizuális eredményét.
 
 ## Gyakorlati tippek és gyakori buktatók

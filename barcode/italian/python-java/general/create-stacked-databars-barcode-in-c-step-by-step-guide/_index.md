@@ -163,8 +163,6 @@ L'esecuzione del programma crea due file nella cartella di esecuzione:
 
 Puoi aprire i file PNG con qualsiasi visualizzatore di immagini per verificare che il barcode venga renderizzato correttamente.
 
-![Create stacked databars barcode example](placeholder-image.png){alt="Esempio di creazione di barcode stacked databars"}
-
 ## Domande frequenti e casi particolari
 
 | Domanda | Risposta |

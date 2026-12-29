@@ -173,8 +173,6 @@ namespace BarcodeDemo
 
 두 이미지 모두 GTIN‑14 값 `12345678901231`을 인코딩한 선명한 DataBar Stacked Omnidirectional 바코드를 포함합니다. PNG 파일은 이미지 뷰어에서 열어 시각적 품질을 확인할 수 있습니다.
 
-![C#와 Aspose.BarCode를 사용하여 만든 샘플 바코드 이미지](https://example.com/placeholder.png){.align-center width=400 alt="C#와 Aspose.BarCode를 사용하여 만든 샘플 바코드 이미지"}
-
 *위의 alt 텍스트는 주요 키워드를 포함하고 있어 검색 엔진과 스크린 리더 모두에 도움이 됩니다.*
 
 ## 추가 고려 사항 및 모범 사례 팁

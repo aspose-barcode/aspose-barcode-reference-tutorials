@@ -100,8 +100,6 @@ class Pdf417Demo
 
 Futtassa a programot (`dotnet run`). A `Pdf417Default.png` fájlt a projekt mappájában találja. A kép megnyitása egy szabványos PDF417 vonalkódot mutat, amely készen áll a beolvasásra.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="PDF417 vonalkód létrehozása példa, alapértelmezett elrendezés megjelenítése"}
-
 ## 3. lépés: PDF417 generálása egyedi méretekkel
 
 Néha egy fix méretű címke vagy UI komponens speciális vonalkód lábnyomot igényel. Itt válik elengedhetetlenné a **pdf417 egyedi oszlopokkal és sorokkal való generálása**.

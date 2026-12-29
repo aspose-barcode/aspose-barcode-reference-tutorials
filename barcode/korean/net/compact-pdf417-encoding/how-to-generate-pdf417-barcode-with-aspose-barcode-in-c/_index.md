@@ -185,8 +185,6 @@ class Program
 
 프로그램을 실행하면 프로젝트 루트 폴더에 `CompactPdf417.png`가 생성됩니다. 이미지 뷰어로 열면 문자열 *Åspóse.Barcóde©*를 인코딩한 촘촘한 PDF417 바코드를 확인할 수 있습니다.
 
-![Aspose.BarCode를 사용하여 생성된 PDF417 바코드 스크린샷](placeholder-image.png "Generated PDF417 barcode")
-
 *이미지 대체 텍스트: Aspose.BarCode를 사용하여 생성된 PDF417 바코드 스크린샷* – 이 대체 텍스트는 접근성과 SEO를 위해 주요 키워드를 포함합니다.
 
 ## 결과 확인 방법

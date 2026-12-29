@@ -142,8 +142,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![Macro PDF417 vonalkód, amelyet az Aspose.BarCode C#-ban generált](placeholder-image.png "Macro PDF417 vonalkód C#-val létrehozva")
-
 *Image alt text (for SEO and accessibility):* **create macro PDF417 barcode** – képernyőkép egy C#-ban létrehozott macro PDF417 vonalkódról.
 
 ## Teljes, futtatható példa

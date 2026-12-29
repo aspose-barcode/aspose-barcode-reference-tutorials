@@ -152,8 +152,6 @@ class Program
 
 執行程式後會產生如下圖所示的 PNG 檔案：
 
-![產生的 PDF417 條碼範例](https://example.com/placeholder-image.png "使用自訂尺寸產生並儲存為 PNG 的 PDF417 條碼")
-
 *替代文字*：**使用 C# 產生的 PDF417 條碼範例，顯示自訂尺寸並儲存為 PNG** – 這符合 **create PDF417 barcode** 的影像可及性需求。
 
 ## 常見變體與邊緣案例

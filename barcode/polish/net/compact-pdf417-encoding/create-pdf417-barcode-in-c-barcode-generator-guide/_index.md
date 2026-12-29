@@ -174,8 +174,6 @@ Na koniec zapisz obraz na dysku. Biblioteka obsługuje PNG, JPEG, BMP oraz kilka
 
 Upewnij się, że `YOUR_DIRECTORY` istnieje i jest zapisywalny. Po uruchomieniu programu powinieneś zobaczyć plik podobny do zrzutu ekranu poniżej.
 
-![Wygenerowany kod kreskowy PDF417 utworzony przy użyciu generatora kodów kreskowych PDF417 w C#](https://example.com/images/pdf417-extended.png "Wygenerowany kod kreskowy PDF417 utworzony przy użyciu generatora kodów kreskowych PDF417 w C#")
-
 ---
 
 ## Użycie **generatora kodów kreskowych PDF417 w C#** – głębsze spojrzenie

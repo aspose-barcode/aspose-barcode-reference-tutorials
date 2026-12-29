@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Po spuštění programu vznikne PNG soubor podobný ilustraci níže.
 
-![Vytvoření příkladu čárového kódu PDF417](https://example.com/images/pdf417-sample.png "Vytvoření příkladu čárového kódu PDF417")
-
 *Obrázek zobrazuje čistý čárový kód PDF417 se třemi sloupci a šířkou modulu 2 px.*
 
 ## Jak generovat PDF417 čárový kód s vlastní délkou dat

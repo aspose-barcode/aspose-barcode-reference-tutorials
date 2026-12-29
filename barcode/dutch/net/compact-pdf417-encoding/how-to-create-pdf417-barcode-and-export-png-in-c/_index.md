@@ -154,8 +154,6 @@ class Program
 
 Het uitvoeren van het programma genereert een PNG‑bestand dat er als volgt uitziet:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt‑tekst*: **Voorbeeld PDF417‑barcode gegenereerd met C# met aangepaste afmetingen opgeslagen als PNG** – dit voldoet aan de **create PDF417 barcode**‑vereiste voor beeldtoegankelijkheid.
 
 ## Veelvoorkomende variaties en randgevallen

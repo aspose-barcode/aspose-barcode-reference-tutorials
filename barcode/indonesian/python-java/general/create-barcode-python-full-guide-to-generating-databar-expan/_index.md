@@ -230,8 +230,6 @@ Buka salah satu file dengan penampil gambar favorit Anda. Anda akan melihat pola
 
 Berikut adalah gambar placeholder yang menggambarkan tampilan barcode yang dihasilkan:
 
-![create barcode python example](placeholder.png){alt="Tangkapan layar output create barcode python yang menampilkan gambar barcode Databar Expanded Stacked"}
-
 Jika Anda ingin memverifikasi keterbacaan, gunakan aplikasi pemindai barcode smartphone gratis dan arahkan ke PNG. Itu harus mendekode string numerik yang tertanam (pustaka menggunakan placeholder default; Anda dapat menggantinya dengan mengatur `generator.Text = "123456789012"` sebelum menyimpan).
 
 ---

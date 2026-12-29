@@ -163,8 +163,6 @@ if __name__ == "__main__":
 * **Miért függvény?** – A logika kapszulázása újrahasználhatóvá teszi a **vonalkód-generátor példát**. Meghívhatod a `create_postal_barcode` függvényt más modulokból, különböző adatkarakterláncokat adva át, vagy megváltoztathatod a kimeneti formátumot (pl. `BarCodeImageFormat.Jpeg`) anélkül, hogy újraírnád a fő lépéseket.
 * **Várható kimenet** – Egy PNG fájl, amely hasonló az alábbi képernyőképen láthatóhoz (a tényleges kép itt nincs megjelenítve, de a fájl megnyitásakor egy tiszta Planet vonalkódot látsz).
 
-![Python szkript, amely postai vonalkódot hoz létre az Aspose.BarCode segítségével](placeholder-image.png "postai vonalkód létrehozásának példája")
-
 ## Gyakori kérdések és szélsőséges esetek kezelése
 
 | Kérdés | Válasz |

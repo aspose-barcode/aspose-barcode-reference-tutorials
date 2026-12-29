@@ -144,8 +144,6 @@ Untuk memastikan barcode mengenkode data yang dimaksud, Anda dapat menggunakan a
 
 **Output yang diharapkan** – gambar PNG serupa dengan ini (illustrasi):
 
-![Generated PDF417 barcode saved as PNG – generate pdf417 barcode example](https://example.com/assets/pdf417-sample.png "generate pdf417 barcode")
-
 *Teks alt di atas memenuhi persyaratan alt‑image untuk kata kunci utama.*
 
 ## Variasi umum dan kasus tepi

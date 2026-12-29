@@ -187,8 +187,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 Saat Anda menjalankan program, Anda akan menemukan file PNG yang terlihat mirip dengan ilustrasi di bawah.
 
-![MacroPdf417 barcode generated with Aspose in C#](placeholder-image.png){.img-fluid alt="cara menghasilkan barcode dengan Aspose di C#"}
-
 > **Output yang diharapkan:** PNG berukuran 300 × 150 piksel yang menampilkan barcode MacroPdf417 yang mengenkode teks “Sample” bersama dengan metadata makro yang Anda berikan.
 
 ## Contoh lengkap yang dapat dijalankan

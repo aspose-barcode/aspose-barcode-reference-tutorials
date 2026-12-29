@@ -174,8 +174,6 @@ Akhirnya, tulis gambar ke disk. Perpustakaan ini mendukung PNG, JPEG, BMP, dan b
 
 Pastikan `YOUR_DIRECTORY` ada dan dapat ditulisi. Setelah menjalankan program Anda seharusnya melihat file yang mirip dengan tangkapan layar di bawah ini.
 
-![Barcode PDF417 yang dihasilkan dengan generator barcode PDF417 C#](https://example.com/images/pdf417-extended.png "Barcode PDF417 yang dihasilkan dengan generator barcode PDF417 C#")
-
 ---
 
 ## Menggunakan **generator barcode PDF417 C#** – penjelasan mendalam

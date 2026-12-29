@@ -154,8 +154,6 @@ class Program
 
 Menjalankan program menghasilkan file PNG yang terlihat seperti ini:
 
-![Contoh barcode PDF417 yang dihasilkan](https://example.com/placeholder-image.png "Barcode PDF417 yang dihasilkan dengan dimensi khusus disimpan sebagai PNG")
-
 *Teks alternatif*: **Contoh barcode PDF417 yang dihasilkan dengan C# menampilkan dimensi khusus yang disimpan sebagai PNG** – ini memenuhi persyaratan **membuat barcode PDF417** untuk aksesibilitas gambar.
 
 ## Variasi umum dan kasus tepi

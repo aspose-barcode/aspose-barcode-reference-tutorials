@@ -166,8 +166,6 @@ print(f"Barcode saved as {output_path}")
 
 जब आप `extended_codetext.png` खोलेंगे, तो आपको एक Code 128 बारकोड दिखेगा जो संख्यात्मक स्ट्रिंग `1234567890` के बाद चीनी अक्षर “特殊字符” को एन्कोड करता है। आधुनिक स्कैनर जो ECI को सपोर्ट करता है, वह मूल मिश्रित स्ट्रिंग वापस देगा।
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="बारकोड जनरेट करने के उदाहरण के साथ उत्पन्न बारकोड"}
-
 ## Common questions and edge cases
 
 ### What if I need a different character set?

@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Running the program produces a PNG file similar to the illustration below.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *The image shows a clear PDF417 barcode with three columns and a module width of 2 px.*
 
 ## How to generate PDF417 barcode with custom data lengths

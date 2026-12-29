@@ -110,8 +110,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Το παραγόμενο αρχείο φαίνεται ως εξής:
 
-![Παράδειγμα αλλαγής μεγέθους barcode](https://example.com/images/databar-30px.png){: .align-center alt="Παράδειγμα αλλαγής μεγέθους barcode – 30 pixel height"}
-
 ## Βήμα 5: Αλλάξτε το ύψος της γραμμής για να δημιουργήσετε μεγαλύτερο barcode
 
 Για να δείξετε **πώς να αλλάξετε το μέγεθος του barcode** δυναμικά, προσαρμόστε την ιδιότητα `BarHeight` και αποθηκεύστε ξανά. Αυτό **δεν** απαιτεί τη δημιουργία νέου αντικειμένου `BarcodeGenerator`; απλώς τροποποιείτε το υπάρχον αντικείμενο.
@@ -134,8 +132,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | Όνομα αρχείου                     | Ύψος γραμμής (px) | Οπτικό αποτέλεσμα |
 |-----------------------------------|-------------------|--------------------|
-| `DatabarBarHeight30Pixels.png`    | 30                | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 pixel DataBar Omni‑directional barcode"} |
-| `DatabarBarHeight60Pixels.png`    | 60                | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 pixel DataBar Omni‑directional barcode"} |
+| `DatabarBarHeight30Pixels.png`    | 30                |  |
+| `DatabarBarHeight60Pixels.png`    | 60                |  |
 
 Και οι δύο εικόνες είναι έγκυρα GS1‑128 DataBar barcodes έτοιμα για σάρωση.
 

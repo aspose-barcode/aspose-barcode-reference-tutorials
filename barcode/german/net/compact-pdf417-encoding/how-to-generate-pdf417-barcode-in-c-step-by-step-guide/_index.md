@@ -131,8 +131,6 @@ Zum Schluss schreiben wir den Barcode in eine Datei. Hier verwenden wir PNG, wei
 
 Beim Ausführen des Programms wird `LayoutPdf417.png` im Ausgabeverzeichnis des Projekts erstellt. Das Bild sieht folgendermaßen aus:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="Beispiel für die Erzeugung eines PDF417-Barcodes mit 4 Spalten und 9 Zeilen"}
-
 *Hinweis*: Wenn Sie ein anderes Bildformat benötigen (JPEG, BMP, TIFF), ersetzen Sie `BarCodeImageFormat.Png` durch den entsprechenden Enum‑Wert.
 
 ## Wie man PDF417 erzeugt – alternative Datenquellen

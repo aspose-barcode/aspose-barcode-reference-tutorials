@@ -124,8 +124,6 @@ print(f"Barcode saved to {output_path}")
 
 결과 PNG는 다음과 같습니다 (예시 이미지):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="생성된 Planet 우편 바코드가 PNG로 저장된 스크린샷"}
-
 *이미지는 어두운 바탕에 밝은 바코드가 명확한 수직 막대로 표시되어 Planet 사양에 맞습니다.*
 
 ## 일반적인 변형 처리

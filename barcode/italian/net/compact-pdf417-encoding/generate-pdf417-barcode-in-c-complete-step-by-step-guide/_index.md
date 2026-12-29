@@ -40,7 +40,6 @@ Hai mai avuto bisogno di **generare un codice a barre PDF417** ma non eri sicuro
 
 In questo tutorial vedremo come **generare un codice a barre da testo**, regolare le dimensioni del codice a barre e impostare dimensioni personalizzate del codice a barre — tutto usando la popolare libreria Aspose.BarCode. Alla fine avrai un esempio pronto da eseguire da inserire in qualsiasi progetto .NET.
 
-![Esempio di generazione codice a barre PDF417](https://example.com/og-image.png "Esempio di generazione codice a barre PDF417")
 [Esempio di generazione codice a barre PDF417](https://example.com/og-image.png "Esempio di generazione codice a barre PDF417")
 
 ## Risposte rapide

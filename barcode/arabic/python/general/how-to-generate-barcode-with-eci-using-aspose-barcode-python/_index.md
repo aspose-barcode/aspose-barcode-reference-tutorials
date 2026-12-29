@@ -164,8 +164,6 @@ print(f"Barcode saved as {output_path}")
 
 عند فتح `extended_codetext.png`، يجب أن ترى باركود Code 128 يشفّر السلسلة الرقمية `1234567890` متبوعة بالأحرف الصينية “特殊字符”. مسح الباركود باستخدام ماسح حديث يدعم ECI سيعيد السلسلة المختلطة الأصلية.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="باركود تم إنشاؤه باستخدام مثال كيفية إنشاء باركود"}
-
 ## الأسئلة الشائعة والحالات الخاصة
 
 ### ماذا لو احتجت إلى مجموعة أحرف مختلفة؟

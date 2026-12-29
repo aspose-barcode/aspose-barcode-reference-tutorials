@@ -109,8 +109,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Výsledný soubor vypadá takto:
 
-![Jak změnit velikost čárového kódu – příklad](https://example.com/images/databar-30px.png){: .align-center alt="Jak změnit velikost čárového kódu – 30 pixelová výška"}
-
 ## Krok 5: Změna výšky čáry pro vytvoření většího čárového kódu
 
 Abychom demonstrovali **jak změnit velikost čárového kódu** dynamicky, upravte vlastnost `BarHeight` a znovu uložte. Není nutné vytvářet novou instanci `BarcodeGenerator`; stačí upravit existující objekt.
@@ -133,8 +131,8 @@ Nyní máte dva PNG soubory — jeden s 30 px a druhý s 60 px — u
 
 | Název souboru                     | Výška čáry (px) | Vizuální výsledek |
 |-----------------------------------|----------------|-------------------|
-| `DatabarBarHeight30Pixels.png`    | 30             | ![30 px čárový kód](https://example.com/images/databar-30px.png){: alt="30 pixelový DataBar Omni‑directional čárový kód"} |
-| `DatabarBarHeight60Pixels.png`    | 60             | ![60 px čárový kód](https://example.com/images/databar-60px.png){: alt="60 pixelový DataBar Omni‑directional čárový kód"} |
+| `DatabarBarHeight30Pixels.png`    | 30             |  |
+| `DatabarBarHeight60Pixels.png`    | 60             |  |
 
 Oba obrázky jsou platné GS1‑128 DataBar čárové kódy připravené ke skenování.
 

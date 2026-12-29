@@ -101,8 +101,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Verwachte output**: `PostalPlanetFilledBars.png` toont een klassieke Planet barcode waarbij elke staaf is gevuld.  
 
-![Voorbeeld van een gemaakte postal planet barcode met gevulde staven](https://example.com/filled-bars.png "Voorbeeld van een gemaakte postal planet barcode met gevulde staven")
-
 *Waarom dit belangrijk is*: Gevulde staven zijn de industriestandaard voor de meeste postscanners. Het gebruik van PNG zorgt ervoor dat de afbeelding scherp blijft bij het afdrukken.
 
 ## Stap 5: Maak een tweede generator voor lege staven
@@ -136,8 +134,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Verwachte output**: `PostalPlanetEmptyBars.png` toont hetzelfde Planet‑patroon, maar de staven zijn leeg (wit) terwijl de achtergrond zwart is.
-
-![Voorbeeld van een gemaakte postal planet barcode met lege staven](https://example.com/empty-bars.png "Voorbeeld van een gemaakte postal planet barcode met lege staven")
 
 ## Verifieer de resultaten
 

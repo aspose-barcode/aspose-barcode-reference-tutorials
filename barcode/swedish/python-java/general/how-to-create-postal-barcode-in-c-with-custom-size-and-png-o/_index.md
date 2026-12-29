@@ -121,8 +121,6 @@ När du kör programmet visas filen `PostalRM4SCCCustomSize.png` i den angivna k
 
 ### Förväntad utdata
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Bildbeskrivning*: En svart‑på‑vit RM4SCC‑streckkod med en bredd på cirka 120 px och en höjd på 30 px, sparad som en PNG‑fil.
 
 ## Förstå barcode‑generatorns C#‑API

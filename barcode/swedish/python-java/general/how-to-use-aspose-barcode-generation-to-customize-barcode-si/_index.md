@@ -142,8 +142,6 @@ namespace BarcodeDemo
 
 **Förväntat resultat:** Efter att ha kört programmet hittar du `DatabarBarHeight30Pixels.png` i projektmappen. Bilden visar en tydlig GS1 DataBar Omni‑Directional streckkod med en bredd som är proportionell mot datalängden och en höjd på 30 px. Du kan öppna filen med vilken bildvisare som helst för att bekräfta dimensionerna.
 
-![aspose barcode generation‑exempel som visar anpassad streckkodsstorlek](https://example.com/placeholder.png "aspose barcode generation‑exempel som visar anpassad streckkodsstorlek")
-
 *Bildtext:* *aspose barcode generation‑exempel som visar anpassad streckkodsstorlek* – detta beskriver det visuella resultatet av handledningen.
 
 ## Praktiska tips och vanliga fallgropar

@@ -186,8 +186,6 @@ class Program
 
 Menjalankan program akan menghasilkan `CompactPdf417.png` di folder root proyek. Buka file tersebut dengan penampil gambar apa saja; Anda akan melihat barcode PDF417 yang rapat yang mengenkode string *Åspóse.Barcóde©*.
 
-![Screenshot of generated PDF417 barcode using Aspose.BarCode](placeholder-image.png "Generated PDF417 barcode")
-
 *Teks alt gambar: Tangkapan layar barcode PDF417 yang dihasilkan menggunakan Aspose.BarCode* – teks alt ini mengandung kata kunci utama untuk aksesibilitas dan SEO.
 
 ## Memverifikasi hasilnya

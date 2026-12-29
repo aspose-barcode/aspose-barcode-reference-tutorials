@@ -197,8 +197,6 @@ Měli byste vidět zprávy v konzoli potvrzující, že byly uloženy dva soubor
 
 Níže je vizuální reprezentace, jak vypadá verze s vyplněnými pruhy (obrázek slouží jen k ilustraci; váš skutečný výstup se může mírně lišit v závislosti na nastavení DPI).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: příklad vytvoření obrázku planetárního čárového kódu ukazující PNG planetárního čárového kódu s vyplněnými pruhy.*
 
 ## Krok 4: Úprava čárového kódu – Běžné varianty

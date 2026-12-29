@@ -194,8 +194,6 @@ Je zou console‑berichten moeten zien die bevestigen dat de twee bestanden zijn
 
 Hieronder zie je een visuele weergave van hoe de gevulde versie eruitziet (de afbeelding is alleen ter illustratie; je daadwerkelijke output kan enigszins afwijken afhankelijk van de DPI‑instellingen).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt‑tekst: voorbeeld van create planet barcode image die een PNG van een Planet‑barcode met gevulde strepen toont.*
 
 ## Stap 4: De barcode aanpassen – Veelvoorkomende variaties

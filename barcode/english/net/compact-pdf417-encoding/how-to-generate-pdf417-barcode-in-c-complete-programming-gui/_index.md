@@ -143,8 +143,6 @@ To confirm that the barcode encodes the intended data, you can use any free PDF4
 
 **Expected output** – a PNG image similar to this (illustrative):
 
-![Generated PDF417 barcode saved as PNG – generate pdf417 barcode example](https://example.com/assets/pdf417-sample.png "generate pdf417 barcode")
-
 *The alt text above satisfies the image‑alt requirement for the primary keyword.*
 
 ## Common variations and edge cases

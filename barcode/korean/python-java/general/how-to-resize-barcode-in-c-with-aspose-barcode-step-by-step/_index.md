@@ -107,8 +107,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 생성된 파일은 다음과 같습니다:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="바코드 크기 조정 예제 – 30 픽셀 높이"}
-
 ## 5단계: 바 높이를 변경하여 더 큰 바코드 만들기
 
 **바코드 크기 조정 방법**을 동적으로 보여주기 위해 `BarHeight` 속성을 조정하고 다시 저장합니다. 이는 새로운 `BarcodeGenerator` 인스턴스를 만들 필요가 **없으며**, 기존 객체를 수정하면 됩니다.
@@ -131,8 +129,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | 파일 이름 | 바 높이 (px) | 시각적 결과 |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30 | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 픽셀 DataBar Omni‑directional 바코드"} |
-| `DatabarBarHeight60Pixels.png`| 60 | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 픽셀 DataBar Omni‑directional 바코드"} |
+| `DatabarBarHeight30Pixels.png`| 30 |  |
+| `DatabarBarHeight60Pixels.png`| 60 |  |
 
 두 이미지 모두 스캔 가능한 유효한 GS1‑128 DataBar 바코드입니다.
 

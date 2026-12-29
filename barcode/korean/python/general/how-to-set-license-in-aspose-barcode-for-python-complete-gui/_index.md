@@ -79,8 +79,6 @@ Python .NET에서 코딩할 때 Aspose.BarCode의 **라이선스 설정 방법
 
 끝까지 읽으면 어떤 프로젝트에든 넣어 사용할 수 있는 독립형 스크립트를 얻게 되며, 각 라인이 왜 중요한지 정확히 알게 됩니다.
 
-![Aspose.BarCode Python 예제에서 라이선스 설정 방법](image-placeholder.png "Aspose.BarCode Python 예제에서 라이선스 설정 방법")
-
 ## 라이선스 설정 방법 – 개요 및 전제 조건
 
 코드에 들어가기 전에 환경이 준비됐는지 확인해 봅시다:

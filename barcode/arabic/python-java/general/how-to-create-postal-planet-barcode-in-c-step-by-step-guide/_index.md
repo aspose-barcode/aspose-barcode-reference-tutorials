@@ -102,8 +102,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **الناتج المتوقع**: `PostalPlanetFilledBars.png` يظهر رمز شريطي Planet كلاسيكي حيث كل شريط مملوء.  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *لماذا هذا مهم*: الشرائط المملوءة هي المظهر القياسي في معظم ماسحات البريد. استخدام PNG يضمن بقاء الصورة حادة عند الطباعة.
 
 ## الخطوة 5: إنشاء مولد ثانٍ للشرائط الفارغة
@@ -137,8 +135,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **الناتج المتوقع**: `PostalPlanetEmptyBars.png` يعرض نفس نمط Planet، لكن الشرائط فارغة (بيضاء) بينما الخلفية سوداء.
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## التحقق من النتائج
 

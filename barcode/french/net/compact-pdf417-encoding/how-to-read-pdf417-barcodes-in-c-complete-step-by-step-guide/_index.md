@@ -83,8 +83,6 @@ Lire les codes-barres PDF417 est une exigence courante lors du traitement d’é
 
 > **Conseil pro :** Placez l'image dans un dossier relatif à la racine de votre projet et définissez sa propriété **Copy to Output Directory** sur *Copy if newer* afin que le chemin fonctionne lors du débogage.
 
-![Comment lire le code-barres PDF417 avec C#](https://example.com/placeholder-image.png)
-
 ## Comment lire le code-barres PDF417 en C# – le code complet
 
 Voici un programme autonome que vous pouvez coller dans une application console. Il crée un lecteur de code-barres, parcourt chaque résultat décodé et affiche à la fois les champs standards et étendus du Macro PDF417.

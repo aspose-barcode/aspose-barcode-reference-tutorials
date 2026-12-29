@@ -123,8 +123,6 @@ print(f"Barcode saved to {output_path}")
 
 產生的 PNG 如下（示意佔位圖）：
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="已儲存為 PNG 的 Planet 郵政條碼截圖"}
-
 *此圖顯示深色條碼於淺色背景上，垂直條紋清晰，符合 Planet 規範。*
 
 ## 處理常見變化

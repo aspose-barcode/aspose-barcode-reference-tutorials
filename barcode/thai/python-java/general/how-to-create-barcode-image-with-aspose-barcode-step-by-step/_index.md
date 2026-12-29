@@ -118,8 +118,6 @@ Aspose.Barcode รองรับ PNG, JPEG, BMP, GIF, และ TIFF. PNG เ�
 
 PNG ที่บันทึกไว้จะมีลักษณะคล้ายภาพด้านล่าง (ภาพจริงจะถูกสร้างบนเครื่องของคุณ):
 
-![Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode](https://example.com/placeholder.png "Sample barcode image generated with Aspose.Barcode showing a Planet postal barcode")
-
 *Alt text:* **create barcode image** – บาร์โค้ดไปรษณีย์แบบ Planet ที่มีความกว้างโมดูล 4 px และความสูง 100 px.
 
 ## ขั้นตอนที่ 6: ตัวเลือก – ปรับคุณสมบัติเชิงภาพเพิ่มเติม

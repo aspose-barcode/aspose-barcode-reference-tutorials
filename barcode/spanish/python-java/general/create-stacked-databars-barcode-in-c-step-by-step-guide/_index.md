@@ -163,8 +163,6 @@ Al ejecutar el programa se crean dos archivos en la carpeta de ejecución:
 
 Puedes abrir los archivos PNG con cualquier visor de imágenes para verificar que el código de barras se renderiza correctamente.
 
-![Crear código de barras DataBar apilado ejemplo](placeholder-image.png){alt="Crear código de barras DataBar apilado ejemplo"}
-
 ## Preguntas frecuentes y casos límite
 
 | Pregunta | Respuesta |

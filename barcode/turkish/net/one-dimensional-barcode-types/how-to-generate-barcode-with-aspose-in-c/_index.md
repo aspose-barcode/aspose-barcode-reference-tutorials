@@ -186,8 +186,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 Programı çalıştırdığınızda, aşağıdaki görsele benzer bir PNG dosyası bulacaksınız.
 
-![Aspose ile C#'ta oluşturulan MacroPdf417 barkodu](placeholder-image.png){.img-fluid alt="Aspose ile C#'ta barkod nasıl oluşturulur"}
-
 > **Beklenen çıktı:** 300 × 150 piksel boyutunda, “Sample” metnini ve sağladığınız makro meta verilerini kodlayan bir MacroPdf417 barkodu PNG dosyası.
 
 ## Tam, çalıştırılabilir örnek

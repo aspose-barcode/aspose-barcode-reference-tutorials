@@ -176,8 +176,6 @@ if __name__ == "__main__":
 
 Spuštěním `python planet_barcode.py` se vytvoří PNG zobrazený níže.
 
-![PNG Planet čárový kód vygenerovaný v návodu na generátor čárových kódů](https://example.com/planet_barcode.png "PNG Planet čárový kód vygenerovaný v návodu na generátor čárových kódů")
-
 *Text alt obrázku:* **PNG Planet čárový kód vygenerovaný v návodu na generátor čárových kódů** (odpovídá požadované délce alt textu).
 
 ## Běžné varianty a okrajové případy

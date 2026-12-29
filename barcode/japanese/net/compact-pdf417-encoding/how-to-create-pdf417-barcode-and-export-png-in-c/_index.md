@@ -152,8 +152,6 @@ class Program
 
 プログラムを実行すると、以下のような PNG ファイルが生成されます：
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *代替テキスト*: **カスタムサイズで生成された C# のサンプル PDF417 バーコード（PNG 保存）** – これは画像アクセシビリティにおける **PDF417 バーコード作成** 要件を満たします。
 
 ## 一般的なバリエーションとエッジケース

@@ -170,8 +170,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Pdf417, ext
 
 ตรวจสอบให้แน่ใจว่า `YOUR_DIRECTORY` มีอยู่และสามารถเขียนได้ หลังจากรันโปรแกรมคุณควรเห็นไฟล์ที่คล้ายกับภาพหน้าจอด้านล่าง
 
-![บาร์โค้ด PDF417 ที่สร้างด้วย C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "บาร์โค้ด PDF417 ที่สร้างด้วย C# PDF417 barcode generator")
-
 ---
 
 ## การใช้ **C# PDF417 barcode generator** – การเจาะลึก

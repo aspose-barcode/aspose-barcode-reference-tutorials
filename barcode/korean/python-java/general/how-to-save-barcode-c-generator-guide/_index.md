@@ -215,8 +215,6 @@ namespace BarcodeDemo
 
 이러한 주제들은 오늘 다룬 동일한 **barcode generator c#** 기본 개념을 기반으로 합니다.
 
-![다양한 종횡비를 가진 DataBar 이미지들을 보여주는 C# 바코드 생성기 출력](placeholder.png)
-
 *이미지 설명: 다양한 종횡비를 가진 DataBar 이미지들을 보여주는 C# 바코드 생성기 출력.*
 
 ### 정리

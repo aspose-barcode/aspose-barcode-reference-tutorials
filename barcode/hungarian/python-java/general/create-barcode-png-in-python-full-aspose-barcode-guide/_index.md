@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 A konzolon meg kell jelennie a megerősítő sornak, és a `Planet_100px.png` fájlnak az `output` mappában. Nyisd meg bármely képnézővel – egy tiszta Planet vonalkódot látsz, amely készen áll a beolvasásra.
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *Image alt text: “Screenshot of a generated Planet barcode saved as a PNG file”* – ez teljesíti a kép‑alt követelményt.
 
 ## Generate barcode from data – mélyebb elemzés

@@ -176,8 +176,6 @@ Chạy chương trình sẽ tạo hai file PNG:
 
 Cả hai ảnh đều chứa một mã DataBar Stacked Omnidirectional sắc nét, mã hoá giá trị GTIN‑14 `12345678901231`. Bạn có thể mở các PNG bằng bất kỳ trình xem ảnh nào để kiểm tra chất lượng hình ảnh.
 
-![Sample barcode image created with C# using Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="Hình ảnh mã vạch mẫu được tạo bằng C# sử dụng Aspose.BarCode"}
-
 *Văn bản thay thế (alt text) ở trên bao gồm từ khóa chính, giúp cả công cụ tìm kiếm và trình đọc màn hình.*
 
 ## Các lưu ý bổ sung và mẹo thực hành tốt

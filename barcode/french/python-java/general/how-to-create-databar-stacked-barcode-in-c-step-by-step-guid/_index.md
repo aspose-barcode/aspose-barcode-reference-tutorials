@@ -123,8 +123,6 @@ La méthode `Save` écrit un fichier PNG dans le dossier défini précédemment.
 
 Le `DatabarAspectRatio15.png` généré ressemble à l’illustration ci‑dessous.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Texte alternatif :* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Étape 6 : Modifier le rapport d’aspect et enregistrer une deuxième image
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Résultat attendu pour le rapport d’aspect 30
 
 L’image `DatabarAspectRatio30.png` est plus haute, conservant la même largeur tout en augmentant la lisibilité pour les lecteurs à distance.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Texte alternatif :* `create databar stacked barcode image saved with aspect ratio 30`
 

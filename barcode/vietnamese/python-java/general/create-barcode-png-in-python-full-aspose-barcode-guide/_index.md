@@ -127,8 +127,6 @@ jython create_planet_barcode.py
 
 Bạn sẽ thấy dòng xác nhận và một tệp `Planet_100px.png` trong thư mục `output`. Mở nó bằng bất kỳ trình xem ảnh nào – bạn sẽ thấy một mã vạch Planet sắc nét, sẵn sàng để quét.
 
-![Ví dụ tạo barcode png](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Ví dụ tạo barcode png")
-
 *Văn bản thay thế hình ảnh: “Ảnh chụp màn hình của một mã vạch Planet đã được lưu dưới dạng tệp PNG”* – điều này đáp ứng yêu cầu alt‑image.
 
 ## Generate barcode from data – khám phá sâu hơn

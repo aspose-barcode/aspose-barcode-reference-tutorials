@@ -130,8 +130,6 @@ print(f"Barcode saved to {output_path}")
 
 Membuka `DatabarExpandedStacked_4x3.png` akan menampilkan barcode hitam‑putih kontras tinggi dengan matriks 4 × 3. Memindai gambar dengan pembaca barcode standar harus mengembalikan teks asli `"Databar Expanded Stacked long"`.
 
-![Python barcode generator output showing Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Output generator barcode Python menampilkan barcode Databar Expanded Stacked"}
-
 ## Skrip lengkap yang dapat dijalankan
 
 Menggabungkan semua bagian memberikan Anda satu skrip yang dapat Anda salin, tempel, dan jalankan:

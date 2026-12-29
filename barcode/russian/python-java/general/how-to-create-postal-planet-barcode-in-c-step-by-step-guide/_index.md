@@ -102,8 +102,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Ожидаемый результат**: `PostalPlanetFilledBars.png` показывает классический штрих‑код Planet, где каждая полоса заполнена.  
 
-![Пример созданного штрих‑кода Postal Planet с заполненными полосами](https://example.com/filled-bars.png "Пример созданного штрих‑кода Postal Planet с заполненными полосами")
-
 *Почему это важно*: Заполненные полосы являются отраслевым стандартом для большинства почтовых сканеров. Использование PNG гарантирует, что изображение останется чётким при печати.
 
 ## Шаг 5: Создайте второй генератор для пустых полос
@@ -137,8 +135,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Ожидаемый результат**: `PostalPlanetEmptyBars.png` отображает тот же шаблон Planet, но полосы пустые (белые), а фон чёрный.
-
-![Пример созданного штрих‑кода Postal Planet с пустыми полосами](https://example.com/empty-bars.png "Пример созданного штрих‑кода Postal Planet с пустыми полосами")
 
 ## Проверьте результаты
 

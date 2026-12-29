@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. A futtatás után a konzol kiírja a `MicroPdf417.png` teljes elérési útját. Nyisd meg a fájlt – a vonalkód nagyjából így néz ki:
 
-![A generált MicroPDF417 vonalkód PNG képernyőképe](https://example.com/placeholder.png "MicroPDF417 vonalkód PNG‑ként mentve")  
 *Kép alternatív szövege: A generált MicroPDF417 vonalkód PNG‑ként mentve.*
 
 > **Megjegyzés:** A helyőrző URL csak illusztráció. Ha saját képet hostolsz, cseréld le egy valós URL‑re.

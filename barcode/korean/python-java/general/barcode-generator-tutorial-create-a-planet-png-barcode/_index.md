@@ -175,8 +175,6 @@ if __name__ == "__main__":
 
 `python planet_barcode.py`를 실행하면 아래와 같은 PNG가 생성됩니다.
 
-![바코드 생성 튜토리얼로 만든 Planet 바코드 PNG](https://example.com/planet_barcode.png "바코드 생성 튜토리얼로 만든 Planet 바코드 PNG")
-
 *이미지 대체 텍스트:* **바코드 생성 튜토리얼로 만든 Planet 바코드 PNG** (필수 대체 텍스트 길이와 일치).
 
 ## 일반적인 변형 및 엣지 케이스

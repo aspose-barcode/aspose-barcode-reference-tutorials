@@ -164,8 +164,6 @@ print(f"Barcode saved as {output_path}")
 
 เมื่อคุณเปิดไฟล์ `extended_codetext.png` คุณควรเห็นบาร์โค้ด Code 128 ที่เข้ารหัสสตริงตัวเลข `1234567890` ตามด้วยอักขระจีน “特殊字符” การสแกนบาร์โค้ดด้วยสแกนเนอร์สมัยใหม่ที่รองรับ ECI จะคืนค่าข้อความผสมเดิม
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="บาร์โค้ดที่สร้างด้วยตัวอย่างวิธีสร้างบาร์โค้ด"}
-
 ## คำถามทั่วไปและกรณีขอบ
 
 ### ถ้าต้องการชุดอักขระอื่น?

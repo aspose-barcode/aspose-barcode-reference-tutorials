@@ -152,8 +152,6 @@ Menjalankan program akan membuat empat file PNG di folder proyek:
 
 Setiap gambar akan terlihat mirip dengan placeholder di bawah (grafik sebenarnya tergantung pada data numerik yang Anda berikan).
 
-![Cara menghasilkan barcode contoh](https://example.com/placeholder.png "Cara menghasilkan barcode contoh")
-
 ## Pertanyaan umum dan kasus tepi
 
 | Pertanyaan | Jawaban |

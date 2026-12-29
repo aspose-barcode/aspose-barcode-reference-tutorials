@@ -145,8 +145,6 @@ namespace Pdf417Demo
 
 プログラムを実行すると（`dotnet run`）、プロジェクト フォルダーに `CustomPdf417.png` が作成されます。PNG は次のようになります:
 
-![生成された PDF417 バーコード画像](https://example.com/images/pdf417-sample.png "C# を使用して PDF417 で生成されたバーコード画像のスクリーンショット")
-
 *Alt text:* **バーコード画像を作成** – C# で生成された PDF417 バーコードが PNG として保存されました。
 
 ---

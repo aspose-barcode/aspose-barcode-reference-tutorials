@@ -221,8 +221,6 @@ Ouvrez l'un ou l'autre fichier avec votre visualiseur d'images préféré. Vous 
 
 Voici une image de substitution qui illustre à quoi ressemble le code‑barres généré :
 
-![exemple de création de code-barres python](placeholder.png){alt="Capture d'écran de la sortie de création de code-barres python montrant une image de code-barres Databar Expanded Stacked"}
-
 Si vous souhaitez vérifier la lisibilité, utilisez une application gratuite de lecture de code‑barres sur smartphone et pointez‑la vers le PNG. Elle devrait décoder la chaîne numérique intégrée (la bibliothèque utilise un texte de substitution par défaut ; vous pouvez le remplacer en définissant `generator.Text = "123456789012"` avant l'enregistrement).
 
 ## Extension de l'exemple – De PNG à PDF ou SVG

@@ -107,8 +107,6 @@ print(f"Barcode saved to {output_path}")
 
 Depois de executar o script, você deverá ver um arquivo semelhante à imagem abaixo:
 
-![Exemplo de um código de barras postal criado salvo como arquivo PNG](https://example.com/images/postal-rm4scc.png "Código de barras postal criado em formato PNG")
-
 A imagem contém uma série de barras de quatro estados representando a string `123456`. Escaneando o PNG com um leitor de código de barras retorna os dados originais.
 
 ## Lidando com casos de borda comuns

@@ -135,8 +135,6 @@ Schließlich schreiben Sie den erzeugten Barcode in eine Datei. PNG bewahrt verl
 
 Wenn Sie das Programm ausführen, erscheint `Pdf417Layout.png` im Ausgabeverzeichnis des Projekts. Das Bild sieht folgendermaßen aus:
 
-![Generiertes PDF417 Barcode-Bild mit benutzerdefinierten Abmessungen](og_image_placeholder.png)
-
 *Bild‑Alt‑Text: Generiertes PDF417 Barcode-Bild mit benutzerdefinierten Abmessungen*  
 
 **Warum das wichtig ist:** Das Speichern als PNG stellt sicher, dass die exakt festgelegten Modul‑Abmessungen erhalten bleiben, was für nachgelagerte Scan‑Anwendungen entscheidend ist.

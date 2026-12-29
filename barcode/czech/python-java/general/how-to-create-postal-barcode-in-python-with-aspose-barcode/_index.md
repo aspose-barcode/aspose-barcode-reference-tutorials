@@ -164,8 +164,6 @@ if __name__ == "__main__":
 * **Proč funkce?** – Zapouzdření logiky dělá **příklad generátoru čárových kódů** znovupoužitelným. Můžete volat `create_postal_barcode` z jiných modulů, předat různé řetězce dat nebo změnit výstupní formát (např. `BarCodeImageFormat.Jpeg`) bez přepisování základních kroků.
 * **Očekávaný výstup** – Soubor PNG podobný snímku níže (skutečný obrázek zde není zobrazen, ale po otevření souboru uvidíte čistý čárový kód Planet).
 
-![Python skript vytvářející poštovní čárový kód pomocí Aspose.BarCode](placeholder-image.png "příklad vytvoření poštovního čárového kódu")
-
 ## Často kladené otázky a řešení okrajových případů
 
 | Otázka | Odpověď |

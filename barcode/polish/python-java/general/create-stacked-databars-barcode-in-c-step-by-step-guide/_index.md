@@ -163,8 +163,6 @@ Uruchomienie programu tworzy dwa pliki w folderze wykonywania:
 
 Możesz otworzyć pliki PNG dowolną przeglądarką obrazów, aby zweryfikować, że kod kreskowy renderuje się poprawnie.
 
-![Przykład kodu kreskowego stacked databars](placeholder-image.png){alt="Przykład kodu kreskowego stacked databars"}
-
 ## Częste pytania i przypadki brzegowe
 
 | Pytanie | Odpowiedź |

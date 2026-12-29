@@ -99,8 +99,6 @@ class Pdf417Demo
 
 Kör programmet (`dotnet run`). Du hittar `Pdf417Default.png` i projektmappen. När du öppnar bilden ser du en standard‑PDF417‑streckkod redo för skanning.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Create PDF417 barcode example showing default layout"}
-
 ## Steg 3: Så här genererar du PDF417 med anpassade dimensioner
 
 Ibland kräver en etikett med fast storlek eller en UI‑komponent ett specifikt streckkodsområde. Det är då **how to generate pdf417** med anpassade kolumner och rader blir viktigt.

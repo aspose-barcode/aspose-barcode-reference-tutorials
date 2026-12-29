@@ -212,8 +212,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 下面是一张占位图，展示最终**创建 GS1 条形码**的输出效果。发布教程时请将 URL 替换为你生成的 PNG 实际路径。
 
-![GS1 Micro PDF417 条形码由 C# 代码生成 – 创建条形码图像](https://example.com/gs1-micro-pdf417-sample.png)
-
 *Alt text:* **GS1 Micro PDF417 条形码由 C# 代码生成 – 创建条形码图像**
 
 ---

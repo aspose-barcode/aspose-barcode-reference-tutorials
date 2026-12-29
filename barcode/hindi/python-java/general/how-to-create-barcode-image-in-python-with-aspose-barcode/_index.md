@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 स्क्रिप्ट चलाने पर `generated_barcodes/DatabarOmni30.png` बनता है। इमेज कुछ इस प्रकार दिखेगी (केवल उदाहरण):
 
-![Python में Aspose.BarCode का उपयोग करके जेनरेट किए गए बारकोड इमेज का स्क्रीनशॉट](https://example.com/og-image.png "Aspose.BarCode द्वारा जेनरेट किया गया बारकोड इमेज")
-
 *Alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जिससे SEO और एक्सेसिबिलिटी दोनों में मदद मिलती है।*
 
 ## Python में बारकोड जेनरेट करें – वैकल्पिक सिम्बोलॉजी

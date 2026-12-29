@@ -124,8 +124,6 @@ print(f"Barcode saved to {output_path}")
 
 Το παραγόμενο PNG φαίνεται ως εξής (εικονογραφικό placeholder):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="Στιγμιότυπο οθόνης ενός παραγόμενου Planet ταχυδρομικού barcode αποθηκευμένου ως PNG"}
-
 *Η εικόνα δείχνει ένα barcode σκούρο‑σε‑ανοιχτό με καθαρές κάθετες γραμμές, που ταιριάζει με την προδιαγραφή Planet.*
 
 ## Διαχείριση κοινών παραλλαγών

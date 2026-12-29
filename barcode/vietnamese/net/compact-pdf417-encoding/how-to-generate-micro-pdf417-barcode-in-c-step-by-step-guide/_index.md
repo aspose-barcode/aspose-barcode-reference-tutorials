@@ -134,8 +134,6 @@ Sau khi chạy, bạn sẽ thấy **MicroPdf417.png** trong thư mục `Barcodes
 
 Ảnh đã lưu sẽ trông giống như minh họa dưới đây (mẫu thực tế phụ thuộc vào văn bản đã mã hoá).
 
-![Mã vạch micro pdf417 đã tạo và lưu dưới dạng PNG](https://example.com/placeholder-micro-pdf417.png "Ảnh chụp màn hình của mã vạch micro pdf417 đã tạo và lưu dưới dạng tệp PNG")
-
 *Alt text:* tạo mã vạch micro pdf417 và lưu dưới dạng ảnh PNG
 
 ## Ví dụ đầy đủ, có thể chạy ngay

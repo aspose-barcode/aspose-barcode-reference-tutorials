@@ -218,8 +218,6 @@ Každé z těchto témat staví na stejných **barcode generator c#** základech
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Obrázek: Výstup generátoru čárových kódů v C# zobrazující DataBar obrázky s různými poměry stran.*
 
 ---

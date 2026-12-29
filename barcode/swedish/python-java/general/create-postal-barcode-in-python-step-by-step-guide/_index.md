@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 Efter att ha kört skriptet bör du se en fil som liknar bilden nedan:
 
-![Exempel på en skapad poststreckkod sparad som en PNG‑fil](https://example.com/images/postal-rm4scc.png "Skapad poststreckkod i PNG‑format")
-
 Bilden innehåller en serie fyraståndsstaplar som representerar strängen `123456`. Att skanna PNG‑filen med en streckkodsläsare returnerar de ursprungliga data.
 
 ## Hantera vanliga kantfall

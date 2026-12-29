@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Esegui il programma (`dotnet run`) e apri il file `LayoutPdf417.png` generato. Dovresti vedere un codice a barre PDF417 pulito che codifica il testo *Layout demo*.
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="Barcode PDF417 generato salvato come PNG"}
-
 *Output previsto*: un file PNG di circa 150 × 300 pixel (la dimensione varia con la X‑dimension) contenente un codice a barre PDF417 leggibile.
 
 ## Varianti comuni e casi limite

@@ -109,8 +109,6 @@ Lorsque vous exécutez le programme, un fichier nommé **LayoutPdf417.png** appa
 
 ### Résultat attendu
 
-![Capture d'écran d'un code‑barres PDF417 généré en C#](placeholder-image.png "Code‑barres PDF417 créé avec C#")
-
 *Texte alternatif de l'image :* **Capture d'écran d'un code‑barres PDF417 généré en C#** (correspond à `og_image_alt` pour l'accessibilité).
 
 ## Exemple complet, exécutable

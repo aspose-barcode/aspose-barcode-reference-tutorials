@@ -167,8 +167,6 @@ Győződj meg róla, hogy az `output` mappa létezik, vagy hozd létre az `os.ma
 
 Amikor megnyitod a `extended_codetext.png` fájlt, egy Code 128 vonalkódot kell látnod, amely kódolja a `1234567890` numerikus stringet, majd a “特殊字符” kínai karaktereket. A vonalkód modern, ECI‑t támogató szkennerrel történő leolvasása visszaadja az eredeti kevert stringet.
 
-![Vonalkód generálva a hogyan generáljunk vonalkód példával](https://example.com/images/barcode-sample.png){: .align-center alt="Vonalkód generálva a hogyan generáljunk vonalkód példával"}
-
 ## Gyakori kérdések és szélhelyzetek
 
 ### Mi van, ha más karakterkészletre van szükségem?

@@ -174,8 +174,6 @@ Sist, skriv bilden till disk. Biblioteket stödjer PNG, JPEG, BMP och flera vekt
 
 Se till att `YOUR_DIRECTORY` finns och är skrivbar. Efter att programmet har körts bör du se en fil som liknar skärmbilden nedan.
 
-![Genererad PDF417-streckkod skapad med C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Genererad PDF417-streckkod skapad med C# PDF417 barcode generator")
-
 ---
 
 ## Användning av **C# PDF417 barcode generator** – djupare genomgång

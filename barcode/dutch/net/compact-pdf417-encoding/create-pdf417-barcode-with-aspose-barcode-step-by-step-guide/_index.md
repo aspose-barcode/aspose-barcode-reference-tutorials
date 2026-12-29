@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Het uitvoeren van het programma produceert een PNG‑bestand dat lijkt op de onderstaande illustratie.
 
-![Voorbeeld van PDF417 barcode maken](https://example.com/images/pdf417-sample.png "Voorbeeld van PDF417 barcode maken")
-
 *De afbeelding toont een duidelijke PDF417 barcode met drie kolommen en een module‑breedte van 2 px.*
 
 ## Hoe PDF417 barcode te genereren met aangepaste gegevenslengtes

@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **अपेक्षित आउटपुट**: `PostalPlanetFilledBars.png` एक क्लासिक Planet बारकोड दिखाता है जहाँ हर बार भरा हुआ है।  
 
-![भरे बार वाले बनाए गए पोस्टल प्लैनेट बारकोड का उदाहरण](https://example.com/filled-bars.png "भरे बार वाले बनाए गए पोस्टल प्लैनेट बारकोड का उदाहरण")
-
 *यह क्यों महत्वपूर्ण है*: Filled bars अधिकांश पोस्टल स्कैनरों के लिए उद्योग‑मानक रूप है। PNG उपयोग करने से छवि प्रिंट होने पर भी स्पष्ट रहती है।
 
 ## चरण 5: खाली बार के लिए दूसरा जेनरेटर बनाएं
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **अपेक्षित आउटपुट**: `PostalPlanetEmptyBars.png` वही Planet पैटर्न दिखाता है, लेकिन बार खाली (सफ़ेद) होते हैं जबकि पृष्ठभूमि काली है।
-
-![खाली बार वाले बनाए गए पोस्टल प्लैनेट बारकोड का उदाहरण](https://example.com/empty-bars.png "खाली बार वाले बनाए गए पोस्टल प्लैनेट बारकोड का उदाहरण")
 
 ## परिणामों की पुष्टि करें
 

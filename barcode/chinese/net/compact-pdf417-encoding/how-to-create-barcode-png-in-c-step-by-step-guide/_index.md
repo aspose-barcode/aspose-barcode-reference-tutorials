@@ -171,8 +171,6 @@ class Program
 
 **预期输出** – 运行程序后，您将在执行文件夹中找到 `CompactPdf417.png`。该图像包含一个三列的 PDF417 条形码，足够紧凑，可适配标准的 2 × 2 cm 标签，同时保持完全可扫描。
 
-![Create barcode PNG example](placeholder.png){alt="使用 C# 创建条形码 PNG 示例"}
-
 ## 如何为不同数据大小设置列（次要关键词）
 
 列数会影响条形码的宽度和可读性：

@@ -213,8 +213,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 Ниже показано заполнитель‑изображение, иллюстрирующее, как выглядит окончательный вывод **create GS1 barcode**.
 
-![GS1 Micro PDF417 barcode, сгенерированный кодом C#, – create barcode image](https://example.com/gs1-micro-pdf417-sample.png)
-
 *Alt text:* **GS1 Micro PDF417 barcode, сгенерированный кодом C#, – create barcode image**
 
 ---

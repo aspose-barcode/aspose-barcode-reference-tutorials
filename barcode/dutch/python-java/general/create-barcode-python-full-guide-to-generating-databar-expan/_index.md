@@ -230,8 +230,6 @@ Open een van beide bestanden met je favoriete afbeeldingsviewer. Je zult een sch
 
 Hieronder staat een placeholder‑afbeelding die laat zien hoe de gegenereerde barcode eruitziet:
 
-![create barcode python example](placeholder.png){alt="Schermafbeelding van create barcode python output die een Databar Expanded Stacked barcode afbeelding toont"}
-
 Als je de leesbaarheid wilt verifiëren, gebruik dan een gratis smartphone‑barcode‑scanner app en richt deze op de PNG. Deze zou de ingebedde numerieke string moeten decoderen (de bibliotheek gebruikt een standaard placeholder; je kunt deze vervangen door `generator.Text = "123456789012"` in te stellen vóór het opslaan).
 
 ---

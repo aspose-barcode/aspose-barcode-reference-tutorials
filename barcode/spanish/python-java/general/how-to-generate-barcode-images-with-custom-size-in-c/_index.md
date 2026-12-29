@@ -153,8 +153,6 @@ Ejecutar el programa crea cuatro archivos PNG en la carpeta del proyecto:
 
 Cada imagen se verá similar al marcador de posición a continuación (el gráfico real depende de los datos numéricos que proporcionaste).
 
-![Ejemplo de cómo generar código de barras](https://example.com/placeholder.png "Ejemplo de cómo generar código de barras")
-
 ## Preguntas frecuentes y casos límite
 
 | Pregunta | Respuesta |

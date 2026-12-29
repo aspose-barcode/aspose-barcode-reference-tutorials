@@ -193,8 +193,6 @@ Du bör se konsolmeddelanden som bekräftar att de två filerna sparades. I proj
 
 Nedan är en visuell representation av hur den fyllda versionen ser ut (bilden är endast för illustration; ditt faktiska resultat kan skilja sig något beroende på DPI‑inställningar).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: exempel på skapad planet streckkodbild som visar en PNG av en Planet‑streckkod med fyllda staplar.*
 
 ## Steg 4: Justera streckkoden – Vanliga variationer

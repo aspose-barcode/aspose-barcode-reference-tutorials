@@ -214,8 +214,6 @@ Teraz, gdy opanowałeś **how to save barcode** obrazy, możesz chcieć zbadać:
 
 Każdy z tych tematów opiera się na tych samych podstawach **barcode generator c#**, które omówiliśmy dzisiaj.
 
-![Wynik generatora kodów kreskowych C# pokazujący obrazy DataBar z różnymi współczynnikami proporcji](placeholder.png)
-
 *Alternatywny tekst obrazu: Wynik generatora kodów kreskowych C# pokazujący obrazy DataBar z różnymi współczynnikami proporcji.*
 
 ### Podsumowanie

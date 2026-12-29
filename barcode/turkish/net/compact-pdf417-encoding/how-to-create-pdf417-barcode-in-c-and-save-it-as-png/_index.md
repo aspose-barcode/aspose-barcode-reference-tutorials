@@ -156,8 +156,6 @@ namespace Pdf417Demo
 
 Programı çalıştırdığınızda, konsol PNG dosyasının tam yolunu yazdırır ve dosya aşağıdaki görüntüye benzer net bir PDF417 barkod içerir.
 
-![PDF417 barkod oluşturma örneği](image-placeholder.png "PNG olarak kaydedilen PDF417 barkodu")
-
 PNG'yi herhangi bir PDF417‑uyumlu tarayıcı (mobil uygulamalar, donanım okuyucular) ile tarayarak kodlanan metnin `"Sample"` olduğunu doğrulayabilirsiniz.
 
 ## Kenar durumları ve yaygın tuzakların ele alınması

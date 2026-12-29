@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Het openen van `DatabarExpandedStacked_4x3.png` toont een hoog‑contrast zwart‑op‑wit barcode met een 4 × 3 matrix. Het scannen van de afbeelding met een standaard barcode‑lezer zou de oorspronkelijke tekst `"Databar Expanded Stacked long"` moeten retourneren.
 
-![Python barcode generator output die Databar Expanded Stacked barcode toont](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python barcode generator output die Databar Expanded Stacked barcode toont"}
-
 ## Volledig, uitvoerbaar script
 
 Alle onderdelen samenvoegen geeft je een enkel script dat je kunt kopiëren, plakken en uitvoeren:

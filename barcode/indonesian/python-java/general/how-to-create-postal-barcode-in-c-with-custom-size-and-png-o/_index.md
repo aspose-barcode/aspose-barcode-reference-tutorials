@@ -119,8 +119,6 @@ Saat Anda menjalankan program, file `PostalRM4SCCCustomSize.png` muncul di direk
 
 ### Output yang diharapkan
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Deskripsi gambar*: Barcode RM4SCC hitam‑di‑atas‑putih dengan lebar sekitar 120 px dan tinggi 30 px, disimpan sebagai file PNG.
 
 ## Memahami API generator barcode C# 

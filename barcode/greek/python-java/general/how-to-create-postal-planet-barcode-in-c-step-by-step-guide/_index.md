@@ -103,8 +103,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Αναμενόμενο αποτέλεσμα**: Το `PostalPlanetFilledBars.png` δείχνει έναν κλασικό Planet barcode όπου κάθε γραμμή είναι γεμισμένη.  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *Γιατί είναι σημαντικό*: Οι γεμιστές γραμμές είναι το βιομηχανικό πρότυπο εμφάνισης για τις περισσότερες ταχυδρομικές σαρωτές. Η χρήση PNG εξασφαλίζει ότι η εικόνα παραμένει καθαρή όταν εκτυπώνεται.
 
 ## Βήμα 5: Δημιουργήστε δεύτερο δημιουργό για κενές γραμμές
@@ -138,8 +136,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Αναμενόμενο αποτέλεσμα**: Το `PostalPlanetEmptyBars.png` εμφανίζει το ίδιο μοτίβο Planet, αλλά οι γραμμές είναι κενές (λευκές) ενώ το φόντο είναι μαύρο.
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## Επαληθεύστε τα αποτελέσματα
 

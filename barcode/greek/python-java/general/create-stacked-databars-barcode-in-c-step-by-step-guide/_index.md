@@ -163,8 +163,6 @@ namespace StackedDataBarDemo
 
 Μπορείτε να ανοίξετε τα αρχεία PNG με οποιονδήποτε προβολέα εικόνων για να επαληθεύσετε ότι το barcode αποδίδεται σωστά.
 
-![Δημιουργία stacked databars barcode παράδειγμα](placeholder-image.png){alt="Δημιουργία stacked databars barcode παράδειγμα"}
-
 ## Συχνές ερωτήσεις και ειδικές περιπτώσεις
 
 | Ερώτηση | Απάντηση |

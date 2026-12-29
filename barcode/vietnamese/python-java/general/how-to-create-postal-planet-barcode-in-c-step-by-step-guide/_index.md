@@ -100,8 +100,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Kết quả mong đợi**: `PostalPlanetFilledBars.png` hiển thị một mã vạch Planet cổ điển trong đó mọi thanh đều được điền đầy.  
 
-![Ví dụ về mã vạch postal planet được tạo với thanh đầy](https://example.com/filled-bars.png "Ví dụ về mã vạch postal planet được tạo với thanh đầy")
-
 *Tiêu chí quan trọng*: Thanh đầy là dạng hiển thị tiêu chuẩn trong ngành cho hầu hết các máy quét bưu chính. Sử dụng PNG đảm bảo hình ảnh luôn sắc nét khi in.
 
 ## Bước 5: Tạo trình tạo thứ hai cho thanh rỗng
@@ -135,8 +133,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Kết quả mong đợi**: `PostalPlanetEmptyBars.png` hiển thị cùng mẫu Planet, nhưng các thanh là rỗng (trắng) trong khi nền là đen.
-
-![Ví dụ về mã vạch postal planet được tạo với thanh rỗng](https://example.com/empty-bars.png "Ví dụ về mã vạch postal planet được tạo với thanh rỗng")
 
 ## Xác minh kết quả
 

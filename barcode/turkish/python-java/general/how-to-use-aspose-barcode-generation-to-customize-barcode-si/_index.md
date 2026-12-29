@@ -143,8 +143,6 @@ namespace BarcodeDemo
 
 **Beklenen çıktı:** Programı çalıştırdıktan sonra proje klasöründe `DatabarBarHeight30Pixels.png` dosyasını bulacaksınız. Görüntü, veri uzunluğuna orantılı bir genişliğe ve 30 px yüksekliğe sahip net bir GS1 DataBar Omni‑Directional barkod gösterir. Boyutları doğrulamak için dosyayı herhangi bir görüntü görüntüleyicide açabilirsiniz.
 
-![aspose barkod oluşturma örneği, özelleştirilmiş barkod boyutunu gösteriyor](https://example.com/placeholder.png "aspose barkod oluşturma örneği, özelleştirilmiş barkod boyutunu gösteriyor")
-
 *Görsel alt metni:* *aspose barkod oluşturma örneği, özelleştirilmiş barkod boyutunu gösteriyor* – bu, öğreticinin görsel sonucunu tanımlar.
 
 ## Pratik ipuçları ve yaygın tuzaklar

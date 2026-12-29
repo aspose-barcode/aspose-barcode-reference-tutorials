@@ -100,8 +100,6 @@ class Pdf417Demo
 
 Programı çalıştırın (`dotnet run`). Proje klasöründe `Pdf417Default.png` dosyasını bulacaksınız. Görüntüyü açtığınızda taramaya hazır standart bir PDF417 barkod göreceksiniz.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="Varsayılan düzeni gösteren PDF417 barkod örneği"}
-
 ## Adım 3: Özel boyutlarla PDF417 nasıl oluşturulur
 
 Bazen sabit boyutlu bir etiket veya bir UI bileşeni belirli bir barkod alanı gerektirir. İşte **özel sütun ve satırlarla pdf417 nasıl oluşturulur** sorusu burada devreye girer.

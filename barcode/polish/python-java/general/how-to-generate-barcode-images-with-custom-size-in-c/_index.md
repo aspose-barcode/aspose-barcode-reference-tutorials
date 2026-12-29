@@ -154,8 +154,6 @@ Uruchomienie programu tworzy cztery pliki PNG w folderze projektu:
 
 Każdy obraz będzie wyglądał podobnie do poniższego zastępczego (rzeczywista grafika zależy od podanych danych liczbowych).
 
-![Przykład generowania kodu kreskowego](https://example.com/placeholder.png "Przykład generowania kodu kreskowego")
-
 ## Częste pytania i przypadki brzegowe
 
 | Pytanie | Odpowiedź |

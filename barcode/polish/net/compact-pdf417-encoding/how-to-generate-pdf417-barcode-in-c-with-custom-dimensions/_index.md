@@ -134,8 +134,6 @@ Na koniec zapisz wygenerowany kod kreskowy do pliku. PNG zachowuje jakość bezs
 
 Po uruchomieniu programu, w folderze wyjściowym projektu pojawi się plik `Pdf417Layout.png`. Obraz wygląda następująco:
 
-![Wygenerowany obraz kodu PDF417 z niestandardowymi wymiarami](og_image_placeholder.png)
-
 *Tekst alternatywny obrazu: Wygenerowany obraz kodu PDF417 z niestandardowymi wymiarami*  
 
 **Dlaczego to ważne:** Zapis w formacie PNG zapewnia, że dokładne wymiary modułów, które ustawiłeś, zostaną zachowane, co jest kluczowe dla dalszych aplikacji skanujących.

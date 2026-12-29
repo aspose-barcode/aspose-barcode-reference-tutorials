@@ -119,8 +119,6 @@ L'exécution du programme crée `PostalPlanetBarHeight100.png` à l'emplacement 
 
 Le PNG enregistré ressemble à l'illustration ci‑dessous (l'image réelle sera générée sur votre machine) :
 
-![Image d'exemple de code-barres généré avec Aspose.Barcode montrant un code postal Planet](https://example.com/placeholder.png "Image d'exemple de code-barres généré avec Aspose.Barcode montrant un code postal Planet")
-
 *Texte alternatif :* **create barcode image** – un code postal Planet avec une largeur de module de 4 px et une hauteur de 100 px.
 
 ## Étape 6 : Optionnel – Ajuster les propriétés visuelles supplémentaires

@@ -165,8 +165,6 @@ if __name__ == "__main__":
 * **Dlaczego funkcja?** – Otoczenie logiki w funkcji sprawia, że **przykład generatora kodów kreskowych** jest wielokrotnego użytku. Możesz wywołać `create_postal_barcode` z innych modułów, przekazać różne ciągi danych lub zmienić format wyjściowy (np. `BarCodeImageFormat.Jpeg`) bez przepisywania podstawowych kroków.
 * **Oczekiwany wynik** – Plik PNG podobny do zrzutu ekranu poniżej (obraz nie jest tutaj wyświetlony, ale po otwarciu pliku zobaczysz czysty kod Planet).
 
-![Skrypt Pythona tworzący kod pocztowy przy użyciu Aspose.BarCode](placeholder-image.png "przykład tworzenia kodu pocztowego")
-
 ## Częste pytania i obsługa przypadków brzegowych
 
 | Pytanie | Odpowiedź |

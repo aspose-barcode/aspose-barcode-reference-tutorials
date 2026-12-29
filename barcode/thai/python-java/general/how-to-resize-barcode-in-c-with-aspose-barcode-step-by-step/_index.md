@@ -107,8 +107,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 ไฟล์ที่ได้จะมีลักษณะดังนี้:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="ตัวอย่างวิธีปรับขนาดบาร์โค้ด – ความสูง 30 พิกเซล"}
-
 ## ขั้นตอนที่ 5: เปลี่ยนความสูงของบาร์เพื่อสร้างบาร์โค้ดที่ใหญ่ขึ้น
 
 เพื่อสาธิต **วิธีปรับขนาดบาร์โค้ด** อย่างไดนามิก ให้ปรับคุณสมบัติ `BarHeight` แล้วบันทึกใหม่ การทำเช่นนี้ **ไม่** จำเป็นต้องสร้างอินสแตนซ์ `BarcodeGenerator` ใหม่; เพียงแก้ไขอ็อบเจกต์ที่มีอยู่
@@ -131,8 +129,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | ชื่อไฟล์                     | ความสูงบาร์ (px) | ผลลัพธ์ภาพ |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30             | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="บาร์โค้ด DataBar Omni‑directional 30 พิกเซล"} |
-| `DatabarBarHeight60Pixels.png`| 60             | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="บาร์โค้ด DataBar Omni‑directional 60 พิกเซล"} |
+| `DatabarBarHeight30Pixels.png`| 30             |  |
+| `DatabarBarHeight60Pixels.png`| 60             |  |
 
 ทั้งสองภาพเป็นบาร์โค้ด GS1‑128 DataBar ที่พร้อมสแกน
 

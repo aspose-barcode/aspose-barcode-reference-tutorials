@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Otevřením `DatabarExpandedStacked_4x3.png` uvidíte vysoce kontrastní černobílý čárový kód s maticí 4 × 3. Naskenováním obrázku standardním čtečkou čárových kódů by se měl vrátit původní text `"Databar Expanded Stacked long"`.
 
-![Výstup generátoru čárových kódů v Pythonu zobrazující čárový kód Databar Expanded Stacked](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Výstup generátoru čárových kódů v Pythonu zobrazující čárový kód Databar Expanded Stacked"}
-
 ## Kompletní spustitelný skript
 
 Sestavením všech částí dohromady získáte jediný skript, který můžete zkopírovat, vložit a spustit:

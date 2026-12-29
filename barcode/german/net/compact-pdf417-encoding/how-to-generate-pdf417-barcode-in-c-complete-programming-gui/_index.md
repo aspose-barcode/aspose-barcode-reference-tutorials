@@ -145,8 +145,6 @@ Um zu bestätigen, dass der Barcode die beabsichtigten Daten codiert, können Si
 
 **Erwartete Ausgabe** – ein PNG‑Bild ähnlich diesem (illustrativ):
 
-![Generated PDF417 barcode saved as PNG – generate pdf417 barcode example](https://example.com/assets/pdf417-sample.png "generate pdf417 barcode")
-
 *Der obige Alt‑Text erfüllt die Bild‑Alt‑Anforderung für das Haupt‑Keyword.*
 
 ## Häufige Variationen und Sonderfälle

@@ -184,8 +184,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 运行程序后，您将在下方看到类似示例的 PNG 文件。
 
-![使用 Aspose 在 C# 中生成的 MacroPdf417 条形码](placeholder-image.png){.img-fluid alt="使用 Aspose 在 C# 中生成条形码的方式"}
-
 > **预期输出：** 一个 300 × 150 像素的 PNG，展示了包含文本 “Sample” 以及您提供的宏元数据的 MacroPdf417 条形码。
 
 ## 完整、可运行的示例

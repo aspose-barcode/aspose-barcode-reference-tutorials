@@ -176,8 +176,6 @@ När programmet körs skapas två PNG‑filer:
 
 Båda bilderna innehåller en skarp DataBar Stacked Omnidirectional‑streckkod som kodar GTIN‑14‑värdet `12345678901231`. Du kan öppna PNG‑filerna i vilken bildvisare som helst för att verifiera den visuella kvaliteten.
 
-![Exempel på streckkodbild skapad med C# med Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="Exempel på streckkodbild skapad med C# med Aspose.BarCode"}
-
 *Alt‑texten ovan innehåller huvudnyckelordet, vilket hjälper både sökmotorer och skärmläsare.*
 
 ## Ytterligare överväganden och bästa praxis‑tips

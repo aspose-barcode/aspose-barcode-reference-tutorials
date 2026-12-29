@@ -158,8 +158,6 @@ if __name__ == "__main__":
 * **Why a function?** – 將邏輯封裝成函式可使 **barcode generator example** 可重複使用。您可以從其他模組呼叫 `create_postal_barcode`，傳入不同的資料字串，或變更輸出格式（例如 `BarCodeImageFormat.Jpeg`），而無需重新編寫核心步驟。
 * **Expected output** – 與下方螢幕截圖類似的 PNG 檔（此處未顯示實際影像，但開啟檔案時您會看到乾淨的 Planet 條碼）。
 
-![使用 Aspose.BarCode 的 Python 腳本建立郵政條碼](placeholder-image.png "建立郵政條碼範例")
-
 ## 常見問題與邊緣案例處理
 
 | Question | Answer |

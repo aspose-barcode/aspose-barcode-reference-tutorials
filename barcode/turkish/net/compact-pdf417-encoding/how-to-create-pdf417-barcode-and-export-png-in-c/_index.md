@@ -156,8 +156,6 @@ class Program
 
 Programı çalıştırdığınızda aşağıdaki gibi bir PNG dosyası üretilir:
 
-![Generated PDF417 barcode example](https://example.com/placeholder-image.png "PDF417 barcode generated with custom dimensions saved as PNG")
-
 *Alt metin*: **Sample PDF417 barcode generated with C# showing custom dimensions saved as PNG** – bu, görüntü erişilebilirliği için **create PDF417 barcode** gereksinimini karşılar.
 
 ## Yaygın varyasyonlar ve kenar durumları

@@ -105,8 +105,6 @@ print(f"Barcode saved to {output_path}")
 
 스크립트를 실행하면 아래 이미지와 유사한 파일이 생성됩니다:
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 이미지는 문자열 `123456`을 나타내는 네 상태 바들의 연속을 보여줍니다. PNG 파일을 바코드 리더기로 스캔하면 원본 데이터가 반환됩니다.
 
 ## 일반적인 엣지 케이스 처리

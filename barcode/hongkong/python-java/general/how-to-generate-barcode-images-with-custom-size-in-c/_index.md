@@ -150,8 +150,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 每張影像會類似下方的佔位圖（實際圖形取決於您提供的數字資料）。
 
-![產生條碼範例](https://example.com/placeholder.png "產生條碼範例")
-
 ## 常見問題與邊緣情況
 
 | 問題 | 解答 |

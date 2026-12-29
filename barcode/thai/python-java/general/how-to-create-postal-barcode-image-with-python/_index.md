@@ -124,8 +124,6 @@ print(f"Barcode saved to {output_path}")
 
 PNG ที่ได้จะมีลักษณะดังนี้ (ภาพตัวอย่าง):
 
-![Planet postal barcode saved as PNG](placeholder-image.png){: .align-center width="400" alt="ภาพหน้าจอของบาร์โค้ด Planet ที่สร้างและบันทึกเป็น PNG"}
-
 *ภาพแสดงบาร์โค้ดสีเข้มบนพื้นสีอ่อนพร้อมแถบแนวตั้งชัดเจน ตรงตามสเปค Planet*
 
 ## การจัดการกับความแตกต่างทั่วไป

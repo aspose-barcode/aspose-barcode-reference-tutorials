@@ -218,8 +218,6 @@ Setiap topik ini dibangun di atas dasar **barcode generator c#** yang sama yang 
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Gambar alt: Output generator barcode C# menampilkan gambar DataBar dengan rasio aspek yang berbeda.*
 
 ---

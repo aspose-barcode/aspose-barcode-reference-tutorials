@@ -173,8 +173,6 @@ Finally, write the image to disk. The library supports PNG, JPEG, BMP, and sever
 
 Make sure `YOUR_DIRECTORY` exists and is writable. After running the program you should see a file similar to the screenshot below.
 
-![Generated PDF417 barcode created with C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Generated PDF417 barcode created with C# PDF417 barcode generator")
-
 ---
 
 ## Using the **C# PDF417 barcode generator** – deeper dive

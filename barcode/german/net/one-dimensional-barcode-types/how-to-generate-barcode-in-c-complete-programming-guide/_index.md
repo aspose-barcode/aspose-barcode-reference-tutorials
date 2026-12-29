@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. Nach der Ausführung sehen Sie eine Konsolennachricht mit dem vollständigen Pfad zu `MicroPdf417.png`. Öffnen Sie die Datei – Ihr Barcode sollte etwa so aussehen:
 
-![Screenshot des generierten MicroPDF417 Barcode PNG](https://example.com/placeholder.png "MicroPDF417 Barcode als PNG gespeichert")  
 *Bild-Alt-Text: Screenshot eines als PNG gespeicherten MicroPDF417 Barcodes.*
 
 > **Hinweis:** Die Platzhalter‑URL dient nur zur Veranschaulichung. Ersetzen Sie sie durch eine echte Bild‑URL, falls Sie eines hosten.

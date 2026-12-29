@@ -127,8 +127,6 @@ PDF417 允許您定義欄與列的數量，這會影響條碼的形狀以及錯�
 
 執行程式後會在專案的輸出資料夾產生 `LayoutPdf417.png`。影像如下所示：
 
-![產生 PDF417 條碼範例（顯示 4 欄 9 列）](https://example.com/images/pdf417-sample.png){#barcode-image alt="產生 PDF417 條碼範例（顯示 4 欄 9 列）"}
-
 *提示*：若需其他影像格式（JPEG、BMP、TIFF），請將 `BarCodeImageFormat.Png` 替換為相應的列舉值。
 
 ## 如何產生 PDF417 – 替代資料來源

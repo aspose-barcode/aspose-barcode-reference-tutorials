@@ -195,8 +195,6 @@ You should see console messages confirming the two files were saved. In the proj
 
 Below is a visual representation of what the filled version looks like (the image is for illustration only; your actual output may differ slightly based on DPI settings).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Alt text: create planet barcode image example showing a PNG of a Planet barcode with filled bars.*
 
 ## Step 4: Tweaking the Barcode – Common Variations

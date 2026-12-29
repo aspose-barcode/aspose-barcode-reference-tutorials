@@ -216,8 +216,6 @@ Bu konuların her biri, bugün ele aldığımız aynı **barcode generator c#** 
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Image alt: C# barkod üreteci çıktısı, farklı en‑boy oranlarına sahip DataBar görüntülerini gösteriyor.*
 
 ### Özet

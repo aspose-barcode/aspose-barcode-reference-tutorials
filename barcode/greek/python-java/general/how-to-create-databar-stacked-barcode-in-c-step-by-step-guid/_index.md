@@ -125,8 +125,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 Η παραγόμενη εικόνα `DatabarAspectRatio15.png` φαίνεται παρόμοια με την παρακάτω εικονογράφηση.
 
-![Εικόνα κωδικογράφηματος που δημιουργήθηκε με αναλογία διαστάσεων 15](https://example.com/images/databar-aspect15.png "Εικόνα κωδικογράφηματος που δημιουργήθηκε με αναλογία διαστάσεων 15")
-
 *Κείμενο alt:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Βήμα 6: Αλλάξτε την αναλογία διαστάσεων και αποθηκεύστε μια δεύτερη εικόνα
@@ -142,8 +140,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Αναμενόμενο αποτέλεσμα για αναλογία διαστάσεων 30
 
 Η εικόνα `DatabarAspectRatio30.png` είναι πιο ψηλή, διατηρώντας το ίδιο πλάτος ενώ αυξάνει την αναγνωσιμότητα για απομακρυσμένους σαρωτές.
-
-![Εικόνα κωδικογράφηματος που δημιουργήθηκε με αναλογία διαστάσεων 30](https://example.com/images/databar-aspect30.png "Εικόνα κωδικογράφηματος που δημιουργήθηκε με αναλογία διαστάσεων 30")
 
 *Κείμενο alt:* `create databar stacked barcode image saved with aspect ratio 30`
 

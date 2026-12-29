@@ -82,8 +82,6 @@ url: /el/net/compact-pdf417-encoding/how-to-read-pdf417-barcodes-in-c-complete-s
 
 > **Συμβουλή:** Τοποθετήστε την εικόνα σε φάκελο σχετικό με τη ρίζα του έργου σας και ορίστε την ιδιότητα **Copy to Output Directory** σε *Copy if newer* ώστε η διαδρομή να λειτουργεί κατά το debugging.
 
-![How to read PDF417 barcode using C#](https://example.com/placeholder-image.png)
-
 ## Πώς να διαβάσετε κωδικό PDF417 σε C# – ο πλήρης κώδικας
 
 Παρακάτω είναι ένα αυτόνομο πρόγραμμα που μπορείτε να επικολλήσετε σε μια εφαρμογή κονσόλας. Δημιουργεί έναν barcode reader, επαναλαμβάνει κάθε αποκωδικοποιημένο αποτέλεσμα και εκτυπώνει τόσο τα τυπικά όσο και τα εκτεταμένα πεδία Macro PDF417.

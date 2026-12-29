@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Förväntat resultat**: `PostalPlanetFilledBars.png` visar en klassisk Planet‑streckkod där varje stapel är fylld.  
 
-![Exempel på en skapad postal planet‑streckkod med fyllda staplar](https://example.com/filled-bars.png "Exempel på en skapad postal planet‑streckkod med fyllda staplar")
-
 *Varför detta är viktigt*: Fyllda staplar är industristandardutseendet för de flesta postskannrar. Att använda PNG säkerställer att bilden förblir skarp när den skrivs ut.
 
 ## Steg 5: Skapa en andra generator för tomma staplar
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Förväntat resultat**: `PostalPlanetEmptyBars.png` visar samma Planet‑mönster, men staplarna är tomma (vita) medan bakgrunden är svart.
-
-![Exempel på en skapad postal planet‑streckkod med tomma staplar](https://example.com/empty-bars.png "Exempel på en skapad postal planet‑streckkod med tomma staplar")
 
 ## Verifiera resultaten
 

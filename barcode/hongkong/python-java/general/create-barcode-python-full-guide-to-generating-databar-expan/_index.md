@@ -227,8 +227,6 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 
 以下是一張示意圖，展示產生的條碼樣貌：
 
-![create barcode python example](placeholder.png){alt="create barcode python 輸出截圖，顯示 Databar Expanded Stacked 條碼影像"}
-
 若想驗證可讀性，可使用免費的智慧手機條碼掃描 App，對準 PNG 影像掃描。它應能解碼內建的數字字串（函式庫使用預設佔位符；你可在儲存前設定 `generator.Text = "123456789012"` 來替換）。
 
 ---

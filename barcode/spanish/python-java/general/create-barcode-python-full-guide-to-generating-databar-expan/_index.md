@@ -230,8 +230,6 @@ Después de ejecutar el script, deberías ver dos archivos PNG dentro de la carp
 
 Abre cualquiera de los archivos con tu visor de imágenes favorito. Notarás un patrón limpio y de alto contraste que los escáneres pueden leer a pocos centímetros de distancia.
 
-![create barcode python example](placeholder.png){alt="Captura de pantalla del resultado de create barcode python mostrando una imagen de código de barras Databar Expanded Stacked"}
-
 Si deseas verificar la legibilidad, usa una aplicación gratuita de escáner de códigos de barras en tu smartphone y apunta al PNG. Debería decodificar la cadena numérica incrustada (la biblioteca usa un marcador de posición predeterminado; puedes reemplazarlo configurando `generator.Text = "123456789012"` antes de guardar).
 
 ---

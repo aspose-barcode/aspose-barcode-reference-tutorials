@@ -121,8 +121,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 ### aspect ratio 15 के लिए अपेक्षित आउटपुट
 
-![aspect ratio 15 के साथ उत्पन्न बारकोड इमेज](https://example.com/images/databar-aspect15.png "aspect ratio 15 के साथ उत्पन्न बारकोड इमेज")
-
 *Alt text:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## चरण 6: aspect ratio बदलें और दूसरी इमेज सहेजें
@@ -136,8 +134,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ```
 
 ### aspect ratio 30 के लिए अपेक्षित आउटपुट
-
-![aspect ratio 30 के साथ उत्पन्न बारकोड इमेज](https://example.com/images/databar-aspect30.png "aspect ratio 30 के साथ उत्पन्न बारकोड इमेज")
 
 *Alt text:* `create databar stacked barcode image saved with aspect ratio 30`
 

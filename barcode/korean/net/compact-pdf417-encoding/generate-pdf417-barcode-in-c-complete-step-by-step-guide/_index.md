@@ -39,7 +39,6 @@ PDF417 바코드를 **생성**해야 했지만 어떤 설정을 조정해야 할
 
 이 튜토리얼에서는 **텍스트에서 바코드 생성** 방법, 바코드 크기 조정, 맞춤형 바코드 차원 설정을 모두 인기 있는 Aspose.BarCode 라이브러리를 사용해 단계별로 살펴봅니다. 끝까지 진행하면 .NET 프로젝트에 바로 넣어 사용할 수 있는 실행 가능한 샘플을 얻게 됩니다.
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## 빠른 답변

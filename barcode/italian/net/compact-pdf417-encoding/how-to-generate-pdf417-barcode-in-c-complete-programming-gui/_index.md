@@ -144,8 +144,6 @@ Per confermare che il codice a barre codifica i dati desiderati, puoi usare qual
 
 **Output previsto** – un'immagine PNG simile a questa (illustrativa):
 
-![Codice a barre PDF417 generato salvato come PNG – esempio di generazione di codice a barre pdf417](https://example.com/assets/pdf417-sample.png "generare codice a barre pdf417")
-
 *Il testo alternativo sopra soddisfa il requisito di alt‑image per la parola chiave principale.*
 
 ## Variazioni comuni e casi limite

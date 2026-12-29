@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 Voer het programma uit (`dotnet run`) en open de resulterende `LayoutPdf417.png`. Je zou een nette PDF417‑streepjescode moeten zien die de tekst *Layout demo* codeert.
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="Gegenereerde PDF417 barcode opgeslagen als PNG"}
-
 *Verwacht resultaat*: Een PNG‑bestand van ongeveer 150 × 300 pixels (grootte varieert met de X‑dimension) met een scanbare PDF417‑streepjescode.
 
 ## Veelvoorkomende variaties en randgevallen

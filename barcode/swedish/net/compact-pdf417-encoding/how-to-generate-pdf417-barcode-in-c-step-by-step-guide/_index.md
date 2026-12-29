@@ -129,8 +129,6 @@ Till sist skrivs streckkoden till en fil. Här använder vi PNG eftersom det bev
 
 När programmet körs skapas `LayoutPdf417.png` i projektets output‑mapp. Bilden kommer att se ut så här:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="generera PDF417‑streckkodsexempel som visar 4 kolumner och 9 rader"}
-
 *Tips*: Om du behöver ett annat bildformat (JPEG, BMP, TIFF), ersätt `BarCodeImageFormat.Png` med det lämpliga enum‑värdet.
 
 ## Hur man genererar PDF417 – alternativa datakällor

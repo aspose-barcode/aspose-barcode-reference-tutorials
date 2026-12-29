@@ -132,8 +132,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 儲存的影像大致如下（實際圖樣取決於編碼文字）。
 
-![已產生的 micro pdf417 條碼 PNG 圖片](https://example.com/placeholder-micro-pdf417.png "已產生的 micro pdf417 條碼 PNG 檔案截圖")
-
 *Alt text:* 產生的 micro pdf417 條碼 PNG 圖片
 
 ## 完整、可執行範例

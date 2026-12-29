@@ -185,8 +185,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 A program futtatásakor egy PNG fájlt talál, amely az alábbi ábrához hasonlóan néz ki.
 
-![MacroPdf417 vonalkód generálva az Aspose-szal C#-ban](placeholder-image.png){.img-fluid alt="hogyan generáljunk vonalkódot az Aspose-szal C#-ban"}
-
 > **Várt kimenet:** Egy 300 × 150 pixel méretű PNG, amely MacroPdf417 vonalkódot mutat, és a “Sample” szöveget kódolja a megadott makró‑metaadatokkal együtt.
 
 ## Teljes, futtatható példa

@@ -105,8 +105,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 生成的文件如下所示：
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="如何调整条形码示例 – 30 像素高度"}
-
 ## 第五步：更改条码高度以生成更大的条码
 
 为了演示 **如何动态调整条形码大小**，修改 `BarHeight` 属性并重新保存。**无需**创建新的 `BarcodeGenerator` 实例，只需修改已有对象即可。
@@ -129,8 +127,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | 文件名 | 条码高度 (px) | 可视结果 |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30 | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 像素 DataBar Omni‑directional 条码"} |
-| `DatabarBarHeight60Pixels.png`| 60 | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 像素 DataBar Omni‑directional 条码"} |
+| `DatabarBarHeight30Pixels.png`| 30 |  |
+| `DatabarBarHeight60Pixels.png`| 60 |  |
 
 两张图像都是符合 GS1‑128 DataBar 标准的条码，可直接扫描。
 

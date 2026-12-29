@@ -83,8 +83,6 @@ Dans ce tutoriel, nous passerons en revue les étapes exactes pour **définir la
 
 ---
 
-![Comment définir la licence dans Aspose.BarCode exemple Python](image-placeholder.png "comment définir la licence dans Aspose.BarCode exemple Python")
-
 ## Comment définir la licence – Vue d’ensemble et prérequis
 
 Avant de plonger dans le code, assurons‑nous que l’environnement est prêt :

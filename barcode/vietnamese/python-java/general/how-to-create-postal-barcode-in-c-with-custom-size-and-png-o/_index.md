@@ -119,8 +119,6 @@ Khi bạn chạy chương trình, tệp `PostalRM4SCCCustomSize.png` sẽ xuất
 
 ### Kết quả mong đợi
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Mô tả hình ảnh*: Một mã vạch RM4SCC màu đen trên nền trắng, có chiều rộng khoảng 120 px và chiều cao 30 px, được lưu dưới dạng tệp PNG.
 
 ## Hiểu API trình tạo mã vạch C#

@@ -166,8 +166,6 @@ Zorg ervoor dat de `output`‑map bestaat of maak deze aan met `os.makedirs("out
 
 Wanneer je `extended_codetext.png` opent, zou je een Code 128 barcode moeten zien die de numerieke string `1234567890` encodeert, gevolgd door de Chinese tekens “特殊字符”. Het scannen van de barcode met een moderne scanner die ECI respecteert, zal de oorspronkelijke gemengde string teruggeven.
 
-![Barcode gegenereerd met voorbeeld hoe barcode te genereren](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode gegenereerd met voorbeeld hoe barcode te genereren"}
-
 ## Veelgestelde vragen en randgevallen
 
 ### Wat als ik een andere tekenset nodig heb?

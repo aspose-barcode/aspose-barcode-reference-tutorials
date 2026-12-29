@@ -213,8 +213,6 @@ namespace BarcodeDemo
 
 كل من هذه المواضيع يبني على أساسيات **barcode generator c#** التي تناولناها اليوم.
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *نص الصورة: مخرجات مولد الباركود C# تظهر صور DataBar بنسب عرض إلى ارتفاع مختلفة.*
 
 ### الخلاصة

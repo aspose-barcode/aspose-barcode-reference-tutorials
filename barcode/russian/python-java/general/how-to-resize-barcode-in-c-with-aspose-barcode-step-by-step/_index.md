@@ -109,8 +109,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Полученный файл выглядит так:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="Пример изменения размера штрих‑кода – высота 30 пикселей"}
-
 ## Шаг 5: Измените высоту полос для создания более крупного штрих‑кода
 
 Чтобы продемонстрировать **динамическое изменение размера штрих‑кода**, измените свойство `BarHeight` и сохраните заново. Это **не требует** создания нового экземпляра `BarcodeGenerator`; достаточно изменить существующий объект.
@@ -133,8 +131,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | Имя файла | Высота полос (px) | Визуальный результат |
 |-------------------------------|----------------|-----------------------|
-| `DatabarBarHeight30Pixels.png`| 30 | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30‑пиксельный DataBar Omni‑directional штрих‑код"} |
-| `DatabarBarHeight60Pixels.png`| 60 | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60‑пиксельный DataBar Omni‑directional штрих‑код"} |
+| `DatabarBarHeight30Pixels.png`| 30 |  |
+| `DatabarBarHeight60Pixels.png`| 60 |  |
 
 Оба изображения являются корректными штрих‑кодами GS1‑128 DataBar, готовыми к сканированию.
 

@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 Setelah menjalankan skrip, Anda akan melihat file serupa dengan gambar di bawah:
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 Gambar tersebut berisi serangkaian bar empat‑state yang mewakili string `123456`. Memindai PNG dengan pembaca barcode mengembalikan data asli.
 
 ## Menangani kasus tepi umum

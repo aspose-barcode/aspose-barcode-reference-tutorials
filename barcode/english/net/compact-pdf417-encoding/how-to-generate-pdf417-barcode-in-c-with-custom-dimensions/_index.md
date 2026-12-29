@@ -133,8 +133,6 @@ Finally, write the generated barcode to a file. PNG preserves lossless quality, 
 
 When you run the program, `Pdf417Layout.png` appears in the project’s output folder. The image looks like this:
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *Image alt text: Generated PDF417 barcode image with custom dimensions*  
 
 **Why this matters:** Saving as PNG ensures that the exact module dimensions you set are retained, which is crucial for downstream scanning applications.

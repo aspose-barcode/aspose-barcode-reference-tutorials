@@ -172,8 +172,6 @@ Végül írjuk a képet a lemezre. A könyvtár támogatja a PNG, JPEG, BMP és 
 
 Győződj meg róla, hogy a `YOUR_DIRECTORY` létezik és írható. A program futtatása után egy az alábbi képernyőképre hasonló fájlt kell látnod.
 
-![A C# PDF417 vonalkód generátorral létrehozott PDF417 vonalkód](https://example.com/images/pdf417-extended.png "A C# PDF417 vonalkód generátorral létrehozott PDF417 vonalkód")
-
 ---
 
 ## A **C# PDF417 vonalkód generátor** használata – mélyebb betekintés

@@ -106,8 +106,6 @@ print(f"Barcode saved to {output_path}")
 
 A szkript futtatása után egy az alábbi képre hasonló fájlt kell látnod:
 
-![Példa egy létrehozott postai vonalkódról, PNG‑fájlban mentve](https://example.com/images/postal-rm4scc.png "Létrehozott postai vonalkód PNG formátumban")
-
 A kép négy‑állapotú vonalak sorozatát tartalmazza, amelyek a `123456` karakterláncot ábrázolják. A PNG‑fájl vonalkód‑olvasóval történő beolvasása visszaadja az eredeti adatot.
 
 ## Handling common edge cases

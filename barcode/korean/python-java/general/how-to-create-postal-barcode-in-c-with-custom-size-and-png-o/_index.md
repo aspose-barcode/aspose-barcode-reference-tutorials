@@ -119,8 +119,6 @@ class Program
 
 ### 예상 출력
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *이미지 설명*: 폭이 약 120 px, 높이가 30 px인 검은색-흰색 RM4SCC 바코드이며 PNG 파일로 저장되었습니다.
 
 ## 바코드 생성기 C# API 이해하기

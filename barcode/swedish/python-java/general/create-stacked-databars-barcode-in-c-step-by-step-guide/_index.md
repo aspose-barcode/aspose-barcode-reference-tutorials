@@ -161,8 +161,6 @@ När programmet körs skapas två filer i körningsmappen:
 
 Du kan öppna PNG‑filerna med någon bildvisare för att verifiera att streckkoden renderas korrekt.
 
-![Create stacked databars barcode example](placeholder-image.png){alt="Skapa staplade databars streckkod exempel"}
-
 ## Vanliga frågor och kantfall
 
 | Fråga | Svar |

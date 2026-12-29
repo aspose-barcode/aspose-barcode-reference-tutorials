@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 การรันสคริปต์จะสร้างไฟล์ `generated_barcodes/DatabarOmni30.png` รูปภาพจะมีลักษณะดังต่อไปนี้ (เพื่ออธิบายเท่านั้น):
 
-![ภาพหน้าจอของภาพบาร์โค้ดที่สร้างด้วย Python โดยใช้ Aspose.BarCode](https://example.com/og-image.png "ภาพบาร์โค้ดที่สร้างโดย Aspose.BarCode")
-
 ## วิธีสร้างบาร์โค้ด Python – สัญลักษณ์ทางเลือก
 
 แม้ว่าตัวอย่างจะใช้ **Databar Omni‑directional** แต่ Aspose.BarCode รองรับมาตรฐานอื่น ๆ มากมาย เช่น QR Code, Code128, และ EAN13 การสลับสัญลักษณ์ทำได้ง่ายเพียงเปลี่ยนค่าใน enum `EncodeTypes`:

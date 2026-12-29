@@ -109,8 +109,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 परिणामी फ़ाइल इस प्रकार दिखती है:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="बारकोड आकार बदलने का उदाहरण – 30 पिक्सेल ऊँचाई"}
-
 ## चरण 5: बड़े बारकोड बनाने के लिए बार ऊँचाई बदलें
 
 **how to resize barcode** को डायनामिक रूप से दिखाने के लिए, `BarHeight` प्रॉपर्टी को समायोजित करें और पुनः‑सेव करें। यह नया `BarcodeGenerator` इंस्टेंस बनाने की **आवश्यकता** नहीं रखता; आप बस मौजूदा ऑब्जेक्ट को संशोधित करते हैं।
@@ -133,8 +131,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | फ़ाइल नाम                     | बार ऊँचाई (px) | विज़ुअल परिणाम |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30             | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 पिक्सेल DataBar Omni‑directional बारकोड"} |
-| `DatabarBarHeight60Pixels.png`| 60             | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 पिक्सेल DataBar Omni‑directional बारकोड"} |
+| `DatabarBarHeight30Pixels.png`| 30             |  |
+| `DatabarBarHeight60Pixels.png`| 60             |  |
 
 दोनों इमेजेज़ वैध GS1‑128 DataBar बारकोड हैं जो स्कैनिंग के लिए तैयार हैं।
 

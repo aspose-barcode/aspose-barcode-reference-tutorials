@@ -167,8 +167,6 @@ Pastikan folder `output` ada atau buat dengan `os.makedirs("output", exist_ok=Tr
 
 Saat Anda membuka `extended_codetext.png`, Anda akan melihat barcode Code 128 yang mengkodekan string numerik `1234567890` diikuti oleh karakter Cina “特殊字符”. Memindai barcode dengan pemindai modern yang menghormati ECI akan mengembalikan string campuran asli.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="Barcode yang dihasilkan dengan contoh cara menghasilkan barcode"}
-
 ## Pertanyaan umum dan kasus tepi
 
 ### Bagaimana jika saya membutuhkan set karakter yang berbeda?

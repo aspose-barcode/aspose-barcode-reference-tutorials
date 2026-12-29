@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 Khi chạy chương trình, console sẽ in ra đường dẫn tuyệt đối tới file PNG, và file chứa một mã vạch PDF417 rõ ràng giống như hình dưới đây.
 
-![tạo ví dụ mã vạch PDF417](image-placeholder.png "Mã vạch PDF417 được lưu dưới dạng PNG")
-
 Bạn có thể quét PNG bằng bất kỳ máy quét hỗ trợ PDF417 nào (ứng dụng di động, máy đọc phần cứng) để xác nhận rằng văn bản đã mã hoá là `"Sample"`.
 
 ## Xử lý các trường hợp đặc biệt và những lỗi thường gặp

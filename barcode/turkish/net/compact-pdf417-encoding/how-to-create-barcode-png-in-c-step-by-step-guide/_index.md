@@ -175,8 +175,6 @@ class Program
 
 **Beklenen çıktı** – Programı çalıştırdıktan sonra, yürütme klasöründe `CompactPdf417.png` dosyasını bulacaksınız. Görüntü, standart 2 × 2 cm bir etikete sığacak kadar kompakt, üç sütunlu bir PDF417 barkodu içerir ve tamamen taranabilir kalır.
 
-![Create barcode PNG example](placeholder.png){alt="C# kullanarak barkod PNG oluşturma"}
-
 ## Farklı veri boyutları için sütunları nasıl ayarlarsınız (ikincil anahtar kelime)
 
 Sütun sayısı, barkodun hem genişliğini hem de okunabilirliğini etkiler:

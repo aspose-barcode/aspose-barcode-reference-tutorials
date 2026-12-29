@@ -104,8 +104,6 @@ print(f"Barcode saved to {output_path}")
 
 スクリプトを実行すると、以下の画像のようなファイルが生成されます。
 
-![Example of a created postal barcode saved as a PNG file](https://example.com/images/postal-rm4scc.png "Created postal barcode in PNG format")
-
 この画像は文字列 `123456` を表す 4 ステートバーの系列を含んでいます。PNG をバーコードリーダでスキャンすると元のデータが取得できます。
 
 ## よくあるエッジケースの対処

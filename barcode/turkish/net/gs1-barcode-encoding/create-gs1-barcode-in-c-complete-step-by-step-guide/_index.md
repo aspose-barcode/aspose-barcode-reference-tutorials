@@ -213,8 +213,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 Aşağıda, nihai **GS1 barkod oluşturma** çıktısının nasıl göründüğünü gösteren bir yer tutucu resim bulunuyor. Yayını hazırlarken URL'yi oluşturduğunuz PNG'nin gerçek yolu ile değiştirin.
 
-![C# kodu ile oluşturulan GS1 Micro PDF417 barkodu – barkod görüntüsü oluşturma](https://example.com/gs1-micro-pdf417-sample.png)
-
 *Alt metin:* **C# kodu ile oluşturulan GS1 Micro PDF417 barkodu – barkod görüntüsü oluşturma**
 
 ---

@@ -186,8 +186,6 @@ class Program
 
 Chạy chương trình sẽ tạo ra file `CompactPdf417.png` trong thư mục gốc của dự án. Mở file bằng bất kỳ trình xem ảnh nào; bạn sẽ thấy một mã vạch PDF417 được nén chặt, mã hoá chuỗi *Åspóse.Barcóde©*.
 
-![Ảnh chụp màn hình mã vạch PDF417 được tạo bằng Aspose.BarCode](placeholder-image.png "Mã vạch PDF417 đã tạo")
-
 *Văn bản thay thế hình ảnh: Ảnh chụp màn hình mã vạch PDF417 được tạo bằng Aspose.BarCode* – văn bản thay thế này chứa từ khóa chính cho khả năng truy cập và SEO.
 
 ## Xác minh kết quả

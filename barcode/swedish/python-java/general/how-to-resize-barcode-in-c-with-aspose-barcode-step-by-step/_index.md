@@ -109,8 +109,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 Den resulterande filen ser ut så här:
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="Exempel på hur man ändrar storlek på streckkod – 30 pixel höjd"}
-
 ## Steg 5: Ändra stapelhöjden för att skapa en större streckkod
 
 För att demonstrera **how to resize barcode** dynamiskt, justera `BarHeight`‑egenskapen och spara igen. Detta kräver **inte** att du skapar en ny `BarcodeGenerator`‑instans; du modifierar helt enkelt det befintliga objektet.
@@ -133,8 +131,8 @@ Du har nu två PNG‑filer—en på 30 px och en på 60 px—som visar hur s
 
 | Filnamn                       | Stapelhöjd (px) | Visuellt resultat |
 |-------------------------------|----------------|-------------------|
-| `DatabarBarHeight30Pixels.png`| 30             | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 pixel DataBar Omni‑directional streckkod"} |
-| `DatabarBarHeight60Pixels.png`| 60             | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 pixel DataBar Omni‑directional streckkod"} |
+| `DatabarBarHeight30Pixels.png`| 30             |  |
+| `DatabarBarHeight60Pixels.png`| 60             |  |
 
 Båda bilderna är giltiga GS1‑128 DataBar‑streckkoder redo för skanning.
 

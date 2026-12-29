@@ -155,8 +155,6 @@ class Program
 
 Eseguendo il programma si genera un file PNG che appare così:
 
-![Esempio di codice a barre PDF417 generato](https://example.com/placeholder-image.png "Codice a barre PDF417 generato con dimensioni personalizzate salvato come PNG")
-
 *Testo alternativo*: **Esempio di codice a barre PDF417 generato con C# che mostra dimensioni personalizzate salvate come PNG** – questo soddisfa il requisito **create PDF417 barcode** per l'accessibilità dell'immagine.
 
 ## Varianti comuni e casi limite

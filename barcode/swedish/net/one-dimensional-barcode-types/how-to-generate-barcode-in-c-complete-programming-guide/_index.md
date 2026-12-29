@@ -151,7 +151,6 @@ namespace BarcodeDemo
 
 2. Efter körning ser du ett konsolmeddelande med den fullständiga sökvägen till `MicroPdf417.png`. Öppna filen—din streckkod bör se ut ungefär så här:
 
-![Skärmdump av genererad MicroPDF417‑streckkod PNG](https://example.com/placeholder.png "MicroPDF417‑streckkod sparad som PNG")  
 *Bildtext: Skärmdump av en MicroPDF417‑streckkod sparad som en PNG‑fil.*
 
 > **Obs:** Placeholder‑URL:en är bara för illustration. Ersätt den med en faktisk bild‑URL om du hostar en.

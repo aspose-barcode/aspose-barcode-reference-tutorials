@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Mở `DatabarExpandedStacked_4x3.png` sẽ hiển thị một mã vạch đen‑trên‑trắng độ tương phản cao với ma trận 4 × 3. Quét ảnh bằng máy đọc mã vạch tiêu chuẩn sẽ trả về văn bản gốc `"Databar Expanded Stacked long"`.
 
-![Kết quả tạo mã vạch Python hiển thị mã Databar Expanded Stacked barcode](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Kết quả tạo mã vạch Python hiển thị mã Databar Expanded Stacked barcode"}
-
 ## Script đầy đủ, có thể chạy
 
 Kết hợp tất cả các phần lại với nhau sẽ cho bạn một script duy nhất mà bạn có thể sao chép, dán và chạy:

@@ -150,8 +150,6 @@ namespace Pdf417Demo
 
 运行程序后，控制台会打印 PNG 文件的绝对路径，文件中包含一个清晰的 PDF417 条形码，外观类似下图。
 
-![create PDF417 barcode example](image-placeholder.png "PDF417 barcode saved as PNG")
-
 您可以使用任何兼容 PDF417 的扫描器（移动应用、硬件阅读器）扫描该 PNG，以验证编码文本为 `"Sample"`。
 
 ## 处理边缘情况和常见陷阱

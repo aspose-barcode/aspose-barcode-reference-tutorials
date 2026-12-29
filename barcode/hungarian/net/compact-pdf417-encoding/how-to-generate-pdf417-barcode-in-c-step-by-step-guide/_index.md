@@ -133,8 +133,6 @@ Végül írjuk a vonalkódot egy fájlba. Itt PNG‑t használunk, mert megőrzi
 
 A program futtatása létrehozza a `LayoutPdf417.png` fájlt a projekt kimeneti mappájában. A kép így néz ki:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="generate PDF417 barcode example showing 4 columns and 9 rows"}
-
 *Tippek*: Ha más képformátumra van szükséged (JPEG, BMP, TIFF), cseréld le a `BarCodeImageFormat.Png`‑t a megfelelő enum értékre.
 
 ## PDF417 generálása – alternatív adatforrások

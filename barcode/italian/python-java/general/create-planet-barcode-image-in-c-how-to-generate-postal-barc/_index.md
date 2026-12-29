@@ -197,8 +197,6 @@ Dovresti vedere messaggi nella console che confermano che i due file sono stati 
 
 Di seguito è una rappresentazione visiva di come appare la versione riempita (l'immagine è solo a scopo illustrativo; il tuo output reale potrebbe differire leggermente in base alle impostazioni DPI).
 
-![create planet barcode image example](https://example.com/planet-filled.png)
-
 *Testo alternativo: esempio di creazione di un'immagine di barcode Planet che mostra un PNG di un barcode Planet con barre riempite.*
 
 ## Passo 4: Modificare il barcode – Variazioni comuni

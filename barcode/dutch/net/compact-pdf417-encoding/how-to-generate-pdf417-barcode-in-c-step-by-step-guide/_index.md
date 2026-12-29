@@ -130,8 +130,6 @@ Tot slot schrijft u de barcode naar een bestand. Hier gebruiken we PNG omdat het
 
 Het uitvoeren van het programma maakt `LayoutPdf417.png` aan in de output‑map van het project. De afbeelding ziet er als volgt uit:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="voorbeeld van gegenereerde PDF417 barcode met 4 kolommen en 9 rijen"}
-
 *Tip*: Als u een ander afbeeldingsformaat nodig heeft (JPEG, BMP, TIFF), vervang `BarCodeImageFormat.Png` door de juiste enum‑waarde.
 
 ## Hoe PDF417 te genereren – alternatieve gegevensbronnen

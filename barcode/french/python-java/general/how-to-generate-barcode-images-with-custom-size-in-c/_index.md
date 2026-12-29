@@ -156,8 +156,6 @@ L’exécution du programme crée quatre fichiers PNG dans le dossier du projet 
 
 Chaque image ressemblera à l’exemple ci‑dessous (le graphique réel dépend des données numériques que vous avez fournies).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 ## Questions fréquentes et cas limites
 
 | Question | Réponse |

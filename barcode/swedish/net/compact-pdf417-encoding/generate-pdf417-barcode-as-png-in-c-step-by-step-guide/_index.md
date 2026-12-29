@@ -112,8 +112,6 @@ Att spara streckkoden som en PNG‑fil är en endaste‑rad‑operation när gen
 
 När programmet körs skapas en fil med namnet **CustomLayout.png** i applikationens arbetskatalog. När du öppnar filen visas en rektangulär PDF417‑streckkod med fyra kolumner och nio rader, som kodar strängen "Sample".
 
-![Generera PDF417-streckkod som PNG](https://example.com/images/pdf417-custom.png "Generera PDF417-streckkod som PNG")
-
 *Bildens alt‑text*: **Generera PDF417-streckkod som PNG** – en streckkodsbild som producerats av tutorial‑koden.
 
 ## Steg 5: Verifiera streckkoden och felsök vanliga problem

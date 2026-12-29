@@ -133,8 +133,6 @@ A futtatás után a `Barcodes` mappában a asztalon megtalálja a **MicroPdf417.
 
 A mentett kép hasonló az alábbi ábrához (a tényleges minta a kódolt szövegtől függ).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt szöveg:* micro pdf417 vonalkód PNG képként mentve
 
 ## Teljes, futtatható példa

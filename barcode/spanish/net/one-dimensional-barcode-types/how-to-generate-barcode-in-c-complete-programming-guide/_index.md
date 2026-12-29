@@ -152,7 +152,6 @@ namespace BarcodeDemo
 
 2. Tras la ejecución, verás un mensaje en la consola con la ruta completa a `MicroPdf417.png`. Abre el archivo—tu código de barras debería verse más o menos así:
 
-![Screenshot of generated MicroPDF417 barcode PNG](https://example.com/placeholder.png "MicroPDF417 barcode saved as PNG")  
 *Texto alternativo de la imagen: Captura de pantalla de un código de barras MicroPDF417 guardado como archivo PNG.*
 
 > **Nota:** La URL de ejemplo es solo ilustrativa. Reemplázala con una URL real si alojas la imagen.

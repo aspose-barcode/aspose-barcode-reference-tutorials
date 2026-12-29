@@ -127,8 +127,6 @@ jython create_planet_barcode.py
 
 콘솔에 확인 메시지가 출력되고 `output` 폴더에 `Planet_100px.png` 파일이 생성됩니다. 이미지 뷰어로 열어보면 스캔 가능한 선명한 Planet 바코드를 확인할 수 있습니다.
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *이미지 대체 텍스트: “생성된 Planet 바코드가 PNG 파일로 저장된 스크린샷”* – 이미지‑alt 요구사항을 만족합니다.
 
 ## 데이터에서 바코드 생성 – 심층 분석

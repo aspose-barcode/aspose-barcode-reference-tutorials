@@ -134,8 +134,6 @@ Por fim, grave o código de barras gerado em um arquivo. PNG preserva qualidade 
 
 Ao executar o programa, `Pdf417Layout.png` aparecerá na pasta de saída do projeto. A imagem se parece com isto:
 
-![Generated PDF417 barcode image with custom dimensions](og_image_placeholder.png)
-
 *Texto alternativo da imagem: Imagem de código de barras PDF417 gerado com dimensões personalizadas*  
 
 **Por que isso importa:** Salvar como PNG garante que as dimensões exatas dos módulos que você definiu sejam mantidas, o que é crucial para aplicações de leitura subsequentes.

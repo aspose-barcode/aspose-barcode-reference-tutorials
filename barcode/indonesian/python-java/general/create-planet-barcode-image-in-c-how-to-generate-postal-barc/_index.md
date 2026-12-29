@@ -194,8 +194,6 @@ Anda akan melihat pesan konsol yang mengonfirmasi kedua file telah disimpan. Di 
 
 Berikut adalah representasi visual dari versi terisi (gambar ini hanya untuk ilustrasi; output aktual Anda mungkin sedikit berbeda tergantung pada pengaturan DPI).
 
-![contoh gambar barcode planet](https://example.com/planet-filled.png)
-
 *Alt text: contoh gambar barcode planet yang menunjukkan PNG barcode Planet dengan bar terisi.*
 
 ## Langkah 4: Menyesuaikan Barcode – Variasi Umum

@@ -108,8 +108,6 @@ Saat Anda menjalankan program, sebuah file bernama **LayoutPdf417.png** muncul d
 
 ### Output yang diharapkan
 
-![Tangkapan layar barcode PDF417 yang dihasilkan dalam C#](placeholder-image.png "Barcode PDF417 dibuat dengan C#")
-
 *Teks alt gambar:* **Tangkapan layar barcode PDF417 yang dihasilkan dalam C#** (cocok dengan `og_image_alt` untuk aksesibilitas).
 
 ## Contoh lengkap yang dapat dijalankan

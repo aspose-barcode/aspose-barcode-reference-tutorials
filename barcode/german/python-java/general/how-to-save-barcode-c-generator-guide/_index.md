@@ -210,8 +210,6 @@ Nachdem Sie **how to save barcode**‑Bilder gemeistert haben, möchten Sie viel
 
 Jedes dieser Themen baut auf denselben **barcode generator c#**‑Grundlagen auf, die wir heute behandelt haben.
 
-![C# Barcode‑Generator‑Ausgabe, die DataBar‑Bilder mit unterschiedlichen Seitenverhältnissen zeigt](placeholder.png)
-
 *Bildbeschreibung: C# Barcode‑Generator‑Ausgabe, die DataBar‑Bilder mit unterschiedlichen Seitenverhältnissen zeigt.*
 
 ### Abschluss

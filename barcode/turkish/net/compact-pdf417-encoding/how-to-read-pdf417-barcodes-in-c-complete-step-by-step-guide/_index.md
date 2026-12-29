@@ -82,8 +82,6 @@ PDF417 barkodlarını okumak, gönderi etiketleri, biniş kartları veya güvenl
 
 > **Pro tip:** Görüntüyü proje kökünüze göre bir klasöre yerleştirin ve **Copy to Output Directory** özelliğini *Copy if newer* olarak ayarlayın; böylece yol hata ayıklama sırasında çalışır.
 
-![C# kullanarak PDF417 barkodu okuma](https://example.com/placeholder-image.png)
-
 ## C#’ta PDF417 barkodu okuma – tam kod
 
 Aşağıda bir konsol uygulamasına yapıştırabileceğiniz, bağımsız bir program örneği bulunuyor. Barkod okuyucusunu oluşturur, her çözülen sonucu döner ve hem standart hem de genişletilmiş Macro PDF417 alanlarını yazdırır.

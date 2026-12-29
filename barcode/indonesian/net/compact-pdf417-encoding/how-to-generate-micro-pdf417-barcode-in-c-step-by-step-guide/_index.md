@@ -134,8 +134,6 @@ Setelah dijalankan, Anda akan menemukan **MicroPdf417.png** di folder `Barcodes`
 
 Gambar yang disimpan akan terlihat serupa dengan ilustrasi di bawah (pola aktual tergantung pada teks yang dienkode).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt text:* generate micro pdf417 barcode saved as PNG image
 
 ## Full, runnable example

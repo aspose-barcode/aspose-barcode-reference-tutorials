@@ -162,8 +162,6 @@ Het uitvoeren van het programma maakt twee bestanden aan in de uitvoermap:
 
 Je kunt de PNG‑bestanden openen met elke afbeeldingsviewer om te verifiëren dat de barcode correct wordt weergegeven.
 
-![Voorbeeld van gestapelde databars barcode](placeholder-image.png){alt="Voorbeeld van gestapelde databars barcode"}
-
 ## Veelgestelde vragen en randgevallen
 
 | Vraag | Antwoord |

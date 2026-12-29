@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Onay satırını ve `output` klasöründe `Planet_100px.png` dosyasını görmelisiniz. Herhangi bir görüntü görüntüleyicide açın – taramaya hazır, net bir Planet barkodu göreceksiniz.
 
-![Barcode png oluşturma örneği](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Barcode png oluşturma örneği")
-
 *Görsel alt metni: “PNG dosyası olarak kaydedilmiş bir Planet barkodunun ekran görüntüsü”* – bu, görsel‑alt gereksinimini karşılar.
 
 ## Veriden barkod üretme – daha derin bir bakış

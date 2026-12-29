@@ -184,8 +184,6 @@ class Program
 
 运行程序后会在项目根目录生成 `CompactPdf417.png`。使用任意图像查看器打开文件，您将看到一个紧凑排列的 PDF417 条码，编码的字符串为 *Åspóse.Barcóde©*。
 
-![使用 Aspose.BarCode 生成的 PDF417 条码截图](placeholder-image.png "生成的 PDF417 条码")
-
 *图片替代文字：使用 Aspose.BarCode 生成的 PDF417 条码截图* – 该替代文字包含了用于可访问性和 SEO 的主要关键词。
 
 ## 验证结果

@@ -126,8 +126,6 @@ Lorsque vous exécutez le script, vous verrez un message de confirmation et un f
 
 Le PNG résultant ressemble à ceci (illustration de substitution) :
 
-![Code‑barres postal Planet enregistré au format PNG](placeholder-image.png){: .align-center width="400" alt="Capture d’écran d’un code‑barres Planet postal généré et enregistré au format PNG"}
-
 *L’image montre un code‑barres sombre sur fond clair avec des barres verticales nettes, conforme à la spécification Planet.*
 
 ## Gestion des variations courantes

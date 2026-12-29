@@ -123,8 +123,6 @@ Metoda `Save` zapisuje plik PNG w wcześniej określonym folderze. Nazwa pliku w
 
 Wygenerowany plik `DatabarAspectRatio15.png` wygląda podobnie do poniższej ilustracji.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Tekst alternatywny:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Krok 6: Zmień współczynnik proporcji i zapisz drugi obraz
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Oczekiwany wynik dla współczynnika proporcji 30
 
 Obraz `DatabarAspectRatio30.png` jest wyższy, zachowując tę samą szerokość, jednocześnie zwiększając czytelność dla skanerów z większej odległości.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Tekst alternatywny:* `create databar stacked barcode image saved with aspect ratio 30`
 

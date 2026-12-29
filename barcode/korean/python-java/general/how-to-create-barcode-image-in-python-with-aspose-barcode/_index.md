@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 스크립트를 실행하면 `generated_barcodes/DatabarOmni30.png` 파일이 생성됩니다. 이미지 예시는 다음과 같습니다(예시용):
 
-![Aspose.BarCode를 사용해 Python으로 생성된 바코드 이미지 스크린샷](https://example.com/og-image.png "Aspose.BarCode가 생성한 바코드 이미지")
-
 *Alt 텍스트에는 주요 키워드가 포함되어 SEO와 접근성을 동시에 향상시킵니다.*
 
 ## Python에서 바코드 생성 – 대체 심볼로지

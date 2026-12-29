@@ -131,8 +131,6 @@ Nakonec zapíšete čárový kód do souboru. Zde používáme PNG, protože zac
 
 Spuštěním programu se vytvoří soubor `LayoutPdf417.png` ve výstupní složce projektu. Obrázek bude vypadat takto:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="generate PDF417 barcode example showing 4 columns and 9 rows"}
-
 *Tip*: Pokud potřebujete jiný formát obrázku (JPEG, BMP, TIFF), nahraďte `BarCodeImageFormat.Png` odpovídající hodnotou výčtu.
 
 ## Jak generovat PDF417 – alternativní zdroje dat

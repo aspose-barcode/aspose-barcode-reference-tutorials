@@ -134,8 +134,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 Kaydedilen görüntü aşağıdaki illüstrasyona benzer (gerçek desen kodlanan metne bağlıdır).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Alt metin:* PNG olarak kaydedilmiş micro pdf417 barkod görüntüsü
 
 ## Full, runnable example

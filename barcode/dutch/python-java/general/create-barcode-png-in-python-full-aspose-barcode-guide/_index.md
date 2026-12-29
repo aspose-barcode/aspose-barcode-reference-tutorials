@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Je zou de bevestigingsregel moeten zien en een `Planet_100px.png`‑bestand in de map `output`. Open het met een willekeurige afbeeldingsviewer – je ziet een scherpe Planet‑barcode klaar om te scannen.
 
-![Voorbeeld van barcode png maken](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Voorbeeld van barcode png maken")
-
 *Afbeeldingsalt‑tekst: “Schermafbeelding van een gegenereerde Planet barcode opgeslagen als een PNG‑bestand”* – dit voldoet aan de image‑alt‑vereiste.
 
 ## Barcode genereren vanuit data – dieper duiken

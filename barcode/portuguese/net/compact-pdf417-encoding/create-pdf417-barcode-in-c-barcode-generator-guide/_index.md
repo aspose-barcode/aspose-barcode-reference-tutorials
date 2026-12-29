@@ -174,8 +174,6 @@ Por fim, grave a imagem no disco. A biblioteca suporta PNG, JPEG, BMP e vários 
 
 Certifique‑se de que `YOUR_DIRECTORY` exista e seja gravável. Após executar o programa, você deverá ver um arquivo semelhante à captura de tela abaixo.
 
-![Generated PDF417 barcode created with C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Generated PDF417 barcode created with C# PDF417 barcode generator")
-
 ---
 
 ## Usando o **gerador de código de barras PDF417 para C#** – aprofundamento

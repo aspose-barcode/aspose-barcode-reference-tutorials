@@ -160,8 +160,6 @@ if __name__ == "__main__":
 * **Why a function?** – 로직을 캡슐화하면 **바코드 생성기 예제**를 재사용할 수 있습니다. 다른 모듈에서 `create_postal_barcode`를 호출하거나, 다른 데이터 문자열을 전달하거나, 출력 포맷(`BarCodeImageFormat.Jpeg` 등)을 변경해도 핵심 단계를 다시 작성할 필요가 없습니다.
 * **Expected output** – 아래 스크린샷과 유사한 PNG 파일입니다(실제 이미지는 여기 표시되지 않지만 파일을 열면 깨끗한 Planet 바코드가 보일 것입니다).
 
-![Python script creating a postal barcode using Aspose.BarCode](placeholder-image.png "create postal barcode example")
-
 ## 일반적인 질문 및 엣지 케이스 처리
 
 | Question | Answer |

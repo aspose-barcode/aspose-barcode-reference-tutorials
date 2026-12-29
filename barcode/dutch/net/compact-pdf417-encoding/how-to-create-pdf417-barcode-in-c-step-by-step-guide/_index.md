@@ -108,8 +108,6 @@ Wanneer je het programma uitvoert, verschijnt er een bestand genaamd **LayoutPdf
 
 ### Verwachte output
 
-![Schermafbeelding van een PDF417 barcode gegenereerd in C#](placeholder-image.png "PDF417 barcode gemaakt met C#")
-
 *Afbeeldings‑alt‑tekst:* **Schermafbeelding van een PDF417 barcode gegenereerd in C#** (komt overeen met `og_image_alt` voor toegankelijkheid).
 
 ## Volledig, uitvoerbaar voorbeeld

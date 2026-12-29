@@ -230,8 +230,6 @@ A szkript futtatása után két PNG fájlt kell látnod az `output` mappában:
 
 Nyisd meg bármelyik fájlt a kedvenc képnézegetőddel. Egy tiszta, nagy kontrasztú mintát fogsz látni, amelyet a szkennerek néhány centiméter távolságból is le tudnak olvasni.
 
-![create barcode python example](placeholder.png){alt="Screenshot of create barcode python output showing a Databar Expanded Stacked barcode image"}
-
 Ha ellenőrizni szeretnéd az olvashatóságot, használj egy ingyenes okostelefonos vonalkódolvasó alkalmazást, és irányítsd a PNG-re. Ki kell tudnia dekódolni a beágyazott numerikus karakterláncot (a könyvtár egy alapértelmezett helyőrzőt használ; ezt lecserélheted a `generator.Text = \"123456789012\"` beállítással a mentés előtt).
 
 ---

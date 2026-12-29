@@ -125,8 +125,6 @@ Wanneer je het script uitvoert, zie je een bevestigingsbericht en een bestand me
 
 De resulterende PNG ziet er als volgt uit (illustratieve placeholder):
 
-![Planet postbarcode opgeslagen als PNG](placeholder-image.png){: .align-center width="400" alt="Schermafbeelding van een gegenereerde Planet postbarcode opgeslagen als PNG"}
-
 *De afbeelding toont een donker‑op‑licht barcode met duidelijke verticale strepen, conform de Planet‑specificatie.*
 
 ## Veelvoorkomende variaties afhandelen

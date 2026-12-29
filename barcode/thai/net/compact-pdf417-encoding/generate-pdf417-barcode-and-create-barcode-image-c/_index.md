@@ -154,8 +154,6 @@ namespace Pdf417Demo
 
 เรียกใช้โปรแกรม (`dotnet run`) แล้วเปิดไฟล์ `LayoutPdf417.png` ที่สร้างขึ้น คุณจะเห็นบาร์โค้ด PDF417 ที่สะอาดและเข้ารหัสข้อความ *Layout demo*
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="บาร์โค้ด PDF417 ที่สร้างและบันทึกเป็น PNG"}
-
 *ผลลัพธ์ที่คาดหวัง*: ไฟล์ PNG ขนาดประมาณ 150 × 300 พิกเซล (ขนาดอาจเปลี่ยนตาม X‑dimension) ที่มีบาร์โค้ด PDF417 สามารถสแกนได้
 
 ## ความแตกต่างทั่วไปและกรณีขอบ

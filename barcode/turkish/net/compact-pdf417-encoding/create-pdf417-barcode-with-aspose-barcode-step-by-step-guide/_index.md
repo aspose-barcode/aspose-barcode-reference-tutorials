@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Programı çalıştırmak, aşağıdaki görsele benzer bir PNG dosyası üretir.
 
-![PDF417 barkod oluşturma örneği](https://example.com/images/pdf417-sample.png "PDF417 barkod oluşturma örneği")
-
 *Görsel, üç sütunlu ve modül genişliği 2 px olan net bir PDF417 barkodu göstermektedir.*
 
 ## Özel veri uzunluklarıyla PDF417 barkod nasıl oluşturulur

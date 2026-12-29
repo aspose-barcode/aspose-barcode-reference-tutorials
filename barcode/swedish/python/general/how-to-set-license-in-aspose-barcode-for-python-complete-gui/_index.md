@@ -82,8 +82,6 @@ När du är klar har du ett självständigt skript som du kan släppa in i vilke
 
 ---
 
-![Hur man ställer in licens i Aspose.BarCode Python-exempel](image-placeholder.png "hur man ställer in licens i Aspose.BarCode Python-exempel")
-
 ## Så ställer du in licens – Översikt och förutsättningar
 
 Innan vi dyker ner i koden, låt oss se till att miljön är klar:

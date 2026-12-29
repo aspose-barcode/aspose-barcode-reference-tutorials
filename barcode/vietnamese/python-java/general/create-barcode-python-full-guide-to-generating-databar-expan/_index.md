@@ -226,8 +226,6 @@ Sau khi chạy script, bạn sẽ thấy hai tệp PNG trong thư mục `output`
 
 Mở bất kỳ tệp nào bằng trình xem ảnh yêu thích. Bạn sẽ nhận thấy một mẫu sạch, độ tương phản cao mà máy quét có thể đọc từ vài centimet cách.
 
-![create barcode python example](placeholder.png){alt="Ảnh chụp màn hình của kết quả create barcode python hiển thị hình ảnh mã vạch Databar Expanded Stacked"}
-
 Nếu bạn muốn xác minh khả năng đọc, hãy dùng một ứng dụng quét mã vạch miễn phí trên điện thoại thông minh và quét PNG. Nó sẽ giải mã chuỗi số nhúng (thư viện sử dụng placeholder mặc định; bạn có thể thay thế bằng cách đặt `generator.Text = "123456789012"` trước khi lưu).
 
 ---

@@ -99,8 +99,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Expected output**: `PostalPlanetFilledBars.png` แสดง Planet barcode คลาสสิกที่ทุกแถบเต็ม  
 
-![Example of a created postal planet barcode with filled bars](https://example.com/filled-bars.png "Example of a created postal planet barcode with filled bars")
-
 *Why this matters*: แถบเต็มเป็นลักษณะมาตรฐานของอุตสาหกรรมสำหรับสแกนเนอร์ไปรษณีย์ส่วนใหญ่ การใช้ PNG ทำให้ภาพคมชัดเมื่อพิมพ์
 
 ## ขั้นตอนที่ 5: สร้างตัวสร้างที่สองสำหรับแถบว่าง
@@ -134,8 +132,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Expected output**: `PostalPlanetEmptyBars.png` แสดงรูปแบบ Planet เดียวกัน แต่แถบเป็นว่าง (สีขาว) ในขณะที่พื้นหลังเป็นสีดำ
-
-![Example of a created postal planet barcode with empty bars](https://example.com/empty-bars.png "Example of a created postal planet barcode with empty bars")
 
 ## ตรวจสอบผลลัพธ์
 

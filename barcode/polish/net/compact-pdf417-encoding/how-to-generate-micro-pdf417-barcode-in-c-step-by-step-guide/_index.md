@@ -135,8 +135,6 @@ After execution, you’ll find **MicroPdf417.png** in the `Barcodes` folder on y
 
 The saved image looks similar to the illustration below (the actual pattern depends on the encoded text).
 
-![Generated micro pdf417 barcode saved as PNG](https://example.com/placeholder-micro-pdf417.png "Screenshot of a generated micro pdf417 barcode saved as a PNG file")
-
 *Tekst alternatywny:* wygenerowany mikro pdf417 kod kreskowy zapisany jako obraz PNG
 
 ## Pełny, gotowy do uruchomienia przykład

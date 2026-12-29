@@ -212,8 +212,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 以下は最終的な **GS1 バーコードの作成** 出力例を示すプレースホルダー画像です。チュートリアル公開時には、生成した PNG の実際のパスに置き換えてください。
 
-![C# コードで生成された GS1 Micro PDF417 バーコード – バーコード画像の作成](https://example.com/gs1-micro-pdf417-sample.png)
-
 *代替テキスト:* **C# コードで生成された GS1 Micro PDF417 バーコード – バーコード画像の作成**
 
 ---

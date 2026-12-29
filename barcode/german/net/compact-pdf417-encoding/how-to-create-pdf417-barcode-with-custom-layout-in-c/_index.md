@@ -101,8 +101,6 @@ class Pdf417Demo
 
 Führen Sie das Programm (`dotnet run`) aus. Sie finden `Pdf417Default.png` im Projektordner. Öffnen Sie das Bild – es zeigt einen Standard‑PDF417‑Barcode, bereit zum Scannen.
 
-![Beispiel für PDF417‑Barcode‑Erstellung](https://example.com/images/pdf417-default.png){:alt="Beispiel für die Erstellung eines PDF417‑Barcodes mit Standardlayout"}
-
 ## Schritt 3: PDF417 mit benutzerdefinierten Abmessungen erzeugen
 
 Manchmal erfordert ein festes Etikett oder eine UI‑Komponente einen spezifischen Barcode‑Fußabdruck. Hier kommt **wie man PDF417 mit benutzerdefinierten Spalten und Zeilen erzeugt** ins Spiel.

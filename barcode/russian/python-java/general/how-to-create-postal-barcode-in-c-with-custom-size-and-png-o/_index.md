@@ -122,8 +122,6 @@ class Program
 
 ### Ожидаемый результат
 
-![Generated postal barcode PNG image](https://example.com/assets/postal-rm4scc.png "Generated postal barcode PNG image")
-
 *Описание изображения*: Чёрно‑белый штрих‑код RM4SCC шириной примерно 120 px и высотой 30 px, сохранённый в формате PNG.
 
 ## Понимание API генератора штрих‑кодов C#

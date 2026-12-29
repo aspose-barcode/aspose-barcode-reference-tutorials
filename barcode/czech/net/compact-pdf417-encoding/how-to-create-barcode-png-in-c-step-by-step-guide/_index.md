@@ -175,8 +175,6 @@ class Program
 
 **Očekávaný výstup** – Po spuštění programu najdete `CompactPdf417.png` ve složce s výstupem. Obrázek obsahuje třísloupcový PDF417 čárový kód, který je dostatečně kompaktní, aby se vešel na standardní štítek 2 × 2 cm a přitom byl plně čitelný.
 
-![Create barcode PNG example](placeholder.png){alt="Vytvořit barcode PNG pomocí C#"}
-
 ## Jak nastavit sloupce pro různou velikost dat (sekundární klíčové slovo)
 
 Počet sloupců ovlivňuje jak šířku, tak čitelnost čárového kódu:

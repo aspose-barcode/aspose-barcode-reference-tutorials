@@ -40,7 +40,6 @@ Valaha szükséged volt **PDF417 vonalkód generálására**, de nem tudtad, mel
 
 Ebben az oktatóanyagban végigvezetünk a **vonalkód generálása szövegből** folyamatán, a vonalkód méretének beállításán, és egyedi vonalkód-dimenziók megadásán — mindezt a népszerű Aspose.BarCode könyvtár segítségével. A végére egy kész, futtatható példát kapsz, amelyet bármely .NET projektbe beilleszthetsz.
 
-![Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 [Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
 
 ## Gyors válaszok

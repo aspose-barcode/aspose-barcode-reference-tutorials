@@ -152,8 +152,6 @@ namespace Pdf417Demo
 
 プログラムを実行（`dotnet run`）し、生成された `LayoutPdf417.png` を開きます。テキスト *Layout demo* をエンコードしたきれいな PDF417 バーコードが表示されるはずです。
 
-![Generated PDF417 barcode example](image-placeholder.png){: .responsive-img alt="PNG として保存された生成された PDF417 バーコード"}
-
 *期待される出力*: X‑dimension に応じてサイズが変わりますが、概ね 150 × 300 ピクセル程度の PNG ファイルで、スキャン可能な PDF417 バーコードが含まれます。
 
 ## よくあるバリエーションとエッジケース

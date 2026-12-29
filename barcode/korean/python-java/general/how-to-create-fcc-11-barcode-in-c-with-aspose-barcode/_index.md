@@ -118,8 +118,6 @@ barcodeGenerator.Save(fcc11Path, BarCodeImageFormat.Png);
 
 프로그램을 실행한 후 `Barcodes` 폴더에서 `PostalAustraliaPostFCC11.png` 파일을 찾을 수 있습니다. 이미지 예시는 다음과 같습니다:
 
-![FCC 11 바코드 생성 예시](https://example.com/fcc11.png "Aspose.BarCode로 생성된 FCC 11 바코드")
-
 ## Step 4: 추가 Australia Post 바코드 생성 (선택 사항)
 
 주 목표는 **FCC 11 바코드 생성**이지만, 다른 메일 클래스용으로 FCC 59 또는 FCC 62 바코드가 필요할 때가 많습니다. 아래 코드는 동일한 `BarcodeGenerator` 인스턴스를 재사용하면서 데이터 문자열과 선택적인 인코딩 테이블만 변경합니다.

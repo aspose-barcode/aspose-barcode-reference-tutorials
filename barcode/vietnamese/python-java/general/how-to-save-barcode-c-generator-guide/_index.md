@@ -218,8 +218,6 @@ Mỗi chủ đề này dựa trên các nền tảng **barcode generator c#** m�
 
 ---
 
-![C# barcode generator output showing DataBar images with different aspect ratios](placeholder.png)
-
 *Hình ảnh: Kết quả generator barcode C# hiển thị các ảnh DataBar với các tỷ lệ khung hình khác nhau.*
 
 ---

@@ -152,8 +152,6 @@ Running the program creates four PNG files in the project folder:
 
 Each image will look similar to the placeholder below (the actual graphic depends on the numeric data you provided).
 
-![How to generate barcode example](https://example.com/placeholder.png "How to generate barcode example")
-
 ## Common questions and edge cases
 
 | Question | Answer |

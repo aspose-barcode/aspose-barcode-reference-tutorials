@@ -117,8 +117,6 @@ barcodeGenerator.Save(fcc11Path, BarCodeImageFormat.Png);
 
 執行程式後，您會在 `Barcodes` 資料夾中看到 `PostalAustraliaPostFCC11.png`。圖像如下：
 
-![建立 FCC 11 條碼範例](https://example.com/fcc11.png "由 Aspose.BarCode 產生的 FCC 11 條碼")
-
 ## 第四步：建立其他 Australia Post 條碼（可選）
 
 雖然主要目標是 **建立 FCC 11 條碼**，但在不同郵件類別下，您可能還需要 FCC 59 或 FCC 62 條碼。以下程式碼重複使用同一個 `BarcodeGenerator` 實例，只變更資料字串與可選的編碼表。

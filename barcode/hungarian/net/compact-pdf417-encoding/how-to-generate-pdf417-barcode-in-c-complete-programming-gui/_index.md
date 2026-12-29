@@ -144,8 +144,6 @@ Annak megerősítésére, hogy a vonalkód a kívánt adatot kódolja, használh
 
 **Várható kimenet** – egy ehhez hasonló PNG kép (illusztráció):
 
-![Létrehozott PDF417 vonalkód PNG‑ként mentve – PDF417 vonalkód generálás példája](https://example.com/assets/pdf417-sample.png "PDF417 vonalkód generálása")
-
 *A fenti alt szöveg megfelel a kép‑alt követelménynek a fő kulcsszóhoz.*
 
 ## Gyakori variációk és szélsőséges esetek

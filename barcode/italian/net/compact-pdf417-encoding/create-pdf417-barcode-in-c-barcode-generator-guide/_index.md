@@ -174,8 +174,6 @@ Infine, scrivi l'immagine su disco. La libreria supporta PNG, JPEG, BMP e divers
 
 Assicurati che `YOUR_DIRECTORY` esista e sia scrivibile. Dopo aver eseguito il programma dovresti vedere un file simile allo screenshot qui sotto.
 
-![Codice a barre PDF417 generato con il generatore di codici a barre PDF417 C#](https://example.com/images/pdf417-extended.png "Codice a barre PDF417 generato con il generatore di codici a barre PDF417 C#")
-
 ---
 
 ## Utilizzare il **generatore di codici a barre PDF417 C#** – approfondimento

@@ -101,8 +101,6 @@ class Pdf417Demo
 
 Uruchom program (`dotnet run`). Znajdziesz plik `Pdf417Default.png` w folderze projektu. Otworzenie obrazu pokazuje standardowy kod kreskowy PDF417 gotowy do skanowania.
 
-![Przykład tworzenia kodu kreskowego PDF417](https://example.com/images/pdf417-default.png){:alt="Przykład tworzenia kodu kreskowego PDF417 pokazujący domyślny układ"}
-
 ## Krok 3: Jak wygenerować PDF417 o niestandardowych wymiarach
 
 Czasami etykieta o stałym rozmiarze lub komponent UI wymaga określonego rozmiaru kodu kreskowego. Wtedy **how to generate pdf417** z niestandardowymi kolumnami i wierszami staje się niezbędne.

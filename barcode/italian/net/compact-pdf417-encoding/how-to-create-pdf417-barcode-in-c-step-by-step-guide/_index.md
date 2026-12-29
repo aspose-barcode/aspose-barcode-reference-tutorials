@@ -109,8 +109,6 @@ Quando esegui il programma, appare un file chiamato **LayoutPdf417.png** nella d
 
 ### Output previsto
 
-![Screenshot di un codice a barre PDF417 generato in C#](placeholder-image.png "Codice a barre PDF417 creato con C#")
-
 *Testo alternativo dell'immagine:* **Screenshot di un codice a barre PDF417 generato in C#** (corrisponde a `og_image_alt` per l'accessibilità).
 
 ## Esempio completo, eseguibile

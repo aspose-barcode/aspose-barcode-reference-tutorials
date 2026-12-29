@@ -170,8 +170,6 @@ Son olarak, görüntüyü diske yazın. Kütüphane PNG, JPEG, BMP ve birkaç ve
 
 `YOUR_DIRECTORY`'nin var olduğundan ve yazılabilir olduğundan emin olun. Programı çalıştırdıktan sonra aşağıdaki ekran görüntüsüne benzer bir dosya görmelisiniz.
 
-![Generated PDF417 barcode created with C# PDF417 barcode generator](https://example.com/images/pdf417-extended.png "Generated PDF417 barcode created with C# PDF417 barcode generator")
-
 ## **C# PDF417 barkod oluşturucusunu** Kullanma – Derinlemesine İnceleme
 
 ### Unicode ve özel karakterlerin işlenmesi

@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Měli byste vidět potvrzovací řádek a soubor `Planet_100px.png` ve složce `output`. Otevřete jej v libovolném prohlížeči obrázků – uvidíte ostrý Planet čárový kód připravený ke skenování.
 
-![Příklad vytvoření čárového kódu PNG](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Příklad vytvoření čárového kódu PNG")
-
 *Text alternativy obrázku: “Snímek obrazovky vygenerovaného Planet čárového kódu uloženého jako PNG soubor”* – toto splňuje požadavek na alt text obrázku.
 
 ## Generování čárového kódu z dat – podrobnější pohled

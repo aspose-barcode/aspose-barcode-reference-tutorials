@@ -131,8 +131,6 @@ Na koniec zapisz kod kreskowy do pliku. Używamy PNG, ponieważ zachowuje ostre 
 
 Uruchomienie programu tworzy `LayoutPdf417.png` w folderze wyjściowym projektu. Obraz będzie wyglądał tak:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="generate PDF417 barcode example showing 4 columns and 9 rows"}
-
 *Wskazówka*: Jeśli potrzebujesz innego formatu obrazu (JPEG, BMP, TIFF), zamień `BarCodeImageFormat.Png` na odpowiednią wartość wyliczenia.
 
 ## How to generate PDF417 – alternative data sources

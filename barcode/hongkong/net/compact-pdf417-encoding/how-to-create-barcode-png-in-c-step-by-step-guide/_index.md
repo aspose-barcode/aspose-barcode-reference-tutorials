@@ -173,8 +173,6 @@ class Program
 
 **預期輸出** – 執行程式後，您會在執行目錄中找到 `CompactPdf417.png`。此影像包含三欄的 PDF417 條碼，足夠緊湊以貼合標準 2 × 2 cm 標籤，同時仍具完整可掃描性。
 
-![Create barcode PNG example](placeholder.png){alt="Create barcode PNG using C#"}
-
 ## 如何依不同資料大小設定欄位（次要關鍵字）
 
 欄位數量同時影響條碼的寬度與可讀性：

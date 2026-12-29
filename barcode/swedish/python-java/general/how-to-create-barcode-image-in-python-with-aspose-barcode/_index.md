@@ -142,8 +142,6 @@ print(f"Barcode image saved to: {output_path}")
 
 När skriptet körs genereras `generated_barcodes/DatabarOmni30.png`. Bilden ser ut som följer (endast illustrativt):
 
-![Skärmdump av en genererad streckkodbild Python med Aspose.BarCode](https://example.com/og-image.png "Streckkodbild genererad av Aspose.BarCode")
-
 *Alt‑texten innehåller huvudnyckelordet, vilket hjälper både SEO och tillgänglighet.*
 
 ## Hur man genererar streckkod python – alternativa symbologier

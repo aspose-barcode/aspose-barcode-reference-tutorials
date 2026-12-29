@@ -152,8 +152,6 @@ Executar o programa cria quatro arquivos PNG na pasta do projeto:
 
 Cada imagem terá aparência semelhante ao placeholder abaixo (o gráfico real depende dos dados numéricos que você forneceu).
 
-![Exemplo de como gerar código de barras](https://example.com/placeholder.png "Exemplo de como gerar código de barras")
-
 *O texto alternativo da imagem inclui a palavra‑chave principal para acessibilidade e SEO.*
 
 ## Perguntas comuns e casos extremos

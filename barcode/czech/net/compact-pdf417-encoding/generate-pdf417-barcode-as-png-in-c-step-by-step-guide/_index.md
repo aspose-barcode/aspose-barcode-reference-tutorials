@@ -112,8 +112,6 @@ Uložení čárového kódu jako PNG souboru je jednorázová operace, jakmile j
 
 Spuštěním programu se vytvoří soubor s názvem **CustomLayout.png** v pracovním adresáři aplikace. Otevřením souboru uvidíte obdélníkový čárový kód PDF417 se čtyřmi sloupci a devíti řádky, který kóduje řetězec `"Sample"`.
 
-![Vytvořit PDF417 čárový kód jako PNG](https://example.com/images/pdf417-custom.png "Vytvořit PDF417 čárový kód jako PNG")
-
 *Text alternativy obrázku*: **Vytvořit PDF417 čárový kód jako PNG** – obrázek čárového kódu vytvořený kódem z tutoriálu.
 
 ## Krok 5: Ověření čárového kódu a řešení běžných problémů

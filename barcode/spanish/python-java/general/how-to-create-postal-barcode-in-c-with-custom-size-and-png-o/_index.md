@@ -124,8 +124,6 @@ Al ejecutar el programa, el archivo `PostalRM4SCCCustomSize.png` aparece en el d
 
 ### Resultado esperado
 
-![Imagen PNG del código de barras postal generado](https://example.com/assets/postal-rm4scc.png "Imagen PNG del código de barras postal generado")
-
 *Descripción de la imagen*: Un código de barras RM4SCC en negro sobre blanco con un ancho de aproximadamente 120 px y una altura de 30 px, guardado como archivo PNG.
 
 ## Entendiendo la API del generador de códigos de barras C#

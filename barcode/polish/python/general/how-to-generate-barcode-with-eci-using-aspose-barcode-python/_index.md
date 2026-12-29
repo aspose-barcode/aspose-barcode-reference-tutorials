@@ -167,8 +167,6 @@ Upewnij się, że folder `output` istnieje lub utwórz go poleceniem `os.makedir
 
 Po otwarciu pliku `extended_codetext.png` powinieneś zobaczyć kod kreskowy Code 128, który koduje ciąg liczbowy `1234567890` oraz chińskie znaki „特殊字符”. Zeskanowanie kodu nowoczesnym skanerem respektującym ECI zwróci oryginalny mieszany ciąg.
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="Kod kreskowy wygenerowany w przykładzie jak generować kod kreskowy"}
-
 ## Częste pytania i przypadki brzegowe
 
 ### Co zrobić, jeśli potrzebuję innego zestawu znaków?

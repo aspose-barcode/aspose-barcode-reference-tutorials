@@ -193,8 +193,6 @@ Bạn sẽ thấy các thông báo console xác nhận hai tệp đã được l
 
 Dưới đây là hình ảnh minh họa về phiên bản đã được tô đầy (hình ảnh chỉ để minh họa; kết quả thực tế của bạn có thể hơi khác tùy thuộc vào cài đặt DPI).
 
-![tạo hình ảnh mã vạch planet ví dụ](https://example.com/planet-filled.png)
-
 *Văn bản thay thế: ví dụ tạo hình ảnh mã vạch planet hiển thị một PNG của mã vạch Planet với các thanh được tô đầy.*
 
 ## Bước 4: Tinh Chỉnh Mã Vạch – Các Biến Thể Thông Thường

@@ -80,8 +80,6 @@ By the end you’ll have a self‑contained script that you can drop into any pr
 
 ---
 
-![在 Aspose.BarCode Python 示例中设置许可证](image-placeholder.png "在 Aspose.BarCode Python 示例中设置许可证")
-
 ## 设置许可证 – 概览与先决条件
 
 在深入代码之前，让我们确保环境已准备就绪：

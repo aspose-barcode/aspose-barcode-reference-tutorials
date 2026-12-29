@@ -132,8 +132,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 保存された画像は以下のイラストに似たものになります（実際のパターンはエンコードしたテキストに依存します）。
 
-![生成された micro pdf417 バーコード（PNG 形式）](https://example.com/placeholder-micro-pdf417.png "PNG ファイルとして保存された生成済み micro pdf417 バーコードのスクリーンショット")
-
 *Alt text:* PNG 画像として保存された micro pdf417 バーコード
 
 ## 完全な実行可能サンプル

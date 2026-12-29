@@ -138,8 +138,6 @@ Console.WriteLine($"Macro PDF417 barcode saved to {outputPath}");
 
 ---
 
-![由 Aspose.BarCode 於 C# 產生的 Macro PDF417 條碼](placeholder-image.png "使用 C# 建立的 Macro PDF417 條碼")
-
 *影像替代文字（供 SEO 與無障礙使用）：* **create macro PDF417 barcode** – 以 C# 產生的 macro PDF417 條碼截圖。
 
 ## 完整、可執行的範例

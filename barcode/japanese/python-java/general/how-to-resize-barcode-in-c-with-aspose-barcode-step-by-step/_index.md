@@ -105,8 +105,6 @@ barcode.Save("DatabarBarHeight30Pixels.png", BarCodeImageFormat.Png);
 
 生成されたファイルは次のようになります：
 
-![How to resize barcode example](https://example.com/images/databar-30px.png){: .align-center alt="バーコードサイズ変更例 – 30 ピクセルの高さ"}
-
 ## Step 5: Change the bar height to create a larger barcode
 
 **バーコードのサイズ変更方法** を動的に示すために、`BarHeight` プロパティを調整して再保存します。新しい `BarcodeGenerator` インスタンスを作成する必要は **ありません**；既存のオブジェクトをそのまま変更すれば OK です。
@@ -129,8 +127,8 @@ barcode.Save("DatabarBarHeight60Pixels.png", BarCodeImageFormat.Png);
 
 | ファイル名                     | バー高さ (px) | ビジュアル結果 |
 |-------------------------------|----------------|---------------|
-| `DatabarBarHeight30Pixels.png`| 30             | ![30 px barcode](https://example.com/images/databar-30px.png){: alt="30 ピクセル DataBar Omni‑directional バーコード"} |
-| `DatabarBarHeight60Pixels.png`| 60             | ![60 px barcode](https://example.com/images/databar-60px.png){: alt="60 ピクセル DataBar Omni‑directional バーコード"} |
+| `DatabarBarHeight30Pixels.png`| 30             |  |
+| `DatabarBarHeight60Pixels.png`| 60             |  |
 
 両方の画像はスキャン可能な有効な GS1‑128 DataBar バーコードです。
 

@@ -155,8 +155,6 @@ namespace Pdf417Demo
 
 執行程式後會產生如下圖所示的 PNG 檔案。
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-sample.png "Create PDF417 barcode example")
-
 *圖中顯示一個清晰的 PDF417 條碼，具備三個欄位且模組寬度為 2 px。*
 
 ## 如何以自訂資料長度產生 PDF417 條碼

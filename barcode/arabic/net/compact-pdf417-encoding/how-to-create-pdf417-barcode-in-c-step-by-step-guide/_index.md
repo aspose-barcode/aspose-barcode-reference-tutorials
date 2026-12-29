@@ -108,8 +108,6 @@ using (var barcodeGenerator = new BarcodeGenerator(EncodeTypes.Pdf417, "Layout d
 
 ### النتيجة المتوقعة
 
-![لقطة شاشة لباركود PDF417 تم إنشاؤه في C#](placeholder-image.png "تم إنشاء باركود PDF417 باستخدام C#")
-
 *نص بديل للصورة:* **لقطة شاشة لباركود PDF417 تم إنشاؤه في C#** (يتطابق مع `og_image_alt` لتسهيل الوصول).
 
 ## مثال كامل قابل للتنفيذ

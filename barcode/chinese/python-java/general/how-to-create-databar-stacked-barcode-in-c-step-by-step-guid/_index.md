@@ -120,8 +120,6 @@ generator.Save($"{path}DatabarAspectRatio15.png", BarCodeImageFormat.Png);
 
 生成的 `DatabarAspectRatio15.png` 与下图类似。
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *替代文本:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## 第六步：更改宽高比并保存第二张图像
@@ -137,8 +135,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### 宽高比 30 的预期输出
 
 `DatabarAspectRatio30.png` 图像更高，保持相同宽度的同时提升了远距离扫描器的可读性。
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *替代文本:* `create databar stacked barcode image saved with aspect ratio 30`
 

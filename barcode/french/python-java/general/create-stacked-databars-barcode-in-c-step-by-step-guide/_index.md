@@ -163,8 +163,6 @@ L’exécution du programme crée deux fichiers dans le dossier d’exécution :
 
 Vous pouvez ouvrir les fichiers PNG avec n’importe quel visualiseur d’images pour vérifier que le code‑barres est rendu correctement.
 
-![Exemple de création de code‑barres DataBar empilé](placeholder-image.png){alt="Exemple de création de code‑barres DataBar empilé"}
-
 ## Questions fréquentes et cas particuliers
 
 | Question | Réponse |

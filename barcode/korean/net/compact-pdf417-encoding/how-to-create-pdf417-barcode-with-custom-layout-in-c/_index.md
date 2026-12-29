@@ -98,8 +98,6 @@ class Pdf417Demo
 
 프로그램을 실행합니다(`dotnet run`). 프로젝트 폴더에 `Pdf417Default.png` 파일이 생성됩니다. 이미지를 열면 스캔 준비가 된 표준 PDF417 바코드가 표시됩니다.
 
-![Create PDF417 barcode example](https://example.com/images/pdf417-default.png){:alt="기본 레이아웃을 보여주는 PDF417 바코드 생성 예시"}
-
 ## 3단계: 사용자 정의 크기로 PDF417 생성 방법
 
 때때로 고정 크기 라벨이나 UI 구성 요소는 특정 바코드 영역을 필요로 합니다. 이때 **사용자 정의 열과 행으로 pdf417 생성 방법**이 필수적입니다.

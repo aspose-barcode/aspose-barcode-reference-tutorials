@@ -127,8 +127,6 @@ jython create_planet_barcode.py
 
 يجب أن ترى سطر التأكيد وملف `Planet_100px.png` في مجلد `output`. افتحه بأي عارض صور – ستظهر لك رمز شريطي Planet واضح جاهز للمسح.
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *نص بديل للصورة: “لقطة شاشة لرمز شريطي Planet تم إنشاؤه وحفظه كملف PNG”* – هذا يفي بمتطلب النص البديل للصورة.
 
 ## توليد barcode من البيانات – نظرة أعمق

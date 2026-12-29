@@ -167,8 +167,6 @@ Se till att `output`‑mappen finns eller skapa den med `os.makedirs("output", e
 
 När du öppnar `extended_codetext.png` bör du se en Code 128‑streckkod som kodar den numeriska strängen `1234567890` följt av de kinesiska tecknen “特殊字符”. Skannar du streckkoden med en modern scanner som respekterar ECI, returneras den ursprungliga blandade strängen.
 
-![Streckkod genererad med exempel för hur man genererar streckkod](https://example.com/images/barcode-sample.png){: .align-center alt="Streckkod genererad med exempel för hur man genererar streckkod"}
-
 ## Vanliga frågor och kantfall
 
 ### Vad gör jag om jag behöver ett annat teckensätt?

@@ -129,8 +129,6 @@ PDF417 อนุญาตให้คุณกำหนดจำนวนคอ�
 
 การรันโปรแกรมจะสร้างไฟล์ `LayoutPdf417.png` ในโฟลเดอร์เอาต์พุตของโปรเจกต์ ภาพจะมีลักษณะดังนี้:
 
-![generate PDF417 barcode example showing 4 columns and 9 rows](https://example.com/images/pdf417-sample.png){#barcode-image alt="ตัวอย่างการสร้างบาร์โค้ด PDF417 แสดง 4 คอลัมน์และ 9 แถว"}
-
 *เคล็ดลับ*: หากคุณต้องการรูปแบบภาพอื่น (JPEG, BMP, TIFF) ให้แทนที่ `BarCodeImageFormat.Png` ด้วยค่า enum ที่เหมาะสม
 
 ## วิธีสร้าง PDF417 – แหล่งข้อมูลทางเลือก

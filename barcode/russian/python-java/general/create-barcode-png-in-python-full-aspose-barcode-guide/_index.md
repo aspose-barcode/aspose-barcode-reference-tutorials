@@ -129,8 +129,6 @@ jython create_planet_barcode.py
 
 Вы увидите строку подтверждения и файл `Planet_100px.png` в папке `output`. Откройте его в любом просмотрщике изображений – вы увидите чёткий штрихкод Planet, готовый к сканированию.
 
-![Create barcode png example](https://via.placeholder.com/400x150.png?text=Planet+Barcode+PNG "Create barcode png example")
-
 *Текст alt изображения: “Скриншот сгенерированного штрихкода Planet, сохранённого как PNG‑файл”* – это удовлетворяет требованию alt‑текста.
 
 ## Генерация штрихкода из данных – более глубокий взгляд

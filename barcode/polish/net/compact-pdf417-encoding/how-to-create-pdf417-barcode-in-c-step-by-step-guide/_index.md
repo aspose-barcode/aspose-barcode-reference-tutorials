@@ -109,8 +109,6 @@ Po uruchomieniu programu w katalogu wyjściowym pojawi się plik **LayoutPdf417.
 
 ### Oczekiwany wynik
 
-![Zrzut ekranu kodu kreskowego PDF417 wygenerowanego w C#](placeholder-image.png "Kod kreskowy PDF417 utworzony w C#")
-
 *Tekst alternatywny obrazu:* **Zrzut ekranu kodu kreskowego PDF417 wygenerowanego w C#** (zgodny z `og_image_alt` dla dostępności).
 
 ## Pełny, gotowy do uruchomienia przykład

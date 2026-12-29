@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Saat Anda menjalankan program, konsol akan mencetak jalur absolut ke file PNG, dan file tersebut berisi barcode PDF417 yang jelas dan mirip dengan gambar di bawah ini.
 
-![contoh pembuatan barcode PDF417](image-placeholder.png "Barcode PDF417 disimpan sebagai PNG")
-
 Anda dapat memindai PNG dengan pemindai yang kompatibel PDF417 apa pun (aplikasi seluler, pembaca perangkat keras) untuk memverifikasi bahwa teks yang dienkode adalah `"Sample"`.
 
 ## Menangani kasus tepi dan jebakan umum

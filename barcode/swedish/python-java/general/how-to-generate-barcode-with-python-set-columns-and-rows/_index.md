@@ -128,8 +128,6 @@ print(f"Barcode saved to {output_path}")
 
 Att öppna `DatabarExpandedStacked_4x3.png` visar en högkontrast svart‑på‑vit streckkod med en 4 × 3‑matris. Att skanna bilden med en standard streckkodsläsare bör returnera den ursprungliga texten "Databar Expanded Stacked long".
 
-![Python streckkodsgeneratorutdata som visar Databar Expanded Stacked streckkod](https://example.com/images/databar-expanded-stacked.png){.align-center alt="Python streckkodsgeneratorutdata som visar Databar Expanded Stacked streckkod"}
-
 ## Fullt, körbart skript
 
 Genom att sätta ihop alla bitar får du ett enda skript som du kan kopiera, klistra in och köra:

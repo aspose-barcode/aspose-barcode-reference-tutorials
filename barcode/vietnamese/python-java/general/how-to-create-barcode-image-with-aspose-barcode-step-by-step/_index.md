@@ -119,8 +119,6 @@ Chạy chương trình sẽ tạo file `PostalPlanetBarHeight100.png` tại vị
 
 File PNG đã lưu sẽ trông giống như hình minh họa dưới đây (hình ảnh thực tế sẽ được tạo trên máy của bạn):
 
-![Hình ảnh mã vạch mẫu được tạo bằng Aspose.Barcode hiển thị mã bưu chính Planet](https://example.com/placeholder.png "Hình ảnh mã vạch mẫu được tạo bằng Aspose.Barcode hiển thị mã bưu chính Planet")
-
 *Văn bản thay thế:* **create barcode image** – một mã bưu chính Planet với độ rộng mô-đun 4 px và chiều cao 100 px.
 
 ## Bước 6: Tùy chọn – Điều chỉnh các thuộc tính hình ảnh bổ sung

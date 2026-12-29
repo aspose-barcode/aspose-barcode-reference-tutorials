@@ -152,8 +152,6 @@ Chạy chương trình sẽ tạo ra bốn tệp PNG trong thư mục dự án:
 
 Mỗi hình ảnh sẽ trông tương tự như hình placeholder dưới đây (đồ họa thực tế phụ thuộc vào dữ liệu số bạn cung cấp).
 
-![Ví dụ cách tạo mã vạch](https://example.com/placeholder.png "Ví dụ cách tạo mã vạch")
-
 ## Các câu hỏi thường gặp và trường hợp đặc biệt
 
 | Câu hỏi | Câu trả lời |

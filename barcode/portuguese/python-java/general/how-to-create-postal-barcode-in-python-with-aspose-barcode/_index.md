@@ -164,8 +164,6 @@ if __name__ == "__main__":
 * **Por que uma função?** – Encapsular a lógica torna o **exemplo de gerador de código de barras** reutilizável. Você pode chamar `create_postal_barcode` a partir de outros módulos, passar diferentes strings de dados ou mudar o formato de saída (por exemplo, `BarCodeImageFormat.Jpeg`) sem reescrever os passos principais.
 * **Saída esperada** – Um arquivo PNG semelhante à captura de tela abaixo (a imagem real não é exibida aqui, mas você verá um código de barras Planet limpo ao abrir o arquivo).
 
-![Python script creating a postal barcode using Aspose.BarCode](placeholder-image.png "create postal barcode example")
-
 ## Perguntas frequentes e tratamento de casos extremos
 
 | Pergunta | Resposta |

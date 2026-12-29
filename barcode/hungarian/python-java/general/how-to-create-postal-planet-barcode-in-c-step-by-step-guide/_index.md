@@ -103,8 +103,6 @@ barcodeGenerator.Save($"{outputFolder}PostalPlanetFilledBars.png", BarCodeImageF
 
 **Várható kimenet**: `PostalPlanetFilledBars.png` egy klasszikus Planet vonalkódot mutat, ahol minden sáv kitöltött.  
 
-![Kitöltött sávokkal létrehozott postai Planet vonalkód példája](https://example.com/filled-bars.png "Kitöltött sávokkal létrehozott postai Planet vonalkód példája")
-
 *Miért fontos*: A kitöltött sávok az iparági szabvány a legtöbb postai szkenner számára. A PNG használata biztosítja, hogy a kép nyomtatáskor is éles maradjon.
 
 ## 5. lépés: Hozz létre egy második generátort üres sávokhoz
@@ -138,8 +136,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 ```
 
 **Várható kimenet**: `PostalPlanetEmptyBars.png` ugyanazt a Planet mintát mutatja, de a sávok üresek (fehérek), a háttér pedig fekete.
-
-![Üres sávokkal létrehozott postai Planet vonalkód példája](https://example.com/empty-bars.png "Üres sávokkal létrehozott postai Planet vonalkód példája")
 
 ## Ellenőrizd az eredményeket
 

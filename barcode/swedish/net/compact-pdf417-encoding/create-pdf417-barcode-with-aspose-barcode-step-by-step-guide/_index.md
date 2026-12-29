@@ -157,8 +157,6 @@ namespace Pdf417Demo
 
 Att köra programmet skapar en PNG‑fil som liknar illustrationen nedan.
 
-![Exempel på skapad PDF417-streckkod](https://example.com/images/pdf417-sample.png "Exempel på skapad PDF417-streckkod")
-
 *Bilden visar en tydlig PDF417‑streckkod med tre kolumner och en modulbredd på 2 px.*
 
 ## Hur du genererar PDF417‑streckkod med anpassade datalängder

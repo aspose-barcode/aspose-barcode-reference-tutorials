@@ -215,8 +215,6 @@ namespace BarcodeDemo
 
 ---
 
-![C# 条形码生成器输出显示不同宽高比的 DataBar 图像](placeholder.png)
-
 *图片说明：C# 条形码生成器输出显示不同宽高比的 DataBar 图像。*
 
 ---

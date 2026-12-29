@@ -134,8 +134,6 @@ Finalmente, escribe el código de barras generado en un archivo. PNG conserva la
 
 Al ejecutar el programa, `Pdf417Layout.png` aparecerá en la carpeta de salida del proyecto. La imagen se ve así:
 
-![Imagen de código de barras PDF417 generado con dimensiones personalizadas](og_image_placeholder.png)
-
 *Texto alternativo de la imagen: Imagen de código de barras PDF417 generado con dimensiones personalizadas*  
 
 **Por qué es importante:** Guardar como PNG garantiza que se conserven las dimensiones exactas de los módulos que estableciste, lo cual es crucial para aplicaciones de escaneo posteriores.

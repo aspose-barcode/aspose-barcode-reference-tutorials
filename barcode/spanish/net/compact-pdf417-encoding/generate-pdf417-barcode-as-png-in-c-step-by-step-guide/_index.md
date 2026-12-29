@@ -112,8 +112,6 @@ Guardar el código de barras como archivo PNG es una operación de una sola lín
 
 Ejecutar el programa crea un archivo llamado **CustomLayout.png** en el directorio de trabajo de la aplicación. Al abrir el archivo se muestra un código de barras PDF417 rectangular con cuatro columnas y nueve filas, codificando la cadena `"Sample"`.
 
-![Generar código de barras PDF417 como PNG](https://example.com/images/pdf417-custom.png "Generar código de barras PDF417 como PNG")
-
 *Texto alternativo de la imagen*: **Generar código de barras PDF417 como PNG** – una imagen de código de barras producida por el código del tutorial.
 
 ## Paso 5: Verificar el código de barras y solucionar problemas comunes

@@ -82,8 +82,6 @@ PDF417‑Barcodes zu lesen ist ein häufiges Bedürfnis beim Verarbeiten von Ver
 
 > **Profi‑Tipp:** Platzieren Sie das Bild in einem Ordner relativ zu Ihrem Projektstamm und setzen Sie dessen **Copy to Output Directory**‑Eigenschaft auf *Copy if newer*, damit der Pfad beim Debuggen funktioniert.
 
-![Wie man PDF417‑Barcode mit C# liest](https://example.com/placeholder-image.png)
-
 ## PDF417‑Barcode in C# lesen – der komplette Code
 
 Unten finden Sie ein eigenständiges Programm, das Sie in eine Konsolenanwendung einfügen können. Es erstellt einen Barcode‑Reader, iteriert über jedes dekodierte Ergebnis und gibt sowohl Standard‑ als auch erweiterte Macro‑PDF417‑Felder aus.

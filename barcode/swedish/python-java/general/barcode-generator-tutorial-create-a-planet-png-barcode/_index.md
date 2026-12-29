@@ -175,8 +175,6 @@ if __name__ == "__main__":
 
 Att köra `python planet_barcode.py` producerar PNG‑filen som visas nedan.
 
-![Planet streckkod PNG genererad av streckkodsgeneratorhandledningen](https://example.com/planet_barcode.png "Planet streckkod PNG genererad av streckkodsgeneratorhandledningen")
-
 *Bildens alt‑text:* **Planet streckkod PNG genererad av streckkodsgeneratorhandledningen** (matchar den erforderliga alt‑textlängden).
 
 ## Vanliga variationer och kantfall

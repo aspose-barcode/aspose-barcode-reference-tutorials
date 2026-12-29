@@ -143,8 +143,6 @@ namespace BarcodeDemo
 
 **Očekávaný výstup:** Po spuštění programu najdete `DatabarBarHeight30Pixels.png` ve složce projektu. Obrázek zobrazuje jasný čárový kód GS1 DataBar Omni‑Directional se šířkou úměrnou délce dat a výškou 30 px. Soubor můžete otevřít v libovolném prohlížeči obrázků a ověřit rozměry.
 
-![příklad generování čárových kódů Aspose ukazující přizpůsobenou velikost čárového kódu](https://example.com/placeholder.png "příklad generování čárových kódů Aspose ukazující přizpůsobenou velikost čárového kódu")
-
 *Text alternativy obrázku:* *příklad generování čárových kódů Aspose ukazující přizpůsobenou velikost čárového kódu* – popisuje vizuální výsledek tutoriálu.
 
 ## Praktické tipy a běžné úskalí

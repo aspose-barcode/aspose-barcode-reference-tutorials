@@ -162,8 +162,6 @@ print(f"Barcode saved as {output_path}")
 
 打开 `extended_codetext.png` 时，您应该看到一个 Code 128 条形码，其中编码了数字字符串 `1234567890`，随后是中文字符 “特殊字符”。使用支持 ECI 的现代扫描仪扫描该条形码，将返回原始的混合字符串。
 
-![Barcode generated with how to generate barcode example](https://example.com/images/barcode-sample.png){: .align-center alt="使用生成条形码示例生成的条形码"}
-
 ## 常见问题与边缘情况
 
 ### 如果需要不同的字符集怎么办？

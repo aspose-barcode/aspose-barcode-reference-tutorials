@@ -115,8 +115,6 @@ Enregistrer le code‑barres en tant que fichier PNG est une opération en une s
 
 L’exécution du programme crée un fichier nommé **CustomLayout.png** dans le répertoire de travail de l’application. L’ouverture du fichier montre un code‑barres PDF417 rectangulaire avec quatre colonnes et neuf lignes, encodant la chaîne `"Sample"`.
 
-![Générer un code‑barres PDF417 en PNG](https://example.com/images/pdf417-custom.png "Générer un code‑barres PDF417 en PNG")
-
 *Texte alternatif de l'image* : **Générer un code‑barres PDF417 en PNG** – une image de code‑barres produite par le code du tutoriel.
 
 ## Étape 5 : Vérifier le code‑barres et dépanner les problèmes courants

@@ -82,8 +82,6 @@ Odczytywanie kodów kreskowych PDF417 jest częstym wymogiem przy przetwarzaniu 
 
 > **Wskazówka:** Umieść obraz w folderze względem katalogu głównego projektu i ustaw jego właściwość **Copy to Output Directory** na *Copy if newer*, aby ścieżka działała podczas debugowania.
 
-![Jak odczytać kod kreskowy PDF417 przy użyciu C#](https://example.com/placeholder-image.png)
-
 ## Jak odczytać kod kreskowy PDF417 w C# – kompletny kod
 
 Poniżej znajduje się samodzielny program, który możesz wkleić do aplikacji konsolowej. Tworzy on czytnik kodów kreskowych, iteruje po każdym zdekodowanym wyniku i wypisuje zarówno standardowe, jak i rozszerzone pola Macro PDF417.

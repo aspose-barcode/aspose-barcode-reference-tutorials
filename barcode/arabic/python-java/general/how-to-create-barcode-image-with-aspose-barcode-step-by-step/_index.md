@@ -120,8 +120,6 @@ class Program
 
 الصورة PNG المحفوظة تشبه الشكل التالي (ستُنشأ الصورة فعليًا على جهازك):
 
-![صورة عينة للباركود تم إنشاؤها باستخدام Aspose.Barcode تُظهر باركود بريد كوكبة](https://example.com/placeholder.png "صورة عينة للباركود تم إنشاؤها باستخدام Aspose.Barcode تُظهر باركود بريد كوكبة")
-
 *نص بديل:* **create barcode image** – a Planet postal barcode with 4 px module width and 100 px height.
 
 ## الخطوة 6: اختياري – ضبط خصائص بصرية إضافية

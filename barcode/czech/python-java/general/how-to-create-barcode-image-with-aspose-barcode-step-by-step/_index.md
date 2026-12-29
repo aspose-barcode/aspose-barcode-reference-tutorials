@@ -120,8 +120,6 @@ Spuštěním programu se vytvoří soubor `PostalPlanetBarHeight100.png` na urč
 
 Uložený PNG vypadá podobně jako ilustrace níže (skutečný obrázek bude vygenerován na vašem počítači):
 
-![Ukázkový obrázek čárového kódu vygenerovaný pomocí Aspose.Barcode zobrazující poštovní čárový kód Planet](https://example.com/placeholder.png "Ukázkový obrázek čárového kódu vygenerovaný pomocí Aspose.Barcode zobrazující poštovní čárový kód Planet")
-
 *Alternativní text:* **vytvořit obrázek čárového kódu** – poštovní čárový kód Planet s šířkou modulu 4 px a výškou 100 px.
 
 ## Krok 6: Volitelné – Úprava dalších vizuálních vlastností

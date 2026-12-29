@@ -123,8 +123,6 @@ De `Save`‑methode schrijft een PNG‑bestand naar de eerder gedefinieerde map.
 
 De gegenereerde `DatabarAspectRatio15.png` ziet er vergelijkbaar uit met de illustratie hieronder.
 
-![Barcode image generated with aspect ratio 15](https://example.com/images/databar-aspect15.png "Barcode image generated with aspect ratio 15")
-
 *Alt‑tekst:* `create databar stacked barcode image saved with aspect ratio 15`
 
 ## Stap 6: De beeldverhouding wijzigen en een tweede afbeelding opslaan
@@ -140,8 +138,6 @@ generator.Save($"{path}DatabarAspectRatio30.png", BarCodeImageFormat.Png);
 ### Verwachte output voor beeldverhouding 30
 
 De afbeelding `DatabarAspectRatio30.png` is hoger, behoudt dezelfde breedte en verhoogt de leesbaarheid voor scanners op afstand.
-
-![Barcode image generated with aspect ratio 30](https://example.com/images/databar-aspect30.png "Barcode image generated with aspect ratio 30")
 
 *Alt‑tekst:* `create databar stacked barcode image saved with aspect ratio 30`
 

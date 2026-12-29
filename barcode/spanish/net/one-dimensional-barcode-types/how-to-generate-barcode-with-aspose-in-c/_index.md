@@ -186,8 +186,6 @@ Console.WriteLine($"Barcode saved to {outputPath}");
 
 Al ejecutar el programa, encontrarás un archivo PNG que se asemeja a la ilustración a continuación.
 
-![Código de barras MacroPdf417 generado con Aspose en C#](placeholder-image.png){.img-fluid alt="cómo generar códigos de barras con Aspose en C#"}
-
 > **Salida esperada:** Un PNG de 300 × 150 píxeles que muestra un código de barras MacroPdf417 que codifica el texto “Sample” junto con los metadatos macro que proporcionaste.
 
 ## Ejemplo completo y ejecutable

@@ -177,8 +177,6 @@ Po spuštění programu vzniknou dva PNG soubory:
 
 Oba obrázky obsahují ostrý DataBar Stacked Omnidirectional čárový kód, který kóduje hodnotu GTIN‑14 `12345678901231`. PNG soubory můžete otevřít v libovolném prohlížeči obrázků a ověřit vizuální kvalitu.
 
-![Ukázkový obrázek čárového kódu vytvořený v C# pomocí Aspose.BarCode](https://example.com/placeholder.png){.align-center width=400 alt="Ukázkový obrázek čárového kódu vytvořený v C# pomocí Aspose.BarCode"}
-
 *Výše uvedený alt text obsahuje hlavní klíčové slovo, což pomáhá jak vyhledávačům, tak čtečkám obrazovky.*
 
 ## Další úvahy a tipy pro nejlepší praxi

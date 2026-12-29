@@ -162,8 +162,6 @@ if __name__ == "__main__":
 * **Varför en funktion?** – Att kapsla in logiken gör **barcode generator example** återanvändbar. Du kan anropa `create_postal_barcode` från andra moduler, skicka olika datasträngar, eller ändra utdataformatet (t.ex. `BarCodeImageFormat.Jpeg`) utan att skriva om kärnstegen.
 * **Förväntad utdata** – En PNG‑fil liknande skärmbilden nedan (den faktiska bilden visas inte här, men du kommer att se en ren Planet‑streckkod när du öppnar filen).
 
-![Python‑skript som skapar en poststreckkod med Aspose.BarCode](placeholder-image.png "exempel på att skapa poststreckkod")
-
 ## Vanliga frågor och hantering av kantfall
 
 | Fråga | Svar |
