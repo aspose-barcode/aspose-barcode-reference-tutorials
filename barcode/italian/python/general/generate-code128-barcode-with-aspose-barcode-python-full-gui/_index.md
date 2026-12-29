@@ -87,7 +87,7 @@ Se qualcosa di quanto sopra ti è sconosciuto, non preoccuparti—l'installazion
 Apri il terminale e esegui:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate. Questo evita anche conflitti di versione con altri progetti.

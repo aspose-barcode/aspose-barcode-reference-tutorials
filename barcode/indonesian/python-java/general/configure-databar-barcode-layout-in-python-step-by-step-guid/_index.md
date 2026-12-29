@@ -78,7 +78,7 @@ Sebelum memulai, pastikan Anda memiliki:
 * Python 3.8 atau lebih baru
 * `aspose.barcode` (atau paket generasi barcode yang kompatibel) terpasang  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Izin menulis ke folder tempat file PNG akan disimpan
 

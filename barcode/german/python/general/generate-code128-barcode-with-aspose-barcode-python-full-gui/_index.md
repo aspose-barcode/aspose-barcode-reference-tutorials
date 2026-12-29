@@ -87,7 +87,7 @@ Falls Ihnen etwas davon unbekannt ist, keine Sorge – die Installation des Pake
 Öffnen Sie Ihr Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro‑Tipp:** Verwenden Sie ein virtuelles Umfeld (`python -m venv venv`), um Abhängigkeiten zu isolieren. Das verhindert zudem Versionskonflikte mit anderen Projekten.

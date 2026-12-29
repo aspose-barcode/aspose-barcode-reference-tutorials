@@ -44,7 +44,7 @@ Také se naučíte, jak **přizpůsobit velikost čárového kódu**, proč je X
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější nainstalovaný  
-- Aspose.Barcode pro Python přes [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode pro Python přes [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Oprávnění k zápisu do adresáře, kam bude PNG uloženo  
 
 Tyto předpoklady zajišťují, že kód poběží bez problémů s oprávněními nebo kompatibilitou.

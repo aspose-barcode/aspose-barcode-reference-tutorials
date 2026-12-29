@@ -51,7 +51,7 @@ Python プロジェクトで **オムニ方向データバーを作成** した�
 Aspose.BarCode はサンプルコードで使用する `BarcodeGenerator` クラスを提供します。`pip` でパッケージをインストールします。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 このパッケージには必要な .NET ランタイムバインディングが含まれているため、別途 .NET SDK をインストールする必要はありません。
@@ -178,7 +178,7 @@ output/StackedAR30.png   # DataBar with aspect ratio 30
 
 | 問題 | 原因 | 対策 |
 |------|------|------|
-| `ImportError: No module named aspose` | Aspose.BarCode がインストールされていない、または別の環境にインストールされている | 正しい仮想環境をアクティブにし、`pip install aspose-barcode` を実行 |
+| `ImportError: No module named aspose` | Aspose.BarCode がインストールされていない、または別の環境にインストールされている | 正しい仮想環境をアクティブにし、`pip install aspose-barcode-for-python-via-java` を実行 |
 | 保存時の `PermissionError` | スクリプトが対象フォルダーへの書き込み権限を持っていない | 自分が所有するディレクトリを選択するか、適切な権限でスクリプトを実行 |
 | バーコードがスキャンできない | X‑ディメンションが小さすぎる、またはアスペクト比がスキャナに合わない | `x_dimension.pixels` を 3 または 4 に増やし、`aspect_ratio` を 20, 25 などで試す |
 | .NET ランタイムが見つからない | Aspose.BarCode は Windows/Linux 上で .NET ランタイムに依存している | Microsoft のサイトから最新の .NET ランタイムをインストール。パッケージのドキュメントにプラットフォーム別の手順あり |

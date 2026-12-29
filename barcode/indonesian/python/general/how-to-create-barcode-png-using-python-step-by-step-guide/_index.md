@@ -81,7 +81,7 @@ Tidak ada layanan eksternal yang diperlukan; semuanya berjalan secara lokal.
 Cara paling sederhana untuk **mengonversi teks menjadi barcode** di Python adalah menggunakan paket **Aspose.BarCode for Python via .NET**, yang mendukung Code 128 secara langsung.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Jika Anda bekerja di lingkungan virtual, aktifkan terlebih dahulu sebelum menjalankan perintah agar dependensi terisolasi.

@@ -77,7 +77,7 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 Aspose.BarCode kütüphanesini pip aracılığıyla kurabilirsiniz:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Adım 1: Genişletilmiş bir kod metni dizesi oluşturun

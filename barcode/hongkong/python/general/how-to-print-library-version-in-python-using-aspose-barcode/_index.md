@@ -70,7 +70,7 @@ url: /zh-hant/python/general/how-to-print-library-version-in-python-using-aspose
 首先需要將 Aspose.Barcode 套件加入您的環境。於終端機執行以下指令：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 安裝套件後，`aspose.barcode` 模組即可被匯入，這是稍後 **列印函式庫版本 python** 的前提。
@@ -159,8 +159,8 @@ else:
 
 | 陷阱 | 會發生什麼事 | 解決方式 |
 |------|--------------|----------|
-| 忘記安裝套件 | `ModuleNotFoundError: No module named 'aspose'` | 在匯入前執行 `pip install aspose-barcode`。 |
-| 使用過時的 SDK | 版本欄位可能缺失或被重新命名 | 使用 `pip install -U aspose-barcode` 進行升級。 |
+| 忘記安裝套件 | `ModuleNotFoundError: No module named 'aspose'` | 在匯入前執行 `pip install aspose-barcode-for-python-via-net`。 |
+| 使用過時的 SDK | 版本欄位可能缺失或被重新命名 | 使用 `pip install -U aspose-barcode-for-python-via-net` 進行升級。 |
 | 依賴 `__version__` 屬性 | 並非所有 Aspose 套件都公開 `__version__` | 永遠使用 `BuildVersionInfo()` 來 **擷取產品版本**，以確保可靠性。 |
 
 解決這些問題可確保您的腳本始終正確 **列印函式庫版本 python**，不受環境變更影響。

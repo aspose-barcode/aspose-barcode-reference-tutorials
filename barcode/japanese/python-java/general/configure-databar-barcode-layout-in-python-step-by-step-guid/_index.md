@@ -76,7 +76,7 @@ Controlling the layout is essential when you embed barcodes on narrow packaging,
 * Python 3.8 以上
 * `aspose.barcode`（または互換性のあるバーコード生成パッケージ）をインストール  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * PNGファイルを保存するフォルダーへの書き込み権限
 

@@ -79,7 +79,7 @@ Provedeme celý proces, od importování správného modulu až po zpracování 
 ### Požadavky
 
 - Python 3.8 nebo novější (knihovna podporuje 3.6+, ale 3.8+ poskytuje výhody f‑stringů).
-- Balíček `barcode` nainstalován (`pip install python-barcode` nebo verze specifická pro dodavatele, kterou používáte).
+- Balíček `barcode` nainstalován (`pip install aspose-barcode-for-python-via-net` nebo verze specifická pro dodavatele, kterou používáte).
 - Základní znalost výpisu do konzole.
 - Žádné další závislosti nejsou vyžadovány.
 

@@ -65,7 +65,7 @@ Planet 바코드 생성 과정을 단계별로 안내하는 **barcode generator 
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상
-* `aspose-barcode` 패키지 (`pip install aspose-barcode` 명령으로 설치)
+* `aspose-barcode` 패키지 (`pip install aspose-barcode-for-python-via-java` 명령으로 설치)
 * PNG 파일이 저장될 디렉터리에 대한 쓰기 권한
 
 추가 외부 도구는 필요하지 않습니다.

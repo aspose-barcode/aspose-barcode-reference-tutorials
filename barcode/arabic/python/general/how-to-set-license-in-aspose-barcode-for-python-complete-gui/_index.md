@@ -87,7 +87,7 @@ url: /ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete
 | المتطلب | سبب الأهمية |
 |--------------|----------------|
 | **Python 3.8+** و **.NET runtime** مثبتان | Aspose.BarCode للـ Python .NET يربط بين العوالم؛ نقص بيئات التشغيل يسبب أخطاء غامضة. |
-| **Aspose.BarCode للـ Python.NET** (`pip install aspose-barcode`) | حزمة النمط NuGet تحتوي على فئة `License` التي سنستخدمها. |
+| **Aspose.BarCode للـ Python.NET** (`pip install aspose-barcode-for-python-via-net`) | حزمة النمط NuGet تحتوي على فئة `License` التي سنستخدمها. |
 | **ملف `.lic` صالح** من Aspose (مثال: `Aspose.BarCode.Python.NET.lic`) | بدون هذا الملف تعمل المكتبة في وضع التقييم، مما يحد من الوظائف. |
 | **صلاحية كتابة** للمجلد الذي يوجد فيه الترخيص | المكتبة تقرأ الملف أثناء التشغيل؛ إذا لم تستطع، ستظهر لك `RuntimeError`. |
 
@@ -98,7 +98,7 @@ url: /ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete
 إذا لم تقم بذلك بعد، افتح الطرفية وقم بتثبيت الحزمة:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 هذا السطر الواحد يجلب تجميعات .NET وملف الغلاف الخاص بالبايثون إلى بيئتك. لا حاجة للتعامل مع نسخ ملفات DLL يدويًا—**ضبط ترخيص aspose** يصبح استدعاءً بسيطًا في البايثون بعد ذلك.
@@ -169,7 +169,7 @@ else:
 | `RuntimeError: License file not found` | مسار الترخيص **المحدد** خاطئ (خطأ إملائي، ملف مفقود) | استخدم `os.path.abspath` لطباعة المسار المحلول وتأكد من وجود الملف. |
 | `RuntimeError: Invalid license file` | ملف الترخيص معطوب أو من منتج مختلف | أعد تحميل ملف `Aspose.BarCode.Python.NET.lic` الصحيح من حسابك في Aspose. |
 | Permission denied | تشغيل السكريبت من دليل للقراءة فقط | انقل ملف `.lic` إلى مجلد لديه صلاحية قراءة، أو عدّل أذونات نظام التشغيل. |
-| `ImportError: No module named 'aspose'` | لم يتم تثبيت Aspose.BarCode أو بيئة .NET غير متطابقة | أعد التثبيت باستخدام `pip install --force-reinstall aspose-barcode` وتأكد من وجود .NET Core 3.1+.|
+| `ImportError: No module named 'aspose'` | لم يتم تثبيت Aspose.BarCode أو بيئة .NET غير متطابقة | أعد التثبيت باستخدام `pip install --force-reinstall aspose-barcode-for-python-via-net` وتأكد من وجود .NET Core 3.1+.|
 
 نصيحة سريعة: غلف استدعاء `set_license` داخل دالة تُعيد قيمة منطقية. بهذه الطريقة يمكنك مركزية معالجة الأخطاء والحفاظ على منطق الباركود الرئيسي نظيفًا.
 

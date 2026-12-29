@@ -81,7 +81,7 @@ Harici hizmetlere ihtiyaç yoktur; her şey yerel olarak çalışır.
 Python’da **metni barkoda dönüştürmenin** en basit yolu, kutudan çıkar çıkmaz Code 128’i destekleyen **Aspose.BarCode for Python via .NET** paketini kullanmaktır.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro ipucu:** Sanal bir ortamda çalışıyorsanız, bağımlılıkları izole tutmak için komutu çalıştırmadan önce ortamı etkinleştirin.

@@ -77,7 +77,7 @@ First things first—if you haven’t already pulled the library from PyPI, do i
 먼저, 아직 PyPI에서 라이브러리를 가져오지 않았다면 지금 바로 설치하세요. 패키지 이름은 `aspose-barcode`입니다.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 프로젝트를 깔끔하게 유지하고 다른 앱에 영향을 주지 않고 Aspose를 업그레이드할 수 있습니다.

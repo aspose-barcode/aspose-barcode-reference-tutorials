@@ -75,7 +75,7 @@ Előzetes tapasztalat a vonalkód API-kkal nem szükséges, de szükséged van e
 * Internetkapcsolat az Aspose.BarCode csomag letöltéséhez.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tipp:** Telepítsd a csomagot egy virtuális környezetben, hogy elkerüld a verzióütközéseket más projektekben.

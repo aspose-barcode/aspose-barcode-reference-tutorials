@@ -46,7 +46,7 @@ Before you start, make sure you have:
 
 - Python 3.8 or newer installed.
 - An active **Aspose.BarCode for Python via .NET** license (the free evaluation works for learning).
-- `pip install aspose.barcode` executed in your virtual environment.
+- `pip install aspose-barcode-for-python-via-net` executed in your virtual environment.
 - Basic familiarity with QR code standards (optional but helpful).
 
 > **Pro tip:** Keep your Aspose version up‑to‑date; the latest release (as of December 2026) includes bug fixes for ECI handling.
@@ -139,7 +139,7 @@ Both the English word **HELLO** and the Russian greeting **Привет** appear
 | Garbled Russian text | Missing or wrong ECI value | Use `add_eci_codetext(26, ...)` for UTF‑8 |
 | Scanner cannot read the code | Low error correction level | Set `error_correction` to `Q` or `H` |
 | File not saved | Directory does not exist | Create the target folder (`os.makedirs("output", exist_ok=True)`) before saving |
-| Aspose import error | Incorrect package version | Upgrade with `pip install --upgrade aspose.barcode` |
+| Aspose import error | Incorrect package version | Upgrade with `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Extending the example
 

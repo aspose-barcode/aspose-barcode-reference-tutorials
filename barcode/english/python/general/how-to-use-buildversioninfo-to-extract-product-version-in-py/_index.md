@@ -48,7 +48,7 @@ Before you start, make sure you have:
 If you haven’t installed the library yet, run:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 The steps below assume the package is available in your environment.
@@ -172,7 +172,7 @@ Running this script on a machine with `aspose-barcode` installed prints the vers
 | **What if I need the version in a JSON payload?** | Serialize the dictionary: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Can I compare versions programmatically?** | Convert `major_version` and `minor_version` to integers and compare `<` or `>` as needed. |
 | **Does this work on Linux/macOS?** | Yes. The .NET core runtime used by Aspose.BarCode is cross‑platform, so the same Python code runs everywhere. |
-| **How to handle a missing Aspose installation?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **How to handle a missing Aspose installation?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Tips for production use
 

@@ -70,7 +70,7 @@ Aspose.Barcode 라이브러리에서 **how to read assembly** 정보를 확인�
 파이썬용 공식 Aspose.Barcode 배포판은 PyPI에 게시되어 있습니다. `pip`으로 설치하세요:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 이 명령을 실행하면 `aspose.barcode` 네임스페이스가 파이썬 환경에 추가됩니다. 이미 패키지가 설치되어 있다면 `pip`이 최신 버전이 설치되어 있음을 확인해 줍니다.
@@ -201,7 +201,7 @@ print("Release date:", info["release_date"])
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Does this work with older versions of the library?

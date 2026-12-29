@@ -82,7 +82,7 @@ Bu maddelerden herhangi biri size yabancı geliyorsa endişelenmeyin—paketi ku
 Terminalinizi açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın. Bu aynı zamanda diğer projelerle sürüm çakışmalarını önler.

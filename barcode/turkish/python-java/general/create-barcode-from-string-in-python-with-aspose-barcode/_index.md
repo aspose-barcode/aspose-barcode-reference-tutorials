@@ -71,7 +71,7 @@ Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), 
 Aspose, Code 128 dahil olmak üzere tüm yaygın barkod sembolojilerini işleyen saf‑Python bir kütüphane sunar. pip ile kurun:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *İpucu:* Üretim ortamında beklenmedik kırılma değişikliklerinden kaçınmak için sürümü sabitleyin (ör. `aspose-barcode==23.9`).

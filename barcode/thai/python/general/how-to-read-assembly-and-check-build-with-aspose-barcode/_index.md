@@ -66,7 +66,7 @@ url: /th/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode
 การแจกจ่ายอย่างเป็นทางการของ Aspose.Barcode สำหรับ Python ถูกเผยแพร่บน PyPI ติดตั้งโดยใช้ `pip` :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 การรันคำสั่งนี้จะเพิ่ม namespace `aspose.barcode` ไปยังสภาพแวดล้อม Python ของคุณ หากคุณมีแพคเกจอยู่แล้ว `pip` จะยืนยันว่ามีการติดตั้งเวอร์ชันล่าสุด
@@ -197,7 +197,7 @@ print("Release date:", info["release_date"])
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### วิธีนี้ทำงานกับเวอร์ชันเก่าของไลบรารีหรือไม่?

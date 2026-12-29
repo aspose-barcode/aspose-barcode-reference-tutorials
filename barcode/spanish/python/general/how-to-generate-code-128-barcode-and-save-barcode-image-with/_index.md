@@ -48,7 +48,7 @@ Verás un script completo y ejecutable, una explicación de cada línea y consej
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8+ instalado.
-* El paquete `aspose.barcode` (instálalo con `pip install aspose-barcode`).
+* El paquete `aspose.barcode` (instálalo con `pip install aspose-barcode-for-python-via-net`).
 * Permiso de escritura en el directorio donde se guardará el PNG.
 
 El código funciona con cualquier simbología soportada por Aspose.BarCode, pero el ejemplo se centra en **Code 128** porque codifica eficientemente datos alfanuméricos y admite conjuntos de caracteres extendidos.

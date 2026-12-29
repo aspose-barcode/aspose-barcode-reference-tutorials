@@ -59,7 +59,7 @@ Ha valamelyik elem hiányzik, telepítsd a Pythont a hivatalos oldalról, majd f
 Az első feladat az Aspose.Barcode könyvtár hozzáadása a környezetedhez. Használd a `pip`‑et a legújabb stabil kiadás letöltéséhez:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 A parancs futtatása regisztrálja az `aspose.barcode` névteret, amely tartalmazza a később a tutorialban használt `BuildVersionInfo` osztályt. Ha jogosultsági hibát kapsz, add hozzá a `--user` kapcsolót, vagy futtasd a parancsot egy virtuális környezetben.
@@ -132,7 +132,7 @@ Ha a várt szövegeket látod, a **retrieve aspose barcode info** művelet siker
 
 | Symptom | Likely cause | Fix |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | Package not installed or installed in a different environment | Re‑run `pip install aspose-barcode` in the active virtual environment |
+| `ModuleNotFoundError: No module named 'aspose'` | Package not installed or installed in a different environment | Re‑run `pip install aspose-barcode-for-python-via-net` in the active virtual environment |
 | Empty strings for version fields | Using a stripped‑down “lite” build that omits metadata | Install the full package from PyPI; the lite version does not expose `BuildVersionInfo` |
 | Unexpected version numbers | Multiple versions of Aspose.Barcode on `PYTHONPATH` | Remove older copies from `site‑packages` or clean the virtual environment |
 

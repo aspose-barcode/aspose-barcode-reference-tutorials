@@ -69,7 +69,7 @@ url: /ja/python/general/how-to-create-extended-codetext-in-python-with-extcodete
 * `extcodetext` パッケージ（または `ExtCodetextBuilder` を提供する類似ライブラリ）。以下でインストールします：
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Unicode と ECI 値に関する基本的な知識 – ECI 3 は UTF‑8、ECI 4 は ISO‑8859‑1 などに対応します。

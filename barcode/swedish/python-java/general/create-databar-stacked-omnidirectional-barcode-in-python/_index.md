@@ -54,7 +54,7 @@ I den här guiden går vi igenom ett komplett, körbart exempel som använder en
 ### Förutsättningar
 
 - Python 3.8+ (biblioteket vi använder är ren‑Python, inga kompilerade wheels behövs).  
-- Paketet `barcode-generator` (installera via `pip install barcode-generator`).  
+- Paketet `aspose-barcode-for-python-via-java` (installera via `pip install aspose-barcode-for-python-via-java`).  
 - En mapp du kan skriva till – skriptet kommer att dumpa två PNG‑bilder där.
 
 Om du är bekväm med grundläggande Python‑importer och objekt‑orienterad kod, är du redo att köra.

@@ -66,7 +66,7 @@ Tutorial ini mencakup semua yang diperlukan untuk menghasilkan barcode Planet me
 Sebelum memulai, pastikan Anda memiliki hal‑hal berikut:
 
 * Python 3.8 atau yang lebih baru
-* Paket `aspose-barcode` (pasang dengan `pip install aspose-barcode`)
+* Paket `aspose-barcode` (pasang dengan `pip install aspose-barcode-for-python-via-java`)
 * Izin menulis ke direktori tempat file PNG akan disimpan
 
 Tidak ada alat eksternal tambahan yang diperlukan.

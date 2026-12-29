@@ -49,7 +49,7 @@ Muitos desenvolvedores integram recursos de leitura ou geração de códigos de 
 
 **Pré‑requisitos**  
 * Python 3.8 ou superior.  
-* Acesso ao pacote `barcode` (instale com `pip install python-barcode` ou a biblioteca que fornece `BuildVersionInfo`).  
+* Acesso ao pacote `barcode` (instale com `pip install aspose-barcode-for-python-via-net` ou a biblioteca que fornece `BuildVersionInfo`).  
 
 ---
 

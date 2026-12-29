@@ -77,7 +77,7 @@ Vorkenntnisse mit Barcode‑APIs sind nicht erforderlich, Sie sollten jedoch ein
 * Internetverbindung zum Herunterladen des Aspose.BarCode‑Pakets.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Profi‑Tipp:** Installieren Sie das Paket in einer virtuellen Umgebung, um Versionskonflikte mit anderen Projekten zu vermeiden.

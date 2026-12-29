@@ -63,7 +63,7 @@ Hal pertama yang harus dilakukan: kita memerlukan objek generator yang mengetahu
 
 ```python
 # Install the library (run once):
-# pip install aspose-barcode
+# pip install aspose-barcode-for-python-via-java
 
 from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
 

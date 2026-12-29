@@ -86,7 +86,7 @@ Nếu bất kỳ mục nào trên còn lạ, đừng lo—cài đặt gói chỉ
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc. Điều này cũng ngăn chặn xung đột phiên bản với các dự án khác.

@@ -55,7 +55,7 @@ Antes de começar, certifique‑se de que você tem:
 Você pode instalar o SDK com pip (substitua `barcode-sdk` pelo nome real do pacote):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Etapa 1: Criar um construtor de codetexto estendido

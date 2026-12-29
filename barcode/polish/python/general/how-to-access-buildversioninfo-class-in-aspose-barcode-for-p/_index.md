@@ -91,7 +91,7 @@ Nie są wymagane dodatkowe zależności systemowe, ponieważ Aspose.Barcode jest
 Pierwszym krokiem jest dodanie pakietu Aspose.Barcode do Twojego środowiska. Użyj `pip`, aby zainstalować najnowszą stabilną wersję:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Porada:** Jeśli pracujesz w wirtualnym środowisku (zalecane), aktywuj je przed uruchomieniem polecenia, aby uniknąć zanieczyszczenia globalnych site‑packages.
@@ -155,7 +155,7 @@ Połączenie wszystkich kroków daje zwięzły, samodzielny skrypt:
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

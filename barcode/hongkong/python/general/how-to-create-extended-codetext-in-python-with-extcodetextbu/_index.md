@@ -67,7 +67,7 @@ url: /zh-hant/python/general/how-to-create-extended-codetext-in-python-with-extc
 * `extcodetext` 套件（或提供 `ExtCodetextBuilder` 的類似函式庫）。使用以下方式安裝：
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * 對 Unicode 與 ECI 值有基本了解 – ECI 3 對應 UTF‑8，ECI 4 對應 ISO‑8859‑1，依此類推。

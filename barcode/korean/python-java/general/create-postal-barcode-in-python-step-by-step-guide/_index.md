@@ -55,7 +55,7 @@ url: /ko/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 이미 가상 환경을 사용 중이라면, 패키지를 설치하기 전에 해당 환경을 활성화하세요.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 향후 릴리즈에서 발생할 수 있는 파괴적 변경을 방지하려면 버전(`python-barcode-sdk==1.4.2`)을 고정하세요.

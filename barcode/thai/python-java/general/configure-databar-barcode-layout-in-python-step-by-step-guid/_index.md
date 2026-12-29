@@ -74,7 +74,7 @@ url: /th/python-java/general/configure-databar-barcode-layout-in-python-step-by-
 * Python 3.8 หรือใหม่กว่า
 * `aspose.barcode` (หรือแพคเกจสร้างบาร์โค้ดที่เข้ากันได้อื่น) ติดตั้งแล้ว  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * สิทธิ์การเขียนในโฟลเดอร์ที่ไฟล์ PNG จะถูกจัดเก็บ
 

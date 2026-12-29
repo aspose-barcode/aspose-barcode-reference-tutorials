@@ -43,7 +43,7 @@ url: /zh-hant/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-py
 
 * 已安裝 Python 3.8 或更新版本。
 * 有效的 Aspose.BarCode for Python 授權（或免費評估金鑰）。  
-  使用 `pip install aspose-barcode` 安裝套件。
+  使用 `pip install aspose-barcode-for-python-via-java` 安裝套件。
 * 對將要儲存 PNG 的目錄具有寫入權限。
 
 不需要額外的系統函式庫；此套件會在內部處理所有影像運算。

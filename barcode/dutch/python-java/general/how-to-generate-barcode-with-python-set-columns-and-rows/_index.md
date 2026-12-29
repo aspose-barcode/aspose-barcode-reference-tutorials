@@ -68,7 +68,7 @@ Barcodes programmatically maken verwijdert de handmatige stappen van het gebruik
 * Internettoegang om het `aspose-barcode`‑pakket te installeren (of een andere barcode‑generator die hetzelfde patroon volgt).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Als je de voorkeur geeft aan een pure‑Python‑implementatie, werkt het `python-barcode`‑pakket ook, maar het ondersteunt momenteel niet de Databar Expanded Stacked‑symboliek die in deze tutorial wordt gebruikt.

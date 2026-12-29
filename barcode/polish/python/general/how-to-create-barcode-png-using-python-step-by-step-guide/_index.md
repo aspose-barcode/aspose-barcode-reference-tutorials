@@ -81,7 +81,7 @@ Poradnik obejmuje wszystko, co musisz wiedzieć, od instalacji wymaganego pakiet
 Najprostszym sposobem na **konwersję tekstu na kod kreskowy** w Pythonie jest użycie pakietu **Aspose.BarCode for Python via .NET**, który obsługuje Code 128 od razu.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Wskazówka:** Jeśli pracujesz w wirtualnym środowisku, aktywuj je przed uruchomieniem polecenia, aby utrzymać zależności odizolowane.

@@ -62,7 +62,7 @@ url: /hi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 
 * Python 3.8+ स्थापित (कोड Windows, macOS, और Linux पर काम करता है)
 * Aspose.BarCode for Python via .NET का सक्रिय लाइसेंस (आप मुफ्त ट्रायल से शुरू कर सकते हैं)
-* `pip install aspose-barcode` को अपने वर्चुअल एन्वायरनमेंट में चलाया गया
+* `pip install aspose-barcode-for-python-via-java` को अपने वर्चुअल एन्वायरनमेंट में चलाया गया
 * एक फ़ोल्डर जहाँ आप लिख सकें – हम इसे उदाहरणों में `YOUR_DIRECTORY` कहेंगे
 
 कोई अन्य थर्ड‑पार्टी पैकेज आवश्यक नहीं है।
@@ -72,7 +72,7 @@ url: /hi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 पहले चीज़ें पहले: हमें लाइब्रेरी चाहिए। इसे अपने टर्मिनल में एक बार चलाएँ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 अब हम उन क्लासेज़ को इम्पोर्ट कर सकते हैं जिनका हम उपयोग करेंगे। यही वह भाग है जहाँ **how to generate barcode** वास्तव में शुरू होता है, क्योंकि सही इम्पोर्ट्स के बिना आप जेनरेटर को भी कॉल नहीं कर सकते।
@@ -213,7 +213,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | सहेजी गई PNG में बारकोड धुंधला दिखता है | लक्ष्य DPI के लिए `x_dimension` बहुत कम है | `x_dimension` बढ़ाएँ या सेव करने के बाद इमेज को अपस्केल करें |
 | स्कैनर खाली बारकोड को पढ़ने से इनकार करता है | कुछ लेगेसी स्कैनर `filled_bars = False` को सपोर्ट नहीं करते | अधिकतम संगतता के लिए डिफ़ॉल्ट भरे हुए संस्करण का उपयोग करें |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode स्थापित नहीं है या .NET रनटाइम मेल नहीं खाता | `pip install aspose-barcode` से पुनः‑इंस्टॉल करें और .NET Core रनटाइम मौजूद हो यह सुनिश्चित करें |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode स्थापित नहीं है या .NET रनटाइम मेल नहीं खाता | `pip install aspose-barcode-for-python-via-java` से पुनः‑इंस्टॉल करें और .NET Core रनटाइम मौजूद हो यह सुनिश्चित करें |
 
 ## पुनरावलोकन: हमने क्या कवर किया
 

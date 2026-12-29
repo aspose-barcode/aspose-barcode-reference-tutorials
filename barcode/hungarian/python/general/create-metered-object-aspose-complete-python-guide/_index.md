@@ -73,7 +73,7 @@ A `aspose.barcode`-től eltérő további függőségek nem szükségesek.
 Először is—ha még nem töltötted le a könyvtárat a PyPI‑ról, most tedd meg. A csomag neve `aspose-barcode`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a projekted rendezett maradjon, és az Aspose frissítése ne érintsen más alkalmazásokat.

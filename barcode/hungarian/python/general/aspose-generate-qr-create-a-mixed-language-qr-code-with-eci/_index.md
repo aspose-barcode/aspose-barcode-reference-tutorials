@@ -46,7 +46,7 @@ A kevert nyelvi adatokkal rendelkező QR kódok generálása gyakori igény a ne
 
 - Python 3.8 vagy újabb telepítve.
 - Aktív **Aspose.BarCode for Python via .NET** licenc (az ingyenes értékelés tanuláshoz is működik).
-- `pip install aspose.barcode` végrehajtva a virtuális környezetben.
+- `pip install aspose-barcode-for-python-via-net` végrehajtva a virtuális környezetben.
 - Alapvető ismeretek a QR kód szabványokkal (opcionális, de hasznos).
 
 > **Pro tipp:** Tartsa naprakészen az Aspose verzióját; a legújabb kiadás (2026 decemberétől) tartalmaz hibajavításokat az ECI kezeléshez.
@@ -139,7 +139,7 @@ Mind az angol **HELLO**, mind az orosz **Привет** helyesen jelenik meg, am
 | Torz orosz szöveg | Hiányzó vagy helytelen ECI érték | Használja a `add_eci_codetext(26, ...)`-t UTF‑8-hoz |
 | A szkenner nem olvassa a kódot | Alacsony hibajavítási szint | Állítsa be az `error_correction`-t `Q` vagy `H` értékre |
 | A fájl nem mentődik | A könyvtár nem létezik | Hozza létre a célmappát (`os.makedirs("output", exist_ok=True)`) a mentés előtt |
-| Aspose import hiba | Hibás csomagverzió | Frissítse a `pip install --upgrade aspose.barcode` paranccsal |
+| Aspose import hiba | Hibás csomagverzió | Frissítse a `pip install --upgrade aspose-barcode-for-python-via-net` paranccsal |
 
 ## Példa bővítése
 

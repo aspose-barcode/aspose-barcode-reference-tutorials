@@ -68,7 +68,7 @@ Het genereren van een Planet barcode is gebruikelijk in postautomatisering, voor
 Je kunt de benodigde bibliotheek installeren met pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving om afhankelijkheden geïsoleerd te houden van andere projecten.

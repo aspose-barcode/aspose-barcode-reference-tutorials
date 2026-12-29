@@ -68,7 +68,7 @@ Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạ
 Aspose cung cấp một thư viện thuần Python xử lý tất cả các ký hiệu mã vạch thông dụng, bao gồm Code 128. Cài đặt nó bằng pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Mẹo chuyên nghiệp:* Ghim phiên bản (ví dụ, `aspose-barcode==23.9`) để tránh các thay đổi gây lỗi không mong muốn trong môi trường production.

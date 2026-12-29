@@ -74,7 +74,7 @@ Ces exigences sont minimales, vous pouvez donc essayer l'exemple sur n'importe q
 La première action consiste à ajouter le package Aspose.Barcode à votre environnement. Exécutez la commande suivante dans votre terminal :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 L'installation du package garantit que le module `aspose.barcode` est disponible pour l'importation, ce qui est essentiel pour pouvoir **imprimer la version de la bibliothèque python** plus tard dans le tutoriel.
@@ -163,8 +163,8 @@ Cet extrait montre une utilisation pratique des valeurs **obtenues de la version
 
 | Piège | Ce qui se passe | Solution |
 |-------|-----------------|----------|
-| Oublier d'installer le package | `ModuleNotFoundError: No module named 'aspose'` | Exécutez `pip install aspose-barcode` avant d'importer. |
-| Utiliser un SDK obsolète | Les champs de version peuvent être manquants ou renommés | Mettez à jour avec `pip install -U aspose-barcode`. |
+| Oublier d'installer le package | `ModuleNotFoundError: No module named 'aspose'` | Exécutez `pip install aspose-barcode-for-python-via-net` avant d'importer. |
+| Utiliser un SDK obsolète | Les champs de version peuvent être manquants ou renommés | Mettez à jour avec `pip install -U aspose-barcode-for-python-via-net`. |
 | S'appuyer sur l'attribut `__version__` | Tous les packages Aspose n'exposent pas `__version__` | Utilisez toujours `BuildVersionInfo()` pour **extraire la version du produit** de manière fiable. |
 
 Résoudre ces problèmes garantit que votre script **imprime toujours la version de la bibliothèque python** correctement, quel que soit le changement d'environnement.

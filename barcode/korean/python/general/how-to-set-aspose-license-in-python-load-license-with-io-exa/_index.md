@@ -64,7 +64,7 @@ Getting the license right eliminates the evaluation watermark and unlocks the fu
 Before you start, make sure you have:
 
 * Python 3.8+ installed (the example uses Python .NET interoperability)
-* The `aspose.barcode` package installed (`pip install aspose-barcode`)
+* The `aspose.barcode` package installed (`pip install aspose-barcode-for-python-via-net`)
 * A valid Aspose.BarCode license file (`Aspose.BarCode.Python.NET.lic`)
 * Basic familiarity with Python file handling
 
@@ -76,7 +76,7 @@ No additional third‑party libraries are required.
 시작하기 전에 다음이 설치되어 있는지 확인하세요:
 
 * Python 3.8+이 설치되어 있음 (예제는 Python .NET 상호 운용성을 사용합니다)
-* `aspose.barcode` 패키지가 설치되어 있음 (`pip install aspose-barcode`)
+* `aspose.barcode` 패키지가 설치되어 있음 (`pip install aspose-barcode-for-python-via-net`)
 * 유효한 Aspose.BarCode 라이선스 파일 (`Aspose.BarCode.Python.NET.lic`)
 * Python 파일 처리에 대한 기본적인 이해
 

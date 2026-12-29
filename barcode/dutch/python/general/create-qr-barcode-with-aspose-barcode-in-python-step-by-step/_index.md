@@ -63,7 +63,7 @@ Het voorbeeld laat ook zien hoe je de bibliotheekversie kunt weergeven, zodat je
 ## Vereisten
 
 - Python 3.8+ geïnstalleerd.
-- Het `aspose-barcode`‑pakket (installeren via `pip install aspose-barcode`).
+- Het `aspose-barcode`‑pakket (installeren via `pip install aspose-barcode-for-python-via-net`).
 - Basiskennis van Python‑syntaxis.
 - Schrijfrechten voor de doelmap waar het PNG‑bestand wordt opgeslagen.
 

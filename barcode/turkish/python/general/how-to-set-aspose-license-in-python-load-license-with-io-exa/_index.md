@@ -62,7 +62,7 @@ Lisansı doğru ayarlamak, değerlendirme filigranını ortadan kaldırır ve As
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8+ (örnek Python .NET etkileşimini kullanır)
-* `aspose.barcode` paketi (`pip install aspose-barcode`)
+* `aspose.barcode` paketi (`pip install aspose-barcode-for-python-via-net`)
 * Geçerli bir Aspose.BarCode lisans dosyası (`Aspose.BarCode.Python.NET.lic`)
 * Python dosya işlemleri konusunda temel bilgi
 

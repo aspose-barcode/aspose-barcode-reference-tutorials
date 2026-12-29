@@ -64,7 +64,7 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien
 
 Voordat we beginnen, zorg dat je het volgende hebt:
 
-* **Aspose.BarCode for Python.NET** geïnstalleerd (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** geïnstalleerd (`pip install aspose-barcode-for-python-via-net`).
 * Een geldig **Aspose.BarCode.Python.NET.lic**‑bestand op een locatie die je app kan lezen.
 * Python 3.8+ en de `io`‑module (standaardbibliotheek) beschikbaar.
 * Een IDE of editor naar keuze—Visual Studio Code werkt uitstekend, maar elke zal volstaan.

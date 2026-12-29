@@ -69,7 +69,7 @@ Membuat Planet barcode umum dalam otomatisasi pos, pelacakan inventaris, dan sis
 Anda dapat menginstal perpustakaan yang diperlukan dengan pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tips profesional:** Gunakan lingkungan virtual untuk menjaga dependensi terisolasi dari proyek lain.

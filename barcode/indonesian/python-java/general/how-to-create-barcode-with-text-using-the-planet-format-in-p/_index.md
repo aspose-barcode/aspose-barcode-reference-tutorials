@@ -57,7 +57,7 @@ Membuat barcode adalah kebutuhan umum untuk logistik, inventaris, dan aplikasi t
 Anda dapat menginstal paket yang diperlukan dengan:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

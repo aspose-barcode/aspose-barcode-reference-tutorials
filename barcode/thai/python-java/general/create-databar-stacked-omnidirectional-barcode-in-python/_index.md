@@ -52,7 +52,7 @@ url: /th/python-java/general/create-databar-stacked-omnidirectional-barcode-in-p
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ (ไลบรารีที่เราใช้เป็น pure‑Python ไม่ต้องมี wheel ที่คอมไพล์)  
-- แพ็กเกจ `barcode-generator` (ติดตั้งด้วย `pip install barcode-generator`)  
+- แพ็กเกจ `aspose-barcode-for-python-via-java` (ติดตั้งด้วย `pip install aspose-barcode-for-python-via-java`)  
 - โฟลเดอร์ที่คุณสามารถเขียนไฟล์ได้ – สคริปต์จะบันทึกภาพ PNG สองไฟล์ลงในนั้น  
 
 หากคุณคุ้นเคยกับการ import โมดูลพื้นฐานของ Python และโค้ดแบบ object‑oriented คุณก็พร้อมแล้ว

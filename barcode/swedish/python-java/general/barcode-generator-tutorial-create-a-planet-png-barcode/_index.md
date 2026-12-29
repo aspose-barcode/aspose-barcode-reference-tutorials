@@ -53,7 +53,7 @@ Denna handledning täcker allt från installation av det nödvändiga biblioteke
 Det enklaste sättet att arbeta med streckkoder i Python är det officiella **Aspose.BarCode**‑paketet, som stödjer Planet‑symboliken direkt.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Paketet innehåller klasserna `BarcodeGenerator`, `EncodeTypes` och `BarCodeImageFormat` som du kommer att behöva senare.

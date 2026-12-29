@@ -46,7 +46,7 @@ You’ll also learn how to **customize barcode size**, why the X‑dimension mat
 ## 必要なもの
 
 - Python 3.8 以上がインストールされていること  
-- [pip](https://pypi.org/project/aspose-barcode/) を使用して Aspose.Barcode for Python をインストール (`pip install aspose-barcode`)  
+- [pip](https://pypi.org/project/aspose-barcode/) を使用して Aspose.Barcode for Python をインストール (`pip install aspose-barcode-for-python-via-java`)  
 - PNG を保存するディレクトリへの書き込み権限  
 
 These prerequisites ensure the code runs without permission or compatibility issues.

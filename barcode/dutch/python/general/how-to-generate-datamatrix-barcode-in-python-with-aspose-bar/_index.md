@@ -77,7 +77,7 @@ Voordat je begint, zorg ervoor dat je het volgende hebt:
 Je kunt de Aspose.BarCode‑bibliotheek installeren via pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Stap 1: Een uitgebreide codetext‑string bouwen

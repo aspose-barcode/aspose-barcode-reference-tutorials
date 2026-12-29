@@ -69,7 +69,7 @@ Ebben az útmutatóban lépésről lépésre végigvezetünk egy QR kód létreh
 - A pontos lépéssorozat egy **QR Code generator** beállításához az Aspose.Barcode‑dal.  
 - Hogyan mentjük el a kapott képet és ellenőrizzük a vegyes tartalmat.  
 
-**Prerequisites** – szükséged van Python 3.8+ verzióra, a `aspose-barcode` csomagra telepítve (`pip install aspose-barcode`), valamint egy mappára, ahová képeket írhatsz. Egyéb semmi.
+**Prerequisites** – szükséged van Python 3.8+ verzióra, a `aspose-barcode` csomagra telepítve (`pip install aspose-barcode-for-python-via-net`), valamint egy mappára, ahová képeket írhatsz. Egyéb semmi.
 
 ---
 

@@ -57,7 +57,7 @@ url: /ja/python/general/how-to-print-version-of-aspose-barcode-python/
 始める前に以下を確認してください。
 
 - Python 3.8 以上がインストールされていること。
-- `aspose-barcode` パッケージ（`pip install aspose-barcode` でインストール）。
+- `aspose-barcode` パッケージ（`pip install aspose-barcode-for-python-via-net` でインストール）。
 - 短いスクリプトを実行できるターミナルまたは IDE。
 
 以上です。特別な環境変数や設定ファイルは不要です。
@@ -84,7 +84,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 手順 2: ライブラリのビルドバージョン情報を取得
@@ -189,7 +189,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

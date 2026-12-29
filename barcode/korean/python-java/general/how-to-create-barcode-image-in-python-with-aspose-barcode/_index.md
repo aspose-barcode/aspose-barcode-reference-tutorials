@@ -69,7 +69,7 @@ Python **바코드 이미지 생성** 프로젝트가 필요하다면, 이 튜�
 코드를 작성하기 전에 공식 Aspose.BarCode 패키지를 환경에 추가합니다. 이 라이브러리는 **PyPI**를 통해 배포되므로, 한 줄의 `pip` 명령으로 설치할 수 있습니다.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용해 의존성을 격리하고 다른 프로젝트와의 버전 충돌을 방지하세요.

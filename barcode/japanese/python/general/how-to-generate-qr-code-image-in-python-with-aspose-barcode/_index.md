@@ -98,7 +98,7 @@ Aspose の事前知識は不要です。基本的な Python 環境と QR コー�
 最初のハードルはライブラリの取得です。Aspose は PyPI にパッケージを配布しているので、`pip` コマンド一つで完了します。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **プロのコツ:** 仮想環境内で実行すれば、グローバルの site‑packages を汚さずに済みます。権限エラーが出た場合は `--user` を付けるか、`sudo` で実行してください（ただし、最新の環境ではほとんど必要ありません）。

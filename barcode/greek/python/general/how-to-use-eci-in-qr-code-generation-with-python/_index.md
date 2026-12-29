@@ -54,7 +54,7 @@ url: /el/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 Εγκαταστήστε τη βιβλιοθήκη με pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (virtual environment) για να αποφύγετε συγκρούσεις εκδόσεων.

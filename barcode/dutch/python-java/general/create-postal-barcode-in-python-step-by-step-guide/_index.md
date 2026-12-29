@@ -56,7 +56,7 @@ Aan het einde van het artikel heb je een kant‑klaar PNG‑bestand met de naam 
 Als je al een virtuele omgeving hebt, activeer deze dan voordat je het pakket installeert.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Pin de versie (`python-barcode-sdk==1.4.2`) om brekende wijzigingen in toekomstige releases te voorkomen.

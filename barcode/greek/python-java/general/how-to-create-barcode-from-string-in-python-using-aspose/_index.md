@@ -48,7 +48,7 @@ url: /el/python-java/general/how-to-create-barcode-from-string-in-python-using-a
 
 - Εγκατεστημένο Python 3.8+ στο σύστημά σας  
 - Ένα ενεργό license του Aspose.Barcode για Python (η δωρεάν δοκιμή λειτουργεί για αξιολόγηση)  
-- Εκτελέσει `pip install aspose-barcode` στο εικονικό σας περιβάλλον  
+- Εκτελέσει `pip install aspose-barcode-for-python-via-java` στο εικονικό σας περιβάλλον  
 
 Αυτά τα στοιχεία διασφαλίζουν ότι ο κώδικας θα τρέξει χωρίς σφάλματα εισαγωγής.
 

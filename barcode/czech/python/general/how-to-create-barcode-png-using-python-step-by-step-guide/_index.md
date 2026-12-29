@@ -80,7 +80,7 @@ Průvodce pokrývá vše, co potřebujete vědět, od instalace požadované kni
 Nejjednodušší způsob, jak **převést text na čárový kód** v Pythonu, je použít balíček **Aspose.BarCode for Python via .NET**, který podporuje Code 128 bez další konfigurace.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí, aktivujte jej před spuštěním příkazu, aby byly závislosti izolovány.

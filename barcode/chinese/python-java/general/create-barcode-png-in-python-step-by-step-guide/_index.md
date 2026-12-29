@@ -77,7 +77,7 @@ url: /zh/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 Aspose 提供了一个纯 Python 包，封装了其 .NET 核心引擎。使用 `pip` 安装：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *此步骤的重要性：* 该包提供了示例中使用的 `BarcodeGenerator` 类。全局安装可确保解释器在运行时能够定位到相应的程序集。
@@ -182,7 +182,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |---------|-------|-----|
 | 条形码无法扫描 | X 维度过小（≤ 2 px） | 将 `x_dimension.pixels` 提升至至少 3 px |
 | 图像模糊 | PNG 以低 DPI 保存 | 使用 `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` 指定 300 DPI（若支持） |
-| 报错 `ImportError` | 未安装 Aspose.BarCode | 在脚本相同环境下运行 `pip install aspose-barcode` |
+| 报错 `ImportError` | 未安装 Aspose.BarCode | 在脚本相同环境下运行 `pip install aspose-barcode-for-python-via-java` |
 | 符号错误 | 使用了 `EncodeTypes.Code128` 而非 `EncodeTypes.Planet` | 创建生成器时改为 `EncodeTypes.Planet` |
 
 ---

@@ -64,7 +64,7 @@ Tutoriál prochází dvě realistické situace: Planet čárový kód, který po
 * Balíček `aspose-barcode` (nebo jakákoli knihovna, která poskytuje `BarcodeGenerator`, `EncodeTypes` a `BarCodeImageFormat`). Nainstalujte jej pomocí  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Oprávnění k zápisu do složky, kam budou PNG soubory ukládány.
 

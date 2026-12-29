@@ -81,7 +81,7 @@ Kami akan mel walkthrough seluruh proses, mulai dari mengimpor modul yang tepat 
 ### Prasyarat
 
 - Python 3.8 atau lebih baru (perpustakaan mendukung 3.6+ tetapi 3.8+ memberi Anda f‑string yang lebih baik).
-- Paket `barcode` terpasang (`pip install python-barcode` atau versi khusus vendor yang Anda gunakan).
+- Paket `barcode` terpasang (`pip install aspose-barcode-for-python-via-net` atau versi khusus vendor yang Anda gunakan).
 - Familiaritas dasar dengan mencetak ke konsol.
 
 Tidak ada dependensi lain yang diperlukan.

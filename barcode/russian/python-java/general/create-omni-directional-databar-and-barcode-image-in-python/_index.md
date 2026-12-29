@@ -53,7 +53,7 @@ url: /ru/python-java/general/create-omni-directional-databar-and-barcode-image-i
 Aspose.BarCode предоставляет класс `BarcodeGenerator`, используемый в примере кода. Установите пакет с помощью `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Пакет включает необходимые привязки к .NET‑runtime, поэтому отдельная установка .NET SDK не требуется.
@@ -180,7 +180,7 @@ output/StackedAR30.png   # DataBar with aspect ratio 30
 
 | Проблема | Причина | Решение |
 |----------|---------|---------|
-| `ImportError: No module named aspose` | Aspose.BarCode не установлен или установлен в другой среде. | Активируйте правильное виртуальное окружение и выполните `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Aspose.BarCode не установлен или установлен в другой среде. | Активируйте правильное виртуальное окружение и выполните `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` при сохранении | Скрипт не имеет прав записи в целевую папку. | Выберите каталог, к которому у вас есть доступ, или запустите скрипт с соответствующими привилегиями. |
 | Штрихкод не считывается | X‑dimension слишком мала или соотношение сторон несовместимо со сканером. | Увеличьте `x_dimension.pixels` до 3 или 4 и протестируйте разные значения `aspect_ratio` (например, 20, 25). |
 | Отсутствует .NET runtime | Aspose.BarCode зависит от .NET runtime на Windows/Linux. | Установите последнюю версию .NET runtime с сайта Microsoft; в документации пакета есть рекомендации для разных платформ. |

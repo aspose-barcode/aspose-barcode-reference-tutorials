@@ -44,7 +44,7 @@ Koden använder Aspose.BarCode for Python‑biblioteket, som erbjuder ett flytan
 ## Förutsättningar
 
 * Python 3.8 eller nyare installerat.
-* `aspose-barcode`‑paketet (`pip install aspose-barcode`).
+* `aspose-barcode`‑paketet (`pip install aspose-barcode-for-python-via-java`).
 * Skrivbehörighet till den katalog där du planerar att lagra PNG‑filen.
 
 Dessa förutsättningar är minimala, vilket låter dig fokusera på själva **barcode generator example**.

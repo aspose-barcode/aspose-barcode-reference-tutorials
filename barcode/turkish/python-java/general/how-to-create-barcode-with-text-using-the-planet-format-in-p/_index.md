@@ -57,7 +57,7 @@ Barkod üretmek, lojistik, envanter ve biletleme uygulamaları için yaygın bir
 Gerekli paketi aşağıdaki komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

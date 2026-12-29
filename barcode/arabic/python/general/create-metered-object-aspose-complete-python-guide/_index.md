@@ -69,7 +69,7 @@ url: /ar/python/general/create-metered-object-aspose-complete-python-guide/
 أولًا وقبل كل شيء—إذا لم تقم بعد بسحب المكتبة من PyPI، افعل ذلك الآن. اسم الحزمة هو `aspose-barcode`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لتبقى مشروعك منظمًا ويمكنك ترقية Aspose دون التأثير على التطبيقات الأخرى.

@@ -69,7 +69,7 @@ url: /zh-hant/python-java/general/create-barcode-from-string-in-python-with-aspo
 Aspose 提供純 Python 的函式庫，支援所有常見條碼符號，包括 Code 128。使用 pip 安裝：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *小技巧：* 建議固定版本（例如 `aspose-barcode==23.9`），以避免在正式環境中遭遇意外的重大變更。

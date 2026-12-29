@@ -77,7 +77,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy:
 Az Aspose.BarCode könyvtárat a pip segítségével telepítheted:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## 1. lépés: Kiterjesztett kódszöveg létrehozása

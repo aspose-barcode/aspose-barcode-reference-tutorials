@@ -67,7 +67,7 @@ Tento tutoriál pokrývá vše potřebné k vygenerování Planet čárového k�
 Než začnete, ujistěte se, že máte následující:
 
 * Python 3.8 nebo novější
-* balíček `aspose-barcode` (instalace pomocí `pip install aspose-barcode`)
+* balíček `aspose-barcode` (instalace pomocí `pip install aspose-barcode-for-python-via-java`)
 * oprávnění k zápisu do adresáře, kam bude PNG soubor uložen
 
 Žádné další externí nástroje nejsou vyžadovány.

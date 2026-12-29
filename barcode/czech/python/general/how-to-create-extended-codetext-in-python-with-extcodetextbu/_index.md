@@ -70,7 +70,7 @@ Návod pokrývá vše od instalace požadované knihovny až po zpracování okr
 * Balíček `extcodetext` (nebo podobná knihovna, která poskytuje `ExtCodetextBuilder`). Nainstalujte jej pomocí:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Základní znalost Unicode a hodnot ECI – ECI 3 odpovídá UTF‑8, ECI 4 ISO‑8859‑1 atd.

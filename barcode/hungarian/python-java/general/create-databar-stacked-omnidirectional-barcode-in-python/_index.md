@@ -54,7 +54,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk, am
 ### Előfeltételek
 
 - Python 3.8+ (a használt könyvtár tisztán Python, nincs szükség lefordított wheel‑ekre).  
-- A `barcode-generator` csomag (telepítés: `pip install barcode-generator`).  
+- A `aspose-barcode-for-python-via-java` csomag (telepítés: `pip install aspose-barcode-for-python-via-java`).  
 - Egy mappa, amelybe írhatsz – a szkript oda menti a két PNG képet.
 
 Ha magabiztos vagy az alap Python importokkal és az objektum‑orientált kóddal, már készen állsz.

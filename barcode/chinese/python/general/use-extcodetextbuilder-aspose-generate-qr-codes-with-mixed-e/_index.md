@@ -65,7 +65,7 @@ Ever wondered how to **use extcodetextbuilder aspose** to embed both plain Engli
 - 使用 Aspose.Barcode 设置 **QR Code generator** 的完整步骤。  
 - 如何保存生成的图像并验证混合内容。  
 
-**Prerequisites** – you need Python 3.8+, the `aspose-barcode` package installed (`pip install aspose-barcode`), and a folder you can write images to. Nothing else.
+**Prerequisites** – you need Python 3.8+, the `aspose-barcode` package installed (`pip install aspose-barcode-for-python-via-net`), and a folder you can write images to. Nothing else.
 
 ---
 

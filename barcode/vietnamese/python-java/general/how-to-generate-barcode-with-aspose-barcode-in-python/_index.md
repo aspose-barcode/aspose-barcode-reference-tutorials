@@ -63,7 +63,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 * Python 3.8+ đã được cài đặt (mã chạy trên Windows, macOS và Linux)
 * Giấy phép Aspose.BarCode cho Python qua .NET đang hoạt động (bạn có thể bắt đầu với bản dùng thử miễn phí)
-* `pip install aspose-barcode` được thực thi trong môi trường ảo của bạn
+* `pip install aspose-barcode-for-python-via-java` được thực thi trong môi trường ảo của bạn
 * Một thư mục bạn có thể ghi vào – chúng tôi sẽ gọi nó là `YOUR_DIRECTORY` trong các ví dụ
 
 Không cần bất kỳ gói bên thứ ba nào khác.
@@ -73,7 +73,7 @@ Không cần bất kỳ gói bên thứ ba nào khác.
 Đầu tiên, chúng ta cần thư viện. Chạy lệnh này một lần trong terminal của bạn:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Bây giờ chúng ta có thể nhập các lớp sẽ sử dụng. Đây là phần mà **cách tạo mã vạch** thực sự bắt đầu, vì nếu không có các import đúng, bạn thậm chí không thể gọi trình tạo.
@@ -214,7 +214,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | Mã vạch bị mờ trong tệp PNG đã lưu | `x_dimension` quá thấp cho DPI mục tiêu | Tăng `x_dimension` hoặc phóng to ảnh sau khi lưu |
 | Máy quét từ chối đọc mã vạch rỗng | `filled_bars = False` không được một số máy quét cũ hỗ trợ | Giữ phiên bản đầy mặc định để đạt độ tương thích tối đa |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode chưa được cài đặt hoặc runtime .NET không khớp | Cài đặt lại bằng `pip install aspose-barcode` và đảm bảo runtime .NET Core có sẵn |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode chưa được cài đặt hoặc runtime .NET không khớp | Cài đặt lại bằng `pip install aspose-barcode-for-python-via-java` và đảm bảo runtime .NET Core có sẵn |
 
 ## Tóm tắt: Những gì chúng ta đã đề cập
 

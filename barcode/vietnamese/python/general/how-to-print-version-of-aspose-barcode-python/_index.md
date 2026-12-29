@@ -60,7 +60,7 @@ Bạn sẽ kết thúc với một script sẵn sàng chạy, in ra tên sản p
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.8 hoặc mới hơn đã được cài đặt.
-- Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode`).
+- Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode-for-python-via-net`).
 - Một terminal hoặc IDE nơi bạn có thể chạy một script ngắn.
 
 Đó là tất cả—không cần biến môi trường đặc biệt hay file cấu hình nào.
@@ -87,7 +87,7 @@ Gói `aspose.barcode` chứa lớp `BuildVersionInfo` mà chúng ta sẽ truy v�
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Bước 2: Lấy thông tin phiên bản xây dựng của thư viện
@@ -192,7 +192,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

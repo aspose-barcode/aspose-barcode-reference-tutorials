@@ -65,7 +65,7 @@ url: /ar/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mix
 - التسلسل الدقيق لإعداد **مولّد رمز QR** باستخدام Aspose.Barcode.  
 - كيفية حفظ الصورة الناتجة والتحقق من المحتوى المختلط.  
 
-**المتطلبات المسبقة** – تحتاج إلى Python 3.8+، وحزمة `aspose-barcode` مثبتة (`pip install aspose-barcode`)، ومجلد يمكنك كتابة الصور إليه. لا شيء آخر.
+**المتطلبات المسبقة** – تحتاج إلى Python 3.8+، وحزمة `aspose-barcode` مثبتة (`pip install aspose-barcode-for-python-via-net`)، ومجلد يمكنك كتابة الصور إليه. لا شيء آخر.
 
 ---
 

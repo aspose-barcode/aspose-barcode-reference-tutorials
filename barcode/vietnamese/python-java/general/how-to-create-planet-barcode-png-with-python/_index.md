@@ -68,7 +68,7 @@ Việc tạo mã vạch Planet thường gặp trong tự động hoá bưu chí
 Bạn có thể cài đặt thư viện cần thiết bằng pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo:** Sử dụng môi trường ảo để giữ các phụ thuộc tách biệt khỏi các dự án khác.

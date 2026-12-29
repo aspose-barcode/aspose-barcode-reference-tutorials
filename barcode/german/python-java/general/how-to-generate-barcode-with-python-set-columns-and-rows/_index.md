@@ -68,7 +68,7 @@ Das programmatische Erstellen von Barcodes eliminiert die manuellen Schritte bei
 * Internetzugang, um das `aspose-barcode`‑Paket zu installieren (oder einen anderen Barcode‑Generator, der dem gleichen Muster folgt).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Profi‑Tipp:** Wenn Sie eine reine Python‑Implementierung bevorzugen, funktioniert das `python-barcode`‑Paket ebenfalls, unterstützt jedoch derzeit nicht die in diesem Tutorial verwendete Databar Expanded Stacked‑Symbolik.

@@ -75,7 +75,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Aspose mendistribusikan API Python-nya melalui PyPI. Instal dengan manajer paket standar:
 
 ```bash
-pip install asposebarcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tips profesional:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi dari proyek lain.
@@ -144,7 +144,7 @@ Menggabungkan semua bagian memberi Anda program mandiri yang dapat dijalankan se
 # -*- coding: utf-8 -*-
 """
 Generate a Planet barcode with empty bars and save it as PNG.
-Requires: asposebarcode (pip install asposebarcode)
+Requires: asposebarcode (pip install aspose-barcode-for-python-via-java)
 """
 
 from asposebarcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat

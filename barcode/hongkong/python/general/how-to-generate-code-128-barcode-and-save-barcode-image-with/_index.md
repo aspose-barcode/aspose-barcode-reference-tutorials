@@ -42,7 +42,7 @@ url: /zh-hant/python/general/how-to-generate-code-128-barcode-and-save-barcode-i
 ## 前置條件
 
 * 已安裝 Python 3.8 以上。
-* `aspose.barcode` 套件（使用 `pip install aspose-barcode` 安裝）。
+* `aspose.barcode` 套件（使用 `pip install aspose-barcode-for-python-via-net` 安裝）。
 * 具有寫入 PNG 將被儲存之目錄的權限。
 
 此程式碼可用於 Aspose.BarCode 支援的任何條碼類型，但本範例聚焦於 **Code 128**，因為它能有效編碼字母數字資料，且支援擴充字元集。

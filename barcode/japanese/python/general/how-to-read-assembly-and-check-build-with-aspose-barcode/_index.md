@@ -68,7 +68,7 @@ Aspose.Barcode ライブラリから **アセンブリ情報の読み取り方�
 Python 用の公式 Aspose.Barcode 配布は PyPI に公開されています。`pip` でインストールします。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 このコマンドを実行すると、`aspose.barcode` 名前空間が Python 環境に追加されます。すでにパッケージがインストールされている場合、`pip` は最新バージョンがインストールされていることを確認します。
@@ -199,7 +199,7 @@ print("Release date:", info["release_date"])
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 古いバージョンのライブラリでも動作しますか？

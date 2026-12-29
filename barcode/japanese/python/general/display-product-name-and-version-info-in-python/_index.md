@@ -47,7 +47,7 @@ url: /ja/python/general/display-product-name-and-version-info-in-python/
 
 **前提条件**  
 * Python 3.8 以上。  
-* `barcode` パッケージへのアクセス（`pip install python-barcode` または `BuildVersionInfo` を提供するライブラリをインストール）。  
+* `barcode` パッケージへのアクセス（`pip install aspose-barcode-for-python-via-net` または `BuildVersionInfo` を提供するライブラリをインストール）。  
 
 ---
 

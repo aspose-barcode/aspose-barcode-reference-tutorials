@@ -78,7 +78,7 @@ We’ll walk through the whole process, from importing the right module to handl
 ### Prerequisites
 
 - Python 3.8 or newer (the library supports 3.6+ but 3.8+ gives you f‑string goodies).
-- The `barcode` package installed (`pip install python-barcode` or the vendor‑specific version you’re using).
+- The `barcode` package installed (`pip install aspose-barcode-for-python-via-net` or the vendor‑specific version you’re using).
 - Basic familiarity with printing to the console.
 
 No other dependencies required.

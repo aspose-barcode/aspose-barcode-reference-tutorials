@@ -68,7 +68,7 @@ A vonalkódok programozott létrehozása eltávolítja a kézi lépéseket egy a
 * Internetkapcsolat a `aspose-barcode` csomag (vagy bármely más, ugyanazt a mintát követő barcode generator) telepítéséhez.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tipp:** Ha inkább egy tisztán Python megvalósítást szeretne, a `python-barcode` csomag is működik, de jelenleg nem támogatja a jelen útmutatóban használt Databar Expanded Stacked szimbológiát.

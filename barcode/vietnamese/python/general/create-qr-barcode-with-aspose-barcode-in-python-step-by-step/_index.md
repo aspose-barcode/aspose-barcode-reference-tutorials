@@ -63,7 +63,7 @@ Ví dụ cũng minh họa cách hiển thị phiên bản của thư viện, gi�
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.8+ đã được cài đặt.
-- Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode`).
+- Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode-for-python-via-net`).
 - Kiến thức cơ bản về cú pháp Python.
 - Quyền ghi vào thư mục đầu ra nơi file PNG sẽ được lưu.
 

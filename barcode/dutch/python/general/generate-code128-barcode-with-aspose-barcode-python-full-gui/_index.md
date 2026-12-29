@@ -87,7 +87,7 @@ Als een van deze punten onbekend klinkt, geen zorgen—het installeren van het p
 Open je terminal en voer uit:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Dit voorkomt ook versieconflicten met andere projecten.

@@ -64,7 +64,7 @@ url: /el/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 
 * Python 3.8+ εγκατεστημένο (ο κώδικας λειτουργεί σε Windows, macOS και Linux)
 * Μία ενεργή άδεια Aspose.BarCode για Python μέσω .NET (μπορείτε να ξεκινήσετε με δωρεάν δοκιμή)
-* `pip install aspose-barcode` εκτελεσμένο στο εικονικό σας περιβάλλον
+* `pip install aspose-barcode-for-python-via-java` εκτελεσμένο στο εικονικό σας περιβάλλον
 * Ένας φάκελος στον οποίο μπορείτε να γράψετε – θα τον ονομάσουμε `YOUR_DIRECTORY` στα παραδείγματα
 
 Δεν απαιτούνται άλλα πακέτα τρίτων.
@@ -74,7 +74,7 @@ url: /el/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 Πρώτα απ' όλα: χρειαζόμαστε τη βιβλιοθήκη αυτή. Εκτελέστε αυτό μία φορά στο τερματικό σας:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Τώρα μπορούμε να εισάγουμε τις κλάσεις που θα χρησιμοποιήσουμε. Αυτό είναι το σημείο όπου **πώς να δημιουργήσετε barcode** ξεκινά πραγματικά, επειδή χωρίς τις σωστές εισαγωγές δεν μπορείτε καν να καλέσετε τον γεννήτρια.
@@ -215,7 +215,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |----------|--------------|----------|
 | Το barcode φαίνεται θολό στο αποθηκευμένο PNG | `x_dimension` πολύ χαμηλό για το επιθυμητό DPI | Αυξήστε το `x_dimension` ή αυξήστε την ανάλυση της εικόνας μετά την αποθήκευση |
 | Ο σαρωτής αρνείται να διαβάσει το κενό barcode | `filled_bars = False` δεν υποστηρίζεται από ορισμένους παλαιούς σαρωτές | Παραμείνετε στην προεπιλεγμένη γεμισμένη έκδοση για μέγιστη συμβατότητα |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Το Aspose.BarCode δεν είναι εγκατεστημένο ή υπάρχει ασυμφωνία .NET runtime | Επανεγκαταστήστε με `pip install aspose-barcode` και βεβαιωθείτε ότι υπάρχει το .NET Core runtime |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Το Aspose.BarCode δεν είναι εγκατεστημένο ή υπάρχει ασυμφωνία .NET runtime | Επανεγκαταστήστε με `pip install aspose-barcode-for-python-via-java` και βεβαιωθείτε ότι υπάρχει το .NET Core runtime |
 
 ## Ανακεφαλαίωση: Τι καλύψαμε
 

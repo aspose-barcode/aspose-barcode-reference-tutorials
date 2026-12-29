@@ -62,7 +62,7 @@ A licenc helyes beállítása eltávolítja a kiértékelési vízjelet, és fel
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8+ telepítve (a példa a Python .NET interoperabilitást használja)
-* A `aspose.barcode` csomag telepítve (`pip install aspose-barcode`)
+* A `aspose.barcode` csomag telepítve (`pip install aspose-barcode-for-python-via-net`)
 * Érvényes Aspose.BarCode licencfájl (`Aspose.BarCode.Python.NET.lic`)
 * Alapvető ismeretek a Python fájlkezelésről
 

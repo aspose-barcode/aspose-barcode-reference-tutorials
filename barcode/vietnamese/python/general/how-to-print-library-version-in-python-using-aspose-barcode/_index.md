@@ -71,7 +71,7 @@ Các yêu cầu này rất tối thiểu, vì vậy bạn có thể thử ví d�
 Hành động đầu tiên là thêm gói Aspose.Barcode vào môi trường của bạn. Chạy lệnh sau trong terminal:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Cài đặt gói đảm bảo mô-đun `aspose.barcode` có thể được import, điều này cần thiết để có thể **print library version python** sau này trong hướng dẫn.
@@ -160,8 +160,8 @@ else:
 
 | Pitfall | What happens | Fix |
 |---------|--------------|-----|
-| Forgetting to install the package | `ModuleNotFoundError: No module named 'aspose'` | Chạy `pip install aspose-barcode` trước khi import. |
-| Using an outdated SDK | Các trường phiên bản có thể thiếu hoặc được đổi tên | Nâng cấp bằng `pip install -U aspose-barcode`. |
+| Forgetting to install the package | `ModuleNotFoundError: No module named 'aspose'` | Chạy `pip install aspose-barcode-for-python-via-net` trước khi import. |
+| Using an outdated SDK | Các trường phiên bản có thể thiếu hoặc được đổi tên | Nâng cấp bằng `pip install -U aspose-barcode-for-python-via-net`. |
 | Relying on `__version__` attribute | Không phải tất cả các gói Aspose đều cung cấp `__version__` | Luôn sử dụng `BuildVersionInfo()` để **extract product version** một cách đáng tin cậy. |
 
 Việc giải quyết những vấn đề này đảm bảo script của bạn luôn **print library version python** một cách chính xác, bất kể thay đổi môi trường.

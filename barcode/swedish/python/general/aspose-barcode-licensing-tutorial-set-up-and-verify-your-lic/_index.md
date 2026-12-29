@@ -56,7 +56,7 @@ Det enda förutsättningen är en giltig Aspose.BarCode för Python.NET licensfi
 | Krav | Detaljer |
 |------|----------|
 | Python | 3.8 eller nyare |
-| Aspose.BarCode for Python.NET | Installera med `pip install aspose-barcode` |
+| Aspose.BarCode for Python.NET | Installera med `pip install aspose-barcode-for-python-via-net` |
 | Licensfil | `Aspose.BarCode.Python.NET.lic` placerad i en känd katalog |
 
 Se till att licensfilen är åtkomlig för det användarkonto som kör skriptet. Om du lagrar licensen i en skyddad mapp, justera filsystembehörigheterna därefter.
@@ -66,7 +66,7 @@ Se till att licensfilen är åtkomlig för det användarkonto som kör skriptet.
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Kommandot laddar ner de kompilerade .NET‑assemblyn och Python‑interop‑lagret. Efter installation kan du importera biblioteket i din kod.

@@ -49,7 +49,7 @@ Birçok geliştirici barkod tarama veya oluşturma özelliklerini entegre eder v
 
 **Önkoşullar**  
 * Python 3.8 veya daha yeni bir sürüm.  
-* `barcode` paketine erişim (`pip install python-barcode` komutuyla veya `BuildVersionInfo` sağlayan kütüphane ile kurabilirsiniz).  
+* `barcode` paketine erişim (`pip install aspose-barcode-for-python-via-net` komutuyla veya `BuildVersionInfo` sağlayan kütüphane ile kurabilirsiniz).  
 
 ---
 

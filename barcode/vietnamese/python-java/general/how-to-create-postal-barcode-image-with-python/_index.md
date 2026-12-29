@@ -75,7 +75,7 @@ Bạn không cần kinh nghiệm trước với các API mã vạch, nhưng cầ
 * Kết nối Internet để tải gói Aspose.BarCode.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Cài đặt gói trong môi trường ảo (virtual environment) để tránh xung đột phiên bản với các dự án khác.

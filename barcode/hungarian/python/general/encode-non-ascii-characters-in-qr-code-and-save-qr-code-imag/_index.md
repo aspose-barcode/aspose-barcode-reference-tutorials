@@ -53,7 +53,7 @@ Megtanulod, hogyan hozz létre egy kiterjesztett kódszöveg (extended codetext)
 A SDK-t pip-pel telepítheted (cseréld le a `barcode-sdk`-t a tényleges csomagnévre):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## 1. lépés: Kiterjesztett kódszöveg építő létrehozása

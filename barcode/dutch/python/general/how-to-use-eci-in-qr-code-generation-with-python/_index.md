@@ -50,7 +50,7 @@ QR‑codes die meertalige gegevens bevatten, vereisen vaak een Extended Channel 
 Installeer de bibliotheek met pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving om versieconflicten te vermijden.

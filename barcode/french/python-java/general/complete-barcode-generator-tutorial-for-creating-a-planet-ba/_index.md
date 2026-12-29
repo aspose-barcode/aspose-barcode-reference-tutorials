@@ -67,7 +67,7 @@ Ce tutoriel couvre tout ce qui est nécessaire pour générer un code-barres Pla
 ## Ce dont vous avez besoin
 
 * Python 3.8 ou plus récent
-* `aspose-barcode` package (installez avec `pip install aspose-barcode`)
+* `aspose-barcode` package (installez avec `pip install aspose-barcode-for-python-via-java`)
 * Permission d'écriture sur le répertoire où le fichier PNG sera enregistré
 
 Aucun outil externe supplémentaire n'est requis.

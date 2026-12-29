@@ -68,7 +68,7 @@ Việc thiết lập giấy phép đúng cách là rất quan trọng vì một 
 ## Yêu cầu trước
 
 * Đã cài đặt Python 3.8 hoặc mới hơn.
-* Đã cài đặt gói **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode`).
+* Đã cài đặt gói **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode-for-python-via-net`).
 * Một tệp giấy phép Aspose hợp lệ (`Aspose.BarCode.Python.NET.lic`). Đặt nó trong một thư mục đã biết, ví dụ, `YOUR_DIRECTORY/`.
 * Hiểu biết cơ bản về mô-đun `io` của Python nếu bạn dự định tải giấy phép từ một luồng.
 

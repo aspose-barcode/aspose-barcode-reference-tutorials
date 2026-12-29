@@ -59,7 +59,7 @@ Si l’un de ces éléments manque, installez Python depuis le site officiel pui
 La première tâche consiste à ajouter la bibliothèque Aspose.Barcode à votre environnement. Utilisez `pip` pour récupérer la dernière version stable :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 L’exécution de cette commande enregistre l’espace de noms `aspose.barcode`, qui contient la classe `BuildVersionInfo` utilisée plus tard dans le tutoriel. Si vous rencontrez des erreurs de permission, ajoutez le drapeau `--user` ou exécutez la commande dans un environnement virtuel.
@@ -132,7 +132,7 @@ Si vous voyez les chaînes attendues, l’opération **retrieve aspose barcode i
 
 | Symptom | Likely cause | Fix |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | Package non installé ou installé dans un environnement différent | Réexécutez `pip install aspose-barcode` dans l’environnement virtuel actif |
+| `ModuleNotFoundError: No module named 'aspose'` | Package non installé ou installé dans un environnement différent | Réexécutez `pip install aspose-barcode-for-python-via-net` dans l’environnement virtuel actif |
 | Chaînes vides pour les champs de version | Utilisation d’une version « lite » qui omet les métadonnées | Installez le package complet depuis PyPI ; la version lite n’expose pas `BuildVersionInfo` |
 | Numéros de version inattendus | Plusieurs versions d’Aspose.Barcode présentes sur `PYTHONPATH` | Supprimez les copies anciennes de `site‑packages` ou nettoyez l’environnement virtuel |
 

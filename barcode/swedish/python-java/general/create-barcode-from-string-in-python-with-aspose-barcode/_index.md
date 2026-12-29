@@ -68,7 +68,7 @@ Om du använder en virtuell miljö (starkt rekommenderat), aktivera den nu.
 Aspose tillhandahåller ett rent Python‑bibliotek som hanterar alla vanliga streckkodssymbologier, inklusive Code 128. Installera det med pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Pro tip:* Fäst versionen (t.ex. `aspose-barcode==23.9`) för att undvika oväntade brytande förändringar i produktion.

@@ -46,7 +46,7 @@ url: /ja/python/general/aspose-generate-qr-create-a-mixed-language-qr-code-with-
 
 - Python 3.8 以降がインストールされていること。
 - アクティブな **Aspose.BarCode for Python via .NET** ライセンス（学習目的なら無料評価版で可）。
-- 仮想環境で `pip install aspose.barcode` を実行済みであること。
+- 仮想環境で `pip install aspose-barcode-for-python-via-net` を実行済みであること。
 - QR コード規格に関する基本的な知識（任意だがあると便利）。
 
 > **プロのコツ:** Aspose のバージョンは常に最新に保ちましょう。2026 年 12 月時点の最新リリースには ECI 処理に関するバグ修正が含まれています。
@@ -139,7 +139,7 @@ HELLO – Привет
 | ロシア語テキストが文字化け | ECI 値が欠落または誤っている | UTF‑8 用に `add_eci_codetext(26, ...)` を使用 |
 | スキャナがコードを読めない | 誤り訂正レベルが低い | `error_correction` を `Q` または `H` に設定 |
 | ファイルが保存されない | ディレクトリが存在しない | 保存前に `os.makedirs("output", exist_ok=True)` でフォルダ作成 |
-| Aspose のインポートエラー | パッケージバージョンが不正 | `pip install --upgrade aspose.barcode` でアップグレード |
+| Aspose のインポートエラー | パッケージバージョンが不正 | `pip install --upgrade aspose-barcode-for-python-via-net` でアップグレード |
 
 ## サンプルの拡張
 

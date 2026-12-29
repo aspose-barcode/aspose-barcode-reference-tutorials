@@ -64,7 +64,7 @@ url: /th/python-java/general/complete-barcode-generator-tutorial-for-creating-a-
 ## สิ่งที่คุณต้องการ
 
 * Python 3.8 หรือใหม่กว่า
-* `aspose-barcode` แพคเกจ (ติดตั้งด้วย `pip install aspose-barcode`)
+* `aspose-barcode` แพคเกจ (ติดตั้งด้วย `pip install aspose-barcode-for-python-via-java`)
 * สิทธิ์การเขียนไปยังไดเรกทอรีที่ไฟล์ PNG จะถูกบันทึก
 
 ไม่จำเป็นต้องใช้เครื่องมือภายนอกเพิ่มเติม

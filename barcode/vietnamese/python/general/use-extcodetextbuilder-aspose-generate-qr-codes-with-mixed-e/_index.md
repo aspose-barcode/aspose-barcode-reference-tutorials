@@ -67,7 +67,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua các bước chi tiết để 
 - Trình tự chính xác để thiết lập **bộ tạo QR Code** với Aspose.Barcode.  
 - Cách lưu hình ảnh kết quả và xác minh nội dung hỗn hợp.  
 
-**Yêu cầu trước** – bạn cần Python 3.8+, gói `aspose-barcode` đã được cài đặt (`pip install aspose-barcode`), và một thư mục có thể ghi ảnh vào. Không cần gì khác.
+**Yêu cầu trước** – bạn cần Python 3.8+, gói `aspose-barcode` đã được cài đặt (`pip install aspose-barcode-for-python-via-net`), và một thư mục có thể ghi ảnh vào. Không cần gì khác.
 
 ---
 

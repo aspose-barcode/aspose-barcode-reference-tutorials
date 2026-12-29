@@ -76,7 +76,7 @@ url: /ru/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * Библиотека `barcode` (или совместимый форк), доступная в вашей среде. Установите её командой:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Базовое знакомство с функцией `print` в Python и f‑строками.

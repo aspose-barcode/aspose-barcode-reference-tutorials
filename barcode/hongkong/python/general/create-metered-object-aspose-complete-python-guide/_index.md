@@ -67,7 +67,7 @@ url: /zh-hant/python/general/create-metered-object-aspose-complete-python-guide/
 首先，如果你還沒從 PyPI 取得此函式庫，請立即安裝。套件名稱為 `aspose-barcode`。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）可讓專案保持整潔，且升級 Aspose 時不會影響其他應用程式。

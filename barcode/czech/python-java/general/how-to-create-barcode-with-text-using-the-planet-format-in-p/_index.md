@@ -59,7 +59,7 @@ Generování čárových kódů je běžnou potřebou pro logistiku, inventariza
 You can install the required package with:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

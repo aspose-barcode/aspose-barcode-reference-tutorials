@@ -47,7 +47,7 @@ url: /zh/python/general/display-product-name-and-version-info-in-python/
 
 **先决条件**  
 * Python 3.8 或更高版本。  
-* 获取 `barcode` 包（使用 `pip install python-barcode` 安装，或使用提供 `BuildVersionInfo` 的库）。  
+* 获取 `barcode` 包（使用 `pip install aspose-barcode-for-python-via-net` 安装，或使用提供 `BuildVersionInfo` 的库）。  
 
 ---
 

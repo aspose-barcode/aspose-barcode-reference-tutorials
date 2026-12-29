@@ -61,7 +61,7 @@ Het correct instellen van de licentie verwijdert het evaluatiewatermerk en ontgr
 Voordat je begint, zorg ervoor dat je het volgende hebt:
 
 * Python 3.8+ geïnstalleerd (het voorbeeld maakt gebruik van Python .NET‑interoperabiliteit)
-* Het `aspose.barcode`‑pakket geïnstalleerd (`pip install aspose-barcode`)
+* Het `aspose.barcode`‑pakket geïnstalleerd (`pip install aspose-barcode-for-python-via-net`)
 * Een geldig Aspose.BarCode‑licentiebestand (`Aspose.BarCode.Python.NET.lic`)
 * Basiskennis van Python‑bestandsverwerking
 

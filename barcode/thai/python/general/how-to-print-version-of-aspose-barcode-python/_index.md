@@ -56,7 +56,7 @@ url: /th/python/general/how-to-print-version-of-aspose-barcode-python/
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า ติดตั้งแล้ว
-- แพ็กเกจ `aspose-barcode` (ติดตั้งด้วย `pip install aspose-barcode`)
+- แพ็กเกจ `aspose-barcode` (ติดตั้งด้วย `pip install aspose-barcode-for-python-via-net`)
 - เทอร์มินัลหรือ IDE ที่คุณสามารถรันสคริปต์สั้นๆ ได้
 
 แค่นั้น—ไม่ต้องมีตัวแปรสภาพแวดล้อมหรือไฟล์กำหนดค่าพิเศษ
@@ -83,7 +83,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### ขั้นตอน 2: ดึงข้อมูลเวอร์ชันการสร้างของไลบรารี
@@ -188,7 +188,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

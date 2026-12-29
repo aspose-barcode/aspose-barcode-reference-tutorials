@@ -77,7 +77,7 @@ url: /ru/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose
 Вы можете установить библиотеку Aspose.BarCode через pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Шаг 1: Создать строку расширенного codetext

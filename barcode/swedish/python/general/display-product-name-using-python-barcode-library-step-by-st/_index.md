@@ -79,7 +79,7 @@ Vi går igenom hela processen, från att importera rätt modul till att hantera 
 ### Förutsättningar
 
 - Python 3.8 eller nyare (biblioteket stödjer 3.6+ men 3.8+ ger dig f‑string‑fördelar).
-- `barcode`‑paketet installerat (`pip install python-barcode` eller den leverantörsspecifika version du använder).
+- `barcode`‑paketet installerat (`pip install aspose-barcode-for-python-via-net` eller den leverantörsspecifika version du använder).
 - Grundläggande kunskap om utskrift till konsolen.
 
 Inga andra beroenden krävs.

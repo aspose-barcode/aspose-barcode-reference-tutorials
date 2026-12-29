@@ -69,7 +69,7 @@ Aspose.Barcode パッケージのインストールから、キーが欠落し�
 まず最初に、まだ PyPI からライブラリを取得していない場合は、今すぐインストールしてください。パッケージ名は `aspose-barcode` です。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv venv`) を使用すると、プロジェクトが整理され、他のアプリに影響を与えずに Aspose をアップグレードできます。

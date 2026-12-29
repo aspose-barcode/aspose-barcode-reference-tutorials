@@ -56,7 +56,7 @@ Bu öğelerden herhangi biri eksikse, resmi siteden Python'u kurun ve ardından 
 İlk görev, Aspose.Barcode kütüphanesini ortamınıza eklemektir. En son kararlı sürümü çekmek için `pip` kullanın:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Bu komutu çalıştırmak, daha sonra öğreticide kullanılan `BuildVersionInfo` sınıfını içeren `aspose.barcode` ad alanını kaydeder. İzin hataları alırsanız, `--user` bayrağını ekleyin veya komutu bir sanal ortam içinde çalıştırın.
@@ -129,7 +129,7 @@ Beklenen dizeleri görürseniz, **retrieve aspose barcode info** işlemi başar�
 
 | Belirti | Muhtemel neden | Çözüm |
 |---------|----------------|-------|
-| `ModuleNotFoundError: No module named 'aspose'` | Paket yüklü değil veya farklı bir ortamda yüklü | `pip install aspose-barcode` komutunu aktif sanal ortamda yeniden çalıştırın |
+| `ModuleNotFoundError: No module named 'aspose'` | Paket yüklü değil veya farklı bir ortamda yüklü | `pip install aspose-barcode-for-python-via-net` komutunu aktif sanal ortamda yeniden çalıştırın |
 | Empty strings for version fields | Meta verileri içermeyen sade bir “lite” sürüm kullanılıyor | PyPI'dan tam paketi kurun; lite sürüm `BuildVersionInfo`'yi ortaya çıkarmaz |
 | Unexpected version numbers | `PYTHONPATH` üzerinde birden çok Aspose.Barcode sürümü var | `site‑packages` içindeki eski kopyaları kaldırın veya sanal ortamı temizleyin |
 

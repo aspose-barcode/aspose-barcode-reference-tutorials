@@ -77,7 +77,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Bạn có thể cài đặt thư viện Aspose.BarCode qua pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Bước 1: Xây dựng chuỗi mã mở rộng

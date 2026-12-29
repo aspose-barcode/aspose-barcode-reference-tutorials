@@ -101,7 +101,7 @@ Ha valamelyik pont ismeretlennek tűnik, állj meg itt, és állítsd be őket �
 Az első akadály a könyvtár beszerzése. Az Aspose a csomagjait a PyPI‑n teszi közzé, így egyetlen `pip` parancs elég:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol, a globális site‑packages tisztán marad. Ha jogosultsági hibát kapsz, előzd meg a parancsot `--user` kapcsolóval vagy futtasd `sudo`‑val (bár a modern környezetekben ez ritkán szükséges).

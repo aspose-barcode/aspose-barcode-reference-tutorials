@@ -45,7 +45,7 @@ Anda juga akan belajar cara **menyesuaikan ukuran barcode**, mengapa dimensi X p
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terinstal  
-- Aspose.Barcode untuk Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode untuk Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Izin menulis ke direktori tempat PNG akan disimpan  
 
 Prasyarat ini memastikan kode berjalan tanpa masalah izin atau kompatibilitas.

@@ -74,7 +74,7 @@ Kiểm soát bố cục là điều cần thiết khi bạn nhúng mã vạch l�
 * Python 3.8 hoặc mới hơn
 * `aspose.barcode` (hoặc bất kỳ gói tạo mã vạch tương thích nào) đã được cài đặt  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Quyền ghi vào thư mục nơi các tệp PNG sẽ được lưu
 

@@ -57,7 +57,7 @@ A vonalkódok generálása gyakori követelmény a logisztika, készletkezelés 
 A szükséges csomagot a következővel telepítheted:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

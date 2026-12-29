@@ -45,7 +45,7 @@ QR 코드를 만드는 것은 티켓팅 시스템, 모바일 결제, 제품 추�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* `aspose-barcode` 패키지. `pip install aspose-barcode` 로 설치합니다.
+* `aspose-barcode` 패키지. `pip install aspose-barcode-for-python-via-net` 로 설치합니다.
 * 바코드 이미지가 저장될 디렉터리에 대한 쓰기 권한.
 
 추가 외부 서비스는 필요하지 않으며, 전체 과정은 로컬에서 실행됩니다.

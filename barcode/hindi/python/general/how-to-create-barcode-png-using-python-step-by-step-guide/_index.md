@@ -80,7 +80,7 @@ url: /hi/python/general/how-to-create-barcode-png-using-python-step-by-step-guid
 Python में **टेक्स्ट को बारकोड में बदलने** का सबसे सरल तरीका है **Aspose.BarCode for Python via .NET** पैकेज का उपयोग करना, जो बॉक्स से ही Code 128 को सपोर्ट करता है।
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **प्रो टिप:** यदि आप वर्चुअल एनवायरनमेंट में काम कर रहे हैं, तो कमांड चलाने से पहले इसे एक्टिवेट करें ताकि डिपेंडेंसीज़ अलग रहें।

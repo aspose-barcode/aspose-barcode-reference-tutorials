@@ -68,7 +68,7 @@ Creare codici a barre in modo programmatico elimina i passaggi manuali dell'uso 
 * Accesso a Internet per installare il pacchetto `aspose-barcode` (o qualsiasi altro generatore di codici a barre che segua lo stesso schema).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Consiglio:** Se preferisci un'implementazione pure‑Python, il pacchetto `python-barcode` funziona comunque, ma attualmente non supporta la simbologia Databar Expanded Stacked usata in questo tutorial.

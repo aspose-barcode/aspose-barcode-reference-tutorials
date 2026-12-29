@@ -76,7 +76,7 @@ Przejdziemy przez każdy krok, wyjaśnimy, dlaczego kod działa, i omówimy typo
 * Biblioteka `barcode` (lub kompatybilny fork) dostępna w Twoim środowisku. Zainstaluj ją za pomocą:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Podstawowa znajomość funkcji `print` w Pythonie oraz f‑stringów.

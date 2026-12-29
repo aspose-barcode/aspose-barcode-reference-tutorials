@@ -71,7 +71,7 @@ Herhangi bir özel ortam değişkenine ihtiyacınız yoktur; kütüphane Windows
 Python için resmi Aspose.Barcode dağıtımı PyPI'de yayınlanmaktadır. `pip` ile kurun:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Bu komutu çalıştırmak, `aspose.barcode` ad alanını Python ortamınıza ekler. Paketi zaten yüklü ise, `pip` en son sürümün kurulu olduğunu onaylayacaktır.
@@ -202,7 +202,7 @@ Script'i çalıştırmak, üç bilgiyi temiz ve yapılandırılmış bir formatt
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Bu, kütüphanenin eski sürümleriyle çalışır mı?

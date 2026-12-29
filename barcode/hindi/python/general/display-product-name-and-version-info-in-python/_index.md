@@ -49,7 +49,7 @@ url: /hi/python/general/display-product-name-and-version-info-in-python/
 
 **पूर्वापेक्षाएँ**  
 * Python 3.8 या नया।  
-* `barcode` पैकेज तक पहुँच (इंस्टॉल करने के लिए `pip install python-barcode` या वह लाइब्रेरी जो `BuildVersionInfo` प्रदान करती है)।  
+* `barcode` पैकेज तक पहुँच (इंस्टॉल करने के लिए `pip install aspose-barcode-for-python-via-net` या वह लाइब्रेरी जो `BuildVersionInfo` प्रदान करती है)।  
 
 ---
 

@@ -81,7 +81,7 @@ url: /el/python-java/general/how-to-generate-barcode-in-python-complete-step-by-
 Η βιβλιοθήκη Aspose.BarCode για Python (μέσω .NET) παρέχει ένα απλό API για πολλές συμβολογίες, συμπεριλαμβανομένου του Planet barcode που χρησιμοποιείται σε αυτόν τον οδηγό. Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε εγκαταστήσει το πακέτο:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον για να αποφύγετε συγκρούσεις εκδόσεων με άλλα έργα.

@@ -57,7 +57,7 @@ Barcodes genereren is een veelvoorkomende eis voor logistiek, voorraadbeheer en 
 Je kunt het vereiste pakket installeren met:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

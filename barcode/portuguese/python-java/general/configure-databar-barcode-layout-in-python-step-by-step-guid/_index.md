@@ -75,7 +75,7 @@ Controlar o layout é essencial ao incorporar códigos de barras em embalagens e
 * Python 3.8 ou superior
 * `aspose.barcode` (ou qualquer pacote compatível de geração de códigos de barras) instalado  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Permissão de escrita em uma pasta onde os arquivos PNG serão armazenados
 

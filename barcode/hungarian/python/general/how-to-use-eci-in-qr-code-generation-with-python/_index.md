@@ -51,7 +51,7 @@ A többnyelvű adatot tartalmazó QR-kódok gyakran igényelnek egy Extended Cha
 Telepítsd a könyvtárat pip-pel:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet a verzióütközések elkerülése érdekében.

@@ -49,7 +49,7 @@ Många utvecklare integrerar streckkodsskanning eller -generering och måste exp
 
 **Förutsättningar**  
 * Python 3.8 eller nyare.  
-* Tillgång till `barcode`‑paketet (installera med `pip install python-barcode` eller det bibliotek som tillhandahåller `BuildVersionInfo`).  
+* Tillgång till `barcode`‑paketet (installera med `pip install aspose-barcode-for-python-via-net` eller det bibliotek som tillhandahåller `BuildVersionInfo`).  
 
 ---
 

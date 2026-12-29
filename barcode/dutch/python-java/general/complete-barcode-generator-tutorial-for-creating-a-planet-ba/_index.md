@@ -66,7 +66,7 @@ Deze tutorial behandelt alles wat nodig is om een Planet‑barcode te genereren 
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer
-* `aspose-barcode`‑package (installeren met `pip install aspose-barcode`)
+* `aspose-barcode`‑package (installeren met `pip install aspose-barcode-for-python-via-java`)
 * Schrijfrechten voor de map waarin het PNG‑bestand wordt opgeslagen
 
 Er zijn geen extra externe tools nodig.

@@ -55,7 +55,7 @@ Az egyetlen előfeltétel egy érvényes Aspose.BarCode for Python.NET licencfá
 | Követelmény | Részletek |
 |-------------|-----------|
 | Python | 3.8 vagy újabb |
-| Aspose.BarCode for Python.NET | Telepítsd a `pip install aspose-barcode` paranccsal |
+| Aspose.BarCode for Python.NET | Telepítsd a `pip install aspose-barcode-for-python-via-net` paranccsal |
 | Licencfájl | `Aspose.BarCode.Python.NET.lic` egy ismert könyvtárban elhelyezve |
 
 Győződj meg róla, hogy a licencfájl elérhető a szkriptet futtató felhasználói fiók számára. Ha a licencet védett mappában tárolod, állítsd be a fájlrendszer jogosultságait ennek megfelelően.
@@ -65,7 +65,7 @@ Győződj meg róla, hogy a licencfájl elérhető a szkriptet futtató felhaszn
 Nyiss egy terminált, és futtasd:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 A parancs letölti a lefordított .NET assembly-ket és a Python interop réteget. Telepítés után importálhatod a könyvtárat a kódodban.

@@ -69,7 +69,7 @@ Configurar la licencia correctamente es esencial porque una instancia de Aspose.
 ## Requisitos previos
 
 * Python 3.8 o superior instalado.
-* El paquete **Aspose.BarCode for Python.NET** de NuGet instalado (`pip install aspose-barcode`).
+* El paquete **Aspose.BarCode for Python.NET** de NuGet instalado (`pip install aspose-barcode-for-python-via-net`).
 * Un archivo de licencia Aspose válido (`Aspose.BarCode.Python.NET.lic`). Colócalo en un directorio conocido, por ejemplo, `YOUR_DIRECTORY/`.
 * Familiaridad básica con el módulo `io` de Python si planeas cargar la licencia desde un flujo.
 

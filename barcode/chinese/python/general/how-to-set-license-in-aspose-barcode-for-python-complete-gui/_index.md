@@ -87,7 +87,7 @@ By the end you’ll have a self‑contained script that you can drop into any pr
 | 先决条件 | 重要原因 |
 |----------|----------|
 | **Python 3.8+** 和 **.NET runtime** 已安装 | Aspose.BarCode for Python .NET 连接了两个世界；缺少运行时会导致难以理解的错误。 |
-| **Aspose.BarCode for Python.NET** (`pip install aspose-barcode`) | 该 NuGet 风格的包包含我们将使用的 `License` 类。 |
+| **Aspose.BarCode for Python.NET** (`pip install aspose-barcode-for-python-via-net`) | 该 NuGet 风格的包包含我们将使用的 `License` 类。 |
 | **有效的 `.lic` 文件**（来自 Aspose，例如 `Aspose.BarCode.Python.NET.lic`） | 如果没有它，库将以评估模式运行，功能受限。 |
 | **写入权限**（对许可证所在文件夹） | 库在运行时读取该文件；如果无法读取，你会看到 `RuntimeError`。 |
 
@@ -98,7 +98,7 @@ By the end you’ll have a self‑contained script that you can drop into any pr
 如果尚未安装，请打开终端并执行以下命令安装包：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 这行命令会将 .NET 程序集和 Python 包装器拉入你的环境。无需手动复制 DLL——**设置 Aspose 许可证** 之后只需一次简单的 Python 调用即可。
@@ -169,7 +169,7 @@ else:
 | `RuntimeError: License file not found` | 错误的 **设置许可证路径**（拼写错误、文件缺失） | 使用 `os.path.abspath` 打印解析后的路径并确认文件存在。 |
 | `RuntimeError: Invalid license file` | 许可证文件损坏或来自其他产品 | 从你的 Aspose 账户重新下载正确的 `Aspose.BarCode.Python.NET.lic`。 |
 | Permission denied | 从只读目录运行脚本 | 将 `.lic` 文件移动到具有读取权限的文件夹，或调整操作系统 ACL。 |
-| `ImportError: No module named 'aspose'` | Aspose.BarCode 未安装或 .NET 运行时不匹配 | 使用 `pip install --force-reinstall aspose-barcode` 重新安装，并确保已安装 .NET Core 3.1+。 |
+| `ImportError: No module named 'aspose'` | Aspose.BarCode 未安装或 .NET 运行时不匹配 | 使用 `pip install --force-reinstall aspose-barcode-for-python-via-net` 重新安装，并确保已安装 .NET Core 3.1+。 |
 
 小技巧：将 `set_license` 调用封装在返回布尔值的函数中。这样可以集中处理错误，并保持主条码逻辑的整洁。
 

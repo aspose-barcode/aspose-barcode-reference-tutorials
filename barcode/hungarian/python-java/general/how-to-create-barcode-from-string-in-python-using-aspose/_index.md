@@ -45,7 +45,7 @@ Kapni fogsz egy teljes **barcode generator example**‑t, amelyet egyszerűen be
 
 - Python 3.8+ telepítve a gépeden  
 - Aktív Aspose.Barcode for Python licenc (az ingyenes próba a kiértékeléshez megfelelő)  
-- `pip install aspose-barcode` parancs futtatva a virtuális környezetedben  
+- `pip install aspose-barcode-for-python-via-java` parancs futtatva a virtuális környezetedben  
 
 Ezek az elemek biztosítják, hogy a kód importálási hibák nélkül fusson.
 

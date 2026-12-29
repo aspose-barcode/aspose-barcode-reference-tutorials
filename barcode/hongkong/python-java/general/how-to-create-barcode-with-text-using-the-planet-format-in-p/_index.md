@@ -55,7 +55,7 @@ url: /zh-hant/python-java/general/how-to-create-barcode-with-text-using-the-plan
 您可以使用以下指令安裝所需套件：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

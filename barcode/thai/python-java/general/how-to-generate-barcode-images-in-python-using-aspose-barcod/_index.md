@@ -71,7 +71,7 @@ url: /th/python-java/general/how-to-generate-barcode-images-in-python-using-aspo
 Aspose แจกจ่าย API ของ Python ผ่าน PyPI ให้ติดตั้งด้วยตัวจัดการแพ็กเกจมาตรฐาน:
 
 ```bash
-pip install asposebarcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากโปรเจคอื่น
@@ -140,7 +140,7 @@ barcode.save("output/PlanetEmptyBars.png", BarCodeImageFormat.Png)
 # -*- coding: utf-8 -*-
 """
 Generate a Planet barcode with empty bars and save it as PNG.
-Requires: asposebarcode (pip install asposebarcode)
+Requires: asposebarcode (pip install aspose-barcode-for-python-via-java)
 """
 
 from asposebarcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat

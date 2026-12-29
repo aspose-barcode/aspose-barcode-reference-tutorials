@@ -67,7 +67,7 @@ Att generera en Planet‑streckkod är vanligt inom postautomatisering, lagerhan
 Du kan installera det erforderliga biblioteket med pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Proffstips:** Använd en virtuell miljö för att hålla beroenden isolerade från andra projekt.

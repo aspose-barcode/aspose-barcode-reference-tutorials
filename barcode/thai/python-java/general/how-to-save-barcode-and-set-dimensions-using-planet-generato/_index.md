@@ -70,7 +70,7 @@ url: /th/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet
 หากต้องการติดตั้ง SDK ให้รัน:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** ใช้ virtual environment (`python -m venv .venv`) เพื่อแยกการพึ่งพาออกจากกัน

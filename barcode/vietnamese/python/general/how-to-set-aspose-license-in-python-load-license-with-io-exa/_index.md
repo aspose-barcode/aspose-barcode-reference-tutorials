@@ -62,7 +62,7 @@ Việc thiết lập giấy phép đúng sẽ loại bỏ watermark đánh giá 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8+ được cài đặt (ví dụ sử dụng khả năng tương tác Python .NET)
-* Gói `aspose.barcode` đã được cài (`pip install aspose-barcode`)
+* Gói `aspose.barcode` đã được cài (`pip install aspose-barcode-for-python-via-net`)
 * Tệp giấy phép Aspose.BarCode hợp lệ (`Aspose.BarCode.Python.NET.lic`)
 * Kiến thức cơ bản về xử lý tệp trong Python
 

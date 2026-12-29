@@ -56,7 +56,7 @@ By the end of the article you will have a ready‑to‑use PNG file named `Posta
 If you already have a virtual environment, activate it before installing the package.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Pin the version (`python-barcode-sdk==1.4.2`) to avoid breaking changes in future releases.

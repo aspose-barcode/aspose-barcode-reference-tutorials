@@ -45,7 +45,7 @@ Aspose.BarCode のメタデータを読み取るために **BuildVersionInfo を
 まだライブラリをインストールしていない場合は、以下を実行してください：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 以下の手順は、パッケージが環境にインストールされていることを前提としています。
@@ -169,7 +169,7 @@ if __name__ == "__main__":
 | **JSON ペイロードでバージョンが必要な場合はどうすればいいですか？** | 辞書をシリアライズします: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **プログラムでバージョンを比較できますか？** | `major_version` と `minor_version` を整数に変換し、必要に応じて `<` または `>` で比較します。 |
 | **Linux/macOS でも動作しますか？** | はい。Aspose.BarCode が使用する .NET Core ランタイムはクロスプラットフォームなので、同じ Python コードがどこでも動作します。 |
-| **Aspose がインストールされていない場合の対処方法は？** | インポートを try/except ブロックでラップし、わかりやすいエラーメッセージを提供します: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **Aspose がインストールされていない場合の対処方法は？** | インポートを try/except ブロックでラップし、わかりやすいエラーメッセージを提供します: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## 本番環境での使用時のヒント
 

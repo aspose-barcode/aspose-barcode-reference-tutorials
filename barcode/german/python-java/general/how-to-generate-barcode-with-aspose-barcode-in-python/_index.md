@@ -65,7 +65,7 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8+ installiert (der Code funktioniert unter Windows, macOS und Linux)
 * Eine aktive Aspose.BarCode‑Lizenz für Python via .NET (Sie können mit einer kostenlosen Testversion starten)
-* `pip install aspose-barcode` in Ihrer virtuellen Umgebung ausgeführt
+* `pip install aspose-barcode-for-python-via-java` in Ihrer virtuellen Umgebung ausgeführt
 * Einen Ordner, in den Sie schreiben können – wir nennen ihn `YOUR_DIRECTORY` in den Beispielen
 
 Weitere Drittanbieter‑Pakete sind nicht erforderlich.
@@ -75,7 +75,7 @@ Weitere Drittanbieter‑Pakete sind nicht erforderlich.
 Zuerst das Wichtigste: Wir benötigen die Bibliothek selbst. Führen Sie das einmal in Ihrem Terminal aus:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Jetzt können wir die Klassen importieren, die wir benötigen. Hier beginnt **wie man Barcodes generiert** richtig, denn ohne die richtigen Importe können Sie den Generator nicht einmal aufrufen.
@@ -216,7 +216,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------------------|--------|
 | Barcode wirkt unscharf im gespeicherten PNG | `x_dimension` zu niedrig für die Ziel‑DPI | `x_dimension` erhöhen oder das Bild nach dem Speichern hochskalieren |
 | Scanner liest den leeren Barcode nicht | `filled_bars = False` wird von manchen alten Scannern nicht unterstützt | Die Standard‑Gefüllte‑Version für maximale Kompatibilität verwenden |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode nicht installiert oder falsche .NET‑Runtime | Neu‑installieren mit `pip install aspose-barcode` und sicherstellen, dass die .NET Core‑Runtime vorhanden ist |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode nicht installiert oder falsche .NET‑Runtime | Neu‑installieren mit `pip install aspose-barcode-for-python-via-java` und sicherstellen, dass die .NET Core‑Runtime vorhanden ist |
 
 ## Zusammenfassung: Was wir behandelt haben
 

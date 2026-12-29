@@ -68,7 +68,7 @@ url: /th/python-java/general/create-barcode-from-string-in-python-with-aspose-ba
 Aspose มีไลบรารี pure‑Python ที่จัดการกับ symbology ของบาร์โค้ดทั่วไปทั้งหมด รวมถึง Code 128 ติดตั้งโดยใช้ pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *เคล็ดลับ:* กำหนดเวอร์ชัน (เช่น `aspose-barcode==23.9`) เพื่อหลีกเลี่ยงการเปลี่ยนแปลงที่ทำให้ระบบพังโดยไม่คาดคิดในสภาพการผลิต.

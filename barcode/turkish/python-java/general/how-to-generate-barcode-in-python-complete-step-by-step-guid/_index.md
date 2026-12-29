@@ -80,7 +80,7 @@ Barkod oluşturmak, iş mantığınızın geri kalanından ayrı bir konu gibi g
 Python (via .NET) için Aspose.BarCode kütüphanesi, bu rehberde kullanılan Planet barkodu da dahil olmak üzere birçok semboloji için basit bir API sunar. Başlamadan önce paketin kurulu olduğundan emin olun:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **İpucu:** Diğer projelerle sürüm çakışmalarını önlemek için bir sanal ortam (virtual environment) kullanın.

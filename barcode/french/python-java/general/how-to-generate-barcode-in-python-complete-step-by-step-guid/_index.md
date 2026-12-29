@@ -81,7 +81,7 @@ Générer un code-barres peut sembler être une préoccupation distincte du rest
 La bibliothèque Aspose.BarCode pour Python (via .NET) fournit une API simple pour de nombreuses symbologies, y compris le code-barres Planet utilisé dans ce guide. Avant de commencer, assurez-vous que le paquet est installé :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Astuce :** Utilisez un environnement virtuel pour éviter les conflits de version avec d’autres projets.

@@ -57,7 +57,7 @@ url: /zh-hant/python/general/how-to-print-version-of-aspose-barcode-python/
 在開始之前，請確保你已具備：
 
 - 已安裝 Python 3.8 或更新版本。
-- 已安裝 `aspose-barcode` 套件（透過 `pip install aspose-barcode` 安裝）。
+- 已安裝 `aspose-barcode` 套件（透過 `pip install aspose-barcode-for-python-via-net` 安裝）。
 - 一個可以執行短腳本的終端機或 IDE。
 
 就這樣——不需要特殊的環境變數或設定檔。
@@ -84,7 +84,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 步驟 2：取得函式庫的建置版本資訊
@@ -189,7 +189,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

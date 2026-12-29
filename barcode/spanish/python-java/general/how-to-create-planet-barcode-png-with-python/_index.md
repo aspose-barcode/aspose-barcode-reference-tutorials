@@ -69,7 +69,7 @@ Generar un código de barras Planet es común en la automatización postal, el s
 Puedes instalar la biblioteca requerida con pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Consejo profesional:** Usa un entorno virtual para mantener las dependencias aisladas de otros proyectos.

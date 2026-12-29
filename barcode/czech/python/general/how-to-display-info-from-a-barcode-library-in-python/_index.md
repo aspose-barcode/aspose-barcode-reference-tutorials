@@ -77,7 +77,7 @@ Než začnete, ujistěte se, že máte:
 * Knihovnu `barcode` (nebo kompatibilní fork) dostupnou ve vašem prostředí. Nainstalujte ji pomocí:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Základní znalost funkce `print` v Pythonu a f‑stringů.

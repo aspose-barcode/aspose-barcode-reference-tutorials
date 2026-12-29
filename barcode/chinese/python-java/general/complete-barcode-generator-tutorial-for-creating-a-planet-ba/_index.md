@@ -63,7 +63,7 @@ url: /zh/python-java/general/complete-barcode-generator-tutorial-for-creating-a-
 在开始之前，请确保您具备以下条件：
 
 * Python 3.8 或更高版本
-* `aspose-barcode` 包（使用 `pip install aspose-barcode` 安装）
+* `aspose-barcode` 包（使用 `pip install aspose-barcode-for-python-via-java` 安装）
 * 对将保存 PNG 文件的目录拥有写入权限
 
 无需其他外部工具。

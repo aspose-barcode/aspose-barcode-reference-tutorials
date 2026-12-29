@@ -73,7 +73,7 @@ url: /zh/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * 环境中可用 `barcode` 库（或兼容的分支）。使用以下命令安装：
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * 对 Python 的 `print` 函数和 f‑strings 有基本了解。

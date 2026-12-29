@@ -56,7 +56,7 @@ Pokud některá z těchto položek chybí, nainstalujte Python z oficiálního w
 Prvním úkolem je přidat knihovnu Aspose.Barcode do vašeho prostředí. Použijte `pip` k získání nejnovější stabilní verze:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Spuštěním tohoto příkazu se zaregistruje jmenný prostor `aspose.barcode`, který obsahuje třídu `BuildVersionInfo` používanou později v tutoriálu. Pokud narazíte na chyby oprávnění, přidejte příznak `--user` nebo spusťte příkaz ve virtuálním prostředí.
@@ -129,7 +129,7 @@ Pokud vidíte očekávané řetězce, operace **retrieve aspose barcode info** b
 
 | Příznak | Pravděpodobná příčina | Oprava |
 |---------|-----------------------|--------|
-| `ModuleNotFoundError: No module named 'aspose'` | Balíček není nainstalován nebo je nainstalován v jiném prostředí | Znovu spusťte `pip install aspose-barcode` v aktivním virtuálním prostředí |
+| `ModuleNotFoundError: No module named 'aspose'` | Balíček není nainstalován nebo je nainstalován v jiném prostředí | Znovu spusťte `pip install aspose-barcode-for-python-via-net` v aktivním virtuálním prostředí |
 | Empty strings for version fields | Použití zmenšené verze „lite“, která neobsahuje metadata | Nainstalujte plný balíček z PyPI; lite verze neexponuje `BuildVersionInfo` |
 | Unexpected version numbers | Více verzí Aspose.Barcode v `PYTHONPATH` | Odstraňte starší kopie z `site‑packages` nebo vyčistěte virtuální prostředí |
 

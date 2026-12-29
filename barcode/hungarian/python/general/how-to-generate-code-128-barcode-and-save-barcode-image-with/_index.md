@@ -47,7 +47,7 @@ Megkapod a teljes, futtatható szkriptet, minden sor magyarázatát, valamint ti
 Mielőtt elkezdenéd, győződj meg róla, hogy:
 
 * Python 3.8+ telepítve van.
-* Az `aspose.barcode` csomag (telepítés: `pip install aspose-barcode`).
+* Az `aspose.barcode` csomag (telepítés: `pip install aspose-barcode-for-python-via-net`).
 * Írási jogosultságod van abba a könyvtárba, ahová a PNG-t menteni szeretnéd.
 
 A kód bármely, az Aspose.BarCode által támogatott szimbólumrendszerrel működik, de a példa a **Code 128**-ra fókuszál, mivel hatékonyan kódol alfanumerikus adatokat és támogatja a kiterjesztett karakterkészleteket.

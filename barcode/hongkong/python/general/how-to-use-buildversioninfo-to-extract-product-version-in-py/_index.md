@@ -46,7 +46,7 @@ url: /zh-hant/python/general/how-to-use-buildversioninfo-to-extract-product-vers
 如果尚未安裝此函式庫，請執行以下指令：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 以下步驟假設套件已在您的環境中可用。
@@ -170,7 +170,7 @@ if __name__ == "__main__":
 | **如果我需要在 JSON payload 中取得版本？** | 將字典序列化：<br>`import json; print(json.dumps({...}, indent=2))` |
 | **我可以在程式中比較版本嗎？** | 將 `major_version` 與 `minor_version` 轉為整數，並根據需要使用 `<` 或 `>` 進行比較。 |
 | **這在 Linux/macOS 上可用嗎？** | 可以。Aspose.BarCode 使用的 .NET core 執行環境是跨平台的，因此相同的 Python 程式碼可在任何地方執行。 |
-| **如何處理缺少 Aspose 安裝的情況？** | 將匯入包裹在 try/except 區塊，並提供友善的錯誤訊息：<br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **如何處理缺少 Aspose 安裝的情況？** | 將匯入包裹在 try/except 區塊，並提供友善的錯誤訊息：<br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## 生產環境使用技巧
 

@@ -89,7 +89,7 @@ Aspose.Barcode एक शुद्ध‑Python वितरण होने क�
 पहला कदम है अपने वातावरण में Aspose.Barcode पैकेज जोड़ना। नवीनतम स्थिर रिलीज़ स्थापित करने के लिए `pip` का उपयोग करें:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** यदि आप वर्चुअल एनवायरनमेंट में काम करते हैं (सिफारिशित), तो कमांड चलाने से पहले उसे सक्रिय करें ताकि ग्लोबल site‑packages दूषित न हों।
@@ -153,7 +153,7 @@ print("Release date:", build_info.RELEASE_DATE)
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

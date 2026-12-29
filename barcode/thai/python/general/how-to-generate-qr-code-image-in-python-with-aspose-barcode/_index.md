@@ -98,7 +98,7 @@ url: /th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barc
 อุปสรรคแรกคือการรับไลบรารี Aspose แจกจ่ายแพคเกจบน PyPI, ดังนั้นคำสั่ง `pip` เพียงคำสั่งเดียวก็ทำได้:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **เคล็ดลับ:** หากคุณทำงานใน virtual environment, จะทำให้ site‑packages ของระบบหลักสะอาด หากเจอข้อผิดพลาดเรื่องสิทธิ์, ให้เพิ่ม `--user` หรือรันคำสั่งด้วย `sudo` (แม้ว่าจะไม่ค่อยจำเป็นในสภาพแวดล้อมสมัยใหม่)

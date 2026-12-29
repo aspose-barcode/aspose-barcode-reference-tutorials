@@ -71,7 +71,7 @@ Bu öğretici, gerekli kütüphanenin kurulmasından desteklenmeyen ECI değerle
 * `extcodetext` paketi (veya `ExtCodetextBuilder` sağlayan benzer bir kütüphane). Şu komutla kurun:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Unicode ve ECI değerlerine temel aşinalık – ECI 3 UTF‑8, ECI 4 ISO‑8859‑1 vb. eşleşir.

@@ -86,7 +86,7 @@ url: /ar/python/general/generate-code128-barcode-with-aspose-barcode-python-full
 افتح الطرفية وشغّل الأمر التالي:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع أيضًا تعارض الإصدارات مع مشاريع أخرى.

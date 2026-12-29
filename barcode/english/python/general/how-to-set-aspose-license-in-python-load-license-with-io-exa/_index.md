@@ -60,7 +60,7 @@ Getting the license right eliminates the evaluation watermark and unlocks the fu
 Before you start, make sure you have:
 
 * Python 3.8+ installed (the example uses Python .NET interoperability)
-* The `aspose.barcode` package installed (`pip install aspose-barcode`)
+* The `aspose.barcode` package installed (`pip install aspose-barcode-for-python-via-net`)
 * A valid Aspose.BarCode license file (`Aspose.BarCode.Python.NET.lic`)
 * Basic familiarity with Python file handling
 

@@ -61,7 +61,7 @@ url: /th/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/
 
 ## ข้อกำหนดเบื้องต้น
 
-* **Aspose.BarCode for Python.NET** ที่ติดตั้งแล้ว (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** ที่ติดตั้งแล้ว (`pip install aspose-barcode-for-python-via-net`).
 * ไฟล์ **Aspose.BarCode.Python.NET.lic** ที่ถูกต้องและวางไว้ในตำแหน่งที่แอปของคุณสามารถอ่านได้.
 * Python 3.8+ และโมดูล `io` (ส่วนของไลบรารีมาตรฐาน) พร้อมใช้งาน.
 * IDE หรือโปรแกรมแก้ไขที่คุณชอบ—Visual Studio Code ทำงานได้ดี, แต่ก็ใช้ได้กับโปรแกรมใดก็ได้.

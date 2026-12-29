@@ -29,7 +29,7 @@ schemas:
   name: How to generate barcode with a Planet barcode in Python
   steps:
   - name: Install the Aspose.BarCode package
-    text: '```bash pip install aspose-barcode ```'
+    text: '```bash pip install aspose-barcode-for-python-via-java ```'
   - name: Expected output
     text: Running the script creates a file similar to the one shown below (the image
       is a placeholder for illustration purposes).
@@ -82,7 +82,7 @@ Pythonで**バーコードの生成方法**を知りたい場合、このガイ�
 ### Aspose.BarCode パッケージのインストール
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 `ImportError` で .NET ランタイムが見つからない旨のエラーが出た場合は、Microsoft のサイトから最新の .NET 6 SDK をインストールし、`dotnet` が PATH に含まれていることを確認してください。

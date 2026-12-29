@@ -100,7 +100,7 @@ Si alguno de estos puntos te resulta desconocido, detente aquí y configúralo; 
 El primer obstáculo es obtener la biblioteca. Aspose distribuye sus paquetes en PyPI, así que un solo comando `pip` hace el trabajo:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Consejo profesional:** Si estás dentro de un entorno virtual, mantendrás limpios los paquetes globales. Si encuentras errores de permiso, antepone `--user` o ejecuta el comando con `sudo` (aunque esto rara vez es necesario en configuraciones modernas).

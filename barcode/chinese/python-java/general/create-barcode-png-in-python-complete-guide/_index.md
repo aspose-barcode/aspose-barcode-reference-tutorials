@@ -62,7 +62,7 @@ url: /zh/python-java/general/create-barcode-png-in-python-complete-guide/
 
 ```python
 # Install the library (run once):
-# pip install aspose-barcode
+# pip install aspose-barcode-for-python-via-java
 
 from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
 

@@ -45,7 +45,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
 * Giấy phép Aspose.BarCode for Python đang hoạt động (hoặc khóa dùng thử miễn phí).  
-  Cài đặt gói bằng lệnh `pip install aspose-barcode`.
+  Cài đặt gói bằng lệnh `pip install aspose-barcode-for-python-via-java`.
 * Quyền ghi vào thư mục sẽ lưu file PNG.
 
 Không cần thư viện hệ thống bổ sung; thư viện tự xử lý mọi việc liên quan đến hình ảnh.

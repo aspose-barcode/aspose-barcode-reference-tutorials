@@ -57,7 +57,7 @@ Att generera streckkoder är ett vanligt krav för logistik, lager och biljettsy
 Du kan installera det nödvändiga paketet med:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

@@ -75,7 +75,7 @@ url: /ko/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * 환경에 `barcode` 라이브러리(또는 호환 포크)가 있어야 합니다. 다음 명령으로 설치하세요:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Python `print` 함수와 f‑strings에 대한 기본적인 이해

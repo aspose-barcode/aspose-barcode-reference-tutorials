@@ -47,7 +47,7 @@ Das Erzeugen von QR-Codes mit gemischten Sprachdaten ist eine häufige Anforderu
 
 - Python 3.8 oder neuer installiert.
 - Eine aktive **Aspose.BarCode for Python via .NET** Lizenz (die kostenlose Evaluation funktioniert zum Lernen).
-- `pip install aspose.barcode` in Ihrer virtuellen Umgebung ausgeführt.
+- `pip install aspose-barcode-for-python-via-net` in Ihrer virtuellen Umgebung ausgeführt.
 - Grundlegende Kenntnisse der QR-Code-Standards (optional, aber hilfreich).
 
 > **Profi‑Tipp:** Halten Sie Ihre Aspose-Version auf dem neuesten Stand; die aktuelle Version (Stand Dezember 2026) enthält Fehlerbehebungen für die ECI-Verarbeitung.
@@ -140,7 +140,7 @@ Sowohl das englische Wort **HELLO** als auch die russische Begrüßung **При�
 | Verzerrter russischer Text | Fehlender oder falscher ECI‑Wert | Verwenden Sie `add_eci_codetext(26, ...)` für UTF‑8 |
 | Scanner kann den Code nicht lesen | Niedriges Fehlerkorrektur‑Level | Setzen Sie `error_correction` auf `Q` oder `H` |
 | Datei nicht gespeichert | Verzeichnis existiert nicht | Erstellen Sie den Zielordner (`os.makedirs("output", exist_ok=True)`) vor dem Speichern |
-| Aspose‑Import‑Fehler | Falsche Paketversion | Aktualisieren Sie mit `pip install --upgrade aspose.barcode` |
+| Aspose‑Import‑Fehler | Falsche Paketversion | Aktualisieren Sie mit `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Beispiel erweitern
 

@@ -68,7 +68,7 @@ Programowe tworzenie kodów kreskowych usuwa ręczne kroki związane z używanie
 * Dostęp do Internetu w celu zainstalowania pakietu `aspose-barcode` (lub innego generatora kodów kreskowych, który stosuje ten sam schemat).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Wskazówka:** Jeśli wolisz czystą implementację w Pythonie, pakiet `python-barcode` również działa, ale obecnie nie obsługuje symbologii Databar Expanded Stacked używanej w tym samouczku.

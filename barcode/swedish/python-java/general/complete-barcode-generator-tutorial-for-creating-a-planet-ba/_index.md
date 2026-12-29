@@ -65,7 +65,7 @@ Denna tutorial täcker allt som krävs för att generera en Planet‑streckkod m
 Innan du börjar, se till att du har följande:
 
 * Python 3.8 eller nyare
-* `aspose-barcode`‑paketet (installera med `pip install aspose-barcode`)
+* `aspose-barcode`‑paketet (installera med `pip install aspose-barcode-for-python-via-java`)
 * Skrivbehörighet till den katalog där PNG‑filen ska sparas
 
 Inga ytterligare externa verktyg krävs.

@@ -73,7 +73,7 @@ Du får se ett komplett, körbart skript som du kan kopiera in i ditt projekt. H
 Aspose distribuerar sitt Python‑API via PyPI. Installera det med den vanliga paketshanteraren:
 
 ```bash
-pip install asposebarcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Proffstips:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroenden isolerade från andra projekt.
@@ -142,7 +142,7 @@ När du sätter ihop alla delar får du ett fristående program som du kan köra
 # -*- coding: utf-8 -*-
 """
 Generate a Planet barcode with empty bars and save it as PNG.
-Requires: asposebarcode (pip install asposebarcode)
+Requires: asposebarcode (pip install aspose-barcode-for-python-via-java)
 """
 
 from asposebarcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat

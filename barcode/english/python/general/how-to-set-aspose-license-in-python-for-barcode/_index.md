@@ -68,7 +68,7 @@ Setting the license correctly is essential because an unlicensed Aspose.BarCode 
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* The **Aspose.BarCode for Python.NET** NuGet package installed (`pip install aspose-barcode`).
+* The **Aspose.BarCode for Python.NET** NuGet package installed (`pip install aspose-barcode-for-python-via-net`).
 * A valid Aspose license file (`Aspose.BarCode.Python.NET.lic`). Place it in a known directory, e.g., `YOUR_DIRECTORY/`.
 * Basic familiarity with Python’s `io` module if you plan to load the license from a stream.
 

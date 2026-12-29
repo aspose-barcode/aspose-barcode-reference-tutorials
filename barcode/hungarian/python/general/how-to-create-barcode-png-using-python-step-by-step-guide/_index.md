@@ -81,7 +81,7 @@ Külső szolgáltatások nem szükségesek; minden helyben fut.
 A legegyszerűbb módja a **convert text to barcode** Pythonban a **Aspose.BarCode for Python via .NET** csomag használata, amely alapból támogatja a Code 128-at.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Ha virtuális környezetben dolgozol, aktiváld azt a parancs futtatása előtt, hogy a függőségek izoláltak maradjanak.

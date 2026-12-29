@@ -68,7 +68,7 @@ Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej n
 Aspose poskytuje čistě Python knihovnu, která zpracovává všechny běžné symbologie čárových kódů, včetně Code 128. Nainstalujte ji pomocí pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Tip:* Připněte (pin) verzi (např. `aspose-barcode==23.9`), abyste se vyhnuli neočekávaným breaking changes v produkci.

@@ -49,7 +49,7 @@ Wielu programistów integruje funkcje skanowania lub generowania kodów kreskowy
 
 **Wymagania wstępne**  
 * Python 3.8 lub nowszy.  
-* Dostęp do pakietu `barcode` (zainstaluj za pomocą `pip install python-barcode` lub biblioteki, która udostępnia `BuildVersionInfo`).  
+* Dostęp do pakietu `barcode` (zainstaluj za pomocą `pip install aspose-barcode-for-python-via-net` lub biblioteki, która udostępnia `BuildVersionInfo`).  
 
 ---
 

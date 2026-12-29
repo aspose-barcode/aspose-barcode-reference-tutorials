@@ -60,7 +60,7 @@ Concluderai con uno script pronto all'uso che stampa il nome del prodotto, i num
 Prima di immergerci, assicurati di avere:
 
 - Python 3.8 o versioni successive installate.
-- Il pacchetto `aspose-barcode` (installalo con `pip install aspose-barcode`).
+- Il pacchetto `aspose-barcode` (installalo con `pip install aspose-barcode-for-python-via-net`).
 - Un terminale o IDE dove puoi eseguire uno script breve.
 
 È tutto — nessuna variabile d'ambiente speciale o file di configurazione necessari.
@@ -87,7 +87,7 @@ Il pacchetto `aspose.barcode` contiene la classe `BuildVersionInfo` che interrog
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Passo 2: Recuperare le informazioni sulla versione di build della libreria
@@ -192,7 +192,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

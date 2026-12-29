@@ -71,7 +71,7 @@ Jeśli używasz wirtualnego środowiska (gorąco zalecane), aktywuj je teraz.
 Aspose udostępnia czystą bibliotekę Pythona, która obsługuje wszystkie popularne symbologie kodów kreskowych, w tym Code 128. Zainstaluj ją przy pomocy pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Wskazówka:* Zablokuj wersję (np. `aspose-barcode==23.9`), aby uniknąć nieoczekiwanych zmian w produkcji.

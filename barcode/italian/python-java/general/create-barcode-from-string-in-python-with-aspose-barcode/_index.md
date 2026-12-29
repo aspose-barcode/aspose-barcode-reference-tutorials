@@ -69,7 +69,7 @@ Se stai usando un ambiente virtuale (altamente consigliato), attivalo ora.
 Aspose fornisce una libreria pure‑Python che gestisce tutte le comuni simbologie di barcode, incluso Code 128. Installala con pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Consiglio pro:* Blocca la versione (ad es., `aspose-barcode==23.9`) per evitare cambiamenti inattesi in produzione.

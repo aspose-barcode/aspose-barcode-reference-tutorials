@@ -67,7 +67,7 @@ A példa bemutatja, hogyan jelenítheted meg a könyvtár verzióját, ami segí
 Mielőtt elkezdenéd, győződj meg róla, hogy a következők rendelkezésre állnak:
 
 - Python 3.8+ telepítve.
-- Az `aspose-barcode` csomag (telepítés: `pip install aspose-barcode`).
+- Az `aspose-barcode` csomag (telepítés: `pip install aspose-barcode-for-python-via-net`).
 - Alapvető ismeretek a Python szintaxisáról.
 - Írási jogosultság a kimeneti könyvtárban, ahová a PNG fájl mentésre kerül.
 

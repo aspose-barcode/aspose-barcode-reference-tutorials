@@ -63,7 +63,7 @@ Příklad také ukazuje, jak zobrazit verzi knihovny, což vám pomůže ověři
 ## Prerequisites
 
 - Python 3.8+ nainstalován.
-- Balíček `aspose-barcode` (nainstalujte pomocí `pip install aspose-barcode`).
+- Balíček `aspose-barcode` (nainstalujte pomocí `pip install aspose-barcode-for-python-via-net`).
 - Základní znalost syntaxe Pythonu.
 - Oprávnění k zápisu do výstupního adresáře, kam bude soubor PNG uložen.
 

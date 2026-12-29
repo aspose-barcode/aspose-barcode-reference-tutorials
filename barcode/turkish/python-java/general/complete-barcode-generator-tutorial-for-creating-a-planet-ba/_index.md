@@ -65,7 +65,7 @@ Bu öğretici, Python için Aspose.BarCode kütüphanesini kullanarak Planet bar
 Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm
-* `aspose-barcode` paketi (`pip install aspose-barcode` ile kurulur)
+* `aspose-barcode` paketi (`pip install aspose-barcode-for-python-via-java` ile kurulur)
 * PNG dosyasının kaydedileceği dizine yazma izni
 
 Ek dış araçlara ihtiyaç yoktur.

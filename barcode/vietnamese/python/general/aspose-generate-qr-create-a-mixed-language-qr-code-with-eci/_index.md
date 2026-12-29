@@ -46,7 +46,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.8 hoặc mới hơn đã được cài đặt.
 - Giấy phép **Aspose.BarCode for Python via .NET** đang hoạt động (bản đánh giá miễn phí đủ cho việc học).
-- `pip install aspose.barcode` đã được thực thi trong môi trường ảo của bạn.
+- `pip install aspose-barcode-for-python-via-net` đã được thực thi trong môi trường ảo của bạn.
 - Kiến thức cơ bản về tiêu chuẩn mã QR (không bắt buộc nhưng hữu ích).
 
 > **Pro tip:** Giữ phiên bản Aspose luôn cập nhật; bản phát hành mới nhất (tính đến tháng 12 2026) đã bao gồm các bản sửa lỗi cho việc xử lý ECI.
@@ -139,7 +139,7 @@ Cả từ tiếng Anh **HELLO** và lời chào tiếng Nga **Привет** đ�
 | Văn bản tiếng Nga bị rối | Giá trị ECI thiếu hoặc sai | Sử dụng `add_eci_codetext(26, ...)` cho UTF‑8 |
 | Máy quét không đọc được mã | Mức sửa lỗi quá thấp | Đặt `error_correction` thành `Q` hoặc `H` |
 | File không được lưu | Thư mục đích không tồn tại | Tạo thư mục mục tiêu (`os.makedirs("output", exist_ok=True)`) trước khi lưu |
-| Lỗi nhập khẩu Aspose | Phiên bản gói không đúng | Nâng cấp bằng `pip install --upgrade aspose.barcode` |
+| Lỗi nhập khẩu Aspose | Phiên bản gói không đúng | Nâng cấp bằng `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Extending the example
 

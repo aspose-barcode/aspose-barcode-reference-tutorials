@@ -71,7 +71,7 @@ url: /ja/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * 環境に `barcode` ライブラリ（または互換性のあるフォーク）が利用可能であること。以下でインストールできます：
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Python の `print` 関数と f‑strings の基本的な使い方に慣れていること。

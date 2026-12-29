@@ -74,7 +74,7 @@ Kami akan membahas setiap langkah, menjelaskan mengapa kode tersebut berfungsi, 
 * Pustaka `barcode` (atau fork yang kompatibel) tersedia di lingkungan Anda. Instal dengan:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Familiaritas dasar dengan fungsi `print` Python dan f‑strings.

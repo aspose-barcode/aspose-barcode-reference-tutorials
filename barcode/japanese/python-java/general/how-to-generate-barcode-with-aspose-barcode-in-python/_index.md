@@ -62,7 +62,7 @@ Python プロジェクトで低レベルの画像ライブラリと格闘せず�
 
 * Python 3.8+ がインストールされていること（コードは Windows、macOS、Linux で動作します）
 * 有効な Aspose.BarCode for Python via .NET ライセンス（無料トライアルから開始可能）
-* 仮想環境で `pip install aspose-barcode` を実行したこと
+* 仮想環境で `pip install aspose-barcode-for-python-via-java` を実行したこと
 * 書き込み可能なフォルダー（例では `YOUR_DIRECTORY` と呼びます）
 
 他のサードパーティパッケージは必要ありません。
@@ -72,7 +72,7 @@ Python プロジェクトで低レベルの画像ライブラリと格闘せず�
 まず最初に、ライブラリ自体が必要です。ターミナルで以下を一度実行してください：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 これで使用するクラスをインポートできます。ここが **バーコードを生成する方法** が本格的に始まる部分で、正しいインポートがなければジェネレータを呼び出すことすらできません。
@@ -213,7 +213,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | 保存された PNG のバーコードがぼやけて見える | `x_dimension` が目標 DPI に対して低すぎる | `x_dimension` を増やすか、保存後に画像を拡大してください |
 | スキャナーが空白バーコードを読み取れない | `filled_bars = False` が一部の旧式スキャナーでサポートされていない | 最大の互換性のためにデフォルトの塗りつぶしバージョンを使用してください |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode がインストールされていない、または .NET ランタイムが不一致 | `pip install aspose-barcode` で再インストールし、.NET Core ランタイムが存在することを確認してください |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode がインストールされていない、または .NET ランタイムが不一致 | `pip install aspose-barcode-for-python-via-java` で再インストールし、.NET Core ランタイムが存在することを確認してください |
 
 ## まとめ: 本記事でカバーした内容
 

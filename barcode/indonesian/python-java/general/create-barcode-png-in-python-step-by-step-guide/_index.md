@@ -79,7 +79,7 @@ Bagian ini berisi langkah‑langkah inti yang diperlukan untuk **membuat barcode
 Aspose menyediakan paket pure‑Python yang membungkus mesin .NET core-nya. Instal dengan `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Mengapa langkah ini penting:* Paket menyediakan kelas `BarcodeGenerator` yang digunakan sepanjang contoh. Menginstalnya secara global memastikan interpreter dapat menemukan assembly pada saat runtime.
@@ -184,7 +184,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |--------|----------|--------|
 | Barcode tidak dapat dipindai | Dimensi X terlalu kecil (≤ 2 px) | Tingkatkan `x_dimension.pixels` menjadi setidaknya 3 px |
 | Gambar terlihat buram | PNG disimpan dengan DPI rendah | Gunakan `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` untuk menentukan 300 DPI (jika didukung) |
-| Exception `ImportError` | Aspose.BarCode belum diinstal | Jalankan `pip install aspose-barcode` di lingkungan yang sama dengan skrip Anda |
+| Exception `ImportError` | Aspose.BarCode belum diinstal | Jalankan `pip install aspose-barcode-for-python-via-java` di lingkungan yang sama dengan skrip Anda |
 | Simbol salah | Menggunakan `EncodeTypes.Code128` alih‑alih `EncodeTypes.Planet` | Ganti dengan `EncodeTypes.Planet` saat membuat generator |
 
 ---

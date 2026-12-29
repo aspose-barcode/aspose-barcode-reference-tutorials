@@ -48,7 +48,7 @@ url: /ko/python/general/how-to-use-buildversioninfo-to-extract-product-version-i
 아직 라이브러리를 설치하지 않았다면 다음을 실행하세요:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 아래 단계들은 패키지가 환경에 존재한다는 가정하에 진행됩니다.
@@ -172,7 +172,7 @@ if __name__ == "__main__":
 | **What if I need the version in a JSON payload?** | 딕셔너리를 직렬화합니다: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Can I compare versions programmatically?** | `major_version`와 `minor_version`을 정수로 변환한 뒤 `<` 또는 `>` 연산자로 비교합니다. |
 | **Does this work on Linux/macOS?** | 예. Aspose.BarCode가 사용하는 .NET Core 런타임은 크로스 플랫폼이므로 동일한 Python 코드가 모든 OS에서 동작합니다. |
-| **How to handle a missing Aspose installation?** | import를 try/except 블록으로 감싸고 친절한 오류 메시지를 제공합니다: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **How to handle a missing Aspose installation?** | import를 try/except 블록으로 감싸고 친절한 오류 메시지를 제공합니다: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Tips for production use
 

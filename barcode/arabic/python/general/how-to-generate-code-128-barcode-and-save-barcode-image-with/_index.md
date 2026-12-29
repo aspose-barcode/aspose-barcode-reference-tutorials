@@ -45,7 +45,7 @@ url: /ar/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 * Python 3.8+ مثبت.
-* حزمة `aspose.barcode` (قم بالتثبيت عبر `pip install aspose-barcode`).
+* حزمة `aspose.barcode` (قم بالتثبيت عبر `pip install aspose-barcode-for-python-via-net`).
 * صلاحية كتابة في الدليل الذي سيُحفظ فيه ملف PNG.
 
 يعمل الكود مع أي رموز مدعومة من Aspose.BarCode، لكن المثال يركز على **Code 128** لأنه يشفّر البيانات الأبجدية الرقمية بكفاءة ويدعم مجموعات الأحرف الموسعة.

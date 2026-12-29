@@ -48,7 +48,7 @@ Sok fejlesztő a verzióadatokat csak mellékesnek tekinti, pedig a helyes verzi
 Ha még nem telepítetted a könyvtárat, futtasd:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Az alábbi lépések feltételezik, hogy a csomag elérhető a környezetedben.
@@ -172,7 +172,7 @@ A szkript futtatása egy `aspose-barcode` telepített gépen kiírja a korábban
 | **Mi van, ha a verzióra JSON terhelésben van szükség?** | Serialize the dictionary: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Összehasonlíthatom a verziókat programozott módon?** | Convert `major_version` and `minor_version` to integers and compare `<` or `>` as needed. |
 | **Működik ez Linuxon/macOS-en?** | Yes. The .NET core runtime used by Aspose.BarCode is cross‑platform, so the same Python code runs everywhere. |
-| **Hogyan kezeljünk hiányzó Aspose telepítést?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **Hogyan kezeljünk hiányzó Aspose telepítést?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Tippek a termeléshez
 

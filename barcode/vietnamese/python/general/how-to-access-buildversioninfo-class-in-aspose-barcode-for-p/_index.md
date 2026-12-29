@@ -91,7 +91,7 @@ Không cần bất kỳ phụ thuộc hệ thống bổ sung nào vì Aspose.Bar
 Bước đầu tiên là thêm gói Aspose.Barcode vào môi trường của bạn. Sử dụng `pip` để cài đặt phiên bản ổn định mới nhất:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Nếu bạn làm việc trong môi trường ảo (được khuyến nghị), hãy kích hoạt nó trước khi chạy lệnh để tránh làm bẩn các site‑packages toàn cục.
@@ -155,7 +155,7 @@ Kết hợp tất cả các bước lại sẽ cho ra một script ngắn gọn,
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

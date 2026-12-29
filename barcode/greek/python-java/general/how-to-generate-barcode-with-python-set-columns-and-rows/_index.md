@@ -70,7 +70,7 @@ url: /el/python-java/general/how-to-generate-barcode-with-python-set-columns-and
 * Πρόσβαση στο διαδίκτυο για την εγκατάσταση του πακέτου `aspose-barcode` (ή οποιουδήποτε άλλου δημιουργού barcode που ακολουθεί το ίδιο μοτίβο).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Αν προτιμάτε μια υλοποίηση καθαρά σε Python, το πακέτο `python-barcode` λειτουργεί επίσης, αλλά προς το παρόν δεν υποστηρίζει τη συμβολική μορφή Databar Expanded Stacked που χρησιμοποιείται σε αυτό το tutorial.

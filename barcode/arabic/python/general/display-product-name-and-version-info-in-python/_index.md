@@ -49,7 +49,7 @@ url: /ar/python/general/display-product-name-and-version-info-in-python/
 
 **المتطلبات المسبقة**  
 * بايثون 3.8 أو أحدث.  
-* الوصول إلى حزمة `barcode` (قم بالتثبيت باستخدام `pip install python-barcode` أو المكتبة التي توفر `BuildVersionInfo`).  
+* الوصول إلى حزمة `barcode` (قم بالتثبيت باستخدام `pip install aspose-barcode-for-python-via-net` أو المكتبة التي توفر `BuildVersionInfo`).  
 
 ---
 

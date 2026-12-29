@@ -71,7 +71,7 @@ Probereme vše od instalace balíčku Aspose.Barcode až po řešení běžných
 Nejprve – pokud jste ještě nestáhli knihovnu z PyPI, udělejte to nyní. Název balíčku je `aspose-barcode`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby váš projekt zůstal přehledný a můžete aktualizovat Aspose, aniž byste ovlivnili ostatní aplikace.

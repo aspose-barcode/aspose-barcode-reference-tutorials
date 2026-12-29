@@ -54,7 +54,7 @@ Satu‑satunya ketergantungan pihak ketiga adalah **Aspose.BarCode for Python vi
 Aspose.BarCode menyediakan kelas `BarcodeGenerator` yang digunakan dalam contoh kode. Instal paket dengan `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Paket ini menyertakan binding runtime .NET yang diperlukan, sehingga Anda tidak perlu menginstal .NET SDK secara terpisah.
@@ -181,7 +181,7 @@ Kedua gambar menampilkan Omni‑directional DataBar yang valid dan dapat dipinda
 
 | Masalah | Alasan | Solusi |
 |-------|--------|-----|
-| `ImportError: No module named aspose` | Aspose.BarCode belum diinstal atau diinstal di lingkungan yang berbeda. | Aktifkan lingkungan virtual yang tepat dan jalankan `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Aspose.BarCode belum diinstal atau diinstal di lingkungan yang berbeda. | Aktifkan lingkungan virtual yang tepat dan jalankan `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` saat menyimpan | Skrip tidak memiliki izin menulis ke folder target. | Pilih direktori yang Anda miliki atau jalankan skrip dengan hak istimewa yang sesuai. |
 | Barcode tidak dapat dipindai | X‑dimension terlalu rendah atau rasio aspek tidak kompatibel dengan pemindai. | Tingkatkan `x_dimension.pixels` menjadi 3 atau 4, dan coba nilai `aspect_ratio` lain (mis., 20, 25). |
 | Runtime .NET tidak ada | Aspose.BarCode bergantung pada runtime .NET di Windows/Linux. | Instal runtime .NET terbaru dari situs Microsoft; dokumentasi paket menyediakan panduan khusus platform. |

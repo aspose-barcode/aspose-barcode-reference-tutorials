@@ -58,7 +58,7 @@ Antes de começar, certifique‑se de que você tem:
 A maneira mais fácil de trabalhar com códigos de barras em Python é o pacote oficial **Aspose.BarCode**, que oferece suporte à simbologia Planet nativamente.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 O pacote inclui as classes `BarcodeGenerator`, `EncodeTypes` e `BarCodeImageFormat` que você precisará mais adiante.

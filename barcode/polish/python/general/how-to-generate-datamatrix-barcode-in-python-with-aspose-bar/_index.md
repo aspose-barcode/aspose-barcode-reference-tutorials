@@ -77,7 +77,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 Możesz zainstalować bibliotekę Aspose.BarCode za pomocą pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Krok 1: Zbuduj rozszerzony ciąg kodu tekstowego

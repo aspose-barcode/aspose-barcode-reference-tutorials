@@ -71,7 +71,7 @@ Il tutorial copre tutto, dall’installazione della libreria necessaria alla ges
 * Il pacchetto `extcodetext` (o una libreria simile che fornisce `ExtCodetextBuilder`). Installalo con:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Familiarità di base con Unicode e valori ECI – ECI 3 corrisponde a UTF‑8, ECI 4 a ISO‑8859‑1, ecc.

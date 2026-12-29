@@ -61,7 +61,7 @@ A végén egy kész‑futásra kész szkriptet kapsz, amely kiírja a termék ne
 Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel:
 
 - Python 3.8 vagy újabb telepítve.
-- Az `aspose-barcode` csomag (telepítés: `pip install aspose-barcode`).
+- Az `aspose-barcode` csomag (telepítés: `pip install aspose-barcode-for-python-via-net`).
 - Egy terminál vagy IDE, ahol rövid szkriptet futtathatsz.
 
 Ez minden—nincs szükség speciális környezeti változókra vagy konfigurációs fájlokra.
@@ -88,7 +88,7 @@ Az `aspose.barcode` csomag tartalmazza a később lekérdezni kívánt `BuildVer
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 2. lépés: A könyvtár build verzióinformációinak lekérdezése
@@ -189,7 +189,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

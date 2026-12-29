@@ -56,7 +56,7 @@ Nếu bất kỳ mục nào còn thiếu, hãy cài đặt Python từ trang ch�
 The first task is to add the Aspose.Barcode library to your environment. Use `pip` to pull the latest stable release:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Việc chạy lệnh này sẽ đăng ký namespace `aspose.barcode`, trong đó chứa lớp `BuildVersionInfo` được sử dụng sau này trong hướng dẫn. Nếu gặp lỗi quyền, hãy thêm cờ `--user` hoặc chạy lệnh trong môi trường ảo.
@@ -129,7 +129,7 @@ Nếu bạn thấy các chuỗi mong đợi, thao tác **retrieve aspose barcode
 
 | Triệu chứng | Nguyên nhân khả dĩ | Cách khắc phục |
 |------------|---------------------|----------------|
-| `ModuleNotFoundError: No module named 'aspose'` | Gói chưa được cài đặt hoặc được cài đặt trong môi trường khác | Chạy lại `pip install aspose-barcode` trong môi trường ảo đang hoạt động |
+| `ModuleNotFoundError: No module named 'aspose'` | Gói chưa được cài đặt hoặc được cài đặt trong môi trường khác | Chạy lại `pip install aspose-barcode-for-python-via-net` trong môi trường ảo đang hoạt động |
 | Các trường phiên bản trả về chuỗi rỗng | Sử dụng bản “lite” đã loại bỏ siêu dữ liệu | Cài đặt gói đầy đủ từ PyPI; phiên bản lite không cung cấp `BuildVersionInfo` |
 | Số phiên bản không mong đợi | Nhiều phiên bản Aspose.Barcode trên `PYTHONPATH` | Xóa các bản sao cũ khỏi `site‑packages` hoặc làm sạch môi trường ảo |
 

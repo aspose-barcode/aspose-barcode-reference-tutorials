@@ -62,7 +62,7 @@ url: /zh/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 
 * 已安装 Python 3.8+（代码在 Windows、macOS 和 Linux 上均可运行）
 * 拥有 Aspose.BarCode for Python via .NET 的有效许可证（可先使用免费试用版）
-* 在虚拟环境中执行 `pip install aspose-barcode`
+* 在虚拟环境中执行 `pip install aspose-barcode-for-python-via-java`
 * 一个可写入的文件夹——本文示例中我们称之为 `YOUR_DIRECTORY`
 
 除此之外不需要其他第三方包。
@@ -72,7 +72,7 @@ url: /zh/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 首先要做的就是获取库本身。在终端中运行一次：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 现在可以导入我们将要使用的类。这正是 **如何生成条形码** 真正开始的地方，因为没有正确的导入，你甚至无法调用生成器。
@@ -213,7 +213,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | 保存的 PNG 中条形码模糊 | `x_dimension` 对目标 DPI 来说太低 | 增大 `x_dimension` 或在保存后对图像进行放大 |
 | 扫描仪无法读取空心条形码 | 某些旧版扫描仪不支持 `filled_bars = False` | 为了兼容性，使用默认的实心版本 |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode 未安装或 .NET 运行时不匹配 | 使用 `pip install aspose-barcode` 重新安装，并确保已安装 .NET Core 运行时 |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode 未安装或 .NET 运行时不匹配 | 使用 `pip install aspose-barcode-for-python-via-java` 重新安装，并确保已安装 .NET Core 运行时 |
 
 ## 小结：我们覆盖了哪些内容
 

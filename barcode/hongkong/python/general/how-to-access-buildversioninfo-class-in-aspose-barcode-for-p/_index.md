@@ -87,7 +87,7 @@ Aspose.Barcode 為純 Python 發行版，無需額外系統相依性。
 第一步是將 Aspose.Barcode 套件加入您的環境。使用 `pip` 安裝最新的穩定版：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **小技巧：** 若您在虛擬環境中工作（建議），請先啟動該環境再執行上述指令，以免污染全域 site‑packages。
@@ -151,7 +151,7 @@ print("Release date:", build_info.RELEASE_DATE)
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

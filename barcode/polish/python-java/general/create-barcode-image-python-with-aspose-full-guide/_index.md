@@ -45,7 +45,7 @@ Nauczysz się także, jak **dostosować rozmiar kodu kreskowego**, dlaczego wymi
 ## Czego będziesz potrzebować
 
 - Python 3.8 lub nowszy zainstalowany  
-- Aspose.Barcode dla Pythona poprzez [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode dla Pythona poprzez [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Uprawnienia do zapisu w katalogu, w którym zostanie zapisany plik PNG  
 
 Te wymagania wstępne zapewniają, że kod będzie działał bez problemów z uprawnieniami lub kompatybilnością.

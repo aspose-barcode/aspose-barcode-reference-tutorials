@@ -78,7 +78,7 @@ Er is geen externe documentatie nodig; kopieer de code, voer deze uit, en je heb
 Voordat je begint, zorg ervoor dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.  
-* `aspose-barcode`-pakket geïnstalleerd (`pip install aspose-barcode`).  
+* `aspose-barcode`-pakket geïnstalleerd (`pip install aspose-barcode-for-python-via-net`).  
 * Schrijfrechten voor de map waarin je het PNG‑bestand wilt opslaan.
 
 Als je een virtuele omgeving gebruikt, activeer deze dan eerst om afhankelijkheden geïsoleerd te houden.

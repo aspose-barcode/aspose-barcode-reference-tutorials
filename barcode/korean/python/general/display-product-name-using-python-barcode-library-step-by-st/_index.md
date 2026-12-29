@@ -78,7 +78,7 @@ url: /ko/python/general/display-product-name-using-python-barcode-library-step-b
 ### 사전 요구 사항
 
 - Python 3.8 이상 (라이브러리는 3.6+을 지원하지만 3.8+이면 f‑string을 활용할 수 있습니다)
-- `barcode` 패키지 설치 (`pip install python-barcode` 또는 사용 중인 벤더‑전용 버전)
+- `barcode` 패키지 설치 (`pip install aspose-barcode-for-python-via-net` 또는 사용 중인 벤더‑전용 버전)
 - 콘솔에 출력하는 기본적인 사용법에 익숙함
 
 다른 의존성은 필요하지 않습니다.

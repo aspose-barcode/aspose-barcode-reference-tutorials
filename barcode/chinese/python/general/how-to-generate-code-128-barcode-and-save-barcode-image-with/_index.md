@@ -44,7 +44,7 @@ url: /zh/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-
 在开始之前，请确保您已具备：
 
 * 已安装 Python 3.8+。
-* 已安装 `aspose.barcode` 包（使用 `pip install aspose-barcode` 安装）。
+* 已安装 `aspose.barcode` 包（使用 `pip install aspose-barcode-for-python-via-net` 安装）。
 * 对将保存 PNG 的目录拥有写入权限。
 
 该代码适用于 Aspose.BarCode 支持的任何符号系统，但示例聚焦于 **Code 128**，因为它能够高效编码字母数字数据并支持扩展字符集。

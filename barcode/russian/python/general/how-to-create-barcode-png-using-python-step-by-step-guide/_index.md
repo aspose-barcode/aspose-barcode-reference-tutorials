@@ -81,7 +81,7 @@ url: /ru/python/general/how-to-create-barcode-png-using-python-step-by-step-guid
 Самый простой способ **преобразовать текст в штрихкод** в Python — использовать пакет **Aspose.BarCode for Python via .NET**, который поддерживает Code 128 «из коробки».
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Совет:** Если вы работаете в виртуальном окружении, активируйте его перед выполнением команды, чтобы изолировать зависимости.

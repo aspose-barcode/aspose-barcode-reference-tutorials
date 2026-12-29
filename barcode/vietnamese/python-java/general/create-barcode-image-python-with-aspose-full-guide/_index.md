@@ -45,7 +45,7 @@ Bạn cũng sẽ học cách **tùy chỉnh kích thước mã vạch**, tại s
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.8 hoặc mới hơn đã được cài đặt  
-- Aspose.Barcode cho Python qua [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode cho Python qua [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Quyền ghi vào thư mục nơi PNG sẽ được lưu  
 
 Những điều kiện tiên quyết này đảm bảo mã chạy mà không gặp vấn đề về quyền hoặc tương thích.

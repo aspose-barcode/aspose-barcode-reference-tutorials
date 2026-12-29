@@ -68,7 +68,7 @@ Att skapa streckkoder programatiskt tar bort de manuella stegen med att använda
 * Internetåtkomst för att installera paketet `aspose-barcode` (eller någon annan barcode‑generator som följer samma mönster).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Om du föredrar en ren‑Python‑implementation fungerar paketet `python-barcode` också, men det stödjer för närvarande inte Databar Expanded Stacked‑symbologi som används i den här handledningen.

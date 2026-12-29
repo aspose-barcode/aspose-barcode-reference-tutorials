@@ -62,7 +62,7 @@ Poprawne ustawienie licencji usuwa znak wodny wersji ewaluacyjnej i odblokowuje 
 Zanim rozpoczniesz, upewnij się, że masz:
 
 * Python 3.8+ zainstalowany (przykład używa interoperacyjności Python .NET)
-* Pakiet `aspose.barcode` zainstalowany (`pip install aspose-barcode`)
+* Pakiet `aspose.barcode` zainstalowany (`pip install aspose-barcode-for-python-via-net`)
 * Ważny plik licencji Aspose.BarCode (`Aspose.BarCode.Python.NET.lic`)
 * Podstawową znajomość obsługi plików w Pythonie
 

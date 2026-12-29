@@ -63,7 +63,7 @@ Impostare correttamente la licenza elimina il watermark di valutazione e sblocca
 Prima di iniziare, assicurati di avere:
 
 * Python 3.8+ installato (l'esempio utilizza l'interoperabilità Python .NET)
-* Il pacchetto `aspose.barcode` installato (`pip install aspose-barcode`)
+* Il pacchetto `aspose.barcode` installato (`pip install aspose-barcode-for-python-via-net`)
 * Un file di licenza Aspose.BarCode valido (`Aspose.BarCode.Python.NET.lic`)
 * Familiarità di base con la gestione dei file in Python
 

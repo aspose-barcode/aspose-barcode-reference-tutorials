@@ -75,7 +75,7 @@ Barkod API'leriyle ilgili önceden bir deneyim gerekmez, ancak çalışan bir Py
 * Aspose.BarCode paketini indirmek için internet bağlantısı.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Paketi, diğer projelerle sürüm çakışmalarını önlemek için bir sanal ortam içinde kurun.

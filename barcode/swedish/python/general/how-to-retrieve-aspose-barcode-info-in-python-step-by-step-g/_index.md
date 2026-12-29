@@ -58,7 +58,7 @@ Om någon av dessa punkter saknas, installera Python från den officiella webbpl
 Det första steget är att lägga till Aspose.Barcode‑biblioteket i din miljö. Använd `pip` för att hämta den senaste stabila releasen:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 När du kör kommandot registreras namnutrymmet `aspose.barcode`, som innehåller klassen `BuildVersionInfo` som används senare i tutorialen. Om du får behörighetsfel, lägg till flaggan `--user` eller kör kommandot i en virtuell miljö.
@@ -131,7 +131,7 @@ Om du ser de förväntade strängarna har **hämta aspose barcode‑info**‑ope
 
 | Symptom | Trolig orsak | Åtgärd |
 |---------|--------------|-------|
-| `ModuleNotFoundError: No module named 'aspose'` | Paketet är inte installerat eller installerat i en annan miljö | Kör `pip install aspose-barcode` igen i den aktiva virtuella miljön |
+| `ModuleNotFoundError: No module named 'aspose'` | Paketet är inte installerat eller installerat i en annan miljö | Kör `pip install aspose-barcode-for-python-via-net` igen i den aktiva virtuella miljön |
 | Tomma strängar för versionsfält | En nedskuren “lite”‑build som utelämnar metadata | Installera hela paketet från PyPI; lite‑versionen exponerar inte `BuildVersionInfo` |
 | Oväntade versionsnummer | Flera versioner av Aspose.Barcode på `PYTHONPATH` | Ta bort äldre kopior från `site‑packages` eller rensa den virtuella miljön |
 

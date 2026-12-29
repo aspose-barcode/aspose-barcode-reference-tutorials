@@ -99,7 +99,7 @@ Nếu bất kỳ mục nào trên còn lạ, hãy tạm dừng và thiết lập
 Rào cản đầu tiên là lấy được thư viện. Aspose phân phối các gói của mình trên PyPI, vì vậy một lệnh `pip` duy nhất là đủ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Mẹo:** Nếu bạn đang làm việc trong một virtual environment, bạn sẽ giữ sạch các site‑packages toàn cục. Nếu gặp lỗi quyền, hãy thêm `--user` vào trước lệnh hoặc chạy lệnh với `sudo` (mặc dù thường không cần trên các thiết lập hiện đại).

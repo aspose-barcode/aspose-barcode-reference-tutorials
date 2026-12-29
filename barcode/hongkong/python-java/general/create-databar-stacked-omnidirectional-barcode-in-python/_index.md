@@ -52,7 +52,7 @@ url: /zh-hant/python-java/general/create-databar-stacked-omnidirectional-barcode
 ### 先決條件
 
 - Python 3.8+（我們使用的函式庫為純 Python，無需編譯的 wheel）。  
-- `barcode-generator` 套件（透過 `pip install barcode-generator` 安裝）。  
+- `aspose-barcode-for-python-via-java` 套件（透過 `pip install aspose-barcode-for-python-via-java` 安裝）。  
 - 可寫入的資料夾——腳本會在其中輸出兩個 PNG 圖片。
 
 如果你已熟悉基本的 Python 匯入與物件導向程式碼，就可以開始了。

@@ -46,7 +46,7 @@ Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
 * Aktivní licenci Aspose.BarCode pro Python (nebo bezplatný evaluační klíč).  
-  Nainstalujte balíček pomocí `pip install aspose-barcode`.
+  Nainstalujte balíček pomocí `pip install aspose-barcode-for-python-via-java`.
 * Oprávnění k zápisu do adresáře, kam bude PNG uloženo.
 
 Žádné další systémové knihovny nejsou vyžadovány; knihovna interně zpracovává všechny obrázky.

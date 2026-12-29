@@ -68,7 +68,7 @@ Správné nastavení licence je nezbytné, protože nelicencovaná instance Aspo
 ## Požadavky
 
 * Nainstalovaný Python 3.8 nebo novější.
-* Nainstalovaný balíček **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode`).
+* Nainstalovaný balíček **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode-for-python-via-net`).
 * Platný soubor licence Aspose (`Aspose.BarCode.Python.NET.lic`). Umístěte jej do známého adresáře, např. `YOUR_DIRECTORY/`.
 * Základní znalost modulu `io` v Pythonu, pokud plánujete načíst licenci z proudu.
 

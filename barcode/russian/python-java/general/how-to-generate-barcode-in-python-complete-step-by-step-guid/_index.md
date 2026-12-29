@@ -80,7 +80,7 @@ url: /ru/python-java/general/how-to-generate-barcode-in-python-complete-step-by-
 Библиотека Aspose.BarCode для Python (через .NET) предоставляет простой API для множества символогий, включая штрих‑код Planet, используемый в этом руководстве. Прежде чем начать, убедитесь, что пакет установлен:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Используйте виртуальное окружение, чтобы избежать конфликтов версий с другими проектами.

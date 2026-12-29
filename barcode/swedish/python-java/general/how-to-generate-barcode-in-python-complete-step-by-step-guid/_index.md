@@ -80,7 +80,7 @@ Att generera en streckkod kan kännas som ett separat problem jämfört med rest
 Aspose.BarCode‑biblioteket för Python (via .NET) erbjuder ett enkelt API för många symbologier, inklusive Planet‑streckkoden som används i den här guiden. Innan du börjar, se till att du har paketet installerat:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Använd en virtuell miljö för att undvika versionskonflikter med andra projekt.

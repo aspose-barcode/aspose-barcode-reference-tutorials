@@ -72,7 +72,7 @@ Aspose.Barcode paketinin kurulumundan eksik anahtarlar veya ağ sorunları gibi 
 İlk iş olarak—eğer henüz PyPI’dan kütüphaneyi çekmediyseniz şimdi yapın. Paket adı `aspose-barcode`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro ipucu:** Projenizin düzenli kalması ve Aspose’u diğer uygulamaları etkilemeden yükseltebilmeniz için bir sanal ortam (`python -m venv venv`) kullanın.

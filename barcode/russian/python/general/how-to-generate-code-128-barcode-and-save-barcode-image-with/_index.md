@@ -48,7 +48,7 @@ url: /ru/python/general/how-to-generate-code-128-barcode-and-save-barcode-image-
 Прежде чем начать, убедитесь, что у вас есть:
 
 * Python 3.8+ установлен.
-* Пакет `aspose.barcode` (установите через `pip install aspose-barcode`).
+* Пакет `aspose.barcode` (установите через `pip install aspose-barcode-for-python-via-net`).
 * Права записи в каталог, где будет сохранён PNG.
 
 Код работает с любой символьной системой, поддерживаемой Aspose.BarCode, но пример сосредоточен на **Code 128**, поскольку она эффективно кодирует буквенно‑цифровые данные и поддерживает расширенные наборы символов.

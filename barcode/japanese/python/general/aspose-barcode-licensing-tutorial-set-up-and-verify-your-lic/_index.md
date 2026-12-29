@@ -52,7 +52,7 @@ url: /ja/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your
 | 要件 | 詳細 |
 |------|------|
 | Python | 3.8 以上 |
-| Aspose.BarCode for Python.NET | `pip install aspose-barcode` でインストール |
+| Aspose.BarCode for Python.NET | `pip install aspose-barcode-for-python-via-net` でインストール |
 | License file | `Aspose.BarCode.Python.NET.lic` を既知のディレクトリに配置 |
 
 スクリプトを実行するユーザーアカウントがライセンスファイルにアクセスできることを確認してください。保護されたフォルダーに保存する場合は、ファイルシステムの権限を適切に調整してください。
@@ -62,7 +62,7 @@ url: /ja/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your
 ターミナルを開いて次のコマンドを実行します：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 このコマンドはコンパイル済み .NET アセンブリと Python のインタープ層をダウンロードします。インストール後、コード内でライブラリをインポートできます。

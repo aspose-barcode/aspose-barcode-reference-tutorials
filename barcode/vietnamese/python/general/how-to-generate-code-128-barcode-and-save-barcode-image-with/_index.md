@@ -44,7 +44,7 @@ Bạn sẽ thấy một script hoàn chỉnh, có thể chạy được, giải 
 ## Yêu cầu trước
 
 * Đã cài đặt Python 3.8+.
-* Gói `aspose.barcode` (cài đặt bằng `pip install aspose-barcode`).
+* Gói `aspose.barcode` (cài đặt bằng `pip install aspose-barcode-for-python-via-net`).
 * Quyền ghi vào thư mục sẽ lưu PNG.
 
 Mã này hoạt động với bất kỳ biểu tượng nào được Aspose.BarCode hỗ trợ, nhưng ví dụ tập trung vào **Code 128** vì nó mã hoá dữ liệu alphanumeric một cách hiệu quả và hỗ trợ các bộ ký tự mở rộng.

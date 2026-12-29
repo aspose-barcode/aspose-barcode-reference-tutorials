@@ -86,7 +86,7 @@ W tym artykule przeprowadzimy Cię przez kompletny **barcode generator example**
 Jeśli jeszcze nie zainstalowałeś biblioteki, uruchom:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Niektóre dystrybucje udostępniają pakiet pod nieco inną nazwą (np. `python-barcode-lib`). Sprawdź stronę PyPI, jeśli otrzymasz *ModuleNotFoundError*.
@@ -215,7 +215,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Pusty plik PNG | Katalog wyjściowy nie jest zapisywalny | Użyj `Path(...).mkdir(parents=True, exist_ok=True)` lub wybierz inny folder. |
 | Błąd „Unsupported image format” | Literówka w wartości `BarCodeImageFormat` | Upewnij się, że importujesz `BarCodeImageFormat` i używasz `Png` (duża litera ‘P’). |
 | Kod kreskowy wygląda na zniekształcony | Nieodpowiednia kombinacja kolumn/wierszy dla twojego skanera | Eksperymentuj z 3–4 kolumnami i 2–3 wierszami; sprawdź specyfikację skanera. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Niepasująca wersja biblioteki | Zaktualizuj poleceniem `pip install --upgrade barcode_lib`. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Niepasująca wersja biblioteki | Zaktualizuj poleceniem `pip install --upgrade aspose-barcode-for-python-via-java`. |
 
 Przewidując te kwestie, spędzisz mniej czasu na debugowaniu, a więcej na integracji generowania kodów kreskowych w swojej aplikacji.
 

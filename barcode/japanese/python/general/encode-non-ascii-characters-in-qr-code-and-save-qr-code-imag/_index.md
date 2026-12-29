@@ -49,7 +49,7 @@ QRコードで **非ASCII文字をエンコード** する必要がある場合�
 SDK は pip でインストールできます（`barcode-sdk` を実際のパッケージ名に置き換えてください）：
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## ステップ 1: 拡張コードテキストビルダーを作成する

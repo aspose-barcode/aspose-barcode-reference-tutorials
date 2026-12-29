@@ -76,7 +76,7 @@ Controlar el diseño es esencial cuando incrustas códigos de barras en empaques
 * Python 3.8 o superior
 * `aspose.barcode` (o cualquier paquete compatible de generación de códigos de barras) instalado  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Permiso de escritura en una carpeta donde se almacenarán los archivos PNG
 

@@ -100,7 +100,7 @@ Jika ada yang belum familiar, berhentilah sejenak dan siapkan dulu—setelah sem
 Rintangan pertama adalah mendapatkan pustaka tersebut. Aspose mendistribusikan paketnya di PyPI, jadi satu perintah `pip` sudah cukup:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Jika Anda berada di dalam virtual environment, Anda akan menjaga site‑packages global tetap bersih. Jika muncul error izin, tambahkan `--user` atau jalankan perintah dengan `sudo` (meskipun biasanya tidak diperlukan pada setup modern).

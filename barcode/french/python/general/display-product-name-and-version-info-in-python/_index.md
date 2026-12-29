@@ -50,7 +50,7 @@ De nombreux développeurs intègrent des fonctionnalités de lecture ou de gén�
 
 **Prérequis**  
 * Python 3.8 ou supérieur.  
-* Accès au package `barcode` (installez-le avec `pip install python-barcode` ou la bibliothèque qui fournit `BuildVersionInfo`).  
+* Accès au package `barcode` (installez-le avec `pip install aspose-barcode-for-python-via-net` ou la bibliothèque qui fournit `BuildVersionInfo`).  
 
 ---
 

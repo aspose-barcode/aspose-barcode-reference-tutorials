@@ -70,7 +70,7 @@ Antes de começar, certifique-se de que você tem:
 * Acesso à internet para instalar o pacote `aspose-barcode` (ou qualquer outro gerador de códigos de barras que siga o mesmo padrão).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Dica profissional:** Se você prefere uma implementação pura em Python, o pacote `python-barcode` também funciona, mas atualmente não suporta a simbologia Databar Expanded Stacked usada neste tutorial.

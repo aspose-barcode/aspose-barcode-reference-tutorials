@@ -89,7 +89,7 @@ url: /ar/python/general/how-to-access-buildversioninfo-class-in-aspose-barcode-f
 الخطوة الأولى هي إضافة حزمة Aspose.Barcode إلى بيئتك. استخدم `pip` لتثبيت أحدث إصدار ثابت:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل في بيئة افتراضية (مستحسن)، فعّلها قبل تشغيل الأمر لتجنب تلويث حزم site‑packages العامة.
@@ -153,7 +153,7 @@ print("Release date:", build_info.RELEASE_DATE)
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

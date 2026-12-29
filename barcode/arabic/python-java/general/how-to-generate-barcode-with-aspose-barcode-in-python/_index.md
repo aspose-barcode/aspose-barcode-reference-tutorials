@@ -62,7 +62,7 @@ url: /ar/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 
 * Python 3.8+ مثبت (الكود يعمل على Windows و macOS و Linux)
 * رخصة Aspose.BarCode النشطة لبايثون عبر .NET (يمكنك البدء بتجربة مجانية)
-* `pip install aspose-barcode` تم تنفيذها في بيئتك الافتراضية
+* `pip install aspose-barcode-for-python-via-java` تم تنفيذها في بيئتك الافتراضية
 * مجلد يمكنك الكتابة فيه – سنسميه `YOUR_DIRECTORY` في الأمثلة
 
 لا توجد حزم طرف ثالث أخرى مطلوبة.
@@ -72,7 +72,7 @@ url: /ar/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-pyth
 أولًا: نحتاج إلى المكتبة نفسها. نفّذ هذا مرة واحدة في الطرفية الخاصة بك:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 الآن يمكننا استيراد الفئات التي سنستخدمها. هذه هي المرحلة التي يبدأ فيها فعليًا **how to generate barcode**، لأنه بدون الاستيرادات الصحيحة لا يمكنك حتى استدعاء المُولّد.
@@ -213,7 +213,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | الباركود يبدو غير واضح في ملف PNG المحفوظ | `x_dimension` منخفض جدًا بالنسبة إلى DPI المستهدف | زيادة `x_dimension` أو تكبير الصورة بعد الحفظ |
 | الماسح يرفض قراءة الباركود الفارغ | `filled_bars = False` غير مدعوم من بعض الماسحات القديمة | استخدم النسخة المملوءة الافتراضية للحصول على أقصى توافق |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode غير مثبت أو بيئة .NET Runtime غير متطابقة | أعد التثبيت باستخدام `pip install aspose-barcode` وتأكد من وجود .NET Core runtime |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode غير مثبت أو بيئة .NET Runtime غير متطابقة | أعد التثبيت باستخدام `pip install aspose-barcode-for-python-via-java` وتأكد من وجود .NET Core runtime |
 
 ## ملخص: ما تم تغطيته
 

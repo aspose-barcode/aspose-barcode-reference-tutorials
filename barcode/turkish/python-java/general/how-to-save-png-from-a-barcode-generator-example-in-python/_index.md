@@ -45,7 +45,7 @@ Kod, neredeyse her barkod tipini oluşturmak için akıcı bir API sağlayan Asp
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose-barcode` paketi (`pip install aspose-barcode`).
+* `aspose-barcode` paketi (`pip install aspose-barcode-for-python-via-java`).
 * PNG dosyasını saklayacağınız dizine yazma izni.
 
 Bu önkoşullar, **barkod oluşturucu örneği** üzerine odaklanmanızı sağlayacak kadar minimaldir.

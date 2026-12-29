@@ -74,7 +74,7 @@ Tidak diperlukan pengalaman sebelumnya dengan API barcode, tetapi Anda harus mem
 * Koneksi internet untuk mengunduh paket Aspose.BarCode.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tips pro:** Instal paket di dalam lingkungan virtual untuk menghindari konflik versi dengan proyek lain.

@@ -90,7 +90,7 @@ Než se ponoříme do kódu, ujistěme se, že je prostředí připravené:
 | Požadavek | Proč je důležité |
 |-----------|------------------|
 | **Python 3.8+** a **.NET runtime** nainstalovány | Aspose.BarCode pro Python .NET propojuje oba světy; chybějící runtime způsobí nejasné chyby. |
-| **Aspose.BarCode pro Python.NET** (`pip install aspose-barcode`) | Balíček ve stylu NuGet obsahuje třídu `License`, kterou použijeme. |
+| **Aspose.BarCode pro Python.NET** (`pip install aspose-barcode-for-python-via-net`) | Balíček ve stylu NuGet obsahuje třídu `License`, kterou použijeme. |
 | **Platný `.lic` soubor** od Aspose (např. `Aspose.BarCode.Python.NET.lic`) | Bez něj knihovna běží v evaluačním režimu, což omezuje funkčnost. |
 | **Oprávnění k zápisu** do složky, kde licence leží | Knihovna čte soubor za běhu; pokud to nemůže, zobrazí se `RuntimeError`. |
 
@@ -101,7 +101,7 @@ Máte vše? Skvěle — přistupme k nastavení licence.
 Pokud jste tak ještě neučinili, otevřete terminál a nainstalujte balíček:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Tento jednorázový příkaz stáhne .NET assembly a Python wrapper do vašeho prostředí. Není potřeba ručně kopírovat DLL — **nastavit aspose licenci** se po tomto stane jednoduchým voláním v Pythonu.
@@ -172,7 +172,7 @@ I při výše uvedeném kódu se mohou vývojáře potkat některé úskalí:
 | `RuntimeError: License file not found` | Špatná **cesta k licenci** (překlep, chybějící soubor) | Použijte `os.path.abspath` k vytištění vyřešené cesty a ověřte, že soubor existuje. |
 | `RuntimeError: Invalid license file` | Licenční soubor je poškozený nebo patří k jinému produktu | Znovu stáhněte správný `Aspose.BarCode.Python.NET.lic` ze svého Aspose účtu. |
 | Permission denied | Skript běží ze složky jen pro čtení | Přesuňte `.lic` soubor do složky s oprávněním ke čtení, nebo upravte ACL systému. |
-| `ImportError: No module named 'aspose'` | Aspose.BarCode není nainstalováno nebo je nesprávný .NET runtime | Přeinstalujte pomocí `pip install --force-reinstall aspose-barcode` a ujistěte se, že je přítomen .NET Core 3.1+. |
+| `ImportError: No module named 'aspose'` | Aspose.BarCode není nainstalováno nebo je nesprávný .NET runtime | Přeinstalujte pomocí `pip install --force-reinstall aspose-barcode-for-python-via-net` a ujistěte se, že je přítomen .NET Core 3.1+. |
 
 Rychlý tip: zabalte volání `set_license` do funkce, která vrací boolean. Tím můžete centralizovat ošetření chyb a udržet hlavní logiku čárových kódů čistou.
 

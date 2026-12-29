@@ -78,7 +78,7 @@ url: /th/python-java/general/how-to-generate-barcode-in-python-complete-step-by-
 ไลบรารี Aspose.BarCode สำหรับ Python (ผ่าน .NET) มี API ที่ตรงไปตรงมาสำหรับสัญลักษณ์หลายประเภท รวมถึงบาร์โค้ด Planet ที่ใช้ในคู่มือนี้ ก่อนเริ่มต้นให้แน่ใจว่าคุณได้ติดตั้งแพคเกจแล้ว:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **เคล็ดลับมืออาชีพ:** ใช้ virtual environment เพื่อหลีกเลี่ยงความขัดแย้งของเวอร์ชันกับโปรเจกต์อื่น

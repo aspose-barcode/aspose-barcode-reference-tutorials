@@ -54,7 +54,7 @@ Aprenderás cómo crear una cadena de codetext extendido, generar un código QR 
 Puedes instalar el SDK con pip (reemplaza `barcode-sdk` con el nombre real del paquete):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Paso 1: Crear un constructor de codetext extendido

@@ -54,7 +54,7 @@ Dalam panduan ini kami akan membahas contoh lengkap yang dapat dijalankan yang m
 ### Prasyarat
 
 - Python 3.8+ (perpustakaan yang kami gunakan adalah pure‑Python, tidak memerlukan wheel yang dikompilasi).  
-- Paket `barcode-generator` (pasang via `pip install barcode-generator`).  
+- Paket `aspose-barcode-for-python-via-java` (pasang via `pip install aspose-barcode-for-python-via-java`).  
 - Folder yang dapat Anda tulis – skrip akan menaruh dua gambar PNG di sana.
 
 Jika Anda nyaman dengan impor Python dasar dan kode berorientasi objek, Anda siap memulai.

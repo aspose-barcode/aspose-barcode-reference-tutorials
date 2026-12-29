@@ -68,7 +68,7 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch die Erstellung ein
 - Die genaue Reihenfolge, um einen **QR‑Code‑Generator** mit Aspose.Barcode einzurichten.  
 - Wie man das resultierende Bild speichert und den gemischten Inhalt überprüft.  
 
-**Voraussetzungen** – Sie benötigen Python 3.8+, das `aspose-barcode`‑Paket installiert (`pip install aspose-barcode`) und einen Ordner, in den Sie Bilder schreiben können. Sonst nichts.
+**Voraussetzungen** – Sie benötigen Python 3.8+, das `aspose-barcode`‑Paket installiert (`pip install aspose-barcode-for-python-via-net`) und einen Ordner, in den Sie Bilder schreiben können. Sonst nichts.
 
 ---
 

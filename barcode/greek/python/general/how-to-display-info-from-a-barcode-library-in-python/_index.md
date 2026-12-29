@@ -76,7 +76,7 @@ url: /el/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * Η βιβλιοθήκη `barcode` (ή ένα συμβατό fork) διαθέσιμη στο περιβάλλον σας. Εγκαταστήστε την με:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Βασική εξοικείωση με τη λειτουργία `print` της Python και τις f‑strings.

@@ -52,7 +52,7 @@ url: /el/python-java/general/create-omni-directional-databar-and-barcode-image-i
 Το Aspose.BarCode παρέχει την κλάση `BarcodeGenerator` που χρησιμοποιείται στον κώδικα παραδείγματος. Εγκαταστήστε το πακέτο με `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Το πακέτο περιλαμβάνει τις απαραίτητες συνδέσεις χρόνου εκτέλεσης .NET, έτσι δεν χρειάζεται να εγκαταστήσετε το .NET SDK ξεχωριστά.
@@ -179,7 +179,7 @@ output/StackedAR30.png   # DataBar with aspect ratio 30
 
 | Πρόβλημα | Αιτία | Διόρθωση |
 |----------|-------|----------|
-| `ImportError: No module named aspose` | Το Aspose.BarCode δεν είναι εγκατεστημένο ή είναι εγκατεστημένο σε διαφορετικό περιβάλλον. | Ενεργοποιήστε το σωστό εικονικό περιβάλλον και τρέξτε `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Το Aspose.BarCode δεν είναι εγκατεστημένο ή είναι εγκατεστημένο σε διαφορετικό περιβάλλον. | Ενεργοποιήστε το σωστό εικονικό περιβάλλον και τρέξτε `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` when saving | Το script δεν διαθέτει δικαίωμα εγγραφής στον φάκελο προορισμού. | Επιλέξτε έναν φάκελο που έχετε δικαίωμα ή τρέξτε το script με τις κατάλληλες προνόμια. |
 | Barcode does not scan | Η X‑διάσταση είναι πολύ μικρή ή η αναλογία διαστάσεων δεν είναι συμβατή με τον σαρωτή. | Αυξήστε το `x_dimension.pixels` σε 3 ή 4, και δοκιμάστε διαφορετικές τιμές `aspect_ratio` (π.χ., 20, 25). |
 | Missing .NET runtime | Το Aspose.BarCode εξαρτάται από το .NET runtime στα Windows/Linux. | Εγκαταστήστε το πιο πρόσφατο .NET runtime από την ιστοσελίδα της Microsoft· η τεκμηρίωση του πακέτου παρέχει οδηγίες ανά πλατφόρμα. |

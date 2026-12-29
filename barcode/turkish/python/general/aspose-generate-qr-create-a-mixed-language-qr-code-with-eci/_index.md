@@ -44,7 +44,7 @@ Karışık dil verileriyle QR kodları oluşturmak, uluslararası gönderi etike
 
 - Python 3.8 veya daha yeni bir sürüm yüklü.
 - Aktif bir **Aspose.BarCode for Python via .NET** lisansı (ücretsiz değerlendirme öğrenme için çalışır).
-- `pip install aspose.barcode` komutunu sanal ortamınızda çalıştırın.
+- `pip install aspose-barcode-for-python-via-net` komutunu sanal ortamınızda çalıştırın.
 - QR kod standartları hakkında temel bilgi (isteğe bağlı ancak faydalı).
 
 > **Pro ipucu:** Aspose sürümünüzü güncel tutun; en son sürüm (Aralık 2026 itibarıyla) ECI işleme için hata düzeltmeleri içerir.
@@ -137,7 +137,7 @@ HELLO – Привет
 | Bozuk Rusça metin | Eksik veya yanlış ECI değeri | UTF‑8 için `add_eci_codetext(26, ...)` kullanın |
 | Tarayıcı kodu okuyamıyor | Düşük hata düzeltme seviyesi | `error_correction`'ı `Q` veya `H` olarak ayarlayın |
 | Dosya kaydedilmedi | Dizin mevcut değil | Kaydetmeden önce hedef klasörü oluşturun (`os.makedirs("output", exist_ok=True)`) |
-| Aspose içe aktarma hatası | Yanlış paket sürümü | `pip install --upgrade aspose.barcode` ile yükseltin |
+| Aspose içe aktarma hatası | Yanlış paket sürümü | `pip install --upgrade aspose-barcode-for-python-via-net` ile yükseltin |
 
 ## Örneği genişletmek
 

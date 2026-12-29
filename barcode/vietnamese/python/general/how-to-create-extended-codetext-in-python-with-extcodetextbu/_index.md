@@ -71,7 +71,7 @@ Hướng dẫn bao gồm mọi thứ từ cài đặt thư viện cần thiết 
 * Gói `extcodetext` (hoặc một thư viện tương tự cung cấp `ExtCodetextBuilder`). Cài đặt bằng:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Kiến thức cơ bản về Unicode và các giá trị ECI – ECI 3 tương ứng với UTF‑8, ECI 4 với ISO‑8859‑1, v.v.

@@ -43,7 +43,7 @@ Du kommer också att lära dig hur du **anpassar streckkodens storlek**, varför
 ## Vad du behöver
 
 - Python 3.8 eller nyare installerat  
-- Aspose.Barcode för Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode för Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Skrivrättighet till den katalog där PNG‑filen kommer att sparas  
 
 Dessa förutsättningar säkerställer att koden körs utan behörighets- eller kompatibilitetsproblem.

@@ -51,7 +51,7 @@ url: /zh/python-java/general/barcode-generator-tutorial-create-a-planet-png-barc
 在 Python 中处理条形码最简便的方式是官方的 **Aspose.BarCode** 包，它开箱即支持 Planet 符号。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 该包包含您稍后需要使用的 `BarcodeGenerator`、`EncodeTypes` 和 `BarCodeImageFormat` 类。

@@ -76,7 +76,7 @@ url: /ar/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-py
 قبل أن تبدأ، تأكد من وجود:
 
 * Python 3.8 أو أحدث مثبت.  
-* حزمة `aspose-barcode` مثبتة (`pip install aspose-barcode`).  
+* حزمة `aspose-barcode` مثبتة (`pip install aspose-barcode-for-python-via-net`).  
 * صلاحية كتابة في المجلد الذي تنوي حفظ ملف PNG فيه.
 
 إذا كنت تستخدم بيئة افتراضية، فعّلها أولاً للحفاظ على عزل الاعتمادات.

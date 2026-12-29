@@ -54,7 +54,7 @@ W tym przewodniku przeprowadzimy Cię przez kompletny, działający przykład, k
 ### Wymagania wstępne
 
 - Python 3.8+ (biblioteka, której używamy, jest czystym Pythonem, nie wymaga skompilowanych pakietów).  
-- Pakiet `barcode-generator` (instaluj za pomocą `pip install barcode-generator`).  
+- Pakiet `aspose-barcode-for-python-via-java` (instaluj za pomocą `pip install aspose-barcode-for-python-via-java`).  
 - Folder, do którego możesz zapisywać – skrypt zapisze tam dwa obrazy PNG.
 
 Jeśli czujesz się komfortowo z podstawowymi importami w Pythonie i kodem obiektowym, jesteś gotowy do działania.

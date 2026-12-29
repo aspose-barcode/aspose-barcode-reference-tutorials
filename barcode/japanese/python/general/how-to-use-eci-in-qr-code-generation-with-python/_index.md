@@ -50,7 +50,7 @@ QRコードに多言語データを含める場合、スキャナーが適用す
 pipでライブラリをインストールします:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** バージョン競合を避けるために仮想環境を使用してください。

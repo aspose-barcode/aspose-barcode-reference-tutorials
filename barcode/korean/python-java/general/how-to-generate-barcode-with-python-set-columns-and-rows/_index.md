@@ -68,7 +68,7 @@ Python 애플리케이션에서 **바코드 생성 방법**이 필요하다면, 
 * 인터넷에 연결되어 `aspose-barcode` 패키지(또는 동일한 패턴을 따르는 다른 바코드 생성기)를 설치할 수 있어야 합니다.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 순수 Python 구현을 선호한다면 `python-barcode` 패키지도 작동하지만, 현재 이 튜토리얼에서 사용된 Databar Expanded Stacked 심볼을 지원하지 않습니다.

@@ -68,7 +68,7 @@ Het correct instellen van de licentie is essentieel omdat een niet‑gelicentiee
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het **Aspose.BarCode for Python.NET**‑NuGet‑pakket geïnstalleerd (`pip install aspose-barcode`).
+* Het **Aspose.BarCode for Python.NET**‑NuGet‑pakket geïnstalleerd (`pip install aspose-barcode-for-python-via-net`).
 * Een geldig Aspose‑licentiebestand (`Aspose.BarCode.Python.NET.lic`). Plaats het in een bekende map, bijv. `YOUR_DIRECTORY/`.
 * Basiskennis van Python’s `io`‑module als je de licentie vanuit een stream wilt laden.
 

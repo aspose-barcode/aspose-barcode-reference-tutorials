@@ -57,7 +57,7 @@ Việc tạo mã vạch là yêu cầu phổ biến trong các ứng dụng logi
 Bạn có thể cài đặt gói cần thiết bằng:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

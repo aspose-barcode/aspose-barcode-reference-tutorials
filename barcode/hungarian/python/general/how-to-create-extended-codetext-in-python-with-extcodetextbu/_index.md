@@ -72,7 +72,7 @@ Az oktatóanyag mindent lefed a szükséges könyvtár telepítésétől a nem t
 * Az `extcodetext` csomag (vagy egy hasonló könyvtár, amely biztosítja az `ExtCodetextBuilder`-t). Telepítsd a következővel:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Alapvető ismeretek a Unicode és az ECI értékek terén – az ECI 3 UTF‑8-nak felel meg, az ECI 4 ISO‑8859‑1-nek, stb.

@@ -70,7 +70,7 @@ Python에서 **문자열에서 바코드 생성**이 필요하다면, 이 가이
 Aspose는 Code 128을 포함한 모든 일반 바코드 심볼을 처리하는 순수 Python 라이브러리를 제공합니다. pip로 설치합니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Pro tip:* 예기치 않은 파괴적 변경을 방지하려면 버전을 고정하세요(예: `aspose-barcode==23.9`).

@@ -44,7 +44,7 @@ Het genereren van een **postbarcode** is een veelvoorkomende eis voor logistiek,
 
 * Python 3.8 of nieuwer geïnstalleerd.
 * Een actieve Aspose.BarCode for Python‑licentie (of een gratis evaluatiesleutel).  
-  Installeer het pakket met `pip install aspose-barcode`.
+  Installeer het pakket met `pip install aspose-barcode-for-python-via-java`.
 * Schrijfrechten voor de map waarin de PNG wordt opgeslagen.
 
 Er zijn geen extra systeembibliotheken vereist; de bibliotheek verwerkt alle beeldverwerking intern.

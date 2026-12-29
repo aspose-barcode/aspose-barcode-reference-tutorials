@@ -80,7 +80,7 @@ url: /hi/python/general/display-product-name-using-python-barcode-library-step-b
 ### Prerequisites
 
 - Python 3.8 या नया (लाइब्रेरी 3.6+ को सपोर्ट करती है, लेकिन 3.8+ से f‑string की सुविधा मिलती है)।
-- `barcode` पैकेज इंस्टॉल किया हुआ (`pip install python-barcode` या आप जो वेंडर‑स्पेसिफिक संस्करण उपयोग कर रहे हैं)।
+- `barcode` पैकेज इंस्टॉल किया हुआ (`pip install aspose-barcode-for-python-via-net` या आप जो वेंडर‑स्पेसिफिक संस्करण उपयोग कर रहे हैं)।
 - कंसोल में प्रिंट करने की बेसिक समझ।
 
 कोई अन्य डिपेंडेंसीज़ आवश्यक नहीं।

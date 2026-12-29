@@ -69,7 +69,7 @@ Before you start, make sure you have:
 You can install the required library with pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **팁:** 가상 환경을 사용하여 다른 프로젝트와 의존성을 분리하세요.

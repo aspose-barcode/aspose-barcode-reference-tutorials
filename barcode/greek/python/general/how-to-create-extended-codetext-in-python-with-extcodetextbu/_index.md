@@ -71,7 +71,7 @@ url: /el/python/general/how-to-create-extended-codetext-in-python-with-extcodete
 * Το πακέτο `extcodetext` (ή μια παρόμοια βιβλιοθήκη που παρέχει `ExtCodetextBuilder`). Εγκαταστήστε το με:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Βασική εξοικείωση με Unicode και τιμές ECI – το ECI 3 αντιστοιχεί σε UTF‑8, το ECI 4 σε ISO‑8859‑1, κλπ.

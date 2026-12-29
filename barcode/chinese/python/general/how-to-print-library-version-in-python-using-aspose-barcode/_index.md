@@ -70,7 +70,7 @@ url: /zh/python/general/how-to-print-library-version-in-python-using-aspose-barc
 首先需要将 Aspose.Barcode 包添加到您的环境中。在终端运行以下命令：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 安装该包后，`aspose.barcode` 模块即可被导入，这对于后续 **print library version python** 至关重要。
@@ -159,8 +159,8 @@ else:
 
 | 陷阱 | 会发生什么 | 解决方案 |
 |---------|--------------|-----|
-| 忘记安装包 | `ModuleNotFoundError: No module named 'aspose'` | 在导入前运行 `pip install aspose-barcode`。 |
-| 使用过期的 SDK | 版本字段可能缺失或被重命名 | 使用 `pip install -U aspose-barcode` 升级。 |
+| 忘记安装包 | `ModuleNotFoundError: No module named 'aspose'` | 在导入前运行 `pip install aspose-barcode-for-python-via-net`。 |
+| 使用过期的 SDK | 版本字段可能缺失或被重命名 | 使用 `pip install -U aspose-barcode-for-python-via-net` 升级。 |
 | 依赖 `__version__` 属性 | 并非所有 Aspose 包都公开 `__version__` | 始终使用 `BuildVersionInfo()` 可靠地 **extract product version**。 |
 
 解决这些问题可确保您的脚本始终能够正确 **print library version python**，不受环境变化影响。

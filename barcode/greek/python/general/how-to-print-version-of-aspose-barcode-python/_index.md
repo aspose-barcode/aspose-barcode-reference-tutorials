@@ -60,7 +60,7 @@ url: /el/python/general/how-to-print-version-of-aspose-barcode-python/
 Πριν προχωρήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Python 3.8 ή νεότερο εγκατεστημένο.
-- Το πακέτο `aspose-barcode` (εγκατάσταση μέσω `pip install aspose-barcode`).
+- Το πακέτο `aspose-barcode` (εγκατάσταση μέσω `pip install aspose-barcode-for-python-via-net`).
 - Ένα τερματικό ή IDE όπου μπορείτε να εκτελέσετε ένα σύντομο script.
 
 Αυτό είναι όλο — δεν χρειάζονται ειδικές μεταβλητές περιβάλλοντος ή αρχεία ρυθμίσεων.
@@ -87,7 +87,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Βήμα 2: Ανάκτηση των πληροφοριών έκδοσης της βιβλιοθήκης
@@ -192,7 +192,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

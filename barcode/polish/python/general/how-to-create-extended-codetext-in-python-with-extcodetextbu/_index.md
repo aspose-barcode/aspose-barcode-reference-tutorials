@@ -71,7 +71,7 @@ Samouczek obejmuje wszystko, od instalacji wymaganego pakietu po obsługę przyp
 * Pakiet `extcodetext` (lub podobna biblioteka dostarczająca `ExtCodetextBuilder`). Zainstaluj go przy pomocy:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Podstawowa znajomość Unicode i wartości ECI – ECI 3 odpowiada UTF‑8, ECI 4 ISO‑8859‑1, itp.

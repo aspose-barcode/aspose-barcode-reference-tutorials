@@ -58,7 +58,7 @@ url: /el/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-di
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη
-* Πακέτο `groupdocs.barcode` (`pip install groupdocs-barcode`)  
+* Πακέτο `aspose-barcode-for-python-via-java` (`pip install aspose-barcode-for-python-via-java`)  
 * Δικαιώματα εγγραφής σε φάκελο όπου θα αποθηκευτούν τα αρχεία PNG
 
 Αν δεν γνωρίζετε το **DataBar Omni‑Directional barcode**, κωδικοποιεί έναν 14‑ψήφιο GTIN και χρησιμοποιείται εκτενώς στο λιανικό εμπόριο για σάρωση από οποιαδήποτε προσανατολισμό.

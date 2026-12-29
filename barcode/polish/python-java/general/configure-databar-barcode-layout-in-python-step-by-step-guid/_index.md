@@ -76,7 +76,7 @@ Kontrola układu jest niezbędna, gdy osadzasz kody kreskowe na wąskich opakowa
 * Python 3.8 lub nowszy
 * `aspose.barcode` (lub dowolny kompatybilny pakiet generowania kodów kreskowych) zainstalowany  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Uprawnienia do zapisu w folderze, w którym będą przechowywane pliki PNG
 

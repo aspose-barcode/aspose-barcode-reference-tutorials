@@ -50,7 +50,7 @@ Kody QR zawierające dane wielojęzyczne często wymagają segmentu Extended Cha
 Install the library with pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Wskazówka:** Używaj wirtualnego środowiska, aby uniknąć konfliktów wersji.

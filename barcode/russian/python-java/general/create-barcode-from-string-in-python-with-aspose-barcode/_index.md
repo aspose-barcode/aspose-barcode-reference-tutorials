@@ -70,7 +70,7 @@ url: /ru/python-java/general/create-barcode-from-string-in-python-with-aspose-ba
 Aspose предоставляет чисто‑Python библиотеку, которая обрабатывает все распространённые символьные наборы штрихкодов, включая Code 128. Установите её с помощью pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Совет:* Зафиксируйте версию (например, `aspose-barcode==23.9`), чтобы избежать неожиданных изменений в продакшене.

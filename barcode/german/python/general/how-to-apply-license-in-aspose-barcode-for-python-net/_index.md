@@ -65,7 +65,7 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
-* **Aspose.BarCode für Python.NET** installiert (`pip install aspose-barcode`).
+* **Aspose.BarCode für Python.NET** installiert (`pip install aspose-barcode-for-python-via-net`).
 * Eine gültige **Aspose.BarCode.Python.NET.lic**‑Datei, die an einem Ort liegt, den Ihre Anwendung lesen kann.
 * Python 3.8+ und das `io`‑Modul (Standardbibliothek) sind verfügbar.
 * Eine IDE oder ein Editor Ihrer Wahl – Visual Studio Code funktioniert hervorragend, aber jeder reicht.

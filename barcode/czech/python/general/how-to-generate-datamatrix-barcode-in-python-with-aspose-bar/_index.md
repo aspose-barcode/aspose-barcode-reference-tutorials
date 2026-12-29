@@ -77,7 +77,7 @@ Než začnete, ujistěte se, že máte:
 Knihovnu Aspose.BarCode můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Krok 1: Vytvořit rozšířený řetězec kódového textu

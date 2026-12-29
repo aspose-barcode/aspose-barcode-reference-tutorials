@@ -64,7 +64,7 @@ El ejemplo también muestra cómo mostrar la versión de la biblioteca, lo que t
 ## Requisitos previos
 
 - Python 3.8+ instalado.
-- El paquete `aspose-barcode` (instalar mediante `pip install aspose-barcode`).
+- El paquete `aspose-barcode` (instalar mediante `pip install aspose-barcode-for-python-via-net`).
 - Familiaridad básica con la sintaxis de Python.
 - Permiso de escritura en el directorio de salida donde se guardará el archivo PNG.
 

@@ -45,7 +45,7 @@ Generowanie **kodów kreskowych pocztowych** jest powszechnym wymaganiem w logis
 
 * Zainstalowany Python 3.8 lub nowszy.
 * Aktywna licencja Aspose.BarCode for Python (lub darmowy klucz ewaluacyjny).  
-  Zainstaluj pakiet poleceniem `pip install aspose-barcode`.
+  Zainstaluj pakiet poleceniem `pip install aspose-barcode-for-python-via-java`.
 * Uprawnienia do zapisu w katalogu, w którym zostanie zapisany plik PNG.
 
 Nie są wymagane dodatkowe biblioteki systemowe; biblioteka obsługuje całe przetwarzanie obrazu wewnętrznie.

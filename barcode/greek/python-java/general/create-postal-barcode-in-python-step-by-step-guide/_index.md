@@ -57,7 +57,7 @@ url: /el/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 Αν έχετε ήδη ένα εικονικό περιβάλλον, ενεργοποιήστε το πριν εγκαταστήσετε το πακέτο.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Καθορίστε την έκδοση (`python-barcode-sdk==1.4.2`) για να αποφύγετε αλλαγές που μπορεί να σπάσουν σε μελλοντικές εκδόσεις.

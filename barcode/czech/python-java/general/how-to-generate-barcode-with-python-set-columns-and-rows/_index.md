@@ -68,7 +68,7 @@ Programatické vytváření čárových kódů odstraňuje ruční kroky spojen�
 * Přístup k internetu pro instalaci balíčku `aspose-barcode` (nebo jakéhokoli jiného generátoru čárových kódů, který následuje stejný vzor).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tip:** Pokud dáváte přednost čisté implementaci v Pythonu, balíček `python-barcode` také funguje, ale v současné době nepodporuje symbologii Databar Expanded Stacked používanou v tomto tutoriálu.

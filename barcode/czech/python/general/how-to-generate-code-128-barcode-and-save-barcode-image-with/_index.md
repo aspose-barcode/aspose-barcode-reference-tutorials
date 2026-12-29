@@ -46,7 +46,7 @@ Uvidíte kompletní, spustitelný skript, vysvětlení každého řádku a tipy 
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8+ nainstalovaný.
-* Balíček `aspose.barcode` (nainstalujte pomocí `pip install aspose-barcode`).
+* Balíček `aspose.barcode` (nainstalujte pomocí `pip install aspose-barcode-for-python-via-net`).
 * Oprávnění k zápisu do adresáře, kam bude PNG uloženo.
 
 Kód funguje s libovolnou symbologií podporovanou Aspose.BarCode, ale příklad se zaměřuje na **Code 128**, protože efektivně kóduje alfanumerická data a podporuje rozšířené znakové sady.

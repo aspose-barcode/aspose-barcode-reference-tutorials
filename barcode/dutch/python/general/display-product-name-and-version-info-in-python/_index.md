@@ -49,7 +49,7 @@ Veel ontwikkelaars integreren barcode‑scan‑ of generatie‑functies en moete
 
 **Voorvereisten**  
 * Python 3.8 of nieuwer.  
-* Toegang tot het `barcode`‑pakket (installeer met `pip install python-barcode` of de bibliotheek die `BuildVersionInfo` levert).  
+* Toegang tot het `barcode`‑pakket (installeer met `pip install aspose-barcode-for-python-via-net` of de bibliotheek die `BuildVersionInfo` levert).  
 
 ---
 

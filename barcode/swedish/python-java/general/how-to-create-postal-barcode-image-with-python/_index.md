@@ -75,7 +75,7 @@ Ingen förkunskap om streckkod‑API:er krävs, men du bör ha en fungerande Pyt
 * Internetuppkoppling för att ladda ner Aspose.BarCode‑paketet.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Installera paketet i en virtuell miljö för att undvika versionskonflikter med andra projekt.

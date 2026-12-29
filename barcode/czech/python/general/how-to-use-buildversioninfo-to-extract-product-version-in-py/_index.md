@@ -46,7 +46,7 @@ Mnoho vývojářů považuje údaje o verzi za doplněk, přesto správná verze
 Pokud knihovnu ještě nemáte nainstalovanou, spusťte:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Níže uvedené kroky předpokládají, že balíček je ve vašem prostředí k dispozici.
@@ -170,7 +170,7 @@ Spuštěním tohoto skriptu na stroji s nainstalovaným `aspose-barcode` se vyti
 | **Co když potřebuji verzi v JSON payloadu?** | Serializujte slovník: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Mohu porovnávat verze programově?** | Převěďte `major_version` a `minor_version` na celá čísla a porovnávejte `<` nebo `>` podle potřeby. |
 | **Funguje to na Linux/macOS?** | Ano. .NET core runtime používaný Aspose.BarCode je multiplatformní, takže stejný Python kód běží všude. |
-| **Jak zacházet s chybějící instalací Aspose?** | Zabalte import do try/except bloku a poskytněte užitečnou chybovou zprávu: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **Jak zacházet s chybějící instalací Aspose?** | Zabalte import do try/except bloku a poskytněte užitečnou chybovou zprávu: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Tipy pro produkční použití
 

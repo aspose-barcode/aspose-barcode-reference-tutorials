@@ -50,7 +50,7 @@ url: /el/python/general/display-product-name-and-version-info-in-python/
 
 **Προαπαιτούμενα**  
 * Python 3.8 ή νεότερο.  
-* Πρόσβαση στο πακέτο `barcode` (εγκατάσταση με `pip install python-barcode` ή τη βιβλιοθήκη που παρέχει το `BuildVersionInfo`).  
+* Πρόσβαση στο πακέτο `barcode` (εγκατάσταση με `pip install aspose-barcode-for-python-via-net` ή τη βιβλιοθήκη που παρέχει το `BuildVersionInfo`).  
 
 ---
 

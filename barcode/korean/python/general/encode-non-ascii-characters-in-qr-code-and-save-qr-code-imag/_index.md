@@ -50,7 +50,7 @@ QR 코드에서 **비 ASCII 문자 인코딩**이 필요하다면, 이 가이드
 pip으로 SDK를 설치할 수 있습니다(`barcode-sdk`를 실제 패키지 이름으로 교체하세요):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## 단계 1: 확장 코덱텍스트 빌더 생성

@@ -80,7 +80,7 @@ url: /th/python/general/how-to-create-barcode-png-using-python-step-by-step-guid
 วิธีที่ง่ายที่สุดในการ **แปลงข้อความเป็น barcode** ใน Python คือใช้แพ็กเกจ **Aspose.BarCode for Python via .NET** ซึ่งรองรับ Code 128 โดยอัตโนมัติ
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** หากคุณทำงานใน virtual environment ให้เปิดใช้งานก่อนรันคำสั่งเพื่อแยกการพึ่งพาออกจากกัน

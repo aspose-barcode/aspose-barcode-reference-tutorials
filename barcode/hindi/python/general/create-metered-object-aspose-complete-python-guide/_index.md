@@ -74,7 +74,7 @@ url: /hi/python/general/create-metered-object-aspose-complete-python-guide/
 सबसे पहले—यदि आपने अभी तक लाइब्रेरी को PyPI से नहीं लिया है, तो अभी करें। पैकेज का नाम `aspose-barcode` है।
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें ताकि आपका प्रोजेक्ट साफ़ रहे और आप Aspose को अपग्रेड कर सकें बिना अन्य ऐप्स को प्रभावित किए।

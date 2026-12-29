@@ -52,7 +52,7 @@ url: /zh-hant/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify
 | 需求 | 詳細資訊 |
 |------|----------|
 | Python | 3.8 或更新版本 |
-| Aspose.BarCode for Python.NET | 使用 `pip install aspose-barcode` 安裝 |
+| Aspose.BarCode for Python.NET | 使用 `pip install aspose-barcode-for-python-via-net` 安裝 |
 | 授權檔 | 將 `Aspose.BarCode.Python.NET.lic` 放置於已知目錄 |
 
 請確保執行腳本的使用者帳號能存取授權檔。若將授權檔存放於受保護的資料夾，請相應調整檔案系統權限。
@@ -62,7 +62,7 @@ url: /zh-hant/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify
 在終端機中執行：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 此指令會下載已編譯的 .NET 組件以及 Python 互操作層。安裝完成後，即可在程式碼中匯入該函式庫。

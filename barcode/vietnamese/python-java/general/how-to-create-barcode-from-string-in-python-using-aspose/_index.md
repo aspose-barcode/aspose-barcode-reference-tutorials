@@ -45,7 +45,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8+ được cài đặt trên máy  
 - Giấy phép Aspose.Barcode cho Python hợp lệ (bản dùng thử miễn phí đủ cho việc đánh giá)  
-- `pip install aspose-barcode` đã được chạy trong môi trường ảo của bạn  
+- `pip install aspose-barcode-for-python-via-java` đã được chạy trong môi trường ảo của bạn  
 
 Những mục này đảm bảo code chạy mà không gặp lỗi import.
 

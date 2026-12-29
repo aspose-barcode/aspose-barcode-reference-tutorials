@@ -46,7 +46,7 @@ url: /ru/python/general/generate-qr-barcode-and-save-image-with-python/
 Прежде чем начать, убедитесь, что у вас есть:
 
 * Python 3.8 или новее.
-* Пакет `aspose-barcode`. Установите его командой `pip install aspose-barcode`.
+* Пакет `aspose-barcode`. Установите его командой `pip install aspose-barcode-for-python-via-net`.
 * Права на запись в каталог, где будет храниться изображение штрихкода.
 
 Дополнительные внешние сервисы не требуются; весь процесс выполняется локально.

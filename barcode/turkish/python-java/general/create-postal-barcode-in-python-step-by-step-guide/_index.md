@@ -56,7 +56,7 @@ Makale sonunda, faturalar, sevkiyat manifestoları veya herhangi bir posta iş a
 Sanal ortamınız varsa, paketi kurmadan önce etkinleştirin.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro ipucu:** Gelecekteki sürümlerde kırılma riskini önlemek için sürümü (`python-barcode-sdk==1.4.2`) sabitleyin.

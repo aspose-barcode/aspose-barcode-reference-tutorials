@@ -59,7 +59,7 @@ url: /el/python-java/general/how-to-create-barcode-with-text-using-the-planet-fo
 Μπορείτε να εγκαταστήσετε το απαιτούμενο πακέτο με:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

@@ -69,7 +69,7 @@ url: /th/python/general/how-to-create-extended-codetext-in-python-with-extcodete
 * แพ็กเกจ `extcodetext` (หรือไลบรารีที่คล้ายกันที่ให้ `ExtCodetextBuilder`). ติดตั้งด้วย:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * ความคุ้นเคยพื้นฐานกับ Unicode และค่า ECI – ECI 3 ตรงกับ UTF‑8, ECI 4 ตรงกับ ISO‑8859‑1, เป็นต้น.

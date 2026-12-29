@@ -78,7 +78,7 @@ url: /th/python/general/display-product-name-using-python-barcode-library-step-b
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า (ไลบรารีรองรับ 3.6+ แต่ 3.8+ ให้คุณใช้ f‑string ได้เต็มที่)
-- แพ็กเกจ `barcode` ติดตั้งแล้ว (`pip install python-barcode` หรือเวอร์ชันเฉพาะผู้จำหน่ายที่คุณใช้)
+- แพ็กเกจ `barcode` ติดตั้งแล้ว (`pip install aspose-barcode-for-python-via-net` หรือเวอร์ชันเฉพาะผู้จำหน่ายที่คุณใช้)
 - มีความคุ้นเคยพื้นฐานกับการพิมพ์ข้อความลงคอนโซล
 
 ไม่มีการพึ่งพาอื่น ๆ ที่จำเป็น

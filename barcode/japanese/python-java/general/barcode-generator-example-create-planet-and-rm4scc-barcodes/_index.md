@@ -61,7 +61,7 @@ url: /ja/python-java/general/barcode-generator-example-create-planet-and-rm4scc-
 * `aspose-barcode` パッケージ（または `BarcodeGenerator`、`EncodeTypes`、`BarCodeImageFormat` を提供する任意のライブラリ）。以下でインストールできます  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * PNG ファイルを保存するフォルダーへの書き込み権限。
 

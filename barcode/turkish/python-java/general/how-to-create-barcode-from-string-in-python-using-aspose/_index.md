@@ -47,7 +47,7 @@ Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 
 - Makinenizde Python 3.8+ yüklü  
 - Aktif bir Aspose.Barcode for Python lisansı (değerlendirme için ücretsiz deneme sürümü yeterli)  
-- Sanal ortamınızda `pip install aspose-barcode` komutunu çalıştırmış  
+- Sanal ortamınızda `pip install aspose-barcode-for-python-via-java` komutunu çalıştırmış  
 
 Bu maddeler, kodun import hatası almadan çalışmasını sağlar.
 

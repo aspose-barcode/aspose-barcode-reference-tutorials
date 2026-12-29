@@ -86,7 +86,7 @@ In diesem Artikel führen wir Sie durch ein vollständiges **barcode generator e
 Wenn Sie die Bibliothek noch nicht installiert haben, führen Sie aus:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro Tipp:** Einige Distributionen liefern das Paket unter einem leicht anderen Namen (z. B. `python-barcode-lib`). Prüfen Sie die PyPI‑Seite, wenn Sie einen *ModuleNotFoundError* erhalten.
@@ -211,7 +211,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Leere PNG‑Datei | Ausgabeverzeichnis nicht beschreibbar | Verwenden Sie `Path(...).mkdir(parents=True, exist_ok=True)` oder wählen Sie einen anderen Ordner. |
 | „Unsupported image format“-Fehler | Tippfehler beim `BarCodeImageFormat`‑Wert | Stellen Sie sicher, dass Sie `BarCodeImageFormat` importieren und `Png` (großes ‘P’) verwenden. |
 | Barcode sieht verzerrt aus | Falsche Spalten-/Zeilen‑Kombination für Ihren Scanner | Experimentieren Sie mit 3–4 Spalten und 2–3 Zeilen; prüfen Sie die Scanner‑Spezifikationen. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Bibliotheks‑Versionskonflikt | Aktualisieren Sie mit `pip install --upgrade barcode_lib`. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Bibliotheks‑Versionskonflikt | Aktualisieren Sie mit `pip install --upgrade aspose-barcode-for-python-via-java`. |
 
 Wenn Sie diese Probleme voraussehen, verbringen Sie weniger Zeit mit Debugging und mehr Zeit damit, die Barcode‑Erzeugung in Ihre App zu integrieren.
 

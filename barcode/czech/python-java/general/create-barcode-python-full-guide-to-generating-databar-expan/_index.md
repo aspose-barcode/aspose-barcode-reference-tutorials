@@ -85,7 +85,7 @@ V tomto článku projdeme kompletní **barcode generator example**, který ukazu
 Pokud jste knihovnu ještě nenainstalovali, spusťte:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Některé distribuce balíček pojmenovávají mírně odlišně (např. `python-barcode-lib`). Zkontrolujte stránku na PyPI, pokud obdržíte *ModuleNotFoundError*.
@@ -214,7 +214,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Prázdný PNG soubor | Výstupní adresář není zapisovatelný | Použijte `Path(...).mkdir(parents=True, exist_ok=True)` nebo zvolte jinou složku. |
 | Chyba „Unsupported image format“ | překlep v hodnotě `BarCodeImageFormat` | Ujistěte se, že importujete `BarCodeImageFormat` a používáte `Png` (velké „P“). |
 | Čárový kód vypadá deformovaně | Špatná kombinace sloupců/řádků pro váš skener | Experimentujte s 3–4 sloupci a 2–3 řádky; zkontrolujte specifikace skeneru. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Nesoulad verzí knihovny | Aktualizujte pomocí `pip install --upgrade barcode_lib`. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Nesoulad verzí knihovny | Aktualizujte pomocí `pip install --upgrade aspose-barcode-for-python-via-java`. |
 
 Předvídáním těchto problémů strávíte méně času laděním a více času integrací generování čárových kódů do vaší aplikace.
 

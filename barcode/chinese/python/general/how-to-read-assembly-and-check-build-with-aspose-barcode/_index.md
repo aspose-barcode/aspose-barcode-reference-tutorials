@@ -68,7 +68,7 @@ url: /zh/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode
 Aspose.Barcode 的官方 Python 发行版已发布在 PyPI 上。使用 `pip` 进行安装：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 运行此命令后，`aspose.barcode` 命名空间将被添加到您的 Python 环境中。如果您已经安装了该包，`pip` 会确认已是最新版本。
@@ -199,7 +199,7 @@ print("Release date:", info["release_date"])
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 这在旧版本的库上能工作吗？

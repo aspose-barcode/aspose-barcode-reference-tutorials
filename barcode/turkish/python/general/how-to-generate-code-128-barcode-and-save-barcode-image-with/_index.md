@@ -44,7 +44,7 @@ Tam, çalıştırılabilir bir betik, her satırın açıklaması ve ECI kodlama
 ## Önkoşullar
 
 * Python 3.8+ yüklü.
-* `aspose.barcode` paketi (`pip install aspose-barcode` ile kurulur).
+* `aspose.barcode` paketi (`pip install aspose-barcode-for-python-via-net` ile kurulur).
 * PNG'nin kaydedileceği dizine yazma izni.
 
 Kod, Aspose.BarCode tarafından desteklenen herhangi bir sembolojiyle çalışır, ancak örnek **Code 128** üzerine odaklanır çünkü alfanümerik verileri verimli bir şekilde kodlar ve geniş karakter setlerini destekler.

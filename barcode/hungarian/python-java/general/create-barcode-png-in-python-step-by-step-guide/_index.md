@@ -81,7 +81,7 @@ Ez a szakasz tartalmazza a **barcode PNG** létrehozásához szükséges fő lé
 Az Aspose egy tisztán Python‑os csomagot biztosít, amely a .NET‑core motorját csomagolja. Telepítsd a `pip`‑el:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Miért fontos ez a lépés:* A csomag biztosítja a példában használt `BarcodeGenerator` osztályt. Globális telepítése garantálja, hogy az interpreter a futásidőben megtalálja az assembly‑t.
@@ -186,7 +186,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |-------|----|----------|
 | A vonalkód nem olvasható | X dimension túl kicsi (≤ 2 px) | Növeld az `x_dimension.pixels` értékét legalább 3 px‑re |
 | A kép elmosódott | PNG alacsony DPI‑vel mentve | Használd a `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` hívást 300 DPI megadásához (ha támogatott) |
-| `ImportError` kivétel | Aspose.BarCode nincs telepítve | Futtasd a `pip install aspose-barcode` parancsot ugyanabban a környezetben, ahol a szkriptet futtatod |
+| `ImportError` kivétel | Aspose.BarCode nincs telepítve | Futtasd a `pip install aspose-barcode-for-python-via-java` parancsot ugyanabban a környezetben, ahol a szkriptet futtatod |
 | Rossz szimbólum | `EncodeTypes.Code128` lett használva `EncodeTypes.Planet` helyett | Cseréld le `EncodeTypes.Planet`‑ra a generátor létrehozásakor |
 
 ---

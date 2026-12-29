@@ -79,7 +79,7 @@ Tato sekce obsahuje hlavní kroky potřebné k **vytvoření barcode PNG**. Kaž
 Aspose poskytuje čistě Python balíček, který obaluje jeho .NET jádro. Nainstalujte jej pomocí `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Proč je tento krok důležitý:* Balíček poskytuje třídu `BarcodeGenerator`, která je používána v celém příkladu. Instalace globálně zajišťuje, že interpreter dokáže za běhu najít sestavení.
@@ -184,7 +184,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |---------|----------|--------|
 | Čárový kód se nedaří načíst | X rozměr je příliš malý (≤ 2 px) | Zvyšte `x_dimension.pixels` alespoň na 3 px |
 | Obrázek je rozmazaný | PNG uložený s nízkým DPI | Použijte `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` pro nastavení 300 DPI (pokud je podporováno) |
-| Výjimka `ImportError` | Aspose.BarCode není nainstalován | Spusťte `pip install aspose-barcode` ve stejném prostředí jako váš skript |
+| Výjimka `ImportError` | Aspose.BarCode není nainstalován | Spusťte `pip install aspose-barcode-for-python-via-java` ve stejném prostředí jako váš skript |
 | Špatná symbologie | Použito `EncodeTypes.Code128` místo `EncodeTypes.Planet` | Nahraďte `EncodeTypes.Planet` při vytváření generátoru |
 
 ---

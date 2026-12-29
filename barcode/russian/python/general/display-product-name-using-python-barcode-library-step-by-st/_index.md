@@ -82,7 +82,7 @@ url: /ru/python/general/display-product-name-using-python-barcode-library-step-b
 ### Предварительные требования
 
 - Python 3.8 или новее (библиотека поддерживает 3.6+, но 3.8+ даёт удобные f‑строки).
-- Пакет `barcode`, установленный (`pip install python-barcode` или версия от вашего поставщика).
+- Пакет `barcode`, установленный (`pip install aspose-barcode-for-python-via-net` или версия от вашего поставщика).
 - Базовое знакомство с выводом в консоль.
 
 Больше никаких зависимостей не требуется.

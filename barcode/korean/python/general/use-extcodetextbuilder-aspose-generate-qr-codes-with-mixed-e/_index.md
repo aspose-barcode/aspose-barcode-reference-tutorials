@@ -65,7 +65,7 @@ url: /ko/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mix
 - Aspose.Barcode를 사용하여 **QR Code 생성기**를 설정하는 정확한 순서.  
 - 결과 이미지를 저장하고 혼합된 내용을 확인하는 방법.  
 
-**Prerequisites** – Python 3.8+와 `aspose-barcode` 패키지(`pip install aspose-barcode`)가 설치되어 있어야 하며, 이미지를 쓸 수 있는 폴더가 필요합니다. 그 외는 없습니다.
+**Prerequisites** – Python 3.8+와 `aspose-barcode` 패키지(`pip install aspose-barcode-for-python-via-net`)가 설치되어 있어야 하며, 이미지를 쓸 수 있는 폴더가 필요합니다. 그 외는 없습니다.
 
 ---
 

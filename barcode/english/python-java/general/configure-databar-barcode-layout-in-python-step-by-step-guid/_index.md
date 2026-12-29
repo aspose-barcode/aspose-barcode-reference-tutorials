@@ -76,7 +76,7 @@ Before you start, make sure you have:
 * Python 3.8 or newer
 * `aspose.barcode` (or any compatible barcode‑generation package) installed  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Write permission to a folder where the PNG files will be stored
 

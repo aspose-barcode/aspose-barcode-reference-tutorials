@@ -44,7 +44,7 @@ Generování QR kódů s více jazykovými daty je běžná potřeba pro meziná
 
 - Python 3.8 nebo novější nainstalovaný.
 - Aktivní licence **Aspose.BarCode for Python via .NET** (bezplatná zkušební verze funguje pro výuku).
-- `pip install aspose.barcode` spuštěn ve vašem virtuálním prostředí.
+- `pip install aspose-barcode-for-python-via-net` spuštěn ve vašem virtuálním prostředí.
 - Základní povědomí o standardech QR kódů (volitelné, ale užitečné).
 
 > **Tip:** Udržujte svou verzi Aspose aktuální; nejnovější vydání (k prosinci 2026) obsahuje opravy chyb pro práci s ECI.
@@ -137,7 +137,7 @@ Jak anglické slovo **HELLO**, tak ruský pozdrav **Привет** se zobrazí s
 | Rozmazaný ruský text | Chybějící nebo špatná hodnota ECI | Použijte `add_eci_codetext(26, ...)` pro UTF‑8 |
 | Scanner nemůže kód přečíst | Nízká úroveň korekce chyb | Nastavte `error_correction` na `Q` nebo `H` |
 | Soubor nebyl uložen | Adresář neexistuje | Vytvořte cílovou složku (`os.makedirs("output", exist_ok=True)`) před uložením |
-| Chyba importu Aspose | Nesprávná verze balíčku | Aktualizujte pomocí `pip install --upgrade aspose.barcode` |
+| Chyba importu Aspose | Nesprávná verze balíčku | Aktualizujte pomocí `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Rozšíření příkladu
 

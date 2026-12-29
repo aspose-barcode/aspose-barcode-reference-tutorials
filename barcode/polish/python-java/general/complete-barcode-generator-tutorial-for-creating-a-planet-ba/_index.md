@@ -65,7 +65,7 @@ Ten poradnik obejmuje wszystko, co jest potrzebne do wygenerowania kodu Planet p
 ## Czego będziesz potrzebować
 
 * Python 3.8 lub nowszy
-* pakiet `aspose-barcode` (instaluj za pomocą `pip install aspose-barcode`)
+* pakiet `aspose-barcode` (instaluj za pomocą `pip install aspose-barcode-for-python-via-java`)
 * Uprawnienia zapisu do katalogu, w którym zostanie zapisany plik PNG
 
 Nie są wymagane dodatkowe zewnętrzne narzędzia.

@@ -56,7 +56,7 @@ url: /hi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your
 | आवश्यकता | विवरण |
 |-------------|---------|
 | Python | 3.8 या नया |
-| Aspose.BarCode for Python.NET | `pip install aspose-barcode` के साथ स्थापित करें |
+| Aspose.BarCode for Python.NET | `pip install aspose-barcode-for-python-via-net` के साथ स्थापित करें |
 | License फ़ाइल | `Aspose.BarCode.Python.NET.lic` को ज्ञात डायरेक्टरी में रखें |
 
 सुनिश्चित करें कि लाइसेंस फ़ाइल उस उपयोगकर्ता खाते द्वारा सुलभ हो जो स्क्रिप्ट चला रहा है। यदि आप लाइसेंस को संरक्षित फ़ोल्डर में रखते हैं, तो फ़ाइल‑सिस्टम अनुमतियों को उसी अनुसार समायोजित करें।
@@ -66,7 +66,7 @@ url: /hi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your
 एक टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 यह कमांड संकलित .NET असेंबली और Python इंटरऑप लेयर को डाउनलोड करता है। स्थापना के बाद आप अपने कोड में लाइब्रेरी को इम्पोर्ट कर सकते हैं।

@@ -75,7 +75,7 @@ Att kontrollera layouten är avgörande när du bäddar in streckkoder på smal 
 * Python 3.8 eller nyare
 * `aspose.barcode` (eller något kompatibelt streckkodsgenereringspaket) installerat  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Skrivbehörighet till en mapp där PNG‑filerna kommer att lagras
 

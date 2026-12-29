@@ -48,7 +48,7 @@ url: /ko/python/general/display-product-name-and-version-info-in-python/
 
 **필수 조건**  
 * Python 3.8 이상.  
-* `barcode` 패키지에 접근 가능 (`pip install python-barcode` 또는 `BuildVersionInfo`를 제공하는 라이브러리 설치).  
+* `barcode` 패키지에 접근 가능 (`pip install aspose-barcode-for-python-via-net` 또는 `BuildVersionInfo`를 제공하는 라이브러리 설치).  
 
 ---
 

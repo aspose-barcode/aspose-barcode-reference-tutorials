@@ -49,7 +49,7 @@ url: /ru/python/general/display-product-name-and-version-info-in-python/
 
 **Требования**  
 * Python 3.8 или новее.  
-* Доступ к пакету `barcode` (установите с помощью `pip install python-barcode` или библиотеки, предоставляющей `BuildVersionInfo`).  
+* Доступ к пакету `barcode` (установите с помощью `pip install aspose-barcode-for-python-via-net` или библиотеки, предоставляющей `BuildVersionInfo`).  
 
 ---
 

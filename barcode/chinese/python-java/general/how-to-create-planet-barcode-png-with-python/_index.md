@@ -67,7 +67,7 @@ url: /zh/python-java/general/how-to-create-planet-barcode-png-with-python/
 您可以使用 pip 安装所需库：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **专业提示：** 使用虚拟环境可以将依赖与其他项目隔离。

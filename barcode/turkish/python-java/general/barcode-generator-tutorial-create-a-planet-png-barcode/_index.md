@@ -56,7 +56,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 Python’da barkodlarla çalışmanın en kolay yolu, Planet sembolojisini kutudan çıkar çıkmaz destekleyen resmi **Aspose.BarCode** paketidir.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Paket, daha sonra ihtiyaç duyacağınız `BarcodeGenerator`, `EncodeTypes` ve `BarCodeImageFormat` sınıflarını içerir.

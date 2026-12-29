@@ -49,7 +49,7 @@ Viele Entwickler integrieren Barcode‑Scanning‑ oder Generierungsfunktionen u
 
 **Voraussetzungen**  
 * Python 3.8 oder neuer.  
-* Zugriff auf das `barcode`‑Paket (Installation mit `pip install python-barcode` oder die Bibliothek, die `BuildVersionInfo` bereitstellt).  
+* Zugriff auf das `barcode`‑Paket (Installation mit `pip install aspose-barcode-for-python-via-net` oder die Bibliothek, die `BuildVersionInfo` bereitstellt).  
 
 ---
 

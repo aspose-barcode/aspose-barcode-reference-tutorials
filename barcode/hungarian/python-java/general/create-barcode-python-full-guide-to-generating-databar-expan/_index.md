@@ -86,7 +86,7 @@ Ebben a cikkben végigvezetünk egy teljes **barcode generator example**-en, ame
 Ha még nem telepítetted a könyvtárat, futtasd:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tipp:** Egyes disztribúciók a csomagot kissé más néven szállítják (pl. `python-barcode-lib`). Ellenőrizd a PyPI oldalt, ha *ModuleNotFoundError* hibát kapsz.
@@ -215,7 +215,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Üres PNG fájl | A kimeneti könyvtár nem írható | Használd a `Path(...).mkdir(parents=True, exist_ok=True)` parancsot, vagy válassz másik mappát. |
 | „Unsupported image format” hiba | `BarCodeImageFormat` érték elírása | Győződj meg róla, hogy importálod a `BarCodeImageFormat`-ot, és a `Png` (nagy ‘P’) értéket használod. |
 | A vonalkód torzítottnak tűnik | Rossz oszlop/sor kombináció a szkenneredhez | Kísérletezz 3–4 oszloppal és 2–3 sorral; ellenőrizd a szkenner specifikációit. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Könyvtár verzió eltérés | Frissíts a `pip install --upgrade barcode_lib` paranccsal. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Könyvtár verzió eltérés | Frissíts a `pip install --upgrade aspose-barcode-for-python-via-java` paranccsal. |
 
 Ha előre felkészülsz ezekre a problémákra, kevesebb időt töltesz hibakereséssel és több időt a vonalkód-generálás alkalmazásba való integrálásával.
 

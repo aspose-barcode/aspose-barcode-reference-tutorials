@@ -69,7 +69,7 @@ The tutorial covers everything from installing the required library to handling 
 * The `extcodetext` package (or a similar library that provides `ExtCodetextBuilder`). Install it with:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Basic familiarity with Unicode and ECI values – ECI 3 corresponds to UTF‑8, ECI 4 to ISO‑8859‑1, etc.

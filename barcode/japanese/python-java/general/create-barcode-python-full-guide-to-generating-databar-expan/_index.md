@@ -82,7 +82,7 @@ Ever needed to **create barcode python** but weren’t sure which library to pic
 まだライブラリをインストールしていない場合は、以下を実行してください：
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 一部のディストリビューションではパッケージ名が若干異なる場合があります（例：`python-barcode-lib`）。*ModuleNotFoundError* が出たら PyPI ページを確認してください。
@@ -211,7 +211,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | 空の PNG ファイル | 出力ディレクトリが書き込み不可 | `Path(...).mkdir(parents=True, exist_ok=True)` を使用するか、別のフォルダーを選択してください。 |
 | “Unsupported image format” エラー | `BarCodeImageFormat` の値のタイプミス | `BarCodeImageFormat` をインポートし、`Png`（大文字の ‘P’）を使用していることを確認してください。 |
 | バーコードが歪んで見える | スキャナに適さない列/行の組み合わせ | 3〜4列、2〜3行で試し、スキャナの仕様を確認してください。 |
-| `ImportError: cannot import name 'BarcodeGenerator'` | ライブラリのバージョン不一致 | `pip install --upgrade barcode_lib` でアップグレードしてください。 |
+| `ImportError: cannot import name 'BarcodeGenerator'` | ライブラリのバージョン不一致 | `pip install --upgrade aspose-barcode-for-python-via-java` でアップグレードしてください。 |
 
 これらの問題を予測しておくことで、デバッグに費やす時間を減らし、アプリへのバーコード生成統合に多くの時間を割くことができます。
 

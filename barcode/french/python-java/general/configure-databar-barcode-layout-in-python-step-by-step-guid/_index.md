@@ -77,7 +77,7 @@ Contrôler la mise en page est essentiel lorsque vous intégrez des codes‑barr
 * Python 3.8 ou plus récent
 * `aspose.barcode` (ou tout package compatible de génération de code‑barres) installé  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Permission d'écriture sur un dossier où les fichiers PNG seront stockés
 

@@ -84,7 +84,7 @@ url: /zh-hant/python/general/generate-code128-barcode-with-aspose-barcode-python
 在終端機執行：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）可讓相依套件彼此隔離，亦能避免與其他專案的版本衝突。

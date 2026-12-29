@@ -79,7 +79,7 @@ Membuat barcode mungkin terasa seperti hal terpisah dari logika bisnis Anda yang
 Pustaka Aspose.BarCode untuk Python (via .NET) menyediakan API yang sederhana untuk banyak simbol, termasuk barcode Planet yang digunakan dalam panduan ini. Sebelum memulai, pastikan Anda telah menginstal paketnya:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tip pro:** Gunakan lingkungan virtual untuk menghindari konflik versi dengan proyek lain.

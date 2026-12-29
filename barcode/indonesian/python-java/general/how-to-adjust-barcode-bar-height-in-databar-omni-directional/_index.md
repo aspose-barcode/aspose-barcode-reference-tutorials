@@ -57,7 +57,7 @@ Tidak diperlukan pengalaman sebelumnya dengan API GroupDocs—hanya pengetahuan 
 Sebelum Anda memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terinstal
-* Paket `groupdocs.barcode` (`pip install groupdocs-barcode`)  
+* Paket `aspose-barcode-for-python-via-java` (`pip install aspose-barcode-for-python-via-java`)  
 * Izin menulis ke folder tempat file PNG akan disimpan
 
 Jika Anda belum familiar dengan **DataBar Omni‑Directional barcode**, kode ini mengkodekan GTIN 14‑digit dan banyak digunakan di ritel untuk pemindaian dari orientasi apa pun.

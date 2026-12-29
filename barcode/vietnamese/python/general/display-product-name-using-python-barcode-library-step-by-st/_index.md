@@ -79,7 +79,7 @@ Chúng ta sẽ đi qua toàn bộ quy trình, từ việc nhập module đúng c
 ### Yêu cầu trước
 
 - Python 3.8 hoặc mới hơn (thư viện hỗ trợ 3.6+ nhưng 3.8+ cho bạn các tính năng f‑string).
-- Gói `barcode` đã được cài đặt (`pip install python-barcode` hoặc phiên bản dành cho nhà cung cấp mà bạn đang dùng).
+- Gói `barcode` đã được cài đặt (`pip install aspose-barcode-for-python-via-net` hoặc phiên bản dành cho nhà cung cấp mà bạn đang dùng).
 - Kiến thức cơ bản về việc in ra console.
 
 Không cần bất kỳ phụ thuộc nào khác.

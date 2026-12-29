@@ -67,7 +67,7 @@ Avant de commencer, assurez‑vous d’avoir :
 * Le package `aspose-barcode` (ou toute bibliothèque fournissant `BarcodeGenerator`, `EncodeTypes` et `BarCodeImageFormat`). Installez‑le avec  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Des droits d’écriture sur un dossier où les fichiers PNG seront enregistrés.
 

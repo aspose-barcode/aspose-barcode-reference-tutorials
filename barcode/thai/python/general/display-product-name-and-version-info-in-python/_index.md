@@ -49,7 +49,7 @@ url: /th/python/general/display-product-name-and-version-info-in-python/
 
 **ข้อกำหนดเบื้องต้น**  
 * Python 3.8 หรือใหม่กว่า  
-* เข้าถึงแพ็กเกจ `barcode` (ติดตั้งด้วย `pip install python-barcode` หรือไลบรารีที่ให้ `BuildVersionInfo`)  
+* เข้าถึงแพ็กเกจ `barcode` (ติดตั้งด้วย `pip install aspose-barcode-for-python-via-net` หรือไลบรารีที่ให้ `BuildVersionInfo`)  
 
 ---
 

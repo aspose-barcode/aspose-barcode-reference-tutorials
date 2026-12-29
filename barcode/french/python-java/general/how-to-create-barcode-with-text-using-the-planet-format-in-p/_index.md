@@ -59,7 +59,7 @@ Générer des codes‑barres est une exigence courante pour la logistique, la ge
 Vous pouvez installer le package requis avec :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

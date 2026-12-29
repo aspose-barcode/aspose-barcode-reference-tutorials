@@ -77,7 +77,7 @@ Voordat je begint, zorg ervoor dat je het volgende hebt:
 * De `barcode`‑bibliotheek (of een compatibele fork) beschikbaar in je omgeving. Installeer deze met:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Basiskennis van de Python `print`‑functie en f‑strings.

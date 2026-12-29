@@ -80,7 +80,7 @@ Generování čárového kódu se může zdát jako samostatná záležitost odd
 Knihovna Aspose.BarCode pro Python (prostřednictvím .NET) poskytuje jednoduché API pro mnoho symbologií, včetně čárového kódu Planet použitého v tomto průvodci. Předtím, než začnete, ujistěte se, že máte balíček nainstalovaný:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Použijte virtuální prostředí, abyste se vyhnuli konfliktům verzí s jinými projekty.

@@ -69,7 +69,7 @@ No external services are required—everything runs locally on your machine.
 Before writing any code, add the official Aspose.BarCode package to your environment. The library is distributed via **PyPI**, so you can install it with a single `pip` command.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) to isolate dependencies and avoid version conflicts with other projects.

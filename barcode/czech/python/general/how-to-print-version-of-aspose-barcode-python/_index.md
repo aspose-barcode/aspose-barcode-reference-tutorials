@@ -60,7 +60,7 @@ Na konci budete mít připravený skript, který vytiskne název produktu, hlavn
 Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8 nebo novější.
-- Balíček `aspose-barcode` (nainstalujte pomocí `pip install aspose-barcode`).
+- Balíček `aspose-barcode` (nainstalujte pomocí `pip install aspose-barcode-for-python-via-net`).
 - Terminál nebo IDE, kde můžete spustit krátký skript.
 
 To je vše — žádné speciální proměnné prostředí ani konfigurační soubory nejsou potřeba.
@@ -87,7 +87,7 @@ Balíček `aspose.barcode` obsahuje třídu `BuildVersionInfo`, kterou budeme po
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Krok 2: Získejte informace o verzi sestavení knihovny
@@ -192,7 +192,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

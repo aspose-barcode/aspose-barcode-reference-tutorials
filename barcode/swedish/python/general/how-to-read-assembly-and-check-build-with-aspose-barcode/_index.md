@@ -71,7 +71,7 @@ Du behöver inga speciella miljövariabler; biblioteket fungerar direkt på Wind
 Den officiella Aspose.Barcode‑distributionen för Python publiceras på PyPI. Installera den med `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 När du kör kommandot läggs `aspose.barcode`‑namnutrymmet till i din Python‑miljö. Om du redan har paketet kommer `pip` att bekräfta att den senaste versionen är installerad.
@@ -202,7 +202,7 @@ Raden `import aspose.barcode` kommer att kasta ett `ModuleNotFoundError`. Fånga
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Fungerar detta med äldre versioner av biblioteket?

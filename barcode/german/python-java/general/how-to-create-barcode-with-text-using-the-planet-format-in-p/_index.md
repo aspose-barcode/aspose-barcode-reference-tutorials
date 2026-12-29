@@ -57,7 +57,7 @@ Das Erzeugen von Barcodes ist eine häufige Anforderung für Logistik-, Bestands
 Sie können das benötigte Paket installieren mit:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

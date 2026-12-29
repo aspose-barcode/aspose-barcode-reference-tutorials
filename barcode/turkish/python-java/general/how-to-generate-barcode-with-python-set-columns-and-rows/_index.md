@@ -70,7 +70,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 * `aspose-barcode` paketini (veya aynı deseni izleyen başka bir barkod üreteci) kurmak için internet erişimi.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro ipucu:** Saf‑Python bir uygulamayı tercih ediyorsanız, `python-barcode` paketi de çalışır, ancak şu anda bu öğreticide kullanılan Databar Expanded Stacked sembolojisini desteklememektedir.

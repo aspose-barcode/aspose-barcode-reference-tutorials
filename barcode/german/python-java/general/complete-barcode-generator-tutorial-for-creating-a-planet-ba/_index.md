@@ -66,7 +66,7 @@ Dieses Tutorial deckt alles ab, was zum Generieren eines Planet‑Barcodes mit d
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer
-* `aspose-barcode`‑Paket (Installation mit `pip install aspose-barcode`)
+* `aspose-barcode`‑Paket (Installation mit `pip install aspose-barcode-for-python-via-java`)
 * Schreibrechte für das Verzeichnis, in dem die PNG‑Datei gespeichert wird
 
 Weitere externe Werkzeuge sind nicht erforderlich.

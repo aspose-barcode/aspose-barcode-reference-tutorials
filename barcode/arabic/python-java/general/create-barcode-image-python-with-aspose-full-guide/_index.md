@@ -44,7 +44,7 @@ url: /ar/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 - Python 3.8 أو أحدث مثبت  
-- Aspose.Barcode للبايثون عبر [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode للبايثون عبر [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - إذن كتابة للمجلد الذي سيُحفظ فيه ملف PNG  
 
 هذه المتطلبات المسبقة تضمن تشغيل الكود دون مشاكل في الأذونات أو التوافق.

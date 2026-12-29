@@ -81,7 +81,7 @@ url: /zh/python-java/general/create-barcode-python-full-guide-to-generating-data
 如果尚未安装库，请运行：
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 某些发行版的包名略有不同（例如 `python-barcode-lib`）。如果出现 *ModuleNotFoundError*，请检查 PyPI 页面。
@@ -210,7 +210,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Blank PNG file | Output directory not writable | 使用 `Path(...).mkdir(parents=True, exist_ok=True)` 或更换文件夹。 |
 | “Unsupported image format” error | `BarCodeImageFormat` 值拼写错误 | 确认已导入 `BarCodeImageFormat` 并使用 `Png`（首字母大写）。 |
 | Barcode looks distorted | 列/行组合不适配你的扫描器 | 尝试 3–4 列和 2–3 行；参考扫描器规格。 |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Library version mismatch | 使用 `pip install --upgrade barcode_lib` 升级。 |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Library version mismatch | 使用 `pip install --upgrade aspose-barcode-for-python-via-java` 升级。 |
 
 预先了解这些问题，可让你花更少时间调试，更多时间将条码生成集成到应用中。
 

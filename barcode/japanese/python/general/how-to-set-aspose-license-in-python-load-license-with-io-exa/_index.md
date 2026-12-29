@@ -58,7 +58,7 @@ Aspose.BarCode ライブラリの **Aspose ライセンスの設定方法** が�
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8+ がインストールされていること（例では Python .NET の相互運用性を使用）  
-* `aspose.barcode` パッケージがインストールされていること（`pip install aspose-barcode`）  
+* `aspose.barcode` パッケージがインストールされていること（`pip install aspose-barcode-for-python-via-net`）  
 * 有効な Aspose.BarCode ライセンスファイル（`Aspose.BarCode.Python.NET.lic`）  
 * Python のファイル操作に関する基本的な知識
 

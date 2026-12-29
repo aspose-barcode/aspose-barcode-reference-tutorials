@@ -70,7 +70,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 Ha telepítenie kell a SDK‑t, futtassa:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tipp:** Használjon virtuális környezetet (`python -m venv .venv`) a függőségek elszigeteléséhez.

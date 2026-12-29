@@ -80,7 +80,7 @@ url: /ar/python/general/how-to-create-barcode-png-using-python-step-by-step-guid
 أسهل طريقة **لتحويل النص إلى باركود** في بايثون هي استخدام حزمة **Aspose.BarCode for Python via .NET**، التي تدعم Code 128 مباشرةً.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل في بيئة افتراضية، فعّلها قبل تشغيل الأمر للحفاظ على عزل الاعتمادات.

@@ -71,7 +71,7 @@ El tutorial cubre todo, desde la instalación de la biblioteca requerida hasta e
 * El paquete `extcodetext` (o una biblioteca similar que proporcione `ExtCodetextBuilder`). Instálalo con:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Familiaridad básica con Unicode y valores ECI – ECI 3 corresponde a UTF‑8, ECI 4 a ISO‑8859‑1, etc.

@@ -65,7 +65,7 @@ Planetバーコードの生成は、郵便自動化、在庫管理、物流シ�
 必要なライブラリはpipでインストールできます:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 仮想環境を使用して、依存関係を他のプロジェクトから分離しましょう。

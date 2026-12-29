@@ -77,7 +77,7 @@ Python에서 **DataMatrix 바코드**를 **러시아어 텍스트**와 함께 �
 Aspose.BarCode 라이브러리는 pip를 통해 설치할 수 있습니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Step 1: Build an extended codetext string

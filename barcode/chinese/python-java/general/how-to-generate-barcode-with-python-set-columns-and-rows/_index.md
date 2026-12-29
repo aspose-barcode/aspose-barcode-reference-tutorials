@@ -68,7 +68,7 @@ url: /zh/python-java/general/how-to-generate-barcode-with-python-set-columns-and
 * 能够访问互联网以安装 `aspose-barcode` 包（或任何其他遵循相同模式的条码生成器）。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **专业提示:** 如果您更喜欢纯 Python 实现，`python-barcode` 包也可以使用，但它目前不支持本教程中使用的 Databar Expanded Stacked 符号系统。

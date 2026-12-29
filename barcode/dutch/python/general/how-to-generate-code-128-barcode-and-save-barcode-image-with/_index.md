@@ -47,7 +47,7 @@ Je ziet een compleet, uitvoerbaar script, een uitleg van elke regel, en tips voo
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8+ geïnstalleerd.
-* Het `aspose.barcode`‑pakket (installeren met `pip install aspose-barcode`).
+* Het `aspose.barcode`‑pakket (installeren met `pip install aspose-barcode-for-python-via-net`).
 * Schrijfrechten voor de map waarin de PNG wordt opgeslagen.
 
 De code werkt met elke symbologie die door Aspose.BarCode wordt ondersteund, maar het voorbeeld richt zich op **Code 128** omdat het alfanumerieke data efficiënt codeert en uitgebreide tekenreeksen ondersteunt.

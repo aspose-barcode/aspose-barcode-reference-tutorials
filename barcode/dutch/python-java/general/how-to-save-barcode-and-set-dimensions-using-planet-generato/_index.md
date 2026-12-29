@@ -70,7 +70,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Als je de SDK moet installeren, voer dan uit:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv .venv`) om afhankelijkheden geïsoleerd te houden.

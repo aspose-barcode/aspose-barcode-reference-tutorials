@@ -61,7 +61,7 @@ url: /zh-hant/python-java/general/barcode-generator-example-create-planet-and-rm
 * `aspose-barcode` 套件（或任何提供 `BarcodeGenerator`、`EncodeTypes` 與 `BarCodeImageFormat` 的函式庫）。可使用以下指令安裝  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * 具備寫入 PNG 檔案之資料夾的寫入權限。
 

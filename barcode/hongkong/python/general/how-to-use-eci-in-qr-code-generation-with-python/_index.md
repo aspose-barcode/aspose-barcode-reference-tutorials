@@ -50,7 +50,7 @@ url: /zh-hant/python/general/how-to-use-eci-in-qr-code-generation-with-python/
 使用 pip 安裝函式庫：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **小技巧：** 建議使用虛擬環境，以避免版本衝突。

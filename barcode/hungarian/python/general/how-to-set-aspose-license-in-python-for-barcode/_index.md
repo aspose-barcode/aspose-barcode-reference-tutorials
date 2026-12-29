@@ -68,7 +68,7 @@ A licenc helyes beállítása elengedhetetlen, mert egy nem licencelt Aspose.Bar
 ## Előfeltételek
 
 * Telepítve legyen a Python 3.8 vagy újabb.
-* A **Aspose.BarCode for Python.NET** NuGet csomag telepítve legyen (`pip install aspose-barcode`).
+* A **Aspose.BarCode for Python.NET** NuGet csomag telepítve legyen (`pip install aspose-barcode-for-python-via-net`).
 * Érvényes Aspose licencfájl (`Aspose.BarCode.Python.NET.lic`). Helyezd egy ismert könyvtárba, például `YOUR_DIRECTORY/`.
 * Alapvető ismeretek a Python `io` moduljával kapcsolatban, ha a licencet adatfolyamból szeretnéd betölteni.
 

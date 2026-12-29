@@ -79,7 +79,7 @@ url: /ar/python-java/general/create-barcode-png-in-python-step-by-step-guide/
 توفر Aspose حزمة بايثون صافية تغلف محرك .NET الأساسي الخاص بها. قم بتثبيتها باستخدام `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *لماذا هذه الخطوة مهمة:* توفر الحزمة الفئة `BarcodeGenerator` المستخدمة طوال المثال. تثبيتها عالميًا يضمن أن المفسر يمكنه العثور على التجميع أثناء وقت التشغيل.
@@ -184,7 +184,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |---------|-------|-----|
 | الباركود لا يُمسح | بعد X صغير جدًا (≤ 2 px) | زيادة `x_dimension.pixels` إلى ما لا يقل عن 3 px |
 | الصورة تظهر ضبابية | تم حفظ PNG بدقة DPI منخفضة | استخدم `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` لتحديد 300 DPI (إذا كان مدعومًا) |
-| استثناء `ImportError` | لم يتم تثبيت Aspose.BarCode | نفّذ `pip install aspose-barcode` في نفس بيئة السكريبت الخاص بك |
+| استثناء `ImportError` | لم يتم تثبيت Aspose.BarCode | نفّذ `pip install aspose-barcode-for-python-via-java` في نفس بيئة السكريبت الخاص بك |
 | رمز غير صحيح | استخدمت `EncodeTypes.Code128` بدلاً من `EncodeTypes.Planet` | استبدل بـ `EncodeTypes.Planet` عند إنشاء المولد |
 
 ---

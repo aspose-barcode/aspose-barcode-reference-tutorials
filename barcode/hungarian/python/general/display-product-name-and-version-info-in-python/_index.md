@@ -50,7 +50,7 @@ Sok fejlesztő integrálja a vonalkódolvasási vagy -generálási funkciókat, 
 
 **Előfeltételek**  
 * Python 3.8 vagy újabb.  
-* Hozzáférés a `barcode` csomaghoz (telepítés: `pip install python-barcode` vagy a `BuildVersionInfo`-t biztosító könyvtár).  
+* Hozzáférés a `barcode` csomaghoz (telepítés: `pip install aspose-barcode-for-python-via-net` vagy a `BuildVersionInfo`-t biztosító könyvtár).  
 
 ---
 

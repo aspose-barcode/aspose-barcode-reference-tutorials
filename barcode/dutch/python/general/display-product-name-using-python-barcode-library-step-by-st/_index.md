@@ -80,7 +80,7 @@ We lopen het volledige proces stap voor stap door, van het importeren van de jui
 ### Vereisten
 
 - Python 3.8 of nieuwer (de library ondersteunt 3.6+ maar 3.8+ geeft je f‑string voordelen).
-- Het `barcode` pakket geïnstalleerd (`pip install python-barcode` of de vendor‑specifieke versie die je gebruikt).
+- Het `barcode` pakket geïnstalleerd (`pip install aspose-barcode-for-python-via-net` of de vendor‑specifieke versie die je gebruikt).
 - Basiskennis van afdrukken naar de console.
 
 Geen andere afhankelijkheden vereist.

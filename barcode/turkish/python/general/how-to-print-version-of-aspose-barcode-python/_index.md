@@ -57,7 +57,7 @@ Aspose.Barcode kütüphanesinin **sürümünü nasıl yazdıracağınızı** hat
 ## Önkoşullar
 
 - Python 3.8 veya daha yeni bir sürüm yüklü.
-- `aspose-barcode` paketi (`pip install aspose-barcode` ile kurun).
+- `aspose-barcode` paketi (`pip install aspose-barcode-for-python-via-net` ile kurun).
 - Kısa bir script çalıştırabileceğiniz bir terminal veya IDE.
 
 Hepsi bu—özel ortam değişkenleri veya yapılandırma dosyalarına gerek yok.
@@ -84,7 +84,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Adım 2: Kütüphanenin derleme sürüm bilgilerini alın
@@ -189,7 +189,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

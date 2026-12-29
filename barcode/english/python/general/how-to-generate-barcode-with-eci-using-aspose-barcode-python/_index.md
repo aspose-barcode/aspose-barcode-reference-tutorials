@@ -77,7 +77,7 @@ No external documentation is required; copy the code, run it, and you’ll have 
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.  
-* `aspose-barcode` package installed (`pip install aspose-barcode`).  
+* `aspose-barcode` package installed (`pip install aspose-barcode-for-python-via-net`).  
 * Write permission to the folder where you intend to save the PNG file.
 
 If you’re using a virtual environment, activate it first to keep dependencies isolated.

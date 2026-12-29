@@ -43,7 +43,7 @@ url: /zh/python-java/general/how-to-save-png-from-a-barcode-generator-example-in
 在开始之前，请确保您具备：
 
 * 已安装 Python 3.8 或更高版本。
-* `aspose-barcode` 包（`pip install aspose-barcode`）。
+* `aspose-barcode` 包（`pip install aspose-barcode-for-python-via-java`）。
 * 对计划存放 PNG 文件的目录拥有写入权限。
 
 这些前提条件非常简洁，让您可以专注于 **barcode generator example** 本身。

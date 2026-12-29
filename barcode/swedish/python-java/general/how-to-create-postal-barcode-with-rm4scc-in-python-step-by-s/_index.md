@@ -45,7 +45,7 @@ Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
 * En aktiv Aspose.BarCode for Python‑licens (eller en gratis utvärderingsnyckel).  
-  Installera paketet med `pip install aspose-barcode`.  
+  Installera paketet med `pip install aspose-barcode-for-python-via-java`.  
 * Skrivbehörighet till den katalog där PNG‑filen ska sparas.
 
 Inga ytterligare systembibliotek krävs; biblioteket hanterar all bildbehandling internt.

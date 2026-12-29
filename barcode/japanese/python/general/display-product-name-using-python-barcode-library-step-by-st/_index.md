@@ -80,7 +80,7 @@ We’ll walk through the whole process, from importing the right module to handl
 ### 前提条件
 
 - Python 3.8 以上（ライブラリは 3.6+ をサポートしていますが、3.8+ であれば f‑string が利用可能です）。
-- `barcode` パッケージがインストールされていること（`pip install python-barcode` または使用しているベンダー固有のバージョン）。
+- `barcode` パッケージがインストールされていること（`pip install aspose-barcode-for-python-via-net` または使用しているベンダー固有のバージョン）。
 - コンソールへの出力に関する基本的な知識。
 
 他に依存関係は必要ありません。

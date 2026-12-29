@@ -59,7 +59,7 @@ url: /hi/python/general/how-to-set-aspose-license-in-python-load-license-with-io
 ## आवश्यकताएँ
 
 * Python 3.8+ स्थापित है (उदाहरण में Python .NET इंटरऑपरेबिलिटी का उपयोग किया गया है)
-* `aspose.barcode` पैकेज स्थापित है (`pip install aspose-barcode`)
+* `aspose.barcode` पैकेज स्थापित है (`pip install aspose-barcode-for-python-via-net`)
 * एक वैध Aspose.BarCode लाइसेंस फ़ाइल (`Aspose.BarCode.Python.NET.lic`)
 * Python फ़ाइल हैंडलिंग का बुनियादी परिचय
 

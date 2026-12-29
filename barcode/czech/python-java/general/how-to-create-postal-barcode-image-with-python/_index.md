@@ -76,7 +76,7 @@ Předchozí zkušenosti s API čárových kódů nejsou vyžadovány, ale měli 
 * Internetové připojení pro stažení balíčku Aspose.BarCode.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tip:** Nainstalujte balíček uvnitř virtuálního prostředí, abyste předešli konfliktům verzí s jinými projekty.

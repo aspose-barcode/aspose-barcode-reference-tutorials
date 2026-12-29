@@ -66,7 +66,7 @@ url: /th/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mix
 - ลำดับขั้นตอนที่แม่นยำในการตั้งค่า **QR Code generator** ด้วย Aspose.Barcode.  
 - วิธีบันทึกภาพที่ได้และตรวจสอบเนื้อหาที่ผสมกัน  
 
-**Prerequisites** – คุณต้องมี Python 3.8+, ติดตั้งแพคเกจ `aspose-barcode` (`pip install aspose-barcode`), และโฟลเดอร์ที่สามารถเขียนไฟล์รูปภาพได้. ไม่มีสิ่งอื่นที่จำเป็น.
+**Prerequisites** – คุณต้องมี Python 3.8+, ติดตั้งแพคเกจ `aspose-barcode` (`pip install aspose-barcode-for-python-via-net`), และโฟลเดอร์ที่สามารถเขียนไฟล์รูปภาพได้. ไม่มีสิ่งอื่นที่จำเป็น.
 
 ---
 

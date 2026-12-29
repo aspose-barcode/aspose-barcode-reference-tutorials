@@ -84,7 +84,7 @@ Python 프로젝트에서 **Code128 바코드**를 생성해야 했지만 비‑
 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** `python -m venv venv`와 같은 가상 환경을 사용하면 종속성을 격리할 수 있습니다. 이렇게 하면 다른 프로젝트와의 버전 충돌도 방지됩니다.

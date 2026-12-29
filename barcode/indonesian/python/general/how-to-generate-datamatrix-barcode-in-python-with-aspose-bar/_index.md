@@ -77,7 +77,7 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 Anda dapat menginstal library Aspose.BarCode melalui pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Langkah 1: Membuat string extended codetext

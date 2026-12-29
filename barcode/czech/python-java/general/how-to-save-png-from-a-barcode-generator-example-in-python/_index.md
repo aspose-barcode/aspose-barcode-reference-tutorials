@@ -44,7 +44,7 @@ Kód používá knihovnu Aspose.BarCode for Python, která poskytuje plynulé AP
 ## Požadavky
 
 * Nainstalovaný Python 3.8 nebo novější.
-* Balíček `aspose-barcode` (`pip install aspose-barcode`).
+* Balíček `aspose-barcode` (`pip install aspose-barcode-for-python-via-java`).
 * Oprávnění k zápisu do adresáře, kam plánujete ukládat soubor PNG.
 
 Tyto požadavky jsou minimální, což vám umožní soustředit se na samotný **barcode generator example**.

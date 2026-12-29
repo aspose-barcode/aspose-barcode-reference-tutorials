@@ -56,7 +56,7 @@ Khi đọc xong bài viết, bạn sẽ có một tệp PNG sẵn sàng sử d�
 Nếu bạn đã có môi trường ảo, hãy kích hoạt nó trước khi cài đặt gói.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Ghim phiên bản (`python-barcode-sdk==1.4.2`) để tránh các thay đổi gây lỗi trong các bản phát hành tương lai.

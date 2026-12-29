@@ -51,7 +51,7 @@ Muchos desarrolladores integran funciones de escaneo o generación de códigos d
 
 **Prerequisitos**  
 * Python 3.8 o superior.  
-* Acceso al paquete `barcode` (instálalo con `pip install python-barcode` o la biblioteca que proporcione `BuildVersionInfo`).  
+* Acceso al paquete `barcode` (instálalo con `pip install aspose-barcode-for-python-via-net` o la biblioteca que proporcione `BuildVersionInfo`).  
 
 ---
 

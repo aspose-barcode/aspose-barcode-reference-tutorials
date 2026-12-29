@@ -44,7 +44,7 @@ url: /zh/python-java/general/create-barcode-image-python-with-aspose-full-guide/
 在开始之前，请确保您具备以下条件：
 
 - 已安装 Python 3.8 或更高版本  
-- 通过 [pip](https://pypi.org/project/aspose-barcode/) 安装 Aspose.Barcode (`pip install aspose-barcode`)  
+- 通过 [pip](https://pypi.org/project/aspose-barcode/) 安装 Aspose.Barcode (`pip install aspose-barcode-for-python-via-java`)  
 - 对将要保存 PNG 的目录拥有写入权限  
 
 这些前置条件可确保代码在没有权限或兼容性问题的情况下运行。

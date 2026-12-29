@@ -75,7 +75,7 @@ url: /el/python-java/general/how-to-create-postal-barcode-image-with-python/
 * Σύνδεση στο Internet για λήψη του πακέτου Aspose.BarCode.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Εγκαταστήστε το πακέτο μέσα σε ένα εικονικό περιβάλλον για να αποφύγετε συγκρούσεις εκδόσεων με άλλα έργα.

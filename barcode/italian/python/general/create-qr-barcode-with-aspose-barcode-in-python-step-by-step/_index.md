@@ -63,7 +63,7 @@ L’esempio mostra anche come visualizzare la versione della libreria, il che ti
 Prima di iniziare, assicurati di avere:
 
 - Python 3.8+ installato.
-- Il pacchetto `aspose-barcode` (installalo con `pip install aspose-barcode`).
+- Il pacchetto `aspose-barcode` (installalo con `pip install aspose-barcode-for-python-via-net`).
 - Familiarità di base con la sintassi di Python.
 - Permessi di scrittura nella directory di output dove verrà salvato il file PNG.
 

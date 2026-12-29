@@ -52,7 +52,7 @@ Python에서 **databar stacked omnidirectional** 바코드를 생성해야 했�
 ### 사전 요구 사항
 
 - Python 3.8+ (사용하는 라이브러리는 순수 Python이며, 컴파일된 휠이 필요 없습니다).  
-- `barcode-generator` 패키지 (`pip install barcode-generator` 로 설치).  
+- `aspose-barcode-for-python-via-java` 패키지 (`pip install aspose-barcode-for-python-via-java` 로 설치).  
 - 쓰기 가능한 폴더 – 스크립트가 두 개의 PNG 이미지를 해당 폴더에 저장합니다.
 
 기본적인 Python import와 객체 지향 코드를 다루는 데 익숙하다면 바로 시작할 준비가 된 것입니다.

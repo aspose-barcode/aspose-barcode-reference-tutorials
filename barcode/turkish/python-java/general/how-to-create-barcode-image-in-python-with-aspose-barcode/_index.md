@@ -69,7 +69,7 @@ Harici hizmetlere gerek yok—her şey makinenizde yerel olarak çalışır.
 Kod yazmadan önce, resmi Aspose.BarCode paketini ortamınıza ekleyin. Kütüphane **PyPI** üzerinden dağıtılır, bu yüzden tek bir `pip` komutuyla kurabilirsiniz.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Bağımlılıkları izole etmek ve diğer projelerle sürüm çakışmalarını önlemek için sanal ortam (`python -m venv venv`) kullanın.

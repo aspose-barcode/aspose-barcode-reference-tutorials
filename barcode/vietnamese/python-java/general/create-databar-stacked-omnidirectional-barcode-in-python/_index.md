@@ -53,7 +53,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ,
 ### Yêu cầu trước
 
 - Python 3.8+ (thư viện chúng tôi dùng là pure‑Python, không cần bánh xe biên dịch).  
-- Gói `barcode-generator` (cài đặt bằng `pip install barcode-generator`).  
+- Gói `aspose-barcode-for-python-via-java` (cài đặt bằng `pip install aspose-barcode-for-python-via-java`).  
 - Một thư mục bạn có thể ghi – script sẽ ghi hai hình PNG vào đó.
 
 Nếu bạn đã quen với các import cơ bản của Python và mã hướng đối tượng, bạn đã sẵn sàng.

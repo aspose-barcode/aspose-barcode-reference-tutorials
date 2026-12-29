@@ -63,7 +63,7 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který ukazu
 
 * Python 3.8+ nainstalován (kód funguje na Windows, macOS a Linux)
 * Aktivní licence Aspose.BarCode pro Python via .NET (můžete začít s bezplatnou zkušební verzí)
-* `pip install aspose-barcode` spuštěno ve vašem virtuálním prostředí
+* `pip install aspose-barcode-for-python-via-java` spuštěno ve vašem virtuálním prostředí
 * Složka, do které můžete zapisovat – v příkladech ji nazveme `YOUR_DIRECTORY`
 
 Žádné další balíčky třetích stran nejsou vyžadovány.
@@ -73,7 +73,7 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který ukazu
 Nejprve potřebujeme samotnou knihovnu. Spusťte to jednou ve vašem terminálu:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Nyní můžeme importovat třídy, které budeme používat. Toto je část, kde **jak generovat čárový kód** opravdu začíná, protože bez správných importů nemůžete ani volat generátor.
@@ -214,7 +214,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|-----------------------|--------|
 | Čárový kód v uloženém PNG vypadá rozmazaně | `x_dimension` je příliš nízký pro cílové DPI | Zvyšte `x_dimension` nebo po uložení obrázek zvětšete |
 | Skener odmítá načíst prázdný čárový kód | `filled_bars = False` není podporováno některými staršími skenery | Použijte výchozí vyplněnou verzi pro maximální kompatibilitu |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode není nainstalován nebo neodpovídá .NET runtime | Přeinstalujte pomocí `pip install aspose-barcode` a ujistěte se, že je přítomen .NET Core runtime |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode není nainstalován nebo neodpovídá .NET runtime | Přeinstalujte pomocí `pip install aspose-barcode-for-python-via-java` a ujistěte se, že je přítomen .NET Core runtime |
 
 ## Shrnutí: Co jsme pokryli
 

@@ -79,7 +79,7 @@ Python 애플리케이션에서 **바코드 생성 방법**이 필요하다면, 
 Python용 Aspose.BarCode 라이브러리(.NET 기반)는 이 가이드에서 사용한 Planet 바코드를 포함한 다양한 심볼에 대한 직관적인 API를 제공합니다. 시작하기 전에 패키지가 설치되어 있는지 확인하세요:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **프로 팁:** 다른 프로젝트와의 버전 충돌을 피하려면 가상 환경을 사용하세요.

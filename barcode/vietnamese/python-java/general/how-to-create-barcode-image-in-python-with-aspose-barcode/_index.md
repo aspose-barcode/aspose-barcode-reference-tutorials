@@ -69,7 +69,7 @@ Không cần dịch vụ bên ngoài — mọi thứ chạy cục bộ trên má
 Trước khi viết bất kỳ mã nào, hãy thêm gói Aspose.BarCode chính thức vào môi trường của bạn. Thư viện được phân phối qua **PyPI**, vì vậy bạn có thể cài đặt nó bằng một lệnh `pip` duy nhất.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc và tránh xung đột phiên bản với các dự án khác.

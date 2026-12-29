@@ -45,7 +45,7 @@ Creating QR codes is a common requirement for ticketing systems, mobile payments
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* The `aspose-barcode` package. Install it with `pip install aspose-barcode`.
+* The `aspose-barcode` package. Install it with `pip install aspose-barcode-for-python-via-net`.
 * Write permission to the directory where the barcode image will be stored.
 
 No additional external services are required; the entire process runs locally.

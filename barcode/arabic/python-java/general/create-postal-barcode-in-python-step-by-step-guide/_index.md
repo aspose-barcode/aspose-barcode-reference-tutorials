@@ -56,7 +56,7 @@ url: /ar/python-java/general/create-postal-barcode-in-python-step-by-step-guide/
 إذا كان لديك بيئة افتراضية بالفعل، فعّلها قبل تثبيت الحزمة.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **نصيحة احترافية:** قم بتثبيت نسخة محددة (`python-barcode-sdk==1.4.2`) لتجنب التغييرات المكسرة في الإصدارات المستقبلية.

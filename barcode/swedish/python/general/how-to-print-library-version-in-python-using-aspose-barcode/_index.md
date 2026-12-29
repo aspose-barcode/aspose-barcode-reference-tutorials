@@ -74,7 +74,7 @@ Dessa krav är minimala, så du kan prova exemplet på vilken plattform som hels
 Det första steget är att lägga till Aspose.Barcode‑paketet i din miljö. Kör följande kommando i din terminal:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Att installera paketet säkerställer att `aspose.barcode`‑modulen är tillgänglig för import, vilket är nödvändigt för att senare kunna **print library version python** i handledningen.
@@ -163,8 +163,8 @@ Detta kodstycke demonstrerar ett praktiskt användningsfall av **get major minor
 
 | Fallgropar | Vad händer | Lösning |
 |------------|------------|---------|
-| Glömmer att installera paketet | `ModuleNotFoundError: No module named 'aspose'` | Kör `pip install aspose-barcode` innan du importerar. |
-| Använder en föråldrad SDK | Versionsfält kan saknas eller ha bytt namn | Uppgradera med `pip install -U aspose-barcode`. |
+| Glömmer att installera paketet | `ModuleNotFoundError: No module named 'aspose'` | Kör `pip install aspose-barcode-for-python-via-net` innan du importerar. |
+| Använder en föråldrad SDK | Versionsfält kan saknas eller ha bytt namn | Uppgradera med `pip install -U aspose-barcode-for-python-via-net`. |
 | Litar på `__version__`‑attributet | Inte alla Aspose‑paket exponerar `__version__` | Använd alltid `BuildVersionInfo()` för att **extract product version** på ett pålitligt sätt. |
 
 Genom att hantera dessa problem säkerställer du att ditt skript alltid **print library version python** korrekt, oavsett miljöförändringar.

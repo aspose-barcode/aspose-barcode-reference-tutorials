@@ -55,7 +55,7 @@ GroupDocs API の事前知識は不要です。Python の基本が分かって�
 開始する前に以下を確認してください：
 
 * Python 3.8 以上がインストール済み
-* `groupdocs.barcode` パッケージ（`pip install groupdocs-barcode`）  
+* `aspose-barcode-for-python-via-java` パッケージ（`pip install aspose-barcode-for-python-via-java`）  
 * PNG ファイルを書き込むフォルダーへの書き込み権限
 
 **DataBar Omni‑Directional バーコード** に馴染みがない場合、これは 14 桁の GTIN をエンコードし、任意の向きからスキャンできるため小売業で広く使用されています。

@@ -82,7 +82,7 @@ url: /el/python/general/display-product-name-using-python-barcode-library-step-b
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο (η βιβλιοθήκη υποστηρίζει 3.6+ αλλά το 3.8+ προσφέρει f‑string δυνατότητες).
-- Το πακέτο `barcode` εγκατεστημένο (`pip install python-barcode` ή η έκδοση του προμηθευτή που χρησιμοποιείτε).
+- Το πακέτο `barcode` εγκατεστημένο (`pip install aspose-barcode-for-python-via-net` ή η έκδοση του προμηθευτή που χρησιμοποιείτε).
 - Βασική εξοικείωση με την εκτύπωση στο console.
 
 Δεν απαιτούνται άλλες εξαρτήσεις.

@@ -74,7 +74,7 @@ Persyaratan ini minimal, sehingga Anda dapat mencoba contoh ini di platform apa 
 Langkah pertama adalah menambahkan paket Aspose.Barcode ke lingkungan Anda. Jalankan perintah berikut di terminal Anda:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Menginstal paket memastikan modul `aspose.barcode` tersedia untuk diimpor, yang penting agar Anda dapat **mencetak versi pustaka python** nanti dalam tutorial.
@@ -163,8 +163,8 @@ Potongan kode ini mendemonstrasikan penggunaan praktis nilai **mengambil versi m
 
 | Kesalahan | Apa yang terjadi | Solusi |
 |-----------|------------------|--------|
-| Lupa menginstal paket | `ModuleNotFoundError: No module named 'aspose'` | Jalankan `pip install aspose-barcode` sebelum mengimpor. |
-| Menggunakan SDK yang usang | Bidang versi mungkin hilang atau berganti nama | Perbarui dengan `pip install -U aspose-barcode`. |
+| Lupa menginstal paket | `ModuleNotFoundError: No module named 'aspose'` | Jalankan `pip install aspose-barcode-for-python-via-net` sebelum mengimpor. |
+| Menggunakan SDK yang usang | Bidang versi mungkin hilang atau berganti nama | Perbarui dengan `pip install -U aspose-barcode-for-python-via-net`. |
 | Mengandalkan atribut `__version__` | Tidak semua paket Aspose menyediakan `__version__` | Selalu gunakan `BuildVersionInfo()` untuk **mengekstrak versi produk** secara andal. |
 
 Menangani masalah ini memastikan skrip Anda selalu **mencetak versi pustaka python** dengan benar, terlepas dari perubahan lingkungan.

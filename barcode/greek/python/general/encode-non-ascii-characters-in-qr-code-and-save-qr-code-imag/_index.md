@@ -57,7 +57,7 @@ url: /el/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-code-
 Μπορείτε να εγκαταστήσετε το SDK με pip (αντικαταστήστε `barcode-sdk` με το πραγματικό όνομα του πακέτου):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Βήμα 1: Δημιουργία ενός extended codetext builder

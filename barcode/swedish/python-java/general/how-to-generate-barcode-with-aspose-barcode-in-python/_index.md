@@ -65,7 +65,7 @@ Innan vi sätter igång, se till att du har:
 
 * Python 3.8+ installerat (koden fungerar på Windows, macOS och Linux)
 * En aktiv Aspose.BarCode‑licens för Python via .NET (du kan börja med en gratis provperiod)
-* `pip install aspose-barcode` körd i din virtuella miljö
+* `pip install aspose-barcode-for-python-via-java` körd i din virtuella miljö
 * En mapp du kan skriva till – vi kallar den `YOUR_DIRECTORY` i exemplen
 
 Inga andra tredjepartspaket behövs.
@@ -75,7 +75,7 @@ Inga andra tredjepartspaket behövs.
 Först och främst: vi behöver själva biblioteket. Kör detta en gång i din terminal:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Nu kan vi importera klasserna vi ska använda. Här börjar **hur man genererar streckkod** på riktigt, för utan rätt imports kan du inte ens anropa generatorn.
@@ -216,7 +216,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-------|
 | Streckkoden ser suddig ut i den sparade PNG‑filen | `x_dimension` för låg för mål‑DPI | Öka `x_dimension` eller skala upp bilden efter sparning |
 | Skannern vägrar läsa den tomma streckkoden | `filled_bars = False` stöds inte av vissa äldre skannrar | Använd den standardfyllda versionen för maximal kompatibilitet |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode är inte installerat eller .NET‑runtime‑versionen matchar inte | Installera om med `pip install aspose-barcode` och säkerställ att .NET Core‑runtime finns |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode är inte installerat eller .NET‑runtime‑versionen matchar inte | Installera om med `pip install aspose-barcode-for-python-via-java` och säkerställ att .NET Core‑runtime finns |
 
 ## Sammanfattning: Vad vi gick igenom
 

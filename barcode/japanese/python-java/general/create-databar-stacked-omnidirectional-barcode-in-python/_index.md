@@ -50,7 +50,7 @@ Pythonで **databar stacked omnidirectional** バーコードを **作成した�
 ### 前提条件
 
 - Python 3.8+（使用するライブラリは純粋な Python 実装で、コンパイル済みホイールは不要）  
-- `barcode-generator` パッケージ（`pip install barcode-generator` でインストール）  
+- `aspose-barcode-for-python-via-java` パッケージ（`pip install aspose-barcode-for-python-via-java` でインストール）  
 - 書き込み可能なフォルダー – スクリプトはそこに PNG 画像を 2 枚出力します  
 
 基本的な Python のインポートやオブジェクト指向コードに慣れていれば、すぐに取り掛かれます。

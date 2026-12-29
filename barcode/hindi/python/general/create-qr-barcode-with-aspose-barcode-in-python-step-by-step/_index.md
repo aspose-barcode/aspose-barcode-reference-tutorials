@@ -62,7 +62,7 @@ url: /hi/python/general/create-qr-barcode-with-aspose-barcode-in-python-step-by-
 ## पूर्वापेक्षाएँ
 
 - Python 3.8+ स्थापित हो।
-- `aspose-barcode` पैकेज (इंस्टॉल करने के लिए `pip install aspose-barcode`)।
+- `aspose-barcode` पैकेज (इंस्टॉल करने के लिए `pip install aspose-barcode-for-python-via-net`)।
 - Python सिंटैक्स की मूल समझ।
 - PNG फ़ाइल को सहेजने वाले आउटपुट डायरेक्टरी में लिखने की अनुमति।
 

@@ -57,7 +57,7 @@ The only third‑party dependency is **Aspose.BarCode for Python via .NET**, whi
 Aspose.BarCode provides the `BarcodeGenerator` class used in the example code. Install the package with `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 The package includes the necessary .NET runtime bindings, so you do not need to install the .NET SDK separately.
@@ -184,7 +184,7 @@ Both images display a valid Omni‑directional DataBar that can be scanned by st
 
 | 문제 | 원인 | 해결 방법 |
 |-------|--------|-----|
-| `ImportError: No module named aspose` | Aspose.BarCode가 설치되지 않았거나 다른 환경에 설치되었습니다. | 올바른 가상 환경을 활성화하고 `pip install aspose-barcode`를 실행하십시오. |
+| `ImportError: No module named aspose` | Aspose.BarCode가 설치되지 않았거나 다른 환경에 설치되었습니다. | 올바른 가상 환경을 활성화하고 `pip install aspose-barcode-for-python-via-java`를 실행하십시오. |
 | `PermissionError` when saving | 스크립트가 대상 폴더에 대한 쓰기 권한이 없습니다. | 자신이 소유한 디렉터리를 선택하거나 적절한 권한으로 스크립트를 실행하십시오. |
 | Barcode does not scan | X‑dimension이 너무 낮거나 종횡비가 스캐너와 호환되지 않습니다. | `x_dimension.pixels`를 3 또는 4로 늘리고, 다양한 `aspect_ratio` 값(예: 20, 25)을 테스트하십시오. |
 | Missing .NET runtime | Aspose.BarCode는 Windows/Linux에서 .NET 런타임에 의존합니다. | Microsoft 사이트에서 최신 .NET 런타임을 설치하십시오; 패키지 문서에 플랫폼별 가이드가 제공됩니다. |

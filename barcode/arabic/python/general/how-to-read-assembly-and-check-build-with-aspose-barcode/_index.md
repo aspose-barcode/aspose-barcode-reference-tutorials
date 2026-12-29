@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-read-assembly-and-check-build-with-aspose-barcode
 التوزيع الرسمي لـ Aspose.Barcode للغة Python منشور على PyPI. قم بتثبيته باستخدام `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 يضيف هذا الأمر مساحة الاسم `aspose.barcode` إلى بيئة Python الخاصة بك. إذا كان لديك الحزمة بالفعل، سيتأكد `pip` من أن أحدث إصدار مثبت.
@@ -201,7 +201,7 @@ print("Release date:", info["release_date"])
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### هل يعمل هذا مع إصدارات أقدم من المكتبة؟

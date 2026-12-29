@@ -86,7 +86,7 @@ Om någon av dessa punkter känns obekanta, oroa dig inte—installationen av pa
 Öppna din terminal och kör:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Proffstips:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroenden isolerade. Detta förhindrar också versionskonflikter med andra projekt.

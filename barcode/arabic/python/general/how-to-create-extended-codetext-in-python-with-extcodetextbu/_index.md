@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-create-extended-codetext-in-python-with-extcodete
 * حزمة `extcodetext` (أو مكتبة مشابهة توفر `ExtCodetextBuilder`). قم بتثبيتها باستخدام:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * إلمام أساسي بـ Unicode وقيم ECI – ECI 3 يطابق UTF‑8، ECI 4 يطابق ISO‑8859‑1، إلخ.

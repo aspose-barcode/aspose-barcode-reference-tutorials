@@ -69,7 +69,7 @@ url: /el/python-java/general/create-barcode-from-string-in-python-with-aspose-ba
 Η Aspose παρέχει μια καθαρή βιβλιοθήκη Python που διαχειρίζεται όλες τις κοινές συμβολές barcode, συμπεριλαμβανομένου του Code 128. Εγκαταστήστε την με pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Pro tip:* Καθορίστε την έκδοση (π.χ., `aspose-barcode==23.9`) για να αποφύγετε απροσδόκητες αλλαγές που σπάζουν την παραγωγή.

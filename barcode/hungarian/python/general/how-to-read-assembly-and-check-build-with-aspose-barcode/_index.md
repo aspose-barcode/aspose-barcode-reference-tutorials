@@ -73,7 +73,7 @@ Nem szükséges semmilyen speciális környezeti változó; a könyvtár azonnal
 Az Aspose.Barcode hivatalos Python disztribúciója a PyPI-n érhető el. Telepítsd a `pip`‑el:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Ez a parancs hozzáadja az `aspose.barcode` névteret a Python környezetedhez. Ha már telepítve van a csomag, a `pip` jelzi, hogy a legújabb verzió van jelen.
@@ -204,7 +204,7 @@ Az `import aspose.barcode` sor `ModuleNotFoundError`‑t dob. Fogd el a kivétel
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Működik ez a könyvtár régebbi verzióival is?

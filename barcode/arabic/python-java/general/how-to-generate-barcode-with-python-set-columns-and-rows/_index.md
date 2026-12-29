@@ -70,7 +70,7 @@ url: /ar/python-java/general/how-to-generate-barcode-with-python-set-columns-and
 * اتصال بالإنترنت لتثبيت حزمة `aspose-barcode` (أو أي مولّد باركود آخر يتبع نفس النمط).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **نصيحة احترافية:** إذا كنت تفضّل تنفيذًا بحتًا بلغة Python، فإن حزمة `python-barcode` تعمل أيضًا، لكنها لا تدعم حاليًا ترميز Databar Expanded Stacked المستخدم في هذا الدرس.

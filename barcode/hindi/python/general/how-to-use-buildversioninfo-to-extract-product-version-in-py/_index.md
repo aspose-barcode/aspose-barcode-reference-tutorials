@@ -49,7 +49,7 @@ url: /hi/python/general/how-to-use-buildversioninfo-to-extract-product-version-i
 यदि आपने अभी तक लाइब्रेरी इंस्टॉल नहीं की है, तो चलाएँ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 नीचे दिए गए चरण मानते हैं कि पैकेज आपके वातावरण में उपलब्ध है।
@@ -173,7 +173,7 @@ if __name__ == "__main__":
 | **यदि मुझे वर्ज़न को JSON पेलोड में चाहिए तो?** | डिक्शनरी को सीरियलाइज़ करें: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **क्या मैं प्रोग्रामेटिकली वर्ज़न की तुलना कर सकता हूँ?** | `major_version` और `minor_version` को इंटीजर में बदलें और आवश्यकता अनुसार `<` या `>` का उपयोग करें। |
 | **क्या यह Linux/macOS पर काम करता है?** | हाँ। Aspose.BarCode द्वारा उपयोग किया गया .NET कोर रनटाइम क्रॉस‑प्लेटफ़ॉर्म है, इसलिए वही Python कोड हर जगह चलता है। |
-| **यदि Aspose इंस्टॉल नहीं है तो कैसे हैंडल करें?** | इम्पोर्ट को try/except ब्लॉक में रैप करें और एक उपयोगी एरर मैसेज दें: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **यदि Aspose इंस्टॉल नहीं है तो कैसे हैंडल करें?** | इम्पोर्ट को try/except ब्लॉक में रैप करें और एक उपयोगी एरर मैसेज दें: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## प्रोडक्शन उपयोग के टिप्स
 

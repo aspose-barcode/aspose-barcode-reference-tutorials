@@ -70,7 +70,7 @@ Programatické generování čárových kódů vás ušetří ručního návrhu 
 Před psaním jakéhokoli kódu přidejte oficiální balíček Aspose.BarCode do svého prostředí. Knihovna je distribuována přes **PyPI**, takže ji můžete nainstalovat jediným příkazem `pip`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`) k izolaci závislostí a vyhněte se konfliktům verzí s jinými projekty.

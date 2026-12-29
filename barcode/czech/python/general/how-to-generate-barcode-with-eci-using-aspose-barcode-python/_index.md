@@ -79,7 +79,7 @@ Externí dokumentace není potřeba; zkopírujte kód, spusťte jej a získáte 
 Předtím, než začnete, ujistěte se, že máte:
 
 * Nainstalovaný Python 3.8 nebo novější.  
-* Nainstalovaný balíček `aspose-barcode` (`pip install aspose-barcode`).  
+* Nainstalovaný balíček `aspose-barcode` (`pip install aspose-barcode-for-python-via-net`).  
 * Oprávnění k zápisu do složky, kam chcete uložit PNG soubor.
 
 Pokud používáte virtuální prostředí, nejprve jej aktivujte, aby byly závislosti izolovány.

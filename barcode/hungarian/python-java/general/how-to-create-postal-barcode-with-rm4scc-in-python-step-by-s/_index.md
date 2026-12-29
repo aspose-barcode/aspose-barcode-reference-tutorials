@@ -48,7 +48,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy a következők telepítve vannak
 
 * Python 3.8 vagy újabb.
 * Aktív Aspose.BarCode for Python licenc (vagy egy ingyenes értékelő kulcs).  
-  Telepítsd a csomagot a `pip install aspose-barcode` paranccsal.
+  Telepítsd a csomagot a `pip install aspose-barcode-for-python-via-java` paranccsal.
 * Írási jogosultság a könyvtárhoz, ahová a PNG-t menteni fogod.
 
 További rendszerkönyvtárak nem szükségesek; a könyvtár belsőleg kezeli a képfeldolgozást.

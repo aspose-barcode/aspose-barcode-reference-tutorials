@@ -60,7 +60,7 @@ Obter a licença corretamente elimina a marca d'água de avaliação e desbloque
 ## Pré-requisitos
 
 * Python 3.8+ instalado (o exemplo usa interoperabilidade Python .NET)
-* O pacote `aspose.barcode` instalado (`pip install aspose-barcode`)
+* O pacote `aspose.barcode` instalado (`pip install aspose-barcode-for-python-via-net`)
 * Um arquivo de licença Aspose.BarCode válido (`Aspose.BarCode.Python.NET.lic`)
 * Familiaridade básica com manipulação de arquivos em Python
 

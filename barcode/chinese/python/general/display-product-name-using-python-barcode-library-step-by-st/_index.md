@@ -76,7 +76,7 @@ url: /zh/python/general/display-product-name-using-python-barcode-library-step-b
 ### 前置条件
 
 - Python 3.8 或更高（库支持 3.6+，但 3.8+ 可使用 f‑string）。
-- 已安装 `barcode` 包（`pip install python-barcode` 或你使用的供应商特定版本）。
+- 已安装 `barcode` 包（`pip install aspose-barcode-for-python-via-net` 或你使用的供应商特定版本）。
 - 基本的控制台打印使用经验。
 
 除此之外无需其他依赖。

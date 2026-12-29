@@ -45,7 +45,7 @@ A kód az Aspose.BarCode for Python könyvtárat használja, amely egy folyékon
 Mielőtt elkezdenéd, győződj meg róla, hogy a következők telepítve vannak:
 
 * Python 3.8 vagy újabb.
-* Az `aspose-barcode` csomag (`pip install aspose-barcode`).
+* Az `aspose-barcode` csomag (`pip install aspose-barcode-for-python-via-java`).
 * Írási jogosultság a könyvtárhoz, ahová a PNG fájlt menteni szeretnéd.
 
 Ezek az előfeltételek minimálisak, így a **vonalkód‑generátor példa** magára koncentrálhatsz.

@@ -58,7 +58,7 @@ url: /ar/python/general/how-to-set-aspose-license-in-python-load-license-with-io
 ## المتطلبات المسبقة
 
 * Python 3.8+ مثبت (المثال يستخدم التوافقية بين Python .NET)
-* حزمة `aspose.barcode` مثبتة (`pip install aspose-barcode`)
+* حزمة `aspose.barcode` مثبتة (`pip install aspose-barcode-for-python-via-net`)
 * ملف ترخيص Aspose.BarCode صالح (`Aspose.BarCode.Python.NET.lic`)
 * إلمام أساسي بمعالجة الملفات في بايثون
 

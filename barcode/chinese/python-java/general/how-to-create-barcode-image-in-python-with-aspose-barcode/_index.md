@@ -67,7 +67,7 @@ url: /zh/python-java/general/how-to-create-barcode-image-in-python-with-aspose-b
 在编写任何代码之前，请先将官方的 Aspose.BarCode 包添加到您的环境中。该库通过 **PyPI** 分发，您只需一条 `pip` 命令即可安装。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv venv`）来隔离依赖，避免与其他项目的版本冲突。

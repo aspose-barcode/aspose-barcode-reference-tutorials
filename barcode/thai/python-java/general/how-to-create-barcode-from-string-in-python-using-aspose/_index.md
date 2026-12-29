@@ -45,7 +45,7 @@ url: /th/python-java/general/how-to-create-barcode-from-string-in-python-using-a
 
 - Python 3.8+ ติดตั้งบนเครื่องของคุณ  
 - ใบอนุญาต Aspose.Barcode for Python ที่ใช้งานได้ (รุ่นทดลองฟรีใช้เพื่อการประเมิน)  
-- รัน `pip install aspose-barcode` ในสภาพแวดล้อมเสมือนของคุณ  
+- รัน `pip install aspose-barcode-for-python-via-java` ในสภาพแวดล้อมเสมือนของคุณ  
 
 สิ่งเหล่านี้จะทำให้โค้ดทำงานโดยไม่มีข้อผิดพลาดในการนำเข้า
 

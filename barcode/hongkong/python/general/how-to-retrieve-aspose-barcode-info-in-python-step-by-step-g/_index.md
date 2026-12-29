@@ -54,7 +54,7 @@ url: /zh-hant/python/general/how-to-retrieve-aspose-barcode-info-in-python-step-
 第一步是將 Aspose.Barcode 函式庫加入您的環境。使用 `pip` 取得最新的穩定版釋出：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 執行此指令會註冊 `aspose.barcode` 命名空間，其中包含稍後教學會用到的 `BuildVersionInfo` 類別。若遇到權限錯誤，可加入 `--user` 參數或在虛擬環境中執行指令。
@@ -127,7 +127,7 @@ Release date: 2023-12-01
 
 | 症狀 | 可能原因 | 解決方法 |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | 套件未安裝或安裝於不同的環境 | 在使用中的虛擬環境內重新執行 `pip install aspose-barcode` |
+| `ModuleNotFoundError: No module named 'aspose'` | 套件未安裝或安裝於不同的環境 | 在使用中的虛擬環境內重新執行 `pip install aspose-barcode-for-python-via-net` |
 | 版本欄位為空字串 | 使用省略中繼資料的精簡「lite」版建置 | 從 PyPI 安裝完整套件；lite 版不會公開 `BuildVersionInfo` |
 | 版本號不符預期 | `PYTHONPATH` 中存在多個 Aspose.Barcode 版本 | 從 `site‑packages` 移除較舊的副本或清理虛擬環境 |
 

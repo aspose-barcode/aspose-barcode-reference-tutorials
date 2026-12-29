@@ -87,7 +87,7 @@ Pokud některá z těchto položek není známá, nebojte se—instalace balíč
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), abyste udrželi závislosti izolované. To také zabrání konfliktům verzí s jinými projekty.

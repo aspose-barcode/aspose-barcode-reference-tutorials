@@ -54,7 +54,7 @@ Phụ thuộc bên thứ ba duy nhất là **Aspose.BarCode for Python via .NET*
 Aspose.BarCode cung cấp lớp `BarcodeGenerator` được sử dụng trong mã mẫu. Cài đặt gói bằng `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Gói này bao gồm các binding runtime .NET cần thiết, vì vậy bạn không cần cài đặt .NET SDK riêng.
@@ -181,7 +181,7 @@ Cả hai hình ảnh đều hiển thị một Omni‑directional DataBar hợp 
 
 | Vấn đề | Nguyên nhân | Cách khắc phục |
 |-------|------------|----------------|
-| `ImportError: No module named aspose` | Aspose.BarCode chưa được cài đặt hoặc được cài trong môi trường khác. | Kích hoạt môi trường ảo đúng và chạy `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Aspose.BarCode chưa được cài đặt hoặc được cài trong môi trường khác. | Kích hoạt môi trường ảo đúng và chạy `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` khi lưu | Script không có quyền ghi vào thư mục đích. | Chọn thư mục bạn sở hữu hoặc chạy script với quyền thích hợp. |
 | Mã vạch không quét được | Kích thước X quá thấp hoặc tỷ lệ khung hình không phù hợp với máy quét. | Tăng `x_dimension.pixels` lên 3 hoặc 4, và thử các giá trị `aspect_ratio` khác (ví dụ: 20, 25). |
 | Thiếu runtime .NET | Aspose.BarCode phụ thuộc vào runtime .NET trên Windows/Linux. | Cài đặt runtime .NET mới nhất từ trang Microsoft; tài liệu gói cung cấp hướng dẫn cho từng nền tảng. |

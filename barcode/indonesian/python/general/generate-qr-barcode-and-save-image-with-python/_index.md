@@ -46,7 +46,7 @@ Membuat QR code adalah kebutuhan umum untuk sistem tiket, pembayaran seluler, da
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Paket `aspose-barcode`. Instal dengan `pip install aspose-barcode`.
+* Paket `aspose-barcode`. Instal dengan `pip install aspose-barcode-for-python-via-net`.
 * Izin menulis ke direktori tempat gambar barcode akan disimpan.
 
 Tidak ada layanan eksternal tambahan yang diperlukan; seluruh proses berjalan secara lokal.

@@ -60,7 +60,7 @@ Aucune expérience préalable avec l’API GroupDocs n’est requise — il suff
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé
-* paquet `groupdocs.barcode` (`pip install groupdocs-barcode`)  
+* paquet `aspose-barcode-for-python-via-java` (`pip install aspose-barcode-for-python-via-java`)  
 * Permission d’écriture sur un dossier où les fichiers PNG seront enregistrés
 
 Si vous ne connaissez pas le **code‑barres DataBar Omni‑Directional**, il encode un GTIN à 14 chiffres et est largement utilisé dans le commerce de détail pour la lecture sous n’importe quelle orientation.

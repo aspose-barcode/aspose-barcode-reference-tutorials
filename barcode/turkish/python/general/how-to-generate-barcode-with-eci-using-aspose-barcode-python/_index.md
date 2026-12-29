@@ -79,7 +79,7 @@ Harici bir dokümantasyona gerek yok; kodu kopyalayın, çalıştırın ve ECI 2
 Before you start, make sure you have:
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.  
-* `aspose-barcode` paketi yüklü (`pip install aspose-barcode`).  
+* `aspose-barcode` paketi yüklü (`pip install aspose-barcode-for-python-via-net`).  
 * PNG dosyasını kaydetmek istediğiniz klasöre yazma izni.
 
 Bir sanal ortam kullanıyorsanız, bağımlılıkları izole tutmak için önce onu etkinleştirin.

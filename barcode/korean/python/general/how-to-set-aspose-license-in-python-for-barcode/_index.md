@@ -66,7 +66,7 @@ Python 프로젝트에서 **Aspose 라이선스를 설정하는 방법**을 궁�
 ## 사전 요구 사항
 
 * Python 3.8 이상 설치되어 있어야 합니다.
-* **Aspose.BarCode for Python.NET** NuGet 패키지가 설치되어 있어야 합니다 (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** NuGet 패키지가 설치되어 있어야 합니다 (`pip install aspose-barcode-for-python-via-net`).
 * 유효한 Aspose 라이선스 파일(`Aspose.BarCode.Python.NET.lic`). 알려진 디렉터리에 배치하세요, 예: `YOUR_DIRECTORY/`.
 * 스트림에서 라이선스를 로드하려는 경우 Python의 `io` 모듈에 대한 기본적인 이해가 필요합니다.
 

@@ -74,7 +74,7 @@ Het beheersen van de lay-out is essentieel wanneer je barcodes op smalle verpakk
 * Python 3.8 of nieuwer
 * `aspose.barcode` (of een compatibel barcode‑generatiepakket) geïnstalleerd  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Schrijfrechten voor een map waar de PNG‑bestanden worden opgeslagen
 

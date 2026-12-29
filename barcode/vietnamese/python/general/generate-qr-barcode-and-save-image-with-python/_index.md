@@ -43,7 +43,7 @@ Việc tạo mã QR là một yêu cầu phổ biến cho các hệ thống bán
 ## Yêu cầu trước
 
 * Cài đặt Python 3.8 hoặc mới hơn.
-* Gói `aspose-barcode`. Cài đặt bằng `pip install aspose-barcode`.
+* Gói `aspose-barcode`. Cài đặt bằng `pip install aspose-barcode-for-python-via-net`.
 * Quyền ghi vào thư mục sẽ lưu hình ảnh mã vạch.
 
 Không cần dịch vụ bên ngoài nào thêm; toàn bộ quá trình chạy cục bộ.

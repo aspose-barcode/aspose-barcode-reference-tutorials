@@ -45,7 +45,7 @@ Il codice utilizza la libreria Aspose.BarCode per Python, che fornisce un'API fl
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.
-* Il pacchetto `aspose-barcode` (`pip install aspose-barcode`).
+* Il pacchetto `aspose-barcode` (`pip install aspose-barcode-for-python-via-java`).
 * Permessi di scrittura nella directory in cui prevedi di salvare il file PNG.
 
 Questi prerequisiti sono minimi, permettendoti di concentrarti sull'**barcode generator example** stesso.

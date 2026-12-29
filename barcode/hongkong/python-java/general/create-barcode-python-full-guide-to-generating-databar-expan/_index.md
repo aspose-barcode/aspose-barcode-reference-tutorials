@@ -81,7 +81,7 @@ url: /zh-hant/python-java/general/create-barcode-python-full-guide-to-generating
 如果尚未安裝函式庫，請執行：
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 某些發行版的套件名稱可能略有不同（例如 `python-barcode-lib`）。若出現 *ModuleNotFoundError*，請檢查 PyPI 頁面。
@@ -210,7 +210,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Blank PNG file | Output directory not writable | 使用 `Path(...).mkdir(parents=True, exist_ok=True)` 或改用其他資料夾。 |
 | “Unsupported image format” error | `BarCodeImageFormat` 值拼寫錯誤 | 確認已匯入 `BarCodeImageFormat`，且使用 `Png`（大寫 P）。 |
 | Barcode looks distorted | 欄列組合不符合掃描器規格 | 嘗試 3–4 欄與 2–3 列的組合，並參考掃描器說明書。 |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Library version mismatch | 使用 `pip install --upgrade barcode_lib` 進行升級。 |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Library version mismatch | 使用 `pip install --upgrade aspose-barcode-for-python-via-java` 進行升級。 |
 
 預先了解這些問題，可讓你減少除錯時間，將更多精力投入條碼產生的整合工作。
 

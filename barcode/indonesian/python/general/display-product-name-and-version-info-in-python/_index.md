@@ -49,7 +49,7 @@ Banyak pengembang mengintegrasikan fitur pemindaian atau pembuatan barcode dan h
 
 **Prasyarat**  
 * Python 3.8 atau lebih baru.  
-* Akses ke paket `barcode` (pasang dengan `pip install python-barcode` atau pustaka yang menyediakan `BuildVersionInfo`).  
+* Akses ke paket `barcode` (pasang dengan `pip install aspose-barcode-for-python-via-net` atau pustaka yang menyediakan `BuildVersionInfo`).  
 
 ---
 

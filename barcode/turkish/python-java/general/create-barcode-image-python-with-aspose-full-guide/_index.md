@@ -46,7 +46,7 @@ Ayrıca **barkod boyutunu özelleştirme**yi, X‑dimension’ın tarayıcı gü
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 ve üzeri kurulu  
-- Python için Aspose.Barcode via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Python için Aspose.Barcode via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - PNG'nin kaydedileceği dizine yazma izni  
 
 Bu önkoşullar, kodun izin veya uyumluluk sorunları olmadan çalışmasını sağlar.

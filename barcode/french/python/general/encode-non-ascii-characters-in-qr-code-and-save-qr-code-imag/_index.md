@@ -54,7 +54,7 @@ Vous apprendrez comment créer une chaîne de codetext étendue, générer un co
 Vous pouvez installer le SDK avec pip (remplacez `barcode-sdk` par le nom réel du paquet) :
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Étape 1 : Créer un constructeur de codetext étendu

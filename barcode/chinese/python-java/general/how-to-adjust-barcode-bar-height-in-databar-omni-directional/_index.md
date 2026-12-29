@@ -55,7 +55,7 @@ url: /zh/python-java/general/how-to-adjust-barcode-bar-height-in-databar-omni-di
 开始之前，请确保您已具备：
 
 * 已安装 Python 3.8 或更高版本
-* `groupdocs.barcode` 包（`pip install groupdocs-barcode`）  
+* `aspose-barcode-for-python-via-java` 包（`pip install aspose-barcode-for-python-via-java`）  
 * 对保存 PNG 文件的文件夹具有写入权限
 
 如果您不熟悉 **DataBar Omni‑Directional 条码**，它编码 14 位 GTIN，广泛用于零售业，可从任意方向进行扫描。

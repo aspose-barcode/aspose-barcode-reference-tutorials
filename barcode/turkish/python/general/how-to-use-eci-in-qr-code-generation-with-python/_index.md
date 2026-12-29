@@ -52,7 +52,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 Kütüphaneyi pip ile kurun:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Sürüm çakışmalarını önlemek için bir sanal ortam kullanın.

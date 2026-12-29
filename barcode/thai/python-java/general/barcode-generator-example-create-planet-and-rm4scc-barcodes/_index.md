@@ -63,7 +63,7 @@ url: /th/python-java/general/barcode-generator-example-create-planet-and-rm4scc-
 * แพ็กเกจ `aspose-barcode` (หรือไลบรารีใด ๆ ที่ให้ `BarcodeGenerator`, `EncodeTypes`, และ `BarCodeImageFormat`). ติดตั้งด้วย  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * สิทธิ์การเขียนในโฟลเดอร์ที่ไฟล์ PNG จะถูกบันทึก
 

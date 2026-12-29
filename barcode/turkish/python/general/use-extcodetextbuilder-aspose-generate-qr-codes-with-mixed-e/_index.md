@@ -66,7 +66,7 @@ Bu öğreticide, “HELLO123” **ve** Rusça kelime “Привет” içeren 
 - Aspose.Barcode ile bir **QR Code generator**'ı kurmak için tam sıralama.  
 - Oluşan görüntüyü kaydetme ve karışık içeriği doğrulama.  
 
-**Prerequisites** – Python 3.8+ gerekir, `aspose-barcode` paketi kurulu olmalı (`pip install aspose-barcode`), ve görüntüleri yazabileceğiniz bir klasör. Başka bir şey gerekmez.
+**Prerequisites** – Python 3.8+ gerekir, `aspose-barcode` paketi kurulu olmalı (`pip install aspose-barcode-for-python-via-net`), ve görüntüleri yazabileceğiniz bir klasör. Başka bir şey gerekmez.
 
 ---
 

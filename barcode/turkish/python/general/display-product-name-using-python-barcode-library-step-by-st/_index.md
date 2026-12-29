@@ -80,7 +80,7 @@ Doğru modülü içe aktarmaktan, kütüphane beklenmedik veri döndürdüğünd
 ### Önkoşullar
 
 - Python 3.8 ve üzeri (kütüphane 3.6+ destekler ancak 3.8+ f‑string özellikleri sağlar).
-- `barcode` paketinin kurulu olması (`pip install python-barcode` veya kullandığınız satıcı‑özel sürüm).
+- `barcode` paketinin kurulu olması (`pip install aspose-barcode-for-python-via-net` veya kullandığınız satıcı‑özel sürüm).
 - Konsola çıktı vermeye temel aşinalık.
 
 Başka bağımlılık gerekmez.

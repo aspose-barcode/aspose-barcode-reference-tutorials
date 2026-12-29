@@ -82,7 +82,7 @@ Trong bài viết này chúng tôi sẽ hướng dẫn qua một **barcode gener
 Nếu bạn chưa cài đặt thư viện, chạy:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Một số bản phân phối cung cấp gói dưới tên hơi khác (ví dụ, `python-barcode-lib`). Kiểm tra trang PyPI nếu bạn gặp *ModuleNotFoundError*.
@@ -211,7 +211,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Tệp PNG trống | Thư mục đầu ra không có quyền ghi | Sử dụng `Path(...).mkdir(parents=True, exist_ok=True)` hoặc chọn thư mục khác. |
 | Lỗi “Unsupported image format” | Sai giá trị `BarCodeImageFormat` | Đảm bảo bạn đã import `BarCodeImageFormat` và sử dụng `Png` (chữ ‘P’ viết hoa). |
 | Mã vạch bị biến dạng | Kết hợp cột/hàng không phù hợp với máy quét của bạn | Thử nghiệm với 3–4 cột và 2–3 hàng; kiểm tra thông số kỹ thuật của máy quét. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Phiên bản thư viện không khớp | Nâng cấp bằng `pip install --upgrade barcode_lib`. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Phiên bản thư viện không khớp | Nâng cấp bằng `pip install --upgrade aspose-barcode-for-python-via-java`. |
 
 Bằng cách dự đoán những vấn đề này, bạn sẽ giảm thời gian gỡ lỗi và dành nhiều thời gian hơn cho việc tích hợp tạo mã vạch vào ứng dụng.
 

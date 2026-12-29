@@ -53,7 +53,7 @@ Hướng dẫn này bao gồm mọi thứ từ cài đặt thư viện cần thi
 Cách dễ nhất để làm việc với mã vạch trong Python là gói **Aspose.BarCode** chính thức, hỗ trợ ký hiệu Planet ngay từ đầu.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Gói này bao gồm các lớp `BarcodeGenerator`, `EncodeTypes` và `BarCodeImageFormat` mà bạn sẽ cần sau này.

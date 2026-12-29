@@ -69,7 +69,7 @@ Nemusíte nastavovat žádné speciální proměnné prostředí; knihovna fungu
 Oficiální distribuce Aspose.Barcode pro Python je publikována na PyPI. Nainstalujte ji pomocí `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Spuštěním tohoto příkazu se do vašeho Python prostředí přidá jmenný prostor `aspose.barcode`. Pokud již balíček máte, `pip` potvrdí, že je nainstalována nejnovější verze.
@@ -200,7 +200,7 @@ Spuštěním skriptu se vytisknou tři informace v čistém, strukturovaném for
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Funguje to se staršími verzemi knihovny?

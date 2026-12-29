@@ -63,7 +63,7 @@ Hướng dẫn này bao gồm mọi thứ cần thiết để tạo Planet barco
 ## Những gì bạn cần
 
 * Python 3.8 hoặc mới hơn
-* Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode`)
+* Gói `aspose-barcode` (cài đặt bằng `pip install aspose-barcode-for-python-via-java`)
 * Quyền ghi vào thư mục nơi file PNG sẽ được lưu
 
 Không cần công cụ bên ngoài nào khác.

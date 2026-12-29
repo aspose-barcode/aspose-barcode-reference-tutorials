@@ -49,7 +49,7 @@ Nhiều nhà phát triển tích hợp tính năng quét hoặc tạo mã vạch
 
 **Yêu cầu trước**  
 * Python 3.8 trở lên.  
-* Truy cập vào gói `barcode` (cài đặt bằng `pip install python-barcode` hoặc thư viện cung cấp `BuildVersionInfo`).  
+* Truy cập vào gói `barcode` (cài đặt bằng `pip install aspose-barcode-for-python-via-net` hoặc thư viện cung cấp `BuildVersionInfo`).  
 
 ---
 

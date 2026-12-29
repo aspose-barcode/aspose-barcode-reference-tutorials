@@ -72,7 +72,7 @@ url: /ar/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * Python 3.8 أو أحدث مثبت.
 * مكتبة `barcode` (أو نسخة متوافقة) متاحة في بيئتك. قم بتثبيتها باستخدام:
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 * إلمام أساسي بدالة `print` في بايثون وسلاسل f‑strings.
 

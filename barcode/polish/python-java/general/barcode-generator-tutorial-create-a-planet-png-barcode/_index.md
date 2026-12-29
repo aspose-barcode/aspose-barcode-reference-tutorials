@@ -57,7 +57,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 Najłatwiejszy sposób pracy z kodami kreskowymi w Pythonie to oficjalny pakiet **Aspose.BarCode**, który natywnie obsługuje symbologię Planet.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Pakiet zawiera klasy `BarcodeGenerator`, `EncodeTypes` i `BarCodeImageFormat`, które będą potrzebne później.

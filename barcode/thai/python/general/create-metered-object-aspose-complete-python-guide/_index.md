@@ -73,7 +73,7 @@ url: /th/python/general/create-metered-object-aspose-complete-python-guide/
 เริ่มต้นด้วยการติดตั้งไลบรารีจาก PyPI หากคุณยังไม่ได้ทำ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** ใช้ virtual environment (`python -m venv venv`) เพื่อให้โปรเจกต์ของคุณเป็นระเบียบและสามารถอัปเกรด Aspose ได้โดยไม่กระทบแอปอื่น

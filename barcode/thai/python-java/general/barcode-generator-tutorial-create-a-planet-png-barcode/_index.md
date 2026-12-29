@@ -53,7 +53,7 @@ url: /th/python-java/general/barcode-generator-tutorial-create-a-planet-png-barc
 วิธีที่ง่ายที่สุดในการทำงานกับบาร์โค้ดใน Python คือแพ็กเกจ **Aspose.BarCode** อย่างเป็นทางการ ซึ่งรองรับ Planet symbology ตั้งแต่แรก
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 แพ็กเกจนี้รวมคลาส `BarcodeGenerator`, `EncodeTypes`, และ `BarCodeImageFormat` ที่คุณจะต้องใช้ในภายหลัง

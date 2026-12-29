@@ -55,7 +55,7 @@ url: /ar/python-java/general/barcode-generator-tutorial-create-a-planet-png-barc
 أسهل طريقة للعمل مع الباركود في Python هي حزمة **Aspose.BarCode** الرسمية، التي تدعم رموز Planet مباشرةً.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 تتضمن الحزمة الفئات `BarcodeGenerator` و `EncodeTypes` و `BarCodeImageFormat` التي ستحتاجها لاحقًا.

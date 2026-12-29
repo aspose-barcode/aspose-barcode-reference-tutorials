@@ -81,7 +81,7 @@ Végigvezetünk a teljes folyamaton, a megfelelő modul importálásától a sz�
 ### Előfeltételek
 
 - Python 3.8 vagy újabb (a könyvtár támogatja a 3.6+ verziókat, de a 3.8+ f‑string előnyöket biztosít).
-- `barcode` csomag telepítve (`pip install python-barcode` vagy a használt gyártó‑specifikus verzió).
+- `barcode` csomag telepítve (`pip install aspose-barcode-for-python-via-net` vagy a használt gyártó‑specifikus verzió).
 - Alapvető ismeretek a konzolra való kiírással kapcsolatban.
 
 Egyéb függőségek nem szükségesek.

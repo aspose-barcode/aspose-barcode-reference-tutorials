@@ -98,7 +98,7 @@ Aspose 사용 경험이 없어도 괜찮습니다; 기본적인 Python 환경만
 첫 번째 관문은 라이브러리를 가져오는 것입니다. Aspose는 패키지를 PyPI에 배포하므로 `pip` 한 줄로 설치하면 됩니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **프로 팁:** 가상 환경 안에서 실행하면 전역 site‑packages를 깨끗하게 유지할 수 있습니다. 권한 오류가 발생하면 `--user` 옵션을 앞에 붙이거나 `sudo`로 실행하세요(현대 환경에서는 거의 필요하지 않습니다).

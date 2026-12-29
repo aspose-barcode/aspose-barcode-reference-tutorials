@@ -71,7 +71,7 @@ Pythonでバーコード画像を生成するのは、Aspose.BarCodeライブラ
 AsposeはPython APIをPyPIで配布しています。標準のパッケージマネージャでインストールします。
 
 ```bash
-pip install asposebarcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して、依存関係を他のプロジェクトから分離しましょう。
@@ -140,7 +140,7 @@ barcode.save("output/PlanetEmptyBars.png", BarCodeImageFormat.Png)
 # -*- coding: utf-8 -*-
 """
 Generate a Planet barcode with empty bars and save it as PNG.
-Requires: asposebarcode (pip install asposebarcode)
+Requires: asposebarcode (pip install aspose-barcode-for-python-via-java)
 """
 
 from asposebarcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat

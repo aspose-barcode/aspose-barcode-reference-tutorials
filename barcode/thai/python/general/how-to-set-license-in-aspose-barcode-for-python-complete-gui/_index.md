@@ -86,7 +86,7 @@ url: /th/python/general/how-to-set-license-in-aspose-barcode-for-python-complete
 | ข้อกำหนดเบื้องต้น | เหตุผลที่สำคัญ |
 |-------------------|----------------|
 | **Python 3.8+** และ **.NET runtime** ที่ติดตั้งแล้ว | Aspose.BarCode for Python .NET ทำหน้าที่เชื่อมสองโลกนี้; การขาด runtime จะทำให้เกิดข้อผิดพลาดที่ไม่ชัดเจน |
-| **Aspose.BarCode for Python.NET** (`pip install aspose-barcode`) | แพคเกจสไตล์ NuGet นี้มีคลาส `License` ที่เราจะใช้ |
+| **Aspose.BarCode for Python.NET** (`pip install aspose-barcode-for-python-via-net`) | แพคเกจสไตล์ NuGet นี้มีคลาส `License` ที่เราจะใช้ |
 | **ไฟล์ `.lic` ที่ถูกต้อง** จาก Aspose (เช่น `Aspose.BarCode.Python.NET.lic`) | หากไม่มี ไลบรารีจะทำงานในโหมดประเมินผล ซึ่งจำกัดฟังก์ชันการทำงาน |
 | **สิทธิ์การเขียน** ไปยังโฟลเดอร์ที่เก็บไลเซนส์ | ไลบรารีจะอ่านไฟล์ในขณะรัน; หากไม่สามารถทำได้ คุณจะเจอ `RuntimeError` |
 
@@ -97,7 +97,7 @@ url: /th/python/general/how-to-set-license-in-aspose-barcode-for-python-complete
 หากคุณยังไม่ได้ทำ, เปิดเทอร์มินัลและติดตั้งแพคเกจ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 บรรทัดเดียวนี้จะดึง .NET assemblies และ Python wrapper เข้าสู่สภาพแวดล้อมของคุณ ไม่ต้องยุ่งกับการคัดลอก DLL ด้วยตนเอง—**set aspose license** จะกลายเป็นการเรียก Python อย่างง่ายหลังจากนี้
@@ -168,7 +168,7 @@ else:
 | `RuntimeError: License file not found` | Wrong **set license path** (typo, missing file) | Use `os.path.abspath` to print the resolved path and confirm the file exists. |
 | `RuntimeError: Invalid license file` | License file corrupted or from a different product | Re‑download the correct `Aspose.BarCode.Python.NET.lic` from your Aspose account. |
 | Permission denied | Running script from a read‑only directory | Move the `.lic` file to a folder with read permission, or adjust OS ACLs. |
-| `ImportError: No module named 'aspose'` | Aspose.BarCode not installed or mismatched .NET runtime | Re‑install with `pip install --force-reinstall aspose-barcode` and ensure .NET Core 3.1+ is present. |
+| `ImportError: No module named 'aspose'` | Aspose.BarCode not installed or mismatched .NET runtime | Re‑install with `pip install --force-reinstall aspose-barcode-for-python-via-net` and ensure .NET Core 3.1+ is present. |
 
 เคล็ดลับเร็ว: ห่อการเรียก `set_license` ไว้ในฟังก์ชันที่คืนค่าเป็นบูลีน วิธีนี้คุณสามารถรวมการจัดการข้อผิดพลาดไว้ศูนย์กลางและทำให้ตรรกะบาร์โค้ดหลักของคุณสะอาด
 

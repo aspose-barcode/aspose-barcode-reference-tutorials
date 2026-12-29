@@ -55,7 +55,7 @@ Jedinou třetí stranou závislostí je **Aspose.BarCode for Python via .NET**, 
 Aspose.BarCode poskytuje třídu `BarcodeGenerator`, která se používá v ukázkovém kódu. Nainstalujte balíček pomocí `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Balíček obsahuje potřebná .NET runtime vazby, takže není nutné instalovat .NET SDK samostatně.
@@ -182,7 +182,7 @@ Oba obrázky zobrazují platný Omni‑directional DataBar, který lze načíst 
 
 | Problém | Důvod | Řešení |
 |---------|-------|--------|
-| `ImportError: No module named aspose` | Aspose.BarCode není nainstalován nebo je nainstalován v jiném prostředí. | Aktivujte správné virtuální prostředí a spusťte `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Aspose.BarCode není nainstalován nebo je nainstalován v jiném prostředí. | Aktivujte správné virtuální prostředí a spusťte `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` při ukládání | Skript nemá oprávnění k zápisu do cílové složky. | Vyberte adresář, ke kterému máte přístup, nebo spusťte skript s potřebnými oprávněními. |
 | Čárový kód se nenačte | X‑dimenze je příliš malá nebo poměr stran nevyhovuje skeneru. | Zvyšte `x_dimension.pixels` na 3 nebo 4 a vyzkoušejte různé hodnoty `aspect_ratio` (např. 20, 25). |
 | Chybí .NET runtime | Aspose.BarCode závisí na .NET runtime na Windows/Linux. | Nainstalujte nejnovější .NET runtime z webu Microsoft; dokumentace balíčku poskytuje platformně specifické pokyny. |

@@ -76,7 +76,7 @@ Pokud potřebujete **nastavit rozložení čárového kódu Databar v Pythonu**,
 * Python 3.8 nebo novější
 * `aspose.barcode` (nebo jakýkoli kompatibilní balíček pro generování čárových kódů) nainstalovaný  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Oprávnění k zápisu do složky, kde budou PNG soubory uloženy
 

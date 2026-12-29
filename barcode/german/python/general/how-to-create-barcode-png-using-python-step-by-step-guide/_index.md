@@ -81,7 +81,7 @@ Es werden keine externen Dienste benötigt; alles läuft lokal.
 Der einfachste Weg, **Text in Barcode** in Python zu **konvertieren**, ist die Verwendung des **Aspose.BarCode for Python via .NET**‑Pakets, das Code 128 out‑of‑the‑box unterstützt.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie in einer virtuellen Umgebung arbeiten, aktivieren Sie diese vor dem Ausführen des Befehls, um Abhängigkeiten isoliert zu halten.

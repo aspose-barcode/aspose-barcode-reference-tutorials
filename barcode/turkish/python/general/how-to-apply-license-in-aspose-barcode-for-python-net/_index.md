@@ -62,7 +62,7 @@ Bu öğreticide, dosya akışından **lisans nasıl uygulanır** gösteren, yayg
 
 ## Önkoşullar
 
-* **Aspose.BarCode for Python.NET** yüklü (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** yüklü (`pip install aspose-barcode-for-python-via-net`).
 * Uygulamanızın okuyabileceği bir yerde geçerli bir **Aspose.BarCode.Python.NET.lic** dosyası yerleştirilmiş.
 * Python 3.8+ ve `io` modülü (standart kütüphane) mevcut.
 * Seçtiğiniz bir IDE veya editör—Visual Studio Code harika çalışır, ancak herhangi biri yeterlidir.

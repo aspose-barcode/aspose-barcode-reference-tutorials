@@ -47,7 +47,7 @@ Kod wykorzystuje bibliotekę Aspose.BarCode for Python, która oferuje płynne A
 Zanim rozpoczniesz, upewnij się, że masz:
 
 * Python 3.8 lub nowszy zainstalowany.
-* Pakiet `aspose-barcode` (`pip install aspose-barcode`).
+* Pakiet `aspose-barcode` (`pip install aspose-barcode-for-python-via-java`).
 * Uprawnienia do zapisu w katalogu, w którym planujesz przechowywać plik PNG.
 
 Te wymagania są minimalne, co pozwala skupić się na **przykładzie generatora kodów kreskowych**.

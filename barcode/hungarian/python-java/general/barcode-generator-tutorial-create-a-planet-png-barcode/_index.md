@@ -57,7 +57,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy:
 A legegyszerűbb módja a vonalkódok kezelésének Pythonban az hivatalos **Aspose.BarCode** csomag, amely alapból támogatja a Planet szimbólumot.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 A csomag tartalmazza a `BarcodeGenerator`, `EncodeTypes` és `BarCodeImageFormat` osztályokat, amelyekre később szükséged lesz.

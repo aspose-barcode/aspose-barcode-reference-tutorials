@@ -56,7 +56,7 @@ Pada akhir artikel Anda akan memiliki file PNG siap pakai bernama `PostalRM4SCCF
 Jika Anda sudah memiliki lingkungan virtual, aktifkan sebelum menginstal paket.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Pin versi (`python-barcode-sdk==1.4.2`) untuk menghindari perubahan yang dapat merusak di rilis mendatang.

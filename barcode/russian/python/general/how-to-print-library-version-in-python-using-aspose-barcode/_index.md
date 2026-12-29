@@ -73,7 +73,7 @@ url: /ru/python/general/how-to-print-library-version-in-python-using-aspose-barc
 Первое действие — добавить пакет Aspose.Barcode в ваше окружение. Выполните следующую команду в терминале:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Установка пакета гарантирует, что модуль `aspose.barcode` будет доступен для импорта, что необходимо для последующего **вывода версии библиотеки python** в этом руководстве.
@@ -162,8 +162,8 @@ else:
 
 | Проблема | Что происходит | Как исправить |
 |----------|----------------|---------------|
-| Забыл установить пакет | `ModuleNotFoundError: No module named 'aspose'` | Выполните `pip install aspose-barcode` перед импортом. |
-| Используется устаревший SDK | Поля версии могут отсутствовать или быть переименованы | Обновите с помощью `pip install -U aspose-barcode`. |
+| Забыл установить пакет | `ModuleNotFoundError: No module named 'aspose'` | Выполните `pip install aspose-barcode-for-python-via-net` перед импортом. |
+| Используется устаревший SDK | Поля версии могут отсутствовать или быть переименованы | Обновите с помощью `pip install -U aspose-barcode-for-python-via-net`. |
 | Ожидание атрибута `__version__` | Не все пакеты Aspose предоставляют `__version__` | Всегда используйте `BuildVersionInfo()` для **надёжного извлечения версии продукта**. |
 
 Устранение этих проблем гарантирует, что ваш скрипт всегда **выведет версию библиотеки python** корректно, независимо от изменений окружения.

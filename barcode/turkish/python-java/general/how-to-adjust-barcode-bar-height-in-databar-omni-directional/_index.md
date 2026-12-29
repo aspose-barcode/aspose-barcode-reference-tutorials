@@ -58,7 +58,7 @@ GroupDocs API'siyle ilgili önceden bir deneyime ihtiyacınız yok—sadece teme
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm
-* `groupdocs.barcode` paketi (`pip install groupdocs-barcode`)  
+* `aspose-barcode-for-python-via-java` paketi (`pip install aspose-barcode-for-python-via-java`)  
 * PNG dosyalarının kaydedileceği klasöre yazma izni
 
 **DataBar Omni‑Directional barkod** hakkında bilginiz yoksa, 14 haneli bir GTIN kodlar ve perakendede her yönden taramaya izin verdiği için yaygın olarak kullanılır.

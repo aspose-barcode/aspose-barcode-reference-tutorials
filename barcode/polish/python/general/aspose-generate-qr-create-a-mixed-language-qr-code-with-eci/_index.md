@@ -44,7 +44,7 @@ Generowanie kodów QR z danymi w wielu językach jest powszechnym wymogiem dla m
 
 - Zainstalowany Python 3.8 lub nowszy.
 - Aktywna licencja **Aspose.BarCode for Python via .NET** (darmowa wersja próbna wystarczy do nauki).
-- Wykonane `pip install aspose.barcode` w Twoim środowisku wirtualnym.
+- Wykonane `pip install aspose-barcode-for-python-via-net` w Twoim środowisku wirtualnym.
 - Podstawowa znajomość standardów kodów QR (opcjonalna, ale przydatna).
 
 > **Pro tip:** Utrzymuj swoją wersję Aspose aktualną; najnowsze wydanie (stan na grudzień 2026) zawiera poprawki błędów związanych z obsługą ECI.
@@ -137,7 +137,7 @@ Zarówno angielskie słowo **HELLO**, jak i rosyjskie powitanie **Привет**
 | Zniekształcony tekst rosyjski | Brak lub nieprawidłowa wartość ECI | Użyj `add_eci_codetext(26, ...)` dla UTF‑8 |
 | Skaner nie odczytuje kodu | Niski poziom korekcji błędów | Ustaw `error_correction` na `Q` lub `H` |
 | Plik nie został zapisany | Katalog nie istnieje | Utwórz docelowy folder (`os.makedirs("output", exist_ok=True)`) przed zapisem |
-| Błąd importu Aspose | Nieprawidłowa wersja pakietu | Zaktualizuj przy pomocy `pip install --upgrade aspose.barcode` |
+| Błąd importu Aspose | Nieprawidłowa wersja pakietu | Zaktualizuj przy pomocy `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Rozszerzanie przykładu
 

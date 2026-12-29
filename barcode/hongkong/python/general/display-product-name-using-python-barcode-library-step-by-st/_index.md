@@ -76,7 +76,7 @@ url: /zh-hant/python/general/display-product-name-using-python-barcode-library-s
 ### 前置條件
 
 - Python 3.8 或更新版本（函式庫支援 3.6+，但 3.8+ 可使用 f‑string）。
-- 已安裝 `barcode` 套件（`pip install python-barcode` 或你使用的特定廠商版本）。
+- 已安裝 `barcode` 套件（`pip install aspose-barcode-for-python-via-net` 或你使用的特定廠商版本）。
 - 具備基本的 console 輸出概念。
 
 除此之外不需要其他相依套件。

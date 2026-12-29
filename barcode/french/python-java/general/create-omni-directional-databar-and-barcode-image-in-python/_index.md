@@ -52,7 +52,7 @@ La seule dépendance tierce est **Aspose.BarCode for Python via .NET**, qui pren
 Aspose.BarCode fournit la classe `BarcodeGenerator` utilisée dans le code d'exemple. Installez le paquet avec `pip` :
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Le paquet inclut les liaisons d'exécution .NET nécessaires, vous n'avez donc pas besoin d'installer le SDK .NET séparément.
@@ -179,7 +179,7 @@ Les deux images affichent un DataBar omnidirectionnel valide qui peut être scan
 
 | Issue | Reason | Fix |
 |-------|--------|-----|
-| `ImportError: No module named aspose` | Aspose.BarCode n'est pas installé ou installé dans un environnement différent. | Activez l'environnement virtuel correct et exécutez `pip install aspose-barcode`. |
+| `ImportError: No module named aspose` | Aspose.BarCode n'est pas installé ou installé dans un environnement différent. | Activez l'environnement virtuel correct et exécutez `pip install aspose-barcode-for-python-via-java`. |
 | `PermissionError` when saving | Le script n'a pas la permission d'écriture pour le dossier cible. | Choisissez un répertoire que vous possédez ou exécutez le script avec les privilèges appropriés. |
 | Barcode does not scan | La dimension X est trop faible ou le rapport d'aspect est incompatible avec le scanner. | Augmentez `x_dimension.pixels` à 3 ou 4, et testez différentes valeurs de `aspect_ratio` (par ex., 20, 25). |
 | Missing .NET runtime | Aspose.BarCode dépend du runtime .NET sur Windows/Linux. | Installez le dernier runtime .NET depuis le site de Microsoft ; la documentation du paquet fournit des instructions spécifiques à chaque plateforme. |

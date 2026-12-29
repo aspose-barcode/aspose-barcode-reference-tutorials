@@ -57,7 +57,7 @@ Anda akan selesai dengan skrip siap‑jalankan yang mencetak nama produk, nomor 
 ## Prasyarat
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket `aspose-barcode` (pasang via `pip install aspose-barcode`).
+- Paket `aspose-barcode` (pasang via `pip install aspose-barcode-for-python-via-net`).
 - Terminal atau IDE tempat Anda dapat menjalankan skrip singkat.
 
 Itu saja—tidak diperlukan variabel lingkungan khusus atau file konfigurasi.
@@ -84,7 +84,7 @@ Paket `aspose.barcode` berisi kelas `BuildVersionInfo` yang akan kami query nant
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Langkah 2: Ambil informasi versi build pustaka
@@ -189,7 +189,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

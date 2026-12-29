@@ -62,7 +62,7 @@ Handledaren går igenom två realistiska scenarier: en Planet-streckkod som anv�
 * `aspose-barcode`‑paketet (eller något bibliotek som tillhandahåller `BarcodeGenerator`, `EncodeTypes` och `BarCodeImageFormat`). Installera det med  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Skrivbehörighet till en mapp där PNG‑filerna kommer att sparas.
 

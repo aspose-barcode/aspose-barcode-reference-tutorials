@@ -76,7 +76,7 @@ Az elrendezés szabályozása elengedhetetlen, amikor szűk csomagolásra, nyugt
 * Python 3.8 vagy újabb
 * `aspose.barcode` (vagy bármely kompatibilis vonalkód‑generáló csomag) telepítve  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Írási jogosultság egy olyan mappához, ahol a PNG fájlok tárolva lesznek
 

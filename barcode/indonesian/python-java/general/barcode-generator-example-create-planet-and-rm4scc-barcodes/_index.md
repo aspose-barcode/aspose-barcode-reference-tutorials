@@ -61,7 +61,7 @@ Jika Anda mencari **contoh generator barcode**, panduan ini memberikan solusi le
 * Paket `aspose-barcode` (atau perpustakaan apa pun yang menyediakan `BarcodeGenerator`, `EncodeTypes`, dan `BarCodeImageFormat`). Instal dengan  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Izin menulis ke folder tempat file PNG akan disimpan.
 

@@ -52,7 +52,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Pasang perpustakaan dengan pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual untuk menghindari konflik versi.

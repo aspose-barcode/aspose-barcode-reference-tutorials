@@ -71,7 +71,7 @@ url: /zh/python/general/create-metered-object-aspose-complete-python-guide/
 首先——如果你还没有从 PyPI 拉取库，请现在执行。包名为 `aspose-barcode`。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **小贴士：** 使用虚拟环境（`python -m venv venv`）可以保持项目整洁，并且在升级 Aspose 时不会影响其他应用。

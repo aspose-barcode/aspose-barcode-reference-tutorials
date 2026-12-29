@@ -55,7 +55,7 @@ url: /ja/python-java/general/how-to-create-barcode-with-text-using-the-planet-fo
 必要なパッケージは以下のコマンドでインストールできます。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

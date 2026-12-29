@@ -89,7 +89,7 @@ Aspose.Barcode은 순수 Python 배포판이므로 추가 시스템 종속성은
 첫 번째 단계는 Aspose.Barcode 패키지를 환경에 추가하는 것입니다. `pip`을 사용해 최신 안정 버전을 설치합니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** 가상 환경(권장)에서 작업한다면, 명령을 실행하기 전에 가상 환경을 활성화하여 전역 site‑packages를 오염시키지 않도록 하세요.
@@ -153,7 +153,7 @@ print("Release date:", build_info.RELEASE_DATE)
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

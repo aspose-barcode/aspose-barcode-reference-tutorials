@@ -78,7 +78,7 @@ url: /ja/python/general/how-to-create-barcode-png-using-python-step-by-step-guid
 Python で **テキストをバーコードに変換** する最も簡単な方法は、**Aspose.BarCode for Python via .NET** パッケージを使用することです。このパッケージは Code 128 を標準でサポートしています。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **プロのコツ:** 仮想環境を使用している場合は、コマンド実行前に環境をアクティベートして依存関係を分離しましょう。

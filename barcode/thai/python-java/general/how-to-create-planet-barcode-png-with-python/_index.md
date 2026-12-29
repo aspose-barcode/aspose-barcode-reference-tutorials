@@ -69,7 +69,7 @@ url: /th/python-java/general/how-to-create-planet-barcode-png-with-python/
 คุณสามารถติดตั้งไลบรารีที่จำเป็นด้วย pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment เพื่อแยกการพึ่งพาออกจากโปรเจกต์อื่น ๆ

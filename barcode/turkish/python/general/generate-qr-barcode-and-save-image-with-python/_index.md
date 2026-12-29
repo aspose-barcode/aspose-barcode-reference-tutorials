@@ -46,7 +46,7 @@ QR kodları oluşturmak, biletleme sistemleri, mobil ödemeler ve ürün takibi 
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose-barcode` paketi. `pip install aspose-barcode` komutuyla kurabilirsiniz.
+* `aspose-barcode` paketi. `pip install aspose-barcode-for-python-via-net` komutuyla kurabilirsiniz.
 * Barkod resminin kaydedileceği dizine yazma izni.
 
 Ek bir dış hizmete ihtiyaç yoktur; tüm süreç yerel olarak çalışır.

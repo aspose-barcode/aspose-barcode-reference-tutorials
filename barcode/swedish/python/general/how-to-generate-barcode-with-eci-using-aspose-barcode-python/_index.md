@@ -79,7 +79,7 @@ Ingen extern dokumentation krävs; kopiera koden, kör den, så får du en strec
 Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
-* `aspose-barcode`‑paketet installerat (`pip install aspose-barcode`).  
+* `aspose-barcode`‑paketet installerat (`pip install aspose-barcode-for-python-via-net`).  
 * Skrivbehörighet till den mapp där du avser att spara PNG‑filen.
 
 Om du använder en virtuell miljö, aktivera den först för att hålla beroenden isolerade.

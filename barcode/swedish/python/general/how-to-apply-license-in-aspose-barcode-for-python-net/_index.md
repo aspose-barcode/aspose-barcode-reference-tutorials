@@ -61,7 +61,7 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 ## Förutsättningar
 
-* **Aspose.BarCode for Python.NET** installerad (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** installerad (`pip install aspose-barcode-for-python-via-net`).
 * En giltig **Aspose.BarCode.Python.NET.lic**‑fil placerad någonstans där din app kan läsa den.
 * Python 3.8+ och `io`‑modulen (standardbibliotek) tillgängliga.
 * En IDE eller redigerare efter eget val—Visual Studio Code fungerar utmärkt, men alla går bra.

@@ -45,7 +45,7 @@ The code uses the Aspose.BarCode for Python library, which provides a fluent API
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* The `aspose-barcode` package (`pip install aspose-barcode`).
+* The `aspose-barcode` package (`pip install aspose-barcode-for-python-via-java`).
 * Write permission to the directory where you plan to store the PNG file.
 
 These prerequisites are minimal, allowing you to focus on the **barcode generator example** itself.

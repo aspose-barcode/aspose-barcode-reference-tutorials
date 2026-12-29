@@ -46,7 +46,7 @@ Você também aprenderá a **personalizar o tamanho do código de barras**, por 
 Antes de começar, certifique‑se de que você tem:
 
 - Python 3.8 ou mais recente instalado  
-- Aspose.Barcode para Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode para Python via [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Permissão de escrita no diretório onde o PNG será salvo  
 
 Esses pré‑requisitos garantem que o código seja executado sem problemas de permissão ou compatibilidade.

@@ -47,7 +47,7 @@ Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8+ terpasang di mesin Anda  
 - Lisensi aktif Aspose.Barcode untuk Python (versi percobaan gratis dapat digunakan untuk evaluasi)  
-- `pip install aspose-barcode` dijalankan di lingkungan virtual Anda  
+- `pip install aspose-barcode-for-python-via-java` dijalankan di lingkungan virtual Anda  
 
 Item‑item ini memastikan kode dapat berjalan tanpa error impor.
 

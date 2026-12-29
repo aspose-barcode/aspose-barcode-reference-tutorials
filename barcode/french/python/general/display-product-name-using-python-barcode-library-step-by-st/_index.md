@@ -82,7 +82,7 @@ Nous parcourrons l'ensemble du processus, de l'importation du bon module à la g
 ### Prérequis
 
 - Python 3.8 ou plus récent (la bibliothèque supporte 3.6+ mais 3.8+ vous donne les avantages des f‑strings).
-- Le package `barcode` installé (`pip install python-barcode` ou la version spécifique du fournisseur que vous utilisez).
+- Le package `barcode` installé (`pip install aspose-barcode-for-python-via-net` ou la version spécifique du fournisseur que vous utilisez).
 - Familiarité de base avec l'affichage dans la console.
 - Aucune autre dépendance requise.
 

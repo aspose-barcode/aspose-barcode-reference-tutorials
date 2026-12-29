@@ -55,7 +55,7 @@ url: /el/python-java/general/create-databar-stacked-omnidirectional-barcode-in-p
 ### Prerequisites
 
 - Python 3.8+ (η βιβλιοθήκη που χρησιμοποιούμε είναι pure‑Python, δεν απαιτούνται compiled wheels).
-- Το πακέτο `barcode-generator` (εγκατάσταση μέσω `pip install barcode-generator`).
+- Το πακέτο `aspose-barcode-for-python-via-java` (εγκατάσταση μέσω `pip install aspose-barcode-for-python-via-java`).
 - Ένας φάκελος στον οποίο έχετε δικαιώματα εγγραφής – το script θα αποθηκεύσει δύο εικόνες PNG εκεί.
 
 Αν είστε άνετοι με τις βασικές εισαγωγές Python και τον αντικειμενοστραφή κώδικα, είστε έτοιμοι να ξεκινήσετε.

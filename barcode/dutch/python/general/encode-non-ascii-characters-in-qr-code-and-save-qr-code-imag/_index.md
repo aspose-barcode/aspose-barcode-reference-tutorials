@@ -53,7 +53,7 @@ Je leert hoe je een extended codetext string maakt, een QR-code genereert die di
 Je kunt de SDK installeren met pip (vervang `barcode-sdk` door de daadwerkelijke pakketnaam):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Stap 1: Maak een extended codetext builder

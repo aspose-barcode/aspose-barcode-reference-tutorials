@@ -62,7 +62,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 
 ## Požadavky
 
-* **Aspose.BarCode for Python.NET** nainstalovaný (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** nainstalovaný (`pip install aspose-barcode-for-python-via-net`).
 * Platný soubor **Aspose.BarCode.Python.NET.lic** umístěný na místě, kde ho aplikace může přečíst.
 * Python 3.8+ a dostupný modul `io` (standardní knihovna).
 * IDE nebo editor podle vašeho výběru — Visual Studio Code funguje skvěle, ale stačí jakýkoli.

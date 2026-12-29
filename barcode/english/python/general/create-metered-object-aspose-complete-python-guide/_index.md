@@ -73,7 +73,7 @@ No extra dependencies beyond `aspose.barcode` are required.
 First things first—if you haven’t already pulled the library from PyPI, do it now. The package name is `aspose-barcode`.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) so your project stays tidy and you can upgrade Aspose without affecting other apps.

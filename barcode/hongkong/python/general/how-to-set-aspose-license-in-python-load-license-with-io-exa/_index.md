@@ -56,7 +56,7 @@ url: /zh-hant/python/general/how-to-set-aspose-license-in-python-load-license-wi
 ## 前置條件
 
 * 已安裝 Python 3.8+（範例使用 Python .NET 互操作性）
-* 已安裝 `aspose.barcode` 套件（`pip install aspose-barcode`）
+* 已安裝 `aspose.barcode` 套件（`pip install aspose-barcode-for-python-via-net`）
 * 有效的 Aspose.BarCode 授權檔案（`Aspose.BarCode.Python.NET.lic`）
 * 基本熟悉 Python 檔案處理
 

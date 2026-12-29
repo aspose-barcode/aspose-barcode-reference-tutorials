@@ -56,7 +56,7 @@ url: /ru/python-java/general/barcode-generator-tutorial-create-a-planet-png-barc
 Самый простой способ работать со штрихкодами в Python — официальный пакет **Aspose.BarCode**, который сразу поддерживает символьный набор Planet.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Пакет включает классы `BarcodeGenerator`, `EncodeTypes` и `BarCodeImageFormat`, которые понадобятся позже.

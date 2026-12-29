@@ -66,7 +66,7 @@ url: /zh-hant/python-java/general/how-to-save-barcode-and-set-dimensions-using-p
 如果需要安裝 SDK，請執行：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **專業提示：** 使用虛擬環境 (`python -m venv .venv`) 以保持相依套件的隔離。

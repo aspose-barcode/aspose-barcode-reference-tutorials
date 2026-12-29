@@ -41,7 +41,7 @@ url: /zh-hant/python-java/general/how-to-create-barcode-from-string-in-python-us
 
 - 已在機器上安裝 Python 3.8+  
 - 具備有效的 Aspose.Barcode for Python 授權（免費試用可用於評估）  
-- 在虛擬環境中執行 `pip install aspose-barcode`
+- 在虛擬環境中執行 `pip install aspose-barcode-for-python-via-java`
 
 上述項目可確保程式碼在執行時不會出現匯入錯誤。
 

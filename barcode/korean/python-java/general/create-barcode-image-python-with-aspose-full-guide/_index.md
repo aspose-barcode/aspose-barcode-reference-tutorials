@@ -42,7 +42,7 @@ python **바코드 이미지 생성**이 필요하다면, Aspose.Barcode는 추�
 ## 필요 사항
 
 - Python 3.8 이상 설치  
-- pip을 통해 Aspose.Barcode for Python ([pip](https://pypi.org/project/aspose-barcode/)) (`pip install aspose-barcode`)  
+- pip을 통해 Aspose.Barcode for Python ([pip](https://pypi.org/project/aspose-barcode/)) (`pip install aspose-barcode-for-python-via-java`)  
 - PNG가 저장될 디렉터리에 대한 쓰기 권한  
 
 이러한 사전 요구 사항은 권한이나 호환성 문제 없이 코드를 실행할 수 있도록 보장합니다.

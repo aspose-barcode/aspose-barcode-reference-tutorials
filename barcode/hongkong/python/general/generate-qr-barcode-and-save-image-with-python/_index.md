@@ -44,7 +44,7 @@ url: /zh-hant/python/general/generate-qr-barcode-and-save-image-with-python/
 在開始之前，請確保您已具備：
 
 * 已安裝 Python 3.8 或更新版本。
-* `aspose-barcode` 套件。可使用 `pip install aspose-barcode` 安裝。
+* `aspose-barcode` 套件。可使用 `pip install aspose-barcode-for-python-via-net` 安裝。
 * 具備寫入條碼影像儲存目錄的權限。
 
 不需要額外的外部服務；整個流程皆在本機執行。

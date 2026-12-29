@@ -52,7 +52,7 @@ QR code ที่มีข้อมูลหลายภาษาโดยทั
 ติดตั้งไลบรารีด้วย pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment เพื่อหลีกเลี่ยงปัญหาเวอร์ชันที่ขัดแย้งกัน

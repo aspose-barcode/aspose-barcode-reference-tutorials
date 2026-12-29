@@ -77,7 +77,7 @@ url: /hi/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * `barcode` लाइब्रेरी (या कोई संगत फ़ोर्क) आपके वातावरण में उपलब्ध हो। इसे इस प्रकार स्थापित करें:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Python के `print` फ़ंक्शन और f‑strings की बुनियादी समझ।

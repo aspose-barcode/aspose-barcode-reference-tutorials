@@ -54,7 +54,7 @@ Az egyetlen harmadik‑fél függőség a **Aspose.BarCode for Python via .NET**
 Az Aspose.BarCode biztosítja a példakódban használt `BarcodeGenerator` osztályt. Telepítsd a csomagot a `pip`‑kel:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 A csomag tartalmazza a szükséges .NET futtatókörnyezet kötéseket, így nem kell külön .NET SDK‑t telepítened.
@@ -181,7 +181,7 @@ Mindkét kép egy érvényes Omni‑directional DataBar‑t jelenít meg, amelye
 
 | Probléma | Ok | Megoldás |
 |----------|----|----------|
-| `ImportError: No module named aspose` | Az Aspose.BarCode nincs telepítve, vagy másik környezetben van. | Aktiváld a megfelelő virtuális környezetet, és futtasd a `pip install aspose-barcode` parancsot. |
+| `ImportError: No module named aspose` | Az Aspose.BarCode nincs telepítve, vagy másik környezetben van. | Aktiváld a megfelelő virtuális környezetet, és futtasd a `pip install aspose-barcode-for-python-via-java` parancsot. |
 | `PermissionError` mentéskor | A szkriptnek nincs írási joga a célmappához. | Válassz egy saját mappát, vagy futtasd a szkriptet megfelelő jogosultságokkal. |
 | A vonalkód nem olvasható | Az X‑dimenzió túl alacsony, vagy a képarány nem kompatibilis a szkennerrel. | Növeld az `x_dimension.pixels` értékét 3‑ra vagy 4‑re, és próbálj ki más `aspect_ratio` értékeket (pl. 20, 25). |
 | Hiányzó .NET futtatókörnyezet | Az Aspose.BarCode .NET futtatókörnyezetet igényel Windows‑on/Linux‑on. | Telepítsd a legújabb .NET futtatókörnyezetet a Microsoft oldaláról; a csomag dokumentációja platform‑specifikus útmutatót tartalmaz. |

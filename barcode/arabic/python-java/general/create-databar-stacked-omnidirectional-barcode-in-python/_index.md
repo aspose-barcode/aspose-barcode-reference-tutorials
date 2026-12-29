@@ -54,7 +54,7 @@ url: /ar/python-java/general/create-databar-stacked-omnidirectional-barcode-in-p
 ### المتطلبات المسبقة
 
 - Python 3.8+ (المكتبة التي نستخدمها هي بايثون صافية، لا تحتاج إلى حزم مترجمة).  
-- حزمة `barcode-generator` (تثبيت عبر `pip install barcode-generator`).  
+- حزمة `aspose-barcode-for-python-via-java` (تثبيت عبر `pip install aspose-barcode-for-python-via-java`).  
 - مجلد يمكنك الكتابة فيه – سيقوم السكربت بحفظ ملفي PNG هناك.
 
 إذا كنت مرتاحًا مع استيراد الوحدات الأساسية في بايثون والبرمجة الكائنية، فأنت جاهز للبدء.

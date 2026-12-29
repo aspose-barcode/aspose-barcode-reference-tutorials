@@ -57,7 +57,7 @@ url: /ko/python/general/how-to-print-version-of-aspose-barcode-python/
 ## 사전 요구 사항
 
 - Python 3.8 이상 설치되어 있어야 합니다.
-- `aspose-barcode` 패키지 (`pip install aspose-barcode` 로 설치).
+- `aspose-barcode` 패키지 (`pip install aspose-barcode-for-python-via-net` 로 설치).
 - 짧은 스크립트를 실행할 수 있는 터미널 또는 IDE.
 
 그게 전부입니다—특별한 환경 변수나 구성 파일은 필요하지 않습니다.
@@ -83,7 +83,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### 단계 2: 라이브러리의 빌드 버전 정보 가져오기
@@ -183,7 +183,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

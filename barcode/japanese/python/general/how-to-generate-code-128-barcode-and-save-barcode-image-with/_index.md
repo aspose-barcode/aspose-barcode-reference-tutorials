@@ -41,7 +41,7 @@ Python プロジェクトで **Code 128 バーコードを生成** し **バ�
 ## 前提条件
 
 * Python 3.8+ がインストールされていること。
-* `aspose.barcode` パッケージ（`pip install aspose-barcode` でインストール）。
+* `aspose.barcode` パッケージ（`pip install aspose-barcode-for-python-via-net` でインストール）。
 * PNG を保存するディレクトリへの書き込み権限。
 
 このコードは Aspose.BarCode がサポートするすべてのシンボロジーで動作しますが、例では **Code 128** に焦点を当てています。これは英数字データを効率的にエンコードし、拡張文字セットをサポートするためです。

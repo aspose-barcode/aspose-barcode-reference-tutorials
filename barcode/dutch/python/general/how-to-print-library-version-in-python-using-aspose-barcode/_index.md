@@ -74,7 +74,7 @@ Deze vereisten zijn minimaal, zodat je het voorbeeld op elk platform dat Python 
 De eerste stap is om het Aspose.Barcode‑pakket aan je omgeving toe te voegen. Voer het volgende commando uit in je terminal:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Het installeren van het pakket zorgt ervoor dat de `aspose.barcode`‑module beschikbaar is voor import, wat essentieel is om later in de tutorial de **print library version python** uit te voeren.
@@ -163,8 +163,8 @@ Dit fragment toont een praktische toepassing van de **get major minor version**�
 
 | Valkuil | Wat gebeurt er | Oplossing |
 |---------|----------------|----------|
-| Forgetting to install the package | `ModuleNotFoundError: No module named 'aspose'` | Run `pip install aspose-barcode` before importing. |
-| Using an outdated SDK | Version fields may be missing or renamed | Upgrade with `pip install -U aspose-barcode`. |
+| Forgetting to install the package | `ModuleNotFoundError: No module named 'aspose'` | Run `pip install aspose-barcode-for-python-via-net` before importing. |
+| Using an outdated SDK | Version fields may be missing or renamed | Upgrade with `pip install -U aspose-barcode-for-python-via-net`. |
 | Relying on `__version__` attribute | Not all Aspose packages expose `__version__` | Always use `BuildVersionInfo()` to **extract product version** reliably. |
 
 Het aanpakken van deze problemen zorgt ervoor dat je script altijd **print library version python** correct uitvoert, ongeacht wijzigingen in de omgeving.

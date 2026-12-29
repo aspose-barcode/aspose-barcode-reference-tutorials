@@ -52,7 +52,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 Installieren Sie die Bibliothek mit pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro‑Tipp:** Verwenden Sie ein virtuelles Umfeld, um Versionskonflikte zu vermeiden.

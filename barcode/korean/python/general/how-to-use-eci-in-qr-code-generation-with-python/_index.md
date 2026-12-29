@@ -52,7 +52,7 @@ QR 코드를 생성할 때 **how to use eci**가 필요하다면, 이 가이드�
 pip으로 라이브러리를 설치합니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** 버전 충돌을 피하기 위해 가상 환경을 사용하세요.

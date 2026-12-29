@@ -72,7 +72,7 @@ url: /ar/python/general/how-to-print-library-version-in-python-using-aspose-barc
 الإجراء الأول هو إضافة حزمة Aspose.Barcode إلى بيئتك. نفّذ الأمر التالي في الطرفية:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 تثبيت الحزمة يضمن أن وحدة `aspose.barcode` متاحة للاستيراد، وهو أمر أساسي لتتمكن لاحقًا من **print library version python** في هذا الدليل.
@@ -161,8 +161,8 @@ else:
 
 | المشكلة | ما يحدث | الحل |
 |---------|----------|------|
-| نسيان تثبيت الحزمة | `ModuleNotFoundError: No module named 'aspose'` | نفّذ `pip install aspose-barcode` قبل الاستيراد. |
-| استخدام SDK قديم | قد تكون حقول الإصدار مفقودة أو مُعاد تسميتها | حدّث باستخدام `pip install -U aspose-barcode`. |
+| نسيان تثبيت الحزمة | `ModuleNotFoundError: No module named 'aspose'` | نفّذ `pip install aspose-barcode-for-python-via-net` قبل الاستيراد. |
+| استخدام SDK قديم | قد تكون حقول الإصدار مفقودة أو مُعاد تسميتها | حدّث باستخدام `pip install -U aspose-barcode-for-python-via-net`. |
 | الاعتماد على خاصية `__version__` | ليست كل حزم Aspose تُعرّف `__version__` | استخدم دائمًا `BuildVersionInfo()` لـ **extract product version** بشكل موثوق. |
 
 معالجة هذه القضايا تضمن أن سكريبتك دائمًا ما يقوم بـ **print library version python** بشكل صحيح، بغض النظر عن تغيّر البيئة.

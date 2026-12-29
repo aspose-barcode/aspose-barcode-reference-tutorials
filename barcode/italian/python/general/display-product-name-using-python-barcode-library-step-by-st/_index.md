@@ -81,7 +81,7 @@ Percorreremo l’intero processo, dall’importazione del modulo corretto alla g
 ### Prerequisiti
 
 - Python 3.8 o successivo (la libreria supporta 3.6+, ma 3.8+ ti permette di usare le f‑string).
-- Il pacchetto `barcode` installato (`pip install python-barcode` o la versione specifica del fornitore che stai usando).
+- Il pacchetto `barcode` installato (`pip install aspose-barcode-for-python-via-net` o la versione specifica del fornitore che stai usando).
 - Familiarità di base con la stampa sulla console.
 
 Nessun’altra dipendenza è richiesta.

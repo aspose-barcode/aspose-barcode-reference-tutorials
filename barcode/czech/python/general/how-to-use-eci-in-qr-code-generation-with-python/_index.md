@@ -50,7 +50,7 @@ QR kódy, které obsahují vícejazyčná data, často vyžadují segment Extend
 Nainstalujte knihovnu pomocí pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Použijte virtuální prostředí, abyste se vyhnuli konfliktům verzí.

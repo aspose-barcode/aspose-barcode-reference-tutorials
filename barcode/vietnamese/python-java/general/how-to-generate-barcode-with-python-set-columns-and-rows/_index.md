@@ -68,7 +68,7 @@ Tạo mã vạch bằng chương trình loại bỏ các bước thủ công khi
 * Kết nối Internet để cài đặt gói `aspose-barcode` (hoặc bất kỳ trình tạo mã vạch nào khác theo cùng mẫu).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn thích triển khai thuần Python, gói `python-barcode` cũng hoạt động, nhưng hiện tại nó không hỗ trợ ký hiệu Databar Expanded Stacked được sử dụng trong hướng dẫn này.

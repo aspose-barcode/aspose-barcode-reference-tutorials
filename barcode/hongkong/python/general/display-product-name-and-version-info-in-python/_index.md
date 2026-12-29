@@ -47,7 +47,7 @@ url: /zh-hant/python/general/display-product-name-and-version-info-in-python/
 
 **先決條件**  
 * Python 3.8 或更新版本。  
-* 已安裝 `barcode` 套件（可使用 `pip install python-barcode` 或提供 `BuildVersionInfo` 的相應函式庫）。  
+* 已安裝 `barcode` 套件（可使用 `pip install aspose-barcode-for-python-via-net` 或提供 `BuildVersionInfo` 的相應函式庫）。  
 
 ---
 

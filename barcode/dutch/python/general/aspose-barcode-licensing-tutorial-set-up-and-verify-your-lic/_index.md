@@ -55,7 +55,7 @@ In deze tutorial zult u:
 | Vereiste | Details |
 |----------|---------|
 | Python | 3.8 of nieuwer |
-| Aspose.BarCode for Python.NET | Installeren met `pip install aspose-barcode` |
+| Aspose.BarCode for Python.NET | Installeren met `pip install aspose-barcode-for-python-via-net` |
 | Licentiebestand | `Aspose.BarCode.Python.NET.lic` geplaatst in een bekende map |
 
 Zorg ervoor dat het licentiebestand toegankelijk is voor het gebruikersaccount dat het script uitvoert. Als u de licentie in een beveiligde map opslaat, pas dan de bestands‑systeem‑rechten dienovereenkomstig aan.
@@ -65,7 +65,7 @@ Zorg ervoor dat het licentiebestand toegankelijk is voor het gebruikersaccount d
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Het commando downloadt de gecompileerde .NET‑assemblies en de Python‑interop‑laag. Na de installatie kunt u de bibliotheek in uw code importeren.

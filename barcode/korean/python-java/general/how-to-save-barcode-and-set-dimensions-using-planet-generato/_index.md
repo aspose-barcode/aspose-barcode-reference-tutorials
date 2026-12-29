@@ -68,7 +68,7 @@ SDK 설치부터 X‑dimension 커스터마이징, 이미지 저장까지 모든
 SDK를 설치해야 한다면 다음을 실행하세요:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv .venv`)을 사용하면 의존성을 격리할 수 있습니다.

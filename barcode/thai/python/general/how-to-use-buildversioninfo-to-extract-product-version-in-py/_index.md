@@ -48,7 +48,7 @@ url: /th/python/general/how-to-use-buildversioninfo-to-extract-product-version-i
 หากคุณยังไม่ได้ติดตั้งไลบรารี ให้รัน:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ขั้นตอนต่อไปนี้สมมติว่าแพ็กเกจพร้อมใช้งานในสภาพแวดล้อมของคุณ
@@ -172,7 +172,7 @@ if __name__ == "__main__":
 | **ถ้าฉันต้องการเวอร์ชันใน payload แบบ JSON จะทำอย่างไร?** | Serialize the dictionary: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **ฉันสามารถเปรียบเทียบเวอร์ชันด้วยโปรแกรมได้หรือไม่?** | Convert `major_version` and `minor_version` to integers and compare `<` or `>` as needed. |
 | **วิธีนี้ทำงานบน Linux/macOS หรือไม่?** | Yes. The .NET core runtime used by Aspose.BarCode is cross‑platform, so the same Python code runs everywhere. |
-| **จะจัดการกับการที่ไม่มีการติดตั้ง Aspose อย่างไร?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **จะจัดการกับการที่ไม่มีการติดตั้ง Aspose อย่างไร?** | Wrap the import in a try/except block and provide a helpful error message: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## เคล็ดลับสำหรับการใช้งานในสภาพแวดล้อมจริง
 

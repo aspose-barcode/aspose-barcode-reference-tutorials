@@ -62,7 +62,7 @@ Python.NET のコードを書いているときに **ライセンスを適用す
 
 始める前に、以下が揃っていることを確認してください。
 
-* **Aspose.BarCode for Python.NET** がインストール済み (`pip install aspose-barcode`)。
+* **Aspose.BarCode for Python.NET** がインストール済み (`pip install aspose-barcode-for-python-via-net`)。
 * 有効な **Aspose.BarCode.Python.NET.lic** ファイルを、アプリが読み取れる場所に配置。
 * Python 3.8+ と標準ライブラリの `io` モジュールが利用可能。
 * お好みの IDE またはエディタ—Visual Studio Code が便利ですが、他でも構いません。

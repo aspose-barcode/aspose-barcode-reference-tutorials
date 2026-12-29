@@ -54,7 +54,7 @@ Bu rehberde, **python barcode generator** kullanarak XDimension'ı ayarlayan, Da
 ### Önkoşullar
 
 - Python 3.8+ (kullandığımız kütüphane saf‑Python, derlenmiş tekerlek (wheel) gerektirmez).  
-- `barcode-generator` paketi (`pip install barcode-generator` ile kurulur).  
+- `aspose-barcode-for-python-via-java` paketi (`pip install aspose-barcode-for-python-via-java` ile kurulur).  
 - Yazma izniniz olan bir klasör – script iki PNG görüntüsünü oraya dökecek.
 
 Temel Python içe aktarmaları ve nesne‑yönelimli kodlamada rahat iseniz, hazırsınız.

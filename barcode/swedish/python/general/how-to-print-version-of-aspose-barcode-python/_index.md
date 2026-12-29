@@ -60,7 +60,7 @@ Du avslutar med ett färdigt skript som skriver ut produktnamnet, huvud‑/under
 Innan vi dyker ner, se till att du har:
 
 - Python 3.8 eller nyare installerat.  
-- `aspose-barcode`‑paketet (installera via `pip install aspose-barcode`).  
+- `aspose-barcode`‑paketet (installera via `pip install aspose-barcode-for-python-via-net`).  
 - En terminal eller IDE där du kan köra ett kort skript.
 
 Det är allt – inga speciella miljövariabler eller konfigurationsfiler behövs.
@@ -87,7 +87,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Steg 2: Hämta bibliotekets byggversionsinformation
@@ -192,7 +192,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

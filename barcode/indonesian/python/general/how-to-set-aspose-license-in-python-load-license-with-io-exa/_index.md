@@ -61,7 +61,7 @@ Menetapkan lisensi dengan benar menghilangkan watermark evaluasi dan membuka sel
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8+ terpasang (contoh menggunakan interoperabilitas Python .NET)
-* Paket `aspose.barcode` terpasang (`pip install aspose-barcode`)
+* Paket `aspose.barcode` terpasang (`pip install aspose-barcode-for-python-via-net`)
 * File lisensi Aspose.BarCode yang valid (`Aspose.BarCode.Python.NET.lic`)
 * Pemahaman dasar tentang penanganan file di Python
 

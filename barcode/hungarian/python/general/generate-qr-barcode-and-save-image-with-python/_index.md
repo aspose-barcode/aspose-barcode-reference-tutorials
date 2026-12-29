@@ -44,7 +44,7 @@ QR kódok létrehozása gyakori követelmény jegyrendszerek, mobil fizetések �
 ## Előkövetelmények
 
 * Python 3.8 vagy újabb telepítve.  
-* Az `aspose-barcode` csomag. Telepítsd a `pip install aspose-barcode` paranccsal.  
+* Az `aspose-barcode` csomag. Telepítsd a `pip install aspose-barcode-for-python-via-net` paranccsal.  
 * Írási jogosultság a könyvtárban, ahová a barcode kép kerül mentésre.
 
 Nem szükséges további külső szolgáltatás; a teljes folyamat helyben fut.

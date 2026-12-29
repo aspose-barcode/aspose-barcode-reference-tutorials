@@ -57,7 +57,7 @@ Générer un flux de travail **create barcode from string** est utile pour la v�
 Si vous avez déjà un environnement virtuel, activez‑le avant d'installer le paquet.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Astuce :** Épinglez la version (`python-barcode-sdk==1.4.2`) pour éviter les changements incompatibles dans les futures versions.

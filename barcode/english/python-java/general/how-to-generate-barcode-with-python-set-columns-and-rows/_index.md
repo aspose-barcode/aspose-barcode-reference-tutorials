@@ -70,7 +70,7 @@ Before you start, make sure you have:
 * Internet access to install the `aspose-barcode` package (or any other barcode generator that follows the same pattern).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** If you prefer a pure‑Python implementation, the `python-barcode` package also works, but it does not currently support the Databar Expanded Stacked symbology used in this tutorial.

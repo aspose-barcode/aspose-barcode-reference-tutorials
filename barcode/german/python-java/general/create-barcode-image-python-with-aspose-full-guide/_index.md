@@ -44,7 +44,7 @@ Sie lernen außerdem, wie Sie **Barcode‑Größe anpassen**, warum die X‑Dime
 ## Was Sie benötigen
 
 - Python 3.8 oder neuer installiert  
-- Aspose.Barcode für Python über [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode`)  
+- Aspose.Barcode für Python über [pip](https://pypi.org/project/aspose-barcode/) (`pip install aspose-barcode-for-python-via-java`)  
 - Schreibberechtigung für das Verzeichnis, in dem die PNG gespeichert wird  
 
 Diese Voraussetzungen stellen sicher, dass der Code ohne Berechtigungs- oder Kompatibilitätsprobleme läuft.

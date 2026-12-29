@@ -77,7 +77,7 @@ Antes de comenzar, asegúrate de tener:
 Puedes instalar la biblioteca Aspose.BarCode vía pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Paso 1: Construir una cadena de codetext extendido

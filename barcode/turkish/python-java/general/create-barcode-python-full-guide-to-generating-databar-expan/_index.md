@@ -84,7 +84,7 @@ Bu makalede, modern bir **python barcode library** kullanarak **Databar Expanded
 Henüz kütüphaneyi kurmadıysanız, şu komutu çalıştırın:
 
 ```bash
-pip install barcode_lib
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Bazı dağıtımlar paketi biraz farklı bir ad altında sunar (ör. `python-barcode-lib`). *ModuleNotFoundError* alırsanız PyPI sayfasını kontrol edin.
@@ -213,7 +213,7 @@ generator.Save("custom_rows.png", BarCodeImageFormat.Png)
 | Boş PNG dosyası | Çıktı klasörü yazılabilir değil | `Path(...).mkdir(parents=True, exist_ok=True)` kullanın veya farklı bir klasör seçin. |
 | “Unsupported image format” hatası | `BarCodeImageFormat` değerinde yazım hatası | `BarCodeImageFormat`'ı içe aktardığınızdan ve `Png` (büyük ‘P’) kullandığınızdan emin olun. |
 | Barkod bozuk görünüyor | Tarayıcınız için yanlış sütun/satır kombinasyonu | 3–4 sütun ve 2–3 satır ile deneyin; tarayıcı teknik özelliklerini kontrol edin. |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Kütüphane sürüm uyuşmazlığı | `pip install --upgrade barcode_lib` ile yükseltin. |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Kütüphane sürüm uyuşmazlığı | `pip install --upgrade aspose-barcode-for-python-via-java` ile yükseltin. |
 
 Bu sorunları önceden tahmin ederek, hata ayıklama süresini azaltıp barkod üretimini uygulamanıza entegre etmeye daha çok zaman ayırabilirsiniz.
 

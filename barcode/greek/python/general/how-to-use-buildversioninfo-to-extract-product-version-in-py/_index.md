@@ -52,7 +52,7 @@ url: /el/python/general/how-to-use-buildversioninfo-to-extract-product-version-i
 Αν δεν έχετε εγκαταστήσει ακόμη τη βιβλιοθήκη, εκτελέστε:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Τα παρακάτω βήματα υποθέτουν ότι το πακέτο είναι διαθέσιμο στο περιβάλλον σας.
@@ -176,7 +176,7 @@ if __name__ == "__main__":
 | **Τι κάνω αν χρειάζομαι την έκδοση σε JSON payload;** | Σειριοποιήστε το λεξικό: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Μπορώ να συγκρίνω εκδόσεις προγραμματιστικά;** | Μετατρέψτε `major_version` και `minor_version` σε ακέραιους και συγκρίνετε `<` ή `>` όπως απαιτείται. |
 | **Λειτουργεί αυτό σε Linux/macOS;** | Ναι. Το .NET core runtime που χρησιμοποιεί το Aspose.BarCode είναι cross‑platform, οπότε ο ίδιος κώδικας Python τρέχει παντού. |
-| **Πώς να διαχειριστώ μια ελλιπή εγκατάσταση Aspose;** | Τυλίξτε την εισαγωγή σε try/except block και δώστε ένα φιλικό μήνυμα σφάλματος: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **Πώς να διαχειριστώ μια ελλιπή εγκατάσταση Aspose;** | Τυλίξτε την εισαγωγή σε try/except block και δώστε ένα φιλικό μήνυμα σφάλματος: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Συμβουλές για παραγωγική χρήση
 

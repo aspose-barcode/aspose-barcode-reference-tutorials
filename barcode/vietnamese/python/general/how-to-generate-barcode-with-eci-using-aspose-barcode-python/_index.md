@@ -77,7 +77,7 @@ Không cần tài liệu bên ngoài; sao chép mã, chạy nó, và bạn sẽ 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.  
-* Gói `aspose-barcode` đã được cài đặt (`pip install aspose-barcode`).  
+* Gói `aspose-barcode` đã được cài đặt (`pip install aspose-barcode-for-python-via-net`).  
 * Quyền ghi vào thư mục nơi bạn dự định lưu file PNG.
 
 Nếu bạn đang sử dụng môi trường ảo, hãy kích hoạt nó trước để giữ các phụ thuộc được cô lập.

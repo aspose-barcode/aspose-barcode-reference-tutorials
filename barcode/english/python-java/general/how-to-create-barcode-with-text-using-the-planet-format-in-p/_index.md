@@ -57,7 +57,7 @@ Generating barcodes is a common requirement for logistics, inventory, and ticket
 You can install the required package with:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

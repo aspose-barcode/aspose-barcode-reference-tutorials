@@ -61,7 +61,7 @@ url: /el/python/general/how-to-set-aspose-license-in-python-load-license-with-io
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Εγκατεστημένο Python 3.8+ (το παράδειγμα χρησιμοποιεί διαλειτουργικότητα Python .NET)
-* Το πακέτο `aspose.barcode` εγκατεστημένο (`pip install aspose-barcode`)
+* Το πακέτο `aspose.barcode` εγκατεστημένο (`pip install aspose-barcode-for-python-via-net`)
 * Ένα έγκυρο αρχείο άδειας Aspose.BarCode (`Aspose.BarCode.Python.NET.lic`)
 * Βασική εξοικείωση με τη διαχείριση αρχείων σε Python
 

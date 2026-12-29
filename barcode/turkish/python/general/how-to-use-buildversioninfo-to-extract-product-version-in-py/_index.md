@@ -48,7 +48,7 @@ Başlamadan önce şunların kurulu olduğundan emin olun:
 Henüz kütüphaneyi kurmadıysanız, şu komutu çalıştırın:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Aşağıdaki adımlar, paketin ortamınızda mevcut olduğunu varsayar.
@@ -172,7 +172,7 @@ if __name__ == "__main__":
 | **JSON yükünde sürüme ihtiyacım olursa ne yapmalıyım?** | Sözlüğü serileştirin: <br>`import json; print(json.dumps({...}, indent=2))` |
 | **Sürümleri programlı olarak karşılaştırabilir miyim?** | `major_version` ve `minor_version` değerlerini tam sayıya dönüştürüp ihtiyacınıza göre `<` veya `>` ile karşılaştırın. |
 | **Bu Linux/macOS'ta çalışır mı?** | Evet. Aspose.BarCode tarafından kullanılan .NET core çalışma zamanı platformlar arasıdır, bu yüzden aynı Python kodu her yerde çalışır. |
-| **Eksik bir Aspose kurulumu nasıl ele alınır?** | İçe aktarmayı try/except bloğuna alın ve yardımcı bir hata mesajı verin: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode")` |
+| **Eksik bir Aspose kurulumu nasıl ele alınır?** | İçe aktarmayı try/except bloğuna alın ve yardımcı bir hata mesajı verin: <br>`except ImportError: print("Aspose.BarCode is not installed. Run pip install aspose-barcode-for-python-via-net")` |
 
 ## Üretim kullanımı için ipuçları
 

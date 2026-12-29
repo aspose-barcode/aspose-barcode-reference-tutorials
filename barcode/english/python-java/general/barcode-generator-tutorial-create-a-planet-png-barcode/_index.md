@@ -55,7 +55,7 @@ Before you start, make sure you have:
 The easiest way to work with barcodes in Python is the official **Aspose.BarCode** package, which supports the Planet symbology out of the box.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 The package includes the `BarcodeGenerator`, `EncodeTypes`, and `BarCodeImageFormat` classes you’ll need later.

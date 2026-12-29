@@ -67,7 +67,7 @@ W tym samouczku przeprowadzimy Cię krok po kroku przez proces tworzenia kodu QR
 - Dokładna kolejność ustawień **QR Code generator** z Aspose.Barcode.  
 - Jak zapisać powstały obraz i zweryfikować mieszane treści.  
 
-**Prerequisites** – potrzebujesz Pythona 3.8+, pakietu `aspose-barcode` zainstalowanego (`pip install aspose-barcode`) oraz folderu, w którym możesz zapisywać obrazy. Nic więcej.
+**Prerequisites** – potrzebujesz Pythona 3.8+, pakietu `aspose-barcode` zainstalowanego (`pip install aspose-barcode-for-python-via-net`) oraz folderu, w którym możesz zapisywać obrazy. Nic więcej.
 
 ---
 

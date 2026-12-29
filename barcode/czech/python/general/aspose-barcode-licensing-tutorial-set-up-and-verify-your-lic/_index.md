@@ -55,7 +55,7 @@ Jedinou podmínkou je platný licenční soubor Aspose.BarCode pro Python.NET (`
 | Požadavek | Podrobnosti |
 |-------------|---------|
 | Python | 3.8 or newer |
-| Aspose.BarCode for Python.NET | Instalovat pomocí `pip install aspose-barcode` |
+| Aspose.BarCode for Python.NET | Instalovat pomocí `pip install aspose-barcode-for-python-via-net` |
 | Licenční soubor | `Aspose.BarCode.Python.NET.lic` umístěný v známém adresáři |
 
 Ujistěte se, že licenční soubor je přístupný uživatelskému účtu, který spouští skript. Pokud ukládáte licenci do chráněné složky, upravte oprávnění souborového systému podle toho.
@@ -65,7 +65,7 @@ Ujistěte se, že licenční soubor je přístupný uživatelskému účtu, kter
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Příkaz stáhne zkompilované .NET sestavy a Python interop vrstvu. Po instalaci můžete knihovnu importovat ve svém kódu.

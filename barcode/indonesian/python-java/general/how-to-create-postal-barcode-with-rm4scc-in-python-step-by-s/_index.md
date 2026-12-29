@@ -44,7 +44,7 @@ Membuat **barcode pos** adalah kebutuhan umum untuk logistik, e‑commerce, dan 
 
 * Python 3.8 atau yang lebih baru terinstal.
 * Lisensi aktif Aspose.BarCode untuk Python (atau kunci evaluasi gratis).  
-  Instal paket dengan `pip install aspose-barcode`.
+  Instal paket dengan `pip install aspose-barcode-for-python-via-java`.
 * Izin menulis ke direktori tempat PNG akan disimpan.
 
 Tidak diperlukan pustaka sistem tambahan; pustaka ini menangani semua pemrosesan gambar secara internal.

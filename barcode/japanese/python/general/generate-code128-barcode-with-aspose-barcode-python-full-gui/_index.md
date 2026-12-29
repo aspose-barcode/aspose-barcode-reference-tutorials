@@ -84,7 +84,7 @@ Python プロジェクトで **Code128 バーコード** を生成したいけ�
 ターミナルで次のコマンドを実行してください。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **プロ tip:** 仮想環境（`python -m venv venv`）を使うと依存関係がプロジェクトごとに分離でき、他のプロジェクトとのバージョン衝突を防げます。

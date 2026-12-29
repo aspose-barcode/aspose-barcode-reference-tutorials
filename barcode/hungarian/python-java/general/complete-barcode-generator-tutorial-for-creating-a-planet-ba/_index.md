@@ -65,7 +65,7 @@ Ez az oktatóanyag mindent lefed, ami a Planet vonalkód generálásához szüks
 ## Amire szükséged lesz
 
 * Python 3.8 vagy újabb
-* `aspose-barcode` csomag (telepítés: `pip install aspose-barcode`)
+* `aspose-barcode` csomag (telepítés: `pip install aspose-barcode-for-python-via-java`)
 * Írási jogosultság a könyvtárban, ahová a PNG fájlt menteni fogod
 
 Nem szükséges további külső eszköz.

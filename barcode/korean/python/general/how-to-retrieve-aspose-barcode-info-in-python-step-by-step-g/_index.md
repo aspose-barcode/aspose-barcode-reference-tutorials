@@ -56,7 +56,7 @@ Python에서 Aspose.Barcode 정보를 가져와야 한다면, 이 문서에서 �
 첫 번째 작업은 Aspose.Barcode 라이브러리를 환경에 추가하는 것입니다. `pip`을 사용해 최신 안정 버전을 가져옵니다:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 이 명령을 실행하면 튜토리얼에서 나중에 사용할 `BuildVersionInfo` 클래스를 포함하는 `aspose.barcode` 네임스페이스가 등록됩니다. 권한 오류가 발생하면 `--user` 플래그를 추가하거나 가상 환경 안에서 명령을 실행하세요.
@@ -129,7 +129,7 @@ Release date: 2023-12-01
 
 | 증상 | 가능한 원인 | 해결 방법 |
 |---------|--------------|-----|
-| `ModuleNotFoundError: No module named 'aspose'` | 패키지가 설치되지 않았거나 다른 환경에 설치됨 | 활성 가상 환경에서 `pip install aspose-barcode` 를 다시 실행 |
+| `ModuleNotFoundError: No module named 'aspose'` | 패키지가 설치되지 않았거나 다른 환경에 설치됨 | 활성 가상 환경에서 `pip install aspose-barcode-for-python-via-net` 를 다시 실행 |
 | 버전 필드가 빈 문자열 | 메타데이터를 제외한 경량 “lite” 빌드를 사용함 | PyPI에서 전체 패키지를 설치하세요; lite 버전은 `BuildVersionInfo` 를 제공하지 않음 |
 | 예상치 못한 버전 번호 | `PYTHONPATH`에 Aspose.Barcode의 여러 버전이 존재함 | `site‑packages`에서 오래된 복사본을 제거하거나 가상 환경을 정리 |
 

@@ -67,7 +67,7 @@ url: /th/python/general/how-to-set-aspose-license-in-python-for-barcode/
 ก่อนเริ่มทำงาน โปรดตรวจสอบว่าคุณมี:
 
 * ติดตั้ง Python 3.8 หรือใหม่กว่า
-* ติดตั้งแพคเกจ **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode`)
+* ติดตั้งแพคเกจ **Aspose.BarCode for Python.NET** NuGet (`pip install aspose-barcode-for-python-via-net`)
 * ไฟล์ใบอนุญาต Aspose ที่ถูกต้อง (`Aspose.BarCode.Python.NET.lic`). วางไว้ในไดเรกทอรีที่รู้จัก เช่น `YOUR_DIRECTORY/`
 * ความคุ้นเคยพื้นฐานกับโมดูล `io` ของ Python หากคุณตั้งใจจะโหลดใบอนุญาตจากสตรีม
 

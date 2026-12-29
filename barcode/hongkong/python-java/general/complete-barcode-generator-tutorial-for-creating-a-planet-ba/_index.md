@@ -61,7 +61,7 @@ url: /zh-hant/python-java/general/complete-barcode-generator-tutorial-for-creati
 ## 需要的條件
 
 * Python 3.8 或更新版本
-* `aspose-barcode` 套件（使用 `pip install aspose-barcode` 安裝）
+* `aspose-barcode` 套件（使用 `pip install aspose-barcode-for-python-via-java` 安裝）
 * 對將儲存 PNG 檔案的目錄具有寫入權限
 
 不需要其他外部工具。

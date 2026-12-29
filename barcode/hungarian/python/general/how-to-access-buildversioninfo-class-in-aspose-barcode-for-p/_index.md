@@ -91,7 +91,7 @@ További rendszer‑függőségek nem szükségesek, mivel az Aspose.Barcode egy
 Az első lépés az Aspose.Barcode csomag hozzáadása a környezethez. Használja a `pip`‑et a legújabb stabil kiadás telepítéséhez:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozik (ajánlott), aktiválja azt a parancs futtatása előtt, hogy elkerülje a globális site‑packages szennyeződését.
@@ -155,7 +155,7 @@ Az összes lépés egyesítése egy tömör, önálló szkriptet eredményez:
 # access_buildversioninfo_example.py
 
 # Install the SDK first:
-#   pip install aspose-barcode
+#   pip install aspose-barcode-for-python-via-net
 
 from aspose.barcode import BuildVersionInfo
 

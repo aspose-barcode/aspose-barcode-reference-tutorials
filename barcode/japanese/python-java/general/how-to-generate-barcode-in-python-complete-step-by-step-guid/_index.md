@@ -78,7 +78,7 @@ Pythonアプリケーションで **バーコードの生成方法** が必要�
 Python 用 (via .NET) の Aspose.BarCode ライブラリは、この記事で使用する Planet バーコードを含む多くのシンボロジーに対してシンプルな API を提供します。開始する前に、パッケージがインストールされていることを確認してください：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **プロのコツ:** 仮想環境を使用して、他のプロジェクトとのバージョン競合を回避しましょう。

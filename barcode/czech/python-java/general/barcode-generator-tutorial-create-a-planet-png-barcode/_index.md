@@ -54,7 +54,7 @@ Tento návod pokrývá vše od instalace potřebné knihovny po přizpůsobení 
 Nejjednodušší způsob, jak pracovat s čárovými kódy v Pythonu, je oficiální balíček **Aspose.BarCode**, který podporuje symbologii Planet bez další konfigurace.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Balíček obsahuje třídy `BarcodeGenerator`, `EncodeTypes` a `BarCodeImageFormat`, které budete později potřebovat.

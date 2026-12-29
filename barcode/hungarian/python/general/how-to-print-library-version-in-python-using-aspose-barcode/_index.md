@@ -74,7 +74,7 @@ Ezek az előfeltételek minimálisak, így a példát bármely Python‑t támog
 Az első teendő az Aspose.Barcode csomag hozzáadása a környezetedhez. Futtasd a következő parancsot a terminálodban:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 A csomag telepítése biztosítja, hogy a `aspose.barcode` modul importálható legyen, ami elengedhetetlen a **könyvtár verziójának kiírása Pythonban** későbbi elvégzéséhez a bemutatóban.
@@ -163,8 +163,8 @@ Ez a kódrészlet gyakorlati példát mutat be a **kapni a fő és alverziót** 
 
 | Buktató | Mi történik | Javítás |
 |---------|--------------|-----|
-| Elfelejtett csomag telepítése | `ModuleNotFoundError: No module named 'aspose'` | Futtasd a `pip install aspose-barcode` parancsot importálás előtt. |
-| Elavult SDK használata | A verziómezők hiányozhatnak vagy átneveződhetnek | Frissítsd a `pip install -U aspose-barcode` paranccsal. |
+| Elfelejtett csomag telepítése | `ModuleNotFoundError: No module named 'aspose'` | Futtasd a `pip install aspose-barcode-for-python-via-net` parancsot importálás előtt. |
+| Elavult SDK használata | A verziómezők hiányozhatnak vagy átneveződhetnek | Frissítsd a `pip install -U aspose-barcode-for-python-via-net` paranccsal. |
 | `__version__` attribútumra támaszkodás | Nem minden Aspose csomag teszi közzé a `__version__` attribútumot | Mindig használd a `BuildVersionInfo()`-t a **kivonni a termék verzióját** megbízhatóan. |
 
 Ezeknek a problémáknak a kezelése biztosítja, hogy a szkripted mindig **könyvtár verziójának kiírása Pythonban** helyesen működjön, függetlenül a környezeti változásoktól.

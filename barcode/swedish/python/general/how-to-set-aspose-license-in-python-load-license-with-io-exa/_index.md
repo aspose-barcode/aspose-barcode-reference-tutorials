@@ -59,7 +59,7 @@ Att få licensen rätt eliminerar evalueringsvattenstämpeln och låser upp hela
 ## Förutsättningar
 
 * Python 3.8+ installerat (exemplet använder Python .NET‑interoperabilitet)
-* `aspose.barcode`‑paketet installerat (`pip install aspose-barcode`)
+* `aspose.barcode`‑paketet installerat (`pip install aspose-barcode-for-python-via-net`)
 * En giltig Aspose.BarCode‑licensfil (`Aspose.BarCode.Python.NET.lic`)
 * Grundläggande kunskap om Python‑filhantering
 

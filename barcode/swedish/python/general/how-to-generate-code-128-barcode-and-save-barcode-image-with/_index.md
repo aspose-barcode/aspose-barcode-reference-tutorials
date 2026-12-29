@@ -44,7 +44,7 @@ Du kommer att se ett komplett, körbart skript, en förklaring av varje rad och 
 ## Förutsättningar
 
 * Python 3.8+ installerat.
-* `aspose.barcode`‑paketet (installera med `pip install aspose-barcode`).
+* `aspose.barcode`‑paketet (installera med `pip install aspose-barcode-for-python-via-net`).
 * Skrivbehörighet till den katalog där PNG‑filen kommer att sparas.
 
 Koden fungerar med alla symboler som stöds av Aspose.BarCode, men exemplet fokuserar på **Code 128** eftersom den effektivt kodar alfanumerisk data och stödjer utökade teckenuppsättningar.

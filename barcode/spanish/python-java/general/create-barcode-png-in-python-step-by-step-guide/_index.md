@@ -81,7 +81,7 @@ Esta sección contiene los pasos esenciales necesarios para **crear un PNG de c�
 Aspose ofrece un paquete puro de Python que envuelve su motor .NET core. Instálalo con `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Por qué este paso es importante:* El paquete proporciona la clase `BarcodeGenerator` utilizada a lo largo del ejemplo. Instalarlo globalmente garantiza que el intérprete pueda localizar el ensamblado en tiempo de ejecución.
@@ -186,7 +186,7 @@ barcode_generator.save("output/PlanetColored.png", BarCodeImageFormat.Png)
 |---------|-------|----------|
 | El código de barras no se escanea | Dimensión X demasiado pequeña (≤ 2 px) | Aumentar `x_dimension.pixels` a al menos 3 px |
 | La imagen aparece borrosa | PNG guardado a baja DPI | Usar `barcode_generator.save(..., BarCodeImageFormat.Png, 300)` para especificar 300 DPI (si es compatible) |
-| Excepción `ImportError` | Aspose.BarCode no está instalado | Ejecuta `pip install aspose-barcode` en el mismo entorno que tu script |
+| Excepción `ImportError` | Aspose.BarCode no está instalado | Ejecuta `pip install aspose-barcode-for-python-via-java` en el mismo entorno que tu script |
 | Simbología incorrecta | Se usó `EncodeTypes.Code128` en lugar de `EncodeTypes.Planet` | Reemplazar por `EncodeTypes.Planet` al crear el generador |
 
 ---

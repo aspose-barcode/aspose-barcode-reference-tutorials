@@ -68,7 +68,7 @@ url: /ru/python-java/general/how-to-generate-barcode-with-python-set-columns-and
 * Доступ в Интернет для установки пакета `aspose-barcode` (или любого другого генератора штрих‑кодов, следующего той же схеме).
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Если вы предпочитаете чистую реализацию на Python, пакет `python-barcode` также работает, но в настоящее время не поддерживает символьную схему Databar Expanded Stacked, используемую в этом руководстве.

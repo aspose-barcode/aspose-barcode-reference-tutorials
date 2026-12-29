@@ -67,7 +67,7 @@ Pythonで**文字列からバーコードを作成**する必要がある場合�
 Aspose は、Code 128 を含むすべての一般的なバーコードシンボロジーを処理できる純粋な Python ライブラリを提供しています。pip でインストールします：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *プロのコツ:* バージョンを固定（例: `aspose-barcode==23.9`）して、運用環境で予期しない破壊的変更を防ぎましょう。

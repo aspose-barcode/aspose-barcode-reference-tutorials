@@ -57,7 +57,7 @@ Ao final do artigo, você terá um arquivo PNG pronto para uso chamado `PostalRM
 Se você já tem um ambiente virtual, ative-o antes de instalar o pacote.
 
 ```bash
-pip install python-barcode-sdk   # replace with the actual package name if different
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Dica profissional:** Fixe a versão (`python-barcode-sdk==1.4.2`) para evitar alterações quebradas em lançamentos futuros.

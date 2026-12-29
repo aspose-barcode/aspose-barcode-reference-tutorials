@@ -45,7 +45,7 @@ Megtanulod, hogyan **testreszabhatod a vonalkód méretét**, miért fontos az X
 ## Amire szükséged lesz
 
 - Python 3.8 vagy újabb telepítve  
-- Aspose.Barcode for Python a [pip](https://pypi.org/project/aspose-barcode/) segítségével (`pip install aspose-barcode`)  
+- Aspose.Barcode for Python a [pip](https://pypi.org/project/aspose-barcode/) segítségével (`pip install aspose-barcode-for-python-via-java`)  
 - Írási jogosultság a könyvtárban, ahová a PNG mentésre kerül  
 
 Ezek az előfeltételek biztosítják, hogy a kód engedély- vagy kompatibilitási problémák nélkül fusson.

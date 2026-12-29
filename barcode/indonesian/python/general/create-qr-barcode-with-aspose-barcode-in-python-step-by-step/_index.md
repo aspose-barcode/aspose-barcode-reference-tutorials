@@ -66,7 +66,7 @@ Contoh ini juga menunjukkan cara menampilkan versi pustaka, yang membantu Anda m
 Sebelum Anda memulai, pastikan Anda memiliki:
 
 - Python 3.8+ terpasang.
-- Paket `aspose-barcode` (pasang via `pip install aspose-barcode`).
+- Paket `aspose-barcode` (pasang via `pip install aspose-barcode-for-python-via-net`).
 - Familiaritas dasar dengan sintaks Python.
 - Izin menulis ke direktori output tempat file PNG akan disimpan.
 

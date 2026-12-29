@@ -46,7 +46,7 @@ url: /hi/python-java/general/how-to-create-barcode-from-string-in-python-using-a
 
 - आपके मशीन पर Python 3.8+ स्थापित हो  
 - Aspose.Barcode for Python का सक्रिय लाइसेंस (मुफ़्त ट्रायल मूल्यांकन के लिए काम करता है)  
-- `pip install aspose-barcode` आपके वर्चुअल एनवायरनमेंट में चलाया हुआ  
+- `pip install aspose-barcode-for-python-via-java` आपके वर्चुअल एनवायरनमेंट में चलाया हुआ  
 
 इन वस्तुओं से कोड बिना इम्पोर्ट एरर के चलेगा।
 

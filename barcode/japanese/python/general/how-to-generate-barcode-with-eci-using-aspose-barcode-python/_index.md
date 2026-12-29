@@ -75,7 +75,7 @@ url: /ja/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-py
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。  
-* `aspose-barcode` パッケージがインストールされていること（`pip install aspose-barcode`）。  
+* `aspose-barcode` パッケージがインストールされていること（`pip install aspose-barcode-for-python-via-net`）。  
 * PNG ファイルを保存するフォルダーへの書き込み権限があること。
 
 仮想環境を使用している場合は、依存関係を分離するためにまずそれをアクティブ化してください。

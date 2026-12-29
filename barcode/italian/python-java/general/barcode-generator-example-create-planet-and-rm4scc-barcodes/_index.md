@@ -64,7 +64,7 @@ Il tutorial percorre due scenari realistici: un barcode Planet che utilizza l'al
 * Il pacchetto `aspose-barcode` (o qualsiasi libreria che fornisce `BarcodeGenerator`, `EncodeTypes` e `BarCodeImageFormat`). Installalo con  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Permesso di scrittura su una cartella dove verranno salvati i file PNG.
 

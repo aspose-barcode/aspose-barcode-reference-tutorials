@@ -78,7 +78,7 @@ Nie wymagana jest wcześniejsza znajomość API kodów kreskowych, ale powiniene
 * Połączenie z Internetem w celu pobrania pakietu Aspose.BarCode.
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Wskazówka:** Zainstaluj pakiet w wirtualnym środowisku, aby uniknąć konfliktów wersji z innymi projektami.

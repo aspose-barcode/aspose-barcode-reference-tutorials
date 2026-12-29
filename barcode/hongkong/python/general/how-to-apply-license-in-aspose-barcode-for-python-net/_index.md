@@ -62,7 +62,7 @@ url: /zh-hant/python/general/how-to-apply-license-in-aspose-barcode-for-python-n
 
 在開始之前，請確保你已具備：
 
-* 已安裝 **Aspose.BarCode for Python.NET**（`pip install aspose-barcode`）。
+* 已安裝 **Aspose.BarCode for Python.NET**（`pip install aspose-barcode-for-python-via-net`）。
 * 有一份有效的 **Aspose.BarCode.Python.NET.lic** 檔案，放在程式可讀取的位置。
 * Python 3.8+ 以及 `io` 模組（標準函式庫）可用。
 * 你慣用的 IDE 或編輯器——Visual Studio Code 表現不錯，其他也可。

@@ -78,7 +78,7 @@ url: /ar/python/general/display-product-name-using-python-barcode-library-step-b
 ### المتطلبات المسبقة
 
 - Python 3.8 أو أحدث (المكتبة تدعم 3.6+ لكن 3.8+ يضيف ميزات f‑string).
-- حزمة `barcode` مثبتة (`pip install python-barcode` أو النسخة الخاصة بالمورد الذي تستخدمه).
+- حزمة `barcode` مثبتة (`pip install aspose-barcode-for-python-via-net` أو النسخة الخاصة بالمورد الذي تستخدمه).
 - إلمام أساسي بطباعة النص إلى وحدة التحكم.
 
 لا توجد تبعيات أخرى مطلوبة.

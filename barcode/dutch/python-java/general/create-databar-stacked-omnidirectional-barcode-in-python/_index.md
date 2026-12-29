@@ -54,7 +54,7 @@ In deze gids lopen we een volledig, uitvoerbaar voorbeeld door dat een **python 
 ### Vereisten
 
 - Python 3.8+ (de bibliotheek die we gebruiken is pure‑Python, geen gecompileerde wheels nodig).  
-- Het `barcode-generator`‑pakket (installeren via `pip install barcode-generator`).  
+- Het `aspose-barcode-for-python-via-java`‑pakket (installeren via `pip install aspose-barcode-for-python-via-java`).  
 - Een map waarin je kunt schrijven – het script zal daar twee PNG‑afbeeldingen wegschrijven.
 
 Als je vertrouwd bent met basis‑Python‑imports en objectgeoriënteerde code, ben je klaar om te beginnen.

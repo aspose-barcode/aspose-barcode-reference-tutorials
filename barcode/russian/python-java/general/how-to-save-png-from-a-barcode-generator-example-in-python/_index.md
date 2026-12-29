@@ -47,7 +47,7 @@ url: /ru/python-java/general/how-to-save-png-from-a-barcode-generator-example-in
 Перед началом убедитесь, что у вас есть:
 
 * Python 3.8 или новее установлен.
-* Пакет `aspose-barcode` (`pip install aspose-barcode`).
+* Пакет `aspose-barcode` (`pip install aspose-barcode-for-python-via-java`).
 * Права записи в каталог, где планируется хранить файл PNG.
 
 Эти предварительные требования минимальны, позволяя сосредоточиться на **barcode generator example**.

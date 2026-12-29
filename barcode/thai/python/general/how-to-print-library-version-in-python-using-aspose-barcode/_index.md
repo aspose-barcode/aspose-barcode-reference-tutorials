@@ -72,7 +72,7 @@ url: /th/python/general/how-to-print-library-version-in-python-using-aspose-barc
 การกระทำแรกคือการเพิ่มแพ็คเกจ Aspose.Barcode เข้าไปในสภาพแวดล้อมของคุณ รันคำสั่งต่อไปนี้ในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 การติดตั้งแพ็คเกจทำให้โมดูล `aspose.barcode` พร้อมสำหรับการนำเข้า ซึ่งเป็นสิ่งจำเป็นสำหรับการ **print library version python** ในบทเรียนต่อไป
@@ -161,8 +161,8 @@ else:
 
 | ปัญหา | สิ่งที่เกิดขึ้น | วิธีแก้ |
 |---------|--------------|-----|
-| ลืมติดตั้งแพ็คเกจ | `ModuleNotFoundError: No module named 'aspose'` | รัน `pip install aspose-barcode` ก่อนนำเข้า |
-| ใช้ SDK รุ่นเก่า | ฟิลด์เวอร์ชันอาจหายไปหรือเปลี่ยนชื่อ | อัปเกรดด้วย `pip install -U aspose-barcode` |
+| ลืมติดตั้งแพ็คเกจ | `ModuleNotFoundError: No module named 'aspose'` | รัน `pip install aspose-barcode-for-python-via-net` ก่อนนำเข้า |
+| ใช้ SDK รุ่นเก่า | ฟิลด์เวอร์ชันอาจหายไปหรือเปลี่ยนชื่อ | อัปเกรดด้วย `pip install -U aspose-barcode-for-python-via-net` |
 | พึ่งพาแอตทริบิวต์ `__version__` | ไม่ใช่ทุกแพ็คเกจ Aspose จะเปิดเผย `__version__` | ใช้ `BuildVersionInfo()` เสมอเพื่อ **extract product version** อย่างเชื่อถือได้ |
 
 การจัดการกับปัญหาเหล่านี้ทำให้สคริปต์ของคุณสามารถ **print library version python** ได้อย่างถูกต้อง ไม่ว่าสภาพแวดล้อมจะเปลี่ยนแปลงอย่างไร

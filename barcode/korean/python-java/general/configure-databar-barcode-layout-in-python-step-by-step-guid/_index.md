@@ -74,7 +74,7 @@ Python에서 **Databar 바코드 레이아웃을 구성**해야 한다면, 이 �
 * Python 3.8 이상
 * `aspose.barcode` (또는 호환 가능한 바코드 생성 패키지) 설치  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * PNG 파일이 저장될 폴더에 대한 쓰기 권한
 

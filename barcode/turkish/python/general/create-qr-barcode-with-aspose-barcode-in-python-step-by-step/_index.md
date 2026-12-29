@@ -63,7 +63,7 @@ Python'da **QR barkod oluşturmanız** gerekiyorsa, bu öğretici Aspose.BarCode
 ## Önkoşullar
 
 - Python 3.8+ yüklü.
-- `aspose-barcode` paketi (kurulum: `pip install aspose-barcode`).
+- `aspose-barcode` paketi (kurulum: `pip install aspose-barcode-for-python-via-net`).
 - Python sözdizimi hakkında temel bilgi.
 - PNG dosyasının kaydedileceği çıktı dizinine yazma izni.
 

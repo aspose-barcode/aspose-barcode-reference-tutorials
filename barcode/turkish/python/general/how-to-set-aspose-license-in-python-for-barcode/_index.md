@@ -70,7 +70,7 @@ Lisansın doğru şekilde ayarlanması çok önemlidir; çünkü lisanssız bir 
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* **Aspose.BarCode for Python.NET** NuGet paketi (`pip install aspose-barcode`).
+* **Aspose.BarCode for Python.NET** NuGet paketi (`pip install aspose-barcode-for-python-via-net`).
 * Geçerli bir Aspose lisans dosyası (`Aspose.BarCode.Python.NET.lic`). Bilinen bir dizine, örneğin `YOUR_DIRECTORY/` koyun.
 * Lisansı bir akıştan (stream) yüklemeyi planlıyorsanız Python’un `io` modülüne temel bir aşinalık.
 

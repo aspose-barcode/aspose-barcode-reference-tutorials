@@ -63,7 +63,7 @@ Planetバーコードの作成手順を詳しく解説した **バーコード�
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上
-* `aspose-barcode` パッケージ（`pip install aspose-barcode` でインストール）
+* `aspose-barcode` パッケージ（`pip install aspose-barcode-for-python-via-java` でインストール）
 * PNG ファイルを保存するディレクトリへの書き込み権限
 
 追加の外部ツールは不要です。

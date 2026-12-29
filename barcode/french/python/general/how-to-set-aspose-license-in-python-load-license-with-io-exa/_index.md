@@ -60,7 +60,7 @@ Obtenir correctement la licence élimine le filigrane d’évaluation et débloq
 ## Prérequis
 
 * Python 3.8+ installé (l’exemple utilise l’interopérabilité Python .NET)
-* Le package `aspose.barcode` installé (`pip install aspose-barcode`)
+* Le package `aspose.barcode` installé (`pip install aspose-barcode-for-python-via-net`)
 * Un fichier de licence Aspose.BarCode valide (`Aspose.BarCode.Python.NET.lic`)
 * Une connaissance de base de la gestion des fichiers en Python
 

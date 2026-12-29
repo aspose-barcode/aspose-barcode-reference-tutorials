@@ -47,7 +47,7 @@ Antes de começar, certifique‑se de que você tem:
 
 - Python 3.8+ instalado na sua máquina  
 - Uma licença ativa do Aspose.Barcode para Python (a avaliação gratuita funciona para testes)  
-- `pip install aspose-barcode` executado no seu ambiente virtual  
+- `pip install aspose-barcode-for-python-via-java` executado no seu ambiente virtual  
 
 Esses itens garantem que o código seja executado sem erros de importação.
 

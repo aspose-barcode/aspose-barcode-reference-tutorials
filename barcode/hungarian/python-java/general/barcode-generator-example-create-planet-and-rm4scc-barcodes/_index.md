@@ -63,7 +63,7 @@ Az útmutató két reális forgatókönyvet mutat be: egy Planet vonalkódot, am
 * Az `aspose-barcode` csomag (vagy bármely könyvtár, amely biztosítja a `BarcodeGenerator`, `EncodeTypes` és `BarCodeImageFormat` osztályokat). Telepítse a következővel:  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Írási jogosultság egy mappához, ahol a PNG fájlok mentésre kerülnek.
 

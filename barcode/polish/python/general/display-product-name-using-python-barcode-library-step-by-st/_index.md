@@ -81,7 +81,7 @@ Przejdziemy przez cały proces, od importowania odpowiedniego modułu po obsług
 ### Wymagania wstępne
 
 - Python 3.8 lub nowszy (biblioteka obsługuje 3.6+, ale 3.8+ daje możliwości f‑stringów).
-- Pakiet `barcode` zainstalowany (`pip install python-barcode` lub wersja specyficzna dla dostawcy, której używasz).
+- Pakiet `barcode` zainstalowany (`pip install aspose-barcode-for-python-via-net` lub wersja specyficzna dla dostawcy, której używasz).
 - Podstawowa znajomość drukowania na konsoli.
 
 Inne zależności nie są wymagane.

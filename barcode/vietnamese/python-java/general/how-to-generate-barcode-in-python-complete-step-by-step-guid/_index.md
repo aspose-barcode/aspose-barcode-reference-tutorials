@@ -79,7 +79,7 @@ Việc tạo mã vạch có thể cảm thấy như một vấn đề riêng bi�
 Thư viện Aspose.BarCode cho Python (qua .NET) cung cấp một API đơn giản cho nhiều loại symbology, bao gồm mã vạch Planet được sử dụng trong hướng dẫn này. Trước khi bắt đầu, hãy chắc chắn rằng bạn đã cài đặt gói:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo để tránh xung đột phiên bản với các dự án khác.

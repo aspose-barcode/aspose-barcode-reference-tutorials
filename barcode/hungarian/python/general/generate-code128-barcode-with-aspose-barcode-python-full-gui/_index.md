@@ -85,7 +85,7 @@ Ha bármelyik pont ismeretlennek tűnik, ne aggódj – a csomag telepítése eg
 Nyisd meg a terminált és futtasd:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak legyenek. Ez megakadályozza a verzióütközéseket más projektekben is.

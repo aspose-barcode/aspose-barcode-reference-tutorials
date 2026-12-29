@@ -66,7 +66,7 @@ Első lépésként szükségünk van egy generátor objektumra, amely tudja, hog
 
 ```python
 # Install the library (run once):
-# pip install aspose-barcode
+# pip install aspose-barcode-for-python-via-java
 
 from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
 

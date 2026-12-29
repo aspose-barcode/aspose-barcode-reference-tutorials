@@ -54,7 +54,7 @@ En esta guía recorreremos un ejemplo completo y ejecutable que usa un **generad
 ### Prerrequisitos
 
 - Python 3.8+ (la biblioteca que usamos es puro‑Python, no necesita ruedas compiladas).  
-- El paquete `barcode-generator` (instálalo con `pip install barcode-generator`).  
+- El paquete `aspose-barcode-for-python-via-java` (instálalo con `pip install aspose-barcode-for-python-via-java`).  
 - Una carpeta con permisos de escritura: el script volcará dos imágenes PNG allí.
 
 Si ya manejas importaciones básicas de Python y código orientado a objetos, estás listo para comenzar.

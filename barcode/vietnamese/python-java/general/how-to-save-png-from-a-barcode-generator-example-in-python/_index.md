@@ -43,7 +43,7 @@ Mã sử dụng thư viện Aspose.BarCode cho Python, cung cấp một API linh
 ## Yêu cầu trước
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose-barcode` (`pip install aspose-barcode`).
+* Gói `aspose-barcode` (`pip install aspose-barcode-for-python-via-java`).
 * Quyền ghi vào thư mục nơi bạn dự định lưu tệp PNG.
 
 Các yêu cầu này là tối thiểu, cho phép bạn tập trung vào **ví dụ trình tạo mã vạch**.

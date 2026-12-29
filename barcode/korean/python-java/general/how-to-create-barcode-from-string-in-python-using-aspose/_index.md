@@ -43,7 +43,7 @@ url: /ko/python-java/general/how-to-create-barcode-from-string-in-python-using-a
 
 - 머신에 Python 3.8+이 설치되어 있음  
 - 활성화된 Aspose.Barcode for Python 라이선스(무료 체험판으로 평가 가능)  
-- `pip install aspose-barcode`를 가상 환경에서 실행  
+- `pip install aspose-barcode-for-python-via-java`를 가상 환경에서 실행  
 
 이 항목들은 코드가 import 오류 없이 실행되도록 보장합니다.
 

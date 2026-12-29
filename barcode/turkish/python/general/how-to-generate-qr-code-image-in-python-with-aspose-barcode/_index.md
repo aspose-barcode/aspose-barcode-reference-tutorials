@@ -97,7 +97,7 @@ Bu maddeler size yabancı geliyorsa, burada durun ve ortamı hazırlayın—her 
 İlk engel kütüphaneyi edinmek. Aspose paketlerini PyPI üzerinden dağıtıyor, bu yüzden tek bir `pip` komutu yeterli:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro ipucu:** Sanal ortam içindeyseniz, global site‑paketlerinizi temiz tutarsınız. İzin hataları alırsanız, komuta `--user` ekleyin veya `sudo` ile çalıştırın (modern kurulumlarda nadiren gerekir).

@@ -79,7 +79,7 @@ Nie wymaga żadnej zewnętrznej dokumentacji; skopiuj kod, uruchom go i otrzymas
 Zanim rozpoczniesz, upewnij się, że masz:
 
 * Python 3.8 lub nowszy zainstalowany.  
-* Pakiet `aspose-barcode` zainstalowany (`pip install aspose-barcode`).  
+* Pakiet `aspose-barcode` zainstalowany (`pip install aspose-barcode-for-python-via-net`).  
 * Uprawnienia do zapisu w folderze, w którym zamierzasz zapisać plik PNG.
 
 Jeśli używasz środowiska wirtualnego, najpierw je aktywuj, aby utrzymać zależności w izolacji.

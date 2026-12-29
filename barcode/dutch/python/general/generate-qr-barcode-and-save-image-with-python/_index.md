@@ -44,7 +44,7 @@ Het maken van QR‑codes is een veelvoorkomende eis voor ticketsystemen, mobiele
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het `aspose-barcode`‑pakket. Installeer het met `pip install aspose-barcode`.
+* Het `aspose-barcode`‑pakket. Installeer het met `pip install aspose-barcode-for-python-via-net`.
 * Schrijfrechten voor de map waarin de barcode‑afbeelding wordt opgeslagen.
 
 Er zijn geen extra externe services nodig; het volledige proces draait lokaal.

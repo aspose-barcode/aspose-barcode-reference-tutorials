@@ -64,7 +64,7 @@ Première chose à faire : nous avons besoin d'un objet générateur qui sait 
 
 ```python
 # Install the library (run once):
-# pip install aspose-barcode
+# pip install aspose-barcode-for-python-via-java
 
 from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
 

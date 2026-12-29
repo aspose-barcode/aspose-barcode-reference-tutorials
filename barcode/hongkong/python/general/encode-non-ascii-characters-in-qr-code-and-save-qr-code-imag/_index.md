@@ -49,7 +49,7 @@ url: /zh-hant/python/general/encode-non-ascii-characters-in-qr-code-and-save-qr-
 您可以使用 pip 安裝 SDK（將 `barcode-sdk` 替換為實際的套件名稱）：
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## 步驟 1：建立擴充編碼文字建構器

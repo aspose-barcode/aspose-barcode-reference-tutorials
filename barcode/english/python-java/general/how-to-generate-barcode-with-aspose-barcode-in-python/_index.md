@@ -64,7 +64,7 @@ Before we dive in, make sure you have:
 
 * Python 3.8+ installed (the code works on Windows, macOS, and Linux)
 * An active Aspose.BarCode for Python via .NET license (you can start with a free trial)
-* `pip install aspose-barcode` executed in your virtual environment
+* `pip install aspose-barcode-for-python-via-java` executed in your virtual environment
 * A folder you can write to – we’ll call it `YOUR_DIRECTORY` in the examples
 
 No other third‑party packages are required.
@@ -74,7 +74,7 @@ No other third‑party packages are required.
 First things first: we need the library itself. Run this once in your terminal:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Now we can import the classes we’ll be using. This is the part where **how to generate barcode** really begins, because without the right imports you can’t even call the generator.
@@ -215,7 +215,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |---------|--------------|-----|
 | Barcode looks blurry in the saved PNG | `x_dimension` too low for the target DPI | Increase `x_dimension` or upscale the image after saving |
 | Scanner refuses to read the empty barcode | `filled_bars = False` not supported by some legacy scanners | Stick with the default filled version for maximum compatibility |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode not installed or mismatched .NET runtime | Re‑install with `pip install aspose-barcode` and ensure .NET Core runtime is present |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Aspose.BarCode not installed or mismatched .NET runtime | Re‑install with `pip install aspose-barcode-for-python-via-java` and ensure .NET Core runtime is present |
 
 ## Recap: What we covered
 

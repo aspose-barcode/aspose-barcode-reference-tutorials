@@ -50,7 +50,7 @@ QR‑коды, содержащие многоязычные данные, ча�
 Установите библиотеку с помощью pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Используйте виртуальное окружение, чтобы избежать конфликтов версий.

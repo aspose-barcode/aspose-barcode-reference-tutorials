@@ -56,7 +56,7 @@ L'unico prerequisito è un file di licenza valido per Aspose.BarCode for Python.
 | Requisito | Dettagli |
 |-----------|----------|
 | Python | 3.8 o versioni successive |
-| Aspose.BarCode for Python.NET | Installare con `pip install aspose-barcode` |
+| Aspose.BarCode for Python.NET | Installare con `pip install aspose-barcode-for-python-via-net` |
 | File di licenza | `Aspose.BarCode.Python.NET.lic` posizionato in una directory nota |
 
 Assicurati che il file di licenza sia accessibile dall'account utente che esegue lo script. Se memorizzi la licenza in una cartella protetta, regola di conseguenza i permessi del file system.
@@ -66,7 +66,7 @@ Assicurati che il file di licenza sia accessibile dall'account utente che esegue
 Open a terminal and run:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Il comando scarica gli assembly .NET compilati e lo strato di interop Python. Dopo l'installazione puoi importare la libreria nel tuo codice.

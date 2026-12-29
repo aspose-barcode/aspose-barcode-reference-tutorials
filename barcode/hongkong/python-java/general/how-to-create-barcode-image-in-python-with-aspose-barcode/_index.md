@@ -67,7 +67,7 @@ url: /zh-hant/python-java/general/how-to-create-barcode-image-in-python-with-asp
 在撰寫程式碼之前，先將官方的 Aspose.BarCode 套件加入你的環境。此函式庫透過 **PyPI** 發佈，你只需執行一條 `pip` 指令即可安裝。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** 使用虛擬環境 (`python -m venv venv`) 以隔離相依套件，避免與其他專案的版本衝突。

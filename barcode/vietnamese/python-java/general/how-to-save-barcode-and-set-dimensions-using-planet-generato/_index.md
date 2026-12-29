@@ -68,7 +68,7 @@ Bạn sẽ đi qua từng bước — từ cài đặt SDK đến tùy chỉnh X
 Nếu bạn cần cài đặt SDK, chạy:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để cô lập các phụ thuộc.

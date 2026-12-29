@@ -69,7 +69,7 @@ Impostare correttamente la licenza è essenziale perché un'istanza non licenzia
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.
-* Il pacchetto NuGet **Aspose.BarCode for Python.NET** installato (`pip install aspose-barcode`).
+* Il pacchetto NuGet **Aspose.BarCode for Python.NET** installato (`pip install aspose-barcode-for-python-via-net`).
 * Un file di licenza Aspose valido (`Aspose.BarCode.Python.NET.lic`). Posizionalo in una directory nota, ad esempio `YOUR_DIRECTORY/`.
 * Familiarità di base con il modulo `io` di Python se prevedi di caricare la licenza da uno stream.
 

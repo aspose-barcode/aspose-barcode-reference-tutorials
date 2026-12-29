@@ -61,7 +61,7 @@ Exemplet visar också hur du visar biblioteksversionen, vilket hjälper dig att 
 ## Förutsättningar
 
 - Python 3.8+ installerat.
-- Paketet `aspose-barcode` (installera via `pip install aspose-barcode`).
+- Paketet `aspose-barcode` (installera via `pip install aspose-barcode-for-python-via-net`).
 - Grundläggande kunskap om Python‑syntax.
 - Skrivbehörighet till utmatningskatalogen där PNG‑filen kommer att sparas.
 

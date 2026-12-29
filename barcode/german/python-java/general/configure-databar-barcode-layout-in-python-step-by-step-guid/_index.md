@@ -76,7 +76,7 @@ Die Steuerung des Layouts ist entscheidend, wenn Sie Barcodes auf schmalen Verpa
 * Python 3.8 oder neuer
 * `aspose.barcode` (oder ein kompatibles Barcode‑Generierungspaket) installiert  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Schreibberechtigung für einen Ordner, in dem die PNG‑Dateien gespeichert werden
 

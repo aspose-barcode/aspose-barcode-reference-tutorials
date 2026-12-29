@@ -53,7 +53,7 @@ url: /ja/python-java/general/barcode-generator-tutorial-create-a-planet-png-barc
 Python でバーコードを扱う最も簡単な方法は、公式の **Aspose.BarCode** パッケージを使用することです。このパッケージは Planet シンボロジーを標準でサポートしています。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 このパッケージには、後で使用する `BarcodeGenerator`、`EncodeTypes`、`BarCodeImageFormat` クラスが含まれています。

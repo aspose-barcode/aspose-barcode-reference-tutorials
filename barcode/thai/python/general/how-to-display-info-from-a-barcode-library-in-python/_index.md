@@ -75,7 +75,7 @@ url: /th/python/general/how-to-display-info-from-a-barcode-library-in-python/
 * ไลบรารี `barcode` (หรือฟอร์กที่เข้ากันได้) พร้อมใช้งานในสภาพแวดล้อมของคุณ ติดตั้งด้วย:
 
 ```bash
-pip install python-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 * ความคุ้นเคยพื้นฐานกับฟังก์ชัน `print` ของ Python และ f‑strings

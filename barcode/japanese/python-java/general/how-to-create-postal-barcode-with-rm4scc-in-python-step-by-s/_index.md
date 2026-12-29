@@ -42,7 +42,7 @@ url: /ja/python-java/general/how-to-create-postal-barcode-with-rm4scc-in-python-
 
 * Python 3.8 以上がインストールされていること。
 * 有効な Aspose.BarCode for Python ライセンス（または無料評価キー）。  
-  パッケージは `pip install aspose-barcode` でインストールします。
+  パッケージは `pip install aspose-barcode-for-python-via-java` でインストールします。
 * PNG を保存するディレクトリへの書き込み権限。
 
 追加のシステムライブラリは不要です。ライブラリが画像処理をすべて内部で処理します。

@@ -59,7 +59,7 @@ url: /hi/python/general/how-to-print-version-of-aspose-barcode-python/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 - Python 3.8 या उससे नया संस्करण स्थापित हो।
-- `aspose-barcode` पैकेज (इंस्टॉल करने के लिए `pip install aspose-barcode` चलाएँ)।
+- `aspose-barcode` पैकेज (इंस्टॉल करने के लिए `pip install aspose-barcode-for-python-via-net` चलाएँ)।
 - एक टर्मिनल या IDE जहाँ आप छोटा स्क्रिप्ट चला सकें।
 
 बस इतना ही—कोई विशेष एनवायरनमेंट वेरिएबल या कॉन्फ़िगरेशन फ़ाइल की जरूरत नहीं।
@@ -86,7 +86,7 @@ import aspose.barcode as barcode
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### चरण 2: लाइब्रेरी की बिल्ड संस्करण जानकारी प्राप्त करें
@@ -191,7 +191,7 @@ Complete example: print, get, and check Aspose.Barcode version.
 try:
     import aspose.barcode as barcode
 except ImportError:
-    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode")
+    raise RuntimeError("Aspose.Barcode not found. Install with: pip install aspose-barcode-for-python-via-net")
 
 # ---------- Helper ----------
 def get_aspose_barcode_version():

@@ -56,7 +56,7 @@ Yêu cầu duy nhất là một tệp giấy phép hợp lệ Aspose.BarCode cho
 | Yêu cầu | Chi tiết |
 |-------------|---------|
 | Python | 3.8 hoặc mới hơn |
-| Aspose.BarCode for Python.NET | Cài đặt bằng `pip install aspose-barcode` |
+| Aspose.BarCode for Python.NET | Cài đặt bằng `pip install aspose-barcode-for-python-via-net` |
 | License file | `Aspose.BarCode.Python.NET.lic` đặt trong thư mục đã biết |
 
 Đảm bảo tệp giấy phép có thể truy cập được bởi tài khoản người dùng chạy script. Nếu bạn lưu giấy phép trong thư mục được bảo vệ, hãy điều chỉnh quyền truy cập hệ thống tệp cho phù hợp.
@@ -66,7 +66,7 @@ Yêu cầu duy nhất là một tệp giấy phép hợp lệ Aspose.BarCode cho
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Lệnh này sẽ tải các assembly .NET đã biên dịch và lớp tương tác Python. Sau khi cài đặt, bạn có thể import thư viện trong mã của mình.

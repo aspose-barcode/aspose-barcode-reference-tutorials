@@ -62,7 +62,7 @@ Die korrekte Lizenzierung entfernt das Evaluations‑Wasserzeichen und schaltet 
 Bevor Sie beginnen, stellen Sie sicher, dass Sie:
 
 * Python 3.8+ installiert haben (das Beispiel nutzt Python .NET‑Interoperabilität)
-* Das Paket `aspose.barcode` installiert ist (`pip install aspose-barcode`)
+* Das Paket `aspose.barcode` installiert ist (`pip install aspose-barcode-for-python-via-net`)
 * Eine gültige Aspose.BarCode‑Lizenzdatei besitzen (`Aspose.BarCode.Python.NET.lic`)
 * Grundlegende Kenntnisse im Umgang mit Dateien in Python
 

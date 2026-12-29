@@ -45,7 +45,7 @@ Také získáte kompletní **příklad generátoru čárových kódů**, který 
 
 - Python 3.8+ nainstalovaný na vašem počítači  
 - Aktivní licence Aspose.Barcode pro Python (bezplatná zkušební verze funguje pro hodnocení)  
-- `pip install aspose-barcode` spuštěný ve vašem virtuálním prostředí  
+- `pip install aspose-barcode-for-python-via-java` spuštěný ve vašem virtuálním prostředí  
 
 Tyto položky zajišťují, že kód poběží bez chyb při importu.
 

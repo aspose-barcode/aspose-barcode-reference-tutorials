@@ -53,7 +53,7 @@ Naučíte se, jak vytvořit rozšířený řetězec codetext, vygenerovat QR kó
 Můžete nainstalovat SDK pomocí pip (nahraďte `barcode-sdk` skutečným názvem balíčku):
 
 ```bash
-pip install barcode-sdk
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## Krok 1: Vytvořte rozšířený codetext builder

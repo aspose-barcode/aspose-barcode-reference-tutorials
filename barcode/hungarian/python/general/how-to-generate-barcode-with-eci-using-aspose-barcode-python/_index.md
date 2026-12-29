@@ -79,7 +79,7 @@ Külső dokumentáció nem szükséges; másold a kódot, futtasd, és kapsz egy
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8 vagy újabb telepítve.  
-* `aspose-barcode` csomag telepítve (`pip install aspose-barcode`).  
+* `aspose-barcode` csomag telepítve (`pip install aspose-barcode-for-python-via-net`).  
 * Írási jogosultsággal a mappához, ahová a PNG fájlt menteni szeretnéd.
 
 Ha virtuális környezetet használsz, először aktiváld, hogy a függőségek izoláltak maradjanak.

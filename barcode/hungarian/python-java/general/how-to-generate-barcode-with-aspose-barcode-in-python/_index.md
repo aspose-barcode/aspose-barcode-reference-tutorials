@@ -64,7 +64,7 @@ Ebben a tutorialban egy teljes, azonnal futtatható példán keresztül mutatjuk
 
 * Python 3.8+ telepítve (a kód Windows, macOS és Linux rendszereken működik)
 * Aktív Aspose.BarCode for Python via .NET licenc (elindíthatod egy ingyenes próbaidőszakkal)
-* `pip install aspose-barcode` futtatva a virtuális környezetedben
+* `pip install aspose-barcode-for-python-via-java` futtatva a virtuális környezetedben
 * Egy mappa, ahová írhatsz – a példákban `YOUR_DIRECTORY`-nek hívjuk
 
 Nem szükséges más harmadik féltől származó csomag.
@@ -74,7 +74,7 @@ Nem szükséges más harmadik féltől származó csomag.
 Először is: szükségünk van magára a könyvtárra. Futtasd ezt egyszer a terminálodban:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 Most már importálhatjuk a használandó osztályokat. Ez az a rész, ahol a **hogyan generáljunk vonalkódot** valóban elkezdődik, mert a megfelelő importok nélkül még a generátort sem tudod meghívni.
@@ -215,7 +215,7 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 |-----------|--------------|---------|
 | A vonalkód elmosódottnak tűnik a mentett PNG-ben | `x_dimension` túl alacsony a cél DPI-hez | Növeld az `x_dimension` értékét, vagy méretezd fel a képet a mentés után |
 | A szkenner nem olvassa be az üres vonalkódot | `filled_bars = False` nem támogatott néhány régi szkenner által | Használd az alapértelmezett kitöltött verziót a legnagyobb kompatibilitás érdekében |
-| `ImportError: cannot import name 'BarcodeGenerator'` | Az Aspose.BarCode nincs telepítve vagy a .NET runtime nem egyezik | Telepítsd újra a `pip install aspose-barcode` paranccsal, és győződj meg róla, hogy a .NET Core runtime jelen van |
+| `ImportError: cannot import name 'BarcodeGenerator'` | Az Aspose.BarCode nincs telepítve vagy a .NET runtime nem egyezik | Telepítsd újra a `pip install aspose-barcode-for-python-via-java` paranccsal, és győződj meg róla, hogy a .NET Core runtime jelen van |
 
 ## Összefoglalás: Mit tárgyaltunk
 

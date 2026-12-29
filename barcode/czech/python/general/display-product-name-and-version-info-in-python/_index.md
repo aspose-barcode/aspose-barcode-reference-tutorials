@@ -49,7 +49,7 @@ Mnoho vývojářů integruje funkce skenování nebo generování čárových k�
 
 **Předpoklady**  
 * Python 3.8 nebo novější.  
-* Přístup k balíčku `barcode` (nainstalujte pomocí `pip install python-barcode` nebo knihovny, která poskytuje `BuildVersionInfo`).  
+* Přístup k balíčku `barcode` (nainstalujte pomocí `pip install aspose-barcode-for-python-via-net` nebo knihovny, která poskytuje `BuildVersionInfo`).  
 
 ---
 

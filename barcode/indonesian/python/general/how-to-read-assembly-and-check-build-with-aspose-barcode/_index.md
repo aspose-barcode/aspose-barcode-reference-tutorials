@@ -71,7 +71,7 @@ Anda tidak memerlukan variabel lingkungan khusus; pustaka ini bekerja langsung d
 Distribusi resmi Aspose.Barcode untuk Python dipublikasikan di PyPI. Instal dengan `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 Menjalankan perintah ini menambahkan namespace `aspose.barcode` ke lingkungan Python Anda. Jika paket sudah ada, `pip` akan mengonfirmasi bahwa versi terbaru telah terpasang.
@@ -202,7 +202,7 @@ Baris `import aspose.barcode` akan memunculkan `ModuleNotFoundError`. Tangkap pe
 try:
     import aspose.barcode
 except ModuleNotFoundError:
-    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode' first.")
+    raise RuntimeError("Aspose.Barcode is not installed. Run 'pip install aspose-barcode-for-python-via-net' first.")
 ```
 
 ### Apakah ini bekerja dengan versi pustaka yang lebih lama?

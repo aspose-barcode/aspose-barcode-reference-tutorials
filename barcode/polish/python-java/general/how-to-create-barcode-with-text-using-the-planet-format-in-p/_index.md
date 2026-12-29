@@ -58,7 +58,7 @@ Generowanie kodów kreskowych jest powszechnym wymogiem w logistyce, zarządzani
 Możesz zainstalować wymagany pakiet za pomocą:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 ---

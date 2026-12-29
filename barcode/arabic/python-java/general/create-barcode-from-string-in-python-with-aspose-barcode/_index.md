@@ -70,7 +70,7 @@ url: /ar/python-java/general/create-barcode-from-string-in-python-with-aspose-ba
 توفر Aspose مكتبة بايثون صافية تتعامل مع جميع رموز الباركود الشائعة، بما في ذلك Code 128. قم بتثبيتها باستخدام pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *نصيحة احترافية:* قم بتثبيت نسخة محددة (مثال، `aspose-barcode==23.9`) لتجنب التغييرات غير المتوقعة في الإنتاج.

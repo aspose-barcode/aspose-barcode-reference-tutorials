@@ -69,7 +69,7 @@ url: /hi/python/general/how-to-set-aspose-license-in-python-for-barcode/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
-* **Aspose.BarCode for Python.NET** NuGet पैकेज स्थापित हो (`pip install aspose-barcode`)।
+* **Aspose.BarCode for Python.NET** NuGet पैकेज स्थापित हो (`pip install aspose-barcode-for-python-via-net`)।
 * एक वैध Aspose लाइसेंस फ़ाइल (`Aspose.BarCode.Python.NET.lic`)। इसे किसी ज्ञात डायरेक्टरी में रखें, उदाहरण के लिए `YOUR_DIRECTORY/`।
 * यदि आप लाइसेंस को स्ट्रीम से लोड करने की योजना बना रहे हैं तो Python के `io` मॉड्यूल की बुनियादी जानकारी।
 

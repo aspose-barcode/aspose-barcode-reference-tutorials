@@ -59,7 +59,7 @@ Správné nastavení licence odstraňuje vodotisk pro hodnocení a odemyká plno
 ## Požadavky
 
 * Python 3.8+ nainstalován (příklad používá interoperabilitu Python .NET)
-* Balíček `aspose.barcode` nainstalován (`pip install aspose-barcode`)
+* Balíček `aspose.barcode` nainstalován (`pip install aspose-barcode-for-python-via-net`)
 * Platný licenční soubor Aspose.BarCode (`Aspose.BarCode.Python.NET.lic`)
 * Základní znalost práce se soubory v Pythonu
 

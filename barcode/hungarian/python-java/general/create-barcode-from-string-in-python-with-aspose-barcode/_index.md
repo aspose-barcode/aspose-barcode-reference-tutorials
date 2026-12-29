@@ -69,7 +69,7 @@ Ha virtuális környezetet használsz (erősen ajánlott), aktiváld most.
 Az Aspose egy tisztán Python‑ban írt könyvtárat biztosít, amely kezeli az összes gyakori vonalkód szimbólumot, beleértve a Code 128-at. Telepítsd pip‑pel:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 *Pro tipp:* Rögzítsd a verziót (pl. `aspose-barcode==23.9`), hogy elkerüld a váratlan, termelésben fellépő változásokat.

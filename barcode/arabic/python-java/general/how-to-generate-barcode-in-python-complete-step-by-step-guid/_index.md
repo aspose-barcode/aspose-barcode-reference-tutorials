@@ -79,7 +79,7 @@ url: /ar/python-java/general/how-to-generate-barcode-in-python-complete-step-by-
 توفر مكتبة Aspose.BarCode للبايثون (عبر .NET) واجهة برمجة تطبيقات بسيطة للعديد من الرموز، بما في ذلك باركود Planet المستخدم في هذا الدليل. قبل أن تبدأ، تأكد من تثبيت الحزمة:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية لتجنب تعارض الإصدارات مع المشاريع الأخرى.

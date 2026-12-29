@@ -101,7 +101,7 @@ Pokud vám některý z těchto bodů není známý, zastavte se zde a vše si na
 Prvním překážkou je získat knihovnu. Aspose distribuuje své balíčky na PyPI, takže stačí jediný příkaz `pip`:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí, udržíte tak své globální site‑packages čisté. Pokud narazíte na chyby oprávnění, přidejte `--user` nebo příkaz spusťte s `sudo` (i když to na moderních systémech zřídka potřebujete).

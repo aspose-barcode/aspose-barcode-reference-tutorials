@@ -98,7 +98,7 @@ url: /zh/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barc
 获取库的第一道门槛是安装它。Aspose 在 PyPI 上发布包，只需一条 `pip` 命令即可完成：
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 > **小贴士**：如果你在虚拟环境中操作，能够保持全局 site‑packages 干净。如果遇到权限错误，可在命令前加 `--user` 或使用 `sudo`（不过在现代环境中很少需要）。

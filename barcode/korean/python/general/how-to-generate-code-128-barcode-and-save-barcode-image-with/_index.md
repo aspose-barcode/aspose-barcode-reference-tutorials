@@ -43,7 +43,7 @@ Python 프로젝트에서 **Code 128 바코드 생성** 및 **바코드 이미
 ## 사전 요구 사항
 
 * Python 3.8+이 설치되어 있어야 합니다.
-* `aspose.barcode` 패키지(`pip install aspose-barcode`로 설치).
+* `aspose.barcode` 패키지(`pip install aspose-barcode-for-python-via-net`로 설치).
 * PNG가 저장될 디렉터리에 대한 쓰기 권한.
 
 이 코드는 Aspose.BarCode이 지원하는 모든 심볼에 대해 작동하지만, 예제는 **Code 128**에 중점을 둡니다. 이는 알파벳·숫자 데이터를 효율적으로 인코딩하고 확장 문자 집합을 지원하기 때문입니다.

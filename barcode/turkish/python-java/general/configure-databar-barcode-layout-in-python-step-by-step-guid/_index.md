@@ -75,7 +75,7 @@ Kontrol edilen düzen, barkodları dar ambalajlarda, makbuzlarda veya mobil ekra
 * Python 3.8 ve üzeri
 * `aspose.barcode` (veya uyumlu herhangi bir barkod‑oluşturma paketi) yüklü  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * PNG dosyalarının saklanacağı klasöre yazma izni
 

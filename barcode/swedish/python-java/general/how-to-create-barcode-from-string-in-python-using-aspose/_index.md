@@ -43,7 +43,7 @@ Du får också ett komplett **exempel på streckkodsgenerator** som du kan kopie
 
 - Python 3.8+ installerat på din maskin  
 - En aktiv Aspose.Barcode för Python‑licens (gratis provversion fungerar för utvärdering)  
-- `pip install aspose-barcode` körd i din virtuella miljö  
+- `pip install aspose-barcode-for-python-via-java` körd i din virtuella miljö  
 
 Dessa komponenter säkerställer att koden körs utan importfel.
 

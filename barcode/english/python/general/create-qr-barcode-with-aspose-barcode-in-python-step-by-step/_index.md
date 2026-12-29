@@ -63,7 +63,7 @@ The example also demonstrates how to display the library version, which helps yo
 Before you start, make sure you have:
 
 - Python 3.8+ installed.
-- The `aspose-barcode` package (install via `pip install aspose-barcode`).
+- The `aspose-barcode` package (install via `pip install aspose-barcode-for-python-via-net`).
 - Basic familiarity with Python syntax.
 - Write permission to the output directory where the PNG file will be saved.
 

@@ -69,7 +69,7 @@ Generování Planet barcode je běžné v poštovní automatizaci, sledování z
 Požadovanou knihovnu můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Tip:** Použijte virtuální prostředí, aby byly závislosti izolovány od ostatních projektů.

@@ -68,7 +68,7 @@ Przejdziesz przez każdy krok — od instalacji SDK po dostosowanie wymiaru X i 
 Jeśli musisz zainstalować SDK, uruchom:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv .venv`), aby utrzymać zależności w izolacji.

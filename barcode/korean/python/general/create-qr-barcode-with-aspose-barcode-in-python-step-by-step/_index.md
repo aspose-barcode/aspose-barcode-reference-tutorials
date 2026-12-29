@@ -63,7 +63,7 @@ Python에서 **QR 바코드**를 생성해야 할 때, 이 튜토리얼은 Aspos
 시작하기 전에 다음을 확인하세요:
 
 - Python 3.8+ 설치
-- `aspose-barcode` 패키지 (`pip install aspose-barcode` 로 설치)
+- `aspose-barcode` 패키지 (`pip install aspose-barcode-for-python-via-net` 로 설치)
 - Python 문법에 대한 기본 지식
 - PNG 파일이 저장될 출력 디렉터리에 대한 쓰기 권한
 

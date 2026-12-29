@@ -71,7 +71,7 @@ url: /hi/python/general/how-to-create-extended-codetext-in-python-with-extcodete
 * `extcodetext` पैकेज (या कोई समान लाइब्रेरी जो `ExtCodetextBuilder` प्रदान करती है)। इसे इंस्टॉल करें:
 
 ```bash
-pip install extcodetext
+pip install aspose-barcode-for-python-via-net
 ```
 
 * Unicode और ECI मानों की बुनियादी समझ – ECI 3 UTF‑8 से मेल खाता है, ECI 4 ISO‑8859‑1 से, आदि।

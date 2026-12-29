@@ -54,7 +54,7 @@ V tomto průvodci projdeme kompletním, spustitelným příkladem, který použ�
 ### Požadavky
 
 - Python 3.8+ (knihovna, kterou používáme, je čistě Python, není potřeba kompilované wheel).  
-- `barcode-generator` balíček (nainstalujte pomocí `pip install barcode-generator`).  
+- `aspose-barcode-for-python-via-java` balíček (nainstalujte pomocí `pip install aspose-barcode-for-python-via-java`).  
 - Složka, do které můžete zapisovat – skript tam uloží dva PNG obrázky.
 
 Pokud jste pohodlní se základními importy v Pythonu a objektově orientovaným kódem, jste připraveni začít.

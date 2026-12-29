@@ -76,7 +76,7 @@ url: /ru/python-java/general/configure-databar-barcode-layout-in-python-step-by-
 * Python 3.8 или новее
 * `aspose.barcode` (или любой совместимый пакет генерации штрих‑кодов) установлен  
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Права записи в папку, где будут храниться PNG‑файлы
 

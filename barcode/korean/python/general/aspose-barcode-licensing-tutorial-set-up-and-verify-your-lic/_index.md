@@ -56,7 +56,7 @@ The only prerequisite is a valid Aspose.BarCode for Python.NET license file (`As
 | 요구 사항 | 세부 정보 |
 |-------------|---------|
 | Python | 3.8 이상 |
-| Aspose.BarCode for Python.NET | `pip install aspose-barcode` 명령으로 설치 |
+| Aspose.BarCode for Python.NET | `pip install aspose-barcode-for-python-via-net` 명령으로 설치 |
 | License file | `Aspose.BarCode.Python.NET.lic`을 알려진 디렉터리에 배치 |
 
 Make sure the license file is accessible by the user account running the script. If you store the license in a protected folder, adjust file‑system permissions accordingly.
@@ -66,7 +66,7 @@ Make sure the license file is accessible by the user account running the script.
 Open a terminal and run:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 The command downloads the compiled .NET assemblies and the Python interop layer. After installation you can import the library in your code.

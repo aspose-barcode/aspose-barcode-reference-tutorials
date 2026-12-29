@@ -59,7 +59,7 @@ Pythonで**QRバーコードを作成**する必要がある場合、このチ�
 ## 前提条件
 
 - Python 3.8+ がインストールされていること。
-- `aspose-barcode` パッケージ（`pip install aspose-barcode` でインストール）。
+- `aspose-barcode` パッケージ（`pip install aspose-barcode-for-python-via-net` でインストール）。
 - Python構文の基本的な知識があること。
 - PNGファイルを保存する出力ディレクトリへの書き込み権限があること。
 

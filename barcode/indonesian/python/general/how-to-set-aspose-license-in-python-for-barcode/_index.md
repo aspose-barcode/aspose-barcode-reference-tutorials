@@ -69,7 +69,7 @@ Mengatur lisensi dengan benar sangat penting karena instance Aspose.BarCode yang
 Sebelum Anda memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Paket NuGet **Aspose.BarCode for Python.NET** terpasang (`pip install aspose-barcode`).
+* Paket NuGet **Aspose.BarCode for Python.NET** terpasang (`pip install aspose-barcode-for-python-via-net`).
 * File lisensi Aspose yang valid (`Aspose.BarCode.Python.NET.lic`). Letakkan di direktori yang diketahui, misalnya `YOUR_DIRECTORY/`.
 * Familiaritas dasar dengan modul `io` Python jika Anda berencana memuat lisensi dari stream.
 

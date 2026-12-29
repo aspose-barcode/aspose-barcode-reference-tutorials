@@ -70,7 +70,7 @@ Aspose.Barcode パッケージの **print library version python** が必要な�
 最初に Aspose.Barcode パッケージを環境に追加します。ターミナルで以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 このパッケージをインストールすると、`aspose.barcode` モジュールがインポート可能になり、後述の **print library version python** が実行できるようになります。
@@ -159,8 +159,8 @@ else:
 
 | Pitfall | What happens | Fix |
 |---------|--------------|-----|
-| パッケージをインストールし忘れた | `ModuleNotFoundError: No module named 'aspose'` | インポート前に `pip install aspose-barcode` を実行 |
-| 古い SDK を使用している | バージョンフィールドが欠落または名前変更されている可能性あり | `pip install -U aspose-barcode` でアップグレード |
+| パッケージをインストールし忘れた | `ModuleNotFoundError: No module named 'aspose'` | インポート前に `pip install aspose-barcode-for-python-via-net` を実行 |
+| 古い SDK を使用している | バージョンフィールドが欠落または名前変更されている可能性あり | `pip install -U aspose-barcode-for-python-via-net` でアップグレード |
 | `__version__` 属性に依存している | Aspose パッケージの多くは `__version__` を公開していない | 常に `BuildVersionInfo()` を使用して **extract product version** を取得 |
 
 これらの対策を行うことで、環境が変わってもスクリプトは常に正しく **print library version python** を実行できます。

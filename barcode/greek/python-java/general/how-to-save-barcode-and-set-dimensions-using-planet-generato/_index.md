@@ -72,7 +72,7 @@ url: /el/python-java/general/how-to-save-barcode-and-set-dimensions-using-planet
 Αν χρειάζεται να εγκαταστήσετε το SDK, εκτελέστε:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) για να διατηρήσετε τις εξαρτήσεις απομονωμένες.

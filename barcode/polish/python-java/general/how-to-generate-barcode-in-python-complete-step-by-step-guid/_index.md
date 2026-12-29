@@ -81,7 +81,7 @@ Generowanie kodu kreskowego może wydawać się odrębną kwestią od reszty log
 Biblioteka Aspose.BarCode dla Pythona (przez .NET) oferuje prosty interfejs API dla wielu symbologii, w tym kodu Planet używanego w tym przewodniku. Przed rozpoczęciem upewnij się, że masz zainstalowany pakiet:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Wskazówka:** Używaj wirtualnego środowiska, aby uniknąć konfliktów wersji z innymi projektami.

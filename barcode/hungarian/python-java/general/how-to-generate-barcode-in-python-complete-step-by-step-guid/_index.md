@@ -81,7 +81,7 @@ A vonalkód generálása úgy érezhető, mintha különálló feladat lenne az 
 Az Aspose.BarCode könyvtár Pythonhoz (a .NET-en keresztül) egyszerű API-t biztosít számos szimbólumhoz, beleértve a jelen útmutatóban használt Planet vonalkódot. Mielőtt elkezdenéd, győződj meg róla, hogy a csomag telepítve van:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet, hogy elkerüld a verzióütközéseket más projektekkel.

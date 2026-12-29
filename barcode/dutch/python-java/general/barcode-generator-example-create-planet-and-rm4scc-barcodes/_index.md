@@ -63,7 +63,7 @@ De tutorial doorloopt twee realistische scenario's: een Planet-barcode die de st
 * Het `aspose-barcode`‑pakket (of een andere bibliotheek die `BarcodeGenerator`, `EncodeTypes` en `BarCodeImageFormat` levert). Installeer het met  
 
   ```bash
-  pip install aspose-barcode
+  pip install aspose-barcode-for-python-via-java
   ```
 * Schrijfrechten voor een map waar de PNG‑bestanden worden opgeslagen.
 

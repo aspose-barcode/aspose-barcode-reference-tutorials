@@ -46,7 +46,7 @@ Membuat kode QR dengan data bahasa campuran merupakan kebutuhan umum untuk label
 
 - Python 3.8 atau yang lebih baru terpasang.
 - Lisensi **Aspose.BarCode for Python via .NET** yang aktif (evaluasi gratis dapat digunakan untuk belajar).
-- `pip install aspose.barcode` dijalankan di lingkungan virtual Anda.
+- `pip install aspose-barcode-for-python-via-net` dijalankan di lingkungan virtual Anda.
 - Familiaritas dasar dengan standar kode QR (opsional namun membantu).
 
 > **Pro tip:** Jaga versi Aspose Anda tetap terbaru; rilis terbaru (per Desember 2026) mencakup perbaikan bug untuk penanganan ECI.
@@ -139,7 +139,7 @@ Baik kata bahasa Inggris **HELLO** maupun salam Rusia **Привет** muncul de
 | Teks Rusia berantakan | Nilai ECI hilang atau salah | Gunakan `add_eci_codetext(26, ...)` untuk UTF‑8 |
 | Pemindai tidak dapat membaca kode | Tingkat koreksi kesalahan rendah | Atur `error_correction` ke `Q` atau `H` |
 | File tidak tersimpan | Direktori tidak ada | Buat folder target (`os.makedirs("output", exist_ok=True)`) sebelum menyimpan |
-| Kesalahan impor Aspose | Versi paket tidak tepat | Tingkatkan dengan `pip install --upgrade aspose.barcode` |
+| Kesalahan impor Aspose | Versi paket tidak tepat | Tingkatkan dengan `pip install --upgrade aspose-barcode-for-python-via-net` |
 
 ## Memperluas contoh
 

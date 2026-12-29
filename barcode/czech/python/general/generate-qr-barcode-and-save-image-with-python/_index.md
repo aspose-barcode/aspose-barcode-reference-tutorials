@@ -46,7 +46,7 @@ Vytváření QR kódů je běžnou potřebou pro systémy vstupenek, mobilní pl
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
-* Balíček `aspose-barcode`. Nainstalujte jej pomocí `pip install aspose-barcode`.
+* Balíček `aspose-barcode`. Nainstalujte jej pomocí `pip install aspose-barcode-for-python-via-net`.
 * Oprávnění k zápisu do adresáře, kde bude obrázek čárového kódu uložen.
 
 Žádné další externí služby nejsou vyžadovány; celý proces probíhá lokálně.

@@ -65,7 +65,7 @@ url: /zh-hant/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-wit
 - 設定 **Aspose.Barcode QR Code 產生器** 的完整順序。  
 - 如何儲存產生的影像並驗證混合內容。  
 
-**先備條件** – 需要 Python 3.8 以上、已安裝 `aspose-barcode` 套件（`pip install aspose-barcode`），以及一個可寫入影像的資料夾。除此之外不需要其他東西。
+**先備條件** – 需要 Python 3.8 以上、已安裝 `aspose-barcode` 套件（`pip install aspose-barcode-for-python-via-net`），以及一個可寫入影像的資料夾。除此之外不需要其他東西。
 
 ---
 

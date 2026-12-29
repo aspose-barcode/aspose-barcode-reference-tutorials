@@ -75,7 +75,7 @@ Python で **DataMatrix バーコードを生成** しながら **ロシア語�
 Aspose.BarCode ライブラリは pip でインストールできます:
 
 ```bash
-pip install aspose-barcode
+pip install aspose-barcode-for-python-via-net
 ```
 
 ## ステップ 1: 拡張コーデテキスト文字列を構築する
